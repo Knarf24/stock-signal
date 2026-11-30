@@ -1,0 +1,235 @@
+{
+ "dividends": [
+  [
+   "2021-12-14",
+   0.69
+  ],
+  [
+   "2022-03-14",
+   0.69
+  ],
+  [
+   "2022-06-14",
+   0.69
+  ],
+  [
+   "2022-09-14",
+   0.69
+  ],
+  [
+   "2022-12-14",
+   0.73
+  ],
+  [
+   "2023-03-14",
+   0.73
+  ],
+  [
+   "2023-06-14",
+   0.73
+  ],
+  [
+   "2023-09-14",
+   0.73
+  ],
+  [
+   "2023-12-14",
+   0.77
+  ],
+  [
+   "2024-03-14",
+   0.77
+  ],
+  [
+   "2024-06-17",
+   0.77
+  ],
+  [
+   "2024-09-16",
+   0.77
+  ],
+  [
+   "2024-12-16",
+   0.81
+  ],
+  [
+   "2025-03-17",
+   0.81
+  ],
+  [
+   "2025-06-16",
+   0.81
+  ],
+  [
+   "2025-09-15",
+   0.81
+  ],
+  [
+   "2025-12-15",
+   0.85
+  ],
+  [
+   "2026-03-16",
+   0.85
+  ],
+  [
+   "2026-06-15",
+   0.85
+  ],
+  [
+   "2026-09-15",
+   0.85
+  ]
+ ],
+ "explain": {
+  "by": "gemini",
+  "customers": "Its customers include people who need healthcare products and those who care for animals and livestock.",
+  "date": "2026-11-30",
+  "makes_money": "Merck makes money by selling its human medicines, vaccines, and animal health products to customers around the world.",
+  "one_liner": "Merck makes medicines and vaccines to help humans and animals stay healthy.",
+  "sells": [
+   "Human health medicines",
+   "Vaccines",
+   "Veterinary pharmaceuticals",
+   "Animal health solutions"
+  ],
+  "things_to_know": [
+   "Merck works with other companies like AstraZeneca, Moderna, and Bayer to develop and sell treatments.",
+   "The company employs seventy three thousand people globally."
+  ],
+  "what_it_does": "Merck is a large health company that operates worldwide. It creates medicines for humans, animal health products, and vaccines. The company was founded in 1891 and is based in New Jersey."
+ },
+ "news": [
+  {
+   "date": "2026-11-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-build-on-thanksgiving-rally-as-nvidia-hearing-jobs-report-loom-tsla-spcx-mrk-jnj-abbv-ma-stocks-in-focus/cNREUrOR9n8",
+   "source": "Stocktwits",
+   "summary": "The Dow and S&P 500 posted their best gains last week in the whole of 2026, while the Nasdaq Composite posted its best weekly gains since April.",
+   "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.fool.com/investing/2026/11/29/2-stocks-to-buy-if-a-market-crash-is-coming-and-hold-for-10-years/",
+   "source": "Motley Fool",
+   "summary": "These healthcare leaders can carry a portfolio through a downturn.",
+   "title": "2 Stocks to Buy if a Market Crash Is Coming and Hold for 10 Years"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://finance.yahoo.com/healthcare/articles/5-best-healthcare-stocks-buy-123720741.html",
+   "source": "Insider Monkey",
+   "summary": "U.S. healthcare spending kept rising in 2026 as federal policy changed insurance coverage and prescription drug pricing. The Centers for Medicare & Medicaid Services\u2019 actuaries project that U.S. healthcare spending grew 6.3% in 2026, down from an estimated 7.3% in 2025. They also expect 3.7 million fewer people to buy insurance directly in 2026, largely [\u2026]",
+   "title": "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://www.tikr.com/blog/moderna-soars-17-in-a-week-as-money-rotates-into-biotech-now-comes-the-kidney-cancer-test?ref=yahoofinance&tlnk=yf-261128-8m38cq2w",
+   "source": "TIKR",
+   "summary": "Key TakeawaysModerna shares rose 17% in the past week, more than double the Nasdaq 100\u2019s gain, on a market rally and a rotation into biotech. Kidney cancer data on intismeran, the vaccine Moderna shares with Merck, could come as soon as year-end, alongside a melanoma filing.",
+   "title": "Moderna Soars 17% in a Week as Money Rotates Into Biotech. Now Comes the Kidney Cancer Test"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://www.tikr.com/blog/how-many-shares-of-gilead-sciences-merck-or-johnson-johnson-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261128-758gwcpr",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 3,659 shares of Gilead Sciences, 3,410 shares of Merck or 2,239 shares of Johnson & Johnson. Merck is the cheapest route at about $481,900, but its dividend is the least covered, at 66% of free cash flow over the last twelve months.",
+   "title": "How Many Shares of Gilead Sciences, Merck or Johnson & Johnson Pay $1,000 a Month in Dividends?"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://247wallst.com/investing/2026/11/28/the-bull-case-for-eli-lilly-stock-goes-beyond-zepbound-and-mounjaro/",
+   "source": "24/7 Wall St.",
+   "summary": "Weight-loss blockbusters get the headlines, but Lilly's fastest growth is coming from drugs most investors never mention. A record high, a guidance raise, and a pricing squeeze set up a high-stakes question about what comes next.",
+   "title": "The Bull Case for Eli Lilly Stock Goes Beyond Zepbound and Mounjaro"
+  }
+ ],
+ "news_ai": {
+  "by": "gemini",
+  "digest": "73b9e54be7a6",
+  "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-build-on-thanksgiving-rally-as-nvidia-hearing-jobs-report-loom-tsla-spcx-mrk-jnj-abbv-ma-stocks-in-focus/cNREUrOR9n8",
+    "plain": "Merck stock was in focus alongside other companies as the stock market built on a Thanksgiving rally.",
+    "source": "Stocktwits",
+    "summary": "The Dow and S&P 500 posted their best gains last week in the whole of 2026, while the Nasdaq Composite posted its best weekly gains since April.",
+    "tag": "neutral",
+    "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
+    "why": "General market news does not directly change day to day operations."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.fool.com/investing/2026/11/29/2-stocks-to-buy-if-a-market-crash-is-coming-and-hold-for-10-years/",
+    "plain": "An article named Merck as a healthcare leader that can help portfolios survive a market downturn.",
+    "source": "Motley Fool",
+    "summary": "These healthcare leaders can carry a portfolio through a downturn.",
+    "tag": "good",
+    "title": "2 Stocks to Buy if a Market Crash Is Coming and Hold for 10 Years",
+    "why": "Being viewed as a steady leader supports business stability."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://finance.yahoo.com/healthcare/articles/5-best-healthcare-stocks-buy-123720741.html",
+    "plain": "U.S. healthcare spending continued to rise in 2026 despite policy changes affecting insurance and drug prices.",
+    "source": "Insider Monkey",
+    "summary": "U.S. healthcare spending kept rising in 2026 as federal policy changed insurance coverage and prescription drug pricing. The Centers for Medicare & Medicaid Services\u2019 actuaries project that U.S. healthcare spending grew 6.3% in 2026, down from an estimated 7.3% in 2025. They also expect 3.7 million fewer people to buy insurance directly in 2026, largely [\u2026]",
+    "tag": "neutral",
+    "title": "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds",
+    "why": "Broader industry spending trends affect all healthcare firms broadly."
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://www.tikr.com/blog/moderna-soars-17-in-a-week-as-money-rotates-into-biotech-now-comes-the-kidney-cancer-test?ref=yahoofinance&tlnk=yf-261128-8m38cq2w",
+    "plain": "Moderna and Merck expect kidney cancer vaccine data and a melanoma filing around the end of the year.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysModerna shares rose 17% in the past week, more than double the Nasdaq 100\u2019s gain, on a market rally and a rotation into biotech. Kidney cancer data on intismeran, the vaccine Moderna shares with Merck, could come as soon as year-end, alongside a melanoma filing.",
+    "tag": "good",
+    "title": "Moderna Soars 17% in a Week as Money Rotates Into Biotech. Now Comes the Kidney Cancer Test",
+    "why": "New vaccine data and regulatory filings can expand future product offerings."
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://www.tikr.com/blog/how-many-shares-of-gilead-sciences-merck-or-johnson-johnson-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261128-758gwcpr",
+    "plain": "Calculations showed how many Merck shares are needed to pay a monthly dividend, noting cash flow coverage.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 3,659 shares of Gilead Sciences, 3,410 shares of Merck or 2,239 shares of Johnson & Johnson. Merck is the cheapest route at about $481,900, but its dividend is the least covered, at 66% of free cash flow over the last twelve months.",
+    "tag": "neutral",
+    "title": "How Many Shares of Gilead Sciences, Merck or Johnson & Johnson Pay $1,000 a Month in Dividends?",
+    "why": "Dividend payout calculations reflect financial math rather than core business changes."
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://247wallst.com/investing/2026/11/28/the-bull-case-for-eli-lilly-stock-goes-beyond-zepbound-and-mounjaro/",
+    "plain": "A report discussed Eli Lilly's growth drivers, mentioning weight loss drugs and pricing pressures.",
+    "source": "24/7 Wall St.",
+    "summary": "Weight-loss blockbusters get the headlines, but Lilly's fastest growth is coming from drugs most investors never mention. A record high, a guidance raise, and a pricing squeeze set up a high-stakes question about what comes next.",
+    "tag": "neutral",
+    "title": "The Bull Case for Eli Lilly Stock Goes Beyond Zepbound and Mounjaro",
+    "why": "News about a competitor does not directly impact Merck's operations."
+   }
+  ],
+  "overview": "Recent news highlights Merck as a major healthcare leader mentioned in market roundups and reports about vaccine data and dividend costs."
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 0.12,
+  "city": "Rahway",
+  "country": "United States",
+  "employees": 73000.0,
+  "forward_pe": 15.779472,
+  "high_52w": 156.92,
+  "industry": "Drug Manufacturers - General",
+  "long_name": "Merck & Co., Inc.",
+  "low_52w": 96.06,
+  "market_cap": 348388524032.0,
+  "pe": 141.32,
+  "profit_margin": 0.03641,
+  "quote_type": "EQUITY",
+  "revenue": 67377999872.0,
+  "revenue_growth": 0.047,
+  "state": "NJ",
+  "summary": "Merck & Co., Inc. operates as a healthcare company worldwide. It offers human health pharmaceutical for various areas under the Keytruda, Keytruda Qlex, Welireg, Gardasil, ProQuad, M-M-R II, Varivax, Vaxneuvance, Capvaxive, RotaTeq, Pneumovax 23, Bridion, Prevymis, Dificid, Zerbaxa, Winrevair, Adempas/ Verquvo, Ohtuvayre, Lagevrio, Isentress/Isentress HD, Delstrigo, Pifeltro, Belsomra, Januvia, and Janumet brands. The company also provides veterinary pharmaceuticals, vaccines and health management solutions and services, such as livestock products under the Nuflor, Bovilis/Vista, Bovilis Cryptium, Banamine, Estrumate, Matrix, Resflor, Zuprevo, Revalor, Safe-Guard, M+Pac, Porcilis, Circumvent, Nobilis/Innovax, Paracox and Coccivac, Exzolt, Slice, Imvixa, Clynav, Aquavac/Norvax, Aquaflor, Flexolt brands; Allflex Livestock Intelligence solutions; and companion animal products under the Bravecto One-Month, Bravecto Injectable/Quantum, Bravecto TriUNO, Bravecto Plus, Sentinel Spectrum, Sentinel Flavor Tabs, Numelvi, Optimmune, Nobivac NXT, GilvetMab, Otomax, Mometamax, Mometamax Ultra, Posatex, Caninsulin/Vetsulin, Panacur, Safeguard, Regumate, Prestige, Scalibor/Exspot, Sure Petcare, and Home Again brands. It has development and commercialization agreement for three of Daiichi Sankyo's deruxtecan ADC candidates; AstraZeneca PLC to co-development and co-commercialize AstraZeneca's Lynparza products for multiple cancer types; licensed to develop, manufacture and commercialize LM-299, a novel investigational PD-1/VEGF bispecific antibody from LaNova; and collaboration agreement with Eisai Co., Ltd., Bayer AG, and Ridgeback Biotherapeutics LP, as well Moderna, Inc. Merck & Co., Inc. has strategic collaboration with Infinimmune, Inc. to discover and develop antibodies against multiple therapeutic targets. The company was founded in 1891 and is headquartered in Rahway, New Jersey.",
+  "website": "https://www.merck.com",
+  "yahoo_sector": "Healthcare"
+ }
+}

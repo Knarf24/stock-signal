@@ -1,0 +1,235 @@
+{
+ "dividends": [
+  [
+   "2021-12-03",
+   0.305
+  ],
+  [
+   "2022-03-04",
+   0.305
+  ],
+  [
+   "2022-06-03",
+   0.305
+  ],
+  [
+   "2022-09-02",
+   0.305
+  ],
+  [
+   "2022-12-02",
+   0.34
+  ],
+  [
+   "2023-03-03",
+   0.34
+  ],
+  [
+   "2023-06-02",
+   0.34
+  ],
+  [
+   "2023-09-01",
+   0.34
+  ],
+  [
+   "2023-12-01",
+   0.37
+  ],
+  [
+   "2024-03-01",
+   0.37
+  ],
+  [
+   "2024-06-03",
+   0.37
+  ],
+  [
+   "2024-09-03",
+   0.37
+  ],
+  [
+   "2024-12-02",
+   0.4
+  ],
+  [
+   "2025-03-03",
+   0.4
+  ],
+  [
+   "2025-06-02",
+   0.4
+  ],
+  [
+   "2025-09-02",
+   0.4
+  ],
+  [
+   "2025-12-01",
+   0.41
+  ],
+  [
+   "2026-03-02",
+   0.41
+  ],
+  [
+   "2026-06-01",
+   0.41
+  ],
+  [
+   "2026-09-01",
+   0.41
+  ]
+ ],
+ "explain": {
+  "by": "gemini",
+  "customers": "Its customers include everyday shoppers, professional sports teams, and other stores that sell clothing and shoes.",
+  "date": "2026-11-30",
+  "makes_money": "Nike makes money by selling its products directly to shoppers through its own stores and websites, and also by selling to other stores in large amounts.",
+  "one_liner": "Nike designs and sells shoes, clothes, and gear for sports and everyday wear.",
+  "sells": [
+   "Athletic footwear",
+   "Sports apparel",
+   "Bags and equipment",
+   "Fitness apps and services"
+  ],
+  "things_to_know": [
+   "Nike sells its products all around the world.",
+   "The company works with many different types of stores to sell its items."
+  ],
+  "what_it_does": "Nike creates sports shoes, clothing, and equipment. The company sells famous brands like Nike, Jordan, and Converse. It also offers fitness apps and hosts sports events."
+ },
+ "news": [
+  {
+   "date": "2026-11-29",
+   "link": "https://www.fool.com/investing/2026/11/29/5-big-time-stocks-down-about-70-from-their-highs-here-is-the-most-interesting-one/",
+   "source": "Motley Fool",
+   "summary": "Household names rarely lose half their value. Five have, and one of them is doing something the others are not.",
+   "title": "5 Big-Time Stocks Down About 70% From Their Highs. Here Is the Most Interesting One."
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-drops-stark-warning-adidas-142037277.html",
+   "source": "GuruFocus.com",
+   "summary": "The battle for athletic footwear customers is getting tougher.",
+   "title": "JPMorgan Drops Stark Warning on Adidas, Puma Stocks"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.cnn.com/2026/11/27/business/nike-comeback-turnaround-plan",
+   "source": "CNN Business",
+   "summary": "Nike CEO Elliott Hill is clear-eyed about his company\u2019s problems, bluntly telling a packed room at the company\u2019s first investor event in a decade: \u201cWe\u2019re not where we want to be.\u201d",
+   "title": "For Nike, a comeback is a marathon and not a sprint"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.tikr.com/blog/forget-walmart-nike-has-more-to-lose-from-vietnams-proposed-tariff-of-up-to-35?ref=yahoofinance&tlnk=yf-261126-xh7cp5rc",
+   "source": "TIKR",
+   "summary": "Key TakeawaysThe US proposed tariffs on 14 economies, with Vietnam at 20% with a deal or up to 35% without. Nike made about 95% of its brand\u2019s footwear in Vietnam, Indonesia and China in fiscal 2026.",
+   "title": "Forget Walmart: Nike Has More to Lose From Vietnam\u2019s Proposed Tariff of Up to 35%"
+  },
+  {
+   "date": "2026-11-26",
+   "link": "https://247wallst.com/investing/2026/11/26/nike-stock-is-down-42-in-2026-and-lululemon-is-doing-even-worse/",
+   "source": "24/7 Wall St.",
+   "summary": "Two athletic brands are staring at some of their worst years on record, yet one looks cheap and the other looks expensive for reasons the headline numbers hide. Which stumble is a bargain, and which is a trap?",
+   "title": "Nike Stock Is Down 42% in 2026, and Lululemon Is Doing Even Worse"
+  },
+  {
+   "date": "2026-11-26",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nike-slumped-34-yet-apparel-144519189.html",
+   "source": "Investing.com",
+   "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+   "title": "Nike Slumped to $34, Yet This Apparel Pick Surged 23% Since October"
+  }
+ ],
+ "news_ai": {
+  "by": "gemini",
+  "digest": "237bbca35d4c",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "link": "https://www.fool.com/investing/2026/11/29/5-big-time-stocks-down-about-70-from-their-highs-here-is-the-most-interesting-one/",
+    "plain": "Nike is one of five well known companies that have lost a massive amount of value from their peak prices.",
+    "source": "Motley Fool",
+    "summary": "Household names rarely lose half their value. Five have, and one of them is doing something the others are not.",
+    "tag": "bad",
+    "title": "5 Big-Time Stocks Down About 70% From Their Highs. Here Is the Most Interesting One.",
+    "why": "Losing massive value shows the company is struggling."
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-drops-stark-warning-adidas-142037277.html",
+    "plain": "A major financial firm warned that Nike's competitors, Adidas and Puma, are facing a tougher battle for customers.",
+    "source": "GuruFocus.com",
+    "summary": "The battle for athletic footwear customers is getting tougher.",
+    "tag": "neutral",
+    "title": "JPMorgan Drops Stark Warning on Adidas, Puma Stocks",
+    "why": "The warning is about competitors, not directly about Nike."
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.cnn.com/2026/11/27/business/nike-comeback-turnaround-plan",
+    "plain": "Nike's chief executive admitted at an investor meeting that the company is not currently where it wants to be.",
+    "source": "CNN Business",
+    "summary": "Nike CEO Elliott Hill is clear-eyed about his company\u2019s problems, bluntly telling a packed room at the company\u2019s first investor event in a decade: \u201cWe\u2019re not where we want to be.\u201d",
+    "tag": "bad",
+    "title": "For Nike, a comeback is a marathon and not a sprint",
+    "why": "Admitting internal problems signals ongoing business challenges."
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.tikr.com/blog/forget-walmart-nike-has-more-to-lose-from-vietnams-proposed-tariff-of-up-to-35?ref=yahoofinance&tlnk=yf-261126-xh7cp5rc",
+    "plain": "Proposed taxes on goods imported from Vietnam could hurt Nike because it makes most of its shoes there.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysThe US proposed tariffs on 14 economies, with Vietnam at 20% with a deal or up to 35% without. Nike made about 95% of its brand\u2019s footwear in Vietnam, Indonesia and China in fiscal 2026.",
+    "tag": "bad",
+    "title": "Forget Walmart: Nike Has More to Lose From Vietnam\u2019s Proposed Tariff of Up to 35%",
+    "why": "Higher taxes on imported shoes increase business costs."
+   },
+   {
+    "date": "2026-11-26",
+    "link": "https://247wallst.com/investing/2026/11/26/nike-stock-is-down-42-in-2026-and-lululemon-is-doing-even-worse/",
+    "plain": "Nike is heading toward one of its worst years on record as its value drops significantly.",
+    "source": "24/7 Wall St.",
+    "summary": "Two athletic brands are staring at some of their worst years on record, yet one looks cheap and the other looks expensive for reasons the headline numbers hide. Which stumble is a bargain, and which is a trap?",
+    "tag": "bad",
+    "title": "Nike Stock Is Down 42% in 2026, and Lululemon Is Doing Even Worse",
+    "why": "A historic decline reflects weak business performance."
+   },
+   {
+    "date": "2026-11-26",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nike-slumped-34-yet-apparel-144519189.html",
+    "plain": "Nike's market price dropped to thirty four dollars while another apparel company saw its price surge.",
+    "source": "Investing.com",
+    "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+    "tag": "bad",
+    "title": "Nike Slumped to $34, Yet This Apparel Pick Surged 23% Since October",
+    "why": "A falling price reflects weaker market standing."
+   }
+  ],
+  "overview": "Nike is facing a tough period with steep drops in its stock value and slowing business. The company is working on a long-term turnaround while dealing with potential tax increases on imported shoes."
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 1.031,
+  "city": "Beaverton",
+  "country": "United States",
+  "employees": 73000.0,
+  "forward_pe": 27.238688,
+  "high_52w": 69.14,
+  "industry": "Footwear & Accessories",
+  "long_name": "NIKE, Inc.",
+  "low_52w": 31.97,
+  "market_cap": 55431725056.0,
+  "pe": 17.942308,
+  "profit_margin": 0.0674,
+  "quote_type": "EQUITY",
+  "revenue": 45890998272.0,
+  "revenue_growth": -0.043,
+  "state": "OR",
+  "summary": "NIKE, Inc., together with its subsidiaries, designs, develops, markets, and sells athletic footwear, apparel, equipment, accessories, and services for men, women, and kids in North America, Europe, the Middle East, Africa, Greater China, the Asia Pacific, and Latin America. The company offers its products under the NIKE, Jordan, Converse, Jumpman, Chuck Taylor, All Star, One Star, Star Chevron, and Jack Purcell trademarks. It also provides a line of performance equipment and accessories, including bags, socks, sport balls, eyewear, timepieces, digital devices, bats, gloves, protective equipment, and other equipment for sports activities; and sports apparel, as well as sells products to wholesale customers and directly to consumers through NIKE Direct operations; distributes and licenses casual sneakers, apparel, and accessories; and markets apparel with licensed college and professional team and league logos. In addition, the company offers consumer services and experiences, including sport focused events and activations; fitness and activity apps; sport, fitness, and wellness content; and digital services and features in retail stores. It sells its products to footwear stores; sporting goods stores; athletic specialty stores; department stores; skate, tennis, and golf shops; and other wholesale accounts through NIKE-owned retail stores, independent distributors, licensees, sales representatives, and digital platforms. The company was formerly known as Blue Ribbon Sports, Inc. and changed its name to NIKE, Inc. in May 1971. NIKE, Inc. was founded in 1964 and is headquartered in Beaverton, Oregon.",
+  "website": "https://www.nike.com",
+  "yahoo_sector": "Consumer Cyclical"
+ }
+}

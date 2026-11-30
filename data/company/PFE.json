@@ -1,0 +1,235 @@
+{
+ "dividends": [
+  [
+   "2022-01-27",
+   0.4
+  ],
+  [
+   "2022-05-12",
+   0.4
+  ],
+  [
+   "2022-07-28",
+   0.4
+  ],
+  [
+   "2022-11-03",
+   0.4
+  ],
+  [
+   "2023-01-26",
+   0.41
+  ],
+  [
+   "2023-05-11",
+   0.41
+  ],
+  [
+   "2023-07-27",
+   0.41
+  ],
+  [
+   "2023-11-09",
+   0.41
+  ],
+  [
+   "2024-01-25",
+   0.42
+  ],
+  [
+   "2024-05-09",
+   0.42
+  ],
+  [
+   "2024-07-26",
+   0.42
+  ],
+  [
+   "2024-11-08",
+   0.42
+  ],
+  [
+   "2025-01-24",
+   0.43
+  ],
+  [
+   "2025-05-09",
+   0.43
+  ],
+  [
+   "2025-07-25",
+   0.43
+  ],
+  [
+   "2025-11-07",
+   0.43
+  ],
+  [
+   "2026-01-23",
+   0.43
+  ],
+  [
+   "2026-05-08",
+   0.43
+  ],
+  [
+   "2026-07-24",
+   0.43
+  ],
+  [
+   "2026-11-06",
+   0.43
+  ]
+ ],
+ "explain": {
+  "by": "gemini",
+  "customers": "Patients and healthcare providers buy and use their medicines and vaccines.",
+  "date": "2026-11-30",
+  "makes_money": "Pfizer makes money by selling its biopharmaceutical products and medicines to customers around the world.",
+  "one_liner": "Pfizer is a huge healthcare company that invents and sells medicines and vaccines to help people.",
+  "sells": [
+   "Internal medicine products",
+   "Vaccines",
+   "Cancer treatments",
+   "Rare disease medicines"
+  ],
+  "things_to_know": [
+   "Pfizer has partnerships and collaboration agreements with several other companies, such as BioNTech and Bristol-Myers Squibb.",
+   "The company was founded all the way back in 1849 and is based in New York."
+  ],
+  "what_it_does": "Pfizer discovers, makes, and sells medicines and vaccines worldwide. The company works on treatments for many health issues, including heart diseases, rare illnesses, cancer, and infections like COVID-19. They operate through different segments, including Biopharma and Pfizer Ignite."
+ },
+ "news": [
+  {
+   "date": "2026-11-28",
+   "link": "https://www.fool.com/coverage/better-buy/2026/11/28/eli-lilly-vs-pfizer-which-healthcare-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Eli Lilly's 45.5% revenue jump and Pfizer's 9.3x forward P/E frame a sharp contrast, with valuation doing much of the talking.",
+   "title": "Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://finance.yahoo.com/healthcare/articles/led-abbvs-oncology-franchise-return-160400918.html",
+   "source": "Zacks",
+   "summary": "AbbVie's oncology franchise returned to growth in Q3 as strong Venclexta, Elahere and Epkinly sales offset continued Imbruvica declines.",
+   "title": "What Led ABBV's Oncology Franchise to Return to Growth in Q3?"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.marketbeat.com/instant-alerts/event-kymera-therapeutics-oral-eczema-drug-meets-phase-2b-goal-setting-up-phase-3-push-2026-11-27/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "source": "MarketBeat",
+   "summary": "Kymera Therapeutics (NASDAQ:KYMR) said its experimental once-daily oral treatment KT-621 met the primary endpoint in a Phase 2b trial for moderate to severe atopic dermatitis, with all three doses producing statistically significant improvements in disease severity compared with placebo. The compan",
+   "title": "Kymera Therapeutics\u2019 Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://247wallst.com/investing/2026/11/27/pfizer-and-bristol-myers-are-up-about-20-this-year-but-their-dividends-face-a-major-test/",
+   "source": "24/7 Wall St.",
+   "summary": "One drugmaker pays a fatter yield, the other has paid dividends for 94 straight years, and both are staring down patent expirations that can wipe out a blockbuster's sales in a single quarter. Which payout can retirees actually trust?",
+   "title": "Pfizer and Bristol Myers Are Up About 20% This Year, but Their Dividends Face a Major Test"
+  },
+  {
+   "date": "2026-11-26",
+   "link": "https://www.tikr.com/blog/a-600000-portfolio-in-epr-properties-pfizer-and-park-hotels-resorts-pays-37310-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261126-g4qr6mw9",
+   "source": "TIKR",
+   "summary": "Key TakeawaysA $600,000 portfolio split evenly across EPR Properties, Pfizer and Park Hotels & Resorts pays about $3,080 a month in dividends at today\u2019s prices, a 6. 2% yield.",
+   "title": "A $600,000 Portfolio in EPR Properties, Pfizer and Park Hotels & Resorts Pays $36,967 a Year in Dividends. Here\u2019s What Happens if One Cuts"
+  },
+  {
+   "date": "2026-11-26",
+   "link": "https://finance.yahoo.com/healthcare/articles/moderna-vs-pfizer-vaccine-stock-154600852.html",
+   "source": "Zacks",
+   "summary": "MRNA's expanding oncology pipeline and promising cancer therapy could drive further upside, but its significant valuation premium remains a key consideration.",
+   "title": "Moderna vs. Pfizer: Which Vaccine Stock Offers More Upside?"
+  }
+ ],
+ "news_ai": {
+  "by": "gemini",
+  "digest": "51b3ff60a136",
+  "items": [
+   {
+    "date": "2026-11-28",
+    "link": "https://www.fool.com/coverage/better-buy/2026/11/28/eli-lilly-vs-pfizer-which-healthcare-stock-is-a-better-buy-for-2027/",
+    "plain": "Analysts compared Pfizer and Eli Lilly, looking at Pfizer low price compared to its expected earnings.",
+    "source": "Motley Fool",
+    "summary": "Eli Lilly's 45.5% revenue jump and Pfizer's 9.3x forward P/E frame a sharp contrast, with valuation doing much of the talking.",
+    "tag": "neutral",
+    "title": "Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?",
+    "why": "It is an analysis without direct business impact."
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://finance.yahoo.com/healthcare/articles/led-abbvs-oncology-franchise-return-160400918.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "AbbVie's oncology franchise returned to growth in Q3 as strong Venclexta, Elahere and Epkinly sales offset continued Imbruvica declines.",
+    "tag": "good",
+    "title": "What Led ABBV's Oncology Franchise to Return to Growth in Q3?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.marketbeat.com/instant-alerts/event-kymera-therapeutics-oral-eczema-drug-meets-phase-2b-goal-setting-up-phase-3-push-2026-11-27/?utm_source=yahoofinance&utm_medium=yahoofinance",
+    "plain": "",
+    "source": "MarketBeat",
+    "summary": "Kymera Therapeutics (NASDAQ:KYMR) said its experimental once-daily oral treatment KT-621 met the primary endpoint in a Phase 2b trial for moderate to severe atopic dermatitis, with all three doses producing statistically significant improvements in disease severity compared with placebo. The compan",
+    "tag": "neutral",
+    "title": "Kymera Therapeutics\u2019 Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://247wallst.com/investing/2026/11/27/pfizer-and-bristol-myers-are-up-about-20-this-year-but-their-dividends-face-a-major-test/",
+    "plain": "Pfizer and Bristol Myers face upcoming patent expirations that could wipe out blockbuster drug sales quickly.",
+    "source": "24/7 Wall St.",
+    "summary": "One drugmaker pays a fatter yield, the other has paid dividends for 94 straight years, and both are staring down patent expirations that can wipe out a blockbuster's sales in a single quarter. Which payout can retirees actually trust?",
+    "tag": "bad",
+    "title": "Pfizer and Bristol Myers Are Up About 20% This Year, but Their Dividends Face a Major Test",
+    "why": "Losing patent protection removes sales monopolies."
+   },
+   {
+    "date": "2026-11-26",
+    "link": "https://www.tikr.com/blog/a-600000-portfolio-in-epr-properties-pfizer-and-park-hotels-resorts-pays-37310-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261126-g4qr6mw9",
+    "plain": "A sample portfolio highlights Pfizer dividend payments and the risks if a company cuts its payout.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysA $600,000 portfolio split evenly across EPR Properties, Pfizer and Park Hotels & Resorts pays about $3,080 a month in dividends at today\u2019s prices, a 6. 2% yield.",
+    "tag": "neutral",
+    "title": "A $600,000 Portfolio in EPR Properties, Pfizer and Park Hotels & Resorts Pays $36,967 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+    "why": "It discusses portfolio income rather than core business operations."
+   },
+   {
+    "date": "2026-11-26",
+    "link": "https://finance.yahoo.com/healthcare/articles/moderna-vs-pfizer-vaccine-stock-154600852.html",
+    "plain": "An article compared Moderna and Pfizer, noting Moderna expanding cancer therapy pipeline.",
+    "source": "Zacks",
+    "summary": "MRNA's expanding oncology pipeline and promising cancer therapy could drive further upside, but its significant valuation premium remains a key consideration.",
+    "tag": "neutral",
+    "title": "Moderna vs. Pfizer: Which Vaccine Stock Offers More Upside?",
+    "why": "It compares future stock potential rather than business news."
+   }
+  ],
+  "overview": "Pfizer faces upcoming patent expirations that threaten major drug sales, while analysts discuss its valuation and dividend payouts."
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 0.297,
+  "city": "New York",
+  "country": "United States",
+  "employees": 75000.0,
+  "forward_pe": 9.657158,
+  "high_52w": 31.44,
+  "industry": "Drug Manufacturers - General",
+  "long_name": "Pfizer Inc.",
+  "low_52w": 23.62,
+  "market_cap": 162559836160.0,
+  "pe": 40.74286,
+  "profit_margin": 0.06339,
+  "quote_type": "EQUITY",
+  "revenue": 63623999488.0,
+  "revenue_growth": -0.004,
+  "state": "NY",
+  "summary": "Pfizer Inc. discovers, develops, manufactures, markets, distributes, and sells biopharmaceutical products in the United States and internationally. It operates in three segments: Biopharma, PC1, and Pfizer Ignite. The company offers internal medicine products, including cardiovascular metabolic diseases products under the Eliquis brand; migraine products under the Nurtec ODT/Vydura and Zavzpret brand; vaccines under the Prevnar family, Abrysvo, Nimenrix, FSME/IMMUN-TicoVac, and Trumenba brands; and Paxlovid for the treatment of COVID-19. It also provides inflammation and immunology products, such as Xeljanz, Enbrel, Cibinqo, Litfulo, Eucrisa, and Velsipity; rare disease products for therapeutic areas comprising amyloidosis, hemophilia, and endocrine diseases under the Vyndaqel family, Genotropin, BeneFIX, Xyntha, Somavert, Ngenla, and Hympavzi brands; and anti-infective and immunoglobulin medicines under the Zavicefta, Octagam, and Panzyga brands. In addition, the company offers oncology products comprising ADCs, small molecules, bispecific, and other immunotherapies for the treatment of cancers, including breast cancer, genitourinary cancer, and hematologic malignancies, as well as melanoma, gastrointestinal, gynecological, and lung cancer under the Ibrance, Xtandi, Padcev, Adcetris, Inlyta, Lorbrena, Bosulif, Tukysa, Braftovi, Mektovi, Orgovyx, Elrexfio, Tivdak, and Talzenna brands. Further, it provides biosimilars under the Inflectra brand; oncology biosimilars comprising Retacrit, Ruxience, Zirabev, Trazimera and Nivestym, and other biosimilars; and sterile injectables, such as Sulperazon, Atgam, Fragmin, Solu Medrol, Solu Cortef, and Bicillin. The company has collaboration agreements with Bristol-Myers Squibb Company; Astellas Pharma US, Inc.; Merck KGaA; and BioNTech SE, as well as a strategic collaboration with Boltz, PBC to develop and deploy biomolecular AI foundation models. Pfizer Inc. was founded in 1849 and is headquartered in New York, New York.",
+  "website": "https://www.pfizer.com",
+  "yahoo_sector": "Healthcare"
+ }
+}

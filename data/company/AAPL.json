@@ -1,0 +1,227 @@
+{
+ "dividends": [
+  [
+   "2022-02-04",
+   0.22
+  ],
+  [
+   "2022-05-06",
+   0.23
+  ],
+  [
+   "2022-08-05",
+   0.23
+  ],
+  [
+   "2022-11-04",
+   0.23
+  ],
+  [
+   "2023-02-10",
+   0.23
+  ],
+  [
+   "2023-05-12",
+   0.24
+  ],
+  [
+   "2023-08-11",
+   0.24
+  ],
+  [
+   "2023-11-10",
+   0.24
+  ],
+  [
+   "2024-02-09",
+   0.24
+  ],
+  [
+   "2024-05-10",
+   0.25
+  ],
+  [
+   "2024-08-12",
+   0.25
+  ],
+  [
+   "2024-11-08",
+   0.25
+  ],
+  [
+   "2025-02-10",
+   0.25
+  ],
+  [
+   "2025-05-12",
+   0.26
+  ],
+  [
+   "2025-08-11",
+   0.26
+  ],
+  [
+   "2025-11-10",
+   0.26
+  ],
+  [
+   "2026-02-09",
+   0.26
+  ],
+  [
+   "2026-05-11",
+   0.27
+  ],
+  [
+   "2026-08-10",
+   0.27
+  ],
+  [
+   "2026-11-12",
+   0.27
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories.",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch, AirPods, Beats products, Apple Vision Pro, Apple TV 4K, HomePod, and Apple HomeView, as well as Apple branded and\u2026"
+ },
+ "news": [
+  {
+   "date": "2026-11-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/spcx-aapl-nvda-vz-pltr-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cNREUoaR9nF",
+   "source": "Stocktwits",
+   "summary": "Last week's tech headlines highlighted major corporate shake-ups, intensifying AI competition, and telecom expansion plans.",
+   "title": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.thestreet.com/investing/stocks/openai-just-fired-back-at-apple-with-a-serious-claim",
+   "source": "TheStreet",
+   "summary": "The company behind ChatGPT has slammed Apple with major accusations tied to trade secrets and supply pressure.",
+   "title": "OpenAI just fired back at Apple with a serious claim"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals",
+   "source": "TheStreet",
+   "summary": "What they\u2019re offering this year comes with a catch most shoppers will miss.",
+   "title": "Apple, Microsoft, and Google share their best Cyber Monday deals"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-richard-chilton-buying-5-163926089.html",
+   "source": "Insider Monkey",
+   "summary": "Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value investing. Since launching his firm in 1992 with just $5 million, the former Merrill Lynch and Allen & Company veteran has grown his reported U.S. equity portfolio to roughly $3.88 billion [\u2026]",
+   "title": "What Is Billionaire Richard Chilton Buying? His 5 Biggest Stock Holdings"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://thehustle.videonest.co/videos/2499230/the-phone-company-that-started-building-cars-_uzgW4yRte",
+   "source": "The Hustle",
+   "summary": "Xiaomi beat Apple in the electric car race.",
+   "title": "The Phone Company That Started Building Cars"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.thedailyupside.com/advisor/investing-strategies/the-diversification-dilemma-how-the-ai-trade-has-changed-investing/",
+   "source": "The Daily Upside",
+   "summary": "As artificial intelligence seeps through the economy and private AI companies become public, advisors have an added challenge when diversifying portfolios.",
+   "title": "The Diversification Dilemma: How the AI Trade Has Changed Investing"
+  }
+ ],
+ "news_ai": {
+  "by": "gemini",
+  "digest": "48605c1cba35",
+  "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/spcx-aapl-nvda-vz-pltr-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cNREUoaR9nF",
+    "plain": "Apple was one of the most watched technology stocks by everyday traders last week.",
+    "source": "Stocktwits",
+    "summary": "Last week's tech headlines highlighted major corporate shake-ups, intensifying AI competition, and telecom expansion plans.",
+    "tag": "neutral",
+    "title": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week",
+    "why": "High public attention does not directly change day-to-day business results."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.thestreet.com/investing/stocks/openai-just-fired-back-at-apple-with-a-serious-claim",
+    "plain": "OpenAI publicly accused Apple of issues related to trade secrets and supply pressure.",
+    "source": "TheStreet",
+    "summary": "The company behind ChatGPT has slammed Apple with major accusations tied to trade secrets and supply pressure.",
+    "tag": "bad",
+    "title": "OpenAI just fired back at Apple with a serious claim",
+    "why": "Public accusations from a key partner can create legal and business friction."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals",
+    "plain": "Apple shared its holiday shopping deals for Cyber Monday with shoppers.",
+    "source": "TheStreet",
+    "summary": "What they\u2019re offering this year comes with a catch most shoppers will miss.",
+    "tag": "good",
+    "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+    "why": "Promotions help drive product sales during a major shopping holiday."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-richard-chilton-buying-5-163926089.html",
+    "plain": "A billionaire investor named Richard Chilton included Apple among his major stock holdings.",
+    "source": "Insider Monkey",
+    "summary": "Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value investing. Since launching his firm in 1992 with just $5 million, the former Merrill Lynch and Allen & Company veteran has grown his reported U.S. equity portfolio to roughly $3.88 billion [\u2026]",
+    "tag": "neutral",
+    "title": "What Is Billionaire Richard Chilton Buying? His 5 Biggest Stock Holdings",
+    "why": "Personal investments by wealthy individuals do not affect company operations."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://thehustle.videonest.co/videos/2499230/the-phone-company-that-started-building-cars-_uzgW4yRte",
+    "plain": "A phone company named Xiaomi successfully released an electric car before Apple did.",
+    "source": "The Hustle",
+    "summary": "Xiaomi beat Apple in the electric car race.",
+    "tag": "bad",
+    "title": "The Phone Company That Started Building Cars",
+    "why": "A rival beat Apple to market in a new product category."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.thedailyupside.com/advisor/investing-strategies/the-diversification-dilemma-how-the-ai-trade-has-changed-investing/",
+    "plain": "The growing popularity of artificial intelligence is changing how people spread out their investments.",
+    "source": "The Daily Upside",
+    "summary": "As artificial intelligence seeps through the economy and private AI companies become public, advisors have an added challenge when diversifying portfolios.",
+    "tag": "neutral",
+    "title": "The Diversification Dilemma: How the AI Trade Has Changed Investing",
+    "why": "Broad investment trends do not directly change how Apple runs its business."
+   }
+  ],
+  "overview": "Apple has been in the news regarding high trading interest, public claims from competitors, holiday deals, and a rival company launching an electric car first."
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 1.089,
+  "city": "Cupertino",
+  "country": "United States",
+  "employees": 167000.0,
+  "forward_pe": 33.91177,
+  "high_52w": 360.83,
+  "industry": "Consumer Electronics",
+  "long_name": "Apple Inc.",
+  "low_52w": 243.42,
+  "market_cap": 5210368901120.0,
+  "pe": 39.61768,
+  "profit_margin": 0.27604,
+  "quote_type": "EQUITY",
+  "revenue": 478833999872.0,
+  "revenue_growth": 0.117,
+  "state": "CA",
+  "summary": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch, AirPods, Beats products, Apple Vision Pro, Apple TV 4K, HomePod, and Apple HomeView, as well as Apple branded and third-party accessories. It also provides advertising services comprising third-party licensing arrangements and own advertising platforms; AppleCare and cloud services; and payment services, including Apple Card and Apple Pay. In addition, the company operates App Store that allow customers to discover and download applications and digital content, such as books, music, video, games, and podcasts. Further, it provides digital content through subscription-based services, including Apple Arcade, a game service; Apple Fitness+, a personalized fitness service; Apple Music, which offers users a curated listening experience; Apple News+, a news and magazine service; and Apple TV, which offers original content and live sports. The company sells its products and resells third-party products through its retail and online stores, and direct sales force; its services through its various service platforms; and third-party cellular network carriers and other resellers. It serves consumer, small and mid-sized business, education, enterprise, and government markets. The company operates in North and South America, European countries, India, the Middle East, Africa, China mainland, Hong Kong, Taiwan, Japan, Australia, New Zealand, and rest of Asia. The company was formerly known as Apple Computer, Inc. and changed its name to Apple Inc. in January 2007. Apple Inc. was founded in 1976 and is headquartered in Cupertino, California.",
+  "website": "https://www.apple.com",
+  "yahoo_sector": "Technology"
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "dividends": [
+  [
+   "2022-01-07",
+   0.52
+  ],
+  [
+   "2022-04-13",
+   0.278
+  ],
+  [
+   "2022-07-08",
+   0.278
+  ],
+  [
+   "2022-10-06",
+   0.278
+  ],
+  [
+   "2023-01-09",
+   0.278
+  ],
+  [
+   "2023-04-06",
+   0.278
+  ],
+  [
+   "2023-07-07",
+   0.278
+  ],
+  [
+   "2023-10-06",
+   0.278
+  ],
+  [
+   "2024-01-09",
+   0.278
+  ],
+  [
+   "2024-04-09",
+   0.278
+  ],
+  [
+   "2024-07-10",
+   0.278
+  ],
+  [
+   "2024-10-10",
+   0.278
+  ],
+  [
+   "2025-01-10",
+   0.278
+  ],
+  [
+   "2025-04-10",
+   0.278
+  ],
+  [
+   "2025-07-10",
+   0.278
+  ],
+  [
+   "2025-10-10",
+   0.278
+  ],
+  [
+   "2026-01-12",
+   0.278
+  ],
+  [
+   "2026-04-10",
+   0.278
+  ],
+  [
+   "2026-07-10",
+   0.278
+  ],
+  [
+   "2026-10-09",
+   0.278
+  ]
+ ],
+ "explain": {
+  "by": "gemini",
+  "customers": "Its customers include regular people, large and small businesses, government groups, and wholesale partners.",
+  "date": "2026-11-30",
+  "makes_money": "AT&T makes money by charging customers monthly fees for phone and internet plans, and by selling phones and equipment.",
+  "one_liner": "AT&T provides phone, internet, and technology services to people and businesses around the world.",
+  "sells": [
+   "Wireless phone service",
+   "Smartphones and devices",
+   "Home fiber internet",
+   "Business network services"
+  ],
+  "things_to_know": [
+   "The company operates in two main areas called Communications and Latin America.",
+   "It sells its products under several brand names like Cricket, AT&T Fiber, and Unefon."
+  ],
+  "what_it_does": "AT&T connects people through wireless networks, home internet, and business phone systems. It also sells phones, chargers, and related gear through its stores and other shops."
+ },
+ "news": [
+  {
+   "date": "2026-11-29",
+   "link": "https://www.fool.com/investing/2026/11/29/echostar-s-return-on-capital-looks-incredible-look-closer/",
+   "source": "Motley Fool",
+   "summary": "EchoStar turned a nine-month profit of $11.1 billion on a shrinking business. Where did the money actually come from?",
+   "title": "EchoStar's Return on Capital Looks Incredible. Look Closer."
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/billionaire-steve-cohens-point72-grew-its-microsoft-stake-from-31522-shares-to-2-06-million/",
+   "source": "24/7 Wall St.",
+   "summary": "Point72 piled into Microsoft last quarter, yet the move barely registers inside its enormous portfolio. What does a multi-manager giant know about sizing a big AI bet, and what can everyday retirement investors borrow from it?",
+   "title": "Billionaire Steve Cohen\u2019s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/reinvesting-dividends-inside-a-roth-ira-how-tax-free-compounding-adds-up/",
+   "source": "24/7 Wall St.",
+   "summary": "Reinvesting every dividend dollar sounds like it dodges the IRS, but the agency still wants its cut. Six familiar stocks reveal how big the yearly bill gets, and which one costs more than its yield suggests.",
+   "title": "Reinvesting Dividends Inside a Roth IRA: How Tax-Free Compounding Adds Up"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.tikr.com/blog/a-2-6-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261129-vm9hw6p9",
+   "source": "TIKR",
+   "summary": "Key TakeawaysSora Investors, a $2. 6 billion firm, opened new positions in AT&T, American Tower and Texas Instruments last quarter.",
+   "title": "A $2.6 Billion Fund Bought These 3 Dividend Stocks Last Quarter"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://www.tikr.com/blog/a-1500000-portfolio-in-t-rowe-price-att-and-fidelity-national-financial-pays-74634-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261128-h5hfqq6w",
+   "source": "TIKR",
+   "summary": "Key TakeawaysA $1. 5 million portfolio split evenly across T.",
+   "title": "A $1,500,000 Portfolio in T. Rowe Price, AT&T and Fidelity National Financial Pays $71,998 a Year in Dividends. Here\u2019s What Happens if One Cuts"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.trefis.com/stock/tmus/articles/629367/is-t-mobile-stock-s-next-big-thing-already-here/2026-11-27",
+   "source": "Trefis",
+   "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
+   "title": "Is T-Mobile Stock's Next Big Thing Already Here?"
+  }
+ ],
+ "news_ai": {
+  "by": "gemini",
+  "digest": "dffc8b262437",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "link": "https://www.fool.com/investing/2026/11/29/echostar-s-return-on-capital-looks-incredible-look-closer/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "EchoStar turned a nine-month profit of $11.1 billion on a shrinking business. Where did the money actually come from?",
+    "tag": "neutral",
+    "title": "EchoStar's Return on Capital Looks Incredible. Look Closer.",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/billionaire-steve-cohens-point72-grew-its-microsoft-stake-from-31522-shares-to-2-06-million/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Point72 piled into Microsoft last quarter, yet the move barely registers inside its enormous portfolio. What does a multi-manager giant know about sizing a big AI bet, and what can everyday retirement investors borrow from it?",
+    "tag": "neutral",
+    "title": "Billionaire Steve Cohen\u2019s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/reinvesting-dividends-inside-a-roth-ira-how-tax-free-compounding-adds-up/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Reinvesting every dividend dollar sounds like it dodges the IRS, but the agency still wants its cut. Six familiar stocks reveal how big the yearly bill gets, and which one costs more than its yield suggests.",
+    "tag": "neutral",
+    "title": "Reinvesting Dividends Inside a Roth IRA: How Tax-Free Compounding Adds Up",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.tikr.com/blog/a-2-6-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261129-vm9hw6p9",
+    "plain": "A large investment firm bought new positions in AT&T, American Tower, and Texas Instruments last quarter.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysSora Investors, a $2. 6 billion firm, opened new positions in AT&T, American Tower and Texas Instruments last quarter.",
+    "tag": "good",
+    "title": "A $2.6 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+    "why": "Outside investment firms are buying company shares."
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://www.tikr.com/blog/a-1500000-portfolio-in-t-rowe-price-att-and-fidelity-national-financial-pays-74634-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261128-h5hfqq6w",
+    "plain": "A portfolio split across T. Rowe Price, AT&T, and Fidelity National Financial pays out yearly dividends.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysA $1. 5 million portfolio split evenly across T.",
+    "tag": "neutral",
+    "title": "A $1,500,000 Portfolio in T. Rowe Price, AT&T and Fidelity National Financial Pays $71,998 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+    "why": "It shows regular dividend payouts without new business impact."
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.trefis.com/stock/tmus/articles/629367/is-t-mobile-stock-s-next-big-thing-already-here/2026-11-27",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
+    "tag": "neutral",
+    "title": "Is T-Mobile Stock's Next Big Thing Already Here?",
+    "why": ""
+   }
+  ],
+  "overview": "Recent news mentions that an investment firm bought shares of AT&T, and discusses dividend payouts in a large stock portfolio."
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 0.494,
+  "city": "Dallas",
+  "country": "United States",
+  "employees": 133030.0,
+  "forward_pe": 8.941367,
+  "high_52w": 29.44,
+  "industry": "Telecom Services",
+  "long_name": "AT&T Inc.",
+  "low_52w": 19.89,
+  "market_cap": 156353544192.0,
+  "pe": 12.280423,
+  "profit_margin": 0.101940006,
+  "quote_type": "EQUITY",
+  "revenue": 128852000768.0,
+  "revenue_growth": 0.053,
+  "state": "TX",
+  "summary": "AT&T Inc. provides telecommunications and technology services worldwide. It operates through two segments, Communications and Latin America. The Communications segment offers wireless voice and data communications services; and sells handsets, wireless data cards, wireless computing devices, carrying cases/protective covers, and wireless chargers through its own company-owned stores, agents, and third-party retail stores. It also provides AT&T Dedicated Internet, fiber ethernet and broadband, fixed wireless, and hosted and managed professional services; and copper-based voice and data, Virtual Private Networks (VPN), wholesale, outsourcing, and IP, as well as customer premises equipment for multinational corporations, small and mid-sized businesses, governmental, and wholesale customers. In addition, this segment offers broadband services, including fiber connections, legacy telephony voice communication services, and other VoIP services and equipment to residential customers. This segment markets its communications services and products under the AT&T, AT&T Business, Cricket, AT&T PREPAID, AT&T Fiber, and AT&T Internet Air brand names. Its Latin America segment provides postpaid and prepaid wireless services in Mexico under the AT&T and Unefon brand names, as well as sells smartphones through its stores, agents and third-party retail stores. The company was formerly known as SBC Communications Inc. and changed its name to AT&T Inc. in 2005. AT&T Inc. was incorporated in 1983 and is based in Dallas, Texas.",
+  "website": "https://www.att.com",
+  "yahoo_sector": "Communication Services"
+ }
+}

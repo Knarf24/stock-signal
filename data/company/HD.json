@@ -1,0 +1,236 @@
+{
+ "dividends": [
+  [
+   "2021-12-01",
+   1.65
+  ],
+  [
+   "2022-03-09",
+   1.9
+  ],
+  [
+   "2022-06-01",
+   1.9
+  ],
+  [
+   "2022-08-31",
+   1.9
+  ],
+  [
+   "2022-11-30",
+   1.9
+  ],
+  [
+   "2023-03-08",
+   2.09
+  ],
+  [
+   "2023-05-31",
+   2.09
+  ],
+  [
+   "2023-08-30",
+   2.09
+  ],
+  [
+   "2023-11-29",
+   2.09
+  ],
+  [
+   "2024-03-06",
+   2.25
+  ],
+  [
+   "2024-05-30",
+   2.25
+  ],
+  [
+   "2024-08-29",
+   2.25
+  ],
+  [
+   "2024-11-27",
+   2.25
+  ],
+  [
+   "2025-03-13",
+   2.3
+  ],
+  [
+   "2025-06-05",
+   2.3
+  ],
+  [
+   "2025-09-04",
+   2.3
+  ],
+  [
+   "2025-12-04",
+   2.3
+  ],
+  [
+   "2026-03-12",
+   2.33
+  ],
+  [
+   "2026-06-04",
+   2.33
+  ],
+  [
+   "2026-09-03",
+   2.33
+  ]
+ ],
+ "explain": {
+  "by": "gemini",
+  "customers": "Its customers include everyday homeowners and professional workers like builders, contractors, and handymen.",
+  "date": "2026-11-30",
+  "makes_money": "The company brings in money by selling products and services to customers through its physical stores, websites, and mobile applications.",
+  "one_liner": "Home Depot is a huge store where people buy items to fix and build their houses.",
+  "sells": [
+   "Building materials",
+   "Home improvement products",
+   "Lawn and garden products",
+   "Tool rentals",
+   "Installation services"
+  ],
+  "things_to_know": [
+   "The business operates in the home improvement retail industry in the United States and internationally.",
+   "It serves both individual do-it-yourself shoppers and professional trade workers."
+  ],
+  "what_it_does": "The company runs retail stores and websites that sell building materials, tools, and garden supplies. It also rents out equipment and offers installation services for items like flooring and water heaters."
+ },
+ "news": [
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/personal-finance/2026/11/29/how-much-a-500000-dividend-growth-portfolio-pays-now-and-what-it-could-pay-in-10-years/",
+   "source": "24/7 Wall St.",
+   "summary": "A big check you can see today or a smaller one that gets a raise every year? Six household-name stocks and one uncomfortable inflation test reveal which choice a 62-year-old with $500,000 may regret.",
+   "title": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://www.fool.com/investing/2026/11/28/disney-s-beat-expectations-home-depot-s-new-ceo-and-the-defense-company-behind-the-grounding/",
+   "source": "Motley Fool",
+   "summary": "It\u2019s better to beat low expectations than fall short of high ones.",
+   "title": "Disney\u2019s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://finance.yahoo.com/small-business/articles/florida-man-got-home-depot-170000595.html",
+   "source": "Moneywise",
+   "summary": "Kinit Patel's case is a particularly costly example of a type of fraud a majority of shoppers admit to doing, according to experts.",
+   "title": "Florida man got Home Depot to refund him $149K for hundreds of products he never sent back \u2014 faces 20 years in prison"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://www.investors.com/news/apple-stock-amgen-dow-jones-stocks-buy-points-bullish-traits/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "These Dow Jones components have show strong relative strength in a tricky market. Most are actionable now, including Apple stock.",
+   "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://247wallst.com/investing/2026/11/27/the-dividend-portfolio-it-takes-to-pay-85000-a-year/",
+   "source": "24/7 Wall St.",
+   "summary": "Chasing a bigger yield shrinks the nest egg you need, but it also hands your paycheck to the companies with the least room to keep paying. Which trade-off can a retiring couple live with?",
+   "title": "The Dividend Portfolio It Takes to Pay $85,000 a Year"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.tikr.com/blog/george-soros-ken-fisher-and-3-other-big-funds-sold-kkr-last-quarter-while-8-bought-whos-right?ref=yahoofinance&tlnk=yf-261127-5wccm654",
+   "source": "TIKR",
+   "summary": "Key TakeawaysEight big funds bought KKR in the third quarter and five sold it, including George Soros\u2019 and Ken Fisher\u2019s firms. The biggest buy was Lone Pine Capital\u2019s new $473 million stake, against an $87 million cut by ValueAct Capital, the biggest seller.",
+   "title": "George Soros, Ken Fisher and 3 Other Big Funds Sold KKR Last Quarter, While 8 Bought. Who\u2019s Right?"
+  }
+ ],
+ "news_ai": {
+  "by": "gemini",
+  "digest": "ec739acbc1b9",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/personal-finance/2026/11/29/how-much-a-500000-dividend-growth-portfolio-pays-now-and-what-it-could-pay-in-10-years/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A big check you can see today or a smaller one that gets a raise every year? Six household-name stocks and one uncomfortable inflation test reveal which choice a 62-year-old with $500,000 may regret.",
+    "tag": "good",
+    "title": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://www.fool.com/investing/2026/11/28/disney-s-beat-expectations-home-depot-s-new-ceo-and-the-defense-company-behind-the-grounding/",
+    "plain": "Home Depot has a new chief executive officer, which means a new leader is running the company.",
+    "source": "Motley Fool",
+    "summary": "It\u2019s better to beat low expectations than fall short of high ones.",
+    "tag": "neutral",
+    "title": "Disney\u2019s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding",
+    "why": "A new leader takes time to show results."
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://finance.yahoo.com/small-business/articles/florida-man-got-home-depot-170000595.html",
+    "plain": "A Florida man faces prison after tricking Home Depot into refunding him one hundred forty-nine thousand dollars for items he kept.",
+    "source": "Moneywise",
+    "summary": "Kinit Patel's case is a particularly costly example of a type of fraud a majority of shoppers admit to doing, according to experts.",
+    "tag": "bad",
+    "title": "Florida man got Home Depot to refund him $149K for hundreds of products he never sent back \u2014 faces 20 years in prison",
+    "why": "Losing money to fraud hurts the company."
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://www.investors.com/news/apple-stock-amgen-dow-jones-stocks-buy-points-bullish-traits/?src=A00220&yptr=yahoo",
+    "plain": "",
+    "source": "Investor's Business Daily",
+    "summary": "These Dow Jones components have show strong relative strength in a tricky market. Most are actionable now, including Apple stock.",
+    "tag": "neutral",
+    "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://247wallst.com/investing/2026/11/27/the-dividend-portfolio-it-takes-to-pay-85000-a-year/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Chasing a bigger yield shrinks the nest egg you need, but it also hands your paycheck to the companies with the least room to keep paying. Which trade-off can a retiring couple live with?",
+    "tag": "neutral",
+    "title": "The Dividend Portfolio It Takes to Pay $85,000 a Year",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.tikr.com/blog/george-soros-ken-fisher-and-3-other-big-funds-sold-kkr-last-quarter-while-8-bought-whos-right?ref=yahoofinance&tlnk=yf-261127-5wccm654",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysEight big funds bought KKR in the third quarter and five sold it, including George Soros\u2019 and Ken Fisher\u2019s firms. The biggest buy was Lone Pine Capital\u2019s new $473 million stake, against an $87 million cut by ValueAct Capital, the biggest seller.",
+    "tag": "neutral",
+    "title": "George Soros, Ken Fisher and 3 Other Big Funds Sold KKR Last Quarter, While 8 Bought. Who\u2019s Right?",
+    "why": ""
+   }
+  ],
+  "overview": "Recent news about Home Depot mentions a new leader taking charge and a large fraud case where a customer stole refund money."
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 0.947,
+  "city": "Atlanta",
+  "country": "United States",
+  "employees": 470000.0,
+  "forward_pe": 23.039715,
+  "high_52w": 397.63,
+  "industry": "Home Improvement Retail",
+  "long_name": "The Home Depot, Inc.",
+  "low_52w": 277.15,
+  "market_cap": 361372188672.0,
+  "pe": 25.149305,
+  "profit_margin": 0.08375,
+  "quote_type": "EQUITY",
+  "revenue": 171222007808.0,
+  "revenue_growth": 0.049,
+  "state": "GA",
+  "summary": "The Home Depot, Inc. operates as a home improvement retailer in the United States and internationally. It sells various building materials, home improvement products, lawn and garden products, and d\u00e9cor products, as well as facilities maintenance, repair, and operations products. The company also offers installation services for flooring, water heaters, baths, garage doors, cabinets, cabinet makeovers, countertops, sheds, furnaces and central air systems, windows, and window coverings. In addition, it provides tool and equipment rental services. The company serves consumers, such as do-it-yourself homeowners and do-it-for-me customers; and professional renovators/remodelers, general contractors, homebuilders, maintenance professionals, handymen, property managers, building service contractors and specialty tradespeople, such as electricians, landscapers, insulation installers, plumbers, painters, pool contractors, roofers, and wallboard and ceiling installers. It sells its products through websites and its mobile applications, including homedepot.com; homedepot.ca and homedepot.com.mx; blinds.com, justblinds.com, and americanblinds.com for custom window coverings; constructionresourcesusa.com or design-oriented surfaces, appliances, and architectural specialty products; thecompanystore.com, an online site for textiles and d\u00e9cor products; hdsupply.com for maintenance, repair, and operations products and related services; and srsdistribution.com, heritagelandscapesupplygroup.com, heritagepoolsupplygroup.com, and gms.com for roofing and building materials, landscape, and pool products; and The Home Depot stores. The Home Depot, Inc. was incorporated in 1978 and is headquartered in Atlanta, Georgia.",
+  "website": "https://www.homedepot.com",
+  "yahoo_sector": "Consumer Cyclical"
+ }
+}

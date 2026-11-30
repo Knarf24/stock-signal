@@ -1,0 +1,236 @@
+{
+ "dividends": [
+  [
+   "2021-12-02",
+   1.075
+  ],
+  [
+   "2022-03-03",
+   1.075
+  ],
+  [
+   "2022-06-02",
+   1.15
+  ],
+  [
+   "2022-09-01",
+   1.15
+  ],
+  [
+   "2022-12-01",
+   1.15
+  ],
+  [
+   "2023-03-02",
+   1.15
+  ],
+  [
+   "2023-06-01",
+   1.265
+  ],
+  [
+   "2023-08-31",
+   1.265
+  ],
+  [
+   "2023-11-30",
+   1.265
+  ],
+  [
+   "2024-02-29",
+   1.265
+  ],
+  [
+   "2024-06-07",
+   1.355
+  ],
+  [
+   "2024-09-06",
+   1.355
+  ],
+  [
+   "2024-12-06",
+   1.355
+  ],
+  [
+   "2025-03-07",
+   1.355
+  ],
+  [
+   "2025-06-06",
+   1.423
+  ],
+  [
+   "2025-09-05",
+   1.423
+  ],
+  [
+   "2025-12-05",
+   1.423
+  ],
+  [
+   "2026-03-06",
+   1.423
+  ],
+  [
+   "2026-06-05",
+   1.48
+  ],
+  [
+   "2026-09-04",
+   1.48
+  ]
+ ],
+ "explain": {
+  "by": "gemini",
+  "customers": "Its customers include grocery stores, large retail chains, restaurants, and everyday shoppers.",
+  "date": "2026-11-30",
+  "makes_money": "It makes money by selling its drinks and packaged foods to stores, distributors, and directly to shoppers. Revenue means the total money coming in from these sales.",
+  "one_liner": "PepsiCo makes and sells popular drinks and snacks all over the world.",
+  "sells": [
+   "Drinks and sodas",
+   "Chips and snacks",
+   "Cereals and oatmeal",
+   "Dairy products",
+   "SodaStream sparkling water makers"
+  ],
+  "things_to_know": [
+   "The company operates in many different regions around the world.",
+   "It relies on a large network of delivery trucks and warehouses to move its products."
+  ],
+  "what_it_does": "The company creates many different food and drink items. It sells them globally through various stores and websites. It began way back in 1898."
+ },
+ "news": [
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/personal-finance/2026/11/29/how-much-a-500000-dividend-growth-portfolio-pays-now-and-what-it-could-pay-in-10-years/",
+   "source": "24/7 Wall St.",
+   "summary": "A big check you can see today or a smaller one that gets a raise every year? Six household-name stocks and one uncomfortable inflation test reveal which choice a 62-year-old with $500,000 may regret.",
+   "title": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/heres-how-much-you-need-in-dividend-stocks-to-cover-5000-or-10000-in-annual-property-taxes/",
+   "source": "24/7 Wall St.",
+   "summary": "A paid-off house still sends a bill every year, and it never stops growing. Some dividend stocks can cover it with room to spare, but the cheapest route to that income carries a catch that could cost you more than the tax itself.",
+   "title": "Here\u2019s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.tikr.com/blog/a-72-year-old-with-750000-in-kimco-realty-mccormick-and-pepsico-collects-2684-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261129-3x7vqcfw",
+   "source": "TIKR",
+   "summary": "Key TakeawaysA $750,000 portfolio split evenly across Kimco Realty, McCormick and PepsiCo pays about $31,300 a year in dividends at today\u2019s prices. McCormick covers its dividend most comfortably, paying out 55% of its free cash flow over the twelve months to Aug.",
+   "title": "A 72-Year-Old With $750,000 in Kimco Realty, McCormick and PepsiCo Collects $2,605 a Month in Dividends. How Safe Is Each Check?"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.fool.com/investing/2026/11/29/here-s-how-many-pepsico-shares-you-d-need-for-usd1-000-a-year-in-dividends/",
+   "source": "Motley Fool",
+   "summary": "PepsiCo stock is a Dividend King.",
+   "title": "Here's How Many PepsiCo Shares You'd Need for $1,000 a Year in Dividends"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://247wallst.com/investing/etf/2026/11/27/own-schd-these-6-dividend-aristocrats-are-protecting-your-income-for-2027/",
+   "source": "24/7 Wall St.",
+   "summary": "SCHD's dividend screens catch most trouble before it starts, yet one snack giant in the fund is stretching its payout thinner than the rest. Meanwhile, a famous 50-year streak holder sits outside the portfolio entirely.",
+   "title": "Own SCHD? These 6 Dividend Aristocrats Are Protecting Your Income for 2027"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.trefis.com/stock/pep/articles/629392/has-pepsico-become-a-different-stock-to-own/2026-11-27",
+   "source": "Trefis",
+   "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
+   "title": "Has PepsiCo Become A Different Stock To Own?"
+  }
+ ],
+ "news_ai": {
+  "by": "gemini",
+  "digest": "87db8e065c36",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/personal-finance/2026/11/29/how-much-a-500000-dividend-growth-portfolio-pays-now-and-what-it-could-pay-in-10-years/",
+    "plain": "A news article discusses how a large portfolio of six stocks, including famous names, pays regular checks to a 62-year-old.",
+    "source": "24/7 Wall St.",
+    "summary": "A big check you can see today or a smaller one that gets a raise every year? Six household-name stocks and one uncomfortable inflation test reveal which choice a 62-year-old with $500,000 may regret.",
+    "tag": "neutral",
+    "title": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years",
+    "why": "This is general financial planning advice for individuals, not direct business news."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/heres-how-much-you-need-in-dividend-stocks-to-cover-5000-or-10000-in-annual-property-taxes/",
+    "plain": "An article looks at how dividend stocks can help pay annual property taxes on a house.",
+    "source": "24/7 Wall St.",
+    "summary": "A paid-off house still sends a bill every year, and it never stops growing. Some dividend stocks can cover it with room to spare, but the cheapest route to that income carries a catch that could cost you more than the tax itself.",
+    "tag": "neutral",
+    "title": "Here\u2019s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes",
+    "why": "It discusses personal tax payments rather than company operations."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.tikr.com/blog/a-72-year-old-with-750000-in-kimco-realty-mccormick-and-pepsico-collects-2684-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261129-3x7vqcfw",
+    "plain": "A portfolio split across three companies, including PepsiCo, pays out a steady amount of money each month to a 72-year-old.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysA $750,000 portfolio split evenly across Kimco Realty, McCormick and PepsiCo pays about $31,300 a year in dividends at today\u2019s prices. McCormick covers its dividend most comfortably, paying out 55% of its free cash flow over the twelve months to Aug.",
+    "tag": "neutral",
+    "title": "A 72-Year-Old With $750,000 in Kimco Realty, McCormick and PepsiCo Collects $2,605 a Month in Dividends. How Safe Is Each Check?",
+    "why": "It details investor income rather than changes to the company business."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.fool.com/investing/2026/11/29/here-s-how-many-pepsico-shares-you-d-need-for-usd1-000-a-year-in-dividends/",
+    "plain": "An article calculates how many shares of PepsiCo someone needs to own to receive $1,000 a year in cash payments.",
+    "source": "Motley Fool",
+    "summary": "PepsiCo stock is a Dividend King.",
+    "tag": "neutral",
+    "title": "Here's How Many PepsiCo Shares You'd Need for $1,000 a Year in Dividends",
+    "why": "It explains investor math rather than company performance."
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://247wallst.com/investing/etf/2026/11/27/own-schd-these-6-dividend-aristocrats-are-protecting-your-income-for-2027/",
+    "plain": "A snack giant inside a specific fund is stretching its cash payout thinner than other companies in the group.",
+    "source": "24/7 Wall St.",
+    "summary": "SCHD's dividend screens catch most trouble before it starts, yet one snack giant in the fund is stretching its payout thinner than the rest. Meanwhile, a famous 50-year streak holder sits outside the portfolio entirely.",
+    "tag": "mixed",
+    "title": "Own SCHD? These 6 Dividend Aristocrats Are Protecting Your Income for 2027",
+    "why": "Paying out too much cash can strain company finances."
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.trefis.com/stock/pep/articles/629392/has-pepsico-become-a-different-stock-to-own/2026-11-27",
+    "plain": "An article questions whether PepsiCo has changed as a stock to own, while mentioning a different tech company's stock price.",
+    "source": "Trefis",
+    "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
+    "tag": "neutral",
+    "title": "Has PepsiCo Become A Different Stock To Own?",
+    "why": "It discusses broad stock market topics rather than concrete business updates."
+   }
+  ],
+  "overview": "Recent news focuses on how much dividend cash, which is a share of company profits paid to owners, PepsiCo shares can generate for personal portfolios."
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 0.321,
+  "city": "Purchase",
+  "country": "United States",
+  "employees": 306000.0,
+  "forward_pe": 16.825968,
+  "high_52w": 171.48,
+  "industry": "Beverages - Non-Alcoholic",
+  "long_name": "PepsiCo, Inc.",
+  "low_52w": 123.47,
+  "market_cap": 197052366848.0,
+  "pe": 18.097624,
+  "profit_margin": 0.11091,
+  "quote_type": "EQUITY",
+  "revenue": 98241003520.0,
+  "revenue_growth": 0.056,
+  "state": "NY",
+  "summary": "PepsiCo, Inc. engages in the manufacture, marketing, distribution, and sale of various beverages and convenient foods worldwide. The company operates through six segments: PepsiCo Foods North America; PepsiCo Beverages North America; International Beverages Franchise; Europe, Middle East and Africa; Latin America Foods; and Asia Pacific Foods. It offers cereals, chips, dips, granola bars, oatmeal, pasta, rice, and syrups and mixes; refrigerated dips and spreads; beverage concentrates, fountain syrups, and finished goods; and ready-to-drink tea and coffee products. The company also provides SodaStream sparkling water makers and related products, as well as various dairy products under the Agusha, Chudo, and Domik v Derevne brands. It serves wholesale and other distributors, foodservice customers, grocery stores, drug stores, convenience stores, discount/dollar stores, mass merchandisers, membership stores, hard discounters, e-commerce retailers and authorized independent bottlers, and others through a network of direct-store-delivery, customer warehouse, and distributor networks, as well as directly to consumers through e-commerce platforms and retailers. PepsiCo, Inc. was founded in 1898 and is based in Purchase, New York.",
+  "website": "https://www.pepsico.com",
+  "yahoo_sector": "Consumer Defensive"
+ }
+}

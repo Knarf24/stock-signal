@@ -1,0 +1,235 @@
+{
+ "dividends": [
+  [
+   "2022-01-07",
+   0.64
+  ],
+  [
+   "2022-04-07",
+   0.64
+  ],
+  [
+   "2022-07-07",
+   0.64
+  ],
+  [
+   "2022-10-06",
+   0.653
+  ],
+  [
+   "2023-01-09",
+   0.653
+  ],
+  [
+   "2023-04-06",
+   0.653
+  ],
+  [
+   "2023-07-07",
+   0.653
+  ],
+  [
+   "2023-10-06",
+   0.665
+  ],
+  [
+   "2024-01-09",
+   0.665
+  ],
+  [
+   "2024-04-09",
+   0.665
+  ],
+  [
+   "2024-07-10",
+   0.665
+  ],
+  [
+   "2024-10-10",
+   0.678
+  ],
+  [
+   "2025-01-10",
+   0.678
+  ],
+  [
+   "2025-04-10",
+   0.678
+  ],
+  [
+   "2025-07-10",
+   0.678
+  ],
+  [
+   "2025-10-10",
+   0.69
+  ],
+  [
+   "2026-01-12",
+   0.69
+  ],
+  [
+   "2026-04-10",
+   0.708
+  ],
+  [
+   "2026-07-10",
+   0.708
+  ],
+  [
+   "2026-10-09",
+   0.708
+  ]
+ ],
+ "explain": {
+  "by": "gemini",
+  "customers": "Its customers include everyday consumers, businesses, and government agencies.",
+  "date": "2026-11-30",
+  "makes_money": "The company brings in money by selling wireless services, internet access, and electronic devices to millions of customers.",
+  "one_liner": "Verizon sells phone plans, home internet, and devices to keep people connected.",
+  "sells": [
+   "Wireless phone plans",
+   "Smartphones and tablets",
+   "Home internet service",
+   "Business networking tools"
+  ],
+  "things_to_know": [
+   "The company serves customers across the United States and internationally.",
+   "It operates through both company stores and online platforms."
+  ],
+  "what_it_does": "Verizon provides communication, technology, information, and streaming services. It operates through two main groups to serve individual consumers, businesses, and government groups."
+ },
+ "news": [
+  {
+   "date": "2026-11-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/spcx-aapl-nvda-vz-pltr-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cNREUoaR9nF",
+   "source": "Stocktwits",
+   "summary": "Last week's tech headlines highlighted major corporate shake-ups, intensifying AI competition, and telecom expansion plans.",
+   "title": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.thestreet.com/travel/whatsapp-and-verizon-team-up-to-fix-a-costly-travel-headache",
+   "source": "TheStreet",
+   "summary": "One of the biggest U.S. carriers just partnered with WhatsApp on a feature that could cut into its own roaming revenue.",
+   "title": "WhatsApp and Verizon team up to fix a costly travel headache"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/reinvesting-dividends-inside-a-roth-ira-how-tax-free-compounding-adds-up/",
+   "source": "24/7 Wall St.",
+   "summary": "Reinvesting every dividend dollar sounds like it dodges the IRS, but the agency still wants its cut. Six familiar stocks reveal how big the yearly bill gets, and which one costs more than its yield suggests.",
+   "title": "Reinvesting Dividends Inside a Roth IRA: How Tax-Free Compounding Adds Up"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/forget-electronics-these-4-high-yield-dividend-stocks-are-the-real-cyber-monday-steals/",
+   "source": "24/7 Wall St.",
+   "summary": "A new TV loses value the moment it ships, but some Cyber Monday buys pay you back every quarter. Four income stocks span tobacco, pipelines, real estate, and telecom, and each one faces a risk worth knowing before you click buy.",
+   "title": "Forget Electronics: These 4 High-Yield Dividend Stocks Are the Real Cyber Monday Steals"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://247wallst.com/personal-finance/2026/11/28/what-size-portfolio-replaces-a-130000-salary-with-dividends-at-67/",
+   "source": "24/7 Wall St.",
+   "summary": "Quitting a $130,000 job at 67 feels like stepping off a ledge, and the yield you chase changes how far you fall. One tempting number shrinks the price tag fast, but it hides a trap that can quietly erode your nest egg.",
+   "title": "What Size Portfolio Replaces a $130,000 Salary With Dividends at 67?"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://247wallst.com/investing/2026/11/28/verizon-wants-fidiums-fiber-months-after-its-20-billion-frontier-deal/",
+   "source": "24/7 Wall St.",
+   "summary": "Verizon is reportedly eyeing another fiber acquisition while it still digests the last one and carries a mountain of debt. Income investors have to ask whether the dividend can survive a second big swallow in a single year.",
+   "title": "Verizon Wants Fidium\u2019s Fiber, Months After Its $20 Billion Frontier Deal"
+  }
+ ],
+ "news_ai": {
+  "by": "gemini",
+  "digest": "593dff5d1bf0",
+  "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/spcx-aapl-nvda-vz-pltr-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cNREUoaR9nF",
+    "plain": "Traders paid close attention to Verizon last week alongside other major technology and telecom companies.",
+    "source": "Stocktwits",
+    "summary": "Last week's tech headlines highlighted major corporate shake-ups, intensifying AI competition, and telecom expansion plans.",
+    "tag": "neutral",
+    "title": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week",
+    "why": "General trading attention does not directly change day-to-day business operations."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.thestreet.com/travel/whatsapp-and-verizon-team-up-to-fix-a-costly-travel-headache",
+    "plain": "Verizon and WhatsApp partnered on a new feature that helps travelers but might lower travel fee earnings.",
+    "source": "TheStreet",
+    "summary": "One of the biggest U.S. carriers just partnered with WhatsApp on a feature that could cut into its own roaming revenue.",
+    "tag": "mixed",
+    "title": "WhatsApp and Verizon team up to fix a costly travel headache",
+    "why": "It helps customers, but could reduce money made from roaming fees."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/reinvesting-dividends-inside-a-roth-ira-how-tax-free-compounding-adds-up/",
+    "plain": "Articles discussed how taxes work when people automatically put their cash payouts back into stocks.",
+    "source": "24/7 Wall St.",
+    "summary": "Reinvesting every dividend dollar sounds like it dodges the IRS, but the agency still wants its cut. Six familiar stocks reveal how big the yearly bill gets, and which one costs more than its yield suggests.",
+    "tag": "neutral",
+    "title": "Reinvesting Dividends Inside a Roth IRA: How Tax-Free Compounding Adds Up",
+    "why": "This is general tax and investment education, not a direct business action."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/forget-electronics-these-4-high-yield-dividend-stocks-are-the-real-cyber-monday-steals/",
+    "plain": "Financial writers listed Verizon as a high dividend stock to consider buying during Cyber Monday.",
+    "source": "24/7 Wall St.",
+    "summary": "A new TV loses value the moment it ships, but some Cyber Monday buys pay you back every quarter. Four income stocks span tobacco, pipelines, real estate, and telecom, and each one faces a risk worth knowing before you click buy.",
+    "tag": "neutral",
+    "title": "Forget Electronics: These 4 High-Yield Dividend Stocks Are the Real Cyber Monday Steals",
+    "why": "Articles about stock shopping do not change how the company operates."
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://247wallst.com/personal-finance/2026/11/28/what-size-portfolio-replaces-a-130000-salary-with-dividends-at-67/",
+    "plain": "Analysts discussed how much money a person needs saved to replace a salary using stock payouts.",
+    "source": "24/7 Wall St.",
+    "summary": "Quitting a $130,000 job at 67 feels like stepping off a ledge, and the yield you chase changes how far you fall. One tempting number shrinks the price tag fast, but it hides a trap that can quietly erode your nest egg.",
+    "tag": "neutral",
+    "title": "What Size Portfolio Replaces a $130,000 Salary With Dividends at 67?",
+    "why": "This is general retirement planning rather than company business news."
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://247wallst.com/investing/2026/11/28/verizon-wants-fidiums-fiber-months-after-its-20-billion-frontier-deal/",
+    "plain": "Reports say Verizon is looking at buying another fiber internet business while holding high debt from a previous deal.",
+    "source": "24/7 Wall St.",
+    "summary": "Verizon is reportedly eyeing another fiber acquisition while it still digests the last one and carries a mountain of debt. Income investors have to ask whether the dividend can survive a second big swallow in a single year.",
+    "tag": "mixed",
+    "title": "Verizon Wants Fidium\u2019s Fiber, Months After Its $20 Billion Frontier Deal",
+    "why": "Growing internet services expands the network, but taking on more debt carries risks."
+   }
+  ],
+  "overview": "Verizon made news by partnering with WhatsApp, discussing fiber internet expansion plans, and drawing attention from everyday traders and dividend investors."
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 0.26,
+  "city": "New York",
+  "country": "United States",
+  "employees": 93300.0,
+  "forward_pe": 8.959381,
+  "high_52w": 51.68,
+  "industry": "Telecom Services",
+  "long_name": "Verizon Communications Inc.",
+  "low_52w": 38.68,
+  "market_cap": 197034213376.0,
+  "pe": 12.0659895,
+  "profit_margin": 0.1178,
+  "quote_type": "EQUITY",
+  "revenue": 139386994688.0,
+  "revenue_growth": 0.015,
+  "state": "NY",
+  "summary": "Verizon Communications Inc., through its subsidiaries, engages in the provision of communications, technology, information, and streaming products and services to consumers, businesses, and governmental entities worldwide. It operates in two segments, Verizon Consumer Group (Consumer) and Verizon Business Group (Business). The Consumer segment provides wireless services across the wireless networks in the United States under the Verizon and TracFone brands and through wholesale and other arrangements; and fixed wireless access (FWA) broadband through its wireless networks, as well as related equipment and devices, such as smartphones, tablets, smartwatches, and other wireless-enabled connected devices. The segment also offers wireline services in the Mid-Atlantic and Northeastern United States, as well as Washington D.C. through its fiber-optic network, Verizon Fios product portfolio, and a copper-based network. The Business segment provides wireless and wireline communications services and products, including FWA and wireline broadband, advanced communication services, corporate networking, security and managed network, local and long-distance voice, and network access services to deliver various IoT services and products to businesses, government customers, and wireless and wireline carriers in the United States and internationally. The company distributes its products and services through direct channels, company-operated stores, digital and omnichannel platforms, indirect agents, business solution resellers, and national retailers. The company was formerly known as Bell Atlantic Corporation and changed its name to Verizon Communications Inc. in June 2000. Verizon Communications Inc. was incorporated in 1983 and is headquartered in New York, New York.",
+  "website": "https://www.verizon.com",
+  "yahoo_sector": "Communication Services"
+ }
+}

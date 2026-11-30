@@ -56,7 +56,7 @@ function renderCards() {
       <div class="foot2">Right ${pct(c.test_acc)} in test · always-up ${pct(c.always_up_acc)}${c.live_n ? ` · live ${c.live_right}/${c.live_n}` : ""}</div>
     </button>`;
   }).join("");
-  $("cards").querySelectorAll(".card").forEach((b) => b.addEventListener("click", () => select(b.dataset.t, true)));
+  $("cards").querySelectorAll(".card").forEach((b) => b.addEventListener("click", () => { location.hash = "#s/" + b.dataset.t; }));
 }
 
 function scoreTable(m, opts = {}) {
@@ -181,13 +181,11 @@ function bindHover(d) {
 }
 
 function renderDetail(d) {
-  $("detail").hidden = false;
-  $("dTitle").textContent = `${d.ticker} · ${d.name}`;
-  $("dSub").textContent = `Last close ${money(d.close)} on ${niceDate(d.asof)}`;
   const up = d.p_up > 0.5;
   $("dCall").innerHTML = `<span class="${up ? "up" : "down"}">${up ? "▲ Up" : "▼ Down"} · ${pct(d.p_up)} chance of up</span>
     <span class="sub">by ${niceDate(addTradingDays(d.asof, summary.horizon))} (close after ${summary.horizon} trading days)</span>`;
   const usualTxt = `${d.ticker} closed higher a week later on ${pct(d.usual_up)} of days in its price history.`;
+  // (the model section of the company page)
   const leanTxt = {
     upbeat: `The model is <b>more upbeat than usual</b>. ${usualTxt}`,
     cautious: `The model is <b>more cautious than usual</b>. ${usualTxt}`,
@@ -218,34 +216,376 @@ function addTradingDays(ds, k) {
   return d.toISOString().slice(0, 10);
 }
 
-async function select(t, scroll) {
-  document.querySelectorAll(".card").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.t === t)));
-  try {
-    details[t] = details[t] || (await getJSON(`data/${encodeURIComponent(t)}.json`));
-    renderDetail(details[t]);
-    history.replaceState(null, "", "#" + t);
-    if (scroll) $("detail").scrollIntoView({ behavior: "smooth", block: "start" });
-  } catch (e) {
-    $("detail").hidden = false;
-    $("dTitle").textContent = "Couldn't load " + t;
-  }
+
+// ---------------------------------------------------------------- helpers
+const bigMoney = (x) => {
+  if (x == null) return "–";
+  const a = Math.abs(x);
+  if (a >= 1e12) return "$" + (x / 1e12).toFixed(2) + " trillion";
+  if (a >= 1e9) return "$" + (x / 1e9).toFixed(1) + " billion";
+  if (a >= 1e6) return "$" + (x / 1e6).toFixed(1) + " million";
+  return money(x);
+};
+const cardOf = (t) => (summary ? summary.cards.find((c) => c.ticker === t) : null);
+const store = {
+  get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode: keep in memory */ } },
+};
+
+// ---------------------------------------------------------------- views / routing
+const VIEWS = ["discover", "stock", "practice", "predict", "learn"];
+function show(view) {
+  VIEWS.forEach((v) => ($("v-" + v).hidden = v !== view));
+  document.querySelectorAll(".tabs a").forEach((a) =>
+    a.setAttribute("aria-selected", String(a.dataset.view === view || (view === "stock" && a.dataset.view === "discover"))));
 }
 
+async function route() {
+  if (!summary) return;
+  const h = decodeURIComponent(location.hash.slice(1));
+  let m = h.match(/^s\/([A-Za-z.\-]+)$/);
+  if (!m && cardOf(h.toUpperCase())) m = [h, h]; // old links like #AAPL
+  if (m) {
+    show("stock");
+    await openStock(m[1].toUpperCase());
+    window.scrollTo(0, 0);
+    return;
+  }
+  const view = ["practice", "predict", "learn"].includes(h) ? h
+    : ["scorecard", "prices", "how", "calls"].includes(h) ? "predict" : "discover";
+  show(view);
+  if (view === "practice") renderPractice();
+  if (view === "predict" && h !== "predict" && $(h)) $(h).scrollIntoView();
+}
+
+// ---------------------------------------------------------------- discover
+const FILTERS = [
+  ["dividends", "💵 Pays dividends", (c) => (c.stats.dividend_yield || 0) >= 0.01],
+  ["growing", "🌱 Growing sales", (c) => (c.stats.revenue_growth || 0) > 0.05],
+  ["calm", "🧘 Calm price", (c) => c.stats.swing === "calm"],
+  ["upyear", "📈 Up this year", (c) => (c.stats.change_ytd || 0) > 0],
+  ["goodnews", "📰 Good news lately", (c) => c.news_mood && c.news_mood.good > c.news_mood.bad],
+  ["upbeat", "🤖 Model more upbeat than usual", (c) => c.lean === "upbeat"],
+];
+const dc = { sector: "All", filters: new Set(), q: "", sort: "size" };
+
+function swingChip(s) {
+  return s ? `<span class="chip swing-${s}" title="How much the price moves around">${{ calm: "🧘 calm", bumpy: "〰️ bumpy", wild: "🎢 wild" }[s]}</span>` : "";
+}
+
+function renderDiscoverControls() {
+  const sectors = ["All", ...new Set(summary.cards.map((c) => c.sector))];
+  $("dcSectors").innerHTML = sectors.map((s) => `<button type="button" data-s="${esc(s)}" aria-pressed="${s === dc.sector}">${esc(s)}</button>`).join("");
+  $("dcFilters").innerHTML = FILTERS.map(([k, label]) => `<button type="button" class="f" data-f="${k}" aria-pressed="${dc.filters.has(k)}">${label}</button>`).join("");
+  $("dcSectors").onclick = (e) => { const b = e.target.closest("button"); if (!b) return; dc.sector = b.dataset.s; renderDiscoverControls(); renderDiscover(); };
+  $("dcFilters").onclick = (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    dc.filters.has(b.dataset.f) ? dc.filters.delete(b.dataset.f) : dc.filters.add(b.dataset.f);
+    renderDiscoverControls(); renderDiscover();
+  };
+}
+
+function renderDiscover() {
+  const q = dc.q.trim().toLowerCase();
+  let list = summary.cards.filter((c) =>
+    (dc.sector === "All" || c.sector === dc.sector) &&
+    FILTERS.every(([k, , fn]) => !dc.filters.has(k) || fn(c)) &&
+    (!q || (c.ticker + " " + c.name + " " + c.sector + " " + (c.one_liner || "")).toLowerCase().includes(q)));
+  const v = (x, d = -Infinity) => (x == null ? d : x);
+  const sorts = {
+    size: (a, b) => v(b.stats.market_cap) - v(a.stats.market_cap),
+    ytd: (a, b) => v(b.stats.change_ytd) - v(a.stats.change_ytd),
+    ytd_low: (a, b) => v(a.stats.change_ytd, Infinity) - v(b.stats.change_ytd, Infinity),
+    div: (a, b) => v(b.stats.dividend_yield) - v(a.stats.dividend_yield),
+    growth: (a, b) => v(b.stats.revenue_growth) - v(a.stats.revenue_growth),
+    calm: (a, b) => v(a.stats.volatility, Infinity) - v(b.stats.volatility, Infinity),
+    name: (a, b) => a.name.localeCompare(b.name),
+  };
+  list.sort(sorts[dc.sort]);
+  $("dcCount").textContent = `${list.length} of ${summary.cards.length}`;
+  $("dcList").innerHTML = list.length ? list.map((c) => {
+    const st = c.stats, mood = c.news_mood || { n: 0 };
+    return `<a class="co" href="#s/${esc(c.ticker)}">
+      <div class="co-top"><span><b>${esc(c.name)}</b> <span class="small">${esc(c.ticker)}</span></span>
+        <span class="px">${money(c.close)}</span></div>
+      <div class="co-line">${esc(c.one_liner || c.sector)}</div>
+      <div class="co-tags">
+        <span class="chip">${esc(c.sector)}</span>
+        <span class="chip ${(st.change_ytd || 0) >= 0 ? "up" : "down"}" title="Change since the start of the year">${signed((st.change_ytd || 0) * 100)} this year</span>
+        ${st.dividend_yield ? `<span class="chip" title="Yearly dividend as a share of the price">💵 ${pct(st.dividend_yield, 1)}</span>` : ""}
+        ${swingChip(st.swing)}
+        ${mood.n ? `<span class="chip" title="Latest headlines: good vs bad news for the business">📰 ${mood.good}👍 ${mood.bad}👎</span>` : ""}
+      </div></a>`;
+  }).join("") : `<p class="small">No companies match. Try removing a filter.</p>`;
+}
+
+// ---------------------------------------------------------------- one company
+function tile(label, value, sub, help) {
+  return `<div class="tile"><div class="t-label">${label}${help ? ` <button type="button" class="info" aria-label="What is ${esc(label)}?" title="What does this mean?">ⓘ</button>` : ""}</div>
+    <div class="t-value">${value}</div>${sub ? `<div class="t-sub">${sub}</div>` : ""}${help ? `<div class="t-help" hidden>${help}</div>` : ""}</div>`;
+}
+
+function priceSVG(dates, closes) {
+  const W = 800, H = 200, L = 54, R = 10, T = 10, B = 26;
+  const n = closes.length;
+  let lo = Math.min(...closes), hi = Math.max(...closes);
+  const pad = (hi - lo) * 0.06 || 1; lo -= pad; hi += pad;
+  const x = (i) => L + (i / (n - 1)) * (W - L - R);
+  const y = (v) => T + (1 - (v - lo) / (hi - lo)) * (H - T - B);
+  let grid = "";
+  for (let k = 0; k <= 3; k++) {
+    const v = lo + ((hi - lo) * k) / 3;
+    grid += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="var(--muted)">${v >= 100 ? v.toFixed(0) : v.toFixed(2)}</text>`;
+  }
+  let last = "";
+  dates.forEach((ds, i) => {
+    const m = ds.slice(0, 7);
+    if (m !== last && i > 3 && i < n - 8) grid += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle" font-size="11" fill="var(--muted)">${niceDate(ds, { month: "short" })}</text>`;
+    last = m;
+  });
+  const up = closes[n - 1] >= closes[0];
+  const pts = closes.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(" ");
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Price over the last year">${grid}
+    <polygon fill="${up ? "rgba(63,214,160,.12)" : "rgba(255,111,134,.12)"}" points="${x(0)},${H - B} ${pts} ${x(n - 1)},${H - B}"/>
+    <polyline fill="none" stroke="${up ? "var(--up)" : "var(--down)"}" stroke-width="2" points="${pts}"/></svg>
+    <div class="small">Closing price over the last year: ${money(closes[0])} → ${money(closes[n - 1])} (${signed((closes[n - 1] / closes[0] - 1) * 100)}).</div>`;
+}
+
+function renderCompany(d) {
+  const c = cardOf(d.ticker), co = d.company || {}, st = co.stats || {}, ex = co.explain || {}, prof = co.profile || {};
+  const isFund = d.sector === "Index fund";
+  $("sTitle").textContent = prof.long_name || d.name;
+  const hq = [prof.city, prof.state, prof.country].filter(Boolean).join(", ");
+  $("sSub").textContent = [d.ticker, d.sector, prof.industry, hq].filter(Boolean).join(" · ");
+  $("sPrice").innerHTML = `${money(d.close)} <span class="${c.day_change >= 0 ? "up" : "down"}">${signed(c.day_change * 100)}</span><span class="small">close on ${niceDate(d.asof)}</span>`;
+  $("sOneLiner").textContent = ex.one_liner || "";
+
+  const list = (arr) => (arr && arr.length ? `<ul>${arr.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "");
+  const parts = [];
+  if (ex.what_it_does) parts.push(`<p>${esc(ex.what_it_does)}</p>`);
+  if (ex.sells && ex.sells.length) parts.push(`<h3>What it sells</h3><div class="chips static">${ex.sells.map((x) => `<span class="chip">${esc(x)}</span>`).join("")}</div>`);
+  if (ex.makes_money) parts.push(`<h3>How it makes money</h3><p>${esc(ex.makes_money)}</p>`);
+  if (ex.customers) parts.push(`<h3>Who pays them</h3><p>${esc(ex.customers)}</p>`);
+  if (ex.things_to_know && ex.things_to_know.length) parts.push(`<h3>Good to know</h3>${list(ex.things_to_know)}`);
+  if (!parts.length && prof.summary) parts.push(`<p>${esc(prof.summary)}</p>`);
+  if (prof.website) parts.push(`<p class="small"><a href="${esc(prof.website)}" rel="noopener" target="_blank">${esc(prof.website.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))}</a></p>`);
+  $("sExplain").innerHTML = parts.join("") || `<p class="small">No company description is available yet.</p>`;
+  $("sBy").textContent = ex.by === "gemini" ? `Written by AI (Google Gemini) from the public company profile, ${niceDate(ex.date)}. It explains; it doesn't advise.`
+    : "From the public company profile.";
+
+  const t = [];
+  if (st.market_cap) t.push(tile(isFund ? "Money in the fund" : "Market value", bigMoney(st.market_cap),
+    isFund ? "" : st.market_cap >= 1e12 ? "One of the biggest companies in the world" : st.market_cap >= 2e11 ? "A giant company" : st.market_cap >= 1e10 ? "A large company" : "A mid-sized company",
+    isFund ? "The total value of everything the fund owns." : "One share's price × all the shares. What the stock market thinks the whole company is worth."));
+  t.push(tile("This year", `<span class="${(st.change_ytd || 0) >= 0 ? "up" : "down"}">${signed((st.change_ytd || 0) * 100)}</span>`,
+    `1 year: ${signed((st.change_1y || 0) * 100)}${st.change_5y != null ? ` · 5 years: ${signed(st.change_5y * 100, 0)}` : ""}`,
+    "How much the share price changed since January 1st (and over 1 and 5 years). Past moves don't promise future ones."));
+  t.push(tile("Dividend", st.dividend_yield ? pct(st.dividend_yield, 1) + " a year" : "None",
+    st.dividend_yield ? `About ${money(st.dividend_per_year)} per share over the last year` : "Keeps its profit (or has none to share)",
+    "Cash some companies pay shareholders, usually every 3 months. The % is the last year's payments ÷ today's price."));
+  if (!isFund && st.pe) t.push(tile("Price vs. profit (P/E)", st.pe.toFixed(1),
+    `You pay about ${money(st.pe)} for each $1 of yearly profit`,
+    "Price ÷ last year's profit per share. A high number usually means people expect strong growth; a low one, slow growth or trouble."));
+  if (!isFund && st.revenue != null) t.push(tile("Yearly sales", bigMoney(st.revenue),
+    st.revenue_growth != null ? `<span class="${st.revenue_growth >= 0 ? "up" : "down"}">${signed(st.revenue_growth * 100)}</span> vs. a year earlier` : "",
+    "All the money customers paid the company over the last 12 months, before costs."));
+  if (!isFund && st.profit_margin != null) t.push(tile("Profit per $1 of sales", `${Math.round(st.profit_margin * 100)}¢`,
+    st.profit_margin < 0 ? "Losing money right now" : "",
+    "Profit margin: how much of each dollar of sales is left as profit after all costs."));
+  if (st.swing) t.push(tile("Price swings", { calm: "🧘 Calm", bumpy: "〰️ Bumpy", wild: "🎢 Wild" }[st.swing],
+    st.worst_drop_1y != null ? `Biggest fall from a high in the last year: ${signed(st.worst_drop_1y * 100, 0)}` : "",
+    "How much the price usually moves (volatility). Wild stocks can rise or fall a lot in weeks. Calm ones move less."));
+  if (!isFund && st.employees) t.push(tile("Employees", Number(st.employees).toLocaleString("en-US"), "", ""));
+  t.push(tile("Last 52 weeks", `${money(st.low_52w)} – ${money(st.high_52w)}`, "Lowest and highest close in the last year", ""));
+  $("sNumbers").innerHTML = t.join("");
+  $("sNumbers").onclick = (e) => {
+    const b = e.target.closest(".info"); if (!b) return;
+    const h = b.closest(".tile").querySelector(".t-help"); h.hidden = !h.hidden;
+  };
+  $("sYear").innerHTML = priceSVG(d.chart.dates, d.chart.close);
+
+  const news = co.news || [];
+  const TAG = { good: "👍 Good for the business", bad: "👎 Bad for the business", mixed: "⚖️ Mixed", neutral: "• Neutral" };
+  $("sNewsOverview").hidden = !co.news_overview;
+  $("sNewsOverview").textContent = co.news_overview || "";
+  const aiNews = news.some((n) => n.plain);
+  $("sNewsBy").textContent = news.length ? (aiNews ? "Summaries and tags by AI (Google Gemini)" : "Tagged by simple word rules") + (co.news_date ? `, ${niceDate(co.news_date)}` : "") : "";
+  $("sNews").innerHTML = news.length ? news.map((n) => `<article class="news ${n.tag}">
+      <span class="chip ${n.tag === "good" ? "upbeat" : n.tag === "bad" ? "cautious" : ""}">${TAG[n.tag] || ""}</span>
+      ${n.plain ? `<p>${esc(n.plain)}${n.why ? ` <span class="small">${esc(n.why)}</span>` : ""}</p>` : ""}
+      <a href="${esc(n.link)}" rel="noopener" target="_blank">${esc(n.title)}</a>
+      <div class="small">${esc(n.source)}${n.date ? " · " + niceDate(n.date) : ""}</div></article>`).join("")
+    : `<p class="small">No recent headlines.</p>`;
+
+  $("sTrade").innerHTML = tradeBox(d.ticker);
+  bindTrade($("sTrade"));
+}
+
+async function openStock(t) {
+  if (!cardOf(t)) { location.hash = "#discover"; return; }
+  try {
+    details[t] = details[t] || (await getJSON(`data/${encodeURIComponent(t)}.json`));
+  } catch (e) {
+    $("sTitle").textContent = "Couldn't load " + t + ". Please refresh.";
+    return;
+  }
+  document.title = `${details[t].name} (${t}) · Stock Signal`;
+  renderCompany(details[t]);
+  renderDetail(details[t]);
+}
+
+// ---------------------------------------------------------------- practice portfolio
+const PKEY = "stocksignal.practice.v1";
+const START_CASH = 10000;
+let pf = null;
+
+function newPortfolio() {
+  const spy = cardOf("SPY");
+  return { cash: START_CASH, start: summary ? summary.asof : null, startSpy: spy ? spy.close : null, positions: {}, trades: [], snaps: {} };
+}
+function loadPortfolio() {
+  pf = store.get(PKEY);
+  if (!pf || typeof pf.cash !== "number") pf = newPortfolio();
+}
+function savePortfolio() { store.set(PKEY, pf); }
+function holdingsValue() {
+  return Object.entries(pf.positions).reduce((s, [t, p]) => s + p.shares * ((cardOf(t) || {}).close || 0), 0);
+}
+
+function trade(t, side, dollars) {
+  const c = cardOf(t);
+  if (!c) return "Unknown stock.";
+  const price = c.close;
+  const pos = pf.positions[t] || { shares: 0, cost: 0 };
+  if (!(dollars > 0)) return "Enter an amount above $0.";
+  if (side === "buy") {
+    if (dollars > pf.cash + 1e-6) return `You only have ${money(pf.cash)} of pretend cash.`;
+    const shares = dollars / price;
+    pos.shares += shares; pos.cost += dollars; pf.cash -= dollars;
+    pf.positions[t] = pos;
+    pf.trades.unshift({ date: summary.asof, t, side, shares, price });
+  } else {
+    if (!pos.shares) return `You don't own any ${t}.`;
+    let shares = dollars / price;
+    if (shares > pos.shares - 1e-9) shares = pos.shares;
+    const avg = pos.cost / pos.shares;
+    pos.shares -= shares; pos.cost -= avg * shares; pf.cash += shares * price;
+    if (pos.shares < 1e-9) delete pf.positions[t]; else pf.positions[t] = pos;
+    pf.trades.unshift({ date: summary.asof, t, side, shares, price, gain: (price - avg) * shares });
+  }
+  pf.trades = pf.trades.slice(0, 200);
+  savePortfolio();
+  return null;
+}
+
+function tradeBox(fixed) {
+  const pos = fixed && pf.positions[fixed];
+  const opts = summary.cards.slice().sort((a, b) => a.name.localeCompare(b.name))
+    .map((c) => `<option value="${esc(c.ticker)}"${c.ticker === (fixed || "SPY") ? " selected" : ""}>${esc(c.name)} (${esc(c.ticker)}) · ${money(c.close)}</option>`).join("");
+  return `<div class="block-head"><h2>${fixed ? "Practise with pretend money" : "Make a practice trade"}</h2>
+      <span class="small">Cash: <b data-cash>${money(pf.cash)}</b>${pos ? ` · You own ${pos.shares.toFixed(4)} shares` : ""}</span></div>
+    <form class="tradeform" data-fixed="${fixed || ""}">
+      ${fixed ? `<input type="hidden" name="t" value="${esc(fixed)}">` : `<label class="small" for="tfStock">Stock</label><select id="tfStock" name="t">${opts}</select>`}
+      <label class="small" for="tfAmt${fixed || ""}">Amount in dollars</label>
+      <div class="row amt"><span>$</span><input id="tfAmt${fixed || ""}" name="amt" type="number" inputmode="decimal" min="1" step="any" value="1000"></div>
+      <div class="row quick">${[100, 500, 1000, 2500].map((v) => `<button type="button" class="ghost" data-amt="${v}">$${v.toLocaleString()}</button>`).join("")}</div>
+      <div class="row"><button type="submit" name="side" value="buy" class="buy">Buy</button><button type="submit" name="side" value="sell" class="sell">Sell</button><button type="button" class="ghost" data-sellall>Sell all</button></div>
+      <p class="small" data-preview></p><p class="small" data-msg role="status"></p>
+    </form>
+    <p class="small">Orders fill at the latest closing price (${niceDate(summary.asof)}), with no fees. Real brokers fill at the live price, may charge fees, and gains can be taxed.</p>`;
+}
+
+function bindTrade(root) {
+  const f = root.querySelector("form");
+  const amt = f.querySelector("[name=amt]");
+  const tick = () => f.querySelector("[name=t]").value;
+  const preview = () => {
+    const c = cardOf(tick()), a = parseFloat(amt.value);
+    f.querySelector("[data-preview]").textContent = c && a > 0 ? `${money(a)} buys about ${(a / c.close).toFixed(4)} shares of ${c.ticker} at ${money(c.close)} each.` : "";
+  };
+  amt.addEventListener("input", preview);
+  f.querySelector("[name=t]").addEventListener("change", preview);
+  f.querySelectorAll("[data-amt]").forEach((b) => b.addEventListener("click", () => { amt.value = b.dataset.amt; preview(); }));
+  let side = "buy";
+  f.querySelectorAll("button[type=submit]").forEach((b) => b.addEventListener("click", () => (side = b.value)));
+  const done = (err, msg) => {
+    f.querySelector("[data-msg]").textContent = err || msg;
+    f.querySelector("[data-msg]").className = "small " + (err ? "down" : "up");
+    root.querySelector("[data-cash]").textContent = money(pf.cash);
+    if (!$("v-practice").hidden) renderPractice(true);
+  };
+  f.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const t = tick(), a = parseFloat(amt.value);
+    const err = trade(t, side, a);
+    done(err, `${side === "buy" ? "Bought" : "Sold"} ${money(a)} of ${t} (pretend). See it on the Practice tab.`);
+  });
+  f.querySelector("[data-sellall]").addEventListener("click", () => {
+    const t = tick(), pos = pf.positions[t];
+    if (!pos) return done(`You don't own any ${t}.`);
+    const value = pos.shares * cardOf(t).close;
+    done(trade(t, "sell", value), `Sold all your ${t} for ${money(value)} (pretend).`);
+  });
+  preview();
+}
+
+function renderPractice(keepForm) {
+  const hv = holdingsValue(), total = pf.cash + hv, gain = total - START_CASH;
+  pf.snaps[summary.asof] = Math.round(total * 100) / 100;
+  savePortfolio();
+  $("pSummary").innerHTML = [
+    tile("Total value", money(total), `<span class="${gain >= 0 ? "up" : "down"}">${gain >= 0 ? "+" : "−"}${money(Math.abs(gain))} (${signed((gain / START_CASH) * 100)})</span> since you started`, ""),
+    tile("Invested", money(hv), `${Object.keys(pf.positions).length} ${Object.keys(pf.positions).length === 1 ? "stock" : "stocks"}`, ""),
+    tile("Cash", money(pf.cash), "Pretend money not invested yet", ""),
+  ].join("");
+  const spy = cardOf("SPY");
+  $("pVsMarket").textContent = pf.startSpy && spy && pf.trades.length
+    ? `If you had put all $10,000 in the S&P 500 fund (SPY) on ${niceDate(pf.start)}, it would be worth ${money(START_CASH * spy.close / pf.startSpy)} now. Comparing with the whole market is how professionals judge their picks.`
+    : `Started ${niceDate(pf.start)} with $10,000 of pretend money. Pick a company, read about it, then buy some here or on its page.`;
+  const snaps = Object.entries(pf.snaps).sort();
+  $("pChart").innerHTML = snaps.length >= 2 ? `<div class="small">Your total value each day you visited:</div>${spark(snaps.map((s) => s[1]), 400, 50)}` : "";
+  if (!keepForm) { $("pTrade").innerHTML = tradeBox(null); bindTrade($("pTrade")); }
+  else $("pTrade").querySelector("[data-cash]").textContent = money(pf.cash);
+  const rows = Object.entries(pf.positions).map(([t, p]) => {
+    const c = cardOf(t), value = p.shares * c.close, g = value - p.cost;
+    return `<tr><td><a href="#s/${esc(t)}"><b>${esc(t)}</b></a> <span class="small">${esc(c.name)}</span></td>
+      <td class="num">${p.shares.toFixed(4)}</td><td class="num">${money(p.cost / p.shares)}</td><td class="num">${money(c.close)}</td>
+      <td class="num">${money(value)}</td><td class="num ${g >= 0 ? "up" : "down"}">${g >= 0 ? "+" : "−"}${money(Math.abs(g))} (${signed((g / p.cost) * 100)})</td></tr>`;
+  });
+  $("pHoldings").innerHTML = rows.length
+    ? `<div class="tablewrap"><table><thead><tr><th>Stock</th><th>Shares</th><th>Paid per share</th><th>Price now</th><th>Value</th><th>Gain / loss</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`
+    : `<p class="small">Nothing yet. Tip: many beginners start with an index fund like SPY, then add a company they understand.</p>`;
+  $("pTrades").innerHTML = pf.trades.length ? `<ul class="trades">${pf.trades.map((x) =>
+    `<li>${niceDate(x.date)}: ${x.side === "buy" ? "Bought" : "Sold"} ${x.shares.toFixed(4)} ${esc(x.t)} at ${money(x.price)} = ${money(x.shares * x.price)}${x.gain != null ? ` <span class="${x.gain >= 0 ? "up" : "down"}">(${x.gain >= 0 ? "gain" : "loss"} ${money(Math.abs(x.gain))})</span>` : ""}</li>`).join("")}</ul>`
+    : "No trades yet.";
+}
+
+// ---------------------------------------------------------------- start
 async function main() {
+  loadPortfolio();
+  $("pReset").addEventListener("click", () => {
+    if (pf.trades.length && !window.confirm("Sell everything and start again with $10,000 of pretend money?")) return;
+    pf = newPortfolio(); savePortfolio(); renderPractice();
+  });
   try {
     summary = await getJSON("data/summary.json");
   } catch (e) {
-    $("cards").innerHTML = `<div class="small">The data couldn't load. Please refresh the page.</div>`;
+    $("dcList").innerHTML = `<div class="small">The data couldn't load. Please refresh the page.</div>`;
     $("asof").textContent = "Offline";
+    show("discover");
     return;
   }
+  if (!pf.startSpy || !pf.start) { const spy = cardOf("SPY"); pf.startSpy = spy && spy.close; pf.start = summary.asof; }
   $("asof").textContent = "Prices as of " + niceDate(summary.asof);
-  $("updated").textContent = "Retrained " + summary.updated.replace("T", " ").replace("Z", " UTC");
+  $("updated").textContent = "Updated " + summary.updated.replace("T", " ").replace("Z", " UTC");
+  renderDiscoverControls();
+  renderDiscover();
+  $("dcSearch").addEventListener("input", (e) => { dc.q = e.target.value; renderDiscover(); });
+  $("dcSort").addEventListener("change", (e) => { dc.sort = e.target.value; renderDiscover(); });
   renderCards();
   renderOverall();
-  const want = decodeURIComponent(location.hash.slice(1)).toUpperCase();
-  const first = summary.cards.find((c) => c.ticker === want) ? want : summary.cards[0].ticker;
-  select(first, summary.cards.some((c) => c.ticker === want));
+  window.addEventListener("hashchange", route);
+  route();
 }
 
 main();

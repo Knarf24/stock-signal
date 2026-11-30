@@ -19,7 +19,7 @@ concurrency:
 jobs:
   retrain:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - name: Decide whether to retrain
@@ -43,21 +43,27 @@ jobs:
       - name: Check the pipeline on made-up prices
         if: steps.need.outputs.run == 'true'
         run: python -m pytest tests -q
-      - name: Download prices, retrain the LSTM, refresh the site data
+      - name: Download prices and company news, retrain the LSTM, refresh the site data
         if: steps.need.outputs.run == 'true'
-        run: python update.py
+        env:
+          # Optional free Google AI Studio key (no billing) for the plain-English company cards and news
+          # summaries. Without it the site uses simple built-in rules instead.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -u update.py
       - name: Save the new prices, calls and scorecard
         if: steps.need.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/prices web/data
+          git add data/prices data/company web/data
           if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
           git commit -m "Daily retrain: data as of $(date -u +%Y-%m-%d)"
-          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+          BRANCH="${{ github.ref_name }}"
+          for i in 1 2 3; do git pull --rebase origin "$BRANCH" && git push origin "HEAD:$BRANCH" && break; sleep 5; done
 
   build:
     needs: retrain
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

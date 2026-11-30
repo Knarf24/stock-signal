@@ -1,0 +1,235 @@
+{
+ "dividends": [
+  [
+   "2021-12-02",
+   0.21
+  ],
+  [
+   "2022-03-03",
+   0.21
+  ],
+  [
+   "2022-06-02",
+   0.21
+  ],
+  [
+   "2022-09-01",
+   0.22
+  ],
+  [
+   "2022-12-01",
+   0.22
+  ],
+  [
+   "2023-03-02",
+   0.22
+  ],
+  [
+   "2023-06-01",
+   0.22
+  ],
+  [
+   "2023-08-31",
+   0.24
+  ],
+  [
+   "2023-11-30",
+   0.24
+  ],
+  [
+   "2024-02-29",
+   0.24
+  ],
+  [
+   "2024-06-07",
+   0.24
+  ],
+  [
+   "2024-09-06",
+   0.26
+  ],
+  [
+   "2024-12-06",
+   0.26
+  ],
+  [
+   "2025-03-07",
+   0.26
+  ],
+  [
+   "2025-06-06",
+   0.26
+  ],
+  [
+   "2025-09-05",
+   0.28
+  ],
+  [
+   "2025-12-05",
+   0.28
+  ],
+  [
+   "2026-03-06",
+   0.28
+  ],
+  [
+   "2026-06-05",
+   0.28
+  ],
+  [
+   "2026-09-04",
+   0.32
+  ]
+ ],
+ "explain": {
+  "by": "gemini",
+  "customers": "Its customers include individual consumers, small and large businesses, institutional investors, and governments worldwide.",
+  "date": "2026-11-30",
+  "makes_money": "Revenue comes from fees and interest charged on loans, accounts, and financial services provided to customers.",
+  "one_liner": "Bank of America is a large global company that offers banking, investing, and money services.",
+  "sells": [
+   "Checking and savings accounts",
+   "Credit and debit cards",
+   "Home mortgages and loans",
+   "Investment management and brokerage"
+  ],
+  "things_to_know": [
+   "The company was founded in 1784 and is based in Charlotte, North Carolina.",
+   "It employs around 210,000 people globally."
+  ],
+  "what_it_does": "Bank of America provides different financial products and services for individuals, businesses, and governments around the world. It operates through four main segments that handle everyday banking, wealth management, business banking, and financial markets."
+ },
+ "news": [
+  {
+   "date": "2026-11-29",
+   "link": "https://www.thestreet.com/investing/stocks/bank-of-america-resets-2027-sp-500-target-after-market-pullback",
+   "source": "TheStreet",
+   "summary": "Major risks still cloud the road ahead.",
+   "title": "Bank of America resets 2027 S&P 500 target after market pullback"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-bank-stocks-investors-watching-220751419.html",
+   "source": "Simply Wall St.",
+   "summary": "When a large U.S. bank like United Fidelity collapses and regulators step in, attention swings quickly to the biggest institutions that might absorb stress or benefit from shifting deposits. That kind of shake up can reshape where capital flows, and investors who study the ripple effects instead of the headlines alone often spot openings others miss. This article walks through three large U.S. bank stocks from our screener that appear positively exposed to the latest failure story. The three...",
+   "title": "3 Bank Stocks Investors Are Watching After The United Fidelity Failure"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://www.tikr.com/blog/how-many-shares-of-wells-fargo-or-bank-of-america-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261128-gg46g2gj",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 6,000 shares of Wells Fargo, about $493,700, or 9,375 shares of Bank of America, about $460,000. Both dividends are well-covered: Wells Fargo paid out 27% of its fiscal 2025 normalized EPS, and Bank of America paid out 28%.",
+   "title": "How Many Shares of Wells Fargo or Bank of America Pay $1,000 a Month in Dividends?"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://finance.yahoo.com/economy/articles/bofa-2027-outlook-u-economy-143223527.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- The U.S. economy is expected to maintain solid growth in 2027, supported by resilient consumer spending and continued investment in artificial intelligence infrastructure, although persistent inflation and rising government debt are likely to remain challenges, Bank of America said.",
+   "title": "Here is BofA\u2019s 2027 outlook for the U.S. economy"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-tech-stocks-buy-030856400.html",
+   "source": "Insider Monkey",
+   "summary": "Tech stocks aren\u2019t lacking in growth stories for 2027. The problem is that smart money is increasingly selective about which companies it\u2019s willing to pay a premium for. AI is still the big story, but skepticism is growing about whether the money invested will deliver the promised returns. You could see that shift very clearly [\u2026]",
+   "title": "5 Best Tech Stocks to Buy for 2027 According to Hedge Funds"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.thestreet.com/investing/stocks/caterpillar-is-quietly-making-plans-for-a-bigger-2027",
+   "source": "TheStreet",
+   "summary": "Bank of America says the market is underpricing Caterpillar\u2019s construction business.",
+   "title": "Caterpillar is quietly making plans for a bigger 2027"
+  }
+ ],
+ "news_ai": {
+  "by": "gemini",
+  "digest": "478b7ba1a55a",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "link": "https://www.thestreet.com/investing/stocks/bank-of-america-resets-2027-sp-500-target-after-market-pullback",
+    "plain": "Bank of America updated its forecast for the stock market index because of recent market drops.",
+    "source": "TheStreet",
+    "summary": "Major risks still cloud the road ahead.",
+    "tag": "neutral",
+    "title": "Bank of America resets 2027 S&P 500 target after market pullback",
+    "why": "It is just an updated market forecast."
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/3-bank-stocks-investors-watching-220751419.html",
+    "plain": "The failure of United Fidelity caused people to watch large banks like Bank of America to see where money moves.",
+    "source": "Simply Wall St.",
+    "summary": "When a large U.S. bank like United Fidelity collapses and regulators step in, attention swings quickly to the biggest institutions that might absorb stress or benefit from shifting deposits. That kind of shake up can reshape where capital flows, and investors who study the ripple effects instead of the headlines alone often spot openings others miss. This article walks through three large U.S. bank stocks from our screener that appear positively exposed to the latest failure story. The three...",
+    "tag": "neutral",
+    "title": "3 Bank Stocks Investors Are Watching After The United Fidelity Failure",
+    "why": "Attention shifts to large banks during failures."
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://www.tikr.com/blog/how-many-shares-of-wells-fargo-or-bank-of-america-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261128-gg46g2gj",
+    "plain": "Articles compared how many shares people need to buy to receive regular cash payments from Bank of America.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 6,000 shares of Wells Fargo, about $493,700, or 9,375 shares of Bank of America, about $460,000. Both dividends are well-covered: Wells Fargo paid out 27% of its fiscal 2025 normalized EPS, and Bank of America paid out 28%.",
+    "tag": "neutral",
+    "title": "How Many Shares of Wells Fargo or Bank of America Pay $1,000 a Month in Dividends?",
+    "why": "It explains standard dividend payouts."
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://finance.yahoo.com/economy/articles/bofa-2027-outlook-u-economy-143223527.html",
+    "plain": "Bank of America shared its 2027 outlook, expecting solid economic growth driven by spending and technology.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- The U.S. economy is expected to maintain solid growth in 2027, supported by resilient consumer spending and continued investment in artificial intelligence infrastructure, although persistent inflation and rising government debt are likely to remain challenges, Bank of America said.",
+    "tag": "neutral",
+    "title": "Here is BofA\u2019s 2027 outlook for the U.S. economy",
+    "why": "Sharing an economic forecast does not change daily business."
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-tech-stocks-buy-030856400.html",
+    "plain": "Reports noted that investors are becoming more selective about which technology stocks they buy for 2027.",
+    "source": "Insider Monkey",
+    "summary": "Tech stocks aren\u2019t lacking in growth stories for 2027. The problem is that smart money is increasingly selective about which companies it\u2019s willing to pay a premium for. AI is still the big story, but skepticism is growing about whether the money invested will deliver the promised returns. You could see that shift very clearly [\u2026]",
+    "tag": "neutral",
+    "title": "5 Best Tech Stocks to Buy for 2027 According to Hedge Funds",
+    "why": "This is about tech stocks overall, not the bank's operations."
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.thestreet.com/investing/stocks/caterpillar-is-quietly-making-plans-for-a-bigger-2027",
+    "plain": "Bank of America stated that the market is underestimating the construction business of Caterpillar.",
+    "source": "TheStreet",
+    "summary": "Bank of America says the market is underpricing Caterpillar\u2019s construction business.",
+    "tag": "neutral",
+    "title": "Caterpillar is quietly making plans for a bigger 2027",
+    "why": "It is an analyst comment on another company."
+   }
+  ],
+  "overview": "Recent news shows Bank of America sharing economic forecasts for 2027 and being watched as a major institution following failures in the banking sector."
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 1.192,
+  "city": "Charlotte",
+  "country": "United States",
+  "employees": 210000.0,
+  "forward_pe": 9.47279,
+  "high_52w": 65.23,
+  "industry": "Banks - Diversified",
+  "long_name": "Bank of America Corporation",
+  "low_52w": 46.12,
+  "market_cap": 338593251328.0,
+  "pe": 11.573113,
+  "profit_margin": 0.28064,
+  "quote_type": "EQUITY",
+  "revenue": 114874998784.0,
+  "revenue_growth": 0.034,
+  "state": "NC",
+  "summary": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large corporations, and governments worldwide. It operates through four segments: Consumer Banking, Global Wealth & Investment Management (GWIM), Global Banking, and Global Markets. The Consumer Banking segment offers traditional and money market savings accounts, certificates of deposit and IRAs, checking accounts, and investment accounts and products; credit and debit cards; residential mortgages and home equity loans; and direct and indirect loans. The GWIM segment provides investment management, brokerage, banking, and trust and retirement products and services; wealth management solutions; and customized solutions, including specialty asset management services. The Global Banking segment offers lending products and services, including commercial loans, leases, commitment facilities, trade finance, and commercial real estate and asset-based lending; treasury solutions, and underwriting and advisory services. The Global Markets segment provides market-making, financing, securities clearing, settlement, and custody services; securities and derivative products; and risk management products using interest rate, equity, credit, currency and commodity derivatives, foreign exchange, fixed-income, and mortgage-related products. Bank of America Corporation was founded in 1784 and is based in Charlotte, North Carolina.",
+  "website": "https://www.bankofamerica.com",
+  "yahoo_sector": "Financial Services"
+ }
+}

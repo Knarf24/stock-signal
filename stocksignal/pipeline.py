@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 import torch
 
-from . import config, features as F, model as M
+from . import ai, company as C, config, features as F, model as M
 
 WEB_DATA = os.path.join(os.path.dirname(__file__), "..", "web", "data")
 
@@ -81,6 +81,11 @@ def thirds(p, fwd):
             "bottom": _r(np.mean(np.expm1(fwd[p <= lo])) * 100, 2)}
 
 
+def _mood(news):
+    tags = [n["tag"] for n in news or []]
+    return {"good": tags.count("good"), "bad": tags.count("bad"), "n": len(tags)}
+
+
 def train_ensemble(X, y, Xv=None, yv=None, epochs=None):
     nets, best = [], []
     for k in range(config.SEEDS):
@@ -91,8 +96,10 @@ def train_ensemble(X, y, Xv=None, yv=None, epochs=None):
     return nets, best
 
 
-def run(prices, sources=None, out_dir=WEB_DATA, now=None):
-    """prices: {ticker: DataFrame of Date/Open/High/Low/Close/Volume}."""
+def run(prices, sources=None, out_dir=WEB_DATA, now=None, companies=None, save_companies=False):
+    """prices: {ticker: DataFrame of Date/Open/High/Low/Close/Volume}.
+    companies: {ticker: dict from company.fetch()} (profile, dividends, news)."""
+    companies = companies or {}
     torch.set_num_threads(max(1, os.cpu_count() or 1))
     sources = sources or {}
     watch = [w for w in config.WATCHLIST if w["ticker"] in prices]
@@ -107,7 +114,7 @@ def run(prices, sources=None, out_dir=WEB_DATA, now=None):
     parts = {"train": ([], []), "val": ([], [])}
     for fr in frames.values():
         for name, (a, b) in (("train", (None, tr1)), ("val", (va0, va1))):
-            X, y, _ = F.windows(fr, mean, std, a, b)
+            X, y, _ = F.windows(fr, mean, std, a, b, stride=config.TRAIN_STRIDE if name == "train" else 1)
             parts[name][0].append(X)
             parts[name][1].append(y)
     Xtr, ytr = np.concatenate(parts["train"][0]), np.concatenate(parts["train"][1])
@@ -167,7 +174,7 @@ def run(prices, sources=None, out_dir=WEB_DATA, now=None):
     mean2, std2 = F.norm_stats(frames.values(), last_labeled)
     Xs, ys = [], []
     for fr in frames.values():
-        X, y, _ = F.windows(fr, mean2, std2)
+        X, y, _ = F.windows(fr, mean2, std2, stride=config.TRAIN_STRIDE)
         Xs.append(X)
         ys.append(y)
     live_epochs = int(np.median(best_epochs))
@@ -217,6 +224,21 @@ def run(prices, sources=None, out_dir=WEB_DATA, now=None):
         prev_close = float(fr["Close"].iloc[i_now - 1])
         week_ago = float(fr["Close"].iloc[i_now - config.HORIZON])
 
+        comp = companies.get(t) or {}
+        st = C.stats(prices[t], comp)
+        card_text = ai.explain(w, comp)
+        comp["explain"] = card_text
+        overview, news = ai.summarize_news(w, comp)
+        if save_companies:
+            C.save(t, comp)
+        prof = comp.get("profile") or {}
+        company_block = {
+            "profile": {k: prof.get(k) for k in ("long_name", "industry", "summary", "website", "city", "state",
+                                                  "country", "employees", "quote_type", "expense_ratio") if prof.get(k)},
+            "explain": card_text, "stats": st,
+            "news_overview": overview, "news": news, "news_date": comp.get("news_fetched"),
+        }
+
         detail = {
             "ticker": t, "name": w["name"], "sector": w["sector"], "asof": asof,
             "close": _r(close, 2), "p_up": _r(p_now, 3), "usual_up": _r(usual, 3), "lean": lean(p_now, usual),
@@ -227,6 +249,7 @@ def run(prices, sources=None, out_dir=WEB_DATA, now=None):
             "live_calls": [h for h in history if h["ticker"] == t][-60:],
             "metrics": per[t]["metrics"], "price_error": per[t]["price_error"],
             "source": sources.get(t, "saved copy"),
+            "company": company_block,
         }
         with open(os.path.join(out_dir, "%s.json" % t), "w") as f:
             json.dump(detail, f, separators=(",", ":"))
@@ -240,6 +263,10 @@ def run(prices, sources=None, out_dir=WEB_DATA, now=None):
             "test_acc": per[t]["metrics"]["lstm"]["acc"], "always_up_acc": per[t]["metrics"]["always_up"]["acc"],
             "live_right": sum(h["outcome"] for h in live), "live_n": len(live),
             "price_error": per[t]["price_error"],
+            "one_liner": card_text.get("one_liner"),
+            "stats": {k: st.get(k) for k in ("change_1m", "change_ytd", "change_1y", "change_5y", "dividend_yield",
+                                             "swing", "volatility", "market_cap", "revenue_growth", "pe")},
+            "news_mood": _mood(news),
         })
 
     with open(hist_path, "w") as f:

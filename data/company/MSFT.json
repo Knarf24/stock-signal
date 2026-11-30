@@ -1,0 +1,236 @@
+{
+ "dividends": [
+  [
+   "2022-02-16",
+   0.62
+  ],
+  [
+   "2022-05-18",
+   0.62
+  ],
+  [
+   "2022-08-17",
+   0.62
+  ],
+  [
+   "2022-11-16",
+   0.68
+  ],
+  [
+   "2023-02-15",
+   0.68
+  ],
+  [
+   "2023-05-17",
+   0.68
+  ],
+  [
+   "2023-08-16",
+   0.68
+  ],
+  [
+   "2023-11-15",
+   0.75
+  ],
+  [
+   "2024-02-14",
+   0.75
+  ],
+  [
+   "2024-05-15",
+   0.75
+  ],
+  [
+   "2024-08-15",
+   0.75
+  ],
+  [
+   "2024-11-21",
+   0.83
+  ],
+  [
+   "2025-02-20",
+   0.83
+  ],
+  [
+   "2025-05-15",
+   0.83
+  ],
+  [
+   "2025-08-21",
+   0.83
+  ],
+  [
+   "2025-11-20",
+   0.91
+  ],
+  [
+   "2026-02-19",
+   0.91
+  ],
+  [
+   "2026-05-21",
+   0.91
+  ],
+  [
+   "2026-08-20",
+   0.91
+  ],
+  [
+   "2026-11-19",
+   0.98
+  ]
+ ],
+ "explain": {
+  "by": "gemini",
+  "customers": "Its customers include individual people and businesses all over the world.",
+  "date": "2026-11-30",
+  "makes_money": "Microsoft makes money by selling products, software subscriptions, and advertising services directly to users and through partner networks.",
+  "one_liner": "Microsoft is a technology company that builds software, computers, and video games for people and businesses.",
+  "sells": [
+   "Operating systems",
+   "Office and business software",
+   "Video games and consoles",
+   "Cloud computing services",
+   "Computers and accessories"
+  ],
+  "things_to_know": [
+   "Microsoft operates in the technology sector and was founded in 1975.",
+   "The company sells its offerings globally through retail networks and business partners."
+  ],
+  "what_it_does": "Microsoft creates operating systems for computers, business software, and cloud services. They also make physical devices like tablets, gaming consoles, and accessories. Their business is split into different groups that focus on productivity tools, cloud computing, and personal computing."
+ },
+ "news": [
+  {
+   "date": "2026-11-30",
+   "link": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/",
+   "source": "Motley Fool",
+   "summary": "Billionaire hedge fund manager Ole Andreas Halvorsen was buying shares of TSMC, Tesla, and Alphabet in Q3.",
+   "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/technology/ai/articles/does-nice-tase-nice-change-051249790.html",
+   "source": "Simply Wall St.",
+   "summary": "NICE (TASE:NICE) has expanded its collaboration with Microsoft to roll out new AI customer experience tools across Teams, Azure and Dynamics 365. The launch connects NICE Cognigy AI with Microsoft platforms to support real-time cooperation between virtual agents and human staff in contact centers. NICE is showcasing the integrated offering at Microsoft Ignite, with availability for enterprise buyers via the Microsoft commercial marketplace. This wider rollout of NICE Cognigy across Microsoft...",
+   "title": "Does NICE (TASE:NICE) Change The AI Customer Service Race With Its New Rollout?"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://247wallst.com/investing/2026/11/29/bill-gates-parted-with-most-of-his-microsoft-shares-steve-ballmer-kept-most-of-his-through-a-33-fall-and-they-now-pay-him-about-3-million-a-day/",
+   "source": "24/7 Wall St.",
+   "summary": "Bill Gates\u2019s Microsoft share count fell 73% between 2004 and 2014. Steve Ballmer kept most of his through a 33% fall in the stock, and his last filed stake earns about $327 million when Microsoft pays its raised dividend on Dec. 10, roughly $3 million a day.",
+   "title": "Bill Gates Parted With Most of His Microsoft Shares. Steve Ballmer Kept Most of His Through a 33% Fall, and They Now Pay Him About $3 Million a Day"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/economy/policy/articles/operational-risk-australian-financial-system-022000595.html",
+   "source": "Bloomberg",
+   "summary": "Australia\u2019s financial system is facing a heightened risk of operational disruptions, a senior Reserve Bank official said, just weeks after a Microsoft Corp. software outage disrupted firms across the world.",
+   "title": "Operational Risk to Australian Financial System Rising, RBA Says"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-officially-3-stock-233903756.html",
+   "source": "Insider Monkey",
+   "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Microsoft (MSFT) ranks #3. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street fully prices [\u2026]",
+   "title": "Microsoft (MSFT) is Officially the #3 Stock Among Hedge Funds"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/",
+   "source": "24/7 Wall St.",
+   "summary": "Earnings are surging while AI stock prices sink, and one veteran analyst says patient owners will be rewarded. But his bet comes with a condition that could decide whether retirees profit or get shaken out at the worst moment.",
+   "title": "Gene Munster Says AI Stock Owners \u201cWill Be More Than Rewarded a Year From Now\u201d"
+  }
+ ],
+ "news_ai": {
+  "by": "gemini",
+  "digest": "d49977f7ac6b",
+  "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/",
+    "plain": "A billionaire investor sold Microsoft shares to buy shares in other technology companies instead.",
+    "source": "Motley Fool",
+    "summary": "Billionaire hedge fund manager Ole Andreas Halvorsen was buying shares of TSMC, Tesla, and Alphabet in Q3.",
+    "tag": "bad",
+    "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
+    "why": "Selling means a major investor lost confidence in the company."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/technology/ai/articles/does-nice-tase-nice-change-051249790.html",
+    "plain": "NICE expanded its partnership with Microsoft to launch new artificial intelligence customer service tools.",
+    "source": "Simply Wall St.",
+    "summary": "NICE (TASE:NICE) has expanded its collaboration with Microsoft to roll out new AI customer experience tools across Teams, Azure and Dynamics 365. The launch connects NICE Cognigy AI with Microsoft platforms to support real-time cooperation between virtual agents and human staff in contact centers. NICE is showcasing the integrated offering at Microsoft Ignite, with availability for enterprise buyers via the Microsoft commercial marketplace. This wider rollout of NICE Cognigy across Microsoft...",
+    "tag": "good",
+    "title": "Does NICE (TASE:NICE) Change The AI Customer Service Race With Its New Rollout?",
+    "why": "New tools attract more business users to Microsoft platforms."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://247wallst.com/investing/2026/11/29/bill-gates-parted-with-most-of-his-microsoft-shares-steve-ballmer-kept-most-of-his-through-a-33-fall-and-they-now-pay-him-about-3-million-a-day/",
+    "plain": "Early leaders Bill Gates sold many Microsoft shares long ago, while Steve Ballmer kept his and earns high payouts.",
+    "source": "24/7 Wall St.",
+    "summary": "Bill Gates\u2019s Microsoft share count fell 73% between 2004 and 2014. Steve Ballmer kept most of his through a 33% fall in the stock, and his last filed stake earns about $327 million when Microsoft pays its raised dividend on Dec. 10, roughly $3 million a day.",
+    "tag": "neutral",
+    "title": "Bill Gates Parted With Most of His Microsoft Shares. Steve Ballmer Kept Most of His Through a 33% Fall, and They Now Pay Him About $3 Million a Day",
+    "why": "Personal stock sales by former leaders do not change daily business operations."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/economy/policy/articles/operational-risk-australian-financial-system-022000595.html",
+    "plain": "Australia warns of operational risks weeks after a global Microsoft software outage caused disruptions.",
+    "source": "Bloomberg",
+    "summary": "Australia\u2019s financial system is facing a heightened risk of operational disruptions, a senior Reserve Bank official said, just weeks after a Microsoft Corp. software outage disrupted firms across the world.",
+    "tag": "bad",
+    "title": "Operational Risk to Australian Financial System Rising, RBA Says",
+    "why": "Software failures hurt trust and reliability among business customers."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-officially-3-stock-233903756.html",
+    "plain": "Microsoft ranks as the third most popular stock among professional investment funds.",
+    "source": "Insider Monkey",
+    "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Microsoft (MSFT) ranks #3. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street fully prices [\u2026]",
+    "tag": "good",
+    "title": "Microsoft (MSFT) is Officially the #3 Stock Among Hedge Funds",
+    "why": "High popularity among big investors shows strong overall business confidence."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/",
+    "plain": "An analyst predicts that patient owners of artificial intelligence stocks will be rewarded next year.",
+    "source": "24/7 Wall St.",
+    "summary": "Earnings are surging while AI stock prices sink, and one veteran analyst says patient owners will be rewarded. But his bet comes with a condition that could decide whether retirees profit or get shaken out at the worst moment.",
+    "tag": "good",
+    "title": "Gene Munster Says AI Stock Owners \u201cWill Be More Than Rewarded a Year From Now\u201d",
+    "why": "Positive analyst views can encourage continued business growth in artificial intelligence."
+   }
+  ],
+  "overview": "Microsoft remains popular with major funds, but some investors are selling while others expand partnerships or deal with past software outages."
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 1.045,
+  "city": "Redmond",
+  "country": "United States",
+  "employees": 223000.0,
+  "forward_pe": 20.36254,
+  "high_52w": 559.15,
+  "industry": "Software - Infrastructure",
+  "long_name": "Microsoft Corporation",
+  "low_52w": 349.2,
+  "market_cap": 3660000002048.0,
+  "pe": 25.72286,
+  "profit_margin": 0.41169998,
+  "quote_type": "EQUITY",
+  "revenue": 346444988416.0,
+  "revenue_growth": 0.188,
+  "state": "WA",
+  "summary": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tools, and video games; and devices, such as PCs, tablets, gaming and entertainment consoles, other intelligent devices, and related accessories. The company's Productivity and Business Processes segment offers Microsoft 365 Commercial, Enterprise Mobility + Security, Power BI, Exchange, SharePoint, Microsoft Teams, Microsoft 365 Security and Compliance, Microsoft 365 Copilot, and Windows Commercial on-premises and Office licensed on-premises. This segment also provides Microsoft 365 Consumer products and cloud services; LinkedIn, including talent solutions, marketing solutions, subscriptions, and sales solutions; Dynamics 365, a set of cloud-based applications; and on-premises ERP and CRM applications. Its Intelligent Cloud segment offers server products and cloud services; cloud and AI consumption-based services, GitHub cloud services, health and life sciences cloud services, as well as virtual desktop offerings, and other cloud services; SQL Server, Windows Server, Visual Studio, System Center, and related client access licenses; and enterprise support services, industry solutions, Microsoft partner network, and learning experience. The company's More Personal Computing segment provides Windows OEM licensing and devices comprising Surface and PC accessories; XBOX hardware, and XBOX first- and third-party content and services; XBOX Game Pass and other subscriptions; XBOX Cloud Gaming, advertising, and other cloud services; and search advertising consisting of Bing, Copilot, Microsoft News, Microsoft Edge, and third-party affiliates. It sells its products through partners and retail networks. The company was founded in 1975 and is headquartered in Redmond, Washington.",
+  "website": "https://www.microsoft.com",
+  "yahoo_sector": "Technology"
+ }
+}

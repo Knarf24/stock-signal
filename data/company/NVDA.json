@@ -1,0 +1,235 @@
+{
+ "dividends": [
+  [
+   "2021-12-01",
+   0.004
+  ],
+  [
+   "2022-03-02",
+   0.004
+  ],
+  [
+   "2022-06-08",
+   0.004
+  ],
+  [
+   "2022-09-07",
+   0.004
+  ],
+  [
+   "2022-11-30",
+   0.004
+  ],
+  [
+   "2023-03-07",
+   0.004
+  ],
+  [
+   "2023-06-07",
+   0.004
+  ],
+  [
+   "2023-09-06",
+   0.004
+  ],
+  [
+   "2023-12-05",
+   0.004
+  ],
+  [
+   "2024-03-05",
+   0.004
+  ],
+  [
+   "2024-06-11",
+   0.01
+  ],
+  [
+   "2024-09-12",
+   0.01
+  ],
+  [
+   "2024-12-05",
+   0.01
+  ],
+  [
+   "2025-03-12",
+   0.01
+  ],
+  [
+   "2025-06-11",
+   0.01
+  ],
+  [
+   "2025-09-11",
+   0.01
+  ],
+  [
+   "2025-12-04",
+   0.01
+  ],
+  [
+   "2026-03-11",
+   0.01
+  ],
+  [
+   "2026-06-04",
+   0.25
+  ],
+  [
+   "2026-09-10",
+   0.25
+  ]
+ ],
+ "explain": {
+  "by": "gemini",
+  "customers": "Its customers include cloud service providers, computer makers, car companies, and software vendors.",
+  "date": "2026-11-30",
+  "makes_money": "Nvidia brings in money by selling its computer chips, software, and networking hardware to various technology makers and businesses.",
+  "one_liner": "Nvidia makes computer chips and software for artificial intelligence, gaming, and cars.",
+  "sells": [
+   "Accelerated computing platforms",
+   "GeForce gaming graphics cards",
+   "Artificial intelligence solutions",
+   "Automotive and vehicle software"
+  ],
+  "things_to_know": [
+   "Nvidia operates globally and works with partners like Cisco, ChipAgents, and MediaTek.",
+   "The company divides its business into Compute & Networking and Graphics segments."
+  ],
+  "what_it_does": "Nvidia builds computer hardware and software used in data centers, personal computers, and vehicles. The company creates advanced graphics and networking platforms to help computers process heavy workloads and run artificial intelligence systems."
+ },
+ "news": [
+  {
+   "date": "2026-11-30",
+   "link": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/",
+   "source": "Motley Fool",
+   "summary": "Billionaire hedge fund manager Ole Andreas Halvorsen was buying shares of TSMC, Tesla, and Alphabet in Q3.",
+   "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/morning-bid-mr-huang-goes-053201105.html",
+   "source": "Reuters",
+   "summary": "Nov 30 (Reuters) - A look at the day ahead in European and global markets from Wayne Cole.",
+   "title": "Morning Bid: Mr Huang goes to Washington"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-caught-between-u-052755824.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- Tighter U.S. controls are no longer hypothetical. On Nov 16, 2026, Commerce issued a rule requiring licences for advanced AI chip shipments to Singapore, Malaysia, Thailand, Indonesia and Brazil. It also covers remote access through overseas data centres serving China-headquartered firms. Existing operators have 90 days after the rule takes effect to get authorisation. Read more (Nov 16, 2026)",
+   "title": "Asian stocks caught between U.S. export controls and China localisation"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.fool.com/investing/2026/11/30/anthropic-s-unique-corporate-governance-structure-insulates-the-company-from-a-leadership-crisis-like-nvidia-had-with-jensen-huang-is-that-reason-alone-to-buy-the-stock/",
+   "source": "Motley Fool",
+   "summary": "Following the Jensen Huang scandal and then his reinstatement as CEO of Nvidia, shareholders may start to look more closely at corporate governance.",
+   "title": "Anthropic\u2019s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock?"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.euronews.com/2026/11/30/markets-extend-gains-as-technology-firms-build-on-recovery",
+   "source": "Euronews",
+   "summary": "Ahead of European markets opening, Asian stocks built on a tech-led global rebound early on Monday as investors returned to the AI sector following last week's ructions, with eyes on Jensen Huang's testimony to US lawmakers in the coming days.View on euronews",
+   "title": "Markets extend gains as technology firms build on recovery"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-extend-rally-nvidia-005914080.html",
+   "source": "Reuters",
+   "summary": "By Wayne Cole SYDNEY, Nov 30 (Reuters) - Share markets extended a rally in Asia on Monday as buyers returned after a rough month, though the mood will be tested by the drama surrounding Nvidia and a",
+   "title": "Asia shares bounce, Nvidia under the microscope"
+  }
+ ],
+ "news_ai": {
+  "by": "gemini",
+  "digest": "0080b87df967",
+  "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/",
+    "plain": "A major investor bought shares in other tech companies while selling Microsoft and Meta.",
+    "source": "Motley Fool",
+    "summary": "Billionaire hedge fund manager Ole Andreas Halvorsen was buying shares of TSMC, Tesla, and Alphabet in Q3.",
+    "tag": "neutral",
+    "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
+    "why": "The headline does not mention Nvidia."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/morning-bid-mr-huang-goes-053201105.html",
+    "plain": "The boss of Nvidia, Mr Huang, is heading to Washington.",
+    "source": "Reuters",
+    "summary": "Nov 30 (Reuters) - A look at the day ahead in European and global markets from Wayne Cole.",
+    "tag": "neutral",
+    "title": "Morning Bid: Mr Huang goes to Washington",
+    "why": "Visiting government officials does not immediately change business revenue."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-caught-between-u-052755824.html",
+    "plain": "New United States rules require special government permits to ship advanced artificial intelligence computer chips to several countries.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- Tighter U.S. controls are no longer hypothetical. On Nov 16, 2026, Commerce issued a rule requiring licences for advanced AI chip shipments to Singapore, Malaysia, Thailand, Indonesia and Brazil. It also covers remote access through overseas data centres serving China-headquartered firms. Existing operators have 90 days after the rule takes effect to get authorisation. Read more (Nov 16, 2026)",
+    "tag": "bad",
+    "title": "Asian stocks caught between U.S. export controls and China localisation",
+    "why": "Strict export rules limit where the company can sell products."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.fool.com/investing/2026/11/30/anthropic-s-unique-corporate-governance-structure-insulates-the-company-from-a-leadership-crisis-like-nvidia-had-with-jensen-huang-is-that-reason-alone-to-buy-the-stock/",
+    "plain": "A scandal involved Nvidia leader Jensen Huang, who left and was later brought back as the head of the company.",
+    "source": "Motley Fool",
+    "summary": "Following the Jensen Huang scandal and then his reinstatement as CEO of Nvidia, shareholders may start to look more closely at corporate governance.",
+    "tag": "bad",
+    "title": "Anthropic\u2019s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock?",
+    "why": "Leadership scandals create uncertainty for the business."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.euronews.com/2026/11/30/markets-extend-gains-as-technology-firms-build-on-recovery",
+    "plain": "Technology stock prices rose across Asia and Europe as buyers returned, while people wait for the Nvidia leader to speak to lawmakers.",
+    "source": "Euronews",
+    "summary": "Ahead of European markets opening, Asian stocks built on a tech-led global rebound early on Monday as investors returned to the AI sector following last week's ructions, with eyes on Jensen Huang's testimony to US lawmakers in the coming days.View on euronews",
+    "tag": "good",
+    "title": "Markets extend gains as technology firms build on recovery",
+    "why": "Higher market demand helps technology companies grow."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-extend-rally-nvidia-005914080.html",
+    "plain": "Asian share markets rose after a difficult month, but Nvidia remains under close watch due to recent drama.",
+    "source": "Reuters",
+    "summary": "By Wayne Cole SYDNEY, Nov 30 (Reuters) - Share markets extended a rally in Asia on Monday as buyers returned after a rough month, though the mood will be tested by the drama surrounding Nvidia and a",
+    "tag": "mixed",
+    "title": "Asia shares bounce, Nvidia under the microscope",
+    "why": "Market recovery helps, but company drama creates risk."
+   }
+  ],
+  "overview": "Nvidia faces intense government scrutiny and leadership drama while broader Asian markets recover and adjust to tighter export rules."
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 2.247,
+  "city": "Santa Clara",
+  "country": "United States",
+  "employees": 42000.0,
+  "forward_pe": 9.06278,
+  "high_52w": 243.37,
+  "industry": "Semiconductors",
+  "long_name": "NVIDIA Corporation",
+  "low_52w": 124.5,
+  "market_cap": 3633882071040.0,
+  "pe": 16.04371,
+  "profit_margin": 0.62535,
+  "quote_type": "EQUITY",
+  "revenue": 361808003072.0,
+  "revenue_growth": 1.032,
+  "state": "CA",
+  "summary": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
+  "website": "https://www.nvidia.com",
+  "yahoo_sector": "Technology"
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "dividends": [
+  [
+   "2021-11-30",
+   1.38
+  ],
+  [
+   "2022-02-28",
+   1.38
+  ],
+  [
+   "2022-06-03",
+   1.38
+  ],
+  [
+   "2022-08-31",
+   1.38
+  ],
+  [
+   "2022-11-30",
+   1.52
+  ],
+  [
+   "2023-02-28",
+   1.52
+  ],
+  [
+   "2023-06-02",
+   1.52
+  ],
+  [
+   "2023-08-31",
+   1.52
+  ],
+  [
+   "2023-11-30",
+   1.67
+  ],
+  [
+   "2024-02-29",
+   1.67
+  ],
+  [
+   "2024-06-03",
+   1.67
+  ],
+  [
+   "2024-09-03",
+   1.67
+  ],
+  [
+   "2024-12-02",
+   1.77
+  ],
+  [
+   "2025-03-03",
+   1.77
+  ],
+  [
+   "2025-06-02",
+   1.77
+  ],
+  [
+   "2025-09-02",
+   1.77
+  ],
+  [
+   "2025-12-01",
+   1.86
+  ],
+  [
+   "2026-03-03",
+   1.86
+  ],
+  [
+   "2026-06-02",
+   1.86
+  ],
+  [
+   "2026-09-01",
+   1.86
+  ]
+ ],
+ "explain": {
+  "by": "gemini",
+  "customers": "Everyday consumers who buy food and drinks at their restaurants pay them.",
+  "date": "2026-11-30",
+  "makes_money": "McDonald's brings in money by selling food directly to customers and by having business owners pay fees to run branded restaurants.",
+  "one_liner": "McDonald's runs hamburger and fast food restaurants around the world.",
+  "sells": [
+   "Hamburgers and cheeseburgers",
+   "Chicken sandwiches and fries",
+   "Shakes, desserts, and pies",
+   "Soft drinks and coffee"
+  ],
+  "things_to_know": [
+   "The company operates both company-owned restaurants and franchised restaurants.",
+   "It has thousands of employees and competes globally in the restaurant industry."
+  ],
+  "what_it_does": "McDonald's owns and runs restaurants under the McDonald's brand name. It sells food, drinks, and breakfast items to people in the United States and other countries. The company also lets independent business owners run McDonald's restaurants using different kinds of agreements."
+ },
+ "news": [
+  {
+   "date": "2026-11-28",
+   "link": "https://www.investors.com/news/apple-stock-amgen-dow-jones-stocks-buy-points-bullish-traits/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "These Dow Jones components have show strong relative strength in a tricky market. Most are actionable now, including Apple stock.",
+   "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://www.tikr.com/blog/how-many-shares-of-starbucks-darden-or-mcdonalds-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261128-f6p6vp97",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about $439,500 of McDonald\u2019s stock, about $450,500 of Darden Restaurants or about $518,100 of Starbucks. McDonald\u2019s pairs the lowest cost with steady coverage, with its dividend taking 70% of free cash flow over the last 12 months.",
+   "title": "How Many Shares of Starbucks, Darden or McDonald\u2019s Pay $1,000 a Month in Dividends?"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://finance.yahoo.com/economy/articles/cautious-consumers-gear-black-friday-000251613.html",
+   "source": "Reuters",
+   "summary": "By Nicholas P.",
+   "title": "US shoppers confront uphill battle in Black Friday discount quest"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://247wallst.com/investing/etf/2026/11/27/own-schd-these-6-dividend-aristocrats-are-protecting-your-income-for-2027/",
+   "source": "24/7 Wall St.",
+   "summary": "SCHD's dividend screens catch most trouble before it starts, yet one snack giant in the fund is stretching its payout thinner than the rest. Meanwhile, a famous 50-year streak holder sits outside the portfolio entirely.",
+   "title": "Own SCHD? These 6 Dividend Aristocrats Are Protecting Your Income for 2027"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.thestreet.com/restaurants/mcdonalds-adds-a-new-value-deal-and-gives-customers-something-for-free",
+   "source": "TheStreet",
+   "summary": "You can get something for free and a popular sandwich for $2.",
+   "title": "McDonald's makes key menu pricing changes"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-command-premium-despite-140936937.html",
+   "source": "Simply Wall St.",
+   "summary": "McDonald's has delivered a 27.0% share price gain over the past five years, yet recent swings and fresh headlines now put a sharper spotlight on what investors are really paying for its cash flows. With the stock last closing at US$283.50 and the business investing heavily in its restaurants and technology, the question is how comfortably those ongoing cash streams sit behind today\u2019s valuation. The 27.0% return over five years means anyone buying or holding McDonald's today is effectively...",
+   "title": "Can McDonald's (MCD) Command A Premium Despite Its Costly Makeover Plan?"
+  }
+ ],
+ "news_ai": {
+  "by": "gemini",
+  "digest": "81bd54c9c7c6",
+  "items": [
+   {
+    "date": "2026-11-28",
+    "link": "https://www.investors.com/news/apple-stock-amgen-dow-jones-stocks-buy-points-bullish-traits/?src=A00220&yptr=yahoo",
+    "plain": "",
+    "source": "Investor's Business Daily",
+    "summary": "These Dow Jones components have show strong relative strength in a tricky market. Most are actionable now, including Apple stock.",
+    "tag": "neutral",
+    "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://www.tikr.com/blog/how-many-shares-of-starbucks-darden-or-mcdonalds-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261128-f6p6vp97",
+    "plain": "An article calculated how much money someone needs to invest in McDonald's stock to receive $1,000 a month in dividends, which are regular cash payments companies give to shareholders.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about $439,500 of McDonald\u2019s stock, about $450,500 of Darden Restaurants or about $518,100 of Starbucks. McDonald\u2019s pairs the lowest cost with steady coverage, with its dividend taking 70% of free cash flow over the last 12 months.",
+    "tag": "neutral",
+    "title": "How Many Shares of Starbucks, Darden or McDonald\u2019s Pay $1,000 a Month in Dividends?",
+    "why": "This is a general calculation for investors, not a direct business change."
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://finance.yahoo.com/economy/articles/cautious-consumers-gear-black-friday-000251613.html",
+    "plain": "",
+    "source": "Reuters",
+    "summary": "By Nicholas P.",
+    "tag": "neutral",
+    "title": "US shoppers confront uphill battle in Black Friday discount quest",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://247wallst.com/investing/etf/2026/11/27/own-schd-these-6-dividend-aristocrats-are-protecting-your-income-for-2027/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "SCHD's dividend screens catch most trouble before it starts, yet one snack giant in the fund is stretching its payout thinner than the rest. Meanwhile, a famous 50-year streak holder sits outside the portfolio entirely.",
+    "tag": "neutral",
+    "title": "Own SCHD? These 6 Dividend Aristocrats Are Protecting Your Income for 2027",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.thestreet.com/restaurants/mcdonalds-adds-a-new-value-deal-and-gives-customers-something-for-free",
+    "plain": "McDonald's changed its menu prices to offer a free item and a popular sandwich for $2.",
+    "source": "TheStreet",
+    "summary": "You can get something for free and a popular sandwich for $2.",
+    "tag": "good",
+    "title": "McDonald's makes key menu pricing changes",
+    "why": "Lower prices and free items can attract more customers to buy food."
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-command-premium-despite-140936937.html",
+    "plain": "Reports noted that McDonald's is spending a lot of money to upgrade its restaurants and technology.",
+    "source": "Simply Wall St.",
+    "summary": "McDonald's has delivered a 27.0% share price gain over the past five years, yet recent swings and fresh headlines now put a sharper spotlight on what investors are really paying for its cash flows. With the stock last closing at US$283.50 and the business investing heavily in its restaurants and technology, the question is how comfortably those ongoing cash streams sit behind today\u2019s valuation. The 27.0% return over five years means anyone buying or holding McDonald's today is effectively...",
+    "tag": "mixed",
+    "title": "Can McDonald's (MCD) Command A Premium Despite Its Costly Makeover Plan?",
+    "why": "Upgrades cost money now, but could improve the business later."
+   }
+  ],
+  "overview": "Recent news about McDonald's highlights its menu pricing changes with cheap options, alongside discussions of its ongoing restaurant investments and regular cash payments to shareholders."
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 0.431,
+  "city": "Chicago",
+  "country": "United States",
+  "employees": 150000.0,
+  "forward_pe": 20.699879,
+  "high_52w": 341.75,
+  "industry": "Restaurants",
+  "long_name": "McDonald's Corporation",
+  "low_52w": 229.2,
+  "market_cap": 199468892160.0,
+  "pe": 22.430159,
+  "profit_margin": 0.32377,
+  "quote_type": "EQUITY",
+  "revenue": 27782000640.0,
+  "revenue_growth": 0.011,
+  "state": "IL",
+  "summary": "McDonald's Corporation owns, operates, and franchises restaurants under the McDonald's brand in the United States and internationally. It offers food and beverages, including hamburgers and cheeseburgers, various chicken sandwiches, fries, shakes, frozen desserts, sundaes, soft serve cones, cookies, pies, soft drinks, coffee, and other beverages; and full or limited breakfast, as well as sells various other products during limited-time promotions. The company owns and operates franchised restaurants under various structures, including conventional franchise, developmental license, or affiliate. McDonald's Corporation was founded in 1940 and is based in Chicago, Illinois.",
+  "website": "https://www.mcdonalds.com",
+  "yahoo_sector": "Consumer Cyclical"
+ }
+}

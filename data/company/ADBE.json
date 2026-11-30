@@ -1,0 +1,155 @@
+{
+ "dividends": [],
+ "explain": {
+  "by": "gemini",
+  "customers": "Its customers include individuals, businesses, marketers, developers, and large enterprise organizations.",
+  "date": "2026-11-30",
+  "makes_money": "Adobe makes money by selling software licenses to customers through its website and app stores. It also earns revenue by offering subscriptions to its software-as-a-service platforms.",
+  "one_liner": "Adobe makes computer programs that help people create and share digital art, videos, and business content.",
+  "sells": [
+   "Digital Media products",
+   "Digital Experience platform",
+   "Publishing and Advertising solutions",
+   "Consulting and training services"
+  ],
+  "things_to_know": [
+   "Adobe operates through three main segments: Digital Media, Digital Experience, and Publishing and Advertising.",
+   "The company distributes its products through a network of retailers, app stores, and partners, as well as directly to consumers.",
+   "Adobe has a strategic alliance with HUMAIN to develop generative artificial intelligence models and applications."
+  ],
+  "what_it_does": "Adobe is a technology company that provides software and services for creating, publishing, and managing digital content. Its tools are used by creators, businesses, and large enterprises around the world. The company also offers consulting, training, and technical support."
+ },
+ "news": [
+  {
+   "date": "2026-11-30",
+   "link": "https://www.fool.com/investing/2026/11/29/the-3-things-that-would-make-me-rethink-adobe-stock/",
+   "source": "Motley Fool",
+   "summary": "The software giant's own targets already bring one of them within reach.",
+   "title": "The 3 Things That Would Make Me Rethink Adobe Stock"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals",
+   "source": "TheStreet",
+   "summary": "What they\u2019re offering this year comes with a catch most shoppers will miss.",
+   "title": "Apple, Microsoft, and Google share their best Cyber Monday deals"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.fool.com/investing/2026/11/29/market-sell-off-3-bargain-stocks-id-buy-before-2027/",
+   "source": "Motley Fool",
+   "summary": "While tech stocks slump, three consumer brands that raised their outlooks trade at just 13 to 22 times forward earnings.",
+   "title": "Market Sell-Off: 3 Bargain Stocks I'd Buy Before 2027"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.thestreet.com/retail/amazon-walmart-and-costco-launch-huge-cyber-monday-sales",
+   "source": "TheStreet",
+   "summary": "Kohl\u2019s, Best Buy, Macy\u2019s, Target, and Staples have their own Cyber Monday offers, with some deals already underway.",
+   "title": "Amazon, Walmart, and Costco launch huge Cyber Monday sales"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://finance.yahoo.com/economy/articles/u-black-friday-online-spending-062456802.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- U.S. online spending climbed 11% year-on-year to a record $13.1 billion on Black Friday, surpassing expectations as discounts attracted inflation-weary consumers.",
+   "title": "U.S. Black Friday online spending jumps 11% to record $13.1 billion"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.fool.com/investing/2026/11/29/is-shopify-stock-a-buy-after-black-friday-online-sales-jumped-11/",
+   "source": "Motley Fool",
+   "summary": "An 11% rise is a strong start to the holidays, but the e-commerce company has been growing more than twice as fast.",
+   "title": "Is Shopify Stock a Buy After Black Friday Online Sales Jumped 11%?"
+  }
+ ],
+ "news_ai": {
+  "by": "gemini",
+  "digest": "9dd018c13476",
+  "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://www.fool.com/investing/2026/11/29/the-3-things-that-would-make-me-rethink-adobe-stock/",
+    "plain": "An article discusses three things that could make someone rethink Adobe stock, noting the company's own targets bring one within reach.",
+    "source": "Motley Fool",
+    "summary": "The software giant's own targets already bring one of them within reach.",
+    "tag": "neutral",
+    "title": "The 3 Things That Would Make Me Rethink Adobe Stock",
+    "why": "It is just an opinion piece about future possibilities."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals",
+    "plain": "Apple, Microsoft, and Google shared their best holiday deals for shoppers.",
+    "source": "TheStreet",
+    "summary": "What they\u2019re offering this year comes with a catch most shoppers will miss.",
+    "tag": "neutral",
+    "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+    "why": "This news is about other tech companies, not Adobe."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.fool.com/investing/2026/11/29/market-sell-off-3-bargain-stocks-id-buy-before-2027/",
+    "plain": "An article suggests buying certain bargain stocks while tech stocks slump.",
+    "source": "Motley Fool",
+    "summary": "While tech stocks slump, three consumer brands that raised their outlooks trade at just 13 to 22 times forward earnings.",
+    "tag": "neutral",
+    "title": "Market Sell-Off: 3 Bargain Stocks I'd Buy Before 2027",
+    "why": "Adobe is not mentioned in the text."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.thestreet.com/retail/amazon-walmart-and-costco-launch-huge-cyber-monday-sales",
+    "plain": "Amazon, Walmart, and several other stores launched large holiday sales.",
+    "source": "TheStreet",
+    "summary": "Kohl\u2019s, Best Buy, Macy\u2019s, Target, and Staples have their own Cyber Monday offers, with some deals already underway.",
+    "tag": "neutral",
+    "title": "Amazon, Walmart, and Costco launch huge Cyber Monday sales",
+    "why": "This is about retail stores, not Adobe."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://finance.yahoo.com/economy/articles/u-black-friday-online-spending-062456802.html",
+    "plain": "Online spending in the United States grew by eleven percent to a record high on Black Friday.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- U.S. online spending climbed 11% year-on-year to a record $13.1 billion on Black Friday, surpassing expectations as discounts attracted inflation-weary consumers.",
+    "tag": "neutral",
+    "title": "U.S. Black Friday online spending jumps 11% to record $13.1 billion",
+    "why": "This describes general consumer spending rather than Adobe."
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.fool.com/investing/2026/11/29/is-shopify-stock-a-buy-after-black-friday-online-sales-jumped-11/",
+    "plain": "An article questions if Shopify stock is a good purchase after strong holiday sales.",
+    "source": "Motley Fool",
+    "summary": "An 11% rise is a strong start to the holidays, but the e-commerce company has been growing more than twice as fast.",
+    "tag": "neutral",
+    "title": "Is Shopify Stock a Buy After Black Friday Online Sales Jumped 11%?",
+    "why": "This focuses entirely on Shopify instead of Adobe."
+   }
+  ],
+  "overview": "Recent news discusses Adobe in the context of stock market discussions and broader holiday shopping trends."
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 1.383,
+  "city": "San Jose",
+  "country": "United States",
+  "employees": 31360.0,
+  "forward_pe": 8.566732,
+  "high_52w": 362.71,
+  "industry": "Software - Application",
+  "long_name": "Adobe Inc.",
+  "low_52w": 190.12,
+  "market_cap": 91380269056.0,
+  "pe": 13.000554,
+  "profit_margin": 0.28048,
+  "quote_type": "EQUITY",
+  "revenue": 25969999872.0,
+  "revenue_growth": 0.129,
+  "state": "CA",
+  "summary": "Adobe Inc. operates as a technology company worldwide. The Digital Media segment offers products and services that enable individuals, teams, and enterprises to create, publish, and promote content. This segment serves photographers, video editors, graphic and experience designers, game developers, content creators, students, marketers, business owners, knowledge workers, and consumers. The Digital Experience segment provides an integrated platform; and products, services, and solutions that enable brands and businesses to create, manage, execute, measure, monetize, and optimize customer experiences from analytics to commerce. This segment serves marketers, advertisers, agencies, publishers, merchandisers, merchants, web analysts, data scientists, developers, and executives across the C-suite. The Publishing and Advertising segment offers e-learning, technical document publishing, web conferencing, document and forms platform, web application development, printing, and Adobe Advertising solutions. It also provides consulting, training, customer management, technical support, and learning services. The company offers its solutions to enterprise customers, and businesses and consumers; and licenses its products to end-user customers through app stores and website at adobe.com. It markets and distributes its products through distributors, retailers, software developers, mobile app stores, systems integrators, independent software vendors, value-added resellers, and original equipment and hardware manufacturers. The company also provides an online visibility management and content marketing software-as-a-service platform. The company has a strategic alliance with HUMAIN for the development of generative AI models and AI-powered applications. The company was formerly known as Adobe Systems Incorporated and changed its name to Adobe Inc. in October 2018. Adobe Inc. was founded in 1982 and is headquartered in San Jose, California.",
+  "website": "https://www.adobe.com",
+  "yahoo_sector": "Technology"
+ }
+}
