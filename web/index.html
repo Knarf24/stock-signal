@@ -5,28 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Stock Signal</title>
   <meta name="description" content="Learn investing for free: discover well-known companies, see what each business does in plain English, read the latest news tagged good or bad, practise with $10,000 of pretend money, and see an honest machine learning forecast. No experience or signup needed. Not financial advice.">
-  <meta name="theme-color" content="#0d0b1a">
+  <meta name="theme-color" content="#0b0d12">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top">
-    <a class="brand" href="#discover">
-      <img src="icon.svg" alt="" class="logo" width="44" height="44">
-      <div>
-        <h1>Stock Signal</h1>
-        <p class="tag">Understand companies, follow the news and practise investing with pretend money. Free, no signup.</p>
-      </div>
-    </a>
-    <div class="pill" id="asof">Loading…</div>
-  </header>
-
-  <nav class="tabs" role="tablist" aria-label="Sections">
-    <a href="#discover" data-view="discover" role="tab">🔎 Discover</a>
-    <a href="#practice" data-view="practice" role="tab">💼 Practice</a>
-    <a href="#predict" data-view="predict" role="tab">📈 Predictions</a>
-    <a href="#learn" data-view="learn" role="tab">🎓 Learn</a>
-  </nav>
+  <div class="tape" aria-label="Latest closing prices"><div class="tape-track" id="tape"></div></div>
+  <div class="shell">
+  <aside class="side">
+    <a class="logo" href="#discover"><i aria-hidden="true"></i>stock/signal</a>
+    <div class="side-k">Explore</div>
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <a href="#discover" data-view="discover" role="tab"><span aria-hidden="true">◎</span>Discover</a>
+      <a href="#practice" data-view="practice" role="tab"><span aria-hidden="true">▣</span>Practice</a>
+      <a href="#predict" data-view="predict" role="tab"><span aria-hidden="true">⟋</span>Predictions</a>
+      <a href="#learn" data-view="learn" role="tab"><span aria-hidden="true">≡</span>Learn</a>
+    </nav>
+    <div class="side-foot">
+      <div class="mono" id="asof">Loading…</div>
+      <p>End-of-day prices. For learning only, not financial advice.</p>
+    </div>
+  </aside>
 
   <main class="app">
     <p class="warn" role="note"><b>For learning only, not financial advice.</b> Prices are end-of-day closes, updated each
@@ -34,12 +33,12 @@
 
     <!-- DISCOVER -->
     <section id="v-discover" class="view" hidden>
-      <div class="block">
-        <div class="block-head">
-          <h2>Discover companies</h2>
-          <span class="small" id="dcCount"></span>
-        </div>
-        <p class="small">Tap any company to see what it does in plain English, its latest news and its numbers explained.</p>
+      <div class="page-head">
+        <div><div class="small" id="dcDate"></div><h1>Discover companies</h1></div>
+        <div class="small mono" id="dcCount"></div>
+      </div>
+      <div class="kpis" id="glance" aria-label="Markets at a glance"></div>
+      <div class="block flat">
         <input id="dcSearch" class="search" type="search" placeholder="Search by name or ticker (try “coffee” or “AAPL”)" autocomplete="off" aria-label="Search companies">
         <div class="chips" id="dcSectors" aria-label="Sectors"></div>
         <div class="chips" id="dcFilters" aria-label="Filters"></div>
@@ -54,9 +53,10 @@
             <option value="calm">Calmest price</option>
             <option value="name">Name A to Z</option>
           </select>
+          <span class="small">Tap a row for the company file: what it does, its news and its numbers explained.</span>
         </div>
-        <div class="list" id="dcList"></div>
       </div>
+      <div class="list" id="dcList"></div>
     </section>
 
     <!-- ONE STOCK -->
@@ -254,6 +254,7 @@
     <a href="https://github.com/Knarf24/stock-signal">Source code</a> ·
     Data: Yahoo Finance · Not financial advice.
   </footer>
+  </div>
 
   <script src="app.js"></script>
 </body>
