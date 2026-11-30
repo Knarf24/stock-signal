@@ -142,7 +142,7 @@ function chartSVG(d) {
   let ticks = "";
   d.chart.dates.forEach((ds, i) => {
     const c = calls.get(ds);
-    let color = "#5b5490";
+    let color = "#c3c8d2";
     if (c) color = (c[0] > 0.5) === !!c[1] ? "var(--up)" : "var(--down)";
     ticks += `<rect x="${(x(i) - bw / 2).toFixed(1)}" y="${sy}" width="${Math.max(bw - 0.4, 0.8).toFixed(1)}" height="${strip}" fill="${color}"/>`;
   });
@@ -260,12 +260,12 @@ async function route() {
 
 // ---------------------------------------------------------------- discover
 const FILTERS = [
-  ["dividends", "💵 Pays dividends", (c) => (c.stats.dividend_yield || 0) >= 0.01],
-  ["growing", "🌱 Growing sales", (c) => (c.stats.revenue_growth || 0) > 0.05],
-  ["calm", "🧘 Calm price", (c) => c.stats.swing === "calm"],
-  ["upyear", "📈 Up this year", (c) => (c.stats.change_ytd || 0) > 0],
-  ["goodnews", "📰 Good news lately", (c) => c.news_mood && c.news_mood.good > c.news_mood.bad],
-  ["upbeat", "🤖 Model more upbeat than usual", (c) => c.lean === "upbeat"],
+  ["dividends", "Pays dividends", (c) => (c.stats.dividend_yield || 0) >= 0.01],
+  ["growing", "Growing sales", (c) => (c.stats.revenue_growth || 0) > 0.05],
+  ["calm", "Calm price", (c) => c.stats.swing === "calm"],
+  ["upyear", "Up this year", (c) => (c.stats.change_ytd || 0) > 0],
+  ["goodnews", "Good news lately", (c) => c.news_mood && c.news_mood.good > c.news_mood.bad],
+  ["upbeat", "Model more upbeat than usual", (c) => c.lean === "upbeat"],
 ];
 const dc = { sector: "All", filters: new Set(), q: "", sort: "size" };
 
@@ -302,21 +302,32 @@ function renderDiscover() {
     name: (a, b) => a.name.localeCompare(b.name),
   };
   list.sort(sorts[dc.sort]);
-  $("dcCount").textContent = `${list.length} of ${summary.cards.length}`;
-  $("dcList").innerHTML = list.length ? list.map((c) => {
+  $("dcCount").textContent = `${list.length} of ${summary.cards.length} listed`;
+  $("dcList").innerHTML = list.length ? `<div class="sp-head"><span>Ticker</span><span>Company</span><span class="sp-what">What it does</span><span class="sp-x">3 months</span><span class="n">Price</span><span class="n">Year</span><span class="n sp-x">Dividend</span></div>` + list.map((c) => {
     const st = c.stats, mood = c.news_mood || { n: 0 };
-    return `<a class="co" href="#s/${esc(c.ticker)}">
-      <div class="co-top"><span><b>${esc(c.name)}</b> <span class="small">${esc(c.ticker)}</span></span>
-        <span class="px">${money(c.close)}</span></div>
-      <div class="co-line">${esc(c.one_liner || c.sector)}</div>
-      <div class="co-tags">
-        <span class="chip">${esc(c.sector)}</span>
-        <span class="chip ${(st.change_ytd || 0) >= 0 ? "up" : "down"}" title="Change since the start of the year">${signed((st.change_ytd || 0) * 100)} this year</span>
-        ${st.dividend_yield ? `<span class="chip" title="Yearly dividend as a share of the price">💵 ${pct(st.dividend_yield, 1)}</span>` : ""}
-        ${swingChip(st.swing)}
-        ${mood.n ? `<span class="chip" title="Latest headlines: good vs bad news for the business">📰 ${mood.good}👍 ${mood.bad}👎</span>` : ""}
-      </div></a>`;
+    return `<a class="sp-row" href="#s/${esc(c.ticker)}">
+      <span class="sp-tk mono">${esc(c.ticker)}</span>
+      <span class="sp-co"><b>${esc(c.name)}</b><span class="small">${esc(c.sector)}${mood.n ? ` · <i class="up" title="Good-news headlines">${mood.good}▲</i> <i class="down" title="Bad-news headlines">${mood.bad}▼</i>` : ""}</span></span>
+      <span class="sp-what">${esc(c.one_liner || "")}</span>
+      <span class="sp-x">${spark(c.spark, 110, 28)}</span>
+      <span class="n mono">${money(c.close)}</span>
+      <span class="n mono ${(st.change_ytd || 0) >= 0 ? "up" : "down"}">${signed((st.change_ytd || 0) * 100, 0)}</span>
+      <span class="n mono sp-x">${st.dividend_yield ? pct(st.dividend_yield, 1) : "–"}</span></a>`;
   }).join("") : `<p class="small">No companies match. Try removing a filter.</p>`;
+}
+
+// ---------------------------------------------------------------- ticker tape + market strip
+function renderFront() {
+  $("dcDate").textContent = "Prices as of the " + niceDate(summary.asof) + " close";
+  const item = (c) => `<a href="#s/${esc(c.ticker)}"><b>${esc(c.ticker)}</b> ${c.close.toFixed(2)} <span class="${c.day_change >= 0 ? "up" : "down"}">${signed(c.day_change * 100, 2)}</span></a>`;
+  const strip = summary.cards.map(item).join("");
+  $("tape").innerHTML = strip + strip; // doubled so the scroll loops seamlessly
+  const byMove = summary.cards.filter((c) => c.sector !== "Index fund").slice().sort((a, b) => b.day_change - a.day_change);
+  const tiles = [["S&P 500 (SPY)", cardOf("SPY")], ["Nasdaq-100 (QQQ)", cardOf("QQQ")], ["Top gainer", byMove[0]], ["Top loser", byMove[byMove.length - 1]]];
+  $("glance").innerHTML = tiles.filter((x) => x[1]).map(([label, c]) => `<a class="kpi" href="#s/${esc(c.ticker)}">
+      <span class="k-label">${label}</span>
+      <span class="k-val mono">${money(c.close)} <span class="${c.day_change >= 0 ? "up" : "down"}">${signed(c.day_change * 100, 2)}</span></span>
+      <span class="k-sub">${esc(c.name)}</span>${spark(c.spark, 200, 30)}</a>`).join("");
 }
 
 // ---------------------------------------------------------------- one company
@@ -392,7 +403,7 @@ function renderCompany(d) {
   if (!isFund && st.profit_margin != null) t.push(tile("Profit per $1 of sales", `${Math.round(st.profit_margin * 100)}¢`,
     st.profit_margin < 0 ? "Losing money right now" : "",
     "Profit margin: how much of each dollar of sales is left as profit after all costs."));
-  if (st.swing) t.push(tile("Price swings", { calm: "🧘 Calm", bumpy: "〰️ Bumpy", wild: "🎢 Wild" }[st.swing],
+  if (st.swing) t.push(tile("Price swings", { calm: "Calm", bumpy: "Bumpy", wild: "Wild" }[st.swing],
     st.worst_drop_1y != null ? `Biggest fall from a high in the last year: ${signed(st.worst_drop_1y * 100, 0)}` : "",
     "How much the price usually moves (volatility). Wild stocks can rise or fall a lot in weeks. Calm ones move less."));
   if (!isFund && st.employees) t.push(tile("Employees", Number(st.employees).toLocaleString("en-US"), "", ""));
@@ -405,7 +416,7 @@ function renderCompany(d) {
   $("sYear").innerHTML = priceSVG(d.chart.dates, d.chart.close);
 
   const news = co.news || [];
-  const TAG = { good: "👍 Good for the business", bad: "👎 Bad for the business", mixed: "⚖️ Mixed", neutral: "• Neutral" };
+  const TAG = { good: "Good for the business", bad: "Bad for the business", mixed: "Mixed", neutral: "Neutral" };
   $("sNewsOverview").hidden = !co.news_overview;
   $("sNewsOverview").textContent = co.news_overview || "";
   const aiNews = news.some((n) => n.plain);
@@ -576,8 +587,9 @@ async function main() {
     return;
   }
   if (!pf.startSpy || !pf.start) { const spy = cardOf("SPY"); pf.startSpy = spy && spy.close; pf.start = summary.asof; }
-  $("asof").textContent = "Prices as of " + niceDate(summary.asof);
+  $("asof").textContent = "Close of " + niceDate(summary.asof);
   $("updated").textContent = "Updated " + summary.updated.replace("T", " ").replace("Z", " UTC");
+  renderFront();
   renderDiscoverControls();
   renderDiscover();
   $("dcSearch").addEventListener("input", (e) => { dc.q = e.target.value; renderDiscover(); });
