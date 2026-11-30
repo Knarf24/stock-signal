@@ -1,0 +1,190 @@
+{
+ "dividends": [
+  [
+   "2022-02-04",
+   0.365
+  ],
+  [
+   "2022-05-05",
+   0.365
+  ],
+  [
+   "2022-08-04",
+   0.365
+  ],
+  [
+   "2022-11-04",
+   0.365
+  ],
+  [
+   "2023-02-06",
+   0.365
+  ],
+  [
+   "2023-05-04",
+   0.125
+  ],
+  [
+   "2023-08-04",
+   0.125
+  ],
+  [
+   "2023-11-06",
+   0.125
+  ],
+  [
+   "2024-02-06",
+   0.125
+  ],
+  [
+   "2024-05-06",
+   0.125
+  ],
+  [
+   "2024-08-07",
+   0.125
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "Intel Corporation designs, develops, manufactures, markets, sells, and services computing and related end products and services in the United States, Ireland,\u2026",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "Intel Corporation designs, develops, manufactures, markets, sells, and services computing and related end products and services in the United States, Ireland, Israel, and internationally. It operates through three segments: CCG, DCAI, and Intel Foundry. The company offers client computing group products, including client and commercial CPUs, discrete client GPUs, edge computing, and connectivity products; data\u2026"
+ },
+ "news": [
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/billionaire-steve-cohens-point72-grew-its-microsoft-stake-from-31522-shares-to-2-06-million/",
+   "source": "24/7 Wall St.",
+   "summary": "Point72 piled into Microsoft last quarter, yet the move barely registers inside its enormous portfolio. What does a multi-manager giant know about sizing a big AI bet, and what can everyday retirement investors borrow from it?",
+   "title": "Billionaire Steve Cohen\u2019s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/microsoft-ceo-satya-nadella-says-jensen-huang-is-a-unique-talent-but-founders-are-not-gods/",
+   "source": "24/7 Wall St.",
+   "summary": "Satya Nadella has a blunt test for any legendary founder, and NVIDIA just took it while Jensen Huang was away. Microsoft also happens to be spreading its chip spending beyond NVIDIA, which makes his praise worth a closer look.",
+   "title": "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are \u2018Not Gods\u2019"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.tikr.com/blog/arm-is-down-25-in-a-month-but-rene-haas-calls-2-billion-in-chip-sales-now-very-achievable?ref=yahoofinance&tlnk=yf-261129-w65w92w6",
+   "source": "TIKR",
+   "summary": "Key TakeawaysArm stock is down 25% in a month as chip stocks sold off. That\u2019s a smaller drop than NVIDIA\u2019s or Intel\u2019s, even though it also missed on royalties.",
+   "title": "Arm Is Down 25% in a Month, but Rene Haas Calls $2 Billion in Chip Sales \u201cNow Very Achievable\u201d"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.fool.com/investing/2026/11/29/a-billionaire-tech-investor-just-made-a-big-bet-on-these-5-ai-stocks/",
+   "source": "Motley Fool",
+   "summary": "Lone Pine's Stephen Mandel was aggressively buying shares in Amazon, Meta, TSMC, Alphabet, and Intel in Q3.",
+   "title": "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-reached-120919876.html",
+   "source": "Simply Wall St.",
+   "summary": "Taiwan Semiconductor Manufacturing (NYSE:TSM) released version 0.9 of its A14 1.4nm-class Process Design Kit for customers. The A14 PDK milestone allows chip designers to start new projects using TSMC's next-generation manufacturing technology ahead of risk production. The update places TSMC in an advanced position as peers like Intel work on comparable leading-edge process technologies. The A14 1.4nm-class PDK progress matters, but investors should weigh it alongside other Taiwan...",
+   "title": "Taiwan Semiconductor Manufacturing (TSM) Reached Version 0.9 Of Its A14 Process Kit"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://www.fool.com/coverage/better-buy/2026/11/28/broadcom-vs-intel-which-technology-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Broadcom's networking dominance and Intel's costly foundry pivot pull in opposite directions, and the numbers behind each make the choice sharper than it looks.",
+   "title": "Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "88ae1b081789",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/billionaire-steve-cohens-point72-grew-its-microsoft-stake-from-31522-shares-to-2-06-million/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Point72 piled into Microsoft last quarter, yet the move barely registers inside its enormous portfolio. What does a multi-manager giant know about sizing a big AI bet, and what can everyday retirement investors borrow from it?",
+    "tag": "neutral",
+    "title": "Billionaire Steve Cohen\u2019s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/microsoft-ceo-satya-nadella-says-jensen-huang-is-a-unique-talent-but-founders-are-not-gods/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Satya Nadella has a blunt test for any legendary founder, and NVIDIA just took it while Jensen Huang was away. Microsoft also happens to be spreading its chip spending beyond NVIDIA, which makes his praise worth a closer look.",
+    "tag": "neutral",
+    "title": "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are \u2018Not Gods\u2019",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.tikr.com/blog/arm-is-down-25-in-a-month-but-rene-haas-calls-2-billion-in-chip-sales-now-very-achievable?ref=yahoofinance&tlnk=yf-261129-w65w92w6",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysArm stock is down 25% in a month as chip stocks sold off. That\u2019s a smaller drop than NVIDIA\u2019s or Intel\u2019s, even though it also missed on royalties.",
+    "tag": "bad",
+    "title": "Arm Is Down 25% in a Month, but Rene Haas Calls $2 Billion in Chip Sales \u201cNow Very Achievable\u201d",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.fool.com/investing/2026/11/29/a-billionaire-tech-investor-just-made-a-big-bet-on-these-5-ai-stocks/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Lone Pine's Stephen Mandel was aggressively buying shares in Amazon, Meta, TSMC, Alphabet, and Intel in Q3.",
+    "tag": "neutral",
+    "title": "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-reached-120919876.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "Taiwan Semiconductor Manufacturing (NYSE:TSM) released version 0.9 of its A14 1.4nm-class Process Design Kit for customers. The A14 PDK milestone allows chip designers to start new projects using TSMC's next-generation manufacturing technology ahead of risk production. The update places TSMC in an advanced position as peers like Intel work on comparable leading-edge process technologies. The A14 1.4nm-class PDK progress matters, but investors should weigh it alongside other Taiwan...",
+    "tag": "neutral",
+    "title": "Taiwan Semiconductor Manufacturing (TSM) Reached Version 0.9 Of Its A14 Process Kit",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://www.fool.com/coverage/better-buy/2026/11/28/broadcom-vs-intel-which-technology-stock-is-a-better-buy-for-2027/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Broadcom's networking dominance and Intel's costly foundry pivot pull in opposite directions, and the numbers behind each make the choice sharper than it looks.",
+    "tag": "neutral",
+    "title": "Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 2.426,
+  "city": "Santa Clara",
+  "country": "United States",
+  "employees": 81100.0,
+  "forward_pe": 32.097702,
+  "high_52w": 142.35,
+  "industry": "Semiconductors",
+  "long_name": "Intel Corporation",
+  "low_52w": 34.95,
+  "market_cap": 305080991744.0,
+  "profit_margin": -0.20089,
+  "quote_type": "EQUITY",
+  "revenue": 59891998720.0,
+  "revenue_growth": 0.209,
+  "state": "CA",
+  "summary": "Intel Corporation designs, develops, manufactures, markets, sells, and services computing and related end products and services in the United States, Ireland, Israel, and internationally. It operates through three segments: CCG, DCAI, and Intel Foundry. The company offers client computing group products, including client and commercial CPUs, discrete client GPUs, edge computing, and connectivity products; data center and AI products, such as server CPUs, discrete GPUs, and networking products; and semiconductors comprising wafer fabrication, substrates, and other related products and services. It also provides driving assistance and self-driving solutions; and develops and manufactures multi-beam mask writing tools. The company sells its products through sales organizations, distributors, resellers, retailers, and OEM partners. It serves original equipment manufacturers, original design manufacturers, cloud service providers, and other manufacturers and service providers. Intel Corporation has a strategic collaboration with Infosys Limited to develop a multi-layer AI fabric that unifies infrastructure, models, data, applications, and workflows into a composable and agent-ready ecosystem; has a a collaboration with Altera to develop real-time sensor bridge reference solution for Edge and Physical AI industries including healthcare, aerospace and defense, and robotics application. The company was incorporated in 1968 and is headquartered in Santa Clara, California.",
+  "website": "https://www.intel.com",
+  "yahoo_sector": "Technology"
+ }
+}

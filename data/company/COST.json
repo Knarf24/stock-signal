@@ -1,0 +1,235 @@
+{
+ "dividends": [
+  [
+   "2022-02-03",
+   0.79
+  ],
+  [
+   "2022-04-28",
+   0.9
+  ],
+  [
+   "2022-07-28",
+   0.9
+  ],
+  [
+   "2022-10-27",
+   0.9
+  ],
+  [
+   "2023-02-02",
+   0.9
+  ],
+  [
+   "2023-05-04",
+   1.02
+  ],
+  [
+   "2023-08-24",
+   1.02
+  ],
+  [
+   "2023-11-02",
+   1.02
+  ],
+  [
+   "2023-12-27",
+   15.0
+  ],
+  [
+   "2024-02-01",
+   1.02
+  ],
+  [
+   "2024-04-25",
+   1.16
+  ],
+  [
+   "2024-07-26",
+   1.16
+  ],
+  [
+   "2024-11-01",
+   1.16
+  ],
+  [
+   "2025-02-07",
+   1.16
+  ],
+  [
+   "2025-05-02",
+   1.3
+  ],
+  [
+   "2025-08-01",
+   1.3
+  ],
+  [
+   "2025-10-31",
+   1.3
+  ],
+  [
+   "2026-01-30",
+   1.3
+  ],
+  [
+   "2026-05-01",
+   1.47
+  ],
+  [
+   "2026-07-24",
+   1.47
+  ],
+  [
+   "2026-10-30",
+   1.47
+  ],
+  [
+   "2026-11-24",
+   30.0
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada,\u2026",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada, Mexico, Japan, the United Kingdom, Korea, Australia, Taiwan, China, Spain, France, Sweden, Iceland, and New Zealand. It offers merchandise, including sundries, dry groceries, candies, coolers, freezers, liquor, and tobacco; non-food merchandise comprising consumer\u2026"
+ },
+ "news": [
+  {
+   "date": "2026-11-29",
+   "link": "https://www.thestreet.com/retail/costcos-liberal-return-policy-causes-a-major-problem",
+   "source": "TheStreet",
+   "summary": "The warehouse club lets customers return pretty much anything, and that comes with its own set of issues.",
+   "title": "Costco's generous return policy has a major catch"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals",
+   "source": "TheStreet",
+   "summary": "What they\u2019re offering this year comes with a catch most shoppers will miss.",
+   "title": "Apple, Microsoft, and Google share their best Cyber Monday deals"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.thestreet.com/retail/amazon-walmart-and-costco-launch-huge-cyber-monday-sales",
+   "source": "TheStreet",
+   "summary": "Kohl\u2019s, Best Buy, Macy\u2019s, Target, and Staples have their own Cyber Monday offers, with some deals already underway.",
+   "title": "Amazon, Walmart, and Costco launch huge Cyber Monday sales"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-richard-chilton-buying-5-163926089.html",
+   "source": "Insider Monkey",
+   "summary": "Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value investing. Since launching his firm in 1992 with just $5 million, the former Merrill Lynch and Allen & Company veteran has grown his reported U.S. equity portfolio to roughly $3.88 billion [\u2026]",
+   "title": "What Is Billionaire Richard Chilton Buying? His 5 Biggest Stock Holdings"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/costco-stock-could-deliver-another-strong-year-for-shareholders/",
+   "source": "24/7 Wall St.",
+   "summary": "Costco has already outrun Wall Street's price target, and the valuation leaves little room for error. So what would the warehouse giant need to pull off next year to push shares even higher, and what could derail it?",
+   "title": "Costco Stock Could Deliver Another Strong Year for Shareholders"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://www.fool.com/investing/2026/11/28/walmart-and-costco-are-beating-the-sp-500-and-nasdaq-this-year-heres-the-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Instead of Walmart or Costco, the reemergence of Target likely offers higher return potential.",
+   "title": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027."
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "14007ca3c243",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "link": "https://www.thestreet.com/retail/costcos-liberal-return-policy-causes-a-major-problem",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "The warehouse club lets customers return pretty much anything, and that comes with its own set of issues.",
+    "tag": "neutral",
+    "title": "Costco's generous return policy has a major catch",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "What they\u2019re offering this year comes with a catch most shoppers will miss.",
+    "tag": "bad",
+    "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.thestreet.com/retail/amazon-walmart-and-costco-launch-huge-cyber-monday-sales",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "Kohl\u2019s, Best Buy, Macy\u2019s, Target, and Staples have their own Cyber Monday offers, with some deals already underway.",
+    "tag": "good",
+    "title": "Amazon, Walmart, and Costco launch huge Cyber Monday sales",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-richard-chilton-buying-5-163926089.html",
+    "plain": "",
+    "source": "Insider Monkey",
+    "summary": "Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value investing. Since launching his firm in 1992 with just $5 million, the former Merrill Lynch and Allen & Company veteran has grown his reported U.S. equity portfolio to roughly $3.88 billion [\u2026]",
+    "tag": "neutral",
+    "title": "What Is Billionaire Richard Chilton Buying? His 5 Biggest Stock Holdings",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/costco-stock-could-deliver-another-strong-year-for-shareholders/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Costco has already outrun Wall Street's price target, and the valuation leaves little room for error. So what would the warehouse giant need to pull off next year to push shares even higher, and what could derail it?",
+    "tag": "good",
+    "title": "Costco Stock Could Deliver Another Strong Year for Shareholders",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://www.fool.com/investing/2026/11/28/walmart-and-costco-are-beating-the-sp-500-and-nasdaq-this-year-heres-the-better-buy-for-2027/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Instead of Walmart or Costco, the reemergence of Target likely offers higher return potential.",
+    "tag": "neutral",
+    "title": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 0.852,
+  "city": "Issaquah",
+  "country": "United States",
+  "employees": 355000.0,
+  "forward_pe": 43.836197,
+  "high_52w": 1123.67,
+  "industry": "Discount Stores",
+  "long_name": "Costco Wholesale Corporation",
+  "low_52w": 844.06,
+  "market_cap": 486471860224.0,
+  "pe": 52.881023,
+  "profit_margin": 0.03043,
+  "quote_type": "EQUITY",
+  "revenue": 303154003968.0,
+  "revenue_growth": 0.111,
+  "state": "WA",
+  "summary": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada, Mexico, Japan, the United Kingdom, Korea, Australia, Taiwan, China, Spain, France, Sweden, Iceland, and New Zealand. It offers merchandise, including sundries, dry groceries, candies, coolers, freezers, liquor, and tobacco; non-food merchandise comprising consumer electronics, appliances, small electrics, health and beauty aids, hardware, lawn and garden, sporting goods, tires, toys and seasonal, automotive, stamps, tickets, apparel, furniture, domestics, housewares, special order kiosks, and jewelry; and fresh food, such as meat, produce, deli, and bakery products. The company is also involved in warehouse ancillary operations, which include gasoline, pharmacies, food courts, optical, hearing aids, and tire installation centers. In addition, it engages in e-commerce, business centers, travel, and other businesses. Further, the company operates e-commerce sites; and offers branded and private-label products in various categories. The company was formerly known as Costco Companies, Inc. and changed its name to Costco Wholesale Corporation in August 1999. Costco Wholesale Corporation was founded in 1976 and is based in Issaquah, Washington.",
+  "website": "https://www.costco.com",
+  "yahoo_sector": "Consumer Defensive"
+ }
+}

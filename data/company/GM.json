@@ -1,0 +1,215 @@
+{
+ "dividends": [
+  [
+   "2022-08-30",
+   0.09
+  ],
+  [
+   "2022-12-01",
+   0.09
+  ],
+  [
+   "2023-03-02",
+   0.09
+  ],
+  [
+   "2023-06-01",
+   0.09
+  ],
+  [
+   "2023-08-31",
+   0.09
+  ],
+  [
+   "2023-11-30",
+   0.09
+  ],
+  [
+   "2024-02-29",
+   0.12
+  ],
+  [
+   "2024-06-07",
+   0.12
+  ],
+  [
+   "2024-09-06",
+   0.12
+  ],
+  [
+   "2024-12-06",
+   0.12
+  ],
+  [
+   "2025-03-07",
+   0.12
+  ],
+  [
+   "2025-06-06",
+   0.15
+  ],
+  [
+   "2025-09-05",
+   0.15
+  ],
+  [
+   "2025-12-05",
+   0.15
+  ],
+  [
+   "2026-03-06",
+   0.18
+  ],
+  [
+   "2026-06-05",
+   0.18
+  ],
+  [
+   "2026-09-04",
+   0.18
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "General Motors Company designs, builds, and sells trucks, crossovers, cars, and automobile parts worldwide.",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "General Motors Company designs, builds, and sells trucks, crossovers, cars, and automobile parts worldwide. It operates through GM North America, GM International, and GM Financial segments. The company markets its vehicles primarily under the Buick, Cadillac, Chevrolet, GMC, Baojun, and Wuling brand names."
+ },
+ "news": [
+  {
+   "date": "2026-11-28",
+   "link": "https://www.tikr.com/blog/ford-soars-10-in-a-week-on-a-spacecraft-stake-and-pentagon-talks-is-it-time-to-buy?ref=yahoofinance&tlnk=yf-261128-fch9wmwg",
+   "source": "TIKR",
+   "summary": "Key TakeawaysFord stock rose 10% in the week to Nov. 27 on a minority stake in spacecraft maker Revolution Space and reported Pentagon talks alongside General Motors.",
+   "title": "Ford Soars 10% in a Week on a Spacecraft Stake and Pentagon Talks. Is It Time to Buy?"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://finance.yahoo.com/technology/articles/siemens-automation-chief-silicon-valley-101500580.html",
+   "source": "Fortune",
+   "summary": "He counts about 30,000 new industrial projects across the Americas, from food plants to chip fabs, and says factories now compete with Starbucks for workers.",
+   "title": "Siemens\u2019 automation chief on Silicon Valley\u2019s \u2018toxic and self-serving\u2019 AI jobs story and the exciting \u2018greenfield\u2019 era of data centers and factories"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://finance.yahoo.com/economy/policy/articles/u-tariff-wall-stay-ing-081712679.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- U.S. protectionism is becoming increasingly difficult to reverse, with the Trump administration preparing another round of tariffs and legal challenges unlikely to dismantle existing trade barriers, according to ING.",
+   "title": "Is the U.S. tariff wall here to stay? ING weighs in"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.freep.com/story/money/cars/mark-phelan/2026/11/27/detroits-old-boys-network-met-its-match-in-gm-ceo-mary-barra/92853306007/",
+   "source": "Detroit Free Press",
+   "summary": "From GM lifers to self-appointed pundits and garden variety misogynists, Barra\u2019s appointment to CEO in 2014 brought out the worst in a lot of people.",
+   "title": "Detroit\u2019s Old Boys network met its match in General Motors' Mary Barra"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.thedailyupside.com/industries/industrials/pentagon-urges-detroit-to-spread-its-wings-and-fly-into-the-drone-biz/",
+   "source": "The Daily Upside",
+   "summary": "Officials acknowledge the US drone industry doesn\u2019t have enough manufacturing capacity to match this sudden demand.",
+   "title": "Pentagon Urges Detroit to Spread Its Wings and Fly Into the Drone Biz"
+  },
+  {
+   "date": "2026-11-26",
+   "link": "https://www.just-auto.com/news/gm-starts-production-of-the-chevrolet-groove-in-egypt/",
+   "source": "Just Auto",
+   "summary": "The investment for additional manufacturing by GM in Egypt is a win for Cairo.",
+   "title": "GM starts production of the Chevrolet Groove in Egypt"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "bcac243fdb40",
+  "items": [
+   {
+    "date": "2026-11-28",
+    "link": "https://www.tikr.com/blog/ford-soars-10-in-a-week-on-a-spacecraft-stake-and-pentagon-talks-is-it-time-to-buy?ref=yahoofinance&tlnk=yf-261128-fch9wmwg",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysFord stock rose 10% in the week to Nov. 27 on a minority stake in spacecraft maker Revolution Space and reported Pentagon talks alongside General Motors.",
+    "tag": "good",
+    "title": "Ford Soars 10% in a Week on a Spacecraft Stake and Pentagon Talks. Is It Time to Buy?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://finance.yahoo.com/technology/articles/siemens-automation-chief-silicon-valley-101500580.html",
+    "plain": "",
+    "source": "Fortune",
+    "summary": "He counts about 30,000 new industrial projects across the Americas, from food plants to chip fabs, and says factories now compete with Starbucks for workers.",
+    "tag": "neutral",
+    "title": "Siemens\u2019 automation chief on Silicon Valley\u2019s \u2018toxic and self-serving\u2019 AI jobs story and the exciting \u2018greenfield\u2019 era of data centers and factories",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://finance.yahoo.com/economy/policy/articles/u-tariff-wall-stay-ing-081712679.html",
+    "plain": "",
+    "source": "Investing.com",
+    "summary": "Investing.com -- U.S. protectionism is becoming increasingly difficult to reverse, with the Trump administration preparing another round of tariffs and legal challenges unlikely to dismantle existing trade barriers, according to ING.",
+    "tag": "bad",
+    "title": "Is the U.S. tariff wall here to stay? ING weighs in",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.freep.com/story/money/cars/mark-phelan/2026/11/27/detroits-old-boys-network-met-its-match-in-gm-ceo-mary-barra/92853306007/",
+    "plain": "",
+    "source": "Detroit Free Press",
+    "summary": "From GM lifers to self-appointed pundits and garden variety misogynists, Barra\u2019s appointment to CEO in 2014 brought out the worst in a lot of people.",
+    "tag": "neutral",
+    "title": "Detroit\u2019s Old Boys network met its match in General Motors' Mary Barra",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.thedailyupside.com/industries/industrials/pentagon-urges-detroit-to-spread-its-wings-and-fly-into-the-drone-biz/",
+    "plain": "",
+    "source": "The Daily Upside",
+    "summary": "Officials acknowledge the US drone industry doesn\u2019t have enough manufacturing capacity to match this sudden demand.",
+    "tag": "neutral",
+    "title": "Pentagon Urges Detroit to Spread Its Wings and Fly Into the Drone Biz",
+    "why": ""
+   },
+   {
+    "date": "2026-11-26",
+    "link": "https://www.just-auto.com/news/gm-starts-production-of-the-chevrolet-groove-in-egypt/",
+    "plain": "",
+    "source": "Just Auto",
+    "summary": "The investment for additional manufacturing by GM in Egypt is a win for Cairo.",
+    "tag": "good",
+    "title": "GM starts production of the Chevrolet Groove in Egypt",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 1.418,
+  "city": "Detroit",
+  "country": "United States",
+  "employees": 156000.0,
+  "forward_pe": 5.781794,
+  "high_52w": 93.7,
+  "industry": "Auto Manufacturers",
+  "long_name": "General Motors Company",
+  "low_52w": 70.43,
+  "market_cap": 71870406656.0,
+  "pe": 18.643324,
+  "profit_margin": 0.021170001,
+  "quote_type": "EQUITY",
+  "revenue": 186952007680.0,
+  "revenue_growth": 0.029,
+  "state": "MI",
+  "summary": "General Motors Company designs, builds, and sells trucks, crossovers, cars, and automobile parts worldwide. It operates through GM North America, GM International, and GM Financial segments. The company markets its vehicles primarily under the Buick, Cadillac, Chevrolet, GMC, Baojun, and Wuling brand names. In addition, it sells trucks, crossovers, cars, and automobile parts through retail dealers, distributors and dealers, as well as to fleet customers, including daily rental car companies, commercial fleet customers, leasing companies, and governments. Further, the company offers various range of after-sale services through dealer network, such as maintenance, light repairs, collision repairs, vehicle accessories, and extended service warranties. Additionally, it provides automotive financing; and software-enabled services and subscriptions. General Motors Company was founded in 1908 and is based in Detroit, Michigan.",
+  "website": "https://www.gm.com",
+  "yahoo_sector": "Consumer Cyclical"
+ }
+}

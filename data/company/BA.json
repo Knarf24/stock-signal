@@ -1,0 +1,146 @@
+{
+ "dividends": [],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft,\u2026",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space flight and launch systems, and services worldwide. The company operates through three segments: Commercial Airplanes; Defense, Space & Security; and Global Services. The Commercial Airplanes segment develops, produces, and\u2026"
+ },
+ "news": [
+  {
+   "date": "2026-11-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-poised-win-most-210850247.html",
+   "source": "Simply Wall St.",
+   "summary": "Boeing (NYSE:BA) is expected to secure most of Qantas's upcoming long range jet order, according to recent reports. The potential deal would see Qantas replace part of its aging Airbus A380 fleet with new Boeing aircraft as it refreshes long haul capacity. Qantas has framed the planned order as part of a broader fleet modernization effort influenced by fuel costs and industrywide shifts in long haul travel. The expected Qantas long range order tells only part of the story for Boeing's wider...",
+   "title": "Boeing (BA) Is Poised To Win Most Of A Major Long Range Jet Order"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.wsj.com/politics/policy/immigration-crackdown-is-choking-off-the-white-collar-worker-pipeline-02627df8?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "The White House\u2019s efforts to curb work visas and other forms of legal immigration have sent shock waves through the business community.",
+   "title": "Immigration Crackdown Is Choking Off the White-Collar Worker Pipeline"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://247wallst.com/investing/2026/11/27/archer-aviation-is-still-down-18-in-a-month-was-3-the-permanent-floor-for-achr-stock/",
+   "source": "24/7 Wall St.",
+   "summary": "A hard month has left Archer Aviation (NYSE:ACHR) trying to prove that its latest bounce marks a real base. Archer stock is down 18% over the past month to $3.23 in afternoon trading. That price includes a 6% gain from the prior close, which lifts ACHR stock back above a level it lost earlier in [\u2026]",
+   "title": "Archer Aviation Is Still Down 18% in a Month. Was $3 the Permanent Floor for ACHR Stock?"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.tikr.com/blog/boeing-stock-big-funds-buying-selling?ref=yahoofinance&tlnk=yf-261127-7wrwwvqq",
+   "source": "TIKR",
+   "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 6 bought Boeing (BA:NYSE) and 14 sold.",
+   "title": "6 Big Funds Bought Boeing Last Quarter, While 14 Sold. Who\u2019s Right?"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://stocktwits.com/news-articles/markets/equity/ba-noc-rtx-secured-billion-dollar-deals-this-week-but-one-defense-stock-stole-the-limelight-a-look-at-this-week-s-contracts/cNbCpmGR9N8",
+   "source": "Stocktwits",
+   "summary": "Amentum reported a backlog of $48.3 billion at the end of Q4, while earnings came in at $0.71 per share, beating Wall Street\u2019s estimate of $0.66 per share, according to Fiscal.ai.",
+   "title": "BA, NOC, RTX Secured Billion-Dollar Deals This Week But One Defense Stock Stole The Limelight \u2013 A Look At This Week\u2019s Contracts"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/qantas-set-award-boeing-bulk-062523850.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- Qantas Airways is close to selecting Boeing for the bulk of an order for about 20 long-range aircraft, with the Australian carrier also expected to include some Airbus jets, Bloomberg reported on Friday, citing people familiar with the matter.",
+   "title": "Qantas set to award Boeing bulk of 20-jet order, Bloomberg reports"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "1522aca505cc",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-poised-win-most-210850247.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "Boeing (NYSE:BA) is expected to secure most of Qantas's upcoming long range jet order, according to recent reports. The potential deal would see Qantas replace part of its aging Airbus A380 fleet with new Boeing aircraft as it refreshes long haul capacity. Qantas has framed the planned order as part of a broader fleet modernization effort influenced by fuel costs and industrywide shifts in long haul travel. The expected Qantas long range order tells only part of the story for Boeing's wider...",
+    "tag": "good",
+    "title": "Boeing (BA) Is Poised To Win Most Of A Major Long Range Jet Order",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.wsj.com/politics/policy/immigration-crackdown-is-choking-off-the-white-collar-worker-pipeline-02627df8?siteid=yhoof2&yptr=yahoo",
+    "plain": "",
+    "source": "The Wall Street Journal",
+    "summary": "The White House\u2019s efforts to curb work visas and other forms of legal immigration have sent shock waves through the business community.",
+    "tag": "neutral",
+    "title": "Immigration Crackdown Is Choking Off the White-Collar Worker Pipeline",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://247wallst.com/investing/2026/11/27/archer-aviation-is-still-down-18-in-a-month-was-3-the-permanent-floor-for-achr-stock/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A hard month has left Archer Aviation (NYSE:ACHR) trying to prove that its latest bounce marks a real base. Archer stock is down 18% over the past month to $3.23 in afternoon trading. That price includes a 6% gain from the prior close, which lifts ACHR stock back above a level it lost earlier in [\u2026]",
+    "tag": "neutral",
+    "title": "Archer Aviation Is Still Down 18% in a Month. Was $3 the Permanent Floor for ACHR Stock?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.tikr.com/blog/boeing-stock-big-funds-buying-selling?ref=yahoofinance&tlnk=yf-261127-7wrwwvqq",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 6 bought Boeing (BA:NYSE) and 14 sold.",
+    "tag": "neutral",
+    "title": "6 Big Funds Bought Boeing Last Quarter, While 14 Sold. Who\u2019s Right?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://stocktwits.com/news-articles/markets/equity/ba-noc-rtx-secured-billion-dollar-deals-this-week-but-one-defense-stock-stole-the-limelight-a-look-at-this-week-s-contracts/cNbCpmGR9N8",
+    "plain": "",
+    "source": "Stocktwits",
+    "summary": "Amentum reported a backlog of $48.3 billion at the end of Q4, while earnings came in at $0.71 per share, beating Wall Street\u2019s estimate of $0.66 per share, according to Fiscal.ai.",
+    "tag": "neutral",
+    "title": "BA, NOC, RTX Secured Billion-Dollar Deals This Week But One Defense Stock Stole The Limelight \u2013 A Look At This Week\u2019s Contracts",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/qantas-set-award-boeing-bulk-062523850.html",
+    "plain": "",
+    "source": "Investing.com",
+    "summary": "Investing.com -- Qantas Airways is close to selecting Boeing for the bulk of an order for about 20 long-range aircraft, with the Australian carrier also expected to include some Airbus jets, Bloomberg reported on Friday, citing people familiar with the matter.",
+    "tag": "neutral",
+    "title": "Qantas set to award Boeing bulk of 20-jet order, Bloomberg reports",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 1.331,
+  "city": "Arlington",
+  "country": "United States",
+  "employees": 182000.0,
+  "forward_pe": 80.80711,
+  "high_52w": 254.35,
+  "industry": "Aerospace & Defense",
+  "long_name": "The Boeing Company",
+  "low_52w": 155.56,
+  "market_cap": 132529332224.0,
+  "pe": 16.97868,
+  "profit_margin": 0.08066,
+  "quote_type": "EQUITY",
+  "revenue": 94913003520.0,
+  "revenue_growth": 0.039,
+  "state": "VA",
+  "summary": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space flight and launch systems, and services worldwide. The company operates through three segments: Commercial Airplanes; Defense, Space & Security; and Global Services. The Commercial Airplanes segment develops, produces, and markets commercial jet aircraft for passenger and cargo requirements. The Defense, Space & Security segment engages in the research, development, production, and modification of manned and unmanned military aircraft and weapons systems; strategic defense and intelligence systems, which include strategic missile and defense systems, command, control, communications, computers, intelligence, surveillance and reconnaissance, cyber and information solutions, and intelligence systems; and satellite systems, such as government and commercial satellites, and space exploration. The Global Services segment offers products and services, including supply chain and logistics management, engineering, maintenance and modifications, upgrades and conversions, spare parts, pilot and maintenance training systems and services, technical and maintenance documents, and data analytics and digital services to commercial and defense customers. The Boeing Company was incorporated in 1916 and is based in Arlington, Virginia.",
+  "website": "https://www.boeing.com",
+  "yahoo_sector": "Industrials"
+ }
+}

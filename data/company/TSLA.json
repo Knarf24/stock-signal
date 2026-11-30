@@ -1,0 +1,146 @@
+{
+ "dividends": [],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "Tesla, Inc.",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage."
+ },
+ "news": [
+  {
+   "date": "2026-11-30",
+   "link": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/",
+   "source": "Motley Fool",
+   "summary": "Billionaire hedge fund manager Ole Andreas Halvorsen was buying shares of TSMC, Tesla, and Alphabet in Q3.",
+   "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-bullish-move-tesla-new-buys-nvidia-ceo-jensen-huang-congress/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "A SpaceX-Tesla merger is close. Nvidia's Jensen Huang is heading to Capitol Hill.",
+   "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close."
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.thestreet.com/technology/samsung-takes-on-tesla-over-a-2-hour-daily-household-problem",
+   "source": "TheStreet",
+   "summary": "The electronics giant\u2019s newest technology could eventually give Americans something more valuable than another smartphone: their time.",
+   "title": "Samsung takes on Tesla over a 2-hour daily household problem"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html",
+   "source": "Investing.com",
+   "summary": "Investing.com-- SpaceX and Tesla have been in talks about an all-stock combination and could reach an agreement before the end of the year or shortly after, the Wall Street Journal reported on Sunday, citing people familiar with the matter.",
+   "title": "SpaceX and Tesla near all-stock merger deal, WSJ reports"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.fool.com/investing/2026/11/29/if-spacex-buys-tesla-at-a-30-premium-a-10000-tesla-stake-would-turn-into-this-many-spacex-shares/",
+   "source": "Motley Fool",
+   "summary": "The premium that SpaceX is willing to pay will impact the number of shares Tesla shareholders would raise in an all-equity deal.",
+   "title": "If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/technology/ai/articles/tesla-tsla-plans-2027-satellite-020701374.html",
+   "source": "Simply Wall St.",
+   "summary": "Tesla (NasdaqGS:TSLA) plans to equip its vehicles with SpaceX Starlink satellite connectivity as part of its Full Self-Driving roadmap by 2027. The rollout is expected to cover most global markets but will exclude China due to regulatory restrictions on satellite internet services. Starlink integration is intended to provide high bandwidth data links to support Tesla's unsupervised FSD ambitions and over the air capabilities. Tesla's plan to tie Starlink directly into its FSD system is only...",
+   "title": "Tesla (TSLA) Plans 2027 Satellite Connected FSD Rollout Outside China"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "b6aed646db88",
+  "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Billionaire hedge fund manager Ole Andreas Halvorsen was buying shares of TSMC, Tesla, and Alphabet in Q3.",
+    "tag": "neutral",
+    "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
+    "why": ""
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-bullish-move-tesla-new-buys-nvidia-ceo-jensen-huang-congress/?src=A00220&yptr=yahoo",
+    "plain": "",
+    "source": "Investor's Business Daily",
+    "summary": "A SpaceX-Tesla merger is close. Nvidia's Jensen Huang is heading to Capitol Hill.",
+    "tag": "good",
+    "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
+    "why": ""
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.thestreet.com/technology/samsung-takes-on-tesla-over-a-2-hour-daily-household-problem",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "The electronics giant\u2019s newest technology could eventually give Americans something more valuable than another smartphone: their time.",
+    "tag": "neutral",
+    "title": "Samsung takes on Tesla over a 2-hour daily household problem",
+    "why": ""
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html",
+    "plain": "",
+    "source": "Investing.com",
+    "summary": "Investing.com-- SpaceX and Tesla have been in talks about an all-stock combination and could reach an agreement before the end of the year or shortly after, the Wall Street Journal reported on Sunday, citing people familiar with the matter.",
+    "tag": "neutral",
+    "title": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
+    "why": ""
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.fool.com/investing/2026/11/29/if-spacex-buys-tesla-at-a-30-premium-a-10000-tesla-stake-would-turn-into-this-many-spacex-shares/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "The premium that SpaceX is willing to pay will impact the number of shares Tesla shareholders would raise in an all-equity deal.",
+    "tag": "neutral",
+    "title": "If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares",
+    "why": ""
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/technology/ai/articles/tesla-tsla-plans-2027-satellite-020701374.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "Tesla (NasdaqGS:TSLA) plans to equip its vehicles with SpaceX Starlink satellite connectivity as part of its Full Self-Driving roadmap by 2027. The rollout is expected to cover most global markets but will exclude China due to regulatory restrictions on satellite internet services. Starlink integration is intended to provide high bandwidth data links to support Tesla's unsupervised FSD ambitions and over the air capabilities. Tesla's plan to tie Starlink directly into its FSD system is only...",
+    "tag": "neutral",
+    "title": "Tesla (TSLA) Plans 2027 Satellite Connected FSD Rollout Outside China",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 1.743,
+  "city": "Austin",
+  "country": "United States",
+  "employees": 134785.0,
+  "forward_pe": 185.25209,
+  "high_52w": 498.83,
+  "industry": "Auto Manufacturers",
+  "long_name": "Tesla, Inc.",
+  "low_52w": 297.38,
+  "market_cap": 1581103185920.0,
+  "pe": 439.56042,
+  "profit_margin": 0.031070001,
+  "quote_type": "EQUITY",
+  "revenue": 103569997824.0,
+  "revenue_growth": -0.002,
+  "state": "TX",
+  "summary": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as well as sells automotive regulatory credits; and non-warranty maintenance services and collision, automotive insurance services, as well as part sales and retail merchandise sale. It also provides sedans and sport utility vehicles through direct and used vehicle sales, a network of Tesla Superchargers, and in-app upgrades; purchase financing and leasing services; services for electric vehicles through its company-owned service locations and Tesla mobile service technicians; and vehicle limited warranties and extended service plans. In addition, the company engages in the design, manufacture, installation, sale, and leasing of solar energy generation and energy storage products, and related services to residential, commercial, and industrial customers and utilities through its website, stores, and galleries, as well as through a network of channel partners. Further, it provides services and repairs to its energy product customers, including under warranty and extended service plans; and various financing options to its residential customers; lithium-ion battery energy storage products, such as Powerwall and Megapack; energy generation products, including solar panels and solar roof; self-driving development and artificial intelligence software, vehicle control and infotainment software, and battery and powertrain. The company was formerly known as Tesla Motors, Inc. and changed its name to Tesla, Inc. in February 2017. Tesla, Inc. was incorporated in 2003 and is headquartered in Austin, Texas.",
+  "website": "https://www.tesla.com",
+  "yahoo_sector": "Consumer Cyclical"
+ }
+}

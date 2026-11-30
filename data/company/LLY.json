@@ -1,0 +1,227 @@
+{
+ "dividends": [
+  [
+   "2022-02-14",
+   0.98
+  ],
+  [
+   "2022-05-13",
+   0.98
+  ],
+  [
+   "2022-08-12",
+   0.98
+  ],
+  [
+   "2022-11-14",
+   0.98
+  ],
+  [
+   "2023-02-14",
+   1.13
+  ],
+  [
+   "2023-05-12",
+   1.13
+  ],
+  [
+   "2023-08-14",
+   1.13
+  ],
+  [
+   "2023-11-14",
+   1.13
+  ],
+  [
+   "2024-02-14",
+   1.3
+  ],
+  [
+   "2024-05-15",
+   1.3
+  ],
+  [
+   "2024-08-15",
+   1.3
+  ],
+  [
+   "2024-11-15",
+   1.3
+  ],
+  [
+   "2025-02-14",
+   1.5
+  ],
+  [
+   "2025-05-16",
+   1.5
+  ],
+  [
+   "2025-08-15",
+   1.5
+  ],
+  [
+   "2025-11-14",
+   1.5
+  ],
+  [
+   "2026-02-13",
+   1.73
+  ],
+  [
+   "2026-05-15",
+   1.73
+  ],
+  [
+   "2026-08-14",
+   1.73
+  ],
+  [
+   "2026-11-13",
+   1.73
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "Eli Lilly and Company discovers, develops, manufactures, and markets human pharmaceutical products in the United States, Europe, China, Japan, and\u2026",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "Eli Lilly and Company discovers, develops, manufactures, and markets human pharmaceutical products in the United States, Europe, China, Japan, and internationally. The company offers cardiometabolic health products, including Basaglar, Humalog, Humalog Mix 75/25, Humalog U-100, Humalog U-200, Humalog Mix 50/50, insulin lispro, insulin lispro protamine, insulin lispro mix 75/25, Humulin, Humulin 70/30, Humulin N,\u2026"
+ },
+ "news": [
+  {
+   "date": "2026-11-29",
+   "link": "https://www.tikr.com/blog/one-eli-lilly-drug-is-outselling-the-top-ai-lab-on-the-planet-and-it-actually-makes-money?ref=yahoofinance&tlnk=yf-261129-97qp4rfc",
+   "source": "TIKR",
+   "summary": "Key TakeawaysPeter Diamandis says Eli Lilly\u2019s tirzepatide sold $44 billion in 2026\u2019s first nine months, more than Anthropic\u2019s $33. 2 billion.",
+   "title": "One Eli Lilly Drug Is \u201cOutselling the Top AI Lab on the Planet.\u201d And It Actually Makes Money"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/etf/2026/11/29/2-pharmaceutical-etfs-rose-up-to-24-62-over-the-past-year-and-one-has-gained-75-8-over-five/",
+   "source": "24/7 Wall St.",
+   "summary": "Two pharma funds crushed the S&P 500 this year, yet only one kept pace over the long haul. The split comes down to how each fund treats Eli Lilly and a crowd of smaller drug developers.",
+   "title": "2 Pharmaceutical ETFs Rose Up to 24.62% Over the Past Year, and One Has Gained 75.8% Over Five"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://finance.yahoo.com/healthcare/articles/5-best-healthcare-stocks-buy-123720741.html",
+   "source": "Insider Monkey",
+   "summary": "U.S. healthcare spending kept rising in 2026 as federal policy changed insurance coverage and prescription drug pricing. The Centers for Medicare & Medicaid Services\u2019 actuaries project that U.S. healthcare spending grew 6.3% in 2026, down from an estimated 7.3% in 2025. They also expect 3.7 million fewer people to buy insurance directly in 2026, largely [\u2026]",
+   "title": "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.fool.com/investing/2026/11/29/prediction-this-will-be-eli-lilly-s-next-growth-area/",
+   "source": "Motley Fool",
+   "summary": "Eli Lilly\u2019s next leg of growth may come from cancer drugs.",
+   "title": "Prediction: This Will Be Eli Lilly\u2019s Next Growth Area"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://www.fool.com/coverage/better-buy/2026/11/28/eli-lilly-vs-pfizer-which-healthcare-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Eli Lilly's 45.5% revenue jump and Pfizer's 9.3x forward P/E frame a sharp contrast, with valuation doing much of the talking.",
+   "title": "Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://247wallst.com/investing/2026/11/28/the-bull-case-for-eli-lilly-stock-goes-beyond-zepbound-and-mounjaro/",
+   "source": "24/7 Wall St.",
+   "summary": "Weight-loss blockbusters get the headlines, but Lilly's fastest growth is coming from drugs most investors never mention. A record high, a guidance raise, and a pricing squeeze set up a high-stakes question about what comes next.",
+   "title": "The Bull Case for Eli Lilly Stock Goes Beyond Zepbound and Mounjaro"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "45bf346298f5",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "link": "https://www.tikr.com/blog/one-eli-lilly-drug-is-outselling-the-top-ai-lab-on-the-planet-and-it-actually-makes-money?ref=yahoofinance&tlnk=yf-261129-97qp4rfc",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysPeter Diamandis says Eli Lilly\u2019s tirzepatide sold $44 billion in 2026\u2019s first nine months, more than Anthropic\u2019s $33. 2 billion.",
+    "tag": "neutral",
+    "title": "One Eli Lilly Drug Is \u201cOutselling the Top AI Lab on the Planet.\u201d And It Actually Makes Money",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/etf/2026/11/29/2-pharmaceutical-etfs-rose-up-to-24-62-over-the-past-year-and-one-has-gained-75-8-over-five/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Two pharma funds crushed the S&P 500 this year, yet only one kept pace over the long haul. The split comes down to how each fund treats Eli Lilly and a crowd of smaller drug developers.",
+    "tag": "neutral",
+    "title": "2 Pharmaceutical ETFs Rose Up to 24.62% Over the Past Year, and One Has Gained 75.8% Over Five",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://finance.yahoo.com/healthcare/articles/5-best-healthcare-stocks-buy-123720741.html",
+    "plain": "",
+    "source": "Insider Monkey",
+    "summary": "U.S. healthcare spending kept rising in 2026 as federal policy changed insurance coverage and prescription drug pricing. The Centers for Medicare & Medicaid Services\u2019 actuaries project that U.S. healthcare spending grew 6.3% in 2026, down from an estimated 7.3% in 2025. They also expect 3.7 million fewer people to buy insurance directly in 2026, largely [\u2026]",
+    "tag": "neutral",
+    "title": "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.fool.com/investing/2026/11/29/prediction-this-will-be-eli-lilly-s-next-growth-area/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Eli Lilly\u2019s next leg of growth may come from cancer drugs.",
+    "tag": "good",
+    "title": "Prediction: This Will Be Eli Lilly\u2019s Next Growth Area",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://www.fool.com/coverage/better-buy/2026/11/28/eli-lilly-vs-pfizer-which-healthcare-stock-is-a-better-buy-for-2027/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Eli Lilly's 45.5% revenue jump and Pfizer's 9.3x forward P/E frame a sharp contrast, with valuation doing much of the talking.",
+    "tag": "good",
+    "title": "Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://247wallst.com/investing/2026/11/28/the-bull-case-for-eli-lilly-stock-goes-beyond-zepbound-and-mounjaro/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Weight-loss blockbusters get the headlines, but Lilly's fastest growth is coming from drugs most investors never mention. A record high, a guidance raise, and a pricing squeeze set up a high-stakes question about what comes next.",
+    "tag": "mixed",
+    "title": "The Bull Case for Eli Lilly Stock Goes Beyond Zepbound and Mounjaro",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 0.389,
+  "city": "Indianapolis",
+  "country": "United States",
+  "employees": 50000.0,
+  "forward_pe": 27.260105,
+  "high_52w": 1475.25,
+  "industry": "Drug Manufacturers - General",
+  "long_name": "Eli Lilly and Company",
+  "low_52w": 850.51,
+  "market_cap": 1240255561728.0,
+  "pe": 45.19247,
+  "profit_margin": 0.31898,
+  "quote_type": "EQUITY",
+  "revenue": 86461997056.0,
+  "revenue_growth": 0.386,
+  "state": "IN",
+  "summary": "Eli Lilly and Company discovers, develops, manufactures, and markets human pharmaceutical products in the United States, Europe, China, Japan, and internationally. The company offers cardiometabolic health products, including Basaglar, Humalog, Humalog Mix 75/25, Humalog U-100, Humalog U-200, Humalog Mix 50/50, insulin lispro, insulin lispro protamine, insulin lispro mix 75/25, Humulin, Humulin 70/30, Humulin N, Humulin R, Humulin U-500 for diabetes; Jardiance, Mounjaro, and Trulicity for type 2 diabetes; and Zepbound for obesity. It also provides oncology products, such as Cyramza for the second-line treatment of gastric cancer or gastro-esophageal junction adenocarcinoma; Erbitux for colorectal cancers and head and neck cancers; Inluriyo for breast cancer; Jaypirca for chronic lymphocytic leukemia or small lymphocytic lymphoma; Retevmo for the treatment of metastatic NSCLC; TYVYT for classic hodgkin's lymphoma; and Verzenio for breast cancer. In addition, the company offers immunology products, which include Ebglyss; Olumiant; Omvoh; and Taltz. Further, it provides Emgality for migraine prevention and episodic cluster headache; and Kisubla for symptomatic Alzheimer's disease. The company has collaborations with Boehringer Ingelheim Pharmaceuticals, Inc. for the Jardiance product family; and F. Hoffmann-La Roche Ltd and Genentech, Inc. for lebrikizumab, as well as license agreements with Almirall, S.A. for Ebglyss; and Chugai Pharmaceutical Co., Ltd for orforglipron; strategic collaboration with Ascidian Therapeutics for development of therapies for undisclosed monogenic kidney diseases; BioArctic AB (publ) for new treatment; QurCan Therapeutics Inc for development of PLNP-enabled genetic medicine therapeutics for the treatment of central nervous system and peripheral nervous system; and Abbisko Therapeutics for discovery and development of medicines across multiple targets. The company was founded in 1876 and is headquartered in Indianapolis, Indiana.",
+  "website": "https://www.lilly.com",
+  "yahoo_sector": "Healthcare"
+ }
+}

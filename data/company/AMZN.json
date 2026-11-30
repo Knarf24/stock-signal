@@ -1,0 +1,146 @@
+{
+ "dividends": [],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "Amazon.com, Inc.",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS)."
+ },
+ "news": [
+  {
+   "date": "2026-11-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nflx-amzn-dis-skyd-stocks-uk-bbc-license-fee-streaming-subscribers/cNR4TWWR9nw",
+   "source": "Stocktwits",
+   "summary": "The U.K. government is reviewing BBC funding as viewing habits shift toward streaming.",
+   "title": "NFLX, AMZN, DIS, SKYD Stocks In Focus: UK Could Reportedly Make Netflix And Amazon Prime Subscribers Pay BBC License Fee"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr",
+   "source": "Stocktwits",
+   "summary": "Anthropic and OpenAI are major users for Amazon\u2019s Trainium chips, while Pinterest, Uber and Nasdaq have emerged as corporate customers, Bloomberg reported.",
+   "title": "Amazon Prepares To Sell Its AI Chips To External Customers \u2013 Here\u2019s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.fool.com/coverage/better-buy/2026/11/29/amazon-vs-walmart-where-would-you-invest-usd1-000-today/",
+   "source": "Motley Fool",
+   "summary": "Amazon dominates cloud computing but is spending aggressively on AI, while Walmart's store network and grocery business anchor its retail reach but bring about its own set of challenges.",
+   "title": "Amazon vs. Walmart: Where Would You Invest $1,000 Today?"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target",
+   "source": "TheStreet",
+   "summary": "Some retailers offer more time, and some have gotten stricter due to return fraud.",
+   "title": "Walmart, Amazon, and Target set holiday returns policies"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-officially-1-stock-232158334.html",
+   "source": "Insider Monkey",
+   "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Amazon (AMZN) ranks #1. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street fully prices [\u2026]",
+   "title": "Amazon (AMZN) is Officially the #1 Stock Among Hedge Funds"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.thestreet.com/entertainment/amazon-owns-james-bond-so-why-does-007-keep-leaving-prime-video",
+   "source": "TheStreet",
+   "summary": "Amazon paid billions for 007, yet Prime members keep losing him. The reason is deliberate, and it costs you.",
+   "title": "Amazon owns James Bond, so why does 007 keep leaving Prime Video?"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "09524ba17500",
+  "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/nflx-amzn-dis-skyd-stocks-uk-bbc-license-fee-streaming-subscribers/cNR4TWWR9nw",
+    "plain": "",
+    "source": "Stocktwits",
+    "summary": "The U.K. government is reviewing BBC funding as viewing habits shift toward streaming.",
+    "tag": "neutral",
+    "title": "NFLX, AMZN, DIS, SKYD Stocks In Focus: UK Could Reportedly Make Netflix And Amazon Prime Subscribers Pay BBC License Fee",
+    "why": ""
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr",
+    "plain": "",
+    "source": "Stocktwits",
+    "summary": "Anthropic and OpenAI are major users for Amazon\u2019s Trainium chips, while Pinterest, Uber and Nasdaq have emerged as corporate customers, Bloomberg reported.",
+    "tag": "neutral",
+    "title": "Amazon Prepares To Sell Its AI Chips To External Customers \u2013 Here\u2019s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
+    "why": ""
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.fool.com/coverage/better-buy/2026/11/29/amazon-vs-walmart-where-would-you-invest-usd1-000-today/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Amazon dominates cloud computing but is spending aggressively on AI, while Walmart's store network and grocery business anchor its retail reach but bring about its own set of challenges.",
+    "tag": "neutral",
+    "title": "Amazon vs. Walmart: Where Would You Invest $1,000 Today?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "Some retailers offer more time, and some have gotten stricter due to return fraud.",
+    "tag": "neutral",
+    "title": "Walmart, Amazon, and Target set holiday returns policies",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-officially-1-stock-232158334.html",
+    "plain": "",
+    "source": "Insider Monkey",
+    "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Amazon (AMZN) ranks #1. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street fully prices [\u2026]",
+    "tag": "neutral",
+    "title": "Amazon (AMZN) is Officially the #1 Stock Among Hedge Funds",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.thestreet.com/entertainment/amazon-owns-james-bond-so-why-does-007-keep-leaving-prime-video",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "Amazon paid billions for 007, yet Prime members keep losing him. The reason is deliberate, and it costs you.",
+    "tag": "neutral",
+    "title": "Amazon owns James Bond, so why does 007 keep leaving Prime Video?",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 1.503,
+  "city": "Seattle",
+  "country": "United States",
+  "employees": 1638000.0,
+  "forward_pe": 23.258112,
+  "high_52w": 287.2,
+  "industry": "Internet Retail",
+  "long_name": "Amazon.com, Inc.",
+  "low_52w": 196.0,
+  "market_cap": 2747834564608.0,
+  "pe": 20.54325,
+  "profit_margin": 0.16900998,
+  "quote_type": "EQUITY",
+  "revenue": 797455024128.0,
+  "revenue_growth": 0.121,
+  "state": "WA",
+  "summary": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS). It also manufactures and sells electronic devices, including Kindle, fire tablets, fire TVs, echo, ring, blink, and eero; and develops and produces media content. In addition, the company offers programs that enable sellers to sell their products in its stores; and programs that allow authors, independent publishers, musicians, filmmakers, Twitch streamers, skill and app developers, and others to publish and sell content. Further, it provides compute, storage, Artificial intelligence, database, analytics, machine learning, and other services, as well as advertising services through programs, such as sponsored ads, display, and video advertising. Additionally, the company offers Amazon Prime, a membership program. The company's products offered through its stores include merchandise and content purchased for resale and products offered by third-party sellers. It serves consumers, sellers, developers, enterprises, content creators, advertisers, and employees. The company was incorporated in 1994 and is headquartered in Seattle, Washington.",
+  "website": "https://www.amazon.com",
+  "yahoo_sector": "Consumer Cyclical"
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "dividends": [
+  [
+   "2023-07-14",
+   0.1
+  ],
+  [
+   "2023-10-11",
+   0.1
+  ],
+  [
+   "2024-02-23",
+   0.1
+  ],
+  [
+   "2024-05-13",
+   0.1
+  ],
+  [
+   "2024-07-30",
+   0.15
+  ],
+  [
+   "2024-10-10",
+   0.15
+  ],
+  [
+   "2025-02-27",
+   0.15
+  ],
+  [
+   "2025-05-13",
+   0.15
+  ],
+  [
+   "2025-07-31",
+   0.188
+  ],
+  [
+   "2025-10-16",
+   0.188
+  ],
+  [
+   "2026-02-26",
+   0.188
+  ],
+  [
+   "2026-05-14",
+   0.188
+  ],
+  [
+   "2026-07-09",
+   0.215
+  ],
+  [
+   "2026-10-15",
+   0.215
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "Delta Air Lines, Inc.",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "Delta Air Lines, Inc. provides scheduled air transportation for passengers and cargo in the United States and internationally. The company operates through two segments, Airline and Refinery."
+ },
+ "news": [
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/delta-ceo-said-fixing-air-traffic-control-is-more-important-than-any-ai-data-center/",
+   "source": "24/7 Wall St.",
+   "summary": "A flight Delta launched in the 1950s now takes longer than it did back then, and the airline's CEO says Washington is ignoring the reason why. Fuel costs, a nationwide ground stop, and a sizable funding request raise the stakes.",
+   "title": "Delta CEO Said Fixing Air Traffic Control Is More Important Than Any AI Data Center"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.trefis.com/stock/aal/articles/629366/can-american-airlines-stock-jump-40/2026-11-27",
+   "source": "Trefis",
+   "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
+   "title": "Can American Airlines Stock Jump 40%?"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/kyndryl-hermes-international-highlighted-zacks-070900516.html",
+   "source": "Zacks",
+   "summary": "Kyndryl's rising earnings estimates and attractive valuation fuel upside hopes, while Hermes faces slowing sales growth and mounting earnings pressure.",
+   "title": "Kyndryl and Hermes International have been highlighted as Zacks Bull and Bear of the Day"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.tikr.com/blog/skywest-is-the-real-loser-in-the-u-s-duty-on-embraer-jets?ref=yahoofinance&tlnk=yf-261127-r5954rx5",
+   "source": "TIKR",
+   "summary": "Key TakeawaysThe U. S. proposed a 10% duty on finished Brazilian aircraft, which could hit Embraer\u2019s E175s as soon as January.",
+   "title": "SkyWest Is the Real Loser in the U.S. Duty on Embraer Jets"
+  },
+  {
+   "date": "2026-11-26",
+   "link": "https://www.thestreet.com/travel/another-holiday-airline-beond-cancels-all-flights-until-2027",
+   "source": "TheStreet",
+   "summary": "Holiday airline BeOnd has once again pushed back the restart of its flights.",
+   "title": "Another holiday airline cancels all flights until 2027"
+  },
+  {
+   "date": "2026-11-26",
+   "link": "https://finance.yahoo.com/technology/ai/articles/airline-ceo-sees-ai-signal-153848669.html",
+   "source": "GuruFocus.com",
+   "summary": "A largely overlooked business could become increasingly lucrative.",
+   "title": "An Airline CEO Sees an AI Signal Wall Street May Be Missing"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "ea41307d42d1",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/delta-ceo-said-fixing-air-traffic-control-is-more-important-than-any-ai-data-center/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A flight Delta launched in the 1950s now takes longer than it did back then, and the airline's CEO says Washington is ignoring the reason why. Fuel costs, a nationwide ground stop, and a sizable funding request raise the stakes.",
+    "tag": "neutral",
+    "title": "Delta CEO Said Fixing Air Traffic Control Is More Important Than Any AI Data Center",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.trefis.com/stock/aal/articles/629366/can-american-airlines-stock-jump-40/2026-11-27",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
+    "tag": "good",
+    "title": "Can American Airlines Stock Jump 40%?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/kyndryl-hermes-international-highlighted-zacks-070900516.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Kyndryl's rising earnings estimates and attractive valuation fuel upside hopes, while Hermes faces slowing sales growth and mounting earnings pressure.",
+    "tag": "good",
+    "title": "Kyndryl and Hermes International have been highlighted as Zacks Bull and Bear of the Day",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.tikr.com/blog/skywest-is-the-real-loser-in-the-u-s-duty-on-embraer-jets?ref=yahoofinance&tlnk=yf-261127-r5954rx5",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysThe U. S. proposed a 10% duty on finished Brazilian aircraft, which could hit Embraer\u2019s E175s as soon as January.",
+    "tag": "neutral",
+    "title": "SkyWest Is the Real Loser in the U.S. Duty on Embraer Jets",
+    "why": ""
+   },
+   {
+    "date": "2026-11-26",
+    "link": "https://www.thestreet.com/travel/another-holiday-airline-beond-cancels-all-flights-until-2027",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "Holiday airline BeOnd has once again pushed back the restart of its flights.",
+    "tag": "neutral",
+    "title": "Another holiday airline cancels all flights until 2027",
+    "why": ""
+   },
+   {
+    "date": "2026-11-26",
+    "link": "https://finance.yahoo.com/technology/ai/articles/airline-ceo-sees-ai-signal-153848669.html",
+    "plain": "",
+    "source": "GuruFocus.com",
+    "summary": "A largely overlooked business could become increasingly lucrative.",
+    "tag": "neutral",
+    "title": "An Airline CEO Sees an AI Signal Wall Street May Be Missing",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 1.421,
+  "city": "Atlanta",
+  "country": "United States",
+  "employees": 100000.0,
+  "forward_pe": 11.51096,
+  "high_52w": 95.68,
+  "industry": "Airlines",
+  "long_name": "Delta Air Lines, Inc.",
+  "low_52w": 55.28,
+  "market_cap": 55804129280.0,
+  "pe": 16.93014,
+  "profit_margin": 0.04581,
+  "quote_type": "EQUITY",
+  "revenue": 71799996416.0,
+  "revenue_growth": 0.211,
+  "state": "GA",
+  "summary": "Delta Air Lines, Inc. provides scheduled air transportation for passengers and cargo in the United States and internationally. The company operates through two segments, Airline and Refinery. Its domestic network centered on core hubs in Atlanta, Detroit, Minneapolis-St. Paul, and Salt Lake City, as well as coastal hub positions in Boston, Los Angeles, New York-LaGuardia, New York-JFK, and Seattle; and international network centered on hubs and market presence in Amsterdam, Bogota, Lima, Mexico City, London-Heathrow, Paris-Charles de Gaulle, Santiago (Chile), Sao Paulo, Seoul-Incheon, and Tokyo. It also provides aircraft maintenance and engineering support, repair, and overhaul services; and vacation packages. The company operates through a fleet of approximately 1,314 aircraft. Delta Air Lines, Inc. was founded in 1924 and is headquartered in Atlanta, Georgia.",
+  "website": "https://www.delta.com",
+  "yahoo_sector": "Industrials"
+ }
+}

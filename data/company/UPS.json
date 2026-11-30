@@ -1,0 +1,227 @@
+{
+ "dividends": [
+  [
+   "2022-02-18",
+   1.52
+  ],
+  [
+   "2022-05-13",
+   1.52
+  ],
+  [
+   "2022-08-12",
+   1.52
+  ],
+  [
+   "2022-11-10",
+   1.52
+  ],
+  [
+   "2023-02-17",
+   1.62
+  ],
+  [
+   "2023-05-12",
+   1.62
+  ],
+  [
+   "2023-08-11",
+   1.62
+  ],
+  [
+   "2023-11-10",
+   1.62
+  ],
+  [
+   "2024-02-16",
+   1.63
+  ],
+  [
+   "2024-05-10",
+   1.63
+  ],
+  [
+   "2024-08-19",
+   1.63
+  ],
+  [
+   "2024-11-18",
+   1.63
+  ],
+  [
+   "2025-02-18",
+   1.64
+  ],
+  [
+   "2025-05-19",
+   1.64
+  ],
+  [
+   "2025-08-18",
+   1.64
+  ],
+  [
+   "2025-11-17",
+   1.64
+  ],
+  [
+   "2026-02-17",
+   1.64
+  ],
+  [
+   "2026-05-18",
+   1.64
+  ],
+  [
+   "2026-08-17",
+   1.64
+  ],
+  [
+   "2026-11-16",
+   1.64
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "United Parcel Service, Inc., a package delivery and logistics provider, offers transportation and delivery services.",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "United Parcel Service, Inc., a package delivery and logistics provider, offers transportation and delivery services. It operates through two segments, U.S. Domestic Package and International Package."
+ },
+ "news": [
+  {
+   "date": "2026-11-30",
+   "link": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target",
+   "source": "TheStreet",
+   "summary": "Some retailers offer more time, and some have gotten stricter due to return fraud.",
+   "title": "Walmart, Amazon, and Target set holiday returns policies"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/missed-united-parcel-services-run-011133265.html",
+   "source": "Simply Wall St.",
+   "summary": "If you only read the headlines about Amazon building out its own logistics and UPS cutting volumes, you might expect United Parcel Service shareholders to have had a rough ride. Investors who held United Parcel Service over the past year are up 25.0%, including dividends. If you had been deciding on 27 November 2025, with trade policy questions and rising costs on the table, what exactly pointed to this outcome rather than a much tougher one? United Parcel Service has already moved. Pinpoint...",
+   "title": "Missed United Parcel Service's Run? What Holders Had To Believe"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/raised-2026-outlook-require-action-110947434.html",
+   "source": "Simply Wall St.",
+   "summary": "United Parcel Service raised its full year 2026 revenue outlook to about US$92.6b and adjusted operating profit guidance to US$8.75b after reporting third quarter revenue of US$22.85b across all three units and a 2.9% decline in adjusted earnings. Management highlighted premium services, healthcare logistics and efficiency programs such as Network Reconfiguration and Efficiency Reimagined as key drivers of higher revenue per piece and expected cost benefits, supported by plans to acquire...",
+   "title": "Should Raised 2026 Outlook Require Action From UPS Investors?"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/fedex-fdx-0-3-since-153014225.html",
+   "source": "Zacks",
+   "summary": "FedEx (FDX) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+   "title": "FedEx (FDX) Up 0.3% Since Last Earnings Report: Can It Continue?"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://247wallst.com/investing/2026/11/27/3-value-priced-high-yield-dividend-stocks-to-buy-in-december/",
+   "source": "24/7 Wall St.",
+   "summary": "A casino landlord, a fund giant and a parcel carrier all pay generous dividends from real cash flow, yet investors have marked each one down. Which risk is worth taking for retirement income, and which could bite?",
+   "title": "3 Value-Priced High-Yield Dividend Stocks to Buy in December"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.barrons.com/articles/stock-market-open-closed-today-black-friday-hours-banks-post-office-383c6bb5?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "A while lot of businesses are open on Black Friday but what about the stock market?",
+   "title": "Is the Stock Market Open Today? Here Are the Trading Hours for Black Friday."
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "eb392ddf4e7e",
+  "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "Some retailers offer more time, and some have gotten stricter due to return fraud.",
+    "tag": "neutral",
+    "title": "Walmart, Amazon, and Target set holiday returns policies",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/missed-united-parcel-services-run-011133265.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "If you only read the headlines about Amazon building out its own logistics and UPS cutting volumes, you might expect United Parcel Service shareholders to have had a rough ride. Investors who held United Parcel Service over the past year are up 25.0%, including dividends. If you had been deciding on 27 November 2025, with trade policy questions and rising costs on the table, what exactly pointed to this outcome rather than a much tougher one? United Parcel Service has already moved. Pinpoint...",
+    "tag": "neutral",
+    "title": "Missed United Parcel Service's Run? What Holders Had To Believe",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/raised-2026-outlook-require-action-110947434.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "United Parcel Service raised its full year 2026 revenue outlook to about US$92.6b and adjusted operating profit guidance to US$8.75b after reporting third quarter revenue of US$22.85b across all three units and a 2.9% decline in adjusted earnings. Management highlighted premium services, healthcare logistics and efficiency programs such as Network Reconfiguration and Efficiency Reimagined as key drivers of higher revenue per piece and expected cost benefits, supported by plans to acquire...",
+    "tag": "good",
+    "title": "Should Raised 2026 Outlook Require Action From UPS Investors?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/fedex-fdx-0-3-since-153014225.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "FedEx (FDX) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+    "tag": "neutral",
+    "title": "FedEx (FDX) Up 0.3% Since Last Earnings Report: Can It Continue?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://247wallst.com/investing/2026/11/27/3-value-priced-high-yield-dividend-stocks-to-buy-in-december/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A casino landlord, a fund giant and a parcel carrier all pay generous dividends from real cash flow, yet investors have marked each one down. Which risk is worth taking for retirement income, and which could bite?",
+    "tag": "neutral",
+    "title": "3 Value-Priced High-Yield Dividend Stocks to Buy in December",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.barrons.com/articles/stock-market-open-closed-today-black-friday-hours-banks-post-office-383c6bb5?siteid=yhoof2&yptr=yahoo",
+    "plain": "",
+    "source": "Barrons.com",
+    "summary": "A while lot of businesses are open on Black Friday but what about the stock market?",
+    "tag": "neutral",
+    "title": "Is the Stock Market Open Today? Here Are the Trading Hours for Black Friday.",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 0.948,
+  "city": "Atlanta",
+  "country": "United States",
+  "employees": 460000.0,
+  "forward_pe": 13.912254,
+  "high_52w": 122.41,
+  "industry": "Integrated Freight & Logistics",
+  "long_name": "United Parcel Service, Inc.",
+  "low_52w": 91.56,
+  "market_cap": 95900991488.0,
+  "pe": 21.494276,
+  "profit_margin": 0.0484,
+  "quote_type": "EQUITY",
+  "revenue": 91367997440.0,
+  "revenue_growth": 0.067,
+  "state": "GA",
+  "summary": "United Parcel Service, Inc., a package delivery and logistics provider, offers transportation and delivery services. It operates through two segments, U.S. Domestic Package and International Package. The U.S. Domestic Package segment offers time-definite delivery services for express letters, documents, packages and palletized freight through air and ground services. The International Package segment provides small package operations in Europe, the Middle East and Africa, Canada and Latin America, and Asia. The company offers a range of guaranteed day- and time-definite international transportation services; day-definite services; cross-border ground package delivery; contract-only, e-commerce solutions for non-urgent, and cross-border shipments; and international service for urgent and palletized shipments. It also provides international air and ocean freight forwarding, contract logistics, customs brokerage and insurance, mail services, healthcare logistics, distribution, and post-sales services. United Parcel Service, Inc. was founded in 1907 and is headquartered in Atlanta, Georgia.",
+  "website": "https://www.ups.com",
+  "yahoo_sector": "Industrials"
+ }
+}

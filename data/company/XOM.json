@@ -1,0 +1,227 @@
+{
+ "dividends": [
+  [
+   "2022-02-09",
+   0.88
+  ],
+  [
+   "2022-05-12",
+   0.88
+  ],
+  [
+   "2022-08-11",
+   0.88
+  ],
+  [
+   "2022-11-14",
+   0.91
+  ],
+  [
+   "2023-02-13",
+   0.91
+  ],
+  [
+   "2023-05-15",
+   0.91
+  ],
+  [
+   "2023-08-15",
+   0.91
+  ],
+  [
+   "2023-11-14",
+   0.95
+  ],
+  [
+   "2024-02-13",
+   0.95
+  ],
+  [
+   "2024-05-14",
+   0.95
+  ],
+  [
+   "2024-08-15",
+   0.95
+  ],
+  [
+   "2024-11-14",
+   0.99
+  ],
+  [
+   "2025-02-12",
+   0.99
+  ],
+  [
+   "2025-05-15",
+   0.99
+  ],
+  [
+   "2025-08-15",
+   0.99
+  ],
+  [
+   "2025-11-14",
+   1.03
+  ],
+  [
+   "2026-02-12",
+   1.03
+  ],
+  [
+   "2026-05-15",
+   1.03
+  ],
+  [
+   "2026-08-17",
+   1.03
+  ],
+  [
+   "2026-11-16",
+   1.07
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "ExxonMobil Holdings Corporation engages in the exploration and production of crude oil and natural gas in the United States, Canada, and internationally.",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "ExxonMobil Holdings Corporation engages in the exploration and production of crude oil and natural gas in the United States, Canada, and internationally. The company operates through Upstream, Energy Products, Chemical Products, and Specialty Products segments. Its Upstream segment explores for and produces crude oil and natural gas."
+ },
+ "news": [
+  {
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-australian-dividend-stocks-yield-001324151.html",
+   "source": "Simply Wall St.",
+   "summary": "Central banks around the world are talking about further interest rate hikes as they try to keep inflation in check, which puts every income stream under a brighter spotlight. Reliable Australian dividend stocks can appear more attractive when cash rates and bond yields move. This article walks through three large, long established dividend growers from our screener that combine size, consistency and payout discipline for investors who want income without chasing headlines. The three dividend...",
+   "title": "3 Australian Dividend Stocks With Yield Up To 3%"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/heres-how-much-you-need-in-dividend-stocks-to-cover-5000-or-10000-in-annual-property-taxes/",
+   "source": "24/7 Wall St.",
+   "summary": "A paid-off house still sends a bill every year, and it never stops growing. Some dividend stocks can cover it with room to spare, but the cheapest route to that income carries a catch that could cost you more than the tax itself.",
+   "title": "Here\u2019s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://247wallst.com/personal-finance/2026/11/28/what-size-portfolio-replaces-a-130000-salary-with-dividends-at-67/",
+   "source": "24/7 Wall St.",
+   "summary": "Quitting a $130,000 job at 67 feels like stepping off a ledge, and the yield you chase changes how far you fall. One tempting number shrinks the price tag fast, but it hides a trap that can quietly erode your nest egg.",
+   "title": "What Size Portfolio Replaces a $130,000 Salary With Dividends at 67?"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://247wallst.com/investing/2026/11/28/exxon-stock-is-on-pace-for-its-worst-month-since-march-2020/",
+   "source": "24/7 Wall St.",
+   "summary": "Exxon doubled its quarterly earnings, generates heavy free cash flow and carries almost no debt, yet its shares keep sliding from a record high. One Monday close could decide how this month's drop gets remembered.",
+   "title": "Exxon Stock Is on Pace for Its Worst Month Since March 2020"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.barchart.com/story/news/9035874/how-is-exxonmobils-stock-performance-compared-to-other-oil-gas-stocks",
+   "source": "Barchart",
+   "summary": "ExxonMobil has outperformed its oil & gas peers over the past three months.",
+   "title": "How Is ExxonMobil\u2019s Stock Performance Compared to Other Oil & Gas Stocks"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://finance.yahoo.com/energy/articles/xom-boosts-angola-prospects-kizomba-171600732.html",
+   "source": "Zacks",
+   "summary": "ExxonMobil strengthens its Angola prospects with a $4 billion investment in Block 15 and a new hydrocarbon discovery, unlocking long-term production opportunities.",
+   "title": "XOM Boosts Angola Prospects With Kizomba Redevelopment & New Discovery"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "a7f8e159df75",
+  "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/3-australian-dividend-stocks-yield-001324151.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "Central banks around the world are talking about further interest rate hikes as they try to keep inflation in check, which puts every income stream under a brighter spotlight. Reliable Australian dividend stocks can appear more attractive when cash rates and bond yields move. This article walks through three large, long established dividend growers from our screener that combine size, consistency and payout discipline for investors who want income without chasing headlines. The three dividend...",
+    "tag": "neutral",
+    "title": "3 Australian Dividend Stocks With Yield Up To 3%",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/heres-how-much-you-need-in-dividend-stocks-to-cover-5000-or-10000-in-annual-property-taxes/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A paid-off house still sends a bill every year, and it never stops growing. Some dividend stocks can cover it with room to spare, but the cheapest route to that income carries a catch that could cost you more than the tax itself.",
+    "tag": "neutral",
+    "title": "Here\u2019s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://247wallst.com/personal-finance/2026/11/28/what-size-portfolio-replaces-a-130000-salary-with-dividends-at-67/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Quitting a $130,000 job at 67 feels like stepping off a ledge, and the yield you chase changes how far you fall. One tempting number shrinks the price tag fast, but it hides a trap that can quietly erode your nest egg.",
+    "tag": "bad",
+    "title": "What Size Portfolio Replaces a $130,000 Salary With Dividends at 67?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://247wallst.com/investing/2026/11/28/exxon-stock-is-on-pace-for-its-worst-month-since-march-2020/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Exxon doubled its quarterly earnings, generates heavy free cash flow and carries almost no debt, yet its shares keep sliding from a record high. One Monday close could decide how this month's drop gets remembered.",
+    "tag": "mixed",
+    "title": "Exxon Stock Is on Pace for Its Worst Month Since March 2020",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.barchart.com/story/news/9035874/how-is-exxonmobils-stock-performance-compared-to-other-oil-gas-stocks",
+    "plain": "",
+    "source": "Barchart",
+    "summary": "ExxonMobil has outperformed its oil & gas peers over the past three months.",
+    "tag": "neutral",
+    "title": "How Is ExxonMobil\u2019s Stock Performance Compared to Other Oil & Gas Stocks",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://finance.yahoo.com/energy/articles/xom-boosts-angola-prospects-kizomba-171600732.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "ExxonMobil strengthens its Angola prospects with a $4 billion investment in Block 15 and a new hydrocarbon discovery, unlocking long-term production opportunities.",
+    "tag": "good",
+    "title": "XOM Boosts Angola Prospects With Kizomba Redevelopment & New Discovery",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 0.141,
+  "city": "Spring",
+  "country": "United States",
+  "employees": 57900.0,
+  "forward_pe": 12.829549,
+  "high_52w": 188.5,
+  "industry": "Oil & Gas Integrated",
+  "long_name": "ExxonMobil Holdings Corporation",
+  "low_52w": 114.61,
+  "market_cap": 653409845248.0,
+  "pe": 16.261927,
+  "profit_margin": 0.10463,
+  "quote_type": "EQUITY",
+  "revenue": 388231987200.0,
+  "revenue_growth": 0.326,
+  "state": "TX",
+  "summary": "ExxonMobil Holdings Corporation engages in the exploration and production of crude oil and natural gas in the United States, Canada, and internationally. The company operates through Upstream, Energy Products, Chemical Products, and Specialty Products segments. Its Upstream segment explores for and produces crude oil and natural gas. The Energy Products segment offers fuels, aromatics, and catalysts, as well as licensing services. Its Chemical Products segment manufactures and sells olefins, polyolefins, and intermediates. The Specialty Products segment offers finished lubricants, basestocks, waxes, synthetics, elastomers, and resins. It is also involved in the manufacture, trade, transport, and sale of crude oil, natural gas, petroleum products, petrochemicals, and other specialty products; and pursuit of lower-emission and business opportunities, including carbon capture and storage, hydrogen, lower-emission fuels, Proxxima resin systems, carbon materials, low-carbon data center, and lithium. In addition, the company offers aviation fuel. It sells its products under the Exxon, Esso, and Mobil brands. The company was formerly known as Exxon Mobil Corporation and changed its name to ExxonMobil Holdings Corporation in July 2026. ExxonMobil Holdings Corporation was founded in 1870 and is headquartered in Spring, Texas.",
+  "website": "https://corporate.exxonmobil.com",
+  "yahoo_sector": "Energy"
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "dividends": [
+  [
+   "2021-12-17",
+   1.633
+  ],
+  [
+   "2022-03-18",
+   1.366
+  ],
+  [
+   "2022-06-17",
+   1.577
+  ],
+  [
+   "2022-09-16",
+   1.596
+  ],
+  [
+   "2022-12-16",
+   1.781
+  ],
+  [
+   "2023-03-17",
+   1.506
+  ],
+  [
+   "2023-06-16",
+   1.638
+  ],
+  [
+   "2023-09-15",
+   1.583
+  ],
+  [
+   "2023-12-15",
+   1.906
+  ],
+  [
+   "2024-03-15",
+   1.595
+  ],
+  [
+   "2024-06-21",
+   1.759
+  ],
+  [
+   "2024-09-20",
+   1.746
+  ],
+  [
+   "2024-12-20",
+   1.966
+  ],
+  [
+   "2025-03-21",
+   1.696
+  ],
+  [
+   "2025-06-20",
+   1.761
+  ],
+  [
+   "2025-09-19",
+   1.831
+  ],
+  [
+   "2025-12-19",
+   1.993
+  ],
+  [
+   "2026-03-20",
+   1.797
+  ],
+  [
+   "2026-06-18",
+   1.904
+  ],
+  [
+   "2026-09-18",
+   1.889
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "Everyday savers, retirement accounts and big investors.",
+  "date": "2026-11-30",
+  "makes_money": "It charges a small yearly fee, taken out of the fund automatically.",
+  "one_liner": "A fund that buys a slice of many big companies at once, so one share spreads your money widely.",
+  "sells": [
+   "One share = a small piece of every company in the index"
+  ],
+  "things_to_know": [
+   "It rises and falls with the whole market, not one company.",
+   "Spreading money across many companies lowers the risk of one company doing badly."
+  ],
+  "what_it_does": "The trust seeks to achieve its investment objective by holding a portfolio of the common stocks that are included in the index (the \u201cPortfolio\u201d), with the weight of each stock in the Portfolio substantially corresponding to the weight of such stock in the index."
+ },
+ "news": [
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/palantir-went-from-defense-contractor-to-ai-powerhouse-heres-what-early-investors-made/",
+   "source": "24/7 Wall St.",
+   "summary": "Palantir's revenue nearly doubled and its AI platform won over corporate America, yet some buyers from a year ago are trailing the market. Find out what five years of patience paid, and why the next five may look nothing like them.",
+   "title": "Palantir Went From Defense Contractor to AI Powerhouse. Here\u2019s What Early Investors Made"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/jordi-visser-expects-a-v-bottom-for-stocks-not-a-long-slump/",
+   "source": "24/7 Wall St.",
+   "summary": "Stocks bounced hard after a brutal month, but one analyst says the real question is whether the rebound is a clean snapback or a trap. Inflation and a hawkish Fed could decide which shape the recovery takes.",
+   "title": "Jordi Visser Expects a \u201cV Bottom\u201d for Stocks, Not a Long Slump"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/ionq-revenue-surges-336-has-the-quantum-computing-revolution-arrived/",
+   "source": "24/7 Wall St.",
+   "summary": "IonQ posted a blockbuster quarter and a billion-dollar backlog, yet its stock keeps sliding while the cash burn accelerates. Behind the headline numbers, one figure may decide whether demand can ever turn into real profit.",
+   "title": "IonQ Revenue Surges 336%. Has The Quantum Computing Revolution Arrived?"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/personal-finance/2026/11/28/she-plans-to-retire-in-early-2028-with-a-1-2-million-401k-80-in-stocks-if-wall-streets-record-profit-bet-snaps-back-and-stocks-fall-10-she-loses-96000-just-as-withdrawals-begin/",
+   "source": "24/7 Wall St.",
+   "summary": "Consider a hypothetical saver who plans to retire in early 2028 with $1.2 million in a Traditional 401(k), 80% of it in stocks. Her reasoning is simple. Strategists expect corporate profits to rise another 25% by the end of 2027, according to Shawn Tully at Fortune. Our future retiree wants to hold on for that growth [\u2026]",
+   "title": "She Plans to Retire in Early 2028 With a $1.2 Million 401(k), 80% in Stocks. If Wall Street\u2019s Record-Profit Bet Snaps Back and Stocks Fall 10%, She Loses $96,000 Just as Withdrawals Begin"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://247wallst.com/investing/etf/2026/11/28/warren-buffett-told-his-trustee-to-put-90-of-his-wifes-inheritance-in-one-sp-500-fund-and-named-vanguard-on-500000-voo-costs-150-a-year-and-spy-costs-472-50/",
+   "source": "24/7 Wall St.",
+   "summary": "Buffett's will tells a trustee exactly where 90% of his widow's inheritance should go, and he names the fund company but not the ticker. Two S&P 500 ETFs fit his instructions, yet one quietly costs more every year.",
+   "title": "Warren Buffett Told His Trustee to Put 90% of His Wife\u2019s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://247wallst.com/investing/2026/11/28/one-day-left-the-sp-500-needs-a-huge-monday-to-avoid-its-worst-november-since-2008/",
+   "source": "24/7 Wall St.",
+   "summary": "A blockbuster week rescued the S&P 500 from disaster, yet one trading day still decides whether November goes down as a historic stinker. The math demands a move the index has managed only three times in nearly four years.",
+   "title": "One Day Left: The S&P 500 Needs a Huge Monday to Avoid Its Worst November Since 2008"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "75c0329b4871",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/palantir-went-from-defense-contractor-to-ai-powerhouse-heres-what-early-investors-made/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Palantir's revenue nearly doubled and its AI platform won over corporate America, yet some buyers from a year ago are trailing the market. Find out what five years of patience paid, and why the next five may look nothing like them.",
+    "tag": "neutral",
+    "title": "Palantir Went From Defense Contractor to AI Powerhouse. Here\u2019s What Early Investors Made",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/jordi-visser-expects-a-v-bottom-for-stocks-not-a-long-slump/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Stocks bounced hard after a brutal month, but one analyst says the real question is whether the rebound is a clean snapback or a trap. Inflation and a hawkish Fed could decide which shape the recovery takes.",
+    "tag": "bad",
+    "title": "Jordi Visser Expects a \u201cV Bottom\u201d for Stocks, Not a Long Slump",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/ionq-revenue-surges-336-has-the-quantum-computing-revolution-arrived/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "IonQ posted a blockbuster quarter and a billion-dollar backlog, yet its stock keeps sliding while the cash burn accelerates. Behind the headline numbers, one figure may decide whether demand can ever turn into real profit.",
+    "tag": "good",
+    "title": "IonQ Revenue Surges 336%. Has The Quantum Computing Revolution Arrived?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/personal-finance/2026/11/28/she-plans-to-retire-in-early-2028-with-a-1-2-million-401k-80-in-stocks-if-wall-streets-record-profit-bet-snaps-back-and-stocks-fall-10-she-loses-96000-just-as-withdrawals-begin/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Consider a hypothetical saver who plans to retire in early 2028 with $1.2 million in a Traditional 401(k), 80% of it in stocks. Her reasoning is simple. Strategists expect corporate profits to rise another 25% by the end of 2027, according to Shawn Tully at Fortune. Our future retiree wants to hold on for that growth [\u2026]",
+    "tag": "mixed",
+    "title": "She Plans to Retire in Early 2028 With a $1.2 Million 401(k), 80% in Stocks. If Wall Street\u2019s Record-Profit Bet Snaps Back and Stocks Fall 10%, She Loses $96,000 Just as Withdrawals Begin",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://247wallst.com/investing/etf/2026/11/28/warren-buffett-told-his-trustee-to-put-90-of-his-wifes-inheritance-in-one-sp-500-fund-and-named-vanguard-on-500000-voo-costs-150-a-year-and-spy-costs-472-50/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Buffett's will tells a trustee exactly where 90% of his widow's inheritance should go, and he names the fund company but not the ticker. Two S&P 500 ETFs fit his instructions, yet one quietly costs more every year.",
+    "tag": "neutral",
+    "title": "Warren Buffett Told His Trustee to Put 90% of His Wife\u2019s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://247wallst.com/investing/2026/11/28/one-day-left-the-sp-500-needs-a-huge-monday-to-avoid-its-worst-november-since-2008/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A blockbuster week rescued the S&P 500 from disaster, yet one trading day still decides whether November goes down as a historic stinker. The math demands a move the index has managed only three times in nearly four years.",
+    "tag": "neutral",
+    "title": "One Day Left: The S&P 500 Needs a Huge Monday to Avoid Its Worst November Since 2008",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "expense_ratio": 0.0945,
+  "fund_assets": 796865200128.0,
+  "high_52w": 781.62,
+  "long_name": "State Street SPDR S&P 500 ETF Trust",
+  "low_52w": 629.28,
+  "pe": 23.171015,
+  "quote_type": "ETF",
+  "summary": "The trust seeks to achieve its investment objective by holding a portfolio of the common stocks that are included in the index (the \u201cPortfolio\u201d), with the weight of each stock in the Portfolio substantially corresponding to the weight of such stock in the index."
+ }
+}

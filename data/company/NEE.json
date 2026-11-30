@@ -1,0 +1,227 @@
+{
+ "dividends": [
+  [
+   "2022-02-28",
+   0.425
+  ],
+  [
+   "2022-05-27",
+   0.425
+  ],
+  [
+   "2022-08-29",
+   0.425
+  ],
+  [
+   "2022-11-23",
+   0.425
+  ],
+  [
+   "2023-02-27",
+   0.468
+  ],
+  [
+   "2023-05-26",
+   0.468
+  ],
+  [
+   "2023-08-29",
+   0.468
+  ],
+  [
+   "2023-11-22",
+   0.468
+  ],
+  [
+   "2024-02-26",
+   0.515
+  ],
+  [
+   "2024-06-03",
+   0.515
+  ],
+  [
+   "2024-08-30",
+   0.515
+  ],
+  [
+   "2024-11-22",
+   0.515
+  ],
+  [
+   "2025-02-28",
+   0.567
+  ],
+  [
+   "2025-06-02",
+   0.567
+  ],
+  [
+   "2025-08-28",
+   0.567
+  ],
+  [
+   "2025-11-21",
+   0.567
+  ],
+  [
+   "2026-02-27",
+   0.623
+  ],
+  [
+   "2026-06-05",
+   0.623
+  ],
+  [
+   "2026-08-28",
+   0.623
+  ],
+  [
+   "2026-11-27",
+   0.623
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "NextEra Energy, Inc., through its subsidiaries, generates, stores, transmits, distributes, and sells electric power to retail and wholesale customers in North\u2026",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "NextEra Energy, Inc., through its subsidiaries, generates, stores, transmits, distributes, and sells electric power to retail and wholesale customers in North America. It operates through Florida Power & Light Company (FPL) and NEER segments. The company generates electricity from wind, solar, nuclear, natural gas, and other clean energy assets."
+ },
+ "news": [
+  {
+   "date": "2026-11-29",
+   "link": "https://www.tikr.com/blog/a-600000-portfolio-in-extra-space-storage-simon-property-and-dominion-pays-24333-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261128-w4cvxg2w",
+   "source": "TIKR",
+   "summary": "Key TakeawaysA $600,000 portfolio split evenly across Extra Space Storage, Simon Property Group and Dominion Energy pays about $23,700 a year in dividends at today\u2019s prices, or about $1,970 a month. Simon raised its quarterly dividend 4.",
+   "title": "A $600,000 Portfolio in Extra Space Storage, Simon Property and Dominion Pays $23,687 a Year in Dividends. Here\u2019s What Happens if One Cuts"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://www.tikr.com/blog/how-many-shares-of-nextera-energy-aep-or-xcel-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261128-9mhp8xfh",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about $394,900 of American Electric Power, about $409,500 of NextEra Energy, or about $412,600 of Xcel Energy. All three utilities pay out about 60% of their normalized earnings, and each expects its earnings to grow faster than its dividend over the next few years.",
+   "title": "How Many Shares of NextEra Energy, AEP or Xcel Energy Pay $1,000 a Month in Dividends?"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://www.trefis.com/stock/nee/articles/629223/is-nextera-a-safe-shelter-or-a-fast-borrower/2026-11-27",
+   "source": "Trefis",
+   "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
+   "title": "Is NextEra A Safe Shelter Or A Fast Borrower?"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-oge-energy-oge-4-153017269.html",
+   "source": "Zacks",
+   "summary": "OGE Energy (OGE) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+   "title": "Why Is OGE Energy (OGE) Up 4.1% Since Last Earnings Report?"
+  },
+  {
+   "date": "2026-11-26",
+   "link": "https://finance.yahoo.com/energy/articles/nee-ceg-clean-energy-stock-154500861.html",
+   "source": "Zacks",
+   "summary": "NEE and CEG stand to benefit from rising clean energy demand, but stronger earnings growth, better profitability and cheaper valuation give the latter an edge.",
+   "title": "NEE or CEG: Which Clean Energy Stock Is Better Positioned for Growth?"
+  },
+  {
+   "date": "2026-11-26",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-cms-energy-cms-5-153008649.html",
+   "source": "Zacks",
+   "summary": "CMS Energy (CMS) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+   "title": "Why Is CMS Energy (CMS) Up 5% Since Last Earnings Report?"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "d4dd575c905b",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "link": "https://www.tikr.com/blog/a-600000-portfolio-in-extra-space-storage-simon-property-and-dominion-pays-24333-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261128-w4cvxg2w",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysA $600,000 portfolio split evenly across Extra Space Storage, Simon Property Group and Dominion Energy pays about $23,700 a year in dividends at today\u2019s prices, or about $1,970 a month. Simon raised its quarterly dividend 4.",
+    "tag": "bad",
+    "title": "A $600,000 Portfolio in Extra Space Storage, Simon Property and Dominion Pays $23,687 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://www.tikr.com/blog/how-many-shares-of-nextera-energy-aep-or-xcel-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261128-9mhp8xfh",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about $394,900 of American Electric Power, about $409,500 of NextEra Energy, or about $412,600 of Xcel Energy. All three utilities pay out about 60% of their normalized earnings, and each expects its earnings to grow faster than its dividend over the next few years.",
+    "tag": "neutral",
+    "title": "How Many Shares of NextEra Energy, AEP or Xcel Energy Pay $1,000 a Month in Dividends?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://www.trefis.com/stock/nee/articles/629223/is-nextera-a-safe-shelter-or-a-fast-borrower/2026-11-27",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
+    "tag": "neutral",
+    "title": "Is NextEra A Safe Shelter Or A Fast Borrower?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-oge-energy-oge-4-153017269.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "OGE Energy (OGE) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+    "tag": "neutral",
+    "title": "Why Is OGE Energy (OGE) Up 4.1% Since Last Earnings Report?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-26",
+    "link": "https://finance.yahoo.com/energy/articles/nee-ceg-clean-energy-stock-154500861.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "NEE and CEG stand to benefit from rising clean energy demand, but stronger earnings growth, better profitability and cheaper valuation give the latter an edge.",
+    "tag": "good",
+    "title": "NEE or CEG: Which Clean Energy Stock Is Better Positioned for Growth?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-26",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-cms-energy-cms-5-153008649.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "CMS Energy (CMS) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+    "tag": "neutral",
+    "title": "Why Is CMS Energy (CMS) Up 5% Since Last Earnings Report?",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 0.6,
+  "city": "Juno Beach",
+  "country": "United States",
+  "employees": 17400.0,
+  "forward_pe": 19.408226,
+  "high_52w": 98.75,
+  "industry": "Utilities - Regulated Electric",
+  "long_name": "NextEra Energy, Inc.",
+  "low_52w": 74.41,
+  "market_cap": 178166153216.0,
+  "pe": 15.306305,
+  "profit_margin": 0.40370998,
+  "quote_type": "EQUITY",
+  "revenue": 28824999936.0,
+  "revenue_growth": 0.016,
+  "state": "FL",
+  "summary": "NextEra Energy, Inc., through its subsidiaries, generates, stores, transmits, distributes, and sells electric power to retail and wholesale customers in North America. It operates through Florida Power & Light Company (FPL) and NEER segments. The company generates electricity from wind, solar, nuclear, natural gas, and other clean energy assets. It also invests in generation, storage, transmission, and distribution facilities; owns, develops, constructs, manages, and operates generation facilities, including renewables, nuclear and natural gas, and battery storage facilities in the wholesale energy market in the United States and Canada, as well as electric and gas transmission assets, and natural gas pipelines; provides full energy and capacity requirement services; markets and trades in energy-related commodities; and participates in the production of natural gas, natural gas liquids, and oil. As of December 31, 2025, the company had approximately 35,963 megawatts of net generating capacity; approximately 93,000 circuit miles of transmission and distribution lines; and 932 substations. It serves approximately 12 million people through approximately 6 million customer accounts on the east and lower west coasts of Florida. The company was formerly known as FPL Group, Inc. and changed its name to NextEra Energy, Inc. in 2010. NextEra Energy, Inc. was founded in 1925 and is headquartered in Juno Beach, Florida.",
+  "website": "https://www.nexteraenergy.com",
+  "yahoo_sector": "Utilities"
+ }
+}

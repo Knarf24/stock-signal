@@ -1,0 +1,187 @@
+{
+ "dividends": [
+  [
+   "2024-06-10",
+   0.2
+  ],
+  [
+   "2024-09-09",
+   0.2
+  ],
+  [
+   "2024-12-09",
+   0.2
+  ],
+  [
+   "2025-03-10",
+   0.2
+  ],
+  [
+   "2025-06-09",
+   0.21
+  ],
+  [
+   "2025-09-08",
+   0.21
+  ],
+  [
+   "2025-12-08",
+   0.21
+  ],
+  [
+   "2026-03-09",
+   0.21
+  ],
+  [
+   "2026-06-08",
+   0.22
+  ],
+  [
+   "2026-09-04",
+   0.22
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "Alphabet Inc.",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments."
+ },
+ "news": [
+  {
+   "date": "2026-11-30",
+   "link": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/",
+   "source": "Motley Fool",
+   "summary": "Billionaire hedge fund manager Ole Andreas Halvorsen was buying shares of TSMC, Tesla, and Alphabet in Q3.",
+   "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr",
+   "source": "Stocktwits",
+   "summary": "Anthropic and OpenAI are major users for Amazon\u2019s Trainium chips, while Pinterest, Uber and Nasdaq have emerged as corporate customers, Bloomberg reported.",
+   "title": "Amazon Prepares To Sell Its AI Chips To External Customers \u2013 Here\u2019s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "Many investors distrust earnings forecasts suggesting that stocks are cheap.",
+   "title": "AI Stocks Look Cheap, But Skeptics Say It\u2019s a Mirage"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/",
+   "source": "24/7 Wall St.",
+   "summary": "Earnings are surging while AI stock prices sink, and one veteran analyst says patient owners will be rewarded. But his bet comes with a condition that could decide whether retirees profit or get shaken out at the worst moment.",
+   "title": "Gene Munster Says AI Stock Owners \u201cWill Be More Than Rewarded a Year From Now\u201d"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.fool.com/investing/2026/11/29/what-amazon-is-really-buying-in-its-decart-deal/",
+   "source": "Motley Fool",
+   "summary": "Decart is best known for AI video, but Amazon wanted its chip software. Here is why that could matter for Trainium.",
+   "title": "What Amazon Is Really Buying in Its Decart Deal"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.fool.com/investing/2026/11/29/3-reasons-to-buy-and-hold-alphabet-stock-right-now/",
+   "source": "Motley Fool",
+   "summary": "The share price is down, but many of the tech giant's business segments are going strong.",
+   "title": "3 Reasons to Buy and Hold Alphabet Stock Right Now"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "fb856d951515",
+  "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Billionaire hedge fund manager Ole Andreas Halvorsen was buying shares of TSMC, Tesla, and Alphabet in Q3.",
+    "tag": "neutral",
+    "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
+    "why": ""
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr",
+    "plain": "",
+    "source": "Stocktwits",
+    "summary": "Anthropic and OpenAI are major users for Amazon\u2019s Trainium chips, while Pinterest, Uber and Nasdaq have emerged as corporate customers, Bloomberg reported.",
+    "tag": "neutral",
+    "title": "Amazon Prepares To Sell Its AI Chips To External Customers \u2013 Here\u2019s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
+    "why": ""
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0?siteid=yhoof2&yptr=yahoo",
+    "plain": "",
+    "source": "The Wall Street Journal",
+    "summary": "Many investors distrust earnings forecasts suggesting that stocks are cheap.",
+    "tag": "neutral",
+    "title": "AI Stocks Look Cheap, But Skeptics Say It\u2019s a Mirage",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Earnings are surging while AI stock prices sink, and one veteran analyst says patient owners will be rewarded. But his bet comes with a condition that could decide whether retirees profit or get shaken out at the worst moment.",
+    "tag": "bad",
+    "title": "Gene Munster Says AI Stock Owners \u201cWill Be More Than Rewarded a Year From Now\u201d",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.fool.com/investing/2026/11/29/what-amazon-is-really-buying-in-its-decart-deal/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Decart is best known for AI video, but Amazon wanted its chip software. Here is why that could matter for Trainium.",
+    "tag": "neutral",
+    "title": "What Amazon Is Really Buying in Its Decart Deal",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.fool.com/investing/2026/11/29/3-reasons-to-buy-and-hold-alphabet-stock-right-now/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "The share price is down, but many of the tech giant's business segments are going strong.",
+    "tag": "good",
+    "title": "3 Reasons to Buy and Hold Alphabet Stock Right Now",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 1.226,
+  "city": "Mountain View",
+  "country": "United States",
+  "employees": 204757.0,
+  "forward_pe": 17.97432,
+  "high_52w": 408.61,
+  "industry": "Internet Content & Information",
+  "long_name": "Alphabet Inc.",
+  "low_52w": 262.73,
+  "market_cap": 3380358152192.0,
+  "pe": 14.358224,
+  "profit_margin": 0.50031,
+  "quote_type": "EQUITY",
+  "revenue": 471097999360.0,
+  "revenue_growth": 0.247,
+  "state": "CA",
+  "summary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for enterprises, such as Calendar, Gmail, Docs, Drive, and Meet; and other enterprise services. The Other Bets segment sells transportation and internet services. Alphabet Inc. was incorporated in 1998 and is headquartered in Mountain View, California.",
+  "website": "https://abc.xyz",
+  "yahoo_sector": "Communication Services"
+ }
+}

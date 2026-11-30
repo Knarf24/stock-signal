@@ -1,0 +1,227 @@
+{
+ "dividends": [
+  [
+   "2021-12-01",
+   2.0
+  ],
+  [
+   "2022-03-01",
+   2.0
+  ],
+  [
+   "2022-05-31",
+   2.0
+  ],
+  [
+   "2022-08-31",
+   2.5
+  ],
+  [
+   "2022-11-30",
+   2.5
+  ],
+  [
+   "2023-03-01",
+   2.5
+  ],
+  [
+   "2023-05-31",
+   2.5
+  ],
+  [
+   "2023-08-30",
+   2.75
+  ],
+  [
+   "2023-11-29",
+   2.75
+  ],
+  [
+   "2024-02-28",
+   2.75
+  ],
+  [
+   "2024-05-30",
+   2.75
+  ],
+  [
+   "2024-08-30",
+   3.0
+  ],
+  [
+   "2024-12-02",
+   3.0
+  ],
+  [
+   "2025-02-28",
+   3.0
+  ],
+  [
+   "2025-05-30",
+   3.0
+  ],
+  [
+   "2025-08-29",
+   4.0
+  ],
+  [
+   "2025-12-02",
+   4.0
+  ],
+  [
+   "2026-03-02",
+   4.5
+  ],
+  [
+   "2026-06-01",
+   4.5
+  ],
+  [
+   "2026-09-01",
+   5.0
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "The Goldman Sachs Group, Inc., a financial institution, provides a range of financial services for corporations, financial institutions, governments, and\u2026",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "The Goldman Sachs Group, Inc., a financial institution, provides a range of financial services for corporations, financial institutions, governments, and individuals in the Americas, Europe, the Middle East, Africa, and Asia. It operates through three segments: Global Banking & Markets, Asset & Wealth Management, and Platform Solutions. The Global Banking & Markets segment provides financial advisory services,\u2026"
+ },
+ "news": [
+  {
+   "date": "2026-11-29",
+   "link": "https://www.thestreet.com/investing/stocks/mrna-moderna-goldman-sachs-maintains-modernas-12-month-price-target-after-analyst-day",
+   "source": "TheStreet",
+   "summary": "Here\u2019s what could happen to MRNA shares next.",
+   "title": "Goldman Sachs sends a strong signal on Moderna's 675% run"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.thestreet.com/investing/goldman-sachs-most-shorted-sp500-stocks",
+   "source": "TheStreet",
+   "summary": "Wall Street\u2019s biggest bearish bets land on familiar names.",
+   "title": "Goldman Sachs flags 25 stocks in the crosshairs of hedge funds"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/barrons-jack-hough-says-the-ai-boom-has-a-playbook-the-dot-com-bubble/",
+   "source": "24/7 Wall St.",
+   "summary": "Wall Street has seen this movie before, and the ending was brutal for anyone who needed their money. Barron's Jack Hough says the AI boom follows a familiar script, and retirees hold far more of the risk than they did in 2000.",
+   "title": "Barron\u2019s Jack Hough Says the AI Boom Has a Playbook: the Dot-Com Bubble"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.thestreet.com/investing/goldman-sachs-just-flagged-a-worrying-divide-in-the-market",
+   "source": "TheStreet",
+   "summary": "Hedge funds are making a silent move that regular savers need to see.",
+   "title": "Goldman Sachs just flagged a worrying divide in the market"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://investorshub.advfn.com/market-news/article/40814/goldman-sachs-expects-us-data-centre-expansion-to-boost-electricity-and-natural-gas-demand-through-2028",
+   "source": "InvestorsHub",
+   "summary": "Goldman Sachs expects rapid growth in US data centre capacity to continue through 2028, increasing demand for electricity and natural gas as artificial intelligence investment drives the development of larger and more energy-intensive facilities. The investment bank estimates that an additional 52 gigawatts (GW) of data centre power capacity could become operational in 2028, potentially placing further pressure on US electricity markets.",
+   "title": "Goldman Sachs Expects US Data Centre Expansion to Boost Electricity and Natural Gas Demand Through 2028"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://www.tikr.com/blog/are-goldman-sachs-and-morgan-stanley-over-earning-on-the-ai-boom-both-fell-20-in-3-months?ref=yahoofinance&tlnk=yf-261128-wf2m8fmf",
+   "source": "TIKR",
+   "summary": "Key TakeawaysGoldman Sachs, Morgan Stanley and Bank of America each fell more than 20% in three months as AI stocks sold off. Goldman has been earning well above its own long-run target.",
+   "title": "Are Goldman Sachs and Morgan Stanley \u201cOver Earning\u201d on the AI Boom? Both Fell 20%+ in 3 Months"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "ed918fbc9bb7",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "link": "https://www.thestreet.com/investing/stocks/mrna-moderna-goldman-sachs-maintains-modernas-12-month-price-target-after-analyst-day",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "Here\u2019s what could happen to MRNA shares next.",
+    "tag": "good",
+    "title": "Goldman Sachs sends a strong signal on Moderna's 675% run",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.thestreet.com/investing/goldman-sachs-most-shorted-sp500-stocks",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "Wall Street\u2019s biggest bearish bets land on familiar names.",
+    "tag": "neutral",
+    "title": "Goldman Sachs flags 25 stocks in the crosshairs of hedge funds",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/barrons-jack-hough-says-the-ai-boom-has-a-playbook-the-dot-com-bubble/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Wall Street has seen this movie before, and the ending was brutal for anyone who needed their money. Barron's Jack Hough says the AI boom follows a familiar script, and retirees hold far more of the risk than they did in 2000.",
+    "tag": "neutral",
+    "title": "Barron\u2019s Jack Hough Says the AI Boom Has a Playbook: the Dot-Com Bubble",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.thestreet.com/investing/goldman-sachs-just-flagged-a-worrying-divide-in-the-market",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "Hedge funds are making a silent move that regular savers need to see.",
+    "tag": "neutral",
+    "title": "Goldman Sachs just flagged a worrying divide in the market",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://investorshub.advfn.com/market-news/article/40814/goldman-sachs-expects-us-data-centre-expansion-to-boost-electricity-and-natural-gas-demand-through-2028",
+    "plain": "",
+    "source": "InvestorsHub",
+    "summary": "Goldman Sachs expects rapid growth in US data centre capacity to continue through 2028, increasing demand for electricity and natural gas as artificial intelligence investment drives the development of larger and more energy-intensive facilities. The investment bank estimates that an additional 52 gigawatts (GW) of data centre power capacity could become operational in 2028, potentially placing further pressure on US electricity markets.",
+    "tag": "good",
+    "title": "Goldman Sachs Expects US Data Centre Expansion to Boost Electricity and Natural Gas Demand Through 2028",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://www.tikr.com/blog/are-goldman-sachs-and-morgan-stanley-over-earning-on-the-ai-boom-both-fell-20-in-3-months?ref=yahoofinance&tlnk=yf-261128-wf2m8fmf",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysGoldman Sachs, Morgan Stanley and Bank of America each fell more than 20% in three months as AI stocks sold off. Goldman has been earning well above its own long-run target.",
+    "tag": "neutral",
+    "title": "Are Goldman Sachs and Morgan Stanley \u201cOver Earning\u201d on the AI Boom? Both Fell 20%+ in 3 Months",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 1.272,
+  "city": "New York",
+  "country": "United States",
+  "employees": 47500.0,
+  "forward_pe": 10.933135,
+  "high_52w": 1153.99,
+  "industry": "Capital Markets",
+  "long_name": "The Goldman Sachs Group, Inc.",
+  "low_52w": 772.74,
+  "market_cap": 234459824128.0,
+  "pe": 11.687562,
+  "profit_margin": 0.31208,
+  "quote_type": "EQUITY",
+  "revenue": 71036002304.0,
+  "revenue_growth": 0.233,
+  "state": "NY",
+  "summary": "The Goldman Sachs Group, Inc., a financial institution, provides a range of financial services for corporations, financial institutions, governments, and individuals in the Americas, Europe, the Middle East, Africa, and Asia. It operates through three segments: Global Banking & Markets, Asset & Wealth Management, and Platform Solutions. The Global Banking & Markets segment provides financial advisory services, including strategic advisory assignments related to mergers and acquisitions, divestitures, corporate defense activities, restructurings, and spin-offs; equity and debt underwriting of public offerings and private placements; relationship lending and acquisition financing; secured lending through structured credit and asset-backed lending, such as warehouse, residential and commercial mortgage, corporate, consumer, auto, and student loans; financing through securities purchased under agreements to resell; and commodity financing through structured transactions. This segment also offers client execution activities for cash and derivative instruments; credit and interest rate products; and provision of mortgages, currencies, commodities, and equities related products. Its Asset & Wealth Management segment manages assets across various classes, including equity, fixed income, hedge funds, credit funds, private equity, real estate, currencies, commodities, and asset allocation strategies; and provides customized investment advisory solutions, wealth advisory services, personalized financial planning, and private banking services, as well as invests in corporate equity, credit, real estate, and infrastructure assets. The Platform Solutions segment offers credit cards; and transaction banking and other services, such as deposit-taking, payment solutions, and other cash management services for corporate and institutional clients. The Goldman Sachs Group, Inc. was founded in 1869 and is headquartered in New York, New York.",
+  "website": "https://www.goldmansachs.com",
+  "yahoo_sector": "Financial Services"
+ }
+}

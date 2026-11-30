@@ -1,0 +1,225 @@
+{
+ "dividends": [
+  [
+   "2021-12-20",
+   0.491
+  ],
+  [
+   "2022-03-21",
+   0.434
+  ],
+  [
+   "2022-06-21",
+   0.527
+  ],
+  [
+   "2022-09-19",
+   0.519
+  ],
+  [
+   "2022-12-19",
+   0.655
+  ],
+  [
+   "2023-03-20",
+   0.472
+  ],
+  [
+   "2023-06-20",
+   0.504
+  ],
+  [
+   "2023-09-18",
+   0.536
+  ],
+  [
+   "2023-12-18",
+   0.808
+  ],
+  [
+   "2023-12-27",
+   0.216
+  ],
+  [
+   "2024-03-18",
+   0.573
+  ],
+  [
+   "2024-06-24",
+   0.762
+  ],
+  [
+   "2024-09-23",
+   0.677
+  ],
+  [
+   "2024-12-23",
+   0.835
+  ],
+  [
+   "2025-03-24",
+   0.716
+  ],
+  [
+   "2025-06-23",
+   0.591
+  ],
+  [
+   "2025-09-22",
+   0.694
+  ],
+  [
+   "2025-12-22",
+   0.794
+  ],
+  [
+   "2026-03-23",
+   0.733
+  ],
+  [
+   "2026-06-22",
+   0.813
+  ],
+  [
+   "2026-09-21",
+   0.751
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "Everyday savers, retirement accounts and big investors.",
+  "date": "2026-11-30",
+  "makes_money": "It charges a small yearly fee, taken out of the fund automatically.",
+  "one_liner": "A fund that buys a slice of many big companies at once, so one share spreads your money widely.",
+  "sells": [
+   "One share = a small piece of every company in the index"
+  ],
+  "things_to_know": [
+   "It rises and falls with the whole market, not one company.",
+   "Spreading money across many companies lowers the risk of one company doing badly."
+  ],
+  "what_it_does": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index\u00ae, the adviser adjusts the securities from time to time to conform to periodic changes in the identity and/or relative weights of index securities. The composition\u2026"
+ },
+ "news": [
+  {
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/technology/articles/another-moment-truth-dan-ives-040953085.html",
+   "source": "Benzinga",
+   "summary": "Tech analyst Dan Ives expects Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang\u2018s trip to Washington this week to help clear the cloud over tech stocks and answer questions about the company\u2019s China ties. \u2018Moment of Truth\u2019 for Tech In a post on X, the Yorkville Ives analyst said that the week is \u201canother moment of truth for tech stocks to prove out the next stage of the growth thesis into 2027 one by one,\u201d starting with Huang \u201cswapping out the black leather jacket for a suit and tie as he heads to DC.",
+   "title": "\u2018Another Moment of Truth\u2019: Dan Ives Says Nvidia CEO Jensen Huang\u2019s Washington Trip Could Clear the \u2018Black Cloud\u2019 Over Tech Stocks"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/jordi-visser-expects-a-v-bottom-for-stocks-not-a-long-slump/",
+   "source": "24/7 Wall St.",
+   "summary": "Stocks bounced hard after a brutal month, but one analyst says the real question is whether the rebound is a clean snapback or a trap. Inflation and a hawkish Fed could decide which shape the recovery takes.",
+   "title": "Jordi Visser Expects a \u201cV Bottom\u201d for Stocks, Not a Long Slump"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.investors.com/news/coreweave-nebius-nasdaq-100-reconstitution-nvidia-anthropic-gm-strategy/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "More bad news for the embattled neoclouds.",
+   "title": "Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/barrons-jack-hough-says-the-ai-boom-has-a-playbook-the-dot-com-bubble/",
+   "source": "24/7 Wall St.",
+   "summary": "Wall Street has seen this movie before, and the ending was brutal for anyone who needed their money. Barron's Jack Hough says the AI boom follows a familiar script, and retirees hold far more of the risk than they did in 2000.",
+   "title": "Barron\u2019s Jack Hough Says the AI Boom Has a Playbook: the Dot-Com Bubble"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://www.fool.com/investing/2026/11/28/vgt-vs-qqq-which-tech-etf-is-the-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "I'd prefer a bit of diversification heading into the new year.",
+   "title": "VGT vs. QQQ: Which Tech ETF Is the Better Buy for 2027?"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-best-week-in-over-a-year-as-ai-optimism-makes-comeback/cNb6EtcR9VK",
+   "source": "Stocktwits",
+   "summary": "Meanwhile, the Dow Jones index recorded its best week since October 2022.",
+   "title": "S&P 500, Nasdaq End Best Week In Over A Year As AI Optimism Makes Comeback \u2014 VZ, ANT, ADBE, TSLA In Focus"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "f894e91fff6a",
+  "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/technology/articles/another-moment-truth-dan-ives-040953085.html",
+    "plain": "",
+    "source": "Benzinga",
+    "summary": "Tech analyst Dan Ives expects Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang\u2018s trip to Washington this week to help clear the cloud over tech stocks and answer questions about the company\u2019s China ties. \u2018Moment of Truth\u2019 for Tech In a post on X, the Yorkville Ives analyst said that the week is \u201canother moment of truth for tech stocks to prove out the next stage of the growth thesis into 2027 one by one,\u201d starting with Huang \u201cswapping out the black leather jacket for a suit and tie as he heads to DC.",
+    "tag": "neutral",
+    "title": "\u2018Another Moment of Truth\u2019: Dan Ives Says Nvidia CEO Jensen Huang\u2019s Washington Trip Could Clear the \u2018Black Cloud\u2019 Over Tech Stocks",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/jordi-visser-expects-a-v-bottom-for-stocks-not-a-long-slump/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Stocks bounced hard after a brutal month, but one analyst says the real question is whether the rebound is a clean snapback or a trap. Inflation and a hawkish Fed could decide which shape the recovery takes.",
+    "tag": "bad",
+    "title": "Jordi Visser Expects a \u201cV Bottom\u201d for Stocks, Not a Long Slump",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.investors.com/news/coreweave-nebius-nasdaq-100-reconstitution-nvidia-anthropic-gm-strategy/?src=A00220&yptr=yahoo",
+    "plain": "",
+    "source": "Investor's Business Daily",
+    "summary": "More bad news for the embattled neoclouds.",
+    "tag": "neutral",
+    "title": "Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/barrons-jack-hough-says-the-ai-boom-has-a-playbook-the-dot-com-bubble/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Wall Street has seen this movie before, and the ending was brutal for anyone who needed their money. Barron's Jack Hough says the AI boom follows a familiar script, and retirees hold far more of the risk than they did in 2000.",
+    "tag": "neutral",
+    "title": "Barron\u2019s Jack Hough Says the AI Boom Has a Playbook: the Dot-Com Bubble",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://www.fool.com/investing/2026/11/28/vgt-vs-qqq-which-tech-etf-is-the-better-buy-for-2027/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "I'd prefer a bit of diversification heading into the new year.",
+    "tag": "neutral",
+    "title": "VGT vs. QQQ: Which Tech ETF Is the Better Buy for 2027?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-best-week-in-over-a-year-as-ai-optimism-makes-comeback/cNb6EtcR9VK",
+    "plain": "",
+    "source": "Stocktwits",
+    "summary": "Meanwhile, the Dow Jones index recorded its best week since October 2022.",
+    "tag": "neutral",
+    "title": "S&P 500, Nasdaq End Best Week In Over A Year As AI Optimism Makes Comeback \u2014 VZ, ANT, ADBE, TSLA In Focus",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "expense_ratio": 0.18,
+  "fund_assets": 463833595904.0,
+  "high_52w": 762.86,
+  "long_name": "Invesco QQQ Trust",
+  "low_52w": 555.6,
+  "pe": 26.814396,
+  "quote_type": "ETF",
+  "summary": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index\u00ae, the adviser adjusts the securities from time to time to conform to periodic changes in the identity and/or relative weights of index securities. The composition and weighting of the securities portion of a portfolio deposit are also adjusted to conform to changes in the index."
+ }
+}

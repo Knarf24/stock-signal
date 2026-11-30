@@ -1,0 +1,227 @@
+{
+ "dividends": [
+  [
+   "2022-02-10",
+   0.375
+  ],
+  [
+   "2022-05-12",
+   0.375
+  ],
+  [
+   "2022-08-11",
+   0.375
+  ],
+  [
+   "2022-11-09",
+   0.45
+  ],
+  [
+   "2023-02-09",
+   0.45
+  ],
+  [
+   "2023-05-11",
+   0.45
+  ],
+  [
+   "2023-08-10",
+   0.45
+  ],
+  [
+   "2023-11-08",
+   0.52
+  ],
+  [
+   "2024-02-08",
+   0.52
+  ],
+  [
+   "2024-05-16",
+   0.52
+  ],
+  [
+   "2024-08-09",
+   0.52
+  ],
+  [
+   "2024-11-12",
+   0.59
+  ],
+  [
+   "2025-02-11",
+   0.59
+  ],
+  [
+   "2025-05-13",
+   0.59
+  ],
+  [
+   "2025-08-12",
+   0.59
+  ],
+  [
+   "2025-11-12",
+   0.67
+  ],
+  [
+   "2026-02-10",
+   0.67
+  ],
+  [
+   "2026-05-12",
+   0.67
+  ],
+  [
+   "2026-08-11",
+   0.67
+  ],
+  [
+   "2026-11-10",
+   0.78
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "Visa Inc.",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "Visa Inc. operates as a payments technology company in the United States and internationally. It operates VisaNet, a transaction processing network that enables authorization, clearing, and settlement of payment transactions."
+ },
+ "news": [
+  {
+   "date": "2026-11-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/global-payments-gpn-stock-may-140549868.html",
+   "source": "Simply Wall St.",
+   "summary": "Global Payments has posted a 29.8% share price gain over the past year, helped by a mix of operational updates and corporate interest in the business. With the stock recently closing at US$97.04, the live issue for investors is whether that price is adequately grounded in what the company is generating in sales. The 29.8% return over the last 12 months provides context for the recent share price, so the key question is whether the current valuation can be explained by the revenue...",
+   "title": "Global Payments (GPN) Stock May Be Undervalued After Its 30% Rise"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.fool.com/investing/2026/11/28/4-dividend-stocks-to-buy-after-their-2026-raises-including-1-that-yields-nearly-17/",
+   "source": "Motley Fool",
+   "summary": "Annaly Capital, Visa, JPMorgan Chase, and Main Street all hiked their dividends in 2026, but two will likely stand out for dividend lovers.",
+   "title": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://247wallst.com/investing/2026/11/28/valueact-capital-sold-out-of-roblox-and-cbre-and-opened-a-182-million-agilent-stake/",
+   "source": "24/7 Wall St.",
+   "summary": "ValueAct dumped two household names and bet on a lab-equipment maker that already rallied hard. The filing stays silent on why, so the real clues sit in earnings reports, tariff refunds, and one margin test that could decide everything.",
+   "title": "ValueAct Capital Sold Out of Roblox and CBRE and Opened a $182 Million Agilent Stake"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://stocktwits.com/news-articles/markets/equity/us-fintech-weekly-payment-networks-rally-into-black-friday-as-wedbush-backs-brokerages/cNRRKmjR9Vj",
+   "source": "Stocktwits",
+   "summary": "Holiday retail momentum lifted payment infrastructure stocks during the Thanksgiving-shortened week of November 23\u201327, 2026.",
+   "title": "US Fintech Weekly: Payment Networks Rally Into Black Friday As Wedbush Backs Brokerages"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://247wallst.com/investing/2026/11/27/billionaire-andreas-halvorsens-viking-opened-an-818-million-mastercard-stake-while-cutting-its-visa-shares-32-6/",
+   "source": "24/7 Wall St.",
+   "summary": "One of the savviest hedge funds just bought a giant new Mastercard position while selling down Visa, yet it never abandoned the rival. What does that split signal for retirement investors holding either card network?",
+   "title": "Billionaire Andreas Halvorsen\u2019s Viking Opened an $818 Million Mastercard Stake While Cutting Its Visa Shares 32.6%"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/every-holiday-swipe-pays-toll-203908999.html",
+   "source": "Investing.com",
+   "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+   "title": "Every Holiday Swipe Pays a Toll\u2014And These 2 Buffett Stocks Own It"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "d898d2d0d247",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/global-payments-gpn-stock-may-140549868.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "Global Payments has posted a 29.8% share price gain over the past year, helped by a mix of operational updates and corporate interest in the business. With the stock recently closing at US$97.04, the live issue for investors is whether that price is adequately grounded in what the company is generating in sales. The 29.8% return over the last 12 months provides context for the recent share price, so the key question is whether the current valuation can be explained by the revenue...",
+    "tag": "good",
+    "title": "Global Payments (GPN) Stock May Be Undervalued After Its 30% Rise",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.fool.com/investing/2026/11/28/4-dividend-stocks-to-buy-after-their-2026-raises-including-1-that-yields-nearly-17/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Annaly Capital, Visa, JPMorgan Chase, and Main Street all hiked their dividends in 2026, but two will likely stand out for dividend lovers.",
+    "tag": "good",
+    "title": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://247wallst.com/investing/2026/11/28/valueact-capital-sold-out-of-roblox-and-cbre-and-opened-a-182-million-agilent-stake/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "ValueAct dumped two household names and bet on a lab-equipment maker that already rallied hard. The filing stays silent on why, so the real clues sit in earnings reports, tariff refunds, and one margin test that could decide everything.",
+    "tag": "bad",
+    "title": "ValueAct Capital Sold Out of Roblox and CBRE and Opened a $182 Million Agilent Stake",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://stocktwits.com/news-articles/markets/equity/us-fintech-weekly-payment-networks-rally-into-black-friday-as-wedbush-backs-brokerages/cNRRKmjR9Vj",
+    "plain": "",
+    "source": "Stocktwits",
+    "summary": "Holiday retail momentum lifted payment infrastructure stocks during the Thanksgiving-shortened week of November 23\u201327, 2026.",
+    "tag": "good",
+    "title": "US Fintech Weekly: Payment Networks Rally Into Black Friday As Wedbush Backs Brokerages",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://247wallst.com/investing/2026/11/27/billionaire-andreas-halvorsens-viking-opened-an-818-million-mastercard-stake-while-cutting-its-visa-shares-32-6/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "One of the savviest hedge funds just bought a giant new Mastercard position while selling down Visa, yet it never abandoned the rival. What does that split signal for retirement investors holding either card network?",
+    "tag": "neutral",
+    "title": "Billionaire Andreas Halvorsen\u2019s Viking Opened an $818 Million Mastercard Stake While Cutting Its Visa Shares 32.6%",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/every-holiday-swipe-pays-toll-203908999.html",
+    "plain": "",
+    "source": "Investing.com",
+    "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+    "tag": "neutral",
+    "title": "Every Holiday Swipe Pays a Toll\u2014And These 2 Buffett Stocks Own It",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 0.786,
+  "city": "San Francisco",
+  "country": "United States",
+  "employees": 34800.0,
+  "forward_pe": 25.061258,
+  "high_52w": 442.23,
+  "industry": "Credit Services",
+  "long_name": "Visa Inc.",
+  "low_52w": 293.89,
+  "market_cap": 801473101824.0,
+  "pe": 34.866882,
+  "profit_margin": 0.51203996,
+  "quote_type": "EQUITY",
+  "revenue": 45902999552.0,
+  "revenue_growth": 0.132,
+  "state": "CA",
+  "summary": "Visa Inc. operates as a payments technology company in the United States and internationally. It operates VisaNet, a transaction processing network that enables authorization, clearing, and settlement of payment transactions. The company also offers credit, debit, and prepaid card products; tap to pay, tokenization, and click to pay services; Visa Direct, a platform which facilitates money movement, enabling clients to collect, hold, convert, and send funds across its network; and issuing solutions, such as airport lounge access, dining reservations, shopping experiences, event tickets, and seller offers. In addition, it provides acceptance solutions, an omnichannel payment integration with e-commerce platforms; risk detection and prevention solutions; and advisory and other services comprising consulting practice, proprietary analytics models, data scientists and economists, marketing services, and managed services. The company provides its services under the Visa, Visa Electron, V PAY, Interlink, and PLUS brands. It serves consumers, sellers, financial institutions, and government entities. Visa Inc. was founded in 1958 and is headquartered in San Francisco, California.",
+  "website": "https://corporate.visa.com",
+  "yahoo_sector": "Financial Services"
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "dividends": [
+  [
+   "2022-01-06",
+   0.49
+  ],
+  [
+   "2022-04-07",
+   0.49
+  ],
+  [
+   "2022-07-07",
+   0.49
+  ],
+  [
+   "2022-10-06",
+   0.49
+  ],
+  [
+   "2023-01-06",
+   0.57
+  ],
+  [
+   "2023-04-05",
+   0.57
+  ],
+  [
+   "2023-07-06",
+   0.57
+  ],
+  [
+   "2023-10-05",
+   0.57
+  ],
+  [
+   "2024-01-08",
+   0.66
+  ],
+  [
+   "2024-04-08",
+   0.66
+  ],
+  [
+   "2024-07-09",
+   0.66
+  ],
+  [
+   "2024-10-09",
+   0.66
+  ],
+  [
+   "2025-01-10",
+   0.76
+  ],
+  [
+   "2025-04-09",
+   0.76
+  ],
+  [
+   "2025-07-09",
+   0.76
+  ],
+  [
+   "2025-10-09",
+   0.76
+  ],
+  [
+   "2026-01-09",
+   0.87
+  ],
+  [
+   "2026-04-09",
+   0.87
+  ],
+  [
+   "2026-07-09",
+   0.87
+  ],
+  [
+   "2026-10-09",
+   0.87
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and\u2026",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with credits to defer\u2026"
+ },
+ "news": [
+  {
+   "date": "2026-11-29",
+   "link": "https://www.usatoday.com/story/money/2026/11/29/black-friday-sales-2026-rise-mastercard/93007422007/",
+   "source": "USA TODAY",
+   "summary": "Black Friday sales grew year over year led by spending on tech, a new report shows.",
+   "title": "Black Friday 2026 sales up despite slower foot traffic"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://stocktwits.com/news-articles/markets/equity/us-fintech-weekly-payment-networks-rally-into-black-friday-as-wedbush-backs-brokerages/cNRRKmjR9Vj",
+   "source": "Stocktwits",
+   "summary": "Holiday retail momentum lifted payment infrastructure stocks during the Thanksgiving-shortened week of November 23\u201327, 2026.",
+   "title": "US Fintech Weekly: Payment Networks Rally Into Black Friday As Wedbush Backs Brokerages"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://247wallst.com/investing/2026/11/27/billionaire-andreas-halvorsens-viking-opened-an-818-million-mastercard-stake-while-cutting-its-visa-shares-32-6/",
+   "source": "24/7 Wall St.",
+   "summary": "One of the savviest hedge funds just bought a giant new Mastercard position while selling down Visa, yet it never abandoned the rival. What does that split signal for retirement investors holding either card network?",
+   "title": "Billionaire Andreas Halvorsen\u2019s Viking Opened an $818 Million Mastercard Stake While Cutting Its Visa Shares 32.6%"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/every-holiday-swipe-pays-toll-203908999.html",
+   "source": "Investing.com",
+   "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+   "title": "Every Holiday Swipe Pays a Toll\u2014And These 2 Buffett Stocks Own It"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-bargain-hunting-boost-visas-125600178.html",
+   "source": "Zacks",
+   "summary": "V could see a boost in cross-border payments as Canadian holiday shoppers seek better deals from foreign merchants and prioritize travel and experiences.",
+   "title": "Can Holiday Bargain Hunting Boost Visa's Cross-Border Business?"
+  },
+  {
+   "date": "2026-11-27",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-deliver-mid-teens-125400353.html",
+   "source": "Zacks",
+   "summary": "AXP's 2027 earnings growth hinges on rising card fees, moderating customer engagement costs and resilient credit quality amid intensifying competition.",
+   "title": "Can American Express Deliver Mid-Teens EPS Growth in 2027?"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "3e9a35f8f358",
+  "items": [
+   {
+    "date": "2026-11-29",
+    "link": "https://www.usatoday.com/story/money/2026/11/29/black-friday-sales-2026-rise-mastercard/93007422007/",
+    "plain": "",
+    "source": "USA TODAY",
+    "summary": "Black Friday sales grew year over year led by spending on tech, a new report shows.",
+    "tag": "neutral",
+    "title": "Black Friday 2026 sales up despite slower foot traffic",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://stocktwits.com/news-articles/markets/equity/us-fintech-weekly-payment-networks-rally-into-black-friday-as-wedbush-backs-brokerages/cNRRKmjR9Vj",
+    "plain": "",
+    "source": "Stocktwits",
+    "summary": "Holiday retail momentum lifted payment infrastructure stocks during the Thanksgiving-shortened week of November 23\u201327, 2026.",
+    "tag": "good",
+    "title": "US Fintech Weekly: Payment Networks Rally Into Black Friday As Wedbush Backs Brokerages",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://247wallst.com/investing/2026/11/27/billionaire-andreas-halvorsens-viking-opened-an-818-million-mastercard-stake-while-cutting-its-visa-shares-32-6/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "One of the savviest hedge funds just bought a giant new Mastercard position while selling down Visa, yet it never abandoned the rival. What does that split signal for retirement investors holding either card network?",
+    "tag": "neutral",
+    "title": "Billionaire Andreas Halvorsen\u2019s Viking Opened an $818 Million Mastercard Stake While Cutting Its Visa Shares 32.6%",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/every-holiday-swipe-pays-toll-203908999.html",
+    "plain": "",
+    "source": "Investing.com",
+    "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+    "tag": "neutral",
+    "title": "Every Holiday Swipe Pays a Toll\u2014And These 2 Buffett Stocks Own It",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-bargain-hunting-boost-visas-125600178.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "V could see a boost in cross-border payments as Canadian holiday shoppers seek better deals from foreign merchants and prioritize travel and experiences.",
+    "tag": "good",
+    "title": "Can Holiday Bargain Hunting Boost Visa's Cross-Border Business?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-27",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-deliver-mid-teens-125400353.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "AXP's 2027 earnings growth hinges on rising card fees, moderating customer engagement costs and resilient credit quality amid intensifying competition.",
+    "tag": "good",
+    "title": "Can American Express Deliver Mid-Teens EPS Growth in 2027?",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 0.77,
+  "city": "Purchase",
+  "country": "United States",
+  "employees": 39800.0,
+  "forward_pe": 28.796747,
+  "high_52w": 681.99,
+  "industry": "Credit Services",
+  "long_name": "Mastercard Incorporated",
+  "low_52w": 464.52,
+  "market_cap": 581039620096.0,
+  "pe": 34.9011,
+  "profit_margin": 0.46732,
+  "quote_type": "EQUITY",
+  "revenue": 36288000000.0,
+  "revenue_growth": 0.14,
+  "state": "NY",
+  "summary": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with credits to defer payments; payment products and solutions that allow its customers to access funds in deposit and other accounts; prepaid programs services; consumer bill payment services; and commercial credit, debit, and prepaid payment products and solutions. It also provides solutions that enable businesses or governments to make payments to businesses, including Virtual Card Number, which is generated dynamically from an existing account and leverages the credit limit of the funding account; and a platform to optimize supplier payment enablement campaigns for financial institutions. In addition, the company offers Mastercard Move, which partners with digital messaging and payment platforms to enable consumers to send money directly within applications to other consumers; and partners with central banks, fintechs, and financial institutions, as well as enables various cross-border payment flows. Further, it provides security solutions; marketing, personalization, and issuer and merchant loyalty services; business and operational intelligence, advanced analytics and AI, consulting and agentic solutions, and payments and portfolio optimization; digital and authentication; processing and gateway solutions; and other solutions. The company offers payment solutions and services under the MasterCard, Maestro, and Cirrus names. Mastercard Incorporated was founded in 1966 and is headquartered in Purchase, New York.",
+  "website": "https://www.mastercard.com",
+  "yahoo_sector": "Financial Services"
+ }
+}

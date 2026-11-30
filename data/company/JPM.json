@@ -1,0 +1,227 @@
+{
+ "dividends": [
+  [
+   "2022-01-05",
+   1.0
+  ],
+  [
+   "2022-04-05",
+   1.0
+  ],
+  [
+   "2022-07-05",
+   1.0
+  ],
+  [
+   "2022-10-05",
+   1.0
+  ],
+  [
+   "2023-01-05",
+   1.0
+  ],
+  [
+   "2023-04-05",
+   1.0
+  ],
+  [
+   "2023-07-05",
+   1.0
+  ],
+  [
+   "2023-10-05",
+   1.05
+  ],
+  [
+   "2024-01-04",
+   1.05
+  ],
+  [
+   "2024-04-04",
+   1.15
+  ],
+  [
+   "2024-07-05",
+   1.15
+  ],
+  [
+   "2024-10-04",
+   1.25
+  ],
+  [
+   "2025-01-06",
+   1.25
+  ],
+  [
+   "2025-04-04",
+   1.4
+  ],
+  [
+   "2025-07-03",
+   1.4
+  ],
+  [
+   "2025-10-06",
+   1.5
+  ],
+  [
+   "2026-01-06",
+   1.5
+  ],
+  [
+   "2026-04-06",
+   1.5
+  ],
+  [
+   "2026-07-06",
+   1.5
+  ],
+  [
+   "2026-10-06",
+   1.65
+  ]
+ ],
+ "explain": {
+  "by": "template",
+  "customers": "",
+  "date": "2026-11-30",
+  "makes_money": "",
+  "one_liner": "JPMorgan Chase & Co.",
+  "sells": [],
+  "things_to_know": [],
+  "what_it_does": "JPMorgan Chase & Co. operates as a bank and financial holding company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia Pacific, Latin America, and the Caribbean. It operates in three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management."
+ },
+ "news": [
+  {
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-australian-dividend-stocks-yield-001324151.html",
+   "source": "Simply Wall St.",
+   "summary": "Central banks around the world are talking about further interest rate hikes as they try to keep inflation in check, which puts every income stream under a brighter spotlight. Reliable Australian dividend stocks can appear more attractive when cash rates and bond yields move. This article walks through three large, long established dividend growers from our screener that combine size, consistency and payout discipline for investors who want income without chasing headlines. The three dividend...",
+   "title": "3 Australian Dividend Stocks With Yield Up To 3%"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://247wallst.com/investing/2026/11/29/heres-how-much-you-need-in-dividend-stocks-to-cover-5000-or-10000-in-annual-property-taxes/",
+   "source": "24/7 Wall St.",
+   "summary": "A paid-off house still sends a bill every year, and it never stops growing. Some dividend stocks can cover it with room to spare, but the cheapest route to that income carries a catch that could cost you more than the tax itself.",
+   "title": "Here\u2019s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://finance.yahoo.com/energy/articles/jpmorgan-barclays-left-failed-cop-140000983.html",
+   "source": "Bloomberg",
+   "summary": "The year\u2019s most consequential climate talks may just have imploded, but the senior bankers attending them say they identified plenty of openings to strike deals.",
+   "title": "JPMorgan, Barclays Left Failed COP Eyeing \u2018Significant\u2019 Opportunities"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://www.fool.com/investing/2026/11/28/4-dividend-stocks-to-buy-after-their-2026-raises-including-1-that-yields-nearly-17/",
+   "source": "Motley Fool",
+   "summary": "Annaly Capital, Visa, JPMorgan Chase, and Main Street all hiked their dividends in 2026, but two will likely stand out for dividend lovers.",
+   "title": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%"
+  },
+  {
+   "date": "2026-11-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/hexagon-om-hexa-b-stock-011311926.html",
+   "source": "Simply Wall St.",
+   "summary": "Hexagon\u2019s updated fair value has shifted from SEK 104.03 to SEK 110.08, which gives you a fresh reference point for thinking about the stock\u2019s price targets. That move lines up with recent analyst research that clusters price targets in the SEK 95 to SEK 125 range and highlights different views on how much upside is already reflected in the share price. Read on to see what is driving these changes and how you can track the evolving Hexagon narrative over time. Analyst Price Targets don't...",
+   "title": "Hexagon (OM:HEXA B) Stock Sees Modest Fair Value Lift As Analysts Raise Targets"
+  },
+  {
+   "date": "2026-11-28",
+   "link": "https://www.barchart.com/story/news/9045410/is-jp-morgan-chase-company-stock-underperforming-the-s-p-500",
+   "source": "Barchart",
+   "summary": "JPMorgan Chase & Co. stock has lagged behind the S&P 500 over the past year, while analysts are cautiously bullish about its prospects.",
+   "title": "Is JP Morgan Chase & Company Stock Underperforming the S&P 500?"
+  }
+ ],
+ "news_ai": {
+  "by": "rules",
+  "digest": "5f29cc6f38b9",
+  "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/3-australian-dividend-stocks-yield-001324151.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "Central banks around the world are talking about further interest rate hikes as they try to keep inflation in check, which puts every income stream under a brighter spotlight. Reliable Australian dividend stocks can appear more attractive when cash rates and bond yields move. This article walks through three large, long established dividend growers from our screener that combine size, consistency and payout discipline for investors who want income without chasing headlines. The three dividend...",
+    "tag": "neutral",
+    "title": "3 Australian Dividend Stocks With Yield Up To 3%",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://247wallst.com/investing/2026/11/29/heres-how-much-you-need-in-dividend-stocks-to-cover-5000-or-10000-in-annual-property-taxes/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A paid-off house still sends a bill every year, and it never stops growing. Some dividend stocks can cover it with room to spare, but the cheapest route to that income carries a catch that could cost you more than the tax itself.",
+    "tag": "neutral",
+    "title": "Here\u2019s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://finance.yahoo.com/energy/articles/jpmorgan-barclays-left-failed-cop-140000983.html",
+    "plain": "",
+    "source": "Bloomberg",
+    "summary": "The year\u2019s most consequential climate talks may just have imploded, but the senior bankers attending them say they identified plenty of openings to strike deals.",
+    "tag": "bad",
+    "title": "JPMorgan, Barclays Left Failed COP Eyeing \u2018Significant\u2019 Opportunities",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://www.fool.com/investing/2026/11/28/4-dividend-stocks-to-buy-after-their-2026-raises-including-1-that-yields-nearly-17/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Annaly Capital, Visa, JPMorgan Chase, and Main Street all hiked their dividends in 2026, but two will likely stand out for dividend lovers.",
+    "tag": "good",
+    "title": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
+    "why": ""
+   },
+   {
+    "date": "2026-11-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/hexagon-om-hexa-b-stock-011311926.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "Hexagon\u2019s updated fair value has shifted from SEK 104.03 to SEK 110.08, which gives you a fresh reference point for thinking about the stock\u2019s price targets. That move lines up with recent analyst research that clusters price targets in the SEK 95 to SEK 125 range and highlights different views on how much upside is already reflected in the share price. Read on to see what is driving these changes and how you can track the evolving Hexagon narrative over time. Analyst Price Targets don't...",
+    "tag": "neutral",
+    "title": "Hexagon (OM:HEXA B) Stock Sees Modest Fair Value Lift As Analysts Raise Targets",
+    "why": ""
+   },
+   {
+    "date": "2026-11-28",
+    "link": "https://www.barchart.com/story/news/9045410/is-jp-morgan-chase-company-stock-underperforming-the-s-p-500",
+    "plain": "",
+    "source": "Barchart",
+    "summary": "JPMorgan Chase & Co. stock has lagged behind the S&P 500 over the past year, while analysts are cautiously bullish about its prospects.",
+    "tag": "neutral",
+    "title": "Is JP Morgan Chase & Company Stock Underperforming the S&P 500?",
+    "why": ""
+   }
+  ],
+  "overview": null
+ },
+ "news_fetched": "2026-11-30",
+ "profile": {
+  "beta": 1.02,
+  "city": "New York",
+  "country": "United States",
+  "employees": 322964.0,
+  "forward_pe": 12.628915,
+  "high_52w": 366.5,
+  "industry": "Banks - Diversified",
+  "long_name": "JPMorgan Chase & Co.",
+  "low_52w": 279.1,
+  "market_cap": 857655672832.0,
+  "pe": 13.285068,
+  "profit_margin": 0.34592,
+  "quote_type": "EQUITY",
+  "revenue": 190732992512.0,
+  "revenue_growth": 0.102,
+  "state": "NY",
+  "summary": "JPMorgan Chase & Co. operates as a bank and financial holding company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia Pacific, Latin America, and the Caribbean. It operates in three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management. The company offers deposit, investment and lending products, and cash management; mortgage origination and servicing activities; residential mortgages and home equity loans; and credit cards, payment solutions, travel services, merchant offers, lifestyle benefits, auto loans, and leases to consumers and small businesses through bank branches, ATMs, and digital and telephone banking. It also provides investment banking, market-making, financing, custody, and securities products and services; corporate strategy and structure advisory, equity and debt market capital-raising, and loan origination and syndication services; cash and derivative instruments, risk management solutions, prime brokerage, clearing, and research; and fund services, liquidity and trading services, and data solutions products for large corporations, financial institutions, merchants, start-ups, small and midsized companies, local governments, municipalities, nonprofits, and commercial real estate clients. In addition, the company offers multi-asset investment management solutions in equities, fixed income, alternatives, and money market funds to institutional clients and retail investors; retirement products and services, estate planning, lending, deposits, and investment management products to high-net-worth clients; and financial transaction processing. JPMorgan Chase & Co. was founded in 1799 and is headquartered in New York, New York.",
+  "website": "https://www.jpmorganchase.com",
+  "yahoo_sector": "Financial Services"
+ }
+}
