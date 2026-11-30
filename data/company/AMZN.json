@@ -1,14 +1,23 @@
 {
  "dividends": [],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Consumers, independent sellers, developers, enterprises, content creators, and advertisers pay Amazon.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "Amazon.com, Inc.",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS)."
+  "makes_money": "Money comes in from selling products, charging for subscriptions and ads, and providing cloud computing and data services to clients.",
+  "one_liner": "Amazon sells goods online and in stores, rents out computer space, and makes electronic devices.",
+  "sells": [
+   "Consumer retail products",
+   "Electronic devices",
+   "Cloud computing and data services",
+   "Advertising services",
+   "Subscriptions like Amazon Prime"
+  ],
+  "things_to_know": [
+   "Amazon operates through three main segments known as North America, International, and Amazon Web Services.",
+   "The company provides platforms that let third-party sellers, authors, and creators publish and sell their own content and products."
+  ],
+  "what_it_does": "Amazon operates online and physical stores where people buy everyday merchandise and content. It also makes electronic devices like Kindle and Fire TV, creates media content, and rents out cloud computing and data services to other businesses. Additionally, it offers advertising and a membership program called Amazon Prime."
  },
  "news": [
   {
@@ -55,71 +64,71 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "09524ba17500",
   "items": [
    {
     "date": "2026-11-30",
     "link": "https://stocktwits.com/news-articles/markets/equity/nflx-amzn-dis-skyd-stocks-uk-bbc-license-fee-streaming-subscribers/cNR4TWWR9nw",
-    "plain": "",
+    "plain": "The U.K. government might make people who pay for streaming services like Amazon Prime also pay a fee for the BBC.",
     "source": "Stocktwits",
     "summary": "The U.K. government is reviewing BBC funding as viewing habits shift toward streaming.",
-    "tag": "neutral",
+    "tag": "bad",
     "title": "NFLX, AMZN, DIS, SKYD Stocks In Focus: UK Could Reportedly Make Netflix And Amazon Prime Subscribers Pay BBC License Fee",
-    "why": ""
+    "why": "Extra fees could make customers less likely to pay for Amazon Prime."
    },
    {
     "date": "2026-11-30",
     "link": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr",
-    "plain": "",
+    "plain": "Amazon is starting to sell its special computer chips designed for artificial intelligence to other companies like Pinterest and Uber.",
     "source": "Stocktwits",
     "summary": "Anthropic and OpenAI are major users for Amazon\u2019s Trainium chips, while Pinterest, Uber and Nasdaq have emerged as corporate customers, Bloomberg reported.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Amazon Prepares To Sell Its AI Chips To External Customers \u2013 Here\u2019s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
-    "why": ""
+    "why": "Selling computer chips creates a new way for Amazon to make money."
    },
    {
     "date": "2026-11-30",
     "link": "https://www.fool.com/coverage/better-buy/2026/11/29/amazon-vs-walmart-where-would-you-invest-usd1-000-today/",
-    "plain": "",
+    "plain": "Amazon leads in cloud computing, which is renting computer power over the internet, but it is spending a lot of money on artificial intelligence.",
     "source": "Motley Fool",
     "summary": "Amazon dominates cloud computing but is spending aggressively on AI, while Walmart's store network and grocery business anchor its retail reach but bring about its own set of challenges.",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "Amazon vs. Walmart: Where Would You Invest $1,000 Today?",
-    "why": ""
+    "why": "Being a leader is positive, but heavy spending lowers profits."
    },
    {
     "date": "2026-11-30",
     "link": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target",
-    "plain": "",
+    "plain": "Amazon and other major stores have set new rules for returning holiday gifts to help stop scammers.",
     "source": "TheStreet",
     "summary": "Some retailers offer more time, and some have gotten stricter due to return fraud.",
     "tag": "neutral",
     "title": "Walmart, Amazon, and Target set holiday returns policies",
-    "why": ""
+    "why": "Clear return rules are a normal part of retail operations."
    },
    {
     "date": "2026-11-29",
     "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-officially-1-stock-232158334.html",
-    "plain": "",
+    "plain": "A report shows that Amazon is the most popular stock among groups of professional money managers called hedge funds.",
     "source": "Insider Monkey",
     "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Amazon (AMZN) ranks #1. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street fully prices [\u2026]",
     "tag": "neutral",
     "title": "Amazon (AMZN) is Officially the #1 Stock Among Hedge Funds",
-    "why": ""
+    "why": "Popularity among professional investors does not directly change day-to-day business operations."
    },
    {
     "date": "2026-11-29",
     "link": "https://www.thestreet.com/entertainment/amazon-owns-james-bond-so-why-does-007-keep-leaving-prime-video",
-    "plain": "",
+    "plain": "Even though Amazon owns the James Bond movie series, the films sometimes leave its streaming service due to prior licensing deals.",
     "source": "TheStreet",
     "summary": "Amazon paid billions for 007, yet Prime members keep losing him. The reason is deliberate, and it costs you.",
     "tag": "neutral",
     "title": "Amazon owns James Bond, so why does 007 keep leaving Prime Video?",
-    "why": ""
+    "why": "Temporary movie licensing deals do not significantly hurt the overall business."
    }
   ],
-  "overview": null
+  "overview": "Recent news covers potential British fees for streaming, new artificial intelligence chip customers, holiday return rules, hedge fund rankings, and licensing issues with James Bond films."
  },
  "news_fetched": "2026-11-30",
  "profile": {

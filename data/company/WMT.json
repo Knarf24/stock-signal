@@ -82,14 +82,22 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Its customers are everyday shoppers who buy items for themselves and their homes.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "Walmart Inc.",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "Walmart Inc. engages in the operation of retail and wholesale stores and clubs, ecommerce websites, and mobile applications worldwide. The company operates through three segments: Walmart U.S., Walmart International, and Sam's Club U.S."
+  "makes_money": "Walmart makes money by selling physical goods in its stores and online, and by offering services like money transfers.",
+  "one_liner": "Walmart runs large stores and websites where people buy groceries and everyday items.",
+  "sells": [
+   "Groceries and food",
+   "Health and beauty items",
+   "Home and electronic goods",
+   "Financial services"
+  ],
+  "things_to_know": [
+   "Walmart operates through three main parts including Walmart U.S., Walmart International, and Sam's Club U.S.",
+   "The company sells items through both physical stores and online websites."
+  ],
+  "what_it_does": "Walmart operates retail stores, wholesale clubs, and shopping websites all over the world. It sells many different types of goods, from fresh food to electronics and clothes. It also offers digital payments and money services."
  },
  "news": [
   {
@@ -136,71 +144,71 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "0d1a8af1f867",
   "items": [
    {
     "date": "2026-11-30",
     "link": "https://finance.yahoo.com/markets/stocks/articles/could-walmart-wmt-gain-adding-020735523.html",
-    "plain": "",
+    "plain": "Walmart added Joe Creed, the CEO of Caterpillar, to its board of directors to bring industrial and supply chain experience.",
     "source": "Simply Wall St.",
     "summary": "Walmart (NasdaqGS:WMT) has appointed Joseph E. Creed, Chairman and CEO of Caterpillar Inc., to its Board of Directors. Creed is set to join Walmart's board in a non executive capacity, adding large scale industrial and manufacturing experience. His background at Caterpillar brings exposure to global supply chains, heavy equipment cycles and large capital project oversight. Joe Creed's arrival on Walmart's board adds fresh industrial expertise that sits alongside other findings from our...",
     "tag": "good",
     "title": "What Could Walmart (WMT) Gain From Adding Joe Creed To Its Board?",
-    "why": ""
+    "why": "Experienced leadership helps guide company strategy and operations."
    },
    {
     "date": "2026-11-30",
     "link": "https://www.fool.com/coverage/better-buy/2026/11/29/amazon-vs-walmart-where-would-you-invest-usd1-000-today/",
-    "plain": "",
+    "plain": "Walmart uses its large store network and grocery business to reach shoppers, while facing its own unique business challenges.",
     "source": "Motley Fool",
     "summary": "Amazon dominates cloud computing but is spending aggressively on AI, while Walmart's store network and grocery business anchor its retail reach but bring about its own set of challenges.",
     "tag": "neutral",
     "title": "Amazon vs. Walmart: Where Would You Invest $1,000 Today?",
-    "why": ""
+    "why": "This is a general comparison of retail strengths rather than a business change."
    },
    {
     "date": "2026-11-30",
     "link": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target",
-    "plain": "",
+    "plain": "Walmart and other major stores set new holiday return policies, getting stricter in some cases to stop return fraud.",
     "source": "TheStreet",
     "summary": "Some retailers offer more time, and some have gotten stricter due to return fraud.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Walmart, Amazon, and Target set holiday returns policies",
-    "why": ""
+    "why": "Stricter return rules help protect the business from losing money on fraud."
    },
    {
     "date": "2026-11-29",
     "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals",
-    "plain": "",
+    "plain": "Tech companies like Apple and Microsoft shared their Cyber Monday deals, which included hidden catches for shoppers.",
     "source": "TheStreet",
     "summary": "What they\u2019re offering this year comes with a catch most shoppers will miss.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
-    "why": ""
+    "why": "This headline focuses on tech companies rather than Walmart's business."
    },
    {
     "date": "2026-11-29",
     "link": "https://www.thestreet.com/retail/amazon-walmart-and-costco-launch-huge-cyber-monday-sales",
-    "plain": "",
+    "plain": "Walmart joined other major retailers in launching huge Cyber Monday sales events for holiday shoppers.",
     "source": "TheStreet",
     "summary": "Kohl\u2019s, Best Buy, Macy\u2019s, Target, and Staples have their own Cyber Monday offers, with some deals already underway.",
     "tag": "good",
     "title": "Amazon, Walmart, and Costco launch huge Cyber Monday sales",
-    "why": ""
+    "why": "Big sales events can bring in more customer purchases and revenue."
    },
    {
     "date": "2026-11-29",
     "link": "https://www.fool.com/investing/2026/11/29/walmart-is-a-great-business-is-it-a-great-stock-for-2027/",
-    "plain": "",
+    "plain": "Walmart's business is performing very well overall as it heads toward the year 2027.",
     "source": "Motley Fool",
     "summary": "Walmart is firing on all cylinders, but here's why the business may outrun the stock next year.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Walmart Is a Great Business. Is It a Great Stock for 2027?",
-    "why": ""
+    "why": "Strong overall business performance is a positive sign for operations."
    }
   ],
-  "overview": null
+  "overview": "Walmart recently added a new board member, updated its holiday return rules, and launched big Cyber Monday sales."
  },
  "news_fetched": "2026-11-30",
  "profile": {
@@ -208,13 +216,13 @@
   "city": "Bentonville",
   "country": "United States",
   "employees": 2100000.0,
-  "forward_pe": 41.238422,
+  "forward_pe": 41.25913,
   "high_52w": 135.16,
   "industry": "Discount Stores",
   "long_name": "Walmart Inc.",
   "low_52w": 102.15,
-  "market_cap": 1059459104768.0,
-  "pe": 48.235508,
+  "market_cap": 1056219660288.0,
+  "pe": 50.428032,
   "profit_margin": 0.02802,
   "quote_type": "EQUITY",
   "revenue": 745178988544.0,

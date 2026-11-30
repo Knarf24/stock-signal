@@ -82,14 +82,22 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Its customers include about 12 million people in Florida, plus wholesale buyers in North America.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "NextEra Energy, Inc., through its subsidiaries, generates, stores, transmits, distributes, and sells electric power to retail and wholesale customers in North\u2026",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "NextEra Energy, Inc., through its subsidiaries, generates, stores, transmits, distributes, and sells electric power to retail and wholesale customers in North America. It operates through Florida Power & Light Company (FPL) and NEER segments. The company generates electricity from wind, solar, nuclear, natural gas, and other clean energy assets."
+  "makes_money": "The company makes money by selling electricity and energy services to retail and wholesale customers.",
+  "one_liner": "NextEra Energy makes and sends electricity to homes and businesses using wind, solar, and other sources.",
+  "sells": [
+   "Electric power",
+   "Clean energy assets",
+   "Energy storage",
+   "Natural gas and oil"
+  ],
+  "things_to_know": [
+   "The company operates through different segments including Florida Power and Light Company.",
+   "It produces power from a mix of renewable sources and traditional fuels."
+  ],
+  "what_it_does": "NextEra Energy generates, stores, and sells electricity. It uses sources like wind, solar, nuclear, and natural gas to make power. It also operates transmission lines to deliver the electricity to customers."
  },
  "news": [
   {
@@ -136,7 +144,7 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "d4dd575c905b",
   "items": [
    {
@@ -152,22 +160,22 @@
    {
     "date": "2026-11-28",
     "link": "https://www.tikr.com/blog/how-many-shares-of-nextera-energy-aep-or-xcel-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261128-9mhp8xfh",
-    "plain": "",
+    "plain": "An investment of about $409,500 in NextEra Energy pays $1,000 a month in dividends, which are regular cash payments made to owners.",
     "source": "TIKR",
     "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about $394,900 of American Electric Power, about $409,500 of NextEra Energy, or about $412,600 of Xcel Energy. All three utilities pay out about 60% of their normalized earnings, and each expects its earnings to grow faster than its dividend over the next few years.",
     "tag": "neutral",
     "title": "How Many Shares of NextEra Energy, AEP or Xcel Energy Pay $1,000 a Month in Dividends?",
-    "why": ""
+    "why": "It simply shows the amount needed to get specific regular cash payments."
    },
    {
     "date": "2026-11-27",
     "link": "https://www.trefis.com/stock/nee/articles/629223/is-nextera-a-safe-shelter-or-a-fast-borrower/2026-11-27",
-    "plain": "",
+    "plain": "An analysis questions whether NextEra Energy is a safe harbor or if it borrows money too quickly.",
     "source": "Trefis",
     "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
     "tag": "neutral",
     "title": "Is NextEra A Safe Shelter Or A Fast Borrower?",
-    "why": ""
+    "why": "It asks questions about financial safety without sharing new business results."
    },
    {
     "date": "2026-11-27",
@@ -182,12 +190,12 @@
    {
     "date": "2026-11-26",
     "link": "https://finance.yahoo.com/energy/articles/nee-ceg-clean-energy-stock-154500861.html",
-    "plain": "",
+    "plain": "A comparison report shows that a competitor has stronger earnings growth, better profitability, and a cheaper valuation than NextEra Energy.",
     "source": "Zacks",
     "summary": "NEE and CEG stand to benefit from rising clean energy demand, but stronger earnings growth, better profitability and cheaper valuation give the latter an edge.",
-    "tag": "good",
+    "tag": "bad",
     "title": "NEE or CEG: Which Clean Energy Stock Is Better Positioned for Growth?",
-    "why": ""
+    "why": "A rival company is rated better for growth and profitability."
    },
    {
     "date": "2026-11-26",
@@ -200,7 +208,7 @@
     "why": ""
    }
   ],
-  "overview": null
+  "overview": "Recent news discusses how much money is needed to earn steady cash payments from NextEra Energy and compares its growth potential to other companies."
  },
  "news_fetched": "2026-11-30",
  "profile": {

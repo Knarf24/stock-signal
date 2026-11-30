@@ -82,14 +82,22 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Its customers include individuals, employers of all sizes, government programs, hospitals, and doctors.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "UnitedHealth Group Incorporated operates as a health care company in the United States and internationally.",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "UnitedHealth Group Incorporated operates as a health care company in the United States and internationally. It operates through four segments: Optum Health, Optum Insight, Optum Rx; and UnitedHealthcare. The Optum Health segment provides care delivery, care management, wellness and consumer engagement, and health financial services with patients, consumers, care delivery systems, providers, employers, payers, and\u2026"
+  "makes_money": "The company makes money by selling health insurance plans, pharmacy programs, software, and health care services to customers and businesses.",
+  "one_liner": "UnitedHealth Group is a large health care company that provides health insurance and medical services.",
+  "sells": [
+   "Health insurance plans",
+   "Pharmacy services",
+   "Software for hospitals",
+   "Care delivery and wellness services"
+  ],
+  "things_to_know": [
+   "The company operates through four segments named Optum Health, Optum Insight, Optum Rx, and UnitedHealthcare.",
+   "It works with both private businesses and public sector programs for health care coverage."
+  ],
+  "what_it_does": "UnitedHealth Group operates in the United States and other countries through four main parts. These parts provide health insurance plans, run pharmacies, offer software to hospitals, and deliver health care services."
  },
  "news": [
   {
@@ -136,71 +144,71 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "e63f213d8523",
   "items": [
    {
     "date": "2026-11-30",
     "link": "https://247wallst.com/personal-finance/2026/11/29/she-picks-a-4-star-medicare-advantage-plan-at-65-for-its-extra-benefits-a-100-billion-cms-proposal-could-cut-cvs-members-in-4-star-plans-from-70-to-zero-and-leaving-for-medigap-after-her-first-year/",
-    "plain": "",
+    "plain": "A federal proposal could impact Medicare Advantage plans, potentially changing plan ratings and patient coverage options.",
     "source": "24/7 Wall St.",
     "summary": "A 65-year-old picks a Medicare Advantage plan for its dental and gym perks, but a federal proposal and a quiet 12-month deadline could leave her locked out of the one safety net she can't buy later. Here is the clock she needs to watch.",
-    "tag": "bad",
+    "tag": "mixed",
     "title": "She Picks a 4-Star Medicare Advantage Plan at 65 for Its Extra Benefits. A $100 Billion CMS Proposal Could Cut CVS Members in 4-Star Plans From 70% to Zero, and After Her First Year, Medigap Insurers Can Turn Her Down",
-    "why": ""
+    "why": "It creates uncertainty for Medicare Advantage plan membership."
    },
    {
     "date": "2026-11-29",
     "link": "https://www.tikr.com/blog/how-many-shares-of-unitedhealth-cigna-or-cvs-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261129-3jvcq5qm",
-    "plain": "",
+    "plain": "Financial analysis calculated how many shares of UnitedHealth are needed to receive one thousand dollars a month in dividend payouts.",
     "source": "TIKR",
     "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about 1,294 shares of UnitedHealth (about $454,700), 1,924 shares of Cigna (about $523,600) or 4,512 shares of CVS Health (about $372,700). CVS Health is the cheapest route by about $150,800, but its dividend hasn\u2019t grown since fiscal 2025 and the company plans to split in two by the first half of 2028.",
     "tag": "neutral",
     "title": "How Many Shares of UnitedHealth, Cigna or CVS Pay $1,000 a Month in Dividends?",
-    "why": ""
+    "why": "It only discusses dividend math for shareholders."
    },
    {
     "date": "2026-11-29",
     "link": "https://www.twincities.com/2026/11/29/business-people-homeservices-of-america-appoints-seasoned-cto/",
-    "plain": "",
+    "plain": "HomeServices of America appointed a new chief technology officer, Maria Latushkin.",
     "source": "Pioneer Press, St. Paul, Minn.",
     "summary": "REAL ESTATE HomeServices of America, a Minneapolis-based Berkshire Hathaway franchised real estate agency, announced the appointment of Maria Latushkin as chief technology officer. Latushkin, who will be responsible for technology strategy, development, engineering, infrastructure and IT operations, previously served as group vice president of technology and engineering at Albertsons Cos. \u2026 ...",
     "tag": "neutral",
     "title": "Business People: HomeServices of America appoints seasoned CTO",
-    "why": ""
+    "why": "This is about a real estate company, not UnitedHealth."
    },
    {
     "date": "2026-11-29",
     "link": "https://finance.yahoo.com/healthcare/articles/5-best-healthcare-stocks-buy-123720741.html",
-    "plain": "",
+    "plain": "U.S. healthcare spending grew in 2026, while federal policy changes affected insurance coverage and drug prices.",
     "source": "Insider Monkey",
     "summary": "U.S. healthcare spending kept rising in 2026 as federal policy changed insurance coverage and prescription drug pricing. The Centers for Medicare & Medicaid Services\u2019 actuaries project that U.S. healthcare spending grew 6.3% in 2026, down from an estimated 7.3% in 2025. They also expect 3.7 million fewer people to buy insurance directly in 2026, largely [\u2026]",
     "tag": "neutral",
     "title": "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds",
-    "why": ""
+    "why": "It is a general industry overview."
    },
    {
     "date": "2026-11-28",
     "link": "https://www.tikr.com/blog/unitedhealth-sinks-14-in-a-month-on-a-medicare-advantage-audit-plan-stephanie-link-calls-it-number-one-on-sale?ref=yahoofinance&tlnk=yf-261128-p5j9v9fr",
-    "plain": "",
+    "plain": "UnitedHealth shares fell after the government proposed audits of past Medicare payments reaching back to 2018.",
     "source": "TIKR",
     "summary": "Key TakeawaysUnitedHealth shares fell 14% in the past month after Medicare\u2019s regulator proposed audits reaching back to 2018 payments. Humana, CVS Health and Cigna fell on the same proposals and political pressure.",
     "tag": "bad",
     "title": "UnitedHealth Sinks 14% in a Month on a Medicare Advantage Audit Plan. Stephanie Link Calls It \u201cNumber One on Sale\u201d",
-    "why": ""
+    "why": "Audits can lead to financial penalties and stricter government oversight."
    },
    {
     "date": "2026-11-28",
     "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-unh-stock-still-looks-100808350.html",
-    "plain": "",
+    "plain": "Market analysis discusses whether UnitedHealth remains reasonably priced despite fears over new government rules.",
     "source": "Simply Wall St.",
     "summary": "UnitedHealth Group has been through a rough stretch for shareholders over the last few years, with the stock price moving in ways that raise a clear question for anyone looking at the ticker today. Is the current valuation that the market is placing on UnitedHealth\u2019s earnings still reasonable given what has happened to the stock and the policy backdrop around the business? Over the past 3 years the share price has fallen 31.8%, which puts the focus squarely on whether the earnings that...",
     "tag": "neutral",
     "title": "UnitedHealth (UNH) Stock Still Looks Like A Bargain Despite CMS Rule Fears",
-    "why": ""
+    "why": "It discusses share valuation rather than business operations."
    }
   ],
-  "overview": null
+  "overview": "Recent news about UnitedHealth covers general healthcare spending trends, dividend payouts, and a proposed government audit."
  },
  "news_fetched": "2026-11-30",
  "profile": {

@@ -82,14 +82,22 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Its customers include banks, businesses, governments, digital partners, and individual consumers.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and\u2026",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with credits to defer\u2026"
+  "makes_money": "Mastercard makes money by charging fees for processing payments and providing various services to banks, merchants, and businesses.",
+  "one_liner": "Mastercard helps people and businesses move money safely around the world using technology.",
+  "sells": [
+   "Credit and debit products",
+   "Prepaid programs",
+   "Security and fraud solutions",
+   "Data analytics and consulting"
+  ],
+  "things_to_know": [
+   "Mastercard operates globally and works with many different financial partners.",
+   "The company provides security and data solutions alongside its core payment services."
+  ],
+  "what_it_does": "Mastercard is a technology company that helps process payments. It connects banks, stores, and people so they can buy things and send money to each other safely."
  },
  "news": [
   {
@@ -136,71 +144,71 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "3e9a35f8f358",
   "items": [
    {
     "date": "2026-11-29",
     "link": "https://www.usatoday.com/story/money/2026/11/29/black-friday-sales-2026-rise-mastercard/93007422007/",
-    "plain": "",
+    "plain": "Black Friday sales grew compared to last year because people spent more money on technology items.",
     "source": "USA TODAY",
     "summary": "Black Friday sales grew year over year led by spending on tech, a new report shows.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Black Friday 2026 sales up despite slower foot traffic",
-    "why": ""
+    "why": "More spending means more transactions run through the network."
    },
    {
     "date": "2026-11-28",
     "link": "https://stocktwits.com/news-articles/markets/equity/us-fintech-weekly-payment-networks-rally-into-black-friday-as-wedbush-backs-brokerages/cNRRKmjR9Vj",
-    "plain": "",
+    "plain": "Holiday shopping momentum helped push up the stock prices of payment companies during Thanksgiving week.",
     "source": "Stocktwits",
     "summary": "Holiday retail momentum lifted payment infrastructure stocks during the Thanksgiving-shortened week of November 23\u201327, 2026.",
     "tag": "good",
     "title": "US Fintech Weekly: Payment Networks Rally Into Black Friday As Wedbush Backs Brokerages",
-    "why": ""
+    "why": "Strong holiday shopping activity shows robust consumer demand."
    },
    {
     "date": "2026-11-27",
     "link": "https://247wallst.com/investing/2026/11/27/billionaire-andreas-halvorsens-viking-opened-an-818-million-mastercard-stake-while-cutting-its-visa-shares-32-6/",
-    "plain": "",
+    "plain": "A major investment fund bought a huge new share in Mastercard while reducing its shares in Visa.",
     "source": "24/7 Wall St.",
     "summary": "One of the savviest hedge funds just bought a giant new Mastercard position while selling down Visa, yet it never abandoned the rival. What does that split signal for retirement investors holding either card network?",
     "tag": "neutral",
     "title": "Billionaire Andreas Halvorsen\u2019s Viking Opened an $818 Million Mastercard Stake While Cutting Its Visa Shares 32.6%",
-    "why": ""
+    "why": "Investor stock trading does not change daily business operations."
    },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/markets/stocks/articles/every-holiday-swipe-pays-toll-203908999.html",
-    "plain": "",
+    "plain": "Articles note that famous investors own shares in companies that make money every time someone swipes a card.",
     "source": "Investing.com",
     "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
     "tag": "neutral",
     "title": "Every Holiday Swipe Pays a Toll\u2014And These 2 Buffett Stocks Own It",
-    "why": ""
+    "why": "The text only contains advertising disclosures and general company mentions."
    },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-bargain-hunting-boost-visas-125600178.html",
-    "plain": "",
+    "plain": "Canadian holiday shoppers looking for foreign deals could increase cross-border payments for a rival company.",
     "source": "Zacks",
     "summary": "V could see a boost in cross-border payments as Canadian holiday shoppers seek better deals from foreign merchants and prioritize travel and experiences.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Can Holiday Bargain Hunting Boost Visa's Cross-Border Business?",
-    "why": ""
+    "why": "This news focuses on a competing payment network instead of Mastercard."
    },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-deliver-mid-teens-125400353.html",
-    "plain": "",
+    "plain": "Another competitor expects earnings growth next year based on higher card fees and customer spending costs.",
     "source": "Zacks",
     "summary": "AXP's 2027 earnings growth hinges on rising card fees, moderating customer engagement costs and resilient credit quality amid intensifying competition.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Can American Express Deliver Mid-Teens EPS Growth in 2027?",
-    "why": ""
+    "why": "This news is about a different credit card company."
    }
   ],
-  "overview": null
+  "overview": "Recent news highlights strong Black Friday shopping growth that benefits payment networks, alongside large investment moves by major financial funds."
  },
  "news_fetched": "2026-11-30",
  "profile": {

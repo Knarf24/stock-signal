@@ -46,14 +46,22 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Its customers are businesses in industries like finance, healthcare, manufacturing, and government.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "Salesforce, Inc.",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agentforce, which enables customers to build, deploy, and manage enterprise-grade, autonomous AI agents at scale, enabling humans and agents to work together; Agentforce Sales, an integrated platform that brings together\u2026"
+  "makes_money": "Salesforce makes money by providing its software services to businesses, mostly through subscriptions.",
+  "one_liner": "Salesforce provides technology that helps companies manage relationships with their customers.",
+  "sells": [
+   "Agentforce AI tools",
+   "Slack messaging software",
+   "Customer service platforms",
+   "Data management solutions"
+  ],
+  "things_to_know": [
+   "Salesforce operates globally in the United States, Europe, and the Asia Pacific.",
+   "The company was incorporated in 1999."
+  ],
+  "what_it_does": "The company offers cloud software tools that connect businesses and customers. It provides platforms for sales, service, marketing, commerce, and data management, along with AI agents that help automate work."
  },
  "news": [
   {
@@ -100,7 +108,7 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "90294840ece6",
   "items": [
    {
@@ -116,12 +124,12 @@
    {
     "date": "2026-11-29",
     "link": "https://www.barrons.com/articles/jobs-report-jensen-huang-congress-testimony-salesforce-earnings-what-to-watch-e2326a80?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
+    "plain": "Salesforce earnings are one of the key events to watch this week.",
     "source": "Barrons.com",
     "summary": "Nvidia\u2019s CEO is expected to testify publicly on Thursday before a congressional committee regarding U.S. export controls on advanced AI chips to China.",
     "tag": "neutral",
     "title": "Jobs Report, Huang\u2019s Testimony, Salesforce Earnings, and More to Watch This Week",
-    "why": ""
+    "why": "It is a scheduled business update without performance details."
    },
    {
     "date": "2026-11-29",
@@ -136,12 +144,12 @@
    {
     "date": "2026-11-29",
     "link": "https://finance.yahoo.com/markets/stocks/articles/why-salesforce-inc-crm-undervalued-131614734.html",
-    "plain": "",
+    "plain": "Salesforce was ranked sixth on a list of undervalued stocks to buy following a market pullback.",
     "source": "Insider Monkey",
     "summary": "We just published our list, 10 Best Undervalued Stocks To Buy Now, and Salesforce, Inc. ranked 6th on this list. Stock prices have pulled back significantly amid heightened market volatility, economic uncertainty, and changing investor sentiment. Following the recent artificial intelligence (AI) stock sell-off and broader market volatility, opportunities are increasingly cropping up in companies [\u2026]",
     "tag": "neutral",
     "title": "Why Salesforce, Inc. (CRM) Is an Undervalued AI and Cloud Computing Stock",
-    "why": ""
+    "why": "Market price drops do not change daily business operations."
    },
    {
     "date": "2026-11-29",
@@ -149,7 +157,7 @@
     "plain": "",
     "source": "TIKR",
     "summary": "Key TakeawaysAlphabet booked $127. 3 billion of gains on equity securities in the first nine months of 2026, more than its $121.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "\u201cMore Than Half\u201d of Alphabet\u2019s 2026 Profit Came From Markups. Anthropic\u2019s Insider Unlock Is Alphabet\u2019s Problem",
     "why": ""
    },
@@ -164,7 +172,7 @@
     "why": ""
    }
   ],
-  "overview": null
+  "overview": "Salesforce is preparing to report its latest earnings this week while facing broader discussions around market uncertainty and artificial intelligence trends."
  },
  "news_fetched": "2026-11-30",
  "profile": {
@@ -172,13 +180,13 @@
   "city": "San Francisco",
   "country": "United States",
   "employees": 83334.0,
-  "forward_pe": 12.363005,
+  "forward_pe": 12.362027,
   "high_52w": 269.11,
   "industry": "Software - Application",
   "long_name": "Salesforce, Inc.",
   "low_52w": 146.32,
   "market_cap": 163126837248.0,
-  "pe": 18.134493,
+  "pe": 18.035488,
   "profit_margin": 0.2199,
   "quote_type": "EQUITY",
   "revenue": 43938000896.0,

@@ -82,14 +82,22 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Customers include people and businesses that buy fuels, chemicals, and petroleum products.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "ExxonMobil Holdings Corporation engages in the exploration and production of crude oil and natural gas in the United States, Canada, and internationally.",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "ExxonMobil Holdings Corporation engages in the exploration and production of crude oil and natural gas in the United States, Canada, and internationally. The company operates through Upstream, Energy Products, Chemical Products, and Specialty Products segments. Its Upstream segment explores for and produces crude oil and natural gas."
+  "makes_money": "Money comes in by selling oil, gas, fuels, chemicals, and other specialty products to customers.",
+  "one_liner": "ExxonMobil finds, makes, and sells oil, gas, and chemical products around the world.",
+  "sells": [
+   "Crude oil and natural gas",
+   "Fuels and aviation fuel",
+   "Chemical products",
+   "Specialty lubricants"
+  ],
+  "things_to_know": [
+   "The company operates through four main segments: Upstream, Energy Products, Chemical Products, and Specialty Products.",
+   "It sells its products under the Exxon, Esso, and Mobil brands."
+  ],
+  "what_it_does": "The company explores for crude oil and natural gas in the ground. It then turns these resources into everyday items like fuels, chemicals, and lubricants. It also works on lower-emission projects like carbon capture and lithium."
  },
  "news": [
   {
@@ -136,71 +144,71 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "a7f8e159df75",
   "items": [
    {
     "date": "2026-11-30",
     "link": "https://finance.yahoo.com/markets/stocks/articles/3-australian-dividend-stocks-yield-001324151.html",
-    "plain": "",
+    "plain": "Articles discuss reliable Australian companies that pay a portion of their profits to shareholders.",
     "source": "Simply Wall St.",
     "summary": "Central banks around the world are talking about further interest rate hikes as they try to keep inflation in check, which puts every income stream under a brighter spotlight. Reliable Australian dividend stocks can appear more attractive when cash rates and bond yields move. This article walks through three large, long established dividend growers from our screener that combine size, consistency and payout discipline for investors who want income without chasing headlines. The three dividend...",
     "tag": "neutral",
     "title": "3 Australian Dividend Stocks With Yield Up To 3%",
-    "why": ""
+    "why": "This is a general market article not about ExxonMobil."
    },
    {
     "date": "2026-11-29",
     "link": "https://247wallst.com/investing/2026/11/29/heres-how-much-you-need-in-dividend-stocks-to-cover-5000-or-10000-in-annual-property-taxes/",
-    "plain": "",
+    "plain": "An article discusses how income from company shares can help pay yearly property taxes.",
     "source": "24/7 Wall St.",
     "summary": "A paid-off house still sends a bill every year, and it never stops growing. Some dividend stocks can cover it with room to spare, but the cheapest route to that income carries a catch that could cost you more than the tax itself.",
     "tag": "neutral",
     "title": "Here\u2019s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes",
-    "why": ""
+    "why": "This is a general personal finance guide."
    },
    {
     "date": "2026-11-28",
     "link": "https://247wallst.com/personal-finance/2026/11/28/what-size-portfolio-replaces-a-130000-salary-with-dividends-at-67/",
-    "plain": "",
+    "plain": "An article looks at how much money people need invested to replace a yearly salary with dividend payouts.",
     "source": "24/7 Wall St.",
     "summary": "Quitting a $130,000 job at 67 feels like stepping off a ledge, and the yield you chase changes how far you fall. One tempting number shrinks the price tag fast, but it hides a trap that can quietly erode your nest egg.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "What Size Portfolio Replaces a $130,000 Salary With Dividends at 67?",
-    "why": ""
+    "why": "This is a general retirement planning guide."
    },
    {
     "date": "2026-11-28",
     "link": "https://247wallst.com/investing/2026/11/28/exxon-stock-is-on-pace-for-its-worst-month-since-march-2020/",
-    "plain": "",
+    "plain": "Exxon doubled its earnings, makes high cash flow, and has low debt, but its share price is dropping.",
     "source": "24/7 Wall St.",
     "summary": "Exxon doubled its quarterly earnings, generates heavy free cash flow and carries almost no debt, yet its shares keep sliding from a record high. One Monday close could decide how this month's drop gets remembered.",
-    "tag": "mixed",
+    "tag": "good",
     "title": "Exxon Stock Is on Pace for Its Worst Month Since March 2020",
-    "why": ""
+    "why": "The underlying business is strong with high cash flow."
    },
    {
     "date": "2026-11-27",
     "link": "https://www.barchart.com/story/news/9035874/how-is-exxonmobils-stock-performance-compared-to-other-oil-gas-stocks",
-    "plain": "",
+    "plain": "ExxonMobil performed better than other similar oil and gas companies over the past three months.",
     "source": "Barchart",
     "summary": "ExxonMobil has outperformed its oil & gas peers over the past three months.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "How Is ExxonMobil\u2019s Stock Performance Compared to Other Oil & Gas Stocks",
-    "why": ""
+    "why": "The company is outperforming its industry peers."
    },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/energy/articles/xom-boosts-angola-prospects-kizomba-171600732.html",
-    "plain": "",
+    "plain": "ExxonMobil is investing four billion dollars in Angola to redevelop existing projects and find new oil and gas.",
     "source": "Zacks",
     "summary": "ExxonMobil strengthens its Angola prospects with a $4 billion investment in Block 15 and a new hydrocarbon discovery, unlocking long-term production opportunities.",
     "tag": "good",
     "title": "XOM Boosts Angola Prospects With Kizomba Redevelopment & New Discovery",
-    "why": ""
+    "why": "This unlocks long-term production opportunities for the company."
    }
   ],
-  "overview": null
+  "overview": "Recent news covers general stock market discussions about dividend payments, alongside updates on ExxonMobil's financial health, monthly share trends, and a large new oil and gas investment in Angola."
  },
  "news_fetched": "2026-11-30",
  "profile": {

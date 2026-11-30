@@ -82,14 +82,22 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Their customers are commercial airlines, business aviation companies, and governments or militaries.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "General Electric Company, doing business as GE Aerospace, designs and produces commercial and defense aircraft engines, integrated engine components, electric\u2026",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "General Electric Company, doing business as GE Aerospace, designs and produces commercial and defense aircraft engines, integrated engine components, electric power, and aircraft systems. The company operates through two segments, Commercial Engines & Services, and Defense & Propulsion Technologies. The Commercial Engines & Services segment designs, develops, manufactures, maintenance, repair, and overhaul (MRO)\u2026"
+  "makes_money": "They make money by selling new engines and parts, and by providing repair and maintenance services for aircraft.",
+  "one_liner": "GE Aerospace builds and fixes jet engines and parts for planes.",
+  "sells": [
+   "Commercial jet engines",
+   "Military aircraft systems",
+   "Engine maintenance and repairs",
+   "Airplane spare parts"
+  ],
+  "things_to_know": [
+   "The company operates worldwide across the United States, Europe, Asia, the Americas, the Middle East, and Africa.",
+   "It works in two main areas: Commercial Engines & Services, and Defense & Propulsion Technologies."
+  ],
+  "what_it_does": "The company designs and makes engines and systems for both commercial airplanes and military aircraft. It also repairs engines and sells spare parts to keep planes flying safely."
  },
  "news": [
   {
@@ -136,71 +144,71 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "46796dce93af",
   "items": [
    {
     "date": "2026-11-28",
     "link": "https://finance.yahoo.com/markets/stocks/articles/general-electric-ge-names-darin-140810689.html",
-    "plain": "",
+    "plain": "Amy Gowder is leaving her role leading the defense and systems division, and Darin DiTommaso will step in temporarily.",
     "source": "Simply Wall St.",
     "summary": "General Electric (NYSE:GE) said GE Aerospace President and CEO of Defense and Systems Amy Gowder is leaving the business. The division will be led on an interim basis by Darin DiTommaso, according to the leadership announcement. Gowder's departure affects a unit that oversees key defense programs and engine partnerships within GE Aerospace. The leadership shift from Amy Gowder to interim head Darin DiTommaso is only one piece of the wider GE story. We have also spotted 1 warning sign worth...",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "General Electric (GE) Names Darin DiTommaso Interim Head Of Defense And Systems",
-    "why": ""
+    "why": "Leadership changes can create uncertainty for key defense programs."
    },
    {
     "date": "2026-11-28",
     "link": "https://finance.yahoo.com/economy/policy/articles/billionaire-only-wealth-taxes-class-115300715.html",
-    "plain": "",
+    "plain": "A former tax lawyer suggested a new tax on wealthy households and estate tax reforms.",
     "source": "Fortune",
     "summary": "Peter Barnes, a former Treasury deputy international tax counsel, would tax $10 million-plus households at about 0.5% and says estate tax reform matters more.",
     "tag": "neutral",
     "title": "Billionaire-only wealth taxes are \u2018class warfare,\u2019 says ex-Treasury tax lawyer. He\u2019d tax $10 million fortunes at 0.5%",
-    "why": ""
+    "why": "This is a general tax policy discussion unrelated to company operations."
    },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/markets/stocks/articles/national-presto-npk-stock-4-151516868.html",
-    "plain": "",
+    "plain": "National Presto shares went up because the overall market rose, not because of company news.",
     "source": "GuruFocus.com",
     "summary": "National Presto shares rose 4.9% on Friday, Nov. 27, without company-specific news, as the broader market rallied.",
     "tag": "neutral",
     "title": "National Presto (NPK) Stock Is Up 4.9% Today Without Company News",
-    "why": ""
+    "why": "This news is about a different company and does not affect GE."
    },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/markets/stocks/articles/ge-vs-noc-aerospace-defense-141400010.html",
-    "plain": "",
+    "plain": "GE Aerospace and Northrop Grumman are both benefiting from higher demand for aerospace and defense products.",
     "source": "Zacks",
     "summary": "GE Aerospace and Northrop Grumman are benefiting from rising aerospace and defense demand, but their growth drivers, investments and risks differ.",
     "tag": "good",
     "title": "GE vs. NOC: Which Aerospace & Defense Stock Should You Invest in Now?",
-    "why": ""
+    "why": "Rising demand for aerospace products helps business growth."
    },
    {
     "date": "2026-11-27",
     "link": "https://www.trefis.com/stock/gev/articles/629329/which-dates-could-move-ge-vernova-stock-the-most/2026-11-27",
-    "plain": "",
+    "plain": "An article discussed which dates might move GE Vernova stock the most and mentioned a company named Anthropic.",
     "source": "Trefis",
     "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
     "tag": "neutral",
     "title": "Which Dates Could Move GE Vernova Stock The Most?",
-    "why": ""
+    "why": "This discusses stock price movements for a different company."
    },
    {
     "date": "2026-11-26",
     "link": "https://247wallst.com/investing/2026/11/26/billionaire-chris-hohns-tci-has-30-of-its-49-6-billion-stock-portfolio-in-ge-aerospace/",
-    "plain": "",
+    "plain": "An investment fund called TCI has placed nearly a third of its money into GE Aerospace.",
     "source": "24/7 Wall St.",
     "summary": "One of the market's most concentrated funds just parked nearly a third of its money in a single industrial name, and the stock has barely moved this year. What does that bet reveal, and what should an ordinary retirement saver copy?",
     "tag": "neutral",
     "title": "Billionaire Chris Hohn\u2019s TCI Has 30% of Its $49.6 Billion Stock Portfolio in GE Aerospace",
-    "why": ""
+    "why": "An outside fund investing money does not change daily business operations."
    }
   ],
-  "overview": null
+  "overview": "GE Aerospace recently experienced a leadership change in its defense division and continues to see strong overall demand in the aerospace market."
  },
  "news_fetched": "2026-11-30",
  "profile": {

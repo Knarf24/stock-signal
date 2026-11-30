@@ -1,14 +1,22 @@
 {
  "dividends": [],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Its customers are travelers and businesses that need to move people or cargo across the United States and to other countries.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "American Airlines Group Inc., through its subsidiaries, operates as a network air carrier in the United States, Latin America, Atlantic, and Pacific.",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "American Airlines Group Inc., through its subsidiaries, operates as a network air carrier in the United States, Latin America, Atlantic, and Pacific. The company provides scheduled air transportation services for passengers and cargo through its hubs in Charlotte, Chicago, Dallas/Fort Worth, Los Angeles, Miami, New York, Philadelphia, Phoenix, and Washington, D.C., as well as through partner gateways in London,\u2026"
+  "makes_money": "The company brings in money by selling tickets to passengers for flights and by charging to transport cargo.",
+  "one_liner": "American Airlines is a big company that flies people and packages all over the world.",
+  "sells": [
+   "Passenger air transportation",
+   "Cargo shipping services",
+   "Scheduled flights"
+  ],
+  "things_to_know": [
+   "The company operates a fleet of 1,013 aircraft.",
+   "It has roots dating back to its founding in 1926.",
+   "It relies on numerous hubs and partner gateways around the world to route flights."
+  ],
+  "what_it_does": "American Airlines operates as a network air carrier. It provides scheduled flights for passengers and cargo using a large fleet of aircraft and several major hubs."
  },
  "news": [
   {
@@ -55,71 +63,71 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "699255122d3c",
   "items": [
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/markets/stocks/articles/alaska-air-eps-estimates-southbound-162700353.html",
-    "plain": "",
+    "plain": "Alaska Air is facing lower earnings estimates, rising fuel costs, and growing financial pressures.",
     "source": "Zacks",
     "summary": "ALK faces declining earnings estimates, soaring fuel costs and mounting financial pressures, making the stock a risky bet despite its cheap valuation.",
-    "tag": "neutral",
+    "tag": "bad",
     "title": "Alaska Air EPS Estimates Southbound: Should You Avoid the Stock?",
-    "why": ""
+    "why": "Lower earnings and rising fuel costs hurt financial health."
    },
    {
     "date": "2026-11-27",
     "link": "https://www.trefis.com/stock/aal/articles/629366/can-american-airlines-stock-jump-40/2026-11-27",
-    "plain": "",
+    "plain": "A report discusses whether American Airlines stock can jump forty percent.",
     "source": "Trefis",
     "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Can American Airlines Stock Jump 40%?",
-    "why": ""
+    "why": "Discusses potential stock price movements without business updates."
    },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/markets/stocks/articles/kyndryl-hermes-international-highlighted-zacks-070900516.html",
-    "plain": "",
+    "plain": "Kyndryl and Hermes were highlighted with mixed earnings and sales updates.",
     "source": "Zacks",
     "summary": "Kyndryl's rising earnings estimates and attractive valuation fuel upside hopes, while Hermes faces slowing sales growth and mounting earnings pressure.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Kyndryl and Hermes International have been highlighted as Zacks Bull and Bear of the Day",
-    "why": ""
+    "why": "This news is about different companies."
    },
    {
     "date": "2026-11-26",
     "link": "https://finance.yahoo.com/technology/ai/articles/airline-ceo-sees-ai-signal-153848669.html",
-    "plain": "",
+    "plain": "An airline leader sees a hidden artificial intelligence signal that could create a lucrative business.",
     "source": "GuruFocus.com",
     "summary": "A largely overlooked business could become increasingly lucrative.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "An Airline CEO Sees an AI Signal Wall Street May Be Missing",
-    "why": ""
+    "why": "A new lucrative business could increase company revenue."
    },
    {
     "date": "2026-11-25",
     "link": "https://finance.yahoo.com/markets/stocks/articles/2-must-watch-u-airline-153500104.html",
-    "plain": "",
+    "plain": "American Airlines is in focus due to strong Thanksgiving travel forecasts and holiday demand.",
     "source": "Zacks",
     "summary": "AAL and LUV are in focus as bullish Thanksgiving travel forecasts and resilient leisure demand signal growth opportunities for U.S. airlines despite high fuel costs.",
     "tag": "good",
     "title": "2 Must-Watch U.S. Airline Stocks Amid Bullish Thanksgiving Projections",
-    "why": ""
+    "why": "More travelers mean higher ticket sales and revenue."
    },
    {
     "date": "2026-11-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153019321.html",
-    "plain": "",
+    "plain": "A list of the most active stock prices was published for major stock exchanges.",
     "source": "Associated Press",
     "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  NVIDIA Corp.",
     "tag": "neutral",
     "title": "BC-Most Active Stocks",
-    "why": ""
+    "why": "General market trading data does not affect airline operations."
    }
   ],
-  "overview": null
+  "overview": "Recent news highlights strong Thanksgiving travel demand for American Airlines, though the industry also faces high fuel costs."
  },
  "news_fetched": "2026-11-30",
  "profile": {

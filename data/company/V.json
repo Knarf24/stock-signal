@@ -82,14 +82,22 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Its customers include everyday consumers, sellers, financial institutions, and government entities.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "Visa Inc.",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "Visa Inc. operates as a payments technology company in the United States and internationally. It operates VisaNet, a transaction processing network that enables authorization, clearing, and settlement of payment transactions."
+  "makes_money": "Visa makes money by charging fees for processing payment transactions and moving funds across its network.",
+  "one_liner": "Visa helps people and businesses send and receive money safely using cards and digital networks.",
+  "sells": [
+   "Credit, debit, and prepaid cards",
+   "Tap to pay and click to pay services",
+   "Money movement platforms like Visa Direct",
+   "Risk detection and prevention solutions"
+  ],
+  "things_to_know": [
+   "Visa operates internationally and is based in San Francisco, California.",
+   "The company was founded in 1958 and employs tens of thousands of people."
+  ],
+  "what_it_does": "Visa is a technology company that runs a large payment network called VisaNet. This network handles the approval and clearing of card payments all over the world. It also provides extra tools for security, fraud prevention, and moving money between accounts."
  },
  "news": [
   {
@@ -136,7 +144,7 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "d898d2d0d247",
   "items": [
    {
@@ -152,12 +160,12 @@
    {
     "date": "2026-11-29",
     "link": "https://www.fool.com/investing/2026/11/28/4-dividend-stocks-to-buy-after-their-2026-raises-including-1-that-yields-nearly-17/",
-    "plain": "",
+    "plain": "Visa is one of four companies that increased the cash payouts given to their shareholders in 2026.",
     "source": "Motley Fool",
     "summary": "Annaly Capital, Visa, JPMorgan Chase, and Main Street all hiked their dividends in 2026, but two will likely stand out for dividend lovers.",
     "tag": "good",
     "title": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
-    "why": ""
+    "why": "Higher cash payments attract more people to own the business."
    },
    {
     "date": "2026-11-28",
@@ -165,7 +173,7 @@
     "plain": "",
     "source": "24/7 Wall St.",
     "summary": "ValueAct dumped two household names and bet on a lab-equipment maker that already rallied hard. The filing stays silent on why, so the real clues sit in earnings reports, tariff refunds, and one margin test that could decide everything.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "ValueAct Capital Sold Out of Roblox and CBRE and Opened a $182 Million Agilent Stake",
     "why": ""
    },
@@ -182,12 +190,12 @@
    {
     "date": "2026-11-27",
     "link": "https://247wallst.com/investing/2026/11/27/billionaire-andreas-halvorsens-viking-opened-an-818-million-mastercard-stake-while-cutting-its-visa-shares-32-6/",
-    "plain": "",
+    "plain": "A large investment fund sold nearly a third of its Visa shares while buying a major stake in rival company Mastercard.",
     "source": "24/7 Wall St.",
     "summary": "One of the savviest hedge funds just bought a giant new Mastercard position while selling down Visa, yet it never abandoned the rival. What does that split signal for retirement investors holding either card network?",
     "tag": "neutral",
     "title": "Billionaire Andreas Halvorsen\u2019s Viking Opened an $818 Million Mastercard Stake While Cutting Its Visa Shares 32.6%",
-    "why": ""
+    "why": "Moving money between competitors does not change Visa's daily operations."
    },
    {
     "date": "2026-11-27",
@@ -200,7 +208,7 @@
     "why": ""
    }
   ],
-  "overview": null
+  "overview": "Visa raised its dividend payment to shareholders this year, while a major investment fund reduced its Visa shares and bought more Mastercard stock."
  },
  "news_fetched": "2026-11-30",
  "profile": {
@@ -208,7 +216,7 @@
   "city": "San Francisco",
   "country": "United States",
   "employees": 34800.0,
-  "forward_pe": 25.061258,
+  "forward_pe": 25.072699,
   "high_52w": 442.23,
   "industry": "Credit Services",
   "long_name": "Visa Inc.",

@@ -1,14 +1,22 @@
 {
  "dividends": [],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Its customers include commercial airlines and government defense organizations.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft,\u2026",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space flight and launch systems, and services worldwide. The company operates through three segments: Commercial Airplanes; Defense, Space & Security; and Global Services. The Commercial Airplanes segment develops, produces, and\u2026"
+  "makes_money": "Boeing makes money by selling and servicing airplanes, defense equipment, and space systems for commercial and government customers worldwide.",
+  "one_liner": "Boeing makes airplanes, military jets, satellites, and spacecraft for people around the world.",
+  "sells": [
+   "Commercial passenger and cargo jetliners",
+   "Military aircraft and weapons",
+   "Satellites and space systems",
+   "Repair, training, and maintenance services"
+  ],
+  "things_to_know": [
+   "Boeing operates through three main areas which are Commercial Airplanes, Defense, Space and Security, and Global Services.",
+   "The company was incorporated in 1916 and is based in Virginia."
+  ],
+  "what_it_does": "Boeing designs and builds commercial passenger planes, cargo aircraft, and military weapons. It also creates satellites and space travel systems, along with offering maintenance and repair services."
  },
  "news": [
   {
@@ -55,71 +63,71 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "1522aca505cc",
   "items": [
    {
     "date": "2026-11-29",
     "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-poised-win-most-210850247.html",
-    "plain": "",
+    "plain": "Boeing is expected to win most of a large order for long range jets from Qantas to replace older planes.",
     "source": "Simply Wall St.",
     "summary": "Boeing (NYSE:BA) is expected to secure most of Qantas's upcoming long range jet order, according to recent reports. The potential deal would see Qantas replace part of its aging Airbus A380 fleet with new Boeing aircraft as it refreshes long haul capacity. Qantas has framed the planned order as part of a broader fleet modernization effort influenced by fuel costs and industrywide shifts in long haul travel. The expected Qantas long range order tells only part of the story for Boeing's wider...",
     "tag": "good",
     "title": "Boeing (BA) Is Poised To Win Most Of A Major Long Range Jet Order",
-    "why": ""
+    "why": "Selling more airplanes brings in more money for the company."
    },
    {
     "date": "2026-11-29",
     "link": "https://www.wsj.com/politics/policy/immigration-crackdown-is-choking-off-the-white-collar-worker-pipeline-02627df8?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
+    "plain": "New immigration rules restricting work visas are causing worries across the business community.",
     "source": "The Wall Street Journal",
     "summary": "The White House\u2019s efforts to curb work visas and other forms of legal immigration have sent shock waves through the business community.",
     "tag": "neutral",
     "title": "Immigration Crackdown Is Choking Off the White-Collar Worker Pipeline",
-    "why": ""
+    "why": "It creates hiring challenges for companies in general."
    },
    {
     "date": "2026-11-27",
     "link": "https://247wallst.com/investing/2026/11/27/archer-aviation-is-still-down-18-in-a-month-was-3-the-permanent-floor-for-achr-stock/",
-    "plain": "",
+    "plain": "Archer Aviation stock dropped 18 percent over the past month.",
     "source": "24/7 Wall St.",
     "summary": "A hard month has left Archer Aviation (NYSE:ACHR) trying to prove that its latest bounce marks a real base. Archer stock is down 18% over the past month to $3.23 in afternoon trading. That price includes a 6% gain from the prior close, which lifts ACHR stock back above a level it lost earlier in [\u2026]",
     "tag": "neutral",
     "title": "Archer Aviation Is Still Down 18% in a Month. Was $3 the Permanent Floor for ACHR Stock?",
-    "why": ""
+    "why": "This is about a different company, not Boeing."
    },
    {
     "date": "2026-11-27",
     "link": "https://www.tikr.com/blog/boeing-stock-big-funds-buying-selling?ref=yahoofinance&tlnk=yf-261127-7wrwwvqq",
-    "plain": "",
+    "plain": "Six large investment funds bought Boeing shares last quarter, while fourteen sold their shares.",
     "source": "TIKR",
     "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 6 bought Boeing (BA:NYSE) and 14 sold.",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "6 Big Funds Bought Boeing Last Quarter, While 14 Sold. Who\u2019s Right?",
-    "why": ""
+    "why": "Some big funds want out while others are buying."
    },
    {
     "date": "2026-11-27",
     "link": "https://stocktwits.com/news-articles/markets/equity/ba-noc-rtx-secured-billion-dollar-deals-this-week-but-one-defense-stock-stole-the-limelight-a-look-at-this-week-s-contracts/cNbCpmGR9N8",
-    "plain": "",
+    "plain": "Boeing and other defense companies secured billion dollar deals this week.",
     "source": "Stocktwits",
     "summary": "Amentum reported a backlog of $48.3 billion at the end of Q4, while earnings came in at $0.71 per share, beating Wall Street\u2019s estimate of $0.66 per share, according to Fiscal.ai.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "BA, NOC, RTX Secured Billion-Dollar Deals This Week But One Defense Stock Stole The Limelight \u2013 A Look At This Week\u2019s Contracts",
-    "why": ""
+    "why": "Big government contracts mean steady future business."
    },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/markets/stocks/articles/qantas-set-award-boeing-bulk-062523850.html",
-    "plain": "",
+    "plain": "Qantas is close to picking Boeing for the bulk of an order for about 20 long range planes.",
     "source": "Investing.com",
     "summary": "Investing.com -- Qantas Airways is close to selecting Boeing for the bulk of an order for about 20 long-range aircraft, with the Australian carrier also expected to include some Airbus jets, Bloomberg reported on Friday, citing people familiar with the matter.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Qantas set to award Boeing bulk of 20-jet order, Bloomberg reports",
-    "why": ""
+    "why": "Securing a large plane order helps boost sales."
    }
   ],
-  "overview": null
+  "overview": "Boeing is close to winning a major airplane order from Qantas, while facing broader economic and market news."
  },
  "news_fetched": "2026-11-30",
  "profile": {

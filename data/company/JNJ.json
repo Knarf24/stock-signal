@@ -82,14 +82,22 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Its customers include hospitals, doctors, healthcare professionals, clinics, and retailers.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "Johnson & Johnson, together with its subsidiaries, engages in the research and development, manufacture, and sale of a range of products in the healthcare\u2026",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "Johnson & Johnson, together with its subsidiaries, engages in the research and development, manufacture, and sale of a range of products in the healthcare field worldwide. It operates in two segments, Innovative Medicine and MedTech. The Innovative Medicine segment offers products for various therapeutic areas, such as oncology, immunology, neuroscience, pulmonary hypertension, infectious diseases, and\u2026"
+  "makes_money": "It generates revenue by selling its medicines and medical equipment to hospitals, wholesalers, and retailers.",
+  "one_liner": "Johnson and Johnson makes prescription medicines and medical tools used by doctors worldwide.",
+  "sells": [
+   "Prescription drugs",
+   "Surgery tools and technology",
+   "Orthopedic joint parts",
+   "ACUVUE contact lenses"
+  ],
+  "things_to_know": [
+   "It operates in the healthcare and drug manufacturing industries.",
+   "It distributes its products worldwide through various channels like wholesalers and hospitals."
+  ],
+  "what_it_does": "The company researches, builds, and sells healthcare products globally. It operates through two main groups: Innovative Medicine, which focuses on prescription drugs for serious illnesses, and MedTech, which creates tools for surgeries and contact lenses."
  },
  "news": [
   {
@@ -136,71 +144,71 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "5553e2935bc0",
   "items": [
    {
     "date": "2026-11-30",
     "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-build-on-thanksgiving-rally-as-nvidia-hearing-jobs-report-loom-tsla-spcx-mrk-jnj-abbv-ma-stocks-in-focus/cNREUrOR9n8",
-    "plain": "",
+    "plain": "Johnson and Johnson was mentioned in a market update as stock indexes posted strong weekly gains.",
     "source": "Stocktwits",
     "summary": "The Dow and S&P 500 posted their best gains last week in the whole of 2026, while the Nasdaq Composite posted its best weekly gains since April.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
-    "why": ""
+    "why": "This is a general market mention without business news."
    },
    {
     "date": "2026-11-29",
     "link": "https://247wallst.com/investing/2026/11/29/175000-in-these-4-dividend-stocks-could-pay-you-every-month-of-the-year/",
-    "plain": "",
+    "plain": "An article discussed stocks that pay regular cash to their owners to help cover living costs.",
     "source": "24/7 Wall St.",
     "summary": "Medicare premiums and property tax bills ignore your dividend schedule. Four stocks with staggered payment dates can fill the quiet months, but one pick recently abandoned monthly payouts, and each carries a risk worth knowing before you buy.",
     "tag": "neutral",
     "title": "$175,000 in These 4 Dividend Stocks Could Pay You Every Month of the Year",
-    "why": ""
+    "why": "General discussion of company payouts without specific company business news."
    },
    {
     "date": "2026-11-29",
     "link": "https://247wallst.com/personal-finance/2026/11/29/how-much-a-500000-dividend-growth-portfolio-pays-now-and-what-it-could-pay-in-10-years/",
-    "plain": "",
+    "plain": "A report looked at how large household name stocks pay cash to owners over time.",
     "source": "24/7 Wall St.",
     "summary": "A big check you can see today or a smaller one that gets a raise every year? Six household-name stocks and one uncomfortable inflation test reveal which choice a 62-year-old with $500,000 may regret.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years",
-    "why": ""
+    "why": "General commentary on household name stocks."
    },
    {
     "date": "2026-11-29",
     "link": "https://247wallst.com/investing/2026/11/29/heres-how-much-you-need-in-dividend-stocks-to-cover-5000-or-10000-in-annual-property-taxes/",
-    "plain": "",
+    "plain": "An article explored how payments from certain stocks can help people pay their annual property taxes.",
     "source": "24/7 Wall St.",
     "summary": "A paid-off house still sends a bill every year, and it never stops growing. Some dividend stocks can cover it with room to spare, but the cheapest route to that income carries a catch that could cost you more than the tax itself.",
     "tag": "neutral",
     "title": "Here\u2019s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes",
-    "why": ""
+    "why": "General financial planning discussion."
    },
    {
     "date": "2026-11-29",
     "link": "https://247wallst.com/investing/2026/11/29/a-mortgage-payoff-could-deliver-something-dividend-stocks-cant-predictable-interest-savings/",
-    "plain": "",
+    "plain": "A financial article weighed paying off a home loan against holding certain large dividend paying stocks.",
     "source": "24/7 Wall St.",
     "summary": "New borrowers pay 7.21%, but your own loan rate is the number that matters. Before a retiree sends a lump sum to the lender, taxes, liquidity, and two dividend giants may change the answer.",
     "tag": "neutral",
     "title": "A Mortgage Payoff Could Deliver Something Dividend Stocks Can\u2019t: Predictable Interest Savings",
-    "why": ""
+    "why": "General financial advice article."
    },
    {
     "date": "2026-11-29",
     "link": "https://finance.yahoo.com/healthcare/articles/5-best-healthcare-stocks-buy-123720741.html",
-    "plain": "",
+    "plain": "U.S. healthcare spending continued to grow in 2026 while federal policies and insurance coverage changed.",
     "source": "Insider Monkey",
     "summary": "U.S. healthcare spending kept rising in 2026 as federal policy changed insurance coverage and prescription drug pricing. The Centers for Medicare & Medicaid Services\u2019 actuaries project that U.S. healthcare spending grew 6.3% in 2026, down from an estimated 7.3% in 2025. They also expect 3.7 million fewer people to buy insurance directly in 2026, largely [\u2026]",
     "tag": "neutral",
     "title": "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds",
-    "why": ""
+    "why": "Broad healthcare industry spending trends do not detail specific company sales."
    }
   ],
-  "overview": null
+  "overview": "Recent news mentions Johnson and Johnson alongside general stock market updates, healthcare spending trends, and discussions about stocks that pay cash to owners."
  },
  "news_fetched": "2026-11-30",
  "profile": {

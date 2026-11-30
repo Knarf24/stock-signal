@@ -82,14 +82,22 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Their customers include construction companies, mining businesses, and governments around the world.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "Caterpillar Inc.",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "Caterpillar Inc. provides construction and mining equipment, off-highway diesel and natural gas engines, industrial gas turbines, and diesel-electric locomotives in the United States and internationally. The Construction Industries segment offers asphalt pavers, cold planers, compactors, forestry machines, material handlers, motor graders, pipelayers, road reclaimers, telehandlers, track-type tractors, and track and\u2026"
+  "makes_money": "They make money by selling heavy machines, parts, and engines, and by offering loans and leases to help customers buy their products.",
+  "one_liner": "Caterpillar builds heavy machines and engines used for construction and mining.",
+  "sells": [
+   "Construction and mining equipment",
+   "Engines and turbines",
+   "Locomotives and rail products",
+   "Financial and insurance services"
+  ],
+  "things_to_know": [
+   "The company operates globally and was incorporated in 1925.",
+   "It has several business segments, including Construction Industries, Resource Industries, and Energy and Transportation."
+  ],
+  "what_it_does": "The company makes large machinery like tractors, excavators, and trucks. It also builds engines, turbines, and locomotives."
  },
  "news": [
   {
@@ -136,71 +144,71 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "d9cdaf8e8fc2",
   "items": [
    {
     "date": "2026-11-30",
     "link": "https://finance.yahoo.com/markets/stocks/articles/could-walmart-wmt-gain-adding-020735523.html",
-    "plain": "",
+    "plain": "Caterpillar chief executive Joseph Creed joined Walmart's board of directors, bringing heavy manufacturing and global supply chain experience.",
     "source": "Simply Wall St.",
     "summary": "Walmart (NasdaqGS:WMT) has appointed Joseph E. Creed, Chairman and CEO of Caterpillar Inc., to its Board of Directors. Creed is set to join Walmart's board in a non executive capacity, adding large scale industrial and manufacturing experience. His background at Caterpillar brings exposure to global supply chains, heavy equipment cycles and large capital project oversight. Joe Creed's arrival on Walmart's board adds fresh industrial expertise that sits alongside other findings from our...",
-    "tag": "good",
+    "tag": "neutral",
     "title": "What Could Walmart (WMT) Gain From Adding Joe Creed To Its Board?",
-    "why": ""
+    "why": "It is an outside board position rather than core business activity."
    },
    {
     "date": "2026-11-28",
     "link": "https://www.fool.com/coverage/better-buy/2026/11/28/caterpillar-vs-corning-which-industrials-stock-is-a-better-buy-for-2027/",
-    "plain": "",
+    "plain": "A financial article compared Caterpillar and Corning to see which business is better positioned for the year 2027.",
     "source": "Motley Fool",
     "summary": "Caterpillar's global dealer network and Corning's concentrated customer base pull in opposite directions, and the valuation gap may tip the scale.",
     "tag": "neutral",
     "title": "Caterpillar vs. Corning: Which Industrials Stock Is a Better Buy for 2027?",
-    "why": ""
+    "why": "It is an opinion piece comparing two different companies."
    },
    {
     "date": "2026-11-28",
     "link": "https://www.tikr.com/blog/caterpillar-soars-10-in-a-week-as-jensen-huangs-return-revives-the-ai-trade-is-it-still-a-buy?ref=yahoofinance&tlnk=yf-261128-7rhfwrcg",
-    "plain": "",
+    "plain": "Caterpillar shares rose after artificial intelligence updates revived interest, supported by strong data center power demand seen across its industry peers.",
     "source": "TIKR",
     "summary": "Key TakeawaysCaterpillar shares rose 10% in the past week after Nvidia reinstated Jensen Huang as CEO. Caterpillar trades with the AI power stocks, and its rivals GE Vernova and Cummins still report strong data-center power demand.",
     "tag": "good",
     "title": "Caterpillar Soars 10% in a Week as Jensen Huang\u2019s Return Revives the AI Trade. Is It Still a Buy?",
-    "why": ""
+    "why": "High demand for data center power helps business sales."
    },
    {
     "date": "2026-11-27",
     "link": "https://www.thestreet.com/investing/stocks/caterpillar-is-quietly-making-plans-for-a-bigger-2027",
-    "plain": "",
+    "plain": "Bank of America reported that the market is currently underpricing the strength of Caterpillar's construction business for the future.",
     "source": "TheStreet",
     "summary": "Bank of America says the market is underpricing Caterpillar\u2019s construction business.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Caterpillar is quietly making plans for a bigger 2027",
-    "why": ""
+    "why": "An undervalued construction business signals strong underlying market potential."
    },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-stock-may-44-181003127.html",
-    "plain": "",
+    "plain": "Caterpillar experienced fading artificial intelligence enthusiasm and a shift toward small equipment investment, prompting a focus on cash generation.",
     "source": "Simply Wall St.",
     "summary": "Caterpillar has just come through a sharp reset in sentiment, with recent AI related enthusiasm fading and small equipment investment stepping into the spotlight. This puts a fresh focus on whether the current share price lines up with the cash the business can generate over time. After a strong multi year run and a series of mixed headlines, the key issue for you is how much of Caterpillar's cash flow story is already embedded in today's valuation. Over the past 5 years the stock has...",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "Caterpillar (CAT) Stock May Be 44% Below Fair Value Despite AI Sell Off",
-    "why": ""
+    "why": "Shifting market demand creates both new opportunities and new uncertainties."
    },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/markets/stocks/articles/columbus-mckinnon-cmco-stock-8-171509187.html",
-    "plain": "",
+    "plain": "Columbus McKinnon stock went up during a broad market rally alongside industrial peers without any specific news about Caterpillar.",
     "source": "GuruFocus.com",
     "summary": "Columbus McKinnon shares rose 8.6% on Friday, Nov. 27, as the S&P 500 gained 1.5% and industrial peers rose, without company-specific news.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Columbus McKinnon (CMCO) Stock Is Up 8.6% Today in Broad Market Rally",
-    "why": ""
+    "why": "This news is about a different company entirely."
    }
   ],
-  "overview": null
+  "overview": "Recent news covers Caterpillar's leader joining Walmart's board, strong demand for data center power related to artificial intelligence, and analysts looking at the company's future construction business value."
  },
  "news_fetched": "2026-11-30",
  "profile": {

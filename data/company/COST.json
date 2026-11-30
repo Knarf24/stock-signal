@@ -90,14 +90,22 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "The customers are shoppers who pay a fee to buy items at the membership warehouses.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada,\u2026",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada, Mexico, Japan, the United Kingdom, Korea, Australia, Taiwan, China, Spain, France, Sweden, Iceland, and New Zealand. It offers merchandise, including sundries, dry groceries, candies, coolers, freezers, liquor, and tobacco; non-food merchandise comprising consumer\u2026"
+  "makes_money": "Costco makes money by selling items and by charging customers a fee to be a member of the store.",
+  "one_liner": "Costco runs big membership warehouses that sell groceries, electronics, and household goods all around the world.",
+  "sells": [
+   "Groceries and fresh food",
+   "Consumer electronics and appliances",
+   "Apparel and jewelry",
+   "Gasoline and pharmacy services"
+  ],
+  "things_to_know": [
+   "Costco operates in many different countries around the world.",
+   "The company sells both brand-name items and its own private-label products."
+  ],
+  "what_it_does": "Costco operates large stores where people can buy a wide range of goods in one place. They sell fresh food, electronics, clothing, and housewares. They also offer extra services like gas stations and pharmacies."
  },
  "news": [
   {
@@ -144,71 +152,71 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "14007ca3c243",
   "items": [
    {
     "date": "2026-11-29",
     "link": "https://www.thestreet.com/retail/costcos-liberal-return-policy-causes-a-major-problem",
-    "plain": "",
+    "plain": "Costco allows customers to return almost anything, but this generous policy brings some issues with it.",
     "source": "TheStreet",
     "summary": "The warehouse club lets customers return pretty much anything, and that comes with its own set of issues.",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "Costco's generous return policy has a major catch",
-    "why": ""
+    "why": "It keeps shoppers happy but can create operational challenges."
    },
    {
     "date": "2026-11-29",
     "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals",
-    "plain": "",
+    "plain": "Tech companies like Apple, Microsoft, and Google shared their holiday sale offers with hidden catches.",
     "source": "TheStreet",
     "summary": "What they\u2019re offering this year comes with a catch most shoppers will miss.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
-    "why": ""
+    "why": "This is general holiday shopping news about other companies."
    },
    {
     "date": "2026-11-29",
     "link": "https://www.thestreet.com/retail/amazon-walmart-and-costco-launch-huge-cyber-monday-sales",
-    "plain": "",
+    "plain": "Costco, along with Amazon and Walmart, launched huge sales events for Cyber Monday.",
     "source": "TheStreet",
     "summary": "Kohl\u2019s, Best Buy, Macy\u2019s, Target, and Staples have their own Cyber Monday offers, with some deals already underway.",
     "tag": "good",
     "title": "Amazon, Walmart, and Costco launch huge Cyber Monday sales",
-    "why": ""
+    "why": "Big sales events typically bring in more shoppers and money."
    },
    {
     "date": "2026-11-29",
     "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-richard-chilton-buying-5-163926089.html",
-    "plain": "",
+    "plain": "A wealthy investor named Richard Chilton manages a large portfolio of company shares.",
     "source": "Insider Monkey",
     "summary": "Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value investing. Since launching his firm in 1992 with just $5 million, the former Merrill Lynch and Allen & Company veteran has grown his reported U.S. equity portfolio to roughly $3.88 billion [\u2026]",
     "tag": "neutral",
     "title": "What Is Billionaire Richard Chilton Buying? His 5 Biggest Stock Holdings",
-    "why": ""
+    "why": "This is about an individual investor, not Costco's operations."
    },
    {
     "date": "2026-11-29",
     "link": "https://247wallst.com/investing/2026/11/29/costco-stock-could-deliver-another-strong-year-for-shareholders/",
-    "plain": "",
+    "plain": "Costco performed well this year, beating financial targets, while experts look at what is next.",
     "source": "24/7 Wall St.",
     "summary": "Costco has already outrun Wall Street's price target, and the valuation leaves little room for error. So what would the warehouse giant need to pull off next year to push shares even higher, and what could derail it?",
     "tag": "good",
     "title": "Costco Stock Could Deliver Another Strong Year for Shareholders",
-    "why": ""
+    "why": "Strong performance shows the business is doing well."
    },
    {
     "date": "2026-11-28",
     "link": "https://www.fool.com/investing/2026/11/28/walmart-and-costco-are-beating-the-sp-500-and-nasdaq-this-year-heres-the-better-buy-for-2027/",
-    "plain": "",
+    "plain": "Walmart and Costco are performing better than major market indexes, though another store is suggested.",
     "source": "Motley Fool",
     "summary": "Instead of Walmart or Costco, the reemergence of Target likely offers higher return potential.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
-    "why": ""
+    "why": "Beating market averages highlights strong business success."
    }
   ],
-  "overview": null
+  "overview": "Costco is in the news for its holiday sales events, broad return policy, and performance compared to other retailers. News also covers billionaire stock choices and market comparisons."
  },
  "news_fetched": "2026-11-30",
  "profile": {
@@ -216,13 +224,13 @@
   "city": "Issaquah",
   "country": "United States",
   "employees": 355000.0,
-  "forward_pe": 43.836197,
+  "forward_pe": 43.807266,
   "high_52w": 1123.67,
   "industry": "Discount Stores",
   "long_name": "Costco Wholesale Corporation",
   "low_52w": 844.06,
   "market_cap": 486471860224.0,
-  "pe": 52.881023,
+  "pe": 52.35146,
   "profit_margin": 0.03043,
   "quote_type": "EQUITY",
   "revenue": 303154003968.0,

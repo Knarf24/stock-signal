@@ -82,14 +82,22 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Its customers are everyday people who buy drinks and food, as well as grocery and foodservice businesses.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "Starbucks Corporation, together with its subsidiaries, operates as a roaster, marketer, and retailer of coffee internationally.",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "Starbucks Corporation, together with its subsidiaries, operates as a roaster, marketer, and retailer of coffee internationally. The company operates through three segments: North America, International, and Channel Development. Its stores offer coffee, tea, and other beverages, roasted whole beans and ground coffees, complementary food, packaged coffees, single-serve products, and ready-to-drink beverages; and\u2026"
+  "makes_money": "Money comes in from selling food and drinks directly in stores, and from licensing its brand name to other stores and grocery accounts.",
+  "one_liner": "Starbucks roasts, markets, and sells coffee and food around the world.",
+  "sells": [
+   "Coffee and tea drinks",
+   "Roasted coffee beans",
+   "Pastries and sandwiches",
+   "Packaged and ready-to-drink beverages"
+  ],
+  "things_to_know": [
+   "The company operates internationally with over 300000 employees.",
+   "It divides its business into North America, International, and Channel Development segments."
+  ],
+  "what_it_does": "Starbucks operates coffee shops and sells packaged coffee and food through different stores and grocery accounts. It owns brands like Starbucks Coffee, Teavana, Ethos, and Starbucks Reserve. The company was founded in 1971 and is based in Seattle, Washington."
  },
  "news": [
   {
@@ -136,71 +144,71 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "82aa5fade57e",
   "items": [
    {
     "date": "2026-11-29",
     "link": "https://www.fool.com/coverage/better-buy/2026/11/29/coca-cola-vs-starbucks-two-iconic-brands-but-one-generates-nearly-6-times-more-profit-which-stock-wins-in-2027/",
-    "plain": "",
+    "plain": "Coca-Cola is growing faster and making much more profit than Starbucks.",
     "source": "Motley Fool",
     "summary": "Coca-Cola is outpacing Starbucks in revenue growth and profitability, but their contrasting business models and valuations hold important implications for investors",
-    "tag": "good",
+    "tag": "bad",
     "title": "Coca-Cola vs. Starbucks: Two Iconic Brands, but One Generates Nearly 6 Times More Profit. Which Stock Wins in 2027?",
-    "why": ""
+    "why": "Higher competitor profits show stronger business performance."
    },
    {
     "date": "2026-11-29",
     "link": "https://www.fool.com/investing/2026/11/29/starbucks-sbux-reported-earnings-on-oct-29-heres-w/",
-    "plain": "",
+    "plain": "Starbucks reported its earnings in late October and its stock price has been bouncing up and down.",
     "source": "Motley Fool",
     "summary": "Starbucks' stock has been quite volatile, making future price estimates tricky.",
     "tag": "neutral",
     "title": "Starbucks (SBUX) Reported Earnings on Oct. 29. Here's What a $10,000 Investment Could Be Worth by the End of 2027.",
-    "why": ""
+    "why": "Price changes do not directly change day-to-day coffee sales."
    },
    {
     "date": "2026-11-29",
     "link": "https://www.tikr.com/blog/11-big-funds-bought-chipotle-mexican-grill-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261129-75vrfcrx",
-    "plain": "",
+    "plain": "One large investment group sold some of its Chipotle stock and bought a smaller amount of Starbucks stock instead.",
     "source": "TIKR",
     "summary": "Key TakeawaysAmong 460 tracked big funds with 13Fs for the third quarter, 11 bought Chipotle Mexican Grill and 6 sold it. Ilex Capital Partners made the biggest buy and Tremblant Capital the biggest sale, while Mane Global exited Chipotle and opened a smaller Starbucks position.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "11 Big Funds Bought Chipotle Mexican Grill Last Quarter, While 6 Sold. Who\u2019s Right?",
-    "why": ""
+    "why": "New money coming into the company shows investor interest."
    },
    {
     "date": "2026-11-28",
     "link": "https://www.tikr.com/blog/how-many-shares-of-starbucks-darden-or-mcdonalds-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261128-f6p6vp97",
-    "plain": "",
+    "plain": "Buying over five hundred thousand dollars of Starbucks stock is needed to get one thousand dollars a month in cash payouts.",
     "source": "TIKR",
     "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about $439,500 of McDonald\u2019s stock, about $450,500 of Darden Restaurants or about $518,100 of Starbucks. McDonald\u2019s pairs the lowest cost with steady coverage, with its dividend taking 70% of free cash flow over the last 12 months.",
     "tag": "neutral",
     "title": "How Many Shares of Starbucks, Darden or McDonald\u2019s Pay $1,000 a Month in Dividends?",
-    "why": ""
+    "why": "This is standard math about cash payouts to shareholders."
    },
    {
     "date": "2026-11-28",
     "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-ms-fully-priced-080948202.html",
-    "plain": "",
+    "plain": "Morgan Stanley stock has moved around recently while the firm handles large advisory roles and new products.",
     "source": "Simply Wall St.",
     "summary": "Morgan Stanley has seen its share price move around in recent months, yet its 3 year return of 130.2% puts fresh focus on a basic question for you as a shareholder or potential buyer: whether that valuation is well supported by the returns the institution earns on its capital. With the stock last closing at US$170.88 and the business actively involved in large advisory roles and new products, the issue is how much of those capital returns might already be reflected in today\u2019s price. Over the...",
     "tag": "neutral",
     "title": "Is Morgan Stanley (MS) Fully Priced For Its Capital Returns?",
-    "why": ""
+    "why": "This news is about a bank, not Starbucks."
    },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-owning-starbucks-without-121102107.html",
-    "plain": "",
+    "plain": "Financial analysts point out that Starbucks has a high amount of debt and its cash payouts are not fully covered by earnings.",
     "source": "Simply Wall St.",
     "summary": "You might like Starbucks for its brand and global reach, but buying the stock alone means carrying its specific issues by yourself. Simply Wall St flags that its dividend of 2.34% is not well covered by earnings, and it also highlights a high level of debt. Owning Starbucks inside a fund that holds many businesses limits how much those company specific risks can swing your portfolio, and also limits how much Starbucks can help it. Right now, Starbucks has hired advisers to look at a possible...",
-    "tag": "neutral",
+    "tag": "bad",
     "title": "3 ETFs For Owning Starbucks Without The Same Surrounding Risks",
-    "why": ""
+    "why": "High debt and weak earnings coverage create financial risk."
    }
   ],
-  "overview": null
+  "overview": "Recent news discusses Starbucks in comparison to other brands, highlighting its profit levels, financial health, and how large funds manage their investments in the company."
  },
  "news_fetched": "2026-11-30",
  "profile": {

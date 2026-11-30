@@ -82,14 +82,23 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Patients and healthcare providers buy and use the company's pharmaceutical products.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "Eli Lilly and Company discovers, develops, manufactures, and markets human pharmaceutical products in the United States, Europe, China, Japan, and\u2026",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "Eli Lilly and Company discovers, develops, manufactures, and markets human pharmaceutical products in the United States, Europe, China, Japan, and internationally. The company offers cardiometabolic health products, including Basaglar, Humalog, Humalog Mix 75/25, Humalog U-100, Humalog U-200, Humalog Mix 50/50, insulin lispro, insulin lispro protamine, insulin lispro mix 75/25, Humulin, Humulin 70/30, Humulin N,\u2026"
+  "makes_money": "The company makes money by selling its pharmaceutical products to customers around the world.",
+  "one_liner": "Eli Lilly creates and sells medicines to help people with serious health problems around the world.",
+  "sells": [
+   "Diabetes treatments",
+   "Obesity medications",
+   "Cancer drugs",
+   "Immunology products",
+   "Migraine prevention"
+  ],
+  "things_to_know": [
+   "The company works with other drug makers through collaborations and license agreements to develop new medicines.",
+   "It offers treatments across several major health areas, such as diabetes, oncology, and immunology."
+  ],
+  "what_it_does": "Eli Lilly and Company discovers, makes, and sells human medicines. The company was founded in 1876 and is based in Indianapolis, Indiana. It operates internationally, including in the United States, Europe, China, and Japan."
  },
  "news": [
   {
@@ -136,71 +145,71 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "45bf346298f5",
   "items": [
    {
     "date": "2026-11-29",
     "link": "https://www.tikr.com/blog/one-eli-lilly-drug-is-outselling-the-top-ai-lab-on-the-planet-and-it-actually-makes-money?ref=yahoofinance&tlnk=yf-261129-97qp4rfc",
-    "plain": "",
+    "plain": "Eli Lilly sold forty four billion dollars worth of its tirzepatide drug in the first nine months of the year.",
     "source": "TIKR",
     "summary": "Key TakeawaysPeter Diamandis says Eli Lilly\u2019s tirzepatide sold $44 billion in 2026\u2019s first nine months, more than Anthropic\u2019s $33. 2 billion.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "One Eli Lilly Drug Is \u201cOutselling the Top AI Lab on the Planet.\u201d And It Actually Makes Money",
-    "why": ""
+    "why": "High sales mean strong money coming into the business."
    },
    {
     "date": "2026-11-29",
     "link": "https://247wallst.com/investing/etf/2026/11/29/2-pharmaceutical-etfs-rose-up-to-24-62-over-the-past-year-and-one-has-gained-75-8-over-five/",
-    "plain": "",
+    "plain": "Two drug funds beat the general stock market, with one fund performing very well because of how it handles Eli Lilly.",
     "source": "24/7 Wall St.",
     "summary": "Two pharma funds crushed the S&P 500 this year, yet only one kept pace over the long haul. The split comes down to how each fund treats Eli Lilly and a crowd of smaller drug developers.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "2 Pharmaceutical ETFs Rose Up to 24.62% Over the Past Year, and One Has Gained 75.8% Over Five",
-    "why": ""
+    "why": "Strong fund performance helps attract attention to the company."
    },
    {
     "date": "2026-11-29",
     "link": "https://finance.yahoo.com/healthcare/articles/5-best-healthcare-stocks-buy-123720741.html",
-    "plain": "",
+    "plain": "U.S. healthcare spending grew in two thousand twenty six, and federal insurance and drug pricing rules changed.",
     "source": "Insider Monkey",
     "summary": "U.S. healthcare spending kept rising in 2026 as federal policy changed insurance coverage and prescription drug pricing. The Centers for Medicare & Medicaid Services\u2019 actuaries project that U.S. healthcare spending grew 6.3% in 2026, down from an estimated 7.3% in 2025. They also expect 3.7 million fewer people to buy insurance directly in 2026, largely [\u2026]",
     "tag": "neutral",
     "title": "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds",
-    "why": ""
+    "why": "Broader spending trends do not directly target company operations."
    },
    {
     "date": "2026-11-29",
     "link": "https://www.fool.com/investing/2026/11/29/prediction-this-will-be-eli-lilly-s-next-growth-area/",
-    "plain": "",
+    "plain": "Experts predict that cancer treatments will be the next major area of growth for Eli Lilly.",
     "source": "Motley Fool",
     "summary": "Eli Lilly\u2019s next leg of growth may come from cancer drugs.",
     "tag": "good",
     "title": "Prediction: This Will Be Eli Lilly\u2019s Next Growth Area",
-    "why": ""
+    "why": "New growth areas can create additional streams of business."
    },
    {
     "date": "2026-11-28",
     "link": "https://www.fool.com/coverage/better-buy/2026/11/28/eli-lilly-vs-pfizer-which-healthcare-stock-is-a-better-buy-for-2027/",
-    "plain": "",
+    "plain": "Eli Lilly reported a large forty five percent jump in revenue compared to other healthcare companies.",
     "source": "Motley Fool",
     "summary": "Eli Lilly's 45.5% revenue jump and Pfizer's 9.3x forward P/E frame a sharp contrast, with valuation doing much of the talking.",
     "tag": "good",
     "title": "Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?",
-    "why": ""
+    "why": "Revenue is the total money brought in from sales."
    },
    {
     "date": "2026-11-28",
     "link": "https://247wallst.com/investing/2026/11/28/the-bull-case-for-eli-lilly-stock-goes-beyond-zepbound-and-mounjaro/",
-    "plain": "",
+    "plain": "The company is growing fast in areas outside of its famous weight loss drugs, raising its business outlook.",
     "source": "24/7 Wall St.",
     "summary": "Weight-loss blockbusters get the headlines, but Lilly's fastest growth is coming from drugs most investors never mention. A record high, a guidance raise, and a pricing squeeze set up a high-stakes question about what comes next.",
-    "tag": "mixed",
+    "tag": "good",
     "title": "The Bull Case for Eli Lilly Stock Goes Beyond Zepbound and Mounjaro",
-    "why": ""
+    "why": "More successful products mean a stronger overall business."
    }
   ],
-  "overview": null
+  "overview": "Eli Lilly is selling massive amounts of its weight loss drug, with cancer treatments and new products also helping its business grow."
  },
  "news_fetched": "2026-11-30",
  "profile": {

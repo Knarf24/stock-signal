@@ -82,19 +82,20 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "Everyday savers, retirement accounts and big investors.",
+  "by": "gemini",
+  "customers": "Investors who want to buy a piece of the five hundred companies in the index.",
   "date": "2026-11-30",
-  "makes_money": "It charges a small yearly fee, taken out of the fund automatically.",
-  "one_liner": "A fund that buys a slice of many big companies at once, so one share spreads your money widely.",
+  "makes_money": "The trust collects fees from investors who buy and hold its shares.",
+  "one_liner": "An investment fund that holds shares in five hundred large companies.",
   "sells": [
-   "One share = a small piece of every company in the index"
+   "Index fund shares",
+   "Portfolio of common stocks"
   ],
   "things_to_know": [
-   "It rises and falls with the whole market, not one company.",
-   "Spreading money across many companies lowers the risk of one company doing badly."
+   "The trust depends on the performance of the common stocks included in its index.",
+   "The value of the trust changes as the prices of the underlying stocks go up and down."
   ],
-  "what_it_does": "The trust seeks to achieve its investment objective by holding a portfolio of the common stocks that are included in the index (the \u201cPortfolio\u201d), with the weight of each stock in the Portfolio substantially corresponding to the weight of such stock in the index."
+  "what_it_does": "The trust holds a collection of common stocks that match the companies in a specific market index. It adjusts its holdings so that each company has the same importance here as it does in that index."
  },
  "news": [
   {

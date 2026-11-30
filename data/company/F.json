@@ -82,14 +82,23 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Its customers include everyday drivers, commercial businesses, rental car companies, and governments.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "Ford Motor Company develops, delivers, and services Ford trucks, sport utility vehicles, commercial vans and cars, and Lincoln luxury vehicles in the United\u2026",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "Ford Motor Company develops, delivers, and services Ford trucks, sport utility vehicles, commercial vans and cars, and Lincoln luxury vehicles in the United States, Canada, the United Kingdom, Mexico, and internationally. It operates through Ford Blue, Ford Model e, Ford Pro, and Ford Credit segments. The company sells Ford and Lincoln internal combustion engine and hybrid vehicles, electric vehicles, service parts,\u2026"
+  "makes_money": "Ford makes money by selling vehicles, parts, and digital services. It also earns money through vehicle loans and leasing.",
+  "one_liner": "Ford builds trucks, cars, and luxury vehicles and helps people buy and finance them.",
+  "sells": [
+   "Trucks and SUVs",
+   "Cars and luxury vehicles",
+   "Electric vehicles",
+   "Vehicle parts and service",
+   "Financing and loans"
+  ],
+  "things_to_know": [
+   "Ford operates in multiple segments including traditional vehicles, electric vehicles, commercial solutions, and financing.",
+   "The company sells its products internationally through a network of distributors and dealers."
+  ],
+  "what_it_does": "Ford makes and sells cars, trucks, and SUVs under the Ford and Lincoln brands. The company also creates electric vehicles, digital software, and vehicle parts. In addition, Ford provides financing and loans to help customers and dealerships buy these vehicles."
  },
  "news": [
   {
@@ -136,71 +145,71 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "af100ffba87d",
   "items": [
    {
     "date": "2026-11-30",
     "link": "https://www.thestreet.com/investing/stocks/f-ford-ceo-jim-farley-says-hybrid-f-150s-and-a-30000-electric-pickup-are-how-ford-plans-to-compete-with-chinese-automakers",
-    "plain": "",
+    "plain": "Ford's leader said most cars sold in America are built here, which could help fight off competition from Chinese car makers.",
     "source": "TheStreet",
     "summary": "CEO Jim Farley says Ford makes 85% of what it sells in the United States.",
     "tag": "good",
     "title": "Ford CEO reveals how hybrid trucks could beat Chinese rivals",
-    "why": ""
+    "why": "Building vehicles locally helps protect the company from foreign competition."
    },
    {
     "date": "2026-11-28",
     "link": "https://www.tikr.com/blog/ford-soars-10-in-a-week-on-a-spacecraft-stake-and-pentagon-talks-is-it-time-to-buy?ref=yahoofinance&tlnk=yf-261128-fch9wmwg",
-    "plain": "",
+    "plain": "Ford bought a small piece of a spacecraft maker and talked with the Pentagon alongside another car company.",
     "source": "TIKR",
     "summary": "Key TakeawaysFord stock rose 10% in the week to Nov. 27 on a minority stake in spacecraft maker Revolution Space and reported Pentagon talks alongside General Motors.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Ford Soars 10% in a Week on a Spacecraft Stake and Pentagon Talks. Is It Time to Buy?",
-    "why": ""
+    "why": "These partnerships do not directly change core car sales yet."
    },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/markets/stocks/articles/why-ford-motor-f-down-153009787.html",
-    "plain": "",
+    "plain": "Ford's business results from thirty days ago were followed by a small drop in the company's stock value.",
     "source": "Zacks",
     "summary": "Ford Motor (F) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
     "tag": "neutral",
     "title": "Why Is Ford Motor (F) Down 1.5% Since Last Earnings Report?",
-    "why": ""
+    "why": "Past financial results are already known and do not change operations."
    },
    {
     "date": "2026-11-27",
     "link": "https://www.barchart.com/story/news/9025589/this-dividend-stock-yields-5-and-trades-near-52-week-lows-buy-it-for-2027-and-beyond",
-    "plain": "",
+    "plain": "Ford's share price dropped near its lowest point of the year while continuing to pay regular cash rewards to shareholders.",
     "source": "Barchart",
     "summary": "Ford stock fell to its 52-week low last week and offers a dividend yield of over 5%. The stock could fit into portfolios of investors seeking high-dividend stocks.",
     "tag": "neutral",
     "title": "This Dividend Stock Yields 5% and Trades Near 52-Week Lows. Buy It for 2027 and Beyond.",
-    "why": ""
+    "why": "Stock price drops do not change how the company makes or sells vehicles."
    },
    {
     "date": "2026-11-26",
     "link": "https://finance.yahoo.com/video/ford-ceo-le-mans-electric-200809913.html",
-    "plain": "",
+    "plain": "Ford's leader discussed racing, a new affordable electric truck, foreign competition, and trade talks to protect American manufacturing.",
     "source": "Bloomberg",
     "summary": "Bloomberg's Matt Miller sits down with Ford CEO Jim Farley to talk racing, Ford's planned $30,000 electric pickup, Chinese EV competition and USMCA trade talks, zeroing in on how to protect US auto manufacturing while competing on a global stage.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Ford CEO on Le Mans, New Electric Pickup and Trade Talks",
-    "why": ""
+    "why": "Planning affordable electric vehicles helps secure future product sales."
    },
    {
     "date": "2026-11-26",
     "link": "https://247wallst.com/investing/2026/11/26/rivian-is-down-41-this-year-can-rivn-stock-get-back-to-20-in-2027/",
-    "plain": "",
+    "plain": "Rivian faced heavy stock drops despite record deliveries and a popular new vehicle model.",
     "source": "24/7 Wall St.",
     "summary": "Rivian posted record deliveries and a hit new R2, yet investors keep heading for the exits while losses pile up. Three pressure points will decide whether the factory-floor momentum ever reaches the share price.",
-    "tag": "mixed",
+    "tag": "neutral",
     "title": "Rivian Is Down 41% This Year. Can RIVN Stock Get Back to $20 in 2027?",
-    "why": ""
+    "why": "This news is about another company, not Ford's own business operations."
    }
   ],
-  "overview": null
+  "overview": "Recent news about Ford covers its plans for hybrid and electric trucks, discussions with the Pentagon, and ongoing work to compete globally against other car makers."
  },
  "news_fetched": "2026-11-30",
  "profile": {
@@ -208,7 +217,7 @@
   "city": "Dearborn",
   "country": "United States",
   "employees": 169000.0,
-  "forward_pe": 6.608673,
+  "forward_pe": 6.6020207,
   "high_52w": 17.78,
   "industry": "Auto Manufacturers",
   "long_name": "Ford Motor Company",

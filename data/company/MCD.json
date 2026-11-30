@@ -82,14 +82,22 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Everyday consumers who buy food and drinks at their restaurants pay them.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "McDonald's Corporation owns, operates, and franchises restaurants under the McDonald's brand in the United States and internationally.",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "McDonald's Corporation owns, operates, and franchises restaurants under the McDonald's brand in the United States and internationally. It offers food and beverages, including hamburgers and cheeseburgers, various chicken sandwiches, fries, shakes, frozen desserts, sundaes, soft serve cones, cookies, pies, soft drinks, coffee, and other beverages; and full or limited breakfast, as well as sells various other products\u2026"
+  "makes_money": "McDonald's brings in money by selling food directly to customers and by having business owners pay fees to run branded restaurants.",
+  "one_liner": "McDonald's runs hamburger and fast food restaurants around the world.",
+  "sells": [
+   "Hamburgers and cheeseburgers",
+   "Chicken sandwiches and fries",
+   "Shakes, desserts, and pies",
+   "Soft drinks and coffee"
+  ],
+  "things_to_know": [
+   "The company operates both company-owned restaurants and franchised restaurants.",
+   "It has thousands of employees and competes globally in the restaurant industry."
+  ],
+  "what_it_does": "McDonald's owns and runs restaurants under the McDonald's brand name. It sells food, drinks, and breakfast items to people in the United States and other countries. The company also lets independent business owners run McDonald's restaurants using different kinds of agreements."
  },
  "news": [
   {
@@ -136,7 +144,7 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "81bd54c9c7c6",
   "items": [
    {
@@ -145,19 +153,19 @@
     "plain": "",
     "source": "Investor's Business Daily",
     "summary": "These Dow Jones components have show strong relative strength in a tricky market. Most are actionable now, including Apple stock.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
     "why": ""
    },
    {
     "date": "2026-11-28",
     "link": "https://www.tikr.com/blog/how-many-shares-of-starbucks-darden-or-mcdonalds-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261128-f6p6vp97",
-    "plain": "",
+    "plain": "An article calculated how much money someone needs to invest in McDonald's stock to receive $1,000 a month in dividends, which are regular cash payments companies give to shareholders.",
     "source": "TIKR",
     "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about $439,500 of McDonald\u2019s stock, about $450,500 of Darden Restaurants or about $518,100 of Starbucks. McDonald\u2019s pairs the lowest cost with steady coverage, with its dividend taking 70% of free cash flow over the last 12 months.",
     "tag": "neutral",
     "title": "How Many Shares of Starbucks, Darden or McDonald\u2019s Pay $1,000 a Month in Dividends?",
-    "why": ""
+    "why": "This is a general calculation for investors, not a direct business change."
    },
    {
     "date": "2026-11-28",
@@ -182,25 +190,25 @@
    {
     "date": "2026-11-27",
     "link": "https://www.thestreet.com/restaurants/mcdonalds-adds-a-new-value-deal-and-gives-customers-something-for-free",
-    "plain": "",
+    "plain": "McDonald's changed its menu prices to offer a free item and a popular sandwich for $2.",
     "source": "TheStreet",
     "summary": "You can get something for free and a popular sandwich for $2.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "McDonald's makes key menu pricing changes",
-    "why": ""
+    "why": "Lower prices and free items can attract more customers to buy food."
    },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-command-premium-despite-140936937.html",
-    "plain": "",
+    "plain": "Reports noted that McDonald's is spending a lot of money to upgrade its restaurants and technology.",
     "source": "Simply Wall St.",
     "summary": "McDonald's has delivered a 27.0% share price gain over the past five years, yet recent swings and fresh headlines now put a sharper spotlight on what investors are really paying for its cash flows. With the stock last closing at US$283.50 and the business investing heavily in its restaurants and technology, the question is how comfortably those ongoing cash streams sit behind today\u2019s valuation. The 27.0% return over five years means anyone buying or holding McDonald's today is effectively...",
-    "tag": "good",
+    "tag": "mixed",
     "title": "Can McDonald's (MCD) Command A Premium Despite Its Costly Makeover Plan?",
-    "why": ""
+    "why": "Upgrades cost money now, but could improve the business later."
    }
   ],
-  "overview": null
+  "overview": "Recent news about McDonald's highlights its menu pricing changes with cheap options, alongside discussions of its ongoing restaurant investments and regular cash payments to shareholders."
  },
  "news_fetched": "2026-11-30",
  "profile": {

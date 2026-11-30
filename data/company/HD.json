@@ -82,14 +82,23 @@
   ]
  ],
  "explain": {
-  "by": "template",
-  "customers": "",
+  "by": "gemini",
+  "customers": "Its customers include everyday homeowners and professional workers like builders, contractors, and handymen.",
   "date": "2026-11-30",
-  "makes_money": "",
-  "one_liner": "The Home Depot, Inc.",
-  "sells": [],
-  "things_to_know": [],
-  "what_it_does": "The Home Depot, Inc. operates as a home improvement retailer in the United States and internationally. It sells various building materials, home improvement products, lawn and garden products, and d\u00e9cor products, as well as facilities maintenance, repair, and operations products."
+  "makes_money": "The company brings in money by selling products and services to customers through its physical stores, websites, and mobile applications.",
+  "one_liner": "Home Depot is a huge store where people buy items to fix and build their houses.",
+  "sells": [
+   "Building materials",
+   "Home improvement products",
+   "Lawn and garden products",
+   "Tool rentals",
+   "Installation services"
+  ],
+  "things_to_know": [
+   "The business operates in the home improvement retail industry in the United States and internationally.",
+   "It serves both individual do-it-yourself shoppers and professional trade workers."
+  ],
+  "what_it_does": "The company runs retail stores and websites that sell building materials, tools, and garden supplies. It also rents out equipment and offers installation services for items like flooring and water heaters."
  },
  "news": [
   {
@@ -136,7 +145,7 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "ec739acbc1b9",
   "items": [
    {
@@ -152,22 +161,22 @@
    {
     "date": "2026-11-28",
     "link": "https://www.fool.com/investing/2026/11/28/disney-s-beat-expectations-home-depot-s-new-ceo-and-the-defense-company-behind-the-grounding/",
-    "plain": "",
+    "plain": "Home Depot has a new chief executive officer, which means a new leader is running the company.",
     "source": "Motley Fool",
     "summary": "It\u2019s better to beat low expectations than fall short of high ones.",
-    "tag": "mixed",
+    "tag": "neutral",
     "title": "Disney\u2019s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding",
-    "why": ""
+    "why": "A new leader takes time to show results."
    },
    {
     "date": "2026-11-28",
     "link": "https://finance.yahoo.com/small-business/articles/florida-man-got-home-depot-170000595.html",
-    "plain": "",
+    "plain": "A Florida man faces prison after tricking Home Depot into refunding him one hundred forty-nine thousand dollars for items he kept.",
     "source": "Moneywise",
     "summary": "Kinit Patel's case is a particularly costly example of a type of fraud a majority of shoppers admit to doing, according to experts.",
-    "tag": "neutral",
+    "tag": "bad",
     "title": "Florida man got Home Depot to refund him $149K for hundreds of products he never sent back \u2014 faces 20 years in prison",
-    "why": ""
+    "why": "Losing money to fraud hurts the company."
    },
    {
     "date": "2026-11-28",
@@ -175,7 +184,7 @@
     "plain": "",
     "source": "Investor's Business Daily",
     "summary": "These Dow Jones components have show strong relative strength in a tricky market. Most are actionable now, including Apple stock.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
     "why": ""
    },
@@ -200,7 +209,7 @@
     "why": ""
    }
   ],
-  "overview": null
+  "overview": "Recent news about Home Depot mentions a new leader taking charge and a large fraud case where a customer stole refund money."
  },
  "news_fetched": "2026-11-30",
  "profile": {
@@ -208,7 +217,7 @@
   "city": "Atlanta",
   "country": "United States",
   "employees": 470000.0,
-  "forward_pe": 22.999403,
+  "forward_pe": 23.039715,
   "high_52w": 397.63,
   "industry": "Home Improvement Retail",
   "long_name": "The Home Depot, Inc.",
