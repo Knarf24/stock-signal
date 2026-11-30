@@ -92,7 +92,9 @@ def gemini(prompt, schema, model=MAIN_MODEL, backup=LITE_MODEL):
 # ---------- company card ----------
 
 def _first_sentences(text, n=2, limit=320):
-    parts = re.split(r"(?<=[.!?])\s+", (text or "").strip())
+    # split into sentences, but not after "Inc." "Corp." "Co." "U.S." and the like
+    parts = re.split(r"(?<!\bInc)(?<!\bCorp)(?<!\bCo)(?<!\bLtd)(?<!\bU\.S)(?<!\bNo)(?<!\bSt)(?<=[.!?])\s+(?=[A-Z])",
+                     (text or "").strip())
     out = " ".join(parts[:n])
     return out if len(out) <= limit else out[:limit].rsplit(" ", 1)[0] + "…"
 
