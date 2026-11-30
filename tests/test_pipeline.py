@@ -63,3 +63,44 @@ def test_pipeline_writes_the_site_data():
         # a second run on the same day does not log the same call twice
         pipeline.run(prices, out_dir=d)
         assert len(json.load(open(os.path.join(d, "history.json")))) == 3
+
+
+def fake_company(i):
+    return {
+        "profile": {"long_name": "Fake Co %d" % i, "summary": "Fake Co makes widgets. It sells them online. It was founded in 1990.",
+                    "market_cap": 1e11, "pe": 20.0, "revenue_growth": 0.05},
+        "dividends": [["2025-03-01", 0.5], ["2025-06-01", 0.5], ["2025-09-01", 0.5]],
+        "news": [{"title": "Fake Co beats forecasts and raises outlook", "summary": "", "link": "https://example.com/1",
+                  "source": "Wire", "date": "2025-11-20"},
+                 {"title": "Fake Co faces lawsuit over widgets", "summary": "", "link": "https://example.com/2",
+                  "source": "Wire", "date": "2025-11-19"}],
+    }
+
+
+def test_company_cards_work_without_an_ai_key(monkeypatch):
+    from stocksignal import ai
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    small_config()
+    prices = {w["ticker"]: fake_prices(i) for i, w in enumerate(config.WATCHLIST[:3])}
+    comps = {t: fake_company(i) for i, t in enumerate(prices)}
+    with tempfile.TemporaryDirectory() as d:
+        s = pipeline.run(prices, out_dir=d, companies=comps)
+        card = s["cards"][2]  # AAPL (index funds get a fixed fund card)
+        assert s["cards"][1]["one_liner"].startswith("A fund")
+        assert card["one_liner"] == "Fake Co makes widgets."
+        assert card["stats"]["dividend_yield"] > 0
+        assert card["news_mood"] == {"good": 1, "bad": 1, "n": 2}
+        detail = json.load(open(os.path.join(d, "%s.json" % card["ticker"])))
+        assert detail["company"]["news"][0]["tag"] == "good"
+        assert detail["company"]["explain"]["by"] == "template"
+    assert ai.rule_tag("Shares plunge after recall") == "bad"
+    assert ai.rule_tag("Company names new board member") == "neutral"
+
+
+def test_both_yahoo_news_shapes_are_read():
+    from stocksignal.company import _news_item
+    old = {"title": "A", "link": "https://x.com/a", "publisher": "P", "providerPublishTime": 1764000000}
+    new = {"content": {"title": "B", "summary": "s", "pubDate": "2025-11-24T10:00:00Z",
+                       "provider": {"displayName": "Q"}, "canonicalUrl": {"url": "https://x.com/b"}}}
+    assert _news_item(old)["source"] == "P" and _news_item(old)["date"].startswith("2025")
+    assert _news_item(new) == {"title": "B", "summary": "s", "link": "https://x.com/b", "source": "Q", "date": "2025-11-24"}

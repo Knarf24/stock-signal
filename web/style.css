@@ -117,3 +117,59 @@ td.num { white-space: nowrap; font-variant-numeric: tabular-nums; width: 1%; }
   th, td { padding: 6px 4px; }
 }
 @media (max-width: 360px) { .cards { grid-template-columns: 1fr; } }
+
+/* ---------- platform views ---------- */
+.brand { color: inherit; text-decoration: none; }
+.tabs a[aria-selected="true"] { background: var(--accent); color: #1b1300; border-color: var(--accent); font-weight: 600; }
+.search { width: 100%; padding: 11px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; margin: 6px 0; }
+select, input[type=number] { background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; font: inherit; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 8px 0; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+.chips button { background: var(--card); border: 1px solid var(--line); color: var(--ink); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+.chips button[aria-pressed="true"] { background: var(--indigo); border-color: var(--indigo); }
+.chips .f[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #04201c; }
+.chip.up { color: var(--up); }
+.chip.down { color: var(--down); }
+.list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; margin-top: 10px; }
+.co { display: flex; flex-direction: column; gap: 6px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px; color: inherit; text-decoration: none; min-width: 0; }
+.co:hover { border-color: var(--accent); }
+.co-top { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.co-line { font-size: 14px; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.co-tags { display: flex; gap: 5px; flex-wrap: wrap; }
+.back { display: inline-block; margin: 6px 0 0; text-decoration: none; }
+.stock-head { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: flex-start; }
+.stock-head h2 { font-size: 1.5rem; }
+.price-big { font-size: 1.5rem; font-weight: 700; text-align: right; }
+.price-big .small { display: block; font-weight: 400; }
+.one-liner { font-size: 1.1rem; margin: 10px 0 0 !important; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.tile { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; min-width: 0; }
+.t-label { font-size: 13px; color: var(--muted); }
+.t-value { font-size: 1.25rem; font-weight: 700; margin: 2px 0; }
+.t-sub { font-size: 13px; color: var(--muted); }
+.t-help { font-size: 13px; margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--line); }
+.info { background: none; border: 0; color: var(--teal); cursor: pointer; padding: 0 2px; font: inherit; }
+.news { border-bottom: 1px solid var(--line); padding: 10px 0; }
+.news:last-child { border-bottom: 0; }
+.news p { margin: 6px 0 4px; }
+.news a { font-size: 14px; }
+.tradeform { max-width: 520px; }
+.tradeform select { width: 100%; }
+.amt input { width: 160px; }
+button.buy, button.sell { border: 0; border-radius: 10px; padding: 9px 22px; font: inherit; font-weight: 700; cursor: pointer; }
+button.buy { background: var(--up); color: #032015; }
+button.sell { background: var(--down); color: #2a0610; }
+button.ghost { background: var(--card); border: 1px solid var(--line); color: var(--ink); border-radius: 10px; padding: 7px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+.trades { padding-left: 18px; margin: 0; }
+.trades li { margin: 4px 0; }
+.learn details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin: 8px 0; }
+.learn summary { cursor: pointer; font-weight: 600; }
+.gloss dt { font-weight: 600; margin-top: 8px; }
+.gloss dd { margin: 2px 0 0; color: var(--muted); }
+.src li { margin: 4px 0; }
+@media (max-width: 520px) {
+  .list { grid-template-columns: 1fr; }
+  .tiles { grid-template-columns: 1fr 1fr; }
+  .price-big { text-align: left; }
+  .t-value { font-size: 1.05rem; }
+}

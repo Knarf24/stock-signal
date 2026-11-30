@@ -6,7 +6,21 @@
 success. But guessing "tomorrow = today" hugs the price just as well, and many tutorials accidentally tune on their
 test data. People are left with no honest idea of what these models can and can't do.
 
-**The app:** an LSTM neural network makes an **up-or-down call for the next week** on 11 well-known stocks and the
+**The app:** a free place to learn investing, no experience or signup needed:
+
+- **🔎 Discover:** 49 well-known companies and index funds by sector, with filters (pays dividends, growing sales,
+  calm price, up this year, good news lately) and sorting.
+- **🏢 Company pages:** what the business does in plain English (written by Google Gemini's free tier from the public
+  company profile, refreshed monthly), key numbers each with a one-line explanation, a year of prices.
+- **📰 News:** the latest headlines per company, summarized and tagged good/bad for the business (Gemini, or simple
+  word rules when no key is set). Refreshed every weekday.
+- **💼 Practice:** a $10,000 pretend-money portfolio at real closing prices, saved only in your browser, compared with
+  simply buying the S&P 500.
+- **🎓 Learn:** investing basics and a glossary.
+
+The AI is told to explain, never to recommend: no buy/sell opinions or price targets.
+
+**Predictions:** an LSTM neural network makes an **up-or-down call for the next week** on 11 well-known stocks and the
 S&P 500, retrained every weekday on free market data. Every call comes with an honest scorecard: how often the same
 method was right on two years of data it never saw while learning, next to simple guesses like "always up".
 **Not financial advice.**
@@ -50,6 +64,12 @@ Based on DataCamp's [Stock Market Predictions with LSTM in Python](https://www.d
 - **Baselines.** The tutorial's standard and exponential averages are kept as baselines, plus "always up" (stocks
   rise more often than they fall) and momentum.
 - **PyTorch instead of TensorFlow 1.x**, % changes instead of raw prices, and many stocks trained together.
+
+## Optional: AI summaries (free)
+
+Create a free key at https://aistudio.google.com (Get API key, no billing) and add it as a repository secret named
+`GEMINI_API_KEY` (Settings → Secrets and variables → Actions). Without it the site still works, using the company's own
+profile text and word-rule news tags.
 
 ## Run it yourself
 

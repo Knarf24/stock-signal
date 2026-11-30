@@ -79,7 +79,7 @@ def split_dates(calendar):
     }
 
 
-def windows(frame, mean, std, dates_from=None, dates_to=None, need_label=True):
+def windows(frame, mean, std, dates_from=None, dates_to=None, need_label=True, stride=1):
     """Slide a WINDOW-day window over one stock. Returns X, y, row indexes."""
     f = ((frame[FEATURES].to_numpy(float) - mean) / std).astype(np.float32)
     f = np.clip(f, -6, 6)
@@ -89,7 +89,7 @@ def windows(frame, mean, std, dates_from=None, dates_to=None, need_label=True):
     xs, ys, idx = [], [], []
     w = config.WINDOW
     good_run = np.convolve(ok.astype(int), np.ones(w, int), "valid") == w  # window fully valid
-    for i in range(w - 1, len(frame)):
+    for i in range(len(frame) - 1, w - 2, -stride):  # count back from the newest day
         if not good_run[i - w + 1]:
             continue
         if dates_from is not None and dates[i] < np.datetime64(dates_from):
@@ -103,6 +103,7 @@ def windows(frame, mean, std, dates_from=None, dates_to=None, need_label=True):
         idx.append(i)
     if not xs:
         return np.zeros((0, w, len(FEATURES)), np.float32), np.zeros(0, np.float32), np.zeros(0, int)
+    xs.reverse(); ys.reverse(); idx.reverse()
     return np.stack(xs), np.asarray(ys, np.float32), np.asarray(idx)
 
 
