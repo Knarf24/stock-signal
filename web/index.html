@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Stock Signal</title>
+  <meta name="description" content="An LSTM neural network's up-or-down call for the next week on 11 well-known stocks, retrained every weekday on free market data, with an honest scorecard against simple guesses. Not financial advice.">
+  <meta name="theme-color" content="#0d0b1a">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="icon.svg" alt="" class="logo" width="44" height="44">
+      <div>
+        <h1>Stock Signal</h1>
+        <p class="tag">A neural network's up-or-down call for the next week, with an honest scorecard.</p>
+      </div>
+    </div>
+    <div class="pill" id="asof">Loading…</div>
+  </header>
+
+  <nav class="tabs" aria-label="Sections">
+    <a href="#calls">📈 This week</a>
+    <a href="#scorecard">🎯 Scorecard</a>
+    <a href="#prices">🔍 Exact prices?</a>
+    <a href="#how">🧠 How it works</a>
+  </nav>
+
+  <main class="app">
+    <p class="warn" role="note"><b>Not financial advice.</b> This is a machine learning project. Stock prices are mostly
+      random from week to week, and no model here can tell you what to buy or sell. Every number on this page comes
+      with how often the same method was right on two years of data it never saw while learning.</p>
+
+    <section id="calls" class="block">
+      <div class="block-head">
+        <h2>This week's calls</h2>
+        <span class="small">Chance each stock closes higher 5 trading days from the last close. Tap one for details.</span>
+      </div>
+      <div class="cards" id="cards"><div class="small">Loading the latest calls…</div></div>
+    </section>
+
+    <section id="detail" class="block" hidden>
+      <div class="block-head">
+        <h2 id="dTitle"></h2>
+        <span class="small" id="dSub"></span>
+      </div>
+      <div class="dtop">
+        <div class="call" id="dCall"></div>
+        <p id="dLean" class="lean-text"></p>
+      </div>
+      <figure class="chart">
+        <div id="dChart"></div>
+        <figcaption class="legend">
+          <span><i class="sw line"></i>Closing price</span>
+          <span><i class="sw ema"></i>20-day average</span>
+          <span><i class="sw ok"></i>Call was right</span>
+          <span><i class="sw bad"></i>Call was wrong</span>
+          <span><i class="sw wait"></i>Week not over yet</span>
+        </figcaption>
+      </figure>
+      <h3>How each method did on this stock</h3>
+      <p class="small" id="dTestNote"></p>
+      <div id="dScore"></div>
+      <p id="dThirds" class="small"></p>
+      <h3>Live record</h3>
+      <div id="dLive" class="small"></div>
+    </section>
+
+    <section id="scorecard" class="block">
+      <div class="block-head">
+        <h2>Scorecard: all stocks, two years never seen in training</h2>
+      </div>
+      <p id="verdict" class="verdict"></p>
+      <div id="overall"></div>
+      <p class="small" id="overallNote"></p>
+      <div class="explain">
+        <div><b>LSTM</b>: the neural network on this page.</div>
+        <div><b>Always up</b>: say "up" every week. Stocks rise more often than they fall, so this is the bar to beat.</div>
+        <div><b>Momentum</b>: say "up" if the stock rose over the last 5 days.</div>
+        <div><b>20-day average</b>: the tutorial's standard average. Its forecast is the average of the last 20 closes, so it says "up" when the price is below that average.</div>
+        <div><b>Tutorial EMA</b>: the tutorial's exponential moving average (decay 0.5), used the same way.</div>
+      </div>
+    </section>
+
+    <section id="prices" class="block">
+      <div class="block-head"><h2>Why not predict the exact price?</h2></div>
+      <p>The tutorial starts by predicting <i>tomorrow's price</i> with averages, and the charts look impressive: the
+        prediction hugs the real price. Here is the catch. Guessing that tomorrow's price equals <b>today's price</b>
+        does just as well or better, and it knows nothing at all. A close-looking price line says very little.
+        That's why this site predicts the <b>direction</b> over the next week and scores it.</p>
+      <p class="small">Average miss when guessing the next day's closing price, last two years:</p>
+      <div id="priceTable"></div>
+    </section>
+
+    <section id="how" class="block">
+      <div class="block-head"><h2>How it works</h2></div>
+      <ol class="steps">
+        <li><b>Free data, every weekday.</b> After the US market closes, a GitHub Actions job downloads about 20 years of
+          daily prices from Yahoo Finance (Stooq as a backup). No paid keys.</li>
+        <li><b>Inputs the model sees.</b> For each of the last <span class="v-window">60</span> trading days:
+          <span id="featList"></span>. Prices become % changes, so a $30 stock and a $900 stock look alike.</li>
+        <li><b>What it predicts.</b> Will the close <span class="v-h">5</span> trading days later be higher than today's?</li>
+        <li><b>The model.</b> A Long Short-Term Memory network (32 units) in PyTorch, the model from the tutorial.
+          One network learns from all 11 stocks at once (more examples), and <span class="v-ens">3</span> copies trained
+          from different random starts are averaged.</li>
+        <li><b>A fair test.</b> The data is split by date: <span id="splitText"></span>. The model learns from the first part,
+          the second part decides when to stop training, and the last two years are only used once, for the scorecard.
+          A gap of 5 days between parts keeps any answer from leaking across. (The original tutorial tuned on its test
+          data, which makes results look better than they are.)</li>
+        <li><b>Today's call.</b> The same recipe is retrained on everything up to today and asked about the coming week.
+          Each call is saved and checked a week later, building the <b>live record</b>, the most honest number here.</li>
+      </ol>
+      <p class="small">Based on the DataCamp tutorial <i>Stock Market Predictions with LSTM in Python</i> by Thushan
+        Ganegedara, rebuilt to avoid its test leak and to measure direction instead of price.</p>
+    </section>
+  </main>
+
+  <footer class="foot small">
+    <span id="updated"></span> ·
+    <a href="https://github.com/Knarf24/stock-signal">Source code</a> ·
+    Prices: Yahoo Finance · Not financial advice.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
