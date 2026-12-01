@@ -102,127 +102,127 @@
  },
  "news": [
   {
+   "date": "2026-12-01",
+   "link": "https://finance.yahoo.com/economy/articles/ford-stop-producing-cars-germany-105412671.html",
+   "source": "Reuters",
+   "summary": "LONDON/FRANKFURT, Dec 1 (Reuters) - Ford will cease car production in Germany in mid-2028 with the loss of around 2,300 jobs, it said on Tuesday, citing high costs, competition from Chinese rivals and European regulation pushing automakers towards electric vehicles. The US carmaker's move to \u200cend vehicle production in Cologne after almost a century deals a fresh blow to Germany's auto industry, already reeling from planned layoffs and potential factory \u200cclosures at Volkswagen, Mercedes-Benz, Bo",
+   "title": "Ford to stop producing cars in Germany due to high costs, Chinese rivalry"
+  },
+  {
+   "date": "2026-12-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jim-farley-ford-makes-unexpected-043006514.html",
+   "source": "Benzinga",
+   "summary": "Ford Motor Co. shares gained on Monday after the Jim Farley-led automaker announced it was making a minority investment in Revolution Space, a Boston-based aerospace company, via its subsidiary, Industrial Platforms LLC. Ford shares registered their best single-day gains in...",
+   "title": "Jim Farley\u2019s Ford Makes Unexpected Space Move, Eyes $1.8 Trillion Opportunity With New Bet Against Elon Musk\u2019s SpaceX"
+  },
+  {
    "date": "2026-11-30",
-   "link": "https://www.thestreet.com/investing/stocks/f-ford-ceo-jim-farley-says-hybrid-f-150s-and-a-30000-electric-pickup-are-how-ford-plans-to-compete-with-chinese-automakers",
-   "source": "TheStreet",
-   "summary": "CEO Jim Farley says Ford makes 85% of what it sells in the United States.",
-   "title": "Ford CEO reveals how hybrid trucks could beat Chinese rivals"
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bullish-crossover-suggests-ford-stock-201557466.html",
+   "source": "Schaeffer's Investment Research",
+   "summary": "The automaker is up 11.4% from its Nov. 19, 52-week low",
+   "title": "Bullish Crossover Suggests Ford Stock Has More Room to Run"
   },
   {
-   "date": "2026-11-28",
-   "link": "https://www.tikr.com/blog/ford-soars-10-in-a-week-on-a-spacecraft-stake-and-pentagon-talks-is-it-time-to-buy?ref=yahoofinance&tlnk=yf-261128-fch9wmwg",
-   "source": "TIKR",
-   "summary": "Key TakeawaysFord stock rose 10% in the week to Nov. 27 on a minority stake in spacecraft maker Revolution Space and reported Pentagon talks alongside General Motors.",
-   "title": "Ford Soars 10% in a Week on a Spacecraft Stake and Pentagon Talks. Is It Time to Buy?"
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/does-ford-motor-f-recall-171807089.html",
+   "source": "Simply Wall St.",
+   "summary": "Ford Motor (NYSE:F) is recalling 223,472 model year 2023 to 2027 F-150 trucks over a fuel tank strap defect. The recall addresses a potentially improperly seated fuel tank strap that could lead to fuel tank detachment and leaks. The action affects Ford's best selling F-150 line, raising operational and reputational questions for a core product range. The fuel tank strap recall on recent F-150 trucks sits alongside broader themes in Ford Motor's risk profile and fundamentals. Ask Charlie...",
+   "title": "What Does Ford Motor (F) Recall Of 223,472 F 150 Trucks Mean?"
   },
   {
-   "date": "2026-11-27",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-ford-motor-f-down-153009787.html",
-   "source": "Zacks",
-   "summary": "Ford Motor (F) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "title": "Why Is Ford Motor (F) Down 1.5% Since Last Earnings Report?"
-  },
-  {
-   "date": "2026-11-27",
-   "link": "https://www.barchart.com/story/news/9025589/this-dividend-stock-yields-5-and-trades-near-52-week-lows-buy-it-for-2027-and-beyond",
-   "source": "Barchart",
-   "summary": "Ford stock fell to its 52-week low last week and offers a dividend yield of over 5%. The stock could fit into portfolios of investors seeking high-dividend stocks.",
-   "title": "This Dividend Stock Yields 5% and Trades Near 52-Week Lows. Buy It for 2027 and Beyond."
-  },
-  {
-   "date": "2026-11-26",
-   "link": "https://finance.yahoo.com/video/ford-ceo-le-mans-electric-200809913.html",
-   "source": "Bloomberg",
-   "summary": "Bloomberg's Matt Miller sits down with Ford CEO Jim Farley to talk racing, Ford's planned $30,000 electric pickup, Chinese EV competition and USMCA trade talks, zeroing in on how to protect US auto manufacturing while competing on a global stage.",
-   "title": "Ford CEO on Le Mans, New Electric Pickup and Trade Talks"
-  },
-  {
-   "date": "2026-11-26",
-   "link": "https://247wallst.com/investing/2026/11/26/rivian-is-down-41-this-year-can-rivn-stock-get-back-to-20-in-2027/",
+   "date": "2026-11-30",
+   "link": "https://247wallst.com/investing/2026/11/30/worst-ceos-of-2026-rivians-rj-scaringe/",
    "source": "24/7 Wall St.",
-   "summary": "Rivian posted record deliveries and a hit new R2, yet investors keep heading for the exits while losses pile up. Three pressure points will decide whether the factory-floor momentum ever reaches the share price.",
-   "title": "Rivian Is Down 41% This Year. Can RIVN Stock Get Back to $20 in 2027?"
+   "summary": "Rivian raised billions in its blockbuster IPO, and its founder has since collected a staggering pay package. So where did the money go, and why does one columnist think the company's future hinges on a single cheaper SUV?",
+   "title": "Worst CEOs Of 2026: Rivian\u2019s RJ Scaringe"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.thestreet.com/automotive/f-ford-ceo-jim-farley-hints-at-mustang-raptor-prototypes-and-cobra-return",
+   "source": "TheStreet",
+   "summary": "Ford CEO Jim Farley says Raptor lineup is among Ford\u2019s most profitable vehicles.",
+   "title": "Ford CEO hints at new performance vehicles that could surprise buyers"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "af100ffba87d",
+  "digest": "4cd6cb81ec0e",
   "items": [
    {
+    "date": "2026-12-01",
+    "link": "https://finance.yahoo.com/economy/articles/ford-stop-producing-cars-germany-105412671.html",
+    "plain": "Ford will stop making cars in Germany by mid-2028 because of high costs and competition from Chinese brands, cutting 2,300 jobs.",
+    "source": "Reuters",
+    "summary": "LONDON/FRANKFURT, Dec 1 (Reuters) - Ford will cease car production in Germany in mid-2028 with the loss of around 2,300 jobs, it said on Tuesday, citing high costs, competition from Chinese rivals and European regulation pushing automakers towards electric vehicles. The US carmaker's move to \u200cend vehicle production in Cologne after almost a century deals a fresh blow to Germany's auto industry, already reeling from planned layoffs and potential factory \u200cclosures at Volkswagen, Mercedes-Benz, Bo",
+    "tag": "bad",
+    "title": "Ford to stop producing cars in Germany due to high costs, Chinese rivalry",
+    "why": "High costs and ending production in a major market hurt the business."
+   },
+   {
+    "date": "2026-12-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/jim-farley-ford-makes-unexpected-043006514.html",
+    "plain": "Ford bought a small stake in an aerospace company called Revolution Space.",
+    "source": "Benzinga",
+    "summary": "Ford Motor Co. shares gained on Monday after the Jim Farley-led automaker announced it was making a minority investment in Revolution Space, a Boston-based aerospace company, via its subsidiary, Industrial Platforms LLC. Ford shares registered their best single-day gains in...",
+    "tag": "neutral",
+    "title": "Jim Farley\u2019s Ford Makes Unexpected Space Move, Eyes $1.8 Trillion Opportunity With New Bet Against Elon Musk\u2019s SpaceX",
+    "why": "It is a new technology investment outside normal car making."
+   },
+   {
     "date": "2026-11-30",
-    "link": "https://www.thestreet.com/investing/stocks/f-ford-ceo-jim-farley-says-hybrid-f-150s-and-a-30000-electric-pickup-are-how-ford-plans-to-compete-with-chinese-automakers",
-    "plain": "Ford's leader said most cars sold in America are built here, which could help fight off competition from Chinese car makers.",
-    "source": "TheStreet",
-    "summary": "CEO Jim Farley says Ford makes 85% of what it sells in the United States.",
-    "tag": "good",
-    "title": "Ford CEO reveals how hybrid trucks could beat Chinese rivals",
-    "why": "Building vehicles locally helps protect the company from foreign competition."
-   },
-   {
-    "date": "2026-11-28",
-    "link": "https://www.tikr.com/blog/ford-soars-10-in-a-week-on-a-spacecraft-stake-and-pentagon-talks-is-it-time-to-buy?ref=yahoofinance&tlnk=yf-261128-fch9wmwg",
-    "plain": "Ford bought a small piece of a spacecraft maker and talked with the Pentagon alongside another car company.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysFord stock rose 10% in the week to Nov. 27 on a minority stake in spacecraft maker Revolution Space and reported Pentagon talks alongside General Motors.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bullish-crossover-suggests-ford-stock-201557466.html",
+    "plain": "Ford's stock price went up by eleven percent from its lowest point in the past year.",
+    "source": "Schaeffer's Investment Research",
+    "summary": "The automaker is up 11.4% from its Nov. 19, 52-week low",
     "tag": "neutral",
-    "title": "Ford Soars 10% in a Week on a Spacecraft Stake and Pentagon Talks. Is It Time to Buy?",
-    "why": "These partnerships do not directly change core car sales yet."
+    "title": "Bullish Crossover Suggests Ford Stock Has More Room to Run",
+    "why": "Stock price movements do not change core business operations."
    },
    {
-    "date": "2026-11-27",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-ford-motor-f-down-153009787.html",
-    "plain": "Ford's business results from thirty days ago were followed by a small drop in the company's stock value.",
-    "source": "Zacks",
-    "summary": "Ford Motor (F) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-    "tag": "neutral",
-    "title": "Why Is Ford Motor (F) Down 1.5% Since Last Earnings Report?",
-    "why": "Past financial results are already known and do not change operations."
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/does-ford-motor-f-recall-171807089.html",
+    "plain": "Ford recalled over two hundred thousand pickup trucks because a fuel tank strap could detach and leak.",
+    "source": "Simply Wall St.",
+    "summary": "Ford Motor (NYSE:F) is recalling 223,472 model year 2023 to 2027 F-150 trucks over a fuel tank strap defect. The recall addresses a potentially improperly seated fuel tank strap that could lead to fuel tank detachment and leaks. The action affects Ford's best selling F-150 line, raising operational and reputational questions for a core product range. The fuel tank strap recall on recent F-150 trucks sits alongside broader themes in Ford Motor's risk profile and fundamentals. Ask Charlie...",
+    "tag": "bad",
+    "title": "What Does Ford Motor (F) Recall Of 223,472 F 150 Trucks Mean?",
+    "why": "Fixing recalled parts costs money and hurts product reputation."
    },
    {
-    "date": "2026-11-27",
-    "link": "https://www.barchart.com/story/news/9025589/this-dividend-stock-yields-5-and-trades-near-52-week-lows-buy-it-for-2027-and-beyond",
-    "plain": "Ford's share price dropped near its lowest point of the year while continuing to pay regular cash rewards to shareholders.",
-    "source": "Barchart",
-    "summary": "Ford stock fell to its 52-week low last week and offers a dividend yield of over 5%. The stock could fit into portfolios of investors seeking high-dividend stocks.",
-    "tag": "neutral",
-    "title": "This Dividend Stock Yields 5% and Trades Near 52-Week Lows. Buy It for 2027 and Beyond.",
-    "why": "Stock price drops do not change how the company makes or sells vehicles."
-   },
-   {
-    "date": "2026-11-26",
-    "link": "https://finance.yahoo.com/video/ford-ceo-le-mans-electric-200809913.html",
-    "plain": "Ford's leader discussed racing, a new affordable electric truck, foreign competition, and trade talks to protect American manufacturing.",
-    "source": "Bloomberg",
-    "summary": "Bloomberg's Matt Miller sits down with Ford CEO Jim Farley to talk racing, Ford's planned $30,000 electric pickup, Chinese EV competition and USMCA trade talks, zeroing in on how to protect US auto manufacturing while competing on a global stage.",
-    "tag": "good",
-    "title": "Ford CEO on Le Mans, New Electric Pickup and Trade Talks",
-    "why": "Planning affordable electric vehicles helps secure future product sales."
-   },
-   {
-    "date": "2026-11-26",
-    "link": "https://247wallst.com/investing/2026/11/26/rivian-is-down-41-this-year-can-rivn-stock-get-back-to-20-in-2027/",
-    "plain": "Rivian faced heavy stock drops despite record deliveries and a popular new vehicle model.",
+    "date": "2026-11-30",
+    "link": "https://247wallst.com/investing/2026/11/30/worst-ceos-of-2026-rivians-rj-scaringe/",
+    "plain": "A news column criticized the leader of electric car maker Rivian for high pay and spending.",
     "source": "24/7 Wall St.",
-    "summary": "Rivian posted record deliveries and a hit new R2, yet investors keep heading for the exits while losses pile up. Three pressure points will decide whether the factory-floor momentum ever reaches the share price.",
+    "summary": "Rivian raised billions in its blockbuster IPO, and its founder has since collected a staggering pay package. So where did the money go, and why does one columnist think the company's future hinges on a single cheaper SUV?",
     "tag": "neutral",
-    "title": "Rivian Is Down 41% This Year. Can RIVN Stock Get Back to $20 in 2027?",
-    "why": "This news is about another company, not Ford's own business operations."
+    "title": "Worst CEOs Of 2026: Rivian\u2019s RJ Scaringe",
+    "why": "This news is about a rival company, not Ford itself."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.thestreet.com/automotive/f-ford-ceo-jim-farley-hints-at-mustang-raptor-prototypes-and-cobra-return",
+    "plain": "Ford's chief executive said the company's Raptor trucks are very profitable and hinted at surprising new performance vehicles.",
+    "source": "TheStreet",
+    "summary": "Ford CEO Jim Farley says Raptor lineup is among Ford\u2019s most profitable vehicles.",
+    "tag": "good",
+    "title": "Ford CEO hints at new performance vehicles that could surprise buyers",
+    "why": "High profit margins on popular vehicles help company earnings."
    }
   ],
-  "overview": "Recent news about Ford covers its plans for hybrid and electric trucks, discussions with the Pentagon, and ongoing work to compete globally against other car makers."
+  "overview": "Recent news shows Ford stopping car production in Germany and investing in an aerospace company, alongside truck recalls and hints at profitable new performance vehicles."
  },
- "news_fetched": "2026-11-30",
+ "news_fetched": "2026-12-01",
  "profile": {
   "beta": 1.909,
   "city": "Dearborn",
   "country": "United States",
   "employees": 169000.0,
-  "forward_pe": 6.6020207,
+  "forward_pe": 6.597954,
   "high_52w": 17.78,
   "industry": "Auto Manufacturers",
   "long_name": "Ford Motor Company",
   "low_52w": 11.05,
-  "market_cap": 49236373504.0,
+  "market_cap": 49156509696.0,
   "profit_margin": -0.041690003,
   "quote_type": "EQUITY",
   "revenue": 186965000192.0,

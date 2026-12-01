@@ -102,128 +102,128 @@
  },
  "news": [
   {
+   "date": "2026-12-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-target-081900215.html",
+   "source": "Zacks",
+   "summary": "Rising consumer confidence and holiday shopping optimism put TGT, EBAY, KSS and ANF in focus as four retail stocks with upside potential.",
+   "title": "The Zacks Analyst Blog Highlights Target, eBay, Kohl's and Abercrombie & Fitch"
+  },
+  {
+   "date": "2026-12-01",
+   "link": "https://www.thestreet.com/retail/amazon-walmart-and-target-face-a-growing-theft-problem",
+   "source": "TheStreet",
+   "summary": "Retail theft and shoplifting are the retailers\u2019 problem. But another type of crime is your problem.",
+   "title": "Amazon, Walmart, and Target face a troubling theft problem"
+  },
+  {
    "date": "2026-11-30",
-   "link": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target",
-   "source": "TheStreet",
-   "summary": "Some retailers offer more time, and some have gotten stricter due to return fraud.",
-   "title": "Walmart, Amazon, and Target set holiday returns policies"
+   "link": "https://www.mediapost.com/publications/article/419756/walmart-wins-on-black-friday-leans-in-on-grocery.html",
+   "source": "MediaPost",
+   "summary": "The retailer is outpacing others as shoppers intensify their quest for better deals.",
+   "title": "Walmart Wins On Black Friday, Leans In On Grocery"
   },
   {
-   "date": "2026-11-29",
-   "link": "https://www.fool.com/coverage/better-buy/2026/11/29/coupang-vs-target-which-retail-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Coupang's logistics muscle and membership push go head to head with Target's stores-as-hubs model, and the valuation gap may tip the debate.",
-   "title": "Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?"
+   "date": "2026-11-30",
+   "link": "https://www.barrons.com/articles/black-friday-2026-retail-winners-abercrombie-walmart-fab175b3?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Black Friday spending rose online and in stores. Analysts saw strong traffic at Abercrombie, while deep discounts weighed on the outlook for athletic brands.",
+   "title": "Abercrombie, Walmart, and Other Black Friday Winners"
   },
   {
-   "date": "2026-11-29",
-   "link": "https://247wallst.com/investing/2026/11/29/target-vs-dollar-general-one-keeps-raising-its-dividend-while-the-other-stands-still/",
+   "date": "2026-11-30",
+   "link": "https://247wallst.com/investing/2026/11/30/target-is-up-83-this-year-but-still-down-over-17-in-five-years-is-the-turnaround-real/",
    "source": "24/7 Wall St.",
-   "summary": "Two discount retailers, two opposite dividend playbooks. One has frozen its quarterly payout for more than three years, while the other keeps pushing its check higher. Which one deserves a spot in a retirement income portfolio?",
-   "title": "Target vs. Dollar General: One Keeps Raising Its Dividend While the Other Stands Still"
+   "summary": "Target's blowout quarter sent the stock soaring, yet one-time tariff refunds padded the profits and apparel still stumbles. Before you trust the rally, see what separates durable growth from a temporary boost and where Walmart and Costco fit in.",
+   "title": "Target Is Up 83% This Year but Still Down Over 17% in Five Years. Is the Turnaround Real?"
   },
   {
-   "date": "2026-11-29",
-   "link": "https://www.tikr.com/blog/a-4-3-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261129-ff3hmrxc",
-   "source": "TIKR",
-   "summary": "Key TakeawaysA $4. 3 billion fund added to Citigroup, Target and AIG last quarter, three dividend payers yielding 2.",
-   "title": "A $4.3 Billion Fund Bought These 3 Dividend Stocks Last Quarter"
-  },
-  {
-   "date": "2026-11-28",
-   "link": "https://www.thestreet.com/retail/black-friday-shoppers-send-retailers-a-troubling-82-warning",
-   "source": "TheStreet",
-   "summary": "Millions of Americans are preparing to shop this Thanksgiving weekend.",
-   "title": "Black Friday shoppers send retailers a troubling 82% warning"
-  },
-  {
-   "date": "2026-11-28",
-   "link": "https://www.fool.com/investing/2026/11/28/walmart-and-costco-are-beating-the-sp-500-and-nasdaq-this-year-heres-the-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Instead of Walmart or Costco, the reemergence of Target likely offers higher return potential.",
-   "title": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027."
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/4-retail-stocks-grab-consumer-161500213.html",
+   "source": "Zacks",
+   "summary": "Consumer confidence hits a nearly two-year high, putting TGT, EBAY, KSS and ANF in focus as holiday shopping boosts retail prospects.",
+   "title": "4 Retail Stocks to Grab as Consumer Confidence Hits 2-Year High"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "bb31b8c30566",
+  "digest": "d60a23eff774",
   "items": [
    {
-    "date": "2026-11-30",
-    "link": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target",
-    "plain": "Target and other stores set their holiday return rules, balancing extra time for customers with protection against return fraud.",
-    "source": "TheStreet",
-    "summary": "Some retailers offer more time, and some have gotten stricter due to return fraud.",
-    "tag": "neutral",
-    "title": "Walmart, Amazon, and Target set holiday returns policies",
-    "why": "It is a standard yearly policy update for retail stores."
-   },
-   {
-    "date": "2026-11-29",
-    "link": "https://www.fool.com/coverage/better-buy/2026/11/29/coupang-vs-target-which-retail-stock-is-a-better-buy-for-2027/",
-    "plain": "Financial analysts compared Target against Coupang, looking at store delivery models and business value.",
-    "source": "Motley Fool",
-    "summary": "Coupang's logistics muscle and membership push go head to head with Target's stores-as-hubs model, and the valuation gap may tip the debate.",
-    "tag": "neutral",
-    "title": "Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?",
-    "why": "Comparing business models does not directly change operations."
-   },
-   {
-    "date": "2026-11-29",
-    "link": "https://247wallst.com/investing/2026/11/29/target-vs-dollar-general-one-keeps-raising-its-dividend-while-the-other-stands-still/",
-    "plain": "A financial report discussed Target and Dollar General regarding their dividend payouts, which are cash payments shared with company owners.",
-    "source": "24/7 Wall St.",
-    "summary": "Two discount retailers, two opposite dividend playbooks. One has frozen its quarterly payout for more than three years, while the other keeps pushing its check higher. Which one deserves a spot in a retirement income portfolio?",
-    "tag": "neutral",
-    "title": "Target vs. Dollar General: One Keeps Raising Its Dividend While the Other Stands Still",
-    "why": "It discusses past payout choices rather than daily business changes."
-   },
-   {
-    "date": "2026-11-29",
-    "link": "https://www.tikr.com/blog/a-4-3-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261129-ff3hmrxc",
-    "plain": "A large investment fund added Target shares to its collection of companies that pay dividends.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysA $4. 3 billion fund added to Citigroup, Target and AIG last quarter, three dividend payers yielding 2.",
+    "date": "2026-12-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-target-081900215.html",
+    "plain": "Rising shopper confidence and holiday optimism are putting a positive spotlight on Target and other retail stores.",
+    "source": "Zacks",
+    "summary": "Rising consumer confidence and holiday shopping optimism put TGT, EBAY, KSS and ANF in focus as four retail stocks with upside potential.",
     "tag": "good",
-    "title": "A $4.3 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
-    "why": "More major investors are choosing to hold the company shares."
+    "title": "The Zacks Analyst Blog Highlights Target, eBay, Kohl's and Abercrombie & Fitch",
+    "why": "More confident shoppers tend to spend more money at stores."
    },
    {
-    "date": "2026-11-28",
-    "link": "https://www.thestreet.com/retail/black-friday-shoppers-send-retailers-a-troubling-82-warning",
-    "plain": "A report noted consumer warnings during the Black Friday shopping weekend.",
+    "date": "2026-12-01",
+    "link": "https://www.thestreet.com/retail/amazon-walmart-and-target-face-a-growing-theft-problem",
+    "plain": "Target, Amazon, and Walmart are all dealing with a troubling issue involving retail theft and shoplifting.",
     "source": "TheStreet",
-    "summary": "Millions of Americans are preparing to shop this Thanksgiving weekend.",
+    "summary": "Retail theft and shoplifting are the retailers\u2019 problem. But another type of crime is your problem.",
     "tag": "bad",
-    "title": "Black Friday shoppers send retailers a troubling 82% warning",
-    "why": "Troubling warnings from shoppers can mean lower store sales."
+    "title": "Amazon, Walmart, and Target face a troubling theft problem",
+    "why": "Stolen merchandise causes financial losses for the business."
    },
    {
-    "date": "2026-11-28",
-    "link": "https://www.fool.com/investing/2026/11/28/walmart-and-costco-are-beating-the-sp-500-and-nasdaq-this-year-heres-the-better-buy-for-2027/",
-    "plain": "An article suggested that Target may offer strong return potential compared to other major retail stores.",
-    "source": "Motley Fool",
-    "summary": "Instead of Walmart or Costco, the reemergence of Target likely offers higher return potential.",
+    "date": "2026-11-30",
+    "link": "https://www.mediapost.com/publications/article/419756/walmart-wins-on-black-friday-leans-in-on-grocery.html",
+    "plain": "Walmart is winning the Black Friday shopping season and attracting shoppers by focusing heavily on groceries.",
+    "source": "MediaPost",
+    "summary": "The retailer is outpacing others as shoppers intensify their quest for better deals.",
+    "tag": "bad",
+    "title": "Walmart Wins On Black Friday, Leans In On Grocery",
+    "why": "Competitors winning holiday shoppers means fewer customers for Target."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.barrons.com/articles/black-friday-2026-retail-winners-abercrombie-walmart-fab175b3?siteid=yhoof2&yptr=yahoo",
+    "plain": "Black Friday spending increased both online and in physical stores for various retailers.",
+    "source": "Barrons.com",
+    "summary": "Black Friday spending rose online and in stores. Analysts saw strong traffic at Abercrombie, while deep discounts weighed on the outlook for athletic brands.",
     "tag": "good",
-    "title": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
-    "why": "Potential business growth suggests a stronger market position."
+    "title": "Abercrombie, Walmart, and Other Black Friday Winners",
+    "why": "Higher spending means more sales revenue for the retail industry."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://247wallst.com/investing/2026/11/30/target-is-up-83-this-year-but-still-down-over-17-in-five-years-is-the-turnaround-real/",
+    "plain": "Target reported a strong recent quarter, but one-time tax refunds helped profits and clothing sales are still struggling.",
+    "source": "24/7 Wall St.",
+    "summary": "Target's blowout quarter sent the stock soaring, yet one-time tariff refunds padded the profits and apparel still stumbles. Before you trust the rally, see what separates durable growth from a temporary boost and where Walmart and Costco fit in.",
+    "tag": "mixed",
+    "title": "Target Is Up 83% This Year but Still Down Over 17% in Five Years. Is the Turnaround Real?",
+    "why": "Some profit growth came from temporary refunds rather than regular sales."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/4-retail-stocks-grab-consumer-161500213.html",
+    "plain": "Shopper confidence has reached a nearly two-year high, helping boost retail prospects during the holiday season.",
+    "source": "Zacks",
+    "summary": "Consumer confidence hits a nearly two-year high, putting TGT, EBAY, KSS and ANF in focus as holiday shopping boosts retail prospects.",
+    "tag": "good",
+    "title": "4 Retail Stocks to Grab as Consumer Confidence Hits 2-Year High",
+    "why": "Happier consumers are more likely to spend money on holiday gifts."
    }
   ],
-  "overview": "Recent news discusses Target's holiday return rules, how it compares to competitors, and its status among large investors."
+  "overview": "Recent news highlights that Target is benefiting from increased holiday shopping and high consumer confidence, though it continues to face challenges with retail theft and strong competition from Walmart."
  },
- "news_fetched": "2026-11-30",
+ "news_fetched": "2026-12-01",
  "profile": {
   "beta": 0.932,
   "city": "Minneapolis",
   "country": "United States",
   "employees": 400000.0,
-  "forward_pe": 17.590033,
+  "forward_pe": 17.489792,
   "high_52w": 176.73,
   "industry": "Discount Stores",
   "long_name": "Target Corporation",
   "low_52w": 89.36,
-  "market_cap": 77858070528.0,
-  "pe": 16.012104,
+  "market_cap": 77414383616.0,
+  "pe": 15.891264,
   "profit_margin": 0.04488,
   "quote_type": "EQUITY",
   "revenue": 109501997056.0,

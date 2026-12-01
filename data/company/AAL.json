@@ -20,6 +20,13 @@
  },
  "news": [
   {
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jetblues-eps-estimates-southbound-avoid-155700751.html",
+   "source": "Zacks",
+   "summary": "JBLU faces declining earnings estimates, rising operating costs and mounting financial pressures. Can its attractive valuation and turnaround efforts help?",
+   "title": "JetBlue's EPS Estimates Southbound: Should You Avoid the Stock?"
+  },
+  {
    "date": "2026-11-27",
    "link": "https://finance.yahoo.com/markets/stocks/articles/alaska-air-eps-estimates-southbound-162700353.html",
    "source": "Zacks",
@@ -53,94 +60,87 @@
    "source": "Zacks",
    "summary": "AAL and LUV are in focus as bullish Thanksgiving travel forecasts and resilient leisure demand signal growth opportunities for U.S. airlines despite high fuel costs.",
    "title": "2 Must-Watch U.S. Airline Stocks Amid Bullish Thanksgiving Projections"
-  },
-  {
-   "date": "2026-11-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153019321.html",
-   "source": "Associated Press",
-   "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  NVIDIA Corp.",
-   "title": "BC-Most Active Stocks"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "699255122d3c",
+  "digest": "96bae0a0c941",
   "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/jetblues-eps-estimates-southbound-avoid-155700751.html",
+    "plain": "JetBlue faces falling profit estimates, rising operating costs, and financial pressures.",
+    "source": "Zacks",
+    "summary": "JBLU faces declining earnings estimates, rising operating costs and mounting financial pressures. Can its attractive valuation and turnaround efforts help?",
+    "tag": "bad",
+    "title": "JetBlue's EPS Estimates Southbound: Should You Avoid the Stock?",
+    "why": "Lower profits and rising costs hurt business health."
+   },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/markets/stocks/articles/alaska-air-eps-estimates-southbound-162700353.html",
-    "plain": "Alaska Air is facing lower earnings estimates, rising fuel costs, and growing financial pressures.",
+    "plain": "Alaska Air faces falling profit estimates, high fuel costs, and money pressures.",
     "source": "Zacks",
     "summary": "ALK faces declining earnings estimates, soaring fuel costs and mounting financial pressures, making the stock a risky bet despite its cheap valuation.",
     "tag": "bad",
     "title": "Alaska Air EPS Estimates Southbound: Should You Avoid the Stock?",
-    "why": "Lower earnings and rising fuel costs hurt financial health."
+    "why": "Falling profits and high fuel costs hurt business."
    },
    {
     "date": "2026-11-27",
     "link": "https://www.trefis.com/stock/aal/articles/629366/can-american-airlines-stock-jump-40/2026-11-27",
-    "plain": "A report discusses whether American Airlines stock can jump forty percent.",
+    "plain": "A news article discusses whether American Airlines stock can jump and mentions past stock market events.",
     "source": "Trefis",
     "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
     "tag": "neutral",
     "title": "Can American Airlines Stock Jump 40%?",
-    "why": "Discusses potential stock price movements without business updates."
+    "why": "This is just stock market talk, not business operations."
    },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/markets/stocks/articles/kyndryl-hermes-international-highlighted-zacks-070900516.html",
-    "plain": "Kyndryl and Hermes were highlighted with mixed earnings and sales updates.",
+    "plain": "Other companies are highlighted with rising or falling profit estimates.",
     "source": "Zacks",
     "summary": "Kyndryl's rising earnings estimates and attractive valuation fuel upside hopes, while Hermes faces slowing sales growth and mounting earnings pressure.",
     "tag": "neutral",
     "title": "Kyndryl and Hermes International have been highlighted as Zacks Bull and Bear of the Day",
-    "why": "This news is about different companies."
+    "why": "This news is about other companies, not American Airlines."
    },
    {
     "date": "2026-11-26",
     "link": "https://finance.yahoo.com/technology/ai/articles/airline-ceo-sees-ai-signal-153848669.html",
-    "plain": "An airline leader sees a hidden artificial intelligence signal that could create a lucrative business.",
+    "plain": "An airline chief executive officer sees an artificial intelligence signal that could become a lucrative business.",
     "source": "GuruFocus.com",
     "summary": "A largely overlooked business could become increasingly lucrative.",
     "tag": "good",
     "title": "An Airline CEO Sees an AI Signal Wall Street May Be Missing",
-    "why": "A new lucrative business could increase company revenue."
+    "why": "New money making opportunities help the business grow."
    },
    {
     "date": "2026-11-25",
     "link": "https://finance.yahoo.com/markets/stocks/articles/2-must-watch-u-airline-153500104.html",
-    "plain": "American Airlines is in focus due to strong Thanksgiving travel forecasts and holiday demand.",
+    "plain": "American Airlines is in focus as strong Thanksgiving travel demand signals growth opportunities despite high fuel costs.",
     "source": "Zacks",
     "summary": "AAL and LUV are in focus as bullish Thanksgiving travel forecasts and resilient leisure demand signal growth opportunities for U.S. airlines despite high fuel costs.",
     "tag": "good",
     "title": "2 Must-Watch U.S. Airline Stocks Amid Bullish Thanksgiving Projections",
-    "why": "More travelers mean higher ticket sales and revenue."
-   },
-   {
-    "date": "2026-11-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153019321.html",
-    "plain": "A list of the most active stock prices was published for major stock exchanges.",
-    "source": "Associated Press",
-    "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  NVIDIA Corp.",
-    "tag": "neutral",
-    "title": "BC-Most Active Stocks",
-    "why": "General market trading data does not affect airline operations."
+    "why": "More travelers mean more money coming in."
    }
   ],
-  "overview": "Recent news highlights strong Thanksgiving travel demand for American Airlines, though the industry also faces high fuel costs."
+  "overview": "Recent news highlights strong holiday travel demand for airlines like American Airlines, though the industry still faces rising costs."
  },
- "news_fetched": "2026-11-30",
+ "news_fetched": "2026-12-01",
  "profile": {
   "beta": 1.447,
   "city": "Fort Worth",
   "country": "United States",
   "employees": 141100.0,
-  "forward_pe": 11.779635,
+  "forward_pe": 11.873852,
   "high_52w": 18.79,
   "industry": "Airlines",
   "long_name": "American Airlines Group Inc.",
   "low_52w": 10.09,
-  "market_cap": 8488142336.0,
+  "market_cap": 8514647040.0,
   "profit_margin": -0.00789,
   "quote_type": "EQUITY",
   "revenue": 60980998144.0,

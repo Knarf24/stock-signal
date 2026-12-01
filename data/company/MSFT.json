@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-11-30",
-   "link": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/",
+   "date": "2026-12-01",
+   "link": "https://www.fool.com/investing/2026/12/01/own-nvidia-by-dec-2-to-qualify-for-its-dec-23-dividend-here-s-how-many-shares-you-d-need-for-usd1-000-in-yearly-dividends/",
    "source": "Motley Fool",
-   "summary": "Billionaire hedge fund manager Ole Andreas Halvorsen was buying shares of TSMC, Tesla, and Alphabet in Q3.",
-   "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta"
+   "summary": "Nvidia\u2019s massive buyback program will be even more impactful now that Nvidia has sold off.",
+   "title": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends."
+  },
+  {
+   "date": "2026-12-01",
+   "link": "https://finance.yahoo.com/markets/options/articles/analysis-us-investors-seek-protection-100342777.html",
+   "source": "Reuters",
+   "summary": "By Laura Matthews NEW YORK, Dec 1 (Reuters) - With the US market long at the mercy of a handful of dominant tech firms, investors have been looking at creative ways to limit their losses during",
+   "title": "Analysis-US investors seek protection from market falls as tech risks multiply\u200b"
+  },
+  {
+   "date": "2026-12-01",
+   "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-apple-alleges-openai-085936455.html",
+   "source": "MT Newswires",
+   "summary": "Apple (AAPL) has identified at least 481 trade secrets it alleges were stolen by Microsoft-backed (M",
+   "title": "Market Chatter: Apple Alleges OpenAI Stole at Least 481 Trade Secrets"
+  },
+  {
+   "date": "2026-12-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-micron-065600496.html",
+   "source": "Zacks",
+   "summary": "MU, NVDA and MSFT stand out as profitable AI stocks with strong net income margins and significant expected earnings growth.",
+   "title": "Zacks.com featured highlights include Micron, NVIDIA and Microsoft"
+  },
+  {
+   "date": "2026-12-01",
+   "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/",
+   "source": "Motley Fool",
+   "summary": "One day makes a huge difference, but the real story is a bit more subtle.",
+   "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO"
   },
   {
    "date": "2026-11-30",
-   "link": "https://finance.yahoo.com/technology/ai/articles/does-nice-tase-nice-change-051249790.html",
-   "source": "Simply Wall St.",
-   "summary": "NICE (TASE:NICE) has expanded its collaboration with Microsoft to roll out new AI customer experience tools across Teams, Azure and Dynamics 365. The launch connects NICE Cognigy AI with Microsoft platforms to support real-time cooperation between virtual agents and human staff in contact centers. NICE is showcasing the integrated offering at Microsoft Ignite, with availability for enterprise buyers via the Microsoft commercial marketplace. This wider rollout of NICE Cognigy across Microsoft...",
-   "title": "Does NICE (TASE:NICE) Change The AI Customer Service Race With Its New Rollout?"
-  },
-  {
-   "date": "2026-11-30",
-   "link": "https://247wallst.com/investing/2026/11/29/bill-gates-parted-with-most-of-his-microsoft-shares-steve-ballmer-kept-most-of-his-through-a-33-fall-and-they-now-pay-him-about-3-million-a-day/",
-   "source": "24/7 Wall St.",
-   "summary": "Bill Gates\u2019s Microsoft share count fell 73% between 2004 and 2014. Steve Ballmer kept most of his through a 33% fall in the stock, and his last filed stake earns about $327 million when Microsoft pays its raised dividend on Dec. 10, roughly $3 million a day.",
-   "title": "Bill Gates Parted With Most of His Microsoft Shares. Steve Ballmer Kept Most of His Through a 33% Fall, and They Now Pay Him About $3 Million a Day"
-  },
-  {
-   "date": "2026-11-30",
-   "link": "https://finance.yahoo.com/economy/policy/articles/operational-risk-australian-financial-system-022000595.html",
-   "source": "Bloomberg",
-   "summary": "Australia\u2019s financial system is facing a heightened risk of operational disruptions, a senior Reserve Bank official said, just weeks after a Microsoft Corp. software outage disrupted firms across the world.",
-   "title": "Operational Risk to Australian Financial System Rising, RBA Says"
-  },
-  {
-   "date": "2026-11-29",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-officially-3-stock-233903756.html",
-   "source": "Insider Monkey",
-   "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Microsoft (MSFT) ranks #3. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street fully prices [\u2026]",
-   "title": "Microsoft (MSFT) is Officially the #3 Stock Among Hedge Funds"
-  },
-  {
-   "date": "2026-11-29",
-   "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/",
-   "source": "24/7 Wall St.",
-   "summary": "Earnings are surging while AI stock prices sink, and one veteran analyst says patient owners will be rewarded. But his bet comes with a condition that could decide whether retirees profit or get shaken out at the worst moment.",
-   "title": "Gene Munster Says AI Stock Owners \u201cWill Be More Than Rewarded a Year From Now\u201d"
+   "link": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Theory Ventures founder Tomasz Tunguz sits down with Deirdre Bosa for a conversation about why GPU rental prices are on the rise as AI token costs decrease, hinting that oversupply conditions are likely taking hold.",
+   "title": "Is oversupply contributing to rising GPU prices, falling token costs?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "d49977f7ac6b",
+  "digest": "5fe593e4e78e",
   "items": [
    {
-    "date": "2026-11-30",
-    "link": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/",
-    "plain": "A billionaire investor sold Microsoft shares to buy shares in other technology companies instead.",
+    "date": "2026-12-01",
+    "link": "https://www.fool.com/investing/2026/12/01/own-nvidia-by-dec-2-to-qualify-for-its-dec-23-dividend-here-s-how-many-shares-you-d-need-for-usd1-000-in-yearly-dividends/",
+    "plain": "A financial article discusses buying shares of Nvidia to earn a yearly dividend payout.",
     "source": "Motley Fool",
-    "summary": "Billionaire hedge fund manager Ole Andreas Halvorsen was buying shares of TSMC, Tesla, and Alphabet in Q3.",
-    "tag": "bad",
-    "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
-    "why": "Selling means a major investor lost confidence in the company."
-   },
-   {
-    "date": "2026-11-30",
-    "link": "https://finance.yahoo.com/technology/ai/articles/does-nice-tase-nice-change-051249790.html",
-    "plain": "NICE expanded its partnership with Microsoft to launch new artificial intelligence customer service tools.",
-    "source": "Simply Wall St.",
-    "summary": "NICE (TASE:NICE) has expanded its collaboration with Microsoft to roll out new AI customer experience tools across Teams, Azure and Dynamics 365. The launch connects NICE Cognigy AI with Microsoft platforms to support real-time cooperation between virtual agents and human staff in contact centers. NICE is showcasing the integrated offering at Microsoft Ignite, with availability for enterprise buyers via the Microsoft commercial marketplace. This wider rollout of NICE Cognigy across Microsoft...",
-    "tag": "good",
-    "title": "Does NICE (TASE:NICE) Change The AI Customer Service Race With Its New Rollout?",
-    "why": "New tools attract more business users to Microsoft platforms."
-   },
-   {
-    "date": "2026-11-30",
-    "link": "https://247wallst.com/investing/2026/11/29/bill-gates-parted-with-most-of-his-microsoft-shares-steve-ballmer-kept-most-of-his-through-a-33-fall-and-they-now-pay-him-about-3-million-a-day/",
-    "plain": "Early leaders Bill Gates sold many Microsoft shares long ago, while Steve Ballmer kept his and earns high payouts.",
-    "source": "24/7 Wall St.",
-    "summary": "Bill Gates\u2019s Microsoft share count fell 73% between 2004 and 2014. Steve Ballmer kept most of his through a 33% fall in the stock, and his last filed stake earns about $327 million when Microsoft pays its raised dividend on Dec. 10, roughly $3 million a day.",
+    "summary": "Nvidia\u2019s massive buyback program will be even more impactful now that Nvidia has sold off.",
     "tag": "neutral",
-    "title": "Bill Gates Parted With Most of His Microsoft Shares. Steve Ballmer Kept Most of His Through a 33% Fall, and They Now Pay Him About $3 Million a Day",
-    "why": "Personal stock sales by former leaders do not change daily business operations."
+    "title": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends.",
+    "why": "This news is about Nvidia, not Microsoft."
+   },
+   {
+    "date": "2026-12-01",
+    "link": "https://finance.yahoo.com/markets/options/articles/analysis-us-investors-seek-protection-100342777.html",
+    "plain": "United States investors are looking for ways to protect their money from potential losses in big technology companies.",
+    "source": "Reuters",
+    "summary": "By Laura Matthews NEW YORK, Dec 1 (Reuters) - With the US market long at the mercy of a handful of dominant tech firms, investors have been looking at creative ways to limit their losses during",
+    "tag": "neutral",
+    "title": "Analysis-US investors seek protection from market falls as tech risks multiply\u200b",
+    "why": "Investors want protection from general tech market risks."
+   },
+   {
+    "date": "2026-12-01",
+    "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-apple-alleges-openai-085936455.html",
+    "plain": "Apple claims that OpenAI stole hundreds of trade secrets from them.",
+    "source": "MT Newswires",
+    "summary": "Apple (AAPL) has identified at least 481 trade secrets it alleges were stolen by Microsoft-backed (M",
+    "tag": "bad",
+    "title": "Market Chatter: Apple Alleges OpenAI Stole at Least 481 Trade Secrets",
+    "why": "Microsoft backs OpenAI, bringing legal risk to its partner."
+   },
+   {
+    "date": "2026-12-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-micron-065600496.html",
+    "plain": "Financial analysts highlight Microsoft as a profitable artificial intelligence stock with strong earnings growth.",
+    "source": "Zacks",
+    "summary": "MU, NVDA and MSFT stand out as profitable AI stocks with strong net income margins and significant expected earnings growth.",
+    "tag": "good",
+    "title": "Zacks.com featured highlights include Micron, NVIDIA and Microsoft",
+    "why": "High profit and earnings growth help the business."
+   },
+   {
+    "date": "2026-12-01",
+    "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/",
+    "plain": "An article compares how stock prices for major technology companies moved after an Anthropic public offering.",
+    "source": "Motley Fool",
+    "summary": "One day makes a huge difference, but the real story is a bit more subtle.",
+    "tag": "neutral",
+    "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+    "why": "It only discusses stock price movements, not business operations."
    },
    {
     "date": "2026-11-30",
-    "link": "https://finance.yahoo.com/economy/policy/articles/operational-risk-australian-financial-system-022000595.html",
-    "plain": "Australia warns of operational risks weeks after a global Microsoft software outage caused disruptions.",
-    "source": "Bloomberg",
-    "summary": "Australia\u2019s financial system is facing a heightened risk of operational disruptions, a senior Reserve Bank official said, just weeks after a Microsoft Corp. software outage disrupted firms across the world.",
-    "tag": "bad",
-    "title": "Operational Risk to Australian Financial System Rising, RBA Says",
-    "why": "Software failures hurt trust and reliability among business customers."
-   },
-   {
-    "date": "2026-11-29",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-officially-3-stock-233903756.html",
-    "plain": "Microsoft ranks as the third most popular stock among professional investment funds.",
-    "source": "Insider Monkey",
-    "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Microsoft (MSFT) ranks #3. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street fully prices [\u2026]",
-    "tag": "good",
-    "title": "Microsoft (MSFT) is Officially the #3 Stock Among Hedge Funds",
-    "why": "High popularity among big investors shows strong overall business confidence."
-   },
-   {
-    "date": "2026-11-29",
-    "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/",
-    "plain": "An analyst predicts that patient owners of artificial intelligence stocks will be rewarded next year.",
-    "source": "24/7 Wall St.",
-    "summary": "Earnings are surging while AI stock prices sink, and one veteran analyst says patient owners will be rewarded. But his bet comes with a condition that could decide whether retirees profit or get shaken out at the worst moment.",
-    "tag": "good",
-    "title": "Gene Munster Says AI Stock Owners \u201cWill Be More Than Rewarded a Year From Now\u201d",
-    "why": "Positive analyst views can encourage continued business growth in artificial intelligence."
+    "link": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html",
+    "plain": "Experts discuss how computer chip rental prices and artificial intelligence costs are changing.",
+    "source": "Yahoo Finance Video",
+    "summary": "Theory Ventures founder Tomasz Tunguz sits down with Deirdre Bosa for a conversation about why GPU rental prices are on the rise as AI token costs decrease, hinting that oversupply conditions are likely taking hold.",
+    "tag": "neutral",
+    "title": "Is oversupply contributing to rising GPU prices, falling token costs?",
+    "why": "The general market trends do not directly mention Microsoft."
    }
   ],
-  "overview": "Microsoft remains popular with major funds, but some investors are selling while others expand partnerships or deal with past software outages."
+  "overview": "Microsoft is seen as a strong and profitable artificial intelligence company, though it is facing a legal claim regarding trade secrets from Apple."
  },
- "news_fetched": "2026-11-30",
+ "news_fetched": "2026-12-01",
  "profile": {
   "beta": 1.045,
   "city": "Redmond",
   "country": "United States",
   "employees": 223000.0,
-  "forward_pe": 20.36254,
+  "forward_pe": 20.109123,
   "high_52w": 559.15,
   "industry": "Software - Infrastructure",
   "long_name": "Microsoft Corporation",
   "low_52w": 349.2,
-  "market_cap": 3660000002048.0,
-  "pe": 25.72286,
+  "market_cap": 3618042019840.0,
+  "pe": 25.427977,
   "profit_margin": 0.41169998,
   "quote_type": "EQUITY",
   "revenue": 346444988416.0,

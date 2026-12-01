@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2026-11-30",
+   "link": "https://247wallst.com/investing/2026/11/30/3-high-yield-dividend-stocks-you-can-still-buy-to-get-paid-before-christmas/",
+   "source": "24/7 Wall St.",
+   "summary": "Three familiar December dividend payers just slammed the door on new buyers, but a different trio still lets you collect before Christmas. One brewer, one landlord, and one utility each carry a catch worth knowing before you buy.",
+   "title": "3 High-Yield Dividend Stocks You Can Still Buy to Get Paid Before Christmas"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.trefis.com/stock/pfe/articles/629751/where-did-pfizer-stock-fall-behind-viatris/2026-11-30",
+   "source": "Trefis",
+   "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+   "title": "Where Did Pfizer Stock Fall Behind Viatris?"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.barchart.com/story/news/9053921/is-pfizer-stock-outperforming-the-nasdaq",
+   "source": "Barchart",
+   "summary": "Pfizer has outperformed the broader market over the past year, supported by improving momentum, while analysts remain neutral on its prospects.",
+   "title": "Is Pfizer Stock Outperforming the Nasdaq?"
+  },
+  {
    "date": "2026-11-28",
    "link": "https://www.fool.com/coverage/better-buy/2026/11/28/eli-lilly-vs-pfizer-which-healthcare-stock-is-a-better-buy-for-2027/",
    "source": "Motley Fool",
@@ -120,109 +141,88 @@
    "source": "MarketBeat",
    "summary": "Kymera Therapeutics (NASDAQ:KYMR) said its experimental once-daily oral treatment KT-621 met the primary endpoint in a Phase 2b trial for moderate to severe atopic dermatitis, with all three doses producing statistically significant improvements in disease severity compared with placebo. The compan",
    "title": "Kymera Therapeutics\u2019 Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push"
-  },
-  {
-   "date": "2026-11-27",
-   "link": "https://247wallst.com/investing/2026/11/27/pfizer-and-bristol-myers-are-up-about-20-this-year-but-their-dividends-face-a-major-test/",
-   "source": "24/7 Wall St.",
-   "summary": "One drugmaker pays a fatter yield, the other has paid dividends for 94 straight years, and both are staring down patent expirations that can wipe out a blockbuster's sales in a single quarter. Which payout can retirees actually trust?",
-   "title": "Pfizer and Bristol Myers Are Up About 20% This Year, but Their Dividends Face a Major Test"
-  },
-  {
-   "date": "2026-11-26",
-   "link": "https://www.tikr.com/blog/a-600000-portfolio-in-epr-properties-pfizer-and-park-hotels-resorts-pays-37310-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261126-g4qr6mw9",
-   "source": "TIKR",
-   "summary": "Key TakeawaysA $600,000 portfolio split evenly across EPR Properties, Pfizer and Park Hotels & Resorts pays about $3,080 a month in dividends at today\u2019s prices, a 6. 2% yield.",
-   "title": "A $600,000 Portfolio in EPR Properties, Pfizer and Park Hotels & Resorts Pays $36,967 a Year in Dividends. Here\u2019s What Happens if One Cuts"
-  },
-  {
-   "date": "2026-11-26",
-   "link": "https://finance.yahoo.com/healthcare/articles/moderna-vs-pfizer-vaccine-stock-154600852.html",
-   "source": "Zacks",
-   "summary": "MRNA's expanding oncology pipeline and promising cancer therapy could drive further upside, but its significant valuation premium remains a key consideration.",
-   "title": "Moderna vs. Pfizer: Which Vaccine Stock Offers More Upside?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "51b3ff60a136",
+  "digest": "70a6ed70f2f4",
   "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://247wallst.com/investing/2026/11/30/3-high-yield-dividend-stocks-you-can-still-buy-to-get-paid-before-christmas/",
+    "plain": "Pfizer was not part of the group of companies mentioned that still allow people to buy shares before Christmas to get a company payment.",
+    "source": "24/7 Wall St.",
+    "summary": "Three familiar December dividend payers just slammed the door on new buyers, but a different trio still lets you collect before Christmas. One brewer, one landlord, and one utility each carry a catch worth knowing before you buy.",
+    "tag": "neutral",
+    "title": "3 High-Yield Dividend Stocks You Can Still Buy to Get Paid Before Christmas",
+    "why": "It relates to general stock buying deadlines rather than core operations."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.trefis.com/stock/pfe/articles/629751/where-did-pfizer-stock-fall-behind-viatris/2026-11-30",
+    "plain": "A report asked why Pfizer's stock fell behind another company named Viatris.",
+    "source": "Trefis",
+    "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+    "tag": "neutral",
+    "title": "Where Did Pfizer Stock Fall Behind Viatris?",
+    "why": "Stock price comparison does not directly change business operations."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.barchart.com/story/news/9053921/is-pfizer-stock-outperforming-the-nasdaq",
+    "plain": "Pfizer performed better than the overall market over the past year with improving momentum, though experts kept neutral views.",
+    "source": "Barchart",
+    "summary": "Pfizer has outperformed the broader market over the past year, supported by improving momentum, while analysts remain neutral on its prospects.",
+    "tag": "good",
+    "title": "Is Pfizer Stock Outperforming the Nasdaq?",
+    "why": "Better market performance shows positive momentum for the company."
+   },
    {
     "date": "2026-11-28",
     "link": "https://www.fool.com/coverage/better-buy/2026/11/28/eli-lilly-vs-pfizer-which-healthcare-stock-is-a-better-buy-for-2027/",
-    "plain": "Analysts compared Pfizer and Eli Lilly, looking at Pfizer low price compared to its expected earnings.",
+    "plain": "An article compared Pfizer and Eli Lilly, highlighting Pfizer's valuation metric called a forward P/E ratio.",
     "source": "Motley Fool",
     "summary": "Eli Lilly's 45.5% revenue jump and Pfizer's 9.3x forward P/E frame a sharp contrast, with valuation doing much of the talking.",
     "tag": "neutral",
     "title": "Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?",
-    "why": "It is an analysis without direct business impact."
+    "why": "Valuation comparisons discuss market pricing rather than business health."
    },
    {
     "date": "2026-11-27",
     "link": "https://finance.yahoo.com/healthcare/articles/led-abbvs-oncology-franchise-return-160400918.html",
-    "plain": "",
+    "plain": "A different company, AbbVie, grew its cancer medicine sales in the third quarter.",
     "source": "Zacks",
     "summary": "AbbVie's oncology franchise returned to growth in Q3 as strong Venclexta, Elahere and Epkinly sales offset continued Imbruvica declines.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "What Led ABBV's Oncology Franchise to Return to Growth in Q3?",
-    "why": ""
+    "why": "This news is about AbbVie and does not involve Pfizer."
    },
    {
     "date": "2026-11-27",
     "link": "https://www.marketbeat.com/instant-alerts/event-kymera-therapeutics-oral-eczema-drug-meets-phase-2b-goal-setting-up-phase-3-push-2026-11-27/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "",
+    "plain": "Kymera Therapeutics reported positive results from a mid-stage trial for its new eczema pill, moving it toward late-stage testing.",
     "source": "MarketBeat",
     "summary": "Kymera Therapeutics (NASDAQ:KYMR) said its experimental once-daily oral treatment KT-621 met the primary endpoint in a Phase 2b trial for moderate to severe atopic dermatitis, with all three doses producing statistically significant improvements in disease severity compared with placebo. The compan",
     "tag": "neutral",
     "title": "Kymera Therapeutics\u2019 Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
-    "why": ""
-   },
-   {
-    "date": "2026-11-27",
-    "link": "https://247wallst.com/investing/2026/11/27/pfizer-and-bristol-myers-are-up-about-20-this-year-but-their-dividends-face-a-major-test/",
-    "plain": "Pfizer and Bristol Myers face upcoming patent expirations that could wipe out blockbuster drug sales quickly.",
-    "source": "24/7 Wall St.",
-    "summary": "One drugmaker pays a fatter yield, the other has paid dividends for 94 straight years, and both are staring down patent expirations that can wipe out a blockbuster's sales in a single quarter. Which payout can retirees actually trust?",
-    "tag": "bad",
-    "title": "Pfizer and Bristol Myers Are Up About 20% This Year, but Their Dividends Face a Major Test",
-    "why": "Losing patent protection removes sales monopolies."
-   },
-   {
-    "date": "2026-11-26",
-    "link": "https://www.tikr.com/blog/a-600000-portfolio-in-epr-properties-pfizer-and-park-hotels-resorts-pays-37310-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261126-g4qr6mw9",
-    "plain": "A sample portfolio highlights Pfizer dividend payments and the risks if a company cuts its payout.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysA $600,000 portfolio split evenly across EPR Properties, Pfizer and Park Hotels & Resorts pays about $3,080 a month in dividends at today\u2019s prices, a 6. 2% yield.",
-    "tag": "neutral",
-    "title": "A $600,000 Portfolio in EPR Properties, Pfizer and Park Hotels & Resorts Pays $36,967 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-    "why": "It discusses portfolio income rather than core business operations."
-   },
-   {
-    "date": "2026-11-26",
-    "link": "https://finance.yahoo.com/healthcare/articles/moderna-vs-pfizer-vaccine-stock-154600852.html",
-    "plain": "An article compared Moderna and Pfizer, noting Moderna expanding cancer therapy pipeline.",
-    "source": "Zacks",
-    "summary": "MRNA's expanding oncology pipeline and promising cancer therapy could drive further upside, but its significant valuation premium remains a key consideration.",
-    "tag": "neutral",
-    "title": "Moderna vs. Pfizer: Which Vaccine Stock Offers More Upside?",
-    "why": "It compares future stock potential rather than business news."
+    "why": "This news is about Kymera Therapeutics, not Pfizer."
    }
   ],
-  "overview": "Pfizer faces upcoming patent expirations that threaten major drug sales, while analysts discuss its valuation and dividend payouts."
+  "overview": "Pfizer is seeing attention for its market performance compared to the broader market and competitors, alongside discussions about its business value and shareholder payments."
  },
- "news_fetched": "2026-11-30",
+ "news_fetched": "2026-12-01",
  "profile": {
   "beta": 0.297,
   "city": "New York",
   "country": "United States",
   "employees": 75000.0,
-  "forward_pe": 9.657158,
+  "forward_pe": 9.67814,
   "high_52w": 31.44,
   "industry": "Drug Manufacturers - General",
   "long_name": "Pfizer Inc.",
   "low_52w": 23.62,
-  "market_cap": 162559836160.0,
-  "pe": 40.74286,
+  "market_cap": 162958819328.0,
+  "pe": 40.842857,
   "profit_margin": 0.06339,
   "quote_type": "EQUITY",
   "revenue": 63623999488.0,

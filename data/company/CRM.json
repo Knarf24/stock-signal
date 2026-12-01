@@ -65,128 +65,128 @@
  },
  "news": [
   {
+   "date": "2026-12-01",
+   "link": "https://www.tikr.com/blog/anthropic-will-replace-as-many-third-party-dependencies-as-we-can-thats-a-big-problem-for-salesforce-and-servicenow?ref=yahoofinance&tlnk=yf-261201-7gh8fmhp",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAnthropic CEO Dario Amodei wrote on Monday that the company is working to replace as many third-party dependencies as it can with software it builds itself. He framed it as a security step, giving any large software buyer a ready case for fewer outside vendors.",
+   "title": "Anthropic Will \u201cReplace as Many Third-Party Dependencies as We Can.\u201d That\u2019s a Big Problem for Salesforce and ServiceNow"
+  },
+  {
    "date": "2026-11-30",
-   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-bullish-move-tesla-new-buys-nvidia-ceo-jensen-huang-congress/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "A SpaceX-Tesla merger is close. Nvidia's Jensen Huang is heading to Capitol Hill.",
-   "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close."
+   "link": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-ai-203739446.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- The calendar is light on mega-caps but heavy on read-throughs. We get AI infrastructure on Tuesday, enterprise software on Wednesday and a consumer-health check on Thursday. Consensus figures are from the calendar as of Mon, Nov 30, 2026, 3:02 PM EST.",
+   "title": "Key earnings reports to watch: AI chips, enterprise software and consumer health"
   },
   {
-   "date": "2026-11-29",
-   "link": "https://www.barrons.com/articles/jobs-report-jensen-huang-congress-testimony-salesforce-earnings-what-to-watch-e2326a80?siteid=yhoof2&yptr=yahoo",
+   "date": "2026-11-30",
+   "link": "https://www.barrons.com/articles/anthropic-claude-in-house-software-stocks-c41a215a?siteid=yhoof2&yptr=yahoo",
    "source": "Barrons.com",
-   "summary": "Nvidia\u2019s CEO is expected to testify publicly on Thursday before a congressional committee regarding U.S. export controls on advanced AI chips to China.",
-   "title": "Jobs Report, Huang\u2019s Testimony, Salesforce Earnings, and More to Watch This Week"
+   "summary": "Dario Amodei said Anthropic is using Claude to replace some third-party software as part of a security push. That has implications for software vendors.",
+   "title": "How a Single Line in an Anthropic Blog Post Sparked a 12% Rally\u2014and a Software Downturn"
   },
   {
-   "date": "2026-11-29",
-   "link": "https://www.barchart.com/story/news/9049495/rate-hike-bets-nvidia-testimony-and-other-key-things-to-watch-this-week",
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/video/ai-reshaping-consumers-shop-cyber-190721266.html",
+   "source": "Bloomberg",
+   "summary": "Holiday shoppers turned to AI to help hunt for deals and compare prices throughout the Black Friday sales weekend. Salesforce's Caila Schwartz discusses how traffic to retailers from AI sources has jumped 123% globally, with those shoppers spending about 20% more on average than visitors from other sources. She joins Ed Ludlow on \"Bloomberg Tech.\"",
+   "title": "AI Is Reshaping How Consumers Shop on Cyber Monday"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://247wallst.com/investing/2026/11/30/palantir-stock-has-40-upside-potential-according-to-wall-street/",
+   "source": "24/7 Wall St.",
+   "summary": "Palantir just posted the fastest growth in its history as a public company, yet the stock keeps sliding while insiders quietly buy. What does the gap between record results and a shrinking share price signal, and where are the real risks hiding?",
+   "title": "Palantir Stock Has 40% Upside Potential, According to Wall Street"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.barchart.com/story/news/9060132/dear-salesforce-stock-fans-mark-your-calendars-for-december-2",
    "source": "Barchart",
-   "summary": "Rate hike bets and Nvidia's trip to Capitol Hill set the stage for a busy week. Persistent inflation and resilient labor data have traders pricing a possible Fed hike in December.",
-   "title": "Rate Hike Bets, Nvidia Testimony and Other Key Things to Watch this Week"
-  },
-  {
-   "date": "2026-11-29",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-salesforce-inc-crm-undervalued-131614734.html",
-   "source": "Insider Monkey",
-   "summary": "We just published our list, 10 Best Undervalued Stocks To Buy Now, and Salesforce, Inc. ranked 6th on this list. Stock prices have pulled back significantly amid heightened market volatility, economic uncertainty, and changing investor sentiment. Following the recent artificial intelligence (AI) stock sell-off and broader market volatility, opportunities are increasingly cropping up in companies [\u2026]",
-   "title": "Why Salesforce, Inc. (CRM) Is an Undervalued AI and Cloud Computing Stock"
-  },
-  {
-   "date": "2026-11-29",
-   "link": "https://www.tikr.com/blog/more-than-half-of-alphabets-2026-profit-came-from-markups-anthropics-insider-unlock-is-alphabets-problem?ref=yahoofinance&tlnk=yf-261129-q5g58mwp",
-   "source": "TIKR",
-   "summary": "Key TakeawaysAlphabet booked $127. 3 billion of gains on equity securities in the first nine months of 2026, more than its $121.",
-   "title": "\u201cMore Than Half\u201d of Alphabet\u2019s 2026 Profit Came From Markups. Anthropic\u2019s Insider Unlock Is Alphabet\u2019s Problem"
-  },
-  {
-   "date": "2026-11-29",
-   "link": "https://www.tikr.com/blog/amazons-anthropic-gains-topped-its-operating-income-the-dec-15-unlock-puts-them-at-risk?ref=yahoofinance&tlnk=yf-261129-f4p3r35h",
-   "source": "TIKR",
-   "summary": "Key TakeawaysAnthropic jumped 11% on Friday and closed back above its $83 IPO price. Markups on Amazon\u2019s Anthropic stake added $62.",
-   "title": "Amazon\u2019s Anthropic Gains Topped Its Operating Income. The Dec. 15 Unlock Puts Them at Risk"
+   "summary": "Salesforce stock faces a pivotal Dec. 2 earnings report, with investors watching closely to see whether its Agentforce-driven AI strategy can reignite growth and reverse the recent selloff.",
+   "title": "Dear Salesforce Stock Fans, Mark Your Calendars for December 2"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "90294840ece6",
+  "digest": "81754943679f",
   "items": [
    {
+    "date": "2026-12-01",
+    "link": "https://www.tikr.com/blog/anthropic-will-replace-as-many-third-party-dependencies-as-we-can-thats-a-big-problem-for-salesforce-and-servicenow?ref=yahoofinance&tlnk=yf-261201-7gh8fmhp",
+    "plain": "Artificial intelligence company Anthropic wants to build its own software instead of relying on outside vendors like Salesforce.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAnthropic CEO Dario Amodei wrote on Monday that the company is working to replace as many third-party dependencies as it can with software it builds itself. He framed it as a security step, giving any large software buyer a ready case for fewer outside vendors.",
+    "tag": "bad",
+    "title": "Anthropic Will \u201cReplace as Many Third-Party Dependencies as We Can.\u201d That\u2019s a Big Problem for Salesforce and ServiceNow",
+    "why": "Losing customers to in-house software hurts business growth."
+   },
+   {
     "date": "2026-11-30",
-    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-bullish-move-tesla-new-buys-nvidia-ceo-jensen-huang-congress/?src=A00220&yptr=yahoo",
-    "plain": "",
-    "source": "Investor's Business Daily",
-    "summary": "A SpaceX-Tesla merger is close. Nvidia's Jensen Huang is heading to Capitol Hill.",
-    "tag": "good",
-    "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
-    "why": ""
+    "link": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-ai-203739446.html",
+    "plain": "Financial websites listed enterprise software earnings reports as a key event to watch this week.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- The calendar is light on mega-caps but heavy on read-throughs. We get AI infrastructure on Tuesday, enterprise software on Wednesday and a consumer-health check on Thursday. Consensus figures are from the calendar as of Mon, Nov 30, 2026, 3:02 PM EST.",
+    "tag": "neutral",
+    "title": "Key earnings reports to watch: AI chips, enterprise software and consumer health",
+    "why": "Reporting financial results is a normal part of business."
    },
    {
-    "date": "2026-11-29",
-    "link": "https://www.barrons.com/articles/jobs-report-jensen-huang-congress-testimony-salesforce-earnings-what-to-watch-e2326a80?siteid=yhoof2&yptr=yahoo",
-    "plain": "Salesforce earnings are one of the key events to watch this week.",
+    "date": "2026-11-30",
+    "link": "https://www.barrons.com/articles/anthropic-claude-in-house-software-stocks-c41a215a?siteid=yhoof2&yptr=yahoo",
+    "plain": "Anthropic announced plans to use its own Claude system to replace outside software for security reasons.",
     "source": "Barrons.com",
-    "summary": "Nvidia\u2019s CEO is expected to testify publicly on Thursday before a congressional committee regarding U.S. export controls on advanced AI chips to China.",
-    "tag": "neutral",
-    "title": "Jobs Report, Huang\u2019s Testimony, Salesforce Earnings, and More to Watch This Week",
-    "why": "It is a scheduled business update without performance details."
+    "summary": "Dario Amodei said Anthropic is using Claude to replace some third-party software as part of a security push. That has implications for software vendors.",
+    "tag": "bad",
+    "title": "How a Single Line in an Anthropic Blog Post Sparked a 12% Rally\u2014and a Software Downturn",
+    "why": "Using fewer outside vendors reduces demand for third-party software."
    },
    {
-    "date": "2026-11-29",
-    "link": "https://www.barchart.com/story/news/9049495/rate-hike-bets-nvidia-testimony-and-other-key-things-to-watch-this-week",
-    "plain": "",
-    "source": "Barchart",
-    "summary": "Rate hike bets and Nvidia's trip to Capitol Hill set the stage for a busy week. Persistent inflation and resilient labor data have traders pricing a possible Fed hike in December.",
-    "tag": "neutral",
-    "title": "Rate Hike Bets, Nvidia Testimony and Other Key Things to Watch this Week",
-    "why": ""
-   },
-   {
-    "date": "2026-11-29",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-salesforce-inc-crm-undervalued-131614734.html",
-    "plain": "Salesforce was ranked sixth on a list of undervalued stocks to buy following a market pullback.",
-    "source": "Insider Monkey",
-    "summary": "We just published our list, 10 Best Undervalued Stocks To Buy Now, and Salesforce, Inc. ranked 6th on this list. Stock prices have pulled back significantly amid heightened market volatility, economic uncertainty, and changing investor sentiment. Following the recent artificial intelligence (AI) stock sell-off and broader market volatility, opportunities are increasingly cropping up in companies [\u2026]",
-    "tag": "neutral",
-    "title": "Why Salesforce, Inc. (CRM) Is an Undervalued AI and Cloud Computing Stock",
-    "why": "Market price drops do not change daily business operations."
-   },
-   {
-    "date": "2026-11-29",
-    "link": "https://www.tikr.com/blog/more-than-half-of-alphabets-2026-profit-came-from-markups-anthropics-insider-unlock-is-alphabets-problem?ref=yahoofinance&tlnk=yf-261129-q5g58mwp",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysAlphabet booked $127. 3 billion of gains on equity securities in the first nine months of 2026, more than its $121.",
-    "tag": "neutral",
-    "title": "\u201cMore Than Half\u201d of Alphabet\u2019s 2026 Profit Came From Markups. Anthropic\u2019s Insider Unlock Is Alphabet\u2019s Problem",
-    "why": ""
-   },
-   {
-    "date": "2026-11-29",
-    "link": "https://www.tikr.com/blog/amazons-anthropic-gains-topped-its-operating-income-the-dec-15-unlock-puts-them-at-risk?ref=yahoofinance&tlnk=yf-261129-f4p3r35h",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysAnthropic jumped 11% on Friday and closed back above its $83 IPO price. Markups on Amazon\u2019s Anthropic stake added $62.",
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/video/ai-reshaping-consumers-shop-cyber-190721266.html",
+    "plain": "Holiday shoppers used artificial intelligence tools much more this year, spending more money when guided by these tools.",
+    "source": "Bloomberg",
+    "summary": "Holiday shoppers turned to AI to help hunt for deals and compare prices throughout the Black Friday sales weekend. Salesforce's Caila Schwartz discusses how traffic to retailers from AI sources has jumped 123% globally, with those shoppers spending about 20% more on average than visitors from other sources. She joins Ed Ludlow on \"Bloomberg Tech.\"",
     "tag": "good",
-    "title": "Amazon\u2019s Anthropic Gains Topped Its Operating Income. The Dec. 15 Unlock Puts Them at Risk",
-    "why": ""
+    "title": "AI Is Reshaping How Consumers Shop on Cyber Monday",
+    "why": "Increased shopping activity creates more business for retail software."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://247wallst.com/investing/2026/11/30/palantir-stock-has-40-upside-potential-according-to-wall-street/",
+    "plain": "A report discussed stock potential and growth for another company named Palantir.",
+    "source": "24/7 Wall St.",
+    "summary": "Palantir just posted the fastest growth in its history as a public company, yet the stock keeps sliding while insiders quietly buy. What does the gap between record results and a shrinking share price signal, and where are the real risks hiding?",
+    "tag": "neutral",
+    "title": "Palantir Stock Has 40% Upside Potential, According to Wall Street",
+    "why": "This news is about a different company, not Salesforce."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.barchart.com/story/news/9060132/dear-salesforce-stock-fans-mark-your-calendars-for-december-2",
+    "plain": "Salesforce prepared to share its earnings results to show how its new artificial intelligence strategy is performing.",
+    "source": "Barchart",
+    "summary": "Salesforce stock faces a pivotal Dec. 2 earnings report, with investors watching closely to see whether its Agentforce-driven AI strategy can reignite growth and reverse the recent selloff.",
+    "tag": "neutral",
+    "title": "Dear Salesforce Stock Fans, Mark Your Calendars for December 2",
+    "why": "Sharing financial results provides updates on company progress."
    }
   ],
-  "overview": "Salesforce is preparing to report its latest earnings this week while facing broader discussions around market uncertainty and artificial intelligence trends."
+  "overview": "Salesforce faces questions about artificial intelligence competitors building their own software, while holiday shopping data shows strong sales from artificial intelligence tools."
  },
- "news_fetched": "2026-11-30",
+ "news_fetched": "2026-12-01",
  "profile": {
   "beta": 1.233,
   "city": "San Francisco",
   "country": "United States",
   "employees": 83334.0,
-  "forward_pe": 12.362027,
+  "forward_pe": 12.0729685,
   "high_52w": 269.11,
   "industry": "Software - Application",
   "long_name": "Salesforce, Inc.",
   "low_52w": 146.32,
-  "market_cap": 163126837248.0,
-  "pe": 18.035488,
+  "market_cap": 159299878912.0,
+  "pe": 17.709057,
   "profit_margin": 0.2199,
   "quote_type": "EQUITY",
   "revenue": 43938000896.0,

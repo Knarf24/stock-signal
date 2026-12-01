@@ -90,6 +90,27 @@
  },
  "news": [
   {
+   "date": "2026-11-30",
+   "link": "https://www.trefis.com/stock/tsla/articles/629807/was-tesla-stock-s-friday-rise-mostly-tesla-s-own/2026-11-30",
+   "source": "Trefis",
+   "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+   "title": "Was Tesla Stock's Friday Rise Mostly Tesla's Own?"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.trefis.com/stock/tsla/articles/629673/what-tesla-holders-pay-for-beyond-cars/2026-11-30",
+   "source": "Trefis",
+   "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+   "title": "What Tesla Holders Pay For Beyond Cars"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.tikr.com/blog/anthropic-is-headed-for-the-nasdaq-100-as-coreweave-gets-cut-can-index-buying-offset-its-lock-up-expiries?ref=yahoofinance&tlnk=yf-261130-mhjvr8rw",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAnthropic jumped 11% on Friday, and Investor's Business Daily projects that it and General Motors will join the Nasdaq-100 next month, with CoreWeave dropping out. Index buying can soften Anthropic's December lock-up expiry, but it covers only a fraction of the insider shares that unlock on Dec.",
+   "title": "Anthropic Is Headed for the Nasdaq-100 as CoreWeave Gets Cut. Can Index Buying Offset Its Lock-Up Expiries?"
+  },
+  {
    "date": "2026-11-28",
    "link": "https://www.tikr.com/blog/ford-soars-10-in-a-week-on-a-spacecraft-stake-and-pentagon-talks-is-it-time-to-buy?ref=yahoofinance&tlnk=yf-261128-fch9wmwg",
    "source": "TIKR",
@@ -101,7 +122,7 @@
    "link": "https://finance.yahoo.com/technology/articles/siemens-automation-chief-silicon-valley-101500580.html",
    "source": "Fortune",
    "summary": "He counts about 30,000 new industrial projects across the Americas, from food plants to chip fabs, and says factories now compete with Starbucks for workers.",
-   "title": "Siemens\u2019 automation chief on Silicon Valley\u2019s \u2018toxic and self-serving\u2019 AI jobs story and the exciting \u2018greenfield\u2019 era of data centers and factories"
+   "title": "Siemens\u2019 U.S. automation chief on the exciting \u2018greenfield\u2019 era of data centers and factories \u2014\u00a0and how Silicon Valley has confused the country"
   },
   {
    "date": "2026-11-28",
@@ -109,42 +130,51 @@
    "source": "Investing.com",
    "summary": "Investing.com -- U.S. protectionism is becoming increasingly difficult to reverse, with the Trump administration preparing another round of tariffs and legal challenges unlikely to dismantle existing trade barriers, according to ING.",
    "title": "Is the U.S. tariff wall here to stay? ING weighs in"
-  },
-  {
-   "date": "2026-11-27",
-   "link": "https://www.freep.com/story/money/cars/mark-phelan/2026/11/27/detroits-old-boys-network-met-its-match-in-gm-ceo-mary-barra/92853306007/",
-   "source": "Detroit Free Press",
-   "summary": "From GM lifers to self-appointed pundits and garden variety misogynists, Barra\u2019s appointment to CEO in 2014 brought out the worst in a lot of people.",
-   "title": "Detroit\u2019s Old Boys network met its match in General Motors' Mary Barra"
-  },
-  {
-   "date": "2026-11-27",
-   "link": "https://www.thedailyupside.com/industries/industrials/pentagon-urges-detroit-to-spread-its-wings-and-fly-into-the-drone-biz/",
-   "source": "The Daily Upside",
-   "summary": "Officials acknowledge the US drone industry doesn\u2019t have enough manufacturing capacity to match this sudden demand.",
-   "title": "Pentagon Urges Detroit to Spread Its Wings and Fly Into the Drone Biz"
-  },
-  {
-   "date": "2026-11-26",
-   "link": "https://www.just-auto.com/news/gm-starts-production-of-the-chevrolet-groove-in-egypt/",
-   "source": "Just Auto",
-   "summary": "The investment for additional manufacturing by GM in Egypt is a win for Cairo.",
-   "title": "GM starts production of the Chevrolet Groove in Egypt"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "bcac243fdb40",
+  "digest": "e0f95d991942",
   "items": [
+   {
+    "date": "2026-11-30",
+    "link": "https://www.trefis.com/stock/tsla/articles/629807/was-tesla-stock-s-friday-rise-mostly-tesla-s-own/2026-11-30",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+    "tag": "good",
+    "title": "Was Tesla Stock's Friday Rise Mostly Tesla's Own?",
+    "why": ""
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.trefis.com/stock/tsla/articles/629673/what-tesla-holders-pay-for-beyond-cars/2026-11-30",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+    "tag": "neutral",
+    "title": "What Tesla Holders Pay For Beyond Cars",
+    "why": ""
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.tikr.com/blog/anthropic-is-headed-for-the-nasdaq-100-as-coreweave-gets-cut-can-index-buying-offset-its-lock-up-expiries?ref=yahoofinance&tlnk=yf-261130-mhjvr8rw",
+    "plain": "Reports project that General Motors will join the Nasdaq-100 stock index next month.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAnthropic jumped 11% on Friday, and Investor's Business Daily projects that it and General Motors will join the Nasdaq-100 next month, with CoreWeave dropping out. Index buying can soften Anthropic's December lock-up expiry, but it covers only a fraction of the insider shares that unlock on Dec.",
+    "tag": "good",
+    "title": "Anthropic Is Headed for the Nasdaq-100 as CoreWeave Gets Cut. Can Index Buying Offset Its Lock-Up Expiries?",
+    "why": "Being in a major index can bring more investor attention."
+   },
    {
     "date": "2026-11-28",
     "link": "https://www.tikr.com/blog/ford-soars-10-in-a-week-on-a-spacecraft-stake-and-pentagon-talks-is-it-time-to-buy?ref=yahoofinance&tlnk=yf-261128-fch9wmwg",
-    "plain": "General Motors was reported to have talks with the Pentagon.",
+    "plain": "Reports mentioned that General Motors held talks with the Pentagon.",
     "source": "TIKR",
     "summary": "Key TakeawaysFord stock rose 10% in the week to Nov. 27 on a minority stake in spacecraft maker Revolution Space and reported Pentagon talks alongside General Motors.",
     "tag": "neutral",
     "title": "Ford Soars 10% in a Week on a Spacecraft Stake and Pentagon Talks. Is It Time to Buy?",
-    "why": "Government talks do not guarantee business results yet."
+    "why": "Government talks do not guarantee new business contracts yet."
    },
    {
     "date": "2026-11-28",
@@ -153,7 +183,7 @@
     "source": "Fortune",
     "summary": "He counts about 30,000 new industrial projects across the Americas, from food plants to chip fabs, and says factories now compete with Starbucks for workers.",
     "tag": "neutral",
-    "title": "Siemens\u2019 automation chief on Silicon Valley\u2019s \u2018toxic and self-serving\u2019 AI jobs story and the exciting \u2018greenfield\u2019 era of data centers and factories",
+    "title": "Siemens\u2019 U.S. automation chief on the exciting \u2018greenfield\u2019 era of data centers and factories \u2014\u00a0and how Silicon Valley has confused the country",
     "why": ""
    },
    {
@@ -165,53 +195,23 @@
     "tag": "bad",
     "title": "Is the U.S. tariff wall here to stay? ING weighs in",
     "why": ""
-   },
-   {
-    "date": "2026-11-27",
-    "link": "https://www.freep.com/story/money/cars/mark-phelan/2026/11/27/detroits-old-boys-network-met-its-match-in-gm-ceo-mary-barra/92853306007/",
-    "plain": "",
-    "source": "Detroit Free Press",
-    "summary": "From GM lifers to self-appointed pundits and garden variety misogynists, Barra\u2019s appointment to CEO in 2014 brought out the worst in a lot of people.",
-    "tag": "neutral",
-    "title": "Detroit\u2019s Old Boys network met its match in General Motors' Mary Barra",
-    "why": ""
-   },
-   {
-    "date": "2026-11-27",
-    "link": "https://www.thedailyupside.com/industries/industrials/pentagon-urges-detroit-to-spread-its-wings-and-fly-into-the-drone-biz/",
-    "plain": "The Pentagon urged Detroit carmakers to help build more drones.",
-    "source": "The Daily Upside",
-    "summary": "Officials acknowledge the US drone industry doesn\u2019t have enough manufacturing capacity to match this sudden demand.",
-    "tag": "good",
-    "title": "Pentagon Urges Detroit to Spread Its Wings and Fly Into the Drone Biz",
-    "why": "New defense contracts could bring extra revenue."
-   },
-   {
-    "date": "2026-11-26",
-    "link": "https://www.just-auto.com/news/gm-starts-production-of-the-chevrolet-groove-in-egypt/",
-    "plain": "General Motors began making the Chevrolet Groove vehicle in Egypt.",
-    "source": "Just Auto",
-    "summary": "The investment for additional manufacturing by GM in Egypt is a win for Cairo.",
-    "tag": "good",
-    "title": "GM starts production of the Chevrolet Groove in Egypt",
-    "why": "Expanding production helps sell more cars globally."
    }
   ],
-  "overview": "Recent news shows General Motors talking with the Pentagon about defense projects and starting new vehicle production in Egypt."
+  "overview": "Recent news highlights General Motors possibly joining a major stock market index and holding reported talks with the Pentagon alongside a competitor."
  },
- "news_fetched": "2026-11-30",
+ "news_fetched": "2026-12-01",
  "profile": {
   "beta": 1.418,
   "city": "Detroit",
   "country": "United States",
   "employees": 156000.0,
-  "forward_pe": 5.7876067,
+  "forward_pe": 5.729541,
   "high_52w": 93.7,
   "industry": "Auto Manufacturers",
   "long_name": "General Motors Company",
   "low_52w": 70.43,
-  "market_cap": 71870406656.0,
-  "pe": 18.362068,
+  "market_cap": 71220879360.0,
+  "pe": 18.474834,
   "profit_margin": 0.021170001,
   "quote_type": "EQUITY",
   "revenue": 186952007680.0,

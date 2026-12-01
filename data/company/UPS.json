@@ -102,127 +102,127 @@
  "news": [
   {
    "date": "2026-11-30",
-   "link": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target",
-   "source": "TheStreet",
-   "summary": "Some retailers offer more time, and some have gotten stricter due to return fraud.",
-   "title": "Walmart, Amazon, and Target set holiday returns policies"
-  },
-  {
-   "date": "2026-11-29",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/missed-united-parcel-services-run-011133265.html",
-   "source": "Simply Wall St.",
-   "summary": "If you only read the headlines about Amazon building out its own logistics and UPS cutting volumes, you might expect United Parcel Service shareholders to have had a rough ride. Investors who held United Parcel Service over the past year are up 25.0%, including dividends. If you had been deciding on 27 November 2025, with trade policy questions and rising costs on the table, what exactly pointed to this outcome rather than a much tougher one? United Parcel Service has already moved. Pinpoint...",
-   "title": "Missed United Parcel Service's Run? What Holders Had To Believe"
-  },
-  {
-   "date": "2026-11-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/raised-2026-outlook-require-action-110947434.html",
-   "source": "Simply Wall St.",
-   "summary": "United Parcel Service raised its full year 2026 revenue outlook to about US$92.6b and adjusted operating profit guidance to US$8.75b after reporting third quarter revenue of US$22.85b across all three units and a 2.9% decline in adjusted earnings. Management highlighted premium services, healthcare logistics and efficiency programs such as Network Reconfiguration and Efficiency Reimagined as key drivers of higher revenue per piece and expected cost benefits, supported by plans to acquire...",
-   "title": "Should Raised 2026 Outlook Require Action From UPS Investors?"
-  },
-  {
-   "date": "2026-11-27",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/fedex-fdx-0-3-since-153014225.html",
-   "source": "Zacks",
-   "summary": "FedEx (FDX) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "title": "FedEx (FDX) Up 0.3% Since Last Earnings Report: Can It Continue?"
-  },
-  {
-   "date": "2026-11-27",
-   "link": "https://247wallst.com/investing/2026/11/27/3-value-priced-high-yield-dividend-stocks-to-buy-in-december/",
+   "link": "https://247wallst.com/investing/2026/11/30/3-high-yield-dividend-stocks-you-can-still-buy-to-get-paid-before-christmas/",
    "source": "24/7 Wall St.",
-   "summary": "A casino landlord, a fund giant and a parcel carrier all pay generous dividends from real cash flow, yet investors have marked each one down. Which risk is worth taking for retirement income, and which could bite?",
-   "title": "3 Value-Priced High-Yield Dividend Stocks to Buy in December"
+   "summary": "Three familiar December dividend payers just slammed the door on new buyers, but a different trio still lets you collect before Christmas. One brewer, one landlord, and one utility each carry a catch worth knowing before you buy.",
+   "title": "3 High-Yield Dividend Stocks You Can Still Buy to Get Paid Before Christmas"
   },
   {
-   "date": "2026-11-27",
-   "link": "https://www.barrons.com/articles/stock-market-open-closed-today-black-friday-hours-banks-post-office-383c6bb5?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "A while lot of businesses are open on Black Friday but what about the stock market?",
-   "title": "Is the Stock Market Open Today? Here Are the Trading Hours for Black Friday."
+   "date": "2026-11-30",
+   "link": "https://247wallst.com/investing/2026/11/30/want-21000-in-passive-income-invest-120000-in-each-of-these-5-dividend-stocks/",
+   "source": "24/7 Wall St.",
+   "summary": "A $600,000 nest egg spread across five blue-chip payers sounds like a comfortable retirement paycheck, until you see how far it falls from six figures. One name offers the biggest yield and the thinnest safety margin. Which one?",
+   "title": "Want $21,000 In Passive Income? Invest $120,000 In Each of These 5 Dividend Stocks"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.trefis.com/stock/ups/articles/629740/did-ups-go-quiet-on-its-old-business/2026-11-30",
+   "source": "Trefis",
+   "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+   "title": "Did UPS Go Quiet On Its Old Business?"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://247wallst.com/investing/2026/11/30/these-3-dividend-stocks-yield-more-than-5-but-their-core-businesses-are-shrinking/",
+   "source": "24/7 Wall St.",
+   "summary": "A fat yield can hide a business that is quietly losing the customers who fund it. Three income favorites pay over 5%, but one of them already hands out more than it earns, and the clues are in the quarterly numbers.",
+   "title": "These 3 Dividend Stocks Yield More Than 5%, but Their Core Businesses Are Shrinking"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.fool.com/investing/2026/11/30/why-2027-is-a-make-or-break-year-for-these-3-companies-hint-elon-musk-heads-2-of-them/",
+   "source": "Motley Fool",
+   "summary": "All three are attractive stocks, provided they can deliver on these key objectives in 2027.",
+   "title": "Why 2027 Is a Make-or-Break Year for These 3 Companies (Hint: Elon Musk Heads 2 of Them)"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-ups-vs-snap-on?ref=yahoofinancedividend&tlnk=yf-261130-89rm94gp",
+   "source": "TIKR",
+   "summary": "Key TakeawaysUPS yields 5. 8% and Snap-on 3.",
+   "title": "Better Dividend Stock for Retirees: UPS vs. Snap-on"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "eb392ddf4e7e",
+  "digest": "779f16ba19a4",
   "items": [
    {
     "date": "2026-11-30",
-    "link": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target",
-    "plain": "Major stores set their holiday return policies, giving more time or stricter rules to stop return fraud.",
-    "source": "TheStreet",
-    "summary": "Some retailers offer more time, and some have gotten stricter due to return fraud.",
-    "tag": "neutral",
-    "title": "Walmart, Amazon, and Target set holiday returns policies",
-    "why": "It is a standard retail update without a direct impact on shipping volumes."
-   },
-   {
-    "date": "2026-11-29",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/missed-united-parcel-services-run-011133265.html",
-    "plain": "Investors who held UPS shares over the past year gained twenty five percent including dividends.",
-    "source": "Simply Wall St.",
-    "summary": "If you only read the headlines about Amazon building out its own logistics and UPS cutting volumes, you might expect United Parcel Service shareholders to have had a rough ride. Investors who held United Parcel Service over the past year are up 25.0%, including dividends. If you had been deciding on 27 November 2025, with trade policy questions and rising costs on the table, what exactly pointed to this outcome rather than a much tougher one? United Parcel Service has already moved. Pinpoint...",
-    "tag": "neutral",
-    "title": "Missed United Parcel Service's Run? What Holders Had To Believe",
-    "why": "Past stock returns do not change daily delivery operations."
-   },
-   {
-    "date": "2026-11-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/raised-2026-outlook-require-action-110947434.html",
-    "plain": "UPS raised its full year revenue and operating profit outlook after sharing its latest financial results.",
-    "source": "Simply Wall St.",
-    "summary": "United Parcel Service raised its full year 2026 revenue outlook to about US$92.6b and adjusted operating profit guidance to US$8.75b after reporting third quarter revenue of US$22.85b across all three units and a 2.9% decline in adjusted earnings. Management highlighted premium services, healthcare logistics and efficiency programs such as Network Reconfiguration and Efficiency Reimagined as key drivers of higher revenue per piece and expected cost benefits, supported by plans to acquire...",
-    "tag": "good",
-    "title": "Should Raised 2026 Outlook Require Action From UPS Investors?",
-    "why": "Higher financial expectations show stronger business performance."
-   },
-   {
-    "date": "2026-11-27",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/fedex-fdx-0-3-since-153014225.html",
-    "plain": "FedEx reported earnings thirty days ago, and analysts are looking at future estimates.",
-    "source": "Zacks",
-    "summary": "FedEx (FDX) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-    "tag": "neutral",
-    "title": "FedEx (FDX) Up 0.3% Since Last Earnings Report: Can It Continue?",
-    "why": "This news is about a competitor rather than UPS itself."
-   },
-   {
-    "date": "2026-11-27",
-    "link": "https://247wallst.com/investing/2026/11/27/3-value-priced-high-yield-dividend-stocks-to-buy-in-december/",
-    "plain": "A parcel carrier was highlighted among dividend-paying stocks that pay real cash flow.",
+    "link": "https://247wallst.com/investing/2026/11/30/3-high-yield-dividend-stocks-you-can-still-buy-to-get-paid-before-christmas/",
+    "plain": "An article discusses holiday dividend stocks, but does not mention UPS.",
     "source": "24/7 Wall St.",
-    "summary": "A casino landlord, a fund giant and a parcel carrier all pay generous dividends from real cash flow, yet investors have marked each one down. Which risk is worth taking for retirement income, and which could bite?",
+    "summary": "Three familiar December dividend payers just slammed the door on new buyers, but a different trio still lets you collect before Christmas. One brewer, one landlord, and one utility each carry a catch worth knowing before you buy.",
     "tag": "neutral",
-    "title": "3 Value-Priced High-Yield Dividend Stocks to Buy in December",
-    "why": "General commentary on dividend stocks does not change daily operations."
+    "title": "3 High-Yield Dividend Stocks You Can Still Buy to Get Paid Before Christmas",
+    "why": "It mentions general holiday stocks without business news."
    },
    {
-    "date": "2026-11-27",
-    "link": "https://www.barrons.com/articles/stock-market-open-closed-today-black-friday-hours-banks-post-office-383c6bb5?siteid=yhoof2&yptr=yahoo",
-    "plain": "Financial publications shared the trading hours for the stock market on Black Friday.",
-    "source": "Barrons.com",
-    "summary": "A while lot of businesses are open on Black Friday but what about the stock market?",
+    "date": "2026-11-30",
+    "link": "https://247wallst.com/investing/2026/11/30/want-21000-in-passive-income-invest-120000-in-each-of-these-5-dividend-stocks/",
+    "plain": "An article talks about retirement income and dividend stocks.",
+    "source": "24/7 Wall St.",
+    "summary": "A $600,000 nest egg spread across five blue-chip payers sounds like a comfortable retirement paycheck, until you see how far it falls from six figures. One name offers the biggest yield and the thinnest safety margin. Which one?",
     "tag": "neutral",
-    "title": "Is the Stock Market Open Today? Here Are the Trading Hours for Black Friday.",
-    "why": "Holiday trading hours have no effect on delivery business operations."
+    "title": "Want $21,000 In Passive Income? Invest $120,000 In Each of These 5 Dividend Stocks",
+    "why": "It discusses general investment strategies without company details."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.trefis.com/stock/ups/articles/629740/did-ups-go-quiet-on-its-old-business/2026-11-30",
+    "plain": "An article questions whether UPS went quiet on its old business.",
+    "source": "Trefis",
+    "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+    "tag": "neutral",
+    "title": "Did UPS Go Quiet On Its Old Business?",
+    "why": "It asks a general question about company strategy updates."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://247wallst.com/investing/2026/11/30/these-3-dividend-stocks-yield-more-than-5-but-their-core-businesses-are-shrinking/",
+    "plain": "An article looks at dividend stocks with shrinking core businesses.",
+    "source": "24/7 Wall St.",
+    "summary": "A fat yield can hide a business that is quietly losing the customers who fund it. Three income favorites pay over 5%, but one of them already hands out more than it earns, and the clues are in the quarterly numbers.",
+    "tag": "neutral",
+    "title": "These 3 Dividend Stocks Yield More Than 5%, but Their Core Businesses Are Shrinking",
+    "why": "It talks about high yields without naming UPS specifically."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.fool.com/investing/2026/11/30/why-2027-is-a-make-or-break-year-for-these-3-companies-hint-elon-musk-heads-2-of-them/",
+    "plain": "An article discusses companies facing big goals in the year 2027.",
+    "source": "Motley Fool",
+    "summary": "All three are attractive stocks, provided they can deliver on these key objectives in 2027.",
+    "tag": "neutral",
+    "title": "Why 2027 Is a Make-or-Break Year for These 3 Companies (Hint: Elon Musk Heads 2 of Them)",
+    "why": "It focuses on general future objectives without specifics."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-ups-vs-snap-on?ref=yahoofinancedividend&tlnk=yf-261130-89rm94gp",
+    "plain": "An article compares the dividend payouts of UPS and Snap-on.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysUPS yields 5. 8% and Snap-on 3.",
+    "tag": "neutral",
+    "title": "Better Dividend Stock for Retirees: UPS vs. Snap-on",
+    "why": "It only compares dividend payout percentages for investors."
    }
   ],
-  "overview": "UPS raised its full year financial outlook after reporting third quarter revenue, while major retailers adjusted their holiday return policies."
+  "overview": "Recent news mentions UPS in general stock and dividend comparison articles, though it does not provide major updates on its actual shipping operations."
  },
- "news_fetched": "2026-11-30",
+ "news_fetched": "2026-12-01",
  "profile": {
   "beta": 0.948,
   "city": "Atlanta",
   "country": "United States",
   "employees": 460000.0,
-  "forward_pe": 13.912254,
+  "forward_pe": 14.028365,
   "high_52w": 122.41,
   "industry": "Integrated Freight & Logistics",
   "long_name": "United Parcel Service, Inc.",
   "low_52w": 91.56,
-  "market_cap": 95900991488.0,
-  "pe": 21.494276,
+  "market_cap": 96701374464.0,
+  "pe": 21.673664,
   "profit_margin": 0.0484,
   "quote_type": "EQUITY",
   "revenue": 91367997440.0,

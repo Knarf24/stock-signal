@@ -61,128 +61,128 @@
  },
  "news": [
   {
-   "date": "2026-11-30",
-   "link": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/",
+   "date": "2026-12-01",
+   "link": "https://finance.yahoo.com/markets/article/wall-street-is-wrestling-with-the-ghosts-of-two-decembers-past-chart-of-the-day-110000720.html",
+   "source": "Yahoo Finance",
+   "summary": "History says December is usually good for stocks after a bad November, with two notable exceptions.",
+   "title": "Wall Street is wrestling with the ghosts of two Decembers past: Chart of the Day"
+  },
+  {
+   "date": "2026-12-01",
+   "link": "https://www.fool.com/investing/2026/12/01/own-nvidia-by-dec-2-to-qualify-for-its-dec-23-dividend-here-s-how-many-shares-you-d-need-for-usd1-000-in-yearly-dividends/",
    "source": "Motley Fool",
-   "summary": "Billionaire hedge fund manager Ole Andreas Halvorsen was buying shares of TSMC, Tesla, and Alphabet in Q3.",
-   "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta"
+   "summary": "Nvidia\u2019s massive buyback program will be even more impactful now that Nvidia has sold off.",
+   "title": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends."
   },
   {
-   "date": "2026-11-30",
-   "link": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr",
-   "source": "Stocktwits",
-   "summary": "Anthropic and OpenAI are major users for Amazon\u2019s Trainium chips, while Pinterest, Uber and Nasdaq have emerged as corporate customers, Bloomberg reported.",
-   "title": "Amazon Prepares To Sell Its AI Chips To External Customers \u2013 Here\u2019s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins"
-  },
-  {
-   "date": "2026-11-30",
-   "link": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "Many investors distrust earnings forecasts suggesting that stocks are cheap.",
-   "title": "AI Stocks Look Cheap, But Skeptics Say It\u2019s a Mirage"
-  },
-  {
-   "date": "2026-11-29",
-   "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/",
-   "source": "24/7 Wall St.",
-   "summary": "Earnings are surging while AI stock prices sink, and one veteran analyst says patient owners will be rewarded. But his bet comes with a condition that could decide whether retirees profit or get shaken out at the worst moment.",
-   "title": "Gene Munster Says AI Stock Owners \u201cWill Be More Than Rewarded a Year From Now\u201d"
-  },
-  {
-   "date": "2026-11-29",
-   "link": "https://www.fool.com/investing/2026/11/29/what-amazon-is-really-buying-in-its-decart-deal/",
+   "date": "2026-12-01",
+   "link": "https://www.fool.com/investing/2026/12/01/warren-buffett-successor-greg-abel-pared-down-one-virtual-monopoly-while-piling-into-another/",
    "source": "Motley Fool",
-   "summary": "Decart is best known for AI video, but Amazon wanted its chip software. Here is why that could matter for Trainium.",
-   "title": "What Amazon Is Really Buying in Its Decart Deal"
+   "summary": "Berkshire Hathaway\u2019s new boss is making some value-centric moves.",
+   "title": "Warren Buffett's Successor, Greg Abel, Pared Down One Virtual Monopoly While Piling Into Another"
   },
   {
-   "date": "2026-11-29",
-   "link": "https://www.fool.com/investing/2026/11/29/3-reasons-to-buy-and-hold-alphabet-stock-right-now/",
+   "date": "2026-12-01",
+   "link": "https://www.fool.com/investing/2026/12/01/warren-buffett-berkshire-hathaway-hold-tech-stocks-should-you-buy-apple-alphabet/",
    "source": "Motley Fool",
-   "summary": "The share price is down, but many of the tech giant's business segments are going strong.",
-   "title": "3 Reasons to Buy and Hold Alphabet Stock Right Now"
+   "summary": "Apple and Alphabet have become two of Berkshire Hathaway's largest holdings.",
+   "title": "Warren Buffett's Berkshire Hathaway Holds These 2 Tech Stocks. Should You Buy Them?"
+  },
+  {
+   "date": "2026-12-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html",
+   "source": "AFP",
+   "summary": "Tech firms were again on the front foot in Asian trade Tuesday as investors piled back into artificial intelligence plays, though analysts questioned whether the rally had legs.For now, investors are happy to ride the positive vibes and pick up beaten-down tech stocks.",
+   "title": "Most Asian stocks rise as traders build on tech rebound"
+  },
+  {
+   "date": "2026-12-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-1-075900786.html",
+   "source": "Zacks",
+   "summary": "Wall Street ended higher on Monday, as crude oil prices rebounded following their sharp monthly losses.",
+   "title": "Stock Market News for Dec 1, 2026"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "fb856d951515",
+  "digest": "f07b3d63c3f8",
   "items": [
    {
-    "date": "2026-11-30",
-    "link": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/",
-    "plain": "A well known billionaire investor bought shares of Alphabet and two other technology companies during the third quarter.",
+    "date": "2026-12-01",
+    "link": "https://finance.yahoo.com/markets/article/wall-street-is-wrestling-with-the-ghosts-of-two-decembers-past-chart-of-the-day-110000720.html",
+    "plain": "",
+    "source": "Yahoo Finance",
+    "summary": "History says December is usually good for stocks after a bad November, with two notable exceptions.",
+    "tag": "neutral",
+    "title": "Wall Street is wrestling with the ghosts of two Decembers past: Chart of the Day",
+    "why": ""
+   },
+   {
+    "date": "2026-12-01",
+    "link": "https://www.fool.com/investing/2026/12/01/own-nvidia-by-dec-2-to-qualify-for-its-dec-23-dividend-here-s-how-many-shares-you-d-need-for-usd1-000-in-yearly-dividends/",
+    "plain": "",
     "source": "Motley Fool",
-    "summary": "Billionaire hedge fund manager Ole Andreas Halvorsen was buying shares of TSMC, Tesla, and Alphabet in Q3.",
+    "summary": "Nvidia\u2019s massive buyback program will be even more impactful now that Nvidia has sold off.",
     "tag": "neutral",
-    "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
-    "why": "Buying existing shares does not change company operations."
+    "title": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends.",
+    "why": ""
    },
    {
-    "date": "2026-11-30",
-    "link": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr",
-    "plain": "Amazon is preparing to sell its own artificial intelligence chips to outside customers, competing with Google and Nvidia.",
-    "source": "Stocktwits",
-    "summary": "Anthropic and OpenAI are major users for Amazon\u2019s Trainium chips, while Pinterest, Uber and Nasdaq have emerged as corporate customers, Bloomberg reported.",
-    "tag": "bad",
-    "title": "Amazon Prepares To Sell Its AI Chips To External Customers \u2013 Here\u2019s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
-    "why": "More competition can reduce Google sales."
-   },
-   {
-    "date": "2026-11-30",
-    "link": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0?siteid=yhoof2&yptr=yahoo",
-    "plain": "Some investors doubt earnings forecasts that claim artificial intelligence stocks are inexpensive right now.",
-    "source": "The Wall Street Journal",
-    "summary": "Many investors distrust earnings forecasts suggesting that stocks are cheap.",
-    "tag": "neutral",
-    "title": "AI Stocks Look Cheap, But Skeptics Say It\u2019s a Mirage",
-    "why": "This is general market opinion rather than company news."
-   },
-   {
-    "date": "2026-11-29",
-    "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/",
-    "plain": "An analyst says people who own artificial intelligence stocks will be rewarded next year despite falling prices.",
-    "source": "24/7 Wall St.",
-    "summary": "Earnings are surging while AI stock prices sink, and one veteran analyst says patient owners will be rewarded. But his bet comes with a condition that could decide whether retirees profit or get shaken out at the worst moment.",
-    "tag": "neutral",
-    "title": "Gene Munster Says AI Stock Owners \u201cWill Be More Than Rewarded a Year From Now\u201d",
-    "why": "An opinion about future stock rewards."
-   },
-   {
-    "date": "2026-11-29",
-    "link": "https://www.fool.com/investing/2026/11/29/what-amazon-is-really-buying-in-its-decart-deal/",
-    "plain": "Amazon bought a startup named Decart mainly to get its software for artificial intelligence chips.",
+    "date": "2026-12-01",
+    "link": "https://www.fool.com/investing/2026/12/01/warren-buffett-successor-greg-abel-pared-down-one-virtual-monopoly-while-piling-into-another/",
+    "plain": "",
     "source": "Motley Fool",
-    "summary": "Decart is best known for AI video, but Amazon wanted its chip software. Here is why that could matter for Trainium.",
+    "summary": "Berkshire Hathaway\u2019s new boss is making some value-centric moves.",
     "tag": "neutral",
-    "title": "What Amazon Is Really Buying in Its Decart Deal",
-    "why": "This is news about Amazon and Decart, not Google."
+    "title": "Warren Buffett's Successor, Greg Abel, Pared Down One Virtual Monopoly While Piling Into Another",
+    "why": ""
    },
    {
-    "date": "2026-11-29",
-    "link": "https://www.fool.com/investing/2026/11/29/3-reasons-to-buy-and-hold-alphabet-stock-right-now/",
-    "plain": "Alphabet's share price dropped, but the company's business divisions are performing well overall.",
+    "date": "2026-12-01",
+    "link": "https://www.fool.com/investing/2026/12/01/warren-buffett-berkshire-hathaway-hold-tech-stocks-should-you-buy-apple-alphabet/",
+    "plain": "Apple and Alphabet are two of the largest technology holdings for Warren Buffett's company, Berkshire Hathaway.",
     "source": "Motley Fool",
-    "summary": "The share price is down, but many of the tech giant's business segments are going strong.",
+    "summary": "Apple and Alphabet have become two of Berkshire Hathaway's largest holdings.",
+    "tag": "neutral",
+    "title": "Warren Buffett's Berkshire Hathaway Holds These 2 Tech Stocks. Should You Buy Them?",
+    "why": "It is just a statement of portfolio holdings."
+   },
+   {
+    "date": "2026-12-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html",
+    "plain": "",
+    "source": "AFP",
+    "summary": "Tech firms were again on the front foot in Asian trade Tuesday as investors piled back into artificial intelligence plays, though analysts questioned whether the rally had legs.For now, investors are happy to ride the positive vibes and pick up beaten-down tech stocks.",
     "tag": "good",
-    "title": "3 Reasons to Buy and Hold Alphabet Stock Right Now",
-    "why": "Strong business segments bring in more money."
+    "title": "Most Asian stocks rise as traders build on tech rebound",
+    "why": ""
+   },
+   {
+    "date": "2026-12-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-1-075900786.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Wall Street ended higher on Monday, as crude oil prices rebounded following their sharp monthly losses.",
+    "tag": "neutral",
+    "title": "Stock Market News for Dec 1, 2026",
+    "why": ""
    }
   ],
-  "overview": "Recent news shows a billionaire investor bought shares of Alphabet while analysts debate the future profits of artificial intelligence companies and competition in chip sales."
+  "overview": "Recent news mentions that Alphabet is one of the largest technology holdings in Warren Buffett's Berkshire Hathaway portfolio."
  },
- "news_fetched": "2026-11-30",
+ "news_fetched": "2026-12-01",
  "profile": {
   "beta": 1.226,
   "city": "Mountain View",
   "country": "United States",
   "employees": 204757.0,
-  "forward_pe": 17.977129,
+  "forward_pe": 19.294807,
   "high_52w": 408.61,
   "industry": "Internet Content & Information",
   "long_name": "Alphabet Inc.",
   "low_52w": 262.73,
-  "market_cap": 3380358152192.0,
-  "pe": 14.358224,
+  "market_cap": 3628696862720.0,
+  "pe": 15.413055,
   "profit_margin": 0.50031,
   "quote_type": "EQUITY",
   "revenue": 471097999360.0,

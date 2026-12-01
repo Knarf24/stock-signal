@@ -20,128 +20,128 @@
  },
  "news": [
   {
-   "date": "2026-11-30",
-   "link": "https://finance.yahoo.com/technology/ai/articles/why-retail-investors-watching-ai-010749325.html",
+   "date": "2026-12-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/does-broadcoms-debt-load-pose-085300569.html",
+   "source": "Zacks",
+   "summary": "AVGO is set to enter fiscal 2027 with falling debt, robust cash flow & no principal maturities, but rising AI-related commitments could test financial flexibility.",
+   "title": "Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)"
+  },
+  {
+   "date": "2026-12-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ai-design-gains-impact-amd-060750186.html",
    "source": "Simply Wall St.",
-   "summary": "AI infrastructure is entering a new phase where the spotlight shifts from headline-grabbing model training to the quieter grind of inference, and that change is putting companies like AMD and Nvidia under a very different kind of pressure. As both race to win tokens-per-dollar and tokens-per-watt, the gap between expectation and reality can move prices quickly. This article walks through 3 stocks exposed to that news and explains why some investors are leaning in while others are stepping...",
-   "title": "Why Retail Investors Are Watching AI Infrastructure Stocks For The Inference Shift"
+   "summary": "Advanced Micro Devices filed a US$142.99b shelf registration covering 336,934,324 common shares and adopted new bylaws that tighten proxy and director nomination procedures, while investors focused on rapid data center expansion in AI accelerators and EPYC server processors, along with fresh AI chip launches and an Anthropic partnership. OpenAI\u2019s claim that its models helped AMD compress a year of chip design progress into five months highlights how AI-assisted engineering could affect AMD\u2019s...",
+   "title": "How AI Design Gains Will Impact AMD Stock Investors"
   },
   {
-   "date": "2026-11-29",
-   "link": "https://247wallst.com/investing/2026/11/29/microsoft-ceo-satya-nadella-says-jensen-huang-is-a-unique-talent-but-founders-are-not-gods/",
-   "source": "24/7 Wall St.",
-   "summary": "Satya Nadella has a blunt test for any legendary founder, and NVIDIA just took it while Jensen Huang was away. Microsoft also happens to be spreading its chip spending beyond NVIDIA, which makes his praise worth a closer look.",
-   "title": "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are \u2018Not Gods\u2019"
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-officially-224539707.html",
+   "source": "Insider Monkey",
+   "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Advanced Micro Devices, Inc. (AMD) ranks #13. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall [\u2026]",
+   "title": "Advanced Micro Devices (AMD) is Officially the #13 Stock Among Hedge Funds"
   },
   {
-   "date": "2026-11-29",
-   "link": "https://www.fool.com/investing/2026/11/29/not-nvidia-not-amd-this-is-the-artificial-intelligence-ai-chip-stock-id-buy-before-2027/",
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html",
+   "source": "Yahoo Finance",
+   "summary": "Chip stocks rallied as Nvidia shares climbed into green territory on Monday.",
+   "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-stocks-buy-2027-210715642.html",
+   "source": "Insider Monkey",
+   "summary": "Jim Simons proved that a computer could beat Wall Street. A mathematician and former codebreaker, he founded Renaissance Technologies in 1982 and replaced human judgment with models that sift huge data sets for small, repeatable patterns in prices. He staffed the firm with mathematicians, physicists, and computer scientists rather than MBAs. Simons died on May [\u2026]",
+   "title": "5 Best Stocks to Buy for 2027 According to Jim Simons\u2019 Renaissance"
+  },
+  {
+   "date": "2026-11-30",
+   "link": "https://www.fool.com/coverage/better-buy/2026/11/30/advanced-micro-devices-vs-nvidia-which-artificial-intelligence-stock-is-a-better-buy-for-2027/",
    "source": "Motley Fool",
-   "summary": "This chipmaker is expecting AI revenue to double in both 2027 and 2028.",
-   "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027."
-  },
-  {
-   "date": "2026-11-29",
-   "link": "https://247wallst.com/investing/2026/11/29/musk-says-superintelligent-ai-erases-software-moats-what-that-means-for-nvidias-cuda-edge/",
-   "source": "24/7 Wall St.",
-   "summary": "Elon Musk says a smart enough AI wipes out any company's software advantage, and Nvidia's most valuable lock-in sits squarely in the crosshairs. The real danger may arrive in a number Wall Street watches far less than sales.",
-   "title": "Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia\u2019s CUDA Edge."
-  },
-  {
-   "date": "2026-11-29",
-   "link": "https://finance.yahoo.com/economy/policy/articles/democrats-target-grats-tax-loophole-132219624.html",
-   "source": "Investing.com",
-   "summary": "Investing.com - U.S. Democratic Senator Ron Wyden has vowed to close a lucrative estate-tax loophole widely used by technology billionaires as Democrats prepare to take control of Congress in January, the Financial Times reported on Sunday.",
-   "title": "Democrats target \u2019GRATs\u2019 tax loophole favored by US tech billionaires, FT reports"
-  },
-  {
-   "date": "2026-11-29",
-   "link": "https://www.tikr.com/blog/musk-super-intelligent-ai-eliminates-any-companys-software-advantage-thats-a-warning-for-nvidias-cuda-moat?ref=yahoofinance&tlnk=yf-261129-6xr5w6w9",
-   "source": "TIKR",
-   "summary": "Key TakeawaysElon Musk said super intelligent AI \u201celiminates any company\u2019s software advantage,\u201d after benchmarks showed Amazon\u2019s chips beating NVIDIA\u2019s GPUs on performance per dollar. If AI can move the code that ties buyers to NVIDIA\u2019s CUDA software, AMD\u2019s chips and custom accelerators can compete on price and performance alone.",
-   "title": "Musk: Super Intelligent AI \u201cEliminates Any Company\u2019s Software Advantage.\u201d That\u2019s a Warning for Nvidia\u2019s CUDA Moat"
+   "summary": "NVIDIA's margins are higher than AMD's, while the latter's data center push and much higher forward P/E ratio raise a different question about what you're paying for.",
+   "title": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "b7bbe156a6ef",
+  "digest": "14b6d286c43a",
   "items": [
    {
-    "date": "2026-11-30",
-    "link": "https://finance.yahoo.com/technology/ai/articles/why-retail-investors-watching-ai-010749325.html",
-    "plain": "The tech world is shifting from training artificial intelligence models to running them, putting pressure on companies like AMD to deliver better speed and efficiency.",
+    "date": "2026-12-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/does-broadcoms-debt-load-pose-085300569.html",
+    "plain": "A report discusses whether another tech company has too much debt, which is not about AMD.",
+    "source": "Zacks",
+    "summary": "AVGO is set to enter fiscal 2027 with falling debt, robust cash flow & no principal maturities, but rising AI-related commitments could test financial flexibility.",
+    "tag": "neutral",
+    "title": "Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)",
+    "why": "This news is about another company, not AMD."
+   },
+   {
+    "date": "2026-12-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ai-design-gains-impact-amd-060750186.html",
+    "plain": "AMD registered shares to sell later, changed its leadership rules, launched new artificial intelligence chips, and partnered with Anthropic.",
     "source": "Simply Wall St.",
-    "summary": "AI infrastructure is entering a new phase where the spotlight shifts from headline-grabbing model training to the quieter grind of inference, and that change is putting companies like AMD and Nvidia under a very different kind of pressure. As both race to win tokens-per-dollar and tokens-per-watt, the gap between expectation and reality can move prices quickly. This article walks through 3 stocks exposed to that news and explains why some investors are leaning in while others are stepping...",
-    "tag": "mixed",
-    "title": "Why Retail Investors Are Watching AI Infrastructure Stocks For The Inference Shift",
-    "why": "New technical demands create both sales opportunities and competitive pressures."
-   },
-   {
-    "date": "2026-11-29",
-    "link": "https://247wallst.com/investing/2026/11/29/microsoft-ceo-satya-nadella-says-jensen-huang-is-a-unique-talent-but-founders-are-not-gods/",
-    "plain": "Microsoft is spreading its chip spending beyond just Nvidia, which involves other companies in the market.",
-    "source": "24/7 Wall St.",
-    "summary": "Satya Nadella has a blunt test for any legendary founder, and NVIDIA just took it while Jensen Huang was away. Microsoft also happens to be spreading its chip spending beyond NVIDIA, which makes his praise worth a closer look.",
+    "summary": "Advanced Micro Devices filed a US$142.99b shelf registration covering 336,934,324 common shares and adopted new bylaws that tighten proxy and director nomination procedures, while investors focused on rapid data center expansion in AI accelerators and EPYC server processors, along with fresh AI chip launches and an Anthropic partnership. OpenAI\u2019s claim that its models helped AMD compress a year of chip design progress into five months highlights how AI-assisted engineering could affect AMD\u2019s...",
     "tag": "good",
-    "title": "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are \u2018Not Gods\u2019",
-    "why": "More customers looking beyond main rivals can increase potential orders."
+    "title": "How AI Design Gains Will Impact AMD Stock Investors",
+    "why": "New product launches and partnerships help grow the business."
    },
    {
-    "date": "2026-11-29",
-    "link": "https://www.fool.com/investing/2026/11/29/not-nvidia-not-amd-this-is-the-artificial-intelligence-ai-chip-stock-id-buy-before-2027/",
-    "plain": "An article discusses a different chipmaker expecting rapid artificial intelligence sales growth.",
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-officially-224539707.html",
+    "plain": "A group of professional money managers ranks AMD as the thirteenth most popular company they invest in.",
+    "source": "Insider Monkey",
+    "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Advanced Micro Devices, Inc. (AMD) ranks #13. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall [\u2026]",
+    "tag": "neutral",
+    "title": "Advanced Micro Devices (AMD) is Officially the #13 Stock Among Hedge Funds",
+    "why": "Popularity with professional managers does not directly change day-to-day business operations."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html",
+    "plain": "Memory chip stocks increased in price because another chip company saw its stock rise.",
+    "source": "Yahoo Finance",
+    "summary": "Chip stocks rallied as Nvidia shares climbed into green territory on Monday.",
+    "tag": "neutral",
+    "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
+    "why": "Stock price movements do not change the underlying business."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-stocks-buy-2027-210715642.html",
+    "plain": "An investment firm founded by Jim Simons uses computers to pick stocks.",
+    "source": "Insider Monkey",
+    "summary": "Jim Simons proved that a computer could beat Wall Street. A mathematician and former codebreaker, he founded Renaissance Technologies in 1982 and replaced human judgment with models that sift huge data sets for small, repeatable patterns in prices. He staffed the firm with mathematicians, physicists, and computer scientists rather than MBAs. Simons died on May [\u2026]",
+    "tag": "neutral",
+    "title": "5 Best Stocks to Buy for 2027 According to Jim Simons\u2019 Renaissance",
+    "why": "This is a general article about an investment firm and does not impact AMD operations."
+   },
+   {
+    "date": "2026-11-30",
+    "link": "https://www.fool.com/coverage/better-buy/2026/11/30/advanced-micro-devices-vs-nvidia-which-artificial-intelligence-stock-is-a-better-buy-for-2027/",
+    "plain": "An article compares AMD and Nvidia, noting that Nvidia has higher profit margins.",
     "source": "Motley Fool",
-    "summary": "This chipmaker is expecting AI revenue to double in both 2027 and 2028.",
+    "summary": "NVIDIA's margins are higher than AMD's, while the latter's data center push and much higher forward P/E ratio raise a different question about what you're paying for.",
     "tag": "neutral",
-    "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
-    "why": "This talks about a competitor rather than AMD itself."
-   },
-   {
-    "date": "2026-11-29",
-    "link": "https://247wallst.com/investing/2026/11/29/musk-says-superintelligent-ai-erases-software-moats-what-that-means-for-nvidias-cuda-edge/",
-    "plain": "Elon Musk stated that advanced artificial intelligence removes software advantages, threatening a major rival's software lock-in.",
-    "source": "24/7 Wall St.",
-    "summary": "Elon Musk says a smart enough AI wipes out any company's software advantage, and Nvidia's most valuable lock-in sits squarely in the crosshairs. The real danger may arrive in a number Wall Street watches far less than sales.",
-    "tag": "good",
-    "title": "Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia\u2019s CUDA Edge.",
-    "why": "Weaker software moats by rivals help alternatives compete more easily."
-   },
-   {
-    "date": "2026-11-29",
-    "link": "https://finance.yahoo.com/economy/policy/articles/democrats-target-grats-tax-loophole-132219624.html",
-    "plain": "Democratic lawmakers plan to close a tax loophole used by technology billionaires.",
-    "source": "Investing.com",
-    "summary": "Investing.com - U.S. Democratic Senator Ron Wyden has vowed to close a lucrative estate-tax loophole widely used by technology billionaires as Democrats prepare to take control of Congress in January, the Financial Times reported on Sunday.",
-    "tag": "neutral",
-    "title": "Democrats target \u2019GRATs\u2019 tax loophole favored by US tech billionaires, FT reports",
-    "why": "This is a personal tax policy change for wealthy individuals, not the business itself."
-   },
-   {
-    "date": "2026-11-29",
-    "link": "https://www.tikr.com/blog/musk-super-intelligent-ai-eliminates-any-companys-software-advantage-thats-a-warning-for-nvidias-cuda-moat?ref=yahoofinance&tlnk=yf-261129-6xr5w6w9",
-    "plain": "Musk says advanced artificial intelligence destroys software advantages, which could help AMD chips compete on price and performance alone.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysElon Musk said super intelligent AI \u201celiminates any company\u2019s software advantage,\u201d after benchmarks showed Amazon\u2019s chips beating NVIDIA\u2019s GPUs on performance per dollar. If AI can move the code that ties buyers to NVIDIA\u2019s CUDA software, AMD\u2019s chips and custom accelerators can compete on price and performance alone.",
-    "tag": "good",
-    "title": "Musk: Super Intelligent AI \u201cEliminates Any Company\u2019s Software Advantage.\u201d That\u2019s a Warning for Nvidia\u2019s CUDA Moat",
-    "why": "Removing software barriers makes it easier for AMD to sell chips."
+    "title": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+    "why": "An external comparison article does not change business operations."
    }
   ],
-  "overview": "Recent news focuses on how AMD faces new pressure in artificial intelligence chips as the industry shifts toward inference and competitors work to break software advantages."
+  "overview": "AMD is growing its artificial intelligence business with new server chips, data center projects, and a partnership with Anthropic. At the same time, the company registered new shares and updated its rules for picking leaders."
  },
- "news_fetched": "2026-11-30",
+ "news_fetched": "2026-12-01",
  "profile": {
   "beta": 2.542,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 31000.0,
-  "forward_pe": 24.112055,
+  "forward_pe": 24.252972,
   "high_52w": 658.52,
   "industry": "Semiconductors",
   "long_name": "Advanced Micro Devices, Inc.",
   "low_52w": 188.22,
-  "market_cap": 702641537024.0,
-  "pe": 90.713684,
+  "market_cap": 708003954688.0,
+  "pe": 91.40598,
   "profit_margin": 0.16769,
   "quote_type": "EQUITY",
   "revenue": 45435998208.0,
