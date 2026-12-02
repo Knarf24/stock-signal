@@ -21,128 +21,128 @@
  },
  "news": [
   {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/markets/article/wall-street-is-wrestling-with-the-ghosts-of-two-decembers-past-chart-of-the-day-110000720.html",
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-matt-garman-says-the-ai-crunch-is-getting-worse-far-more-demand-than-supply-165215380.html",
    "source": "Yahoo Finance",
-   "summary": "History says December is usually good for stocks after a bad November, with two notable exceptions.",
-   "title": "Wall Street is wrestling with the ghosts of two Decembers past: Chart of the Day"
+   "summary": "Amazon isn't seeing any signs that we're nearing peak AI demand.",
+   "title": "Amazon AWS CEO Matt Garman says the AI crunch is getting worse: 'Far more demand' than supply"
   },
   {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-amazon-prepares-sell-091245252.html",
-   "source": "MT Newswires",
-   "summary": "(Updates with Amazon's response in the fourth paragraph.) Amazon.com (AMZN) is preparing to expan",
-   "title": "Market Chatter: Update: Amazon Prepares to Sell AI Chips to Outside Customers"
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Amazon's (AMZN) blossoming AI chip business and whether it can become a legitimate competitor to Nvidia (NVDA).",
+   "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google"
   },
   {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/economy/policy/articles/wont-let-amazon-play-us-060606555.html",
-   "source": "Benzinga",
-   "summary": "On Monday, New York City Mayor Zohran Mamdani (D) doubled down on his support for legislation that could force Amazon.com, Inc. (NASDAQ:AMZN) to overhaul its delivery operations. Mamdani Fires Back At Amazon Mamdani took to X to defend the proposed Delivery Protection Act, warning Amazon against trying to influence the City Council by threatening higher delivery costs. \u201cThis is New York City. We don\u2019t get pushed around. And we won\u2019t let Amazon play us for fools,\u201d Mamdani wrote. He added that onc",
-   "title": "'We Won't Let Amazon Play Us for Fools': Zohran Mamdani Takes Hardline Stand as Proposed New York City Delivery Law Nears Vote"
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html",
+   "source": "Yahoo Finance",
+   "summary": "Chipmakers are building AI models, cloud providers are designing chips, and chatbot makers are getting into gadgets. The same companies increasingly compete and do business with one another, sometimes in the same market.",
+   "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart"
   },
   {
-   "date": "2026-12-01",
-   "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/",
-   "source": "Motley Fool",
-   "summary": "One day makes a huge difference, but the real story is a bit more subtle.",
-   "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO"
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year.",
+   "title": "What Warren Buffett knew that Jensen Huang still doesn't"
   },
   {
-   "date": "2026-12-01",
-   "link": "https://www.thestreet.com/retail/amazon-walmart-and-target-face-a-growing-theft-problem",
-   "source": "TheStreet",
-   "summary": "Retail theft and shoplifting are the retailers\u2019 problem. But another type of crime is your problem.",
-   "title": "Amazon, Walmart, and Target face a troubling theft problem"
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
+   "title": "Warren Buffett dies at 96: What the greatest investor taught us"
   },
   {
-   "date": "2026-12-01",
-   "link": "https://www.entrepreneur.com/business-news/for-years-shipping-costs-made-selling-direct-too-expensive-for-many-brands-thats-changing",
-   "source": "Entrepreneur",
-   "summary": "New shipping options are making it easier for brands to sell direct and own their customer relationships.",
-   "title": "For Years, Shipping Costs Made Selling Direct Too Expensive for Many Brands. That\u2019s Changing."
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/video/nvidia-amazon-chasing-chinas-open-133000021.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Deirdre Bosa takes a deeper dive into the open-source AI model race between the US and China.",
+   "title": "How Nvidia and Amazon are chasing China's open-source AI lead"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "053201fe3bb5",
+  "digest": "216df0868207",
   "items": [
    {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/markets/article/wall-street-is-wrestling-with-the-ghosts-of-two-decembers-past-chart-of-the-day-110000720.html",
-    "plain": "A financial report looks at how the stock market usually performs in December following a bad November.",
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-matt-garman-says-the-ai-crunch-is-getting-worse-far-more-demand-than-supply-165215380.html",
+    "plain": "Amazon says demand for artificial intelligence tools is much higher than the supply available.",
     "source": "Yahoo Finance",
-    "summary": "History says December is usually good for stocks after a bad November, with two notable exceptions.",
-    "tag": "neutral",
-    "title": "Wall Street is wrestling with the ghosts of two Decembers past: Chart of the Day",
-    "why": "This is general stock market history, not about Amazon's business operations."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-amazon-prepares-sell-091245252.html",
-    "plain": "Amazon is getting ready to sell its artificial intelligence computer chips to outside customers.",
-    "source": "MT Newswires",
-    "summary": "(Updates with Amazon's response in the fourth paragraph.) Amazon.com (AMZN) is preparing to expan",
+    "summary": "Amazon isn't seeing any signs that we're nearing peak AI demand.",
     "tag": "good",
-    "title": "Market Chatter: Update: Amazon Prepares to Sell AI Chips to Outside Customers",
-    "why": "It opens a brand new stream of revenue from selling computer hardware."
+    "title": "Amazon AWS CEO Matt Garman says the AI crunch is getting worse: 'Far more demand' than supply",
+    "why": "High customer demand for cloud services can increase sales."
    },
    {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/economy/policy/articles/wont-let-amazon-play-us-060606555.html",
-    "plain": "A New York City official is pushing for a new delivery law that could force Amazon to change how it delivers packages.",
-    "source": "Benzinga",
-    "summary": "On Monday, New York City Mayor Zohran Mamdani (D) doubled down on his support for legislation that could force Amazon.com, Inc. (NASDAQ:AMZN) to overhaul its delivery operations. Mamdani Fires Back At Amazon Mamdani took to X to defend the proposed Delivery Protection Act, warning Amazon against trying to influence the City Council by threatening higher delivery costs. \u201cThis is New York City. We don\u2019t get pushed around. And we won\u2019t let Amazon play us for fools,\u201d Mamdani wrote. He added that onc",
-    "tag": "bad",
-    "title": "'We Won't Let Amazon Play Us for Fools': Zohran Mamdani Takes Hardline Stand as Proposed New York City Delivery Law Nears Vote",
-    "why": "New local laws could increase operating costs and disrupt delivery services."
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html",
+    "plain": "Analysts are looking at Amazon's growing artificial intelligence chip business to see if it can rival Nvidia.",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Amazon's (AMZN) blossoming AI chip business and whether it can become a legitimate competitor to Nvidia (NVDA).",
+    "tag": "good",
+    "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
+    "why": "Selling chips creates a new product line and revenue stream."
    },
    {
-    "date": "2026-12-01",
-    "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/",
-    "plain": "An article compares how stock prices for Amazon and other tech giants moved after an initial public offering.",
-    "source": "Motley Fool",
-    "summary": "One day makes a huge difference, but the real story is a bit more subtle.",
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html",
+    "plain": "Amazon, Nvidia, and OpenAI are increasingly competing with each other while also working together in the same markets.",
+    "source": "Yahoo Finance",
+    "summary": "Chipmakers are building AI models, cloud providers are designing chips, and chatbot makers are getting into gadgets. The same companies increasingly compete and do business with one another, sometimes in the same market.",
+    "tag": "mixed",
+    "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart",
+    "why": "Partnerships help growth, but heavier competition can create challenges."
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
+    "plain": "Financial commentators discussed famous investor lessons, noting how Nvidia's market contribution has dropped.",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year.",
     "tag": "neutral",
-    "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
-    "why": "It discusses past stock price movements rather than underlying business operations."
+    "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+    "why": "General market commentary does not directly change Amazon's daily business operations."
    },
    {
-    "date": "2026-12-01",
-    "link": "https://www.thestreet.com/retail/amazon-walmart-and-target-face-a-growing-theft-problem",
-    "plain": "Retailers like Amazon face ongoing challenges related to store theft and shoplifting.",
-    "source": "TheStreet",
-    "summary": "Retail theft and shoplifting are the retailers\u2019 problem. But another type of crime is your problem.",
-    "tag": "bad",
-    "title": "Amazon, Walmart, and Target face a troubling theft problem",
-    "why": "Stolen merchandise directly hurts profit margins and store efficiency."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://www.entrepreneur.com/business-news/for-years-shipping-costs-made-selling-direct-too-expensive-for-many-brands-thats-changing",
-    "plain": "New shipping choices are making it cheaper and easier for brands to sell items directly to buyers.",
-    "source": "Entrepreneur",
-    "summary": "New shipping options are making it easier for brands to sell direct and own their customer relationships.",
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
+    "plain": "Legendary investor Warren Buffett has died at age 96, prompting reflections on his long-term business wisdom.",
+    "source": "Yahoo Finance Video",
+    "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
     "tag": "neutral",
-    "title": "For Years, Shipping Costs Made Selling Direct Too Expensive for Many Brands. That\u2019s Changing.",
-    "why": "It discusses general shipping trends for brands rather than specific Amazon operations."
+    "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+    "why": "A historical event for the investing world with no direct impact on Amazon."
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/video/nvidia-amazon-chasing-chinas-open-133000021.html",
+    "plain": "Amazon and Nvidia are working to catch up to open-source artificial intelligence models led by China.",
+    "source": "Yahoo Finance Video",
+    "summary": "Deirdre Bosa takes a deeper dive into the open-source AI model race between the US and China.",
+    "tag": "good",
+    "title": "How Nvidia and Amazon are chasing China's open-source AI lead",
+    "why": "Improving artificial intelligence technology keeps the company competitive globally."
    }
   ],
-  "overview": "Amazon is facing new political pressure over its delivery operations in New York and preparing to sell its custom microchips to other businesses."
+  "overview": "Amazon faces massive demand for artificial intelligence tools and is growing its own chip business, while also navigating deep ties and competition with other tech giants."
  },
- "news_fetched": "2026-12-01",
+ "news_fetched": "2026-12-02",
  "profile": {
   "beta": 1.503,
   "city": "Seattle",
   "country": "United States",
   "employees": 1638000.0,
-  "forward_pe": 23.680954,
+  "forward_pe": 24.020966,
   "high_52w": 287.2,
   "industry": "Internet Retail",
   "long_name": "Amazon.com, Inc.",
   "low_52w": 196.0,
-  "market_cap": 2797791084544.0,
-  "pe": 20.916733,
+  "market_cap": 2837962031104.0,
+  "pe": 21.217056,
   "profit_margin": 0.16900998,
   "quote_type": "EQUITY",
   "revenue": 797455024128.0,

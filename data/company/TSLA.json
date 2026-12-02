@@ -20,128 +20,128 @@
  },
  "news": [
   {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/technology/article/elon-musk-moves-closer-to-consolidating-his-ai-business-empire-110000098.html",
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html",
    "source": "Yahoo Finance",
-   "summary": "Elon Musk has been insisting for years that Tesla isn't just a car company, which has enabled the company to have a valuation Detroit could only dream of.",
-   "title": "Elon Musk moves closer to consolidating his AI business empire"
+   "summary": "Tesla has held talks with Intel about making its AI chips if Terafab, Tesla's joint chipmaking project with SpaceX, falls behind schedule, The Information reported.",
+   "title": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says"
   },
   {
-   "date": "2026-12-01",
-   "link": "https://www.fool.com/investing/2026/12/01/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-4-pick/",
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/markets/stocks/article/my-first-tesla-cybercab-ride-was-nearly-flawless--even-when-an-accident-blocked-the-road-131308828.html",
+   "source": "Yahoo Finance",
+   "summary": "I took my first ride in Tesla's (TSLA) Cybercab in Austin, Texas, and for 20 minutes I didn't have to care about the road at all. Honestly, it was close to flawless.",
+   "title": "My first Tesla Cybercab ride was nearly flawless \u2014 even when an accident blocked the road"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://www.fool.com/investing/2026/12/02/prediction-this-is-what-tesla-stock-will-do-the-day-a-spacex-merger-is-announced/",
    "source": "Motley Fool",
-   "summary": "Meta's ad business is thriving, but its AI spending has a less certain payoff.",
-   "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4 Pick."
+   "summary": "Ultimately, the price of Tesla stock will be guided by the premium attached to any deal. Still, there are plenty of other factors to consider.",
+   "title": "Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced"
   },
   {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html",
-   "source": "AFP",
-   "summary": "Tech firms were again on the front foot in Asian trade Tuesday as investors piled back into artificial intelligence plays, though analysts questioned whether the rally had legs.For now, investors are happy to ride the positive vibes and pick up beaten-down tech stocks.",
-   "title": "Most Asian stocks rise as traders build on tech rebound"
+   "date": "2026-12-02",
+   "link": "https://www.trefis.com/stock/tsla/articles/630553/should-tesla-stock-holders-sell-over-one-worrying-number/2026-12-02",
+   "source": "Trefis",
+   "summary": "If you own Tesla stock, the number that should worry you most is the cash the company keeps after paying for its factories and equipment, which investors call free cash flow. Over the twelve months to September 2026, Tesla kept about $3.3 billion, down from about $6.8 billion in the twelve months before. That is a thin cushion for a company valued at about $1.4 trillion, and Tesla says its spending will keep growing over the next few years.",
+   "title": "Should Tesla Stock Holders Sell Over One Worrying Number?"
   },
   {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tesla-082500960.html",
-   "source": "Zacks",
-   "summary": "TSLA, GEV and VRTX headline new analyst research, with growth opportunities, strategic investments and key risks shaping their outlook alongside UBCP.",
-   "title": "The Zacks Analyst Blog Highlights Tesla, GE Vernova, Vertex and United Bancorp"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-defends-tesla-chair-robyn-denholm-shareholder-vote-tsla-stock-worst-year-since-2022/cNP657RR9o3",
+   "date": "2026-12-02",
+   "link": "https://stocktwits.com/news-articles/markets/equity/uber-backed-motional-goes-fully-driverless-in-las-vegas-weeks-after-san-francisco-bay-area-trials/cN5TFTJR9pY",
    "source": "Stocktwits",
-   "summary": "Wood cited 6.5 million driverless robotaxi miles and the first production-quality Optimus robots from Tesla\u2019s Fremont factory as reasons to keep experienced board members.",
-   "title": "Cathie Wood Defends Tesla Chair Robyn Denholm Ahead Of Shareholder Vote \u2013 TSLA Stock Faces Worst Year Since 2022"
+   "summary": "Uber riders will be able to travel in Motional\u2019s IONIQ 5 robotaxis across \u2018hundreds of destinations\u2019 in Las Vegas.",
+   "title": "Uber-Backed Motional Goes Fully Driverless In Las Vegas, Weeks After Uber's San Francisco Bay Area Trials"
   },
   {
-   "date": "2026-12-01",
-   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-spacex-tesla-nvidia-jensen-huang/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "Dow Jones Futures: Anthropic, Elon Musk-led SpaceX and Tesla rallied Monday. Nvidia's Jensen Huang is set to testify Tuesday.",
-   "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify"
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-tesla-probably-160010540.html",
+   "source": "Benzinga",
+   "summary": "Quick Read Elon Musk says Tesla will likely rent out its Optimus robots to businesses, creating a potential recurring-revenue stream beyond vehicle sales. Musk claims the robots could eventually be five times more productive than humans, with outside deliveries potentially...",
+   "title": "Elon Musk Says Tesla Will \u2018Probably Rent\u2019 Optimus Robots 5x More Productive Than Humans Since They Never Take Vacations, Bathroom Breaks, or Eat"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "7418d445301c",
+  "digest": "043e1229acda",
   "items": [
    {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/technology/article/elon-musk-moves-closer-to-consolidating-his-ai-business-empire-110000098.html",
-    "plain": "Elon Musk is working to bring his artificial intelligence businesses together.",
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html",
+    "plain": "Tesla talked with Intel about making Tesla computer chips just in case a project with SpaceX falls behind schedule.",
     "source": "Yahoo Finance",
-    "summary": "Elon Musk has been insisting for years that Tesla isn't just a car company, which has enabled the company to have a valuation Detroit could only dream of.",
+    "summary": "Tesla has held talks with Intel about making its AI chips if Terafab, Tesla's joint chipmaking project with SpaceX, falls behind schedule, The Information reported.",
     "tag": "neutral",
-    "title": "Elon Musk moves closer to consolidating his AI business empire",
-    "why": "It organizes his businesses without changing current car sales."
+    "title": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
+    "why": "It is a backup plan to keep chip production on schedule."
    },
    {
-    "date": "2026-12-01",
-    "link": "https://www.fool.com/investing/2026/12/01/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-4-pick/",
-    "plain": "An article ranks top stocks to buy, mentioning Meta's advertising and artificial intelligence spending.",
-    "source": "Motley Fool",
-    "summary": "Meta's ad business is thriving, but its AI spending has a less certain payoff.",
-    "tag": "neutral",
-    "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4 Pick.",
-    "why": "This news is about another company, not Tesla."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html",
-    "plain": "Asian stocks went up as traders bought back into technology and artificial intelligence companies.",
-    "source": "AFP",
-    "summary": "Tech firms were again on the front foot in Asian trade Tuesday as investors piled back into artificial intelligence plays, though analysts questioned whether the rally had legs.For now, investors are happy to ride the positive vibes and pick up beaten-down tech stocks.",
-    "tag": "neutral",
-    "title": "Most Asian stocks rise as traders build on tech rebound",
-    "why": "It describes general market trends rather than Tesla's specific business."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tesla-082500960.html",
-    "plain": "New analyst research highlights growth opportunities, strategic investments, and key risks for Tesla.",
-    "source": "Zacks",
-    "summary": "TSLA, GEV and VRTX headline new analyst research, with growth opportunities, strategic investments and key risks shaping their outlook alongside UBCP.",
-    "tag": "mixed",
-    "title": "The Zacks Analyst Blog Highlights Tesla, GE Vernova, Vertex and United Bancorp",
-    "why": "It points out both growth chances and business risks."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-defends-tesla-chair-robyn-denholm-shareholder-vote-tsla-stock-worst-year-since-2022/cNP657RR9o3",
-    "plain": "An investor defended Tesla's board chair, pointing to millions of driverless robotaxi miles and new factory robots.",
-    "source": "Stocktwits",
-    "summary": "Wood cited 6.5 million driverless robotaxi miles and the first production-quality Optimus robots from Tesla\u2019s Fremont factory as reasons to keep experienced board members.",
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/markets/stocks/article/my-first-tesla-cybercab-ride-was-nearly-flawless--even-when-an-accident-blocked-the-road-131308828.html",
+    "plain": "A reporter tested a Tesla robotaxi in Austin for twenty minutes and said the ride was nearly flawless.",
+    "source": "Yahoo Finance",
+    "summary": "I took my first ride in Tesla's (TSLA) Cybercab in Austin, Texas, and for 20 minutes I didn't have to care about the road at all. Honestly, it was close to flawless.",
     "tag": "good",
-    "title": "Cathie Wood Defends Tesla Chair Robyn Denholm Ahead Of Shareholder Vote \u2013 TSLA Stock Faces Worst Year Since 2022",
-    "why": "Progress on robotaxis and robots supports new product development."
+    "title": "My first Tesla Cybercab ride was nearly flawless \u2014 even when an accident blocked the road",
+    "why": "It shows the self-driving technology works well during a test."
    },
    {
-    "date": "2026-12-01",
-    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-spacex-tesla-nvidia-jensen-huang/?src=A00220&yptr=yahoo",
-    "plain": "Tesla's stock and other companies saw positive market movement.",
-    "source": "Investor's Business Daily",
-    "summary": "Dow Jones Futures: Anthropic, Elon Musk-led SpaceX and Tesla rallied Monday. Nvidia's Jensen Huang is set to testify Tuesday.",
+    "date": "2026-12-02",
+    "link": "https://www.fool.com/investing/2026/12/02/prediction-this-is-what-tesla-stock-will-do-the-day-a-spacex-merger-is-announced/",
+    "plain": "An article discussed what might happen to Tesla stock if it merges with SpaceX.",
+    "source": "Motley Fool",
+    "summary": "Ultimately, the price of Tesla stock will be guided by the premium attached to any deal. Still, there are plenty of other factors to consider.",
     "tag": "neutral",
-    "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
-    "why": "Market price movements do not change underlying business operations."
+    "title": "Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced",
+    "why": "It only talks about stock prices and future predictions."
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://www.trefis.com/stock/tsla/articles/630553/should-tesla-stock-holders-sell-over-one-worrying-number/2026-12-02",
+    "plain": "Tesla has less cash left over after paying for factories, dropping to three point three billion dollars.",
+    "source": "Trefis",
+    "summary": "If you own Tesla stock, the number that should worry you most is the cash the company keeps after paying for its factories and equipment, which investors call free cash flow. Over the twelve months to September 2026, Tesla kept about $3.3 billion, down from about $6.8 billion in the twelve months before. That is a thin cushion for a company valued at about $1.4 trillion, and Tesla says its spending will keep growing over the next few years.",
+    "tag": "bad",
+    "title": "Should Tesla Stock Holders Sell Over One Worrying Number?",
+    "why": "Having less extra cash leaves the company with a smaller financial cushion."
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://stocktwits.com/news-articles/markets/equity/uber-backed-motional-goes-fully-driverless-in-las-vegas-weeks-after-san-francisco-bay-area-trials/cN5TFTJR9pY",
+    "plain": "A rival company backed by Uber started fully driverless robotaxi rides in Las Vegas.",
+    "source": "Stocktwits",
+    "summary": "Uber riders will be able to travel in Motional\u2019s IONIQ 5 robotaxis across \u2018hundreds of destinations\u2019 in Las Vegas.",
+    "tag": "bad",
+    "title": "Uber-Backed Motional Goes Fully Driverless In Las Vegas, Weeks After Uber's San Francisco Bay Area Trials",
+    "why": "It increases competition for Tesla in the robotaxi market."
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-tesla-probably-160010540.html",
+    "plain": "Elon Musk says Tesla will likely rent out humanoid robots that work constantly without taking breaks.",
+    "source": "Benzinga",
+    "summary": "Quick Read Elon Musk says Tesla will likely rent out its Optimus robots to businesses, creating a potential recurring-revenue stream beyond vehicle sales. Musk claims the robots could eventually be five times more productive than humans, with outside deliveries potentially...",
+    "tag": "good",
+    "title": "Elon Musk Says Tesla Will \u2018Probably Rent\u2019 Optimus Robots 5x More Productive Than Humans Since They Never Take Vacations, Bathroom Breaks, or Eat",
+    "why": "It creates a new way for the company to make money."
    }
   ],
-  "overview": "Recent news highlights Tesla's focus on artificial intelligence, driverless robotaxis, and humanoid robots, while analysts discuss the company's future growth and risks."
+  "overview": "Tesla is working on backup plans for its computer chips, testing robotaxis, and planning future robot rentals."
  },
- "news_fetched": "2026-12-01",
+ "news_fetched": "2026-12-02",
  "profile": {
   "beta": 1.743,
   "city": "Austin",
   "country": "United States",
   "employees": 134785.0,
-  "forward_pe": 191.61087,
+  "forward_pe": 195.99208,
   "high_52w": 498.83,
   "industry": "Auto Manufacturers",
   "long_name": "Tesla, Inc.",
   "low_52w": 297.38,
-  "market_cap": 1635374596096.0,
-  "pe": 454.64835,
+  "market_cap": 1672767733760.0,
+  "pe": 465.04395,
   "profit_margin": 0.031070001,
   "quote_type": "EQUITY",
   "revenue": 103569997824.0,

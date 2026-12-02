@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/markets/article/wall-street-is-wrestling-with-the-ghosts-of-two-decembers-past-chart-of-the-day-110000720.html",
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year.",
+   "title": "What Warren Buffett knew that Jensen Huang still doesn't"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
+   "title": "Warren Buffett dies at 96: What the greatest investor taught us"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/technology/article/apple-chair-and-former-ceo-tim-cook-says-buffett-was-one-of-a-kind-000542396.html",
    "source": "Yahoo Finance",
-   "summary": "History says December is usually good for stocks after a bad November, with two notable exceptions.",
-   "title": "Wall Street is wrestling with the ghosts of two Decembers past: Chart of the Day"
+   "summary": "Apple chair Tim Cook offers honors Warren Buffett.",
+   "title": "Apple chair and former CEO Tim Cook says Buffett was 'one of a kind'"
   },
   {
-   "date": "2026-12-01",
-   "link": "https://www.fool.com/investing/2026/12/01/own-nvidia-by-dec-2-to-qualify-for-its-dec-23-dividend-here-s-how-many-shares-you-d-need-for-usd1-000-in-yearly-dividends/",
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/video/warren-buffetts-greatest-lesson-bitcoin-170000005.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Scott Melker pays tribute to Warren Buffett, the man who called bitcoin \"rat poison squared,\" and makes the case that his patience, conviction, and buy-it-and-hold-it-forever discipline are exactly what bitcoiners need right now. Melker runs the numbers and reads his favorite Buffett quotes before turning to the day's crypto chaos.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
+   "title": "Warren Buffett's greatest lesson for bitcoin holders"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://www.fool.com/investing/2026/12/02/warren-buffett-s-lesson-from-holding-on-as-apple-s-stock-price-soared/",
    "source": "Motley Fool",
-   "summary": "Nvidia\u2019s massive buyback program will be even more impactful now that Nvidia has sold off.",
-   "title": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends."
+   "summary": "Apple's stock price shows why both Warren Buffett and Rule Breakers measure success in years, not months.",
+   "title": "Warren Buffett's Lesson From Holding On as Apple's Stock Price Soared"
   },
   {
-   "date": "2026-12-01",
-   "link": "https://www.fool.com/investing/2026/12/01/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-4-pick/",
-   "source": "Motley Fool",
-   "summary": "Meta's ad business is thriving, but its AI spending has a less certain payoff.",
-   "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4 Pick."
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/markets/options/articles/analysis-us-investors-seek-protection-100342777.html",
-   "source": "Reuters",
-   "summary": "By Laura Matthews NEW YORK, Dec 1 (Reuters) - With the US market long at the mercy of a handful of dominant tech firms, investors have been looking at creative ways to limit their losses during",
-   "title": "Analysis-US investors seek protection from market falls as tech risks multiply\u200b"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://www.fool.com/investing/2026/12/01/warren-buffett-berkshire-hathaway-hold-tech-stocks-should-you-buy-apple-alphabet/",
-   "source": "Motley Fool",
-   "summary": "Apple and Alphabet have become two of Berkshire Hathaway's largest holdings.",
-   "title": "Warren Buffett's Berkshire Hathaway Holds These 2 Tech Stocks. Should You Buy Them?"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-apple-alleges-openai-085936455.html",
-   "source": "MT Newswires",
-   "summary": "Apple (AAPL) has identified at least 481 trade secrets it alleges were stolen by Microsoft-backed (M",
-   "title": "Market Chatter: Apple Alleges OpenAI Stole at Least 481 Trade Secrets"
+   "date": "2026-12-02",
+   "link": "https://247wallst.com/investing/etf/2026/12/02/t-rowe-price-runs-a-dividend-growth-etf-and-its-going-head-to-head-with-vig/",
+   "source": "24/7 Wall St.",
+   "summary": "A little-known actively managed rival just edged past the $114 billion giant most income investors already own, yet it carries a fee more than ten times higher. Does a human stock picker justify the extra cost?",
+   "title": "T. Rowe Price Runs a Dividend Growth ETF, and It\u2019s Going Head to Head With VIG"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "696e323ccfdc",
+  "digest": "052962ac2a4b",
   "items": [
    {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/markets/article/wall-street-is-wrestling-with-the-ghosts-of-two-decembers-past-chart-of-the-day-110000720.html",
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
     "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year.",
+    "tag": "neutral",
+    "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+    "why": ""
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
+    "tag": "neutral",
+    "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+    "why": ""
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/technology/article/apple-chair-and-former-ceo-tim-cook-says-buffett-was-one-of-a-kind-000542396.html",
+    "plain": "Apple leader Tim Cook publicly honored Warren Buffett, calling him one of a kind.",
     "source": "Yahoo Finance",
-    "summary": "History says December is usually good for stocks after a bad November, with two notable exceptions.",
+    "summary": "Apple chair Tim Cook offers honors Warren Buffett.",
     "tag": "neutral",
-    "title": "Wall Street is wrestling with the ghosts of two Decembers past: Chart of the Day",
-    "why": ""
+    "title": "Apple chair and former CEO Tim Cook says Buffett was 'one of a kind'",
+    "why": "It is a respectful tribute with no direct business impact."
    },
    {
-    "date": "2026-12-01",
-    "link": "https://www.fool.com/investing/2026/12/01/own-nvidia-by-dec-2-to-qualify-for-its-dec-23-dividend-here-s-how-many-shares-you-d-need-for-usd1-000-in-yearly-dividends/",
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/video/warren-buffetts-greatest-lesson-bitcoin-170000005.html",
     "plain": "",
-    "source": "Motley Fool",
-    "summary": "Nvidia\u2019s massive buyback program will be even more impactful now that Nvidia has sold off.",
+    "source": "Yahoo Finance Video",
+    "summary": "Scott Melker pays tribute to Warren Buffett, the man who called bitcoin \"rat poison squared,\" and makes the case that his patience, conviction, and buy-it-and-hold-it-forever discipline are exactly what bitcoiners need right now. Melker runs the numbers and reads his favorite Buffett quotes before turning to the day's crypto chaos.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
     "tag": "neutral",
-    "title": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends.",
+    "title": "Warren Buffett's greatest lesson for bitcoin holders",
     "why": ""
    },
    {
-    "date": "2026-12-01",
-    "link": "https://www.fool.com/investing/2026/12/01/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-4-pick/",
+    "date": "2026-12-02",
+    "link": "https://www.fool.com/investing/2026/12/02/warren-buffett-s-lesson-from-holding-on-as-apple-s-stock-price-soared/",
+    "plain": "Financial writers highlighted how Warren Buffett succeeded by holding Apple shares for many years instead of selling quickly.",
+    "source": "Motley Fool",
+    "summary": "Apple's stock price shows why both Warren Buffett and Rule Breakers measure success in years, not months.",
+    "tag": "good",
+    "title": "Warren Buffett's Lesson From Holding On as Apple's Stock Price Soared",
+    "why": "It shows long term investor confidence in the company."
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://247wallst.com/investing/etf/2026/12/02/t-rowe-price-runs-a-dividend-growth-etf-and-its-going-head-to-head-with-vig/",
     "plain": "",
-    "source": "Motley Fool",
-    "summary": "Meta's ad business is thriving, but its AI spending has a less certain payoff.",
-    "tag": "neutral",
-    "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4 Pick.",
+    "source": "24/7 Wall St.",
+    "summary": "A little-known actively managed rival just edged past the $114 billion giant most income investors already own, yet it carries a fee more than ten times higher. Does a human stock picker justify the extra cost?",
+    "tag": "good",
+    "title": "T. Rowe Price Runs a Dividend Growth ETF, and It\u2019s Going Head to Head With VIG",
     "why": ""
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/markets/options/articles/analysis-us-investors-seek-protection-100342777.html",
-    "plain": "",
-    "source": "Reuters",
-    "summary": "By Laura Matthews NEW YORK, Dec 1 (Reuters) - With the US market long at the mercy of a handful of dominant tech firms, investors have been looking at creative ways to limit their losses during",
-    "tag": "bad",
-    "title": "Analysis-US investors seek protection from market falls as tech risks multiply\u200b",
-    "why": ""
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://www.fool.com/investing/2026/12/01/warren-buffett-berkshire-hathaway-hold-tech-stocks-should-you-buy-apple-alphabet/",
-    "plain": "Apple is one of the largest tech holdings for the investment firm Berkshire Hathaway.",
-    "source": "Motley Fool",
-    "summary": "Apple and Alphabet have become two of Berkshire Hathaway's largest holdings.",
-    "tag": "neutral",
-    "title": "Warren Buffett's Berkshire Hathaway Holds These 2 Tech Stocks. Should You Buy Them?",
-    "why": "It shows large investors own the stock, but changes nothing."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-apple-alleges-openai-085936455.html",
-    "plain": "Apple claims that OpenAI took at least 481 of its trade secrets without permission.",
-    "source": "MT Newswires",
-    "summary": "Apple (AAPL) has identified at least 481 trade secrets it alleges were stolen by Microsoft-backed (M",
-    "tag": "bad",
-    "title": "Market Chatter: Apple Alleges OpenAI Stole at Least 481 Trade Secrets",
-    "why": "Stolen secrets can harm a company's competitive advantage."
    }
   ],
-  "overview": "Recent news mentions Apple as a major holding for investors and notes a legal dispute where Apple alleges OpenAI stole trade secrets."
+  "overview": "Recent news honors the passing of legendary investor Warren Buffett at age 96, and notes how his long term holding strategy relates to Apple."
  },
- "news_fetched": "2026-12-01",
+ "news_fetched": "2026-12-02",
  "profile": {
   "beta": 1.089,
   "city": "Cupertino",
   "country": "United States",
   "employees": 167000.0,
-  "forward_pe": 33.482365,
+  "forward_pe": 33.25631,
   "high_52w": 360.83,
   "industry": "Consumer Electronics",
   "long_name": "Apple Inc.",
   "low_52w": 243.42,
-  "market_cap": 5144392499200.0,
-  "pe": 38.901096,
+  "market_cap": 5109660516352.0,
+  "pe": 39.462402,
   "profit_margin": 0.27604,
   "quote_type": "EQUITY",
   "revenue": 478833999872.0,

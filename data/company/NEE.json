@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/energy/articles/vistras-enphase-deal-strengthen-texas-140200577.html",
+   "source": "Zacks",
+   "summary": "VST's partnership with Enphase could expand its Texas home battery business, enhance retail offerings, strengthen grid reliability and support growth.",
+   "title": "Can Vistra's Enphase Deal Strengthen Its Texas Home Battery Business?"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://www.fool.com/investing/2026/12/01/beyond-nvidia-2-ai-stocks-the-market-is-overlooking/",
+   "source": "Motley Fool",
+   "summary": "Nvidia continues to sell many chips, all of which require electricity to operate.",
+   "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking"
+  },
+  {
+   "date": "2026-12-01",
+   "link": "https://finance.yahoo.com/energy/articles/ormat-technologies-acquisition-strengthen-geothermal-162800920.html",
+   "source": "Zacks",
+   "summary": "ORA's $340 million Coso deal would expand its California geothermal and storage portfolio, with room for a new plant and longer-term development.",
+   "title": "Can Ormat Technologies' Acquisition Strengthen Its Geothermal Growth?"
+  },
+  {
+   "date": "2026-12-01",
+   "link": "https://247wallst.com/investing/2026/12/01/bloom-energy-will-reach-7b-in-annual-sales-first-even-as-nextera-energy-holds-a-127b-size-edge/",
+   "source": "24/7 Wall St.",
+   "summary": "One company sells fuel cells that bypass the grid, the other runs the grid itself, and both want the same AI data center customers. Strong growth sits on one side, but a worrying cash flow signal makes the race less obvious than it looks.",
+   "title": "Bloom Energy Will Reach $7B in Annual Sales First\u2014Even as NextEra Energy Holds a ~$127B Size Edge"
+  },
+  {
    "date": "2026-12-01",
    "link": "https://finance.yahoo.com/energy/articles/nextera-energy-nee-back-focus-090810769.html",
    "source": "Simply Wall St.",
@@ -113,116 +141,88 @@
    "source": "Zacks",
    "summary": "ANF's earnings beat, raised full-year guidance and rising analyst estimates strengthen its growth outlook, while YETI faces demand and cost pressures.",
    "title": "Abercrombie & Fitch and YETI have been highlighted as Zacks Bull and Bear of the Day"
-  },
-  {
-   "date": "2026-11-30",
-   "link": "https://247wallst.com/investing/2026/11/30/3-high-yield-dividend-stocks-you-can-still-buy-to-get-paid-before-christmas/",
-   "source": "24/7 Wall St.",
-   "summary": "Three familiar December dividend payers just slammed the door on new buyers, but a different trio still lets you collect before Christmas. One brewer, one landlord, and one utility each carry a catch worth knowing before you buy.",
-   "title": "3 High-Yield Dividend Stocks You Can Still Buy to Get Paid Before Christmas"
-  },
-  {
-   "date": "2026-11-30",
-   "link": "https://finance.yahoo.com/energy/articles/nextera-nee-growing-without-selling-205856871.html",
-   "source": "Insider Monkey",
-   "summary": "We recently published 10 Best Electricity Infrastructure Stocks to Buy for 2027, and NextEra Energy, Inc. (NYSE:NEE) ranked 9th on that list. The constraint on artificial intelligence has stopped being a question of chips and become a question of electricity. Companies building the next generation of computing capacity have the capital, the permits in many [\u2026]",
-   "title": "NextEra (NEE) Is Growing Without Selling More Electricity. How?"
-  },
-  {
-   "date": "2026-11-30",
-   "link": "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885/",
-   "source": "Utility Dive",
-   "summary": "Dominion CEO Bob Blue said the companies have agreed to 50 out of 57 of the conditions proposed by SCC staff, but reject a majority-independent board. That \u201covershoots the mark,\u201d he said.",
-   "title": "Dominion and NextEra make final pitch on merger to Virginia regulators"
-  },
-  {
-   "date": "2026-11-30",
-   "link": "https://finance.yahoo.com/energy/articles/nuclear-waste-hidden-opportunity-fuel-155900808.html",
-   "source": "Zacks",
-   "summary": "OKLO plans a 2027 nuclear fuel recycling pilot as it looks to turn spent fuel into a long-term supply source and earn revenue beyond electricity sales.",
-   "title": "Nuclear Waste: A Hidden Opportunity to Fuel OKLO's Growth"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "97aadd223281",
+  "digest": "239a73e4af79",
   "items": [
+   {
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/energy/articles/vistras-enphase-deal-strengthen-texas-140200577.html",
+    "plain": "Another company partnered with a battery maker to grow its home battery and power grid business in Texas.",
+    "source": "Zacks",
+    "summary": "VST's partnership with Enphase could expand its Texas home battery business, enhance retail offerings, strengthen grid reliability and support growth.",
+    "tag": "neutral",
+    "title": "Can Vistra's Enphase Deal Strengthen Its Texas Home Battery Business?",
+    "why": "This is about another company, not NextEra Energy."
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://www.fool.com/investing/2026/12/01/beyond-nvidia-2-ai-stocks-the-market-is-overlooking/",
+    "plain": "A report noted that computer chip companies are selling many chips, and all of those chips need electricity to run.",
+    "source": "Motley Fool",
+    "summary": "Nvidia continues to sell many chips, all of which require electricity to operate.",
+    "tag": "good",
+    "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking",
+    "why": "Higher electricity demand can help power companies like NextEra."
+   },
+   {
+    "date": "2026-12-01",
+    "link": "https://finance.yahoo.com/energy/articles/ormat-technologies-acquisition-strengthen-geothermal-162800920.html",
+    "plain": "Another energy company is buying a business to expand its clean energy and power storage in California.",
+    "source": "Zacks",
+    "summary": "ORA's $340 million Coso deal would expand its California geothermal and storage portfolio, with room for a new plant and longer-term development.",
+    "tag": "neutral",
+    "title": "Can Ormat Technologies' Acquisition Strengthen Its Geothermal Growth?",
+    "why": "This involves a different energy company, not NextEra."
+   },
+   {
+    "date": "2026-12-01",
+    "link": "https://247wallst.com/investing/2026/12/01/bloom-energy-will-reach-7b-in-annual-sales-first-even-as-nextera-energy-holds-a-127b-size-edge/",
+    "plain": "Fuel cell makers and NextEra both want to supply power to artificial intelligence data centers, creating strong competition.",
+    "source": "24/7 Wall St.",
+    "summary": "One company sells fuel cells that bypass the grid, the other runs the grid itself, and both want the same AI data center customers. Strong growth sits on one side, but a worrying cash flow signal makes the race less obvious than it looks.",
+    "tag": "mixed",
+    "title": "Bloom Energy Will Reach $7B in Annual Sales First\u2014Even as NextEra Energy Holds a ~$127B Size Edge",
+    "why": "New data center customers bring growth, but competition is fierce."
+   },
    {
     "date": "2026-12-01",
     "link": "https://finance.yahoo.com/energy/articles/nextera-energy-nee-back-focus-090810769.html",
-    "plain": "NextEra plans to restart a nuclear power plant by early 2029 with help from government loans.",
+    "plain": "NextEra plans to restart an old nuclear power plant with government loan help and is working on a merger.",
     "source": "Simply Wall St.",
     "summary": "Why NextEra Energy Is Back in Focus NextEra Energy (NEE) is back on investor watchlists after outlining plans to restart the 615 MW Duane Arnold nuclear plant by early 2029, supported by federally guaranteed financing. NextEra Energy\u2019s Duane Arnold restart plan lands alongside its pending Dominion Energy merger and continued grid and renewables build out, and the stock\u2019s year to date share price return of 5.03% sits against a 3.36% total shareholder return over the past year. Spot 42 power...",
     "tag": "good",
     "title": "NextEra Energy (NEE) Is Back In Focus On Nuclear Restart And Valuation Debate",
-    "why": "It creates a new source of energy and revenue."
+    "why": "Restarting a power plant expands its energy business and revenue sources."
    },
    {
     "date": "2026-12-01",
     "link": "https://finance.yahoo.com/markets/stocks/articles/abercrombie-fitch-yeti-highlighted-zacks-063200222.html",
-    "plain": "",
+    "plain": "A clothing company and a cooler maker had updates on their sales and business costs.",
     "source": "Zacks",
     "summary": "ANF's earnings beat, raised full-year guidance and rising analyst estimates strengthen its growth outlook, while YETI faces demand and cost pressures.",
     "tag": "neutral",
     "title": "Abercrombie & Fitch and YETI have been highlighted as Zacks Bull and Bear of the Day",
-    "why": ""
-   },
-   {
-    "date": "2026-11-30",
-    "link": "https://247wallst.com/investing/2026/11/30/3-high-yield-dividend-stocks-you-can-still-buy-to-get-paid-before-christmas/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Three familiar December dividend payers just slammed the door on new buyers, but a different trio still lets you collect before Christmas. One brewer, one landlord, and one utility each carry a catch worth knowing before you buy.",
-    "tag": "neutral",
-    "title": "3 High-Yield Dividend Stocks You Can Still Buy to Get Paid Before Christmas",
-    "why": ""
-   },
-   {
-    "date": "2026-11-30",
-    "link": "https://finance.yahoo.com/energy/articles/nextera-nee-growing-without-selling-205856871.html",
-    "plain": "",
-    "source": "Insider Monkey",
-    "summary": "We recently published 10 Best Electricity Infrastructure Stocks to Buy for 2027, and NextEra Energy, Inc. (NYSE:NEE) ranked 9th on that list. The constraint on artificial intelligence has stopped being a question of chips and become a question of electricity. Companies building the next generation of computing capacity have the capital, the permits in many [\u2026]",
-    "tag": "neutral",
-    "title": "NextEra (NEE) Is Growing Without Selling More Electricity. How?",
-    "why": ""
-   },
-   {
-    "date": "2026-11-30",
-    "link": "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885/",
-    "plain": "NextEra and Dominion are making their final pitch for a merger to regulators in Virginia.",
-    "source": "Utility Dive",
-    "summary": "Dominion CEO Bob Blue said the companies have agreed to 50 out of 57 of the conditions proposed by SCC staff, but reject a majority-independent board. That \u201covershoots the mark,\u201d he said.",
-    "tag": "neutral",
-    "title": "Dominion and NextEra make final pitch on merger to Virginia regulators",
-    "why": "They are negotiating rules before the deal is approved."
-   },
-   {
-    "date": "2026-11-30",
-    "link": "https://finance.yahoo.com/energy/articles/nuclear-waste-hidden-opportunity-fuel-155900808.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "OKLO plans a 2027 nuclear fuel recycling pilot as it looks to turn spent fuel into a long-term supply source and earn revenue beyond electricity sales.",
-    "tag": "good",
-    "title": "Nuclear Waste: A Hidden Opportunity to Fuel OKLO's Growth",
-    "why": ""
+    "why": "This news is about retail companies, not NextEra."
    }
   ],
-  "overview": "NextEra Energy is making news by planning a nuclear power plant restart, working on a big merger, and growing despite limits on electricity sales."
+  "overview": "NextEra Energy is planning to restart a nuclear plant and is competing with other energy companies to power artificial intelligence data centers."
  },
- "news_fetched": "2026-12-01",
+ "news_fetched": "2026-12-02",
  "profile": {
   "beta": 0.6,
   "city": "Juno Beach",
   "country": "United States",
   "employees": 17400.0,
-  "forward_pe": 19.41965,
+  "forward_pe": 20.08756,
   "high_52w": 98.75,
   "industry": "Utilities - Regulated Electric",
   "long_name": "NextEra Energy, Inc.",
   "low_52w": 74.41,
-  "market_cap": 178271027200.0,
-  "pe": 15.315315,
+  "market_cap": 184091049984.0,
+  "pe": 15.815315,
   "profit_margin": 0.40370998,
   "quote_type": "EQUITY",
   "revenue": 28824999936.0,

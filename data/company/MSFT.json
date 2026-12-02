@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-01",
-   "link": "https://www.fool.com/investing/2026/12/01/own-nvidia-by-dec-2-to-qualify-for-its-dec-23-dividend-here-s-how-many-shares-you-d-need-for-usd1-000-in-yearly-dividends/",
-   "source": "Motley Fool",
-   "summary": "Nvidia\u2019s massive buyback program will be even more impactful now that Nvidia has sold off.",
-   "title": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends."
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/markets/options/articles/analysis-us-investors-seek-protection-100342777.html",
-   "source": "Reuters",
-   "summary": "By Laura Matthews NEW YORK, Dec 1 (Reuters) - With the US market long at the mercy of a handful of dominant tech firms, investors have been looking at creative ways to limit their losses during",
-   "title": "Analysis-US investors seek protection from market falls as tech risks multiply\u200b"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-apple-alleges-openai-085936455.html",
-   "source": "MT Newswires",
-   "summary": "Apple (AAPL) has identified at least 481 trade secrets it alleges were stolen by Microsoft-backed (M",
-   "title": "Market Chatter: Apple Alleges OpenAI Stole at Least 481 Trade Secrets"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-micron-065600496.html",
-   "source": "Zacks",
-   "summary": "MU, NVDA and MSFT stand out as profitable AI stocks with strong net income margins and significant expected earnings growth.",
-   "title": "Zacks.com featured highlights include Micron, NVIDIA and Microsoft"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/",
-   "source": "Motley Fool",
-   "summary": "One day makes a huge difference, but the real story is a bit more subtle.",
-   "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO"
-  },
-  {
-   "date": "2026-11-30",
-   "link": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html",
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
    "source": "Yahoo Finance Video",
-   "summary": "Theory Ventures founder Tomasz Tunguz sits down with Deirdre Bosa for a conversation about why GPU rental prices are on the rise as AI token costs decrease, hinting that oversupply conditions are likely taking hold.",
-   "title": "Is oversupply contributing to rising GPU prices, falling token costs?"
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year.",
+   "title": "What Warren Buffett knew that Jensen Huang still doesn't"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
+   "title": "Warren Buffett dies at 96: What the greatest investor taught us"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html",
+   "source": "Yahoo Finance",
+   "summary": "Microsoft CEO Satya Nadella honors Warren Buffett.",
+   "title": "Microsoft CEO Satya Nadella honors Warren Buffett"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://www.investors.com/research/microsoft-msft-stock-buy-now-december-2026/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "Microsoft stock is at risk of roundtripping recent gains as competition from Anthropic's Claude heats up.",
+   "title": "Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now?"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-gets-tough-reality-165742524.html",
+   "source": "GuruFocus.com",
+   "summary": "The analyst lowered earnings expectations following delays in IREN's Microsoft data center project but maintained a Buy rating.",
+   "title": "IREN stock gets a tough reality check from Wall Street"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://www.tikr.com/blog/nvidias-cfo-sees-no-sign-of-an-ai-capex-peak-the-buy-side-is-pricing-one-probably-in-2027?ref=yahoofinance&tlnk=yf-261202-c594v3c8",
+   "source": "TIKR",
+   "summary": "Key TakeawaysNvidia CFO Colette Kress said Tuesday there\u2019s \u201cno data\u201d showing AI spending will peak in 2027 or 2028. Bernstein\u2019s Stacy Rasgon says the buy side is already pricing a 2027 capex peak, and Nvidia trades at 10.",
+   "title": "Nvidia\u2019s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One \u201cProbably in 2027\u201d"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "5fe593e4e78e",
+  "digest": "a3f3f88d66a6",
   "items": [
    {
-    "date": "2026-12-01",
-    "link": "https://www.fool.com/investing/2026/12/01/own-nvidia-by-dec-2-to-qualify-for-its-dec-23-dividend-here-s-how-many-shares-you-d-need-for-usd1-000-in-yearly-dividends/",
-    "plain": "A financial article discusses buying shares of Nvidia to earn a yearly dividend payout.",
-    "source": "Motley Fool",
-    "summary": "Nvidia\u2019s massive buyback program will be even more impactful now that Nvidia has sold off.",
-    "tag": "neutral",
-    "title": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends.",
-    "why": "This news is about Nvidia, not Microsoft."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/markets/options/articles/analysis-us-investors-seek-protection-100342777.html",
-    "plain": "United States investors are looking for ways to protect their money from potential losses in big technology companies.",
-    "source": "Reuters",
-    "summary": "By Laura Matthews NEW YORK, Dec 1 (Reuters) - With the US market long at the mercy of a handful of dominant tech firms, investors have been looking at creative ways to limit their losses during",
-    "tag": "neutral",
-    "title": "Analysis-US investors seek protection from market falls as tech risks multiply\u200b",
-    "why": "Investors want protection from general tech market risks."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-apple-alleges-openai-085936455.html",
-    "plain": "Apple claims that OpenAI stole hundreds of trade secrets from them.",
-    "source": "MT Newswires",
-    "summary": "Apple (AAPL) has identified at least 481 trade secrets it alleges were stolen by Microsoft-backed (M",
-    "tag": "bad",
-    "title": "Market Chatter: Apple Alleges OpenAI Stole at Least 481 Trade Secrets",
-    "why": "Microsoft backs OpenAI, bringing legal risk to its partner."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-micron-065600496.html",
-    "plain": "Financial analysts highlight Microsoft as a profitable artificial intelligence stock with strong earnings growth.",
-    "source": "Zacks",
-    "summary": "MU, NVDA and MSFT stand out as profitable AI stocks with strong net income margins and significant expected earnings growth.",
-    "tag": "good",
-    "title": "Zacks.com featured highlights include Micron, NVIDIA and Microsoft",
-    "why": "High profit and earnings growth help the business."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/",
-    "plain": "An article compares how stock prices for major technology companies moved after an Anthropic public offering.",
-    "source": "Motley Fool",
-    "summary": "One day makes a huge difference, but the real story is a bit more subtle.",
-    "tag": "neutral",
-    "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
-    "why": "It only discusses stock price movements, not business operations."
-   },
-   {
-    "date": "2026-11-30",
-    "link": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html",
-    "plain": "Experts discuss how computer chip rental prices and artificial intelligence costs are changing.",
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
+    "plain": "",
     "source": "Yahoo Finance Video",
-    "summary": "Theory Ventures founder Tomasz Tunguz sits down with Deirdre Bosa for a conversation about why GPU rental prices are on the rise as AI token costs decrease, hinting that oversupply conditions are likely taking hold.",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year.",
     "tag": "neutral",
-    "title": "Is oversupply contributing to rising GPU prices, falling token costs?",
-    "why": "The general market trends do not directly mention Microsoft."
+    "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+    "why": ""
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
+    "tag": "neutral",
+    "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+    "why": ""
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html",
+    "plain": "Microsoft leader Satya Nadella publicly honored Warren Buffett after his passing.",
+    "source": "Yahoo Finance",
+    "summary": "Microsoft CEO Satya Nadella honors Warren Buffett.",
+    "tag": "neutral",
+    "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
+    "why": "This is a personal tribute with no business impact."
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://www.investors.com/research/microsoft-msft-stock-buy-now-december-2026/?src=A00220&yptr=yahoo",
+    "plain": "Microsoft faces new market pressure and strong competition from a rival artificial intelligence tool called Claude.",
+    "source": "Investor's Business Daily",
+    "summary": "Microsoft stock is at risk of roundtripping recent gains as competition from Anthropic's Claude heats up.",
+    "tag": "bad",
+    "title": "Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now?",
+    "why": "Stiff competition can hurt product sales and market share."
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-gets-tough-reality-165742524.html",
+    "plain": "An analyst lowered profit expectations because a Microsoft data center project with IREN was delayed.",
+    "source": "GuruFocus.com",
+    "summary": "The analyst lowered earnings expectations following delays in IREN's Microsoft data center project but maintained a Buy rating.",
+    "tag": "bad",
+    "title": "IREN stock gets a tough reality check from Wall Street",
+    "why": "Project delays slow down business growth and future earnings."
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://www.tikr.com/blog/nvidias-cfo-sees-no-sign-of-an-ai-capex-peak-the-buy-side-is-pricing-one-probably-in-2027?ref=yahoofinance&tlnk=yf-261202-c594v3c8",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysNvidia CFO Colette Kress said Tuesday there\u2019s \u201cno data\u201d showing AI spending will peak in 2027 or 2028. Bernstein\u2019s Stacy Rasgon says the buy side is already pricing a 2027 capex peak, and Nvidia trades at 10.",
+    "tag": "neutral",
+    "title": "Nvidia\u2019s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One \u201cProbably in 2027\u201d",
+    "why": ""
    }
   ],
-  "overview": "Microsoft is seen as a strong and profitable artificial intelligence company, though it is facing a legal claim regarding trade secrets from Apple."
+  "overview": "Microsoft's leader honored a famous investor who passed away, while a data center project faced delays and the company saw rising competition."
  },
- "news_fetched": "2026-12-01",
+ "news_fetched": "2026-12-02",
  "profile": {
   "beta": 1.045,
   "city": "Redmond",
   "country": "United States",
   "employees": 223000.0,
-  "forward_pe": 20.109123,
+  "forward_pe": 19.589884,
   "high_52w": 559.15,
   "industry": "Software - Infrastructure",
   "long_name": "Microsoft Corporation",
   "low_52w": 349.2,
-  "market_cap": 3618042019840.0,
-  "pe": 25.427977,
+  "market_cap": 3524620451840.0,
+  "pe": 24.771399,
   "profit_margin": 0.41169998,
   "quote_type": "EQUITY",
   "revenue": 346444988416.0,

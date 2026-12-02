@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/energy/articles/vistras-enphase-deal-strengthen-texas-140200577.html",
+   "source": "Zacks",
+   "summary": "VST's partnership with Enphase could expand its Texas home battery business, enhance retail offerings, strengthen grid reliability and support growth.",
+   "title": "Can Vistra's Enphase Deal Strengthen Its Texas Home Battery Business?"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://247wallst.com/investing/2026/12/02/spire-just-raised-its-dividend-for-the-24th-straight-year-these-4-utilities-stand-out-for-2027/",
+   "source": "24/7 Wall St.",
+   "summary": "Data centers are driving a surge in power demand, and regulators are letting utilities bill for it. But one of these four dividend payers runs a payout ratio that leaves little cushion, and another yields under 3%. Which earns a retiree's trust?",
+   "title": "Spire Just Raised Its Dividend for the 24th Straight Year. These 4 Utilities Stand Out for 2027"
+  },
+  {
+   "date": "2026-12-01",
+   "link": "https://www.trefis.com/stock/duk/articles/629998/own-duke-energy-for-income-debt-now-funds-it/2026-12-01",
+   "source": "Trefis",
+   "summary": "Duke Energy looks like a steady income stock. It yields 3.3% at the close on Monday, November 30, 2026, of $130.88, and it is building power supply for data centers. Yet its business did not bring in enough cash to cover its spending on new plants and power lines. That was true over the twelve months to September 30, 2026. So none of the $3.4 billion it paid in dividends came from cash the business had left over.",
+   "title": "Own Duke Energy For Income? Debt Now Funds It"
+  },
+  {
    "date": "2026-12-01",
    "link": "https://finance.yahoo.com/energy/articles/3-utility-stocks-tied-america-070728251.html",
    "source": "Simply Wall St.",
@@ -115,114 +136,93 @@
    "title": "How a 66-Year-Old Widow Can Turn a $700,000 Life Insurance Payout Into Monthly Dividend Income"
   },
   {
-   "date": "2026-11-29",
-   "link": "https://247wallst.com/investing/2026/11/29/heres-how-much-you-need-in-dividend-stocks-to-cover-5000-or-10000-in-annual-property-taxes/",
-   "source": "24/7 Wall St.",
-   "summary": "A paid-off house still sends a bill every year, and it never stops growing. Some dividend stocks can cover it with room to spare, but the cheapest route to that income carries a catch that could cost you more than the tax itself.",
-   "title": "Here\u2019s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes"
-  },
-  {
-   "date": "2026-11-28",
-   "link": "https://247wallst.com/personal-finance/2026/11/28/how-much-does-a-64-year-old-need-invested-to-replace-an-85000-salary-with-dividends/",
-   "source": "24/7 Wall St.",
-   "summary": "One simple equation decides whether your savings can replace your paycheck, and the answer swings by over a million dollars depending on the yield you chase. Social Security, taxes, and Medicare quietly rewrite the math before your final day of work.",
-   "title": "How Much Does a 64-Year-Old Need Invested to Replace an $85,000 Salary With Dividends?"
-  },
-  {
-   "date": "2026-11-27",
-   "link": "https://www.tikr.com/blog/how-many-shares-of-duke-energy-southern-company-or-wec-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261127-fmw4p5p7",
+   "date": "2026-11-30",
+   "link": "https://www.tikr.com/blog/duke-energy-or-essential-utilities-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261201-j9x5mqmg",
    "source": "TIKR",
-   "summary": "Key TakeawaysA hypothetical retiree would need about $364,600 of Duke Energy, $374,800 of Southern Company or $374,900 of WEC Energy Group to collect $1,000 a month in dividends at today\u2019s prices. All three cover their dividends comfortably, paying out 67% to 68% of normalized earnings in fiscal 2025, with Southern Company the least covered.",
-   "title": "How Many Shares of Duke Energy, Southern Company or WEC Energy Pay $1,000 a Month in Dividends?"
-  },
-  {
-   "date": "2026-11-26",
-   "link": "https://finance.yahoo.com/energy/articles/ppls-data-center-opportunities-support-154800809.html",
-   "source": "Zacks",
-   "summary": "PPL's expanding data center pipeline in Pennsylvania and Kentucky fuel infrastructure investments, rate-base expansion and long-term earnings growth.",
-   "title": "Can PPL's Data Center Opportunities Support Future Earnings Growth?"
+   "summary": "Key TakeawaysEssential Utilities raised its dividend 6. 7% a year from fiscal 2020 to fiscal 2025, compared with 2.",
+   "title": "Duke Energy or Essential Utilities: The One Dividend Stock I\u2019d Hold for the Next 10 Years"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "88c7a56e94bd",
+  "digest": "c2e28cf76a84",
   "items": [
+   {
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/energy/articles/vistras-enphase-deal-strengthen-texas-140200577.html",
+    "plain": "Another energy company is partnering to grow its home battery business and strengthen the power grid in Texas.",
+    "source": "Zacks",
+    "summary": "VST's partnership with Enphase could expand its Texas home battery business, enhance retail offerings, strengthen grid reliability and support growth.",
+    "tag": "neutral",
+    "title": "Can Vistra's Enphase Deal Strengthen Its Texas Home Battery Business?",
+    "why": "This news is about a different company, not Duke Energy."
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://247wallst.com/investing/2026/12/02/spire-just-raised-its-dividend-for-the-24th-straight-year-these-4-utilities-stand-out-for-2027/",
+    "plain": "Data centers are needing more power, and regulators are allowing utility companies to bill customers for this increased demand.",
+    "source": "24/7 Wall St.",
+    "summary": "Data centers are driving a surge in power demand, and regulators are letting utilities bill for it. But one of these four dividend payers runs a payout ratio that leaves little cushion, and another yields under 3%. Which earns a retiree's trust?",
+    "tag": "good",
+    "title": "Spire Just Raised Its Dividend for the 24th Straight Year. These 4 Utilities Stand Out for 2027",
+    "why": "Utilities can charge customers more to cover the costs of high power demand."
+   },
+   {
+    "date": "2026-12-01",
+    "link": "https://www.trefis.com/stock/duk/articles/629998/own-duke-energy-for-income-debt-now-funds-it/2026-12-01",
+    "plain": "Duke Energy pays regular cash rewards to its owners, but its business did not make enough cash to pay for new plants and power lines.",
+    "source": "Trefis",
+    "summary": "Duke Energy looks like a steady income stock. It yields 3.3% at the close on Monday, November 30, 2026, of $130.88, and it is building power supply for data centers. Yet its business did not bring in enough cash to cover its spending on new plants and power lines. That was true over the twelve months to September 30, 2026. So none of the $3.4 billion it paid in dividends came from cash the business had left over.",
+    "tag": "bad",
+    "title": "Own Duke Energy For Income? Debt Now Funds It",
+    "why": "Spending more cash than the business earns means using debt to pay rewards."
+   },
    {
     "date": "2026-12-01",
     "link": "https://finance.yahoo.com/energy/articles/3-utility-stocks-tied-america-070728251.html",
-    "plain": "A report looks at how major power grid upgrade plans by power companies can change their future earnings and cash flow.",
+    "plain": "Regulated power companies are spending billions on major grid overhauls, which can change their earnings and cash flow over time.",
     "source": "Simply Wall St.",
     "summary": "Electric utilities do not usually grab headlines, yet CMS Energy\u2019s more than $10b grid overhaul plan suddenly puts regulated power companies under a brighter spotlight. This kind of long term, regulator approved spending can reshape earnings profiles, cash flows and dividend potential, which means some stocks may quietly benefit while others fall behind. This article unpacks the story and highlights three utilities that appear particularly exposed to this shift in grid investment. The stocks...",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "3 Utility Stocks Tied To America\u2019s Next Big Grid Upgrade",
-    "why": "It is a general industry overview rather than specific company news."
+    "why": "Large spending projects reshape cash flow and earnings for power companies."
    },
    {
     "date": "2026-11-30",
     "link": "https://247wallst.com/personal-finance/2026/11/30/how-a-66-year-old-widow-can-turn-a-700000-life-insurance-payout-into-monthly-dividend-income/",
-    "plain": "An article offers retirement income advice on how a widow can use a life insurance payout for monthly cash.",
+    "plain": "An article discusses how a person can turn a life insurance payout into steady monthly income from dividends.",
     "source": "24/7 Wall St.",
     "summary": "A $700,000 check feels huge until it has to last 30 years on one Social Security income. The flashiest payout is rarely the safest, and a smaller monthly check may quietly win the long game.",
     "tag": "neutral",
     "title": "How a 66-Year-Old Widow Can Turn a $700,000 Life Insurance Payout Into Monthly Dividend Income",
-    "why": "It offers personal finance tips rather than business news."
+    "why": "This is general financial advice and does not mention Duke Energy."
    },
    {
-    "date": "2026-11-29",
-    "link": "https://247wallst.com/investing/2026/11/29/heres-how-much-you-need-in-dividend-stocks-to-cover-5000-or-10000-in-annual-property-taxes/",
-    "plain": "A financial guide explores using stock payouts to pay yearly property taxes on a paid-off home.",
-    "source": "24/7 Wall St.",
-    "summary": "A paid-off house still sends a bill every year, and it never stops growing. Some dividend stocks can cover it with room to spare, but the cheapest route to that income carries a catch that could cost you more than the tax itself.",
-    "tag": "neutral",
-    "title": "Here\u2019s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes",
-    "why": "It is general tax and investment advice for individuals."
-   },
-   {
-    "date": "2026-11-28",
-    "link": "https://247wallst.com/personal-finance/2026/11/28/how-much-does-a-64-year-old-need-invested-to-replace-an-85000-salary-with-dividends/",
-    "plain": "An analysis calculates how much money a person needs saved to replace a salary using stock payouts.",
-    "source": "24/7 Wall St.",
-    "summary": "One simple equation decides whether your savings can replace your paycheck, and the answer swings by over a million dollars depending on the yield you chase. Social Security, taxes, and Medicare quietly rewrite the math before your final day of work.",
-    "tag": "neutral",
-    "title": "How Much Does a 64-Year-Old Need Invested to Replace an $85,000 Salary With Dividends?",
-    "why": "It focuses on personal retirement math rather than company operations."
-   },
-   {
-    "date": "2026-11-27",
-    "link": "https://www.tikr.com/blog/how-many-shares-of-duke-energy-southern-company-or-wec-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261127-fmw4p5p7",
-    "plain": "Calculations show how much money a retiree needs invested in Duke Energy to collect one thousand dollars a month in cash payments.",
+    "date": "2026-11-30",
+    "link": "https://www.tikr.com/blog/duke-energy-or-essential-utilities-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261201-j9x5mqmg",
+    "plain": "An analysis compares the dividend growth rates of Essential Utilities and Duke Energy over several years.",
     "source": "TIKR",
-    "summary": "Key TakeawaysA hypothetical retiree would need about $364,600 of Duke Energy, $374,800 of Southern Company or $374,900 of WEC Energy Group to collect $1,000 a month in dividends at today\u2019s prices. All three cover their dividends comfortably, paying out 67% to 68% of normalized earnings in fiscal 2025, with Southern Company the least covered.",
+    "summary": "Key TakeawaysEssential Utilities raised its dividend 6. 7% a year from fiscal 2020 to fiscal 2025, compared with 2.",
     "tag": "neutral",
-    "title": "How Many Shares of Duke Energy, Southern Company or WEC Energy Pay $1,000 a Month in Dividends?",
-    "why": "It highlights investor math and steady dividend coverage without changing business operations."
-   },
-   {
-    "date": "2026-11-26",
-    "link": "https://finance.yahoo.com/energy/articles/ppls-data-center-opportunities-support-154800809.html",
-    "plain": "PPL is growing its data center pipeline in certain states to support long term earnings growth.",
-    "source": "Zacks",
-    "summary": "PPL's expanding data center pipeline in Pennsylvania and Kentucky fuel infrastructure investments, rate-base expansion and long-term earnings growth.",
-    "tag": "neutral",
-    "title": "Can PPL's Data Center Opportunities Support Future Earnings Growth?",
-    "why": "The news is about a different energy company, not Duke Energy."
+    "title": "Duke Energy or Essential Utilities: The One Dividend Stock I\u2019d Hold for the Next 10 Years",
+    "why": "Comparing past dividend growth rates is informational rather than directly changing business operations."
    }
   ],
-  "overview": "Recent news discusses Duke Energy in the context of general retirement income strategies and the amount of stock needed to generate steady cash payments."
+  "overview": "Recent news discusses Duke Energy alongside other utility companies, noting that it pays dividends and builds power for data centers, but currently spends more cash than it earns."
  },
- "news_fetched": "2026-12-01",
+ "news_fetched": "2026-12-02",
  "profile": {
   "beta": 0.308,
   "city": "Charlotte",
   "country": "United States",
   "employees": 26441.0,
-  "forward_pe": 18.261503,
+  "forward_pe": 18.35359,
   "high_52w": 134.49,
   "industry": "Utilities - Regulated Electric",
   "long_name": "Duke Energy Corporation",
   "low_52w": 112.4,
-  "market_cap": 102048227328.0,
-  "pe": 19.190617,
+  "market_cap": 102562824192.0,
+  "pe": 19.287388,
   "profit_margin": 0.16158001,
   "quote_type": "EQUITY",
   "revenue": 33365000192.0,
