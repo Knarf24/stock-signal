@@ -20,11 +20,32 @@
  },
  "news": [
   {
+   "date": "2026-12-03",
+   "link": "https://www.trefis.com/stock/aal/articles/630936/what-could-lift-american-airlines-stock-to-17/2026-12-03",
+   "source": "Trefis",
+   "summary": "American Airlines stock fell about 11% over the past year, while the S&P 500 rose about 10%. Management has said a big jump in fuel prices more than offset strong sales in the quarter that ended in September, and fuel is out of its hands. How American sells the front of its planes is not, and that is where a lift for the stock could start. So how much of the business sits up front.",
+   "title": "What Could Lift American Airlines Stock To $17?"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-american-airlines-aal-dipped-221502501.html",
+   "source": "Zacks",
+   "summary": "In the most recent trading session, American Airlines (AAL) closed at $12.45, indicating a -1.11% shift from the previous trading day.",
+   "title": "Why American Airlines (AAL) Dipped More Than Broader Market Today"
+  },
+  {
    "date": "2026-12-02",
    "link": "https://www.trefis.com/stock/aal/articles/630524/what-could-send-american-airlines-stock-higher/2026-12-02",
    "source": "Trefis",
    "summary": "If you own American Airlines stock or are weighing it, the question is what could lift it meaningfully from here. The shares closed at $12.59 on Tuesday, December 1, about 31% below their highest close of the past year. The hard part is that American is selling a lot more and keeping almost none of it. Sales rose about 19% from a year earlier in the quarter ended September, yet the airline still lost about $270 million. Its best chance of changing that sits at the front of the plane, and the que",
    "title": "What Could Send American Airlines Stock Higher?"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153026697.html",
+   "source": "Associated Press",
+   "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  V 299,570,976 0.",
+   "title": "BC-Most Active Stocks"
   },
   {
    "date": "2026-12-01",
@@ -39,108 +60,87 @@
    "source": "Zacks",
    "summary": "AAL's partnership with Israir could give travelers from Tel Aviv more connecting options through New York as daily JFK flights resume in March 2027.",
    "title": "American Airlines and Israir Partner to Expand US-Israel Connectivity"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018148.html",
-   "source": "Associated Press",
-   "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  Tempest Therapeutics Inc.",
-   "title": "BC-Most Active Stocks"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-turns-bullish-major-111615560.html",
-   "source": "GuruFocus.com",
-   "summary": "A remarkable business turnaround is catching Wall Street's attention.",
-   "title": "Bank of America Turns Bullish on Major Airline Stock"
-  },
-  {
-   "date": "2026-11-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jetblues-eps-estimates-southbound-avoid-155700751.html",
-   "source": "Zacks",
-   "summary": "JBLU faces declining earnings estimates, rising operating costs and mounting financial pressures. Can its attractive valuation and turnaround efforts help?",
-   "title": "JetBlue's EPS Estimates Southbound: Should You Avoid the Stock?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "5568ff3cd67d",
+  "digest": "31eace3f1530",
   "items": [
+   {
+    "date": "2026-12-03",
+    "link": "https://www.trefis.com/stock/aal/articles/630936/what-could-lift-american-airlines-stock-to-17/2026-12-03",
+    "plain": "High fuel prices wiped out strong sales in the recent quarter, but improving how front cabin seats are sold could help.",
+    "source": "Trefis",
+    "summary": "American Airlines stock fell about 11% over the past year, while the S&P 500 rose about 10%. Management has said a big jump in fuel prices more than offset strong sales in the quarter that ended in September, and fuel is out of its hands. How American sells the front of its planes is not, and that is where a lift for the stock could start. So how much of the business sits up front.",
+    "tag": "mixed",
+    "title": "What Could Lift American Airlines Stock To $17?",
+    "why": "Higher ticket sales help, but fuel costs reduce profits."
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-american-airlines-aal-dipped-221502501.html",
+    "plain": "The price of one share of American Airlines stock dropped a little over one percent in a single day.",
+    "source": "Zacks",
+    "summary": "In the most recent trading session, American Airlines (AAL) closed at $12.45, indicating a -1.11% shift from the previous trading day.",
+    "tag": "neutral",
+    "title": "Why American Airlines (AAL) Dipped More Than Broader Market Today",
+    "why": "Daily price moves do not change underlying business operations."
+   },
    {
     "date": "2026-12-02",
     "link": "https://www.trefis.com/stock/aal/articles/630524/what-could-send-american-airlines-stock-higher/2026-12-02",
-    "plain": "American Airlines is selling more tickets, but keeping almost no profit.",
+    "plain": "Ticket sales rose nineteen percent compared to last year, but high expenses mean the airline kept very little money.",
     "source": "Trefis",
     "summary": "If you own American Airlines stock or are weighing it, the question is what could lift it meaningfully from here. The shares closed at $12.59 on Tuesday, December 1, about 31% below their highest close of the past year. The hard part is that American is selling a lot more and keeping almost none of it. Sales rose about 19% from a year earlier in the quarter ended September, yet the airline still lost about $270 million. Its best chance of changing that sits at the front of the plane, and the que",
     "tag": "bad",
     "title": "What Could Send American Airlines Stock Higher?",
-    "why": "High sales fail to translate into earnings."
+    "why": "Growing sales do not help if costs erase all profit."
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153026697.html",
+    "plain": "American Airlines was listed among the most actively traded stocks on the stock exchange.",
+    "source": "Associated Press",
+    "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  V 299,570,976 0.",
+    "tag": "neutral",
+    "title": "BC-Most Active Stocks",
+    "why": "Trading activity alone does not change how the airline operates."
    },
    {
     "date": "2026-12-01",
     "link": "https://www.trefis.com/stock/aal/articles/630158/is-american-airlines-next-big-thing-already-here/2026-12-01",
-    "plain": "Ticket sales rose nineteen percent from last year, but the airline lost two hundred seventy million dollars.",
+    "plain": "Even though ticket sales went up nineteen percent, the airline lost two hundred seventy million dollars in the quarter.",
     "source": "Trefis",
     "summary": "American Airlines is selling more tickets at higher prices, yet it is losing money. Sales rose about 19% from a year earlier in the quarter ended September, but the airline still posted a net loss of about $270 million. The stock closed at $12.85 on Monday, close to 30% below its highest close of the past year. A meaningfully higher price rests on one change inside its planes, and on a cost it cannot control. So what is that change, and is it working.",
     "tag": "bad",
     "title": "Is American Airlines' Next Big Thing Already Here?",
-    "why": "The company is losing money despite higher sales."
+    "why": "Losing money hurts the company's financial health."
    },
    {
     "date": "2026-12-01",
     "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-israir-partner-expand-173300110.html",
-    "plain": "American Airlines partnered with Israir to give travelers more connecting options between New York and Tel Aviv.",
+    "plain": "American Airlines partnered with Israir to give travelers more connecting options between Tel Aviv and New York starting in March 2027.",
     "source": "Zacks",
     "summary": "AAL's partnership with Israir could give travelers from Tel Aviv more connecting options through New York as daily JFK flights resume in March 2027.",
     "tag": "good",
     "title": "American Airlines and Israir Partner to Expand US-Israel Connectivity",
-    "why": "It expands travel routes for customers."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018148.html",
-    "plain": "",
-    "source": "Associated Press",
-    "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  Tempest Therapeutics Inc.",
-    "tag": "neutral",
-    "title": "BC-Most Active Stocks",
-    "why": ""
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-turns-bullish-major-111615560.html",
-    "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "A remarkable business turnaround is catching Wall Street's attention.",
-    "tag": "neutral",
-    "title": "Bank of America Turns Bullish on Major Airline Stock",
-    "why": ""
-   },
-   {
-    "date": "2026-11-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jetblues-eps-estimates-southbound-avoid-155700751.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "JBLU faces declining earnings estimates, rising operating costs and mounting financial pressures. Can its attractive valuation and turnaround efforts help?",
-    "tag": "neutral",
-    "title": "JetBlue's EPS Estimates Southbound: Should You Avoid the Stock?",
-    "why": ""
+    "why": "New airline partnerships can attract more customers and boost travel options."
    }
   ],
-  "overview": "Recent news shows American Airlines is selling more tickets but still losing money, while partnering with Israir to offer more travel options."
+  "overview": "Recent news shows American Airlines is selling more tickets and bringing in higher sales, but high fuel costs and expenses are eating up profits. At the same time, the airline is teaming up with Israir to offer more travel connections."
  },
- "news_fetched": "2026-12-02",
+ "news_fetched": "2026-12-03",
  "profile": {
   "beta": 1.447,
   "city": "Fort Worth",
   "country": "United States",
   "employees": 141100.0,
-  "forward_pe": 11.499617,
+  "forward_pe": 11.540547,
   "high_52w": 18.79,
   "industry": "Airlines",
   "long_name": "American Airlines Group Inc.",
   "low_52w": 10.09,
-  "market_cap": 8246286336.0,
+  "market_cap": 8315861504.0,
   "profit_margin": -0.00789,
   "quote_type": "EQUITY",
   "revenue": 60980998144.0,

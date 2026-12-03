@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/energy/articles/vistras-enphase-deal-strengthen-texas-140200577.html",
-   "source": "Zacks",
-   "summary": "VST's partnership with Enphase could expand its Texas home battery business, enhance retail offerings, strengthen grid reliability and support growth.",
-   "title": "Can Vistra's Enphase Deal Strengthen Its Texas Home Battery Business?"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://247wallst.com/investing/2026/12/02/spire-just-raised-its-dividend-for-the-24th-straight-year-these-4-utilities-stand-out-for-2027/",
-   "source": "24/7 Wall St.",
-   "summary": "Data centers are driving a surge in power demand, and regulators are letting utilities bill for it. But one of these four dividend payers runs a payout ratio that leaves little cushion, and another yields under 3%. Which earns a retiree's trust?",
-   "title": "Spire Just Raised Its Dividend for the 24th Straight Year. These 4 Utilities Stand Out for 2027"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://www.trefis.com/stock/duk/articles/629998/own-duke-energy-for-income-debt-now-funds-it/2026-12-01",
-   "source": "Trefis",
-   "summary": "Duke Energy looks like a steady income stock. It yields 3.3% at the close on Monday, November 30, 2026, of $130.88, and it is building power supply for data centers. Yet its business did not bring in enough cash to cover its spending on new plants and power lines. That was true over the twelve months to September 30, 2026. So none of the $3.4 billion it paid in dividends came from cash the business had left over.",
-   "title": "Own Duke Energy For Income? Debt Now Funds It"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/energy/articles/3-utility-stocks-tied-america-070728251.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/energy/articles/could-duke-energy-duk-secure-211515603.html",
    "source": "Simply Wall St.",
-   "summary": "Electric utilities do not usually grab headlines, yet CMS Energy\u2019s more than $10b grid overhaul plan suddenly puts regulated power companies under a brighter spotlight. This kind of long term, regulator approved spending can reshape earnings profiles, cash flows and dividend potential, which means some stocks may quietly benefit while others fall behind. This article unpacks the story and highlights three utilities that appear particularly exposed to this shift in grid investment. The stocks...",
-   "title": "3 Utility Stocks Tied To America\u2019s Next Big Grid Upgrade"
+   "summary": "Duke Energy (NYSE:DUK) has applied for a 20 year operating license extension for the Brunswick Nuclear Plant in North Carolina. The extension would keep the twin unit facility supplying electricity to one of the state's fastest growing regions into the 2050s. Duke Energy plans to increase Brunswick's output as part of the filing, targeting more reliable and cost focused power for the grid. The move to extend Brunswick's license to the 2050s sits alongside wider themes emerging from Duke...",
+   "title": "What Could Duke Energy (DUK) Secure With A 20 Year Brunswick Extension?"
   },
   {
-   "date": "2026-11-30",
-   "link": "https://247wallst.com/personal-finance/2026/11/30/how-a-66-year-old-widow-can-turn-a-700000-life-insurance-payout-into-monthly-dividend-income/",
-   "source": "24/7 Wall St.",
-   "summary": "A $700,000 check feels huge until it has to last 30 years on one Social Security income. The flashiest payout is rarely the safest, and a smaller monthly check may quietly win the long game.",
-   "title": "How a 66-Year-Old Widow Can Turn a $700,000 Life Insurance Payout Into Monthly Dividend Income"
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/aep-stands-top-defensive-utility-143954533.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- The best fit for a choppy market is American Electric Power (AEP). It combines low volatility, regulated revenue, a 3.0% dividend yield, and 9.0% analyst-target upside.",
+   "title": "AEP stands out as the top defensive utility in a choppy market"
   },
   {
-   "date": "2026-11-30",
-   "link": "https://www.tikr.com/blog/duke-energy-or-essential-utilities-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261201-j9x5mqmg",
-   "source": "TIKR",
-   "summary": "Key TakeawaysEssential Utilities raised its dividend 6. 7% a year from fiscal 2020 to fiscal 2025, compared with 2.",
-   "title": "Duke Energy or Essential Utilities: The One Dividend Stock I\u2019d Hold for the Next 10 Years"
+   "date": "2026-12-03",
+   "link": "https://www.barchart.com/story/news/9119832/is-duke-energy-stock-outperforming-the-dow",
+   "source": "Barchart",
+   "summary": "Duke Energy has outperformed the Dow over the past year, and analysts are moderately optimistic about the stock\u2019s prospects.",
+   "title": "Is Duke Energy Stock Outperforming the Dow?"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/energy/articles/duke-energy-seeks-20-extension-025000822.html",
+   "source": "Oilprice.com",
+   "summary": "Duke Energy is seeking to extend the operating life of its 1.9 GW North Carolina nuclear power plant into the 2050s as electricity demand grows.",
+   "title": "Duke Energy Seeks 20-Year Extension for Brunswick Nuclear Plant"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/energy/articles/exclusive-duke-moves-extend-life-184626332.html",
+   "source": "Reuters",
+   "summary": "By Laila Kearney NEW YORK, Dec 2 (Reuters) - Duke Energy has asked regulators to extend the operating life of one of its North Carolina nuclear power plants for another 20 years, the company told",
+   "title": "Exclusive-Duke moves to extend life of North Carolina nuclear power plant by 20 years"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://finance.yahoo.com/real-estate/articles/awks-unit-gets-rate-hike-164500550.html",
+   "source": "Zacks",
+   "summary": "AWK's Illinois unit secures a rate hike to support $577 million in infrastructure investments, reinforcing its long-term growth and cost recovery strategy.",
+   "title": "AWK's Unit Gets Rate Hike Nod to Support Infrastructure Investments"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c2e28cf76a84",
+  "digest": "5b0ea5a95a6d",
   "items": [
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/energy/articles/vistras-enphase-deal-strengthen-texas-140200577.html",
-    "plain": "Another energy company is partnering to grow its home battery business and strengthen the power grid in Texas.",
-    "source": "Zacks",
-    "summary": "VST's partnership with Enphase could expand its Texas home battery business, enhance retail offerings, strengthen grid reliability and support growth.",
-    "tag": "neutral",
-    "title": "Can Vistra's Enphase Deal Strengthen Its Texas Home Battery Business?",
-    "why": "This news is about a different company, not Duke Energy."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://247wallst.com/investing/2026/12/02/spire-just-raised-its-dividend-for-the-24th-straight-year-these-4-utilities-stand-out-for-2027/",
-    "plain": "Data centers are needing more power, and regulators are allowing utility companies to bill customers for this increased demand.",
-    "source": "24/7 Wall St.",
-    "summary": "Data centers are driving a surge in power demand, and regulators are letting utilities bill for it. But one of these four dividend payers runs a payout ratio that leaves little cushion, and another yields under 3%. Which earns a retiree's trust?",
-    "tag": "good",
-    "title": "Spire Just Raised Its Dividend for the 24th Straight Year. These 4 Utilities Stand Out for 2027",
-    "why": "Utilities can charge customers more to cover the costs of high power demand."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://www.trefis.com/stock/duk/articles/629998/own-duke-energy-for-income-debt-now-funds-it/2026-12-01",
-    "plain": "Duke Energy pays regular cash rewards to its owners, but its business did not make enough cash to pay for new plants and power lines.",
-    "source": "Trefis",
-    "summary": "Duke Energy looks like a steady income stock. It yields 3.3% at the close on Monday, November 30, 2026, of $130.88, and it is building power supply for data centers. Yet its business did not bring in enough cash to cover its spending on new plants and power lines. That was true over the twelve months to September 30, 2026. So none of the $3.4 billion it paid in dividends came from cash the business had left over.",
-    "tag": "bad",
-    "title": "Own Duke Energy For Income? Debt Now Funds It",
-    "why": "Spending more cash than the business earns means using debt to pay rewards."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/energy/articles/3-utility-stocks-tied-america-070728251.html",
-    "plain": "Regulated power companies are spending billions on major grid overhauls, which can change their earnings and cash flow over time.",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/energy/articles/could-duke-energy-duk-secure-211515603.html",
+    "plain": "Duke Energy applied for a twenty year license extension for a nuclear plant in North Carolina to supply electricity into the 2050s.",
     "source": "Simply Wall St.",
-    "summary": "Electric utilities do not usually grab headlines, yet CMS Energy\u2019s more than $10b grid overhaul plan suddenly puts regulated power companies under a brighter spotlight. This kind of long term, regulator approved spending can reshape earnings profiles, cash flows and dividend potential, which means some stocks may quietly benefit while others fall behind. This article unpacks the story and highlights three utilities that appear particularly exposed to this shift in grid investment. The stocks...",
-    "tag": "mixed",
-    "title": "3 Utility Stocks Tied To America\u2019s Next Big Grid Upgrade",
-    "why": "Large spending projects reshape cash flow and earnings for power companies."
+    "summary": "Duke Energy (NYSE:DUK) has applied for a 20 year operating license extension for the Brunswick Nuclear Plant in North Carolina. The extension would keep the twin unit facility supplying electricity to one of the state's fastest growing regions into the 2050s. Duke Energy plans to increase Brunswick's output as part of the filing, targeting more reliable and cost focused power for the grid. The move to extend Brunswick's license to the 2050s sits alongside wider themes emerging from Duke...",
+    "tag": "good",
+    "title": "What Could Duke Energy (DUK) Secure With A 20 Year Brunswick Extension?",
+    "why": "It secures long-term power generation for a growing region."
    },
    {
-    "date": "2026-11-30",
-    "link": "https://247wallst.com/personal-finance/2026/11/30/how-a-66-year-old-widow-can-turn-a-700000-life-insurance-payout-into-monthly-dividend-income/",
-    "plain": "An article discusses how a person can turn a life insurance payout into steady monthly income from dividends.",
-    "source": "24/7 Wall St.",
-    "summary": "A $700,000 check feels huge until it has to last 30 years on one Social Security income. The flashiest payout is rarely the safest, and a smaller monthly check may quietly win the long game.",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/aep-stands-top-defensive-utility-143954533.html",
+    "plain": "Another utility company called American Electric Power is highlighted as a top defensive choice in a choppy market.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- The best fit for a choppy market is American Electric Power (AEP). It combines low volatility, regulated revenue, a 3.0% dividend yield, and 9.0% analyst-target upside.",
     "tag": "neutral",
-    "title": "How a 66-Year-Old Widow Can Turn a $700,000 Life Insurance Payout Into Monthly Dividend Income",
-    "why": "This is general financial advice and does not mention Duke Energy."
+    "title": "AEP stands out as the top defensive utility in a choppy market",
+    "why": "This news is about a different company."
    },
    {
-    "date": "2026-11-30",
-    "link": "https://www.tikr.com/blog/duke-energy-or-essential-utilities-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261201-j9x5mqmg",
-    "plain": "An analysis compares the dividend growth rates of Essential Utilities and Duke Energy over several years.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysEssential Utilities raised its dividend 6. 7% a year from fiscal 2020 to fiscal 2025, compared with 2.",
+    "date": "2026-12-03",
+    "link": "https://www.barchart.com/story/news/9119832/is-duke-energy-stock-outperforming-the-dow",
+    "plain": "Duke Energy has performed better than the Dow Jones index over the past year.",
+    "source": "Barchart",
+    "summary": "Duke Energy has outperformed the Dow over the past year, and analysts are moderately optimistic about the stock\u2019s prospects.",
     "tag": "neutral",
-    "title": "Duke Energy or Essential Utilities: The One Dividend Stock I\u2019d Hold for the Next 10 Years",
-    "why": "Comparing past dividend growth rates is informational rather than directly changing business operations."
+    "title": "Is Duke Energy Stock Outperforming the Dow?",
+    "why": "Past stock market performance does not change business operations."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/energy/articles/duke-energy-seeks-20-extension-025000822.html",
+    "plain": "Duke Energy is seeking a twenty year extension for its North Carolina nuclear plant to help handle growing electricity demand.",
+    "source": "Oilprice.com",
+    "summary": "Duke Energy is seeking to extend the operating life of its 1.9 GW North Carolina nuclear power plant into the 2050s as electricity demand grows.",
+    "tag": "good",
+    "title": "Duke Energy Seeks 20-Year Extension for Brunswick Nuclear Plant",
+    "why": "It helps meet rising customer demand for electricity."
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/energy/articles/exclusive-duke-moves-extend-life-184626332.html",
+    "plain": "Duke Energy asked regulators to extend the life of a North Carolina nuclear power plant for another twenty years.",
+    "source": "Reuters",
+    "summary": "By Laila Kearney NEW YORK, Dec 2 (Reuters) - Duke Energy has asked regulators to extend the operating life of one of its North Carolina nuclear power plants for another 20 years, the company told",
+    "tag": "good",
+    "title": "Exclusive-Duke moves to extend life of North Carolina nuclear power plant by 20 years",
+    "why": "It keeps the power plant running longer."
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://finance.yahoo.com/real-estate/articles/awks-unit-gets-rate-hike-164500550.html",
+    "plain": "A different water company unit received approval to raise its rates to support infrastructure investments.",
+    "source": "Zacks",
+    "summary": "AWK's Illinois unit secures a rate hike to support $577 million in infrastructure investments, reinforcing its long-term growth and cost recovery strategy.",
+    "tag": "neutral",
+    "title": "AWK's Unit Gets Rate Hike Nod to Support Infrastructure Investments",
+    "why": "This news is about a different company."
    }
   ],
-  "overview": "Recent news discusses Duke Energy alongside other utility companies, noting that it pays dividends and builds power for data centers, but currently spends more cash than it earns."
+  "overview": "Duke Energy is asking to extend the operating license for its North Carolina nuclear power plant by twenty years to supply more electricity."
  },
- "news_fetched": "2026-12-02",
+ "news_fetched": "2026-12-03",
  "profile": {
   "beta": 0.308,
   "city": "Charlotte",
   "country": "United States",
   "employees": 26441.0,
-  "forward_pe": 18.35359,
+  "forward_pe": 18.323477,
   "high_52w": 134.49,
   "industry": "Utilities - Regulated Electric",
   "long_name": "Duke Energy Corporation",
   "low_52w": 112.4,
-  "market_cap": 102562824192.0,
-  "pe": 19.287388,
+  "market_cap": 102414688256.0,
+  "pe": 19.203217,
   "profit_margin": 0.16158001,
   "quote_type": "EQUITY",
   "revenue": 33365000192.0,

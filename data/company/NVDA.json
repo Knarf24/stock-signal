@@ -79,6 +79,10 @@
   [
    "2026-09-10",
    0.25
+  ],
+  [
+   "2026-12-02",
+   0.25
   ]
  ],
  "explain": {
@@ -101,128 +105,128 @@
  },
  "news": [
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html",
    "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Amazon's (AMZN) blossoming AI chip business and whether it can become a legitimate competitor to Nvidia (NVDA).",
-   "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google"
+   "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nDeirdre Bosa takes a closer look at Huang's public statement about computers loaded with Nvidia chips being smuggled into China.",
+   "title": "What to make of Jensen Huang's admission on Chinese smuggling"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
    "source": "Yahoo Finance",
-   "summary": "Chipmakers are building AI models, cloud providers are designing chips, and chatbot makers are getting into gadgets. The same companies increasingly compete and do business with one another, sometimes in the same market.",
-   "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart"
+   "summary": "Nvidia says CEO Jensen Huang showed his commitment to national security during the his testimony before the Senate Banking Committee.",
+   "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html",
    "source": "Yahoo Finance",
-   "summary": "Tesla has held talks with Intel about making its AI chips if Terafab, Tesla's joint chipmaking project with SpaceX, falls behind schedule, The Information reported.",
-   "title": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says"
+   "summary": "Nvidia CEO Jensen Huang saw 'no red flags' with Megaspeed. Senators weren't buying it.",
+   "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/video/what-nvidias-jensen-huang-can-learn-from-warren-buffett-about-succession-planning-155130063.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
    "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi explores the very different approaches that legendary investor and founder of Berkshire Hathaway (BRK-B, BRK-A) Warren Buffett and Nvidia (NVDA) CEO Jensen Huang have taken to succession planning.",
-   "title": "What Nvidia's Jensen Huang can learn from Warren Buffett about succession planning"
+   "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.\n\n0:00 \u2013 What we learned from Jensen's three-hour Senate hearing1:39 \u2013 Sozzi: \"This is not Nvidia six months ago\"3:32 \u2013 Two disconnects: \"we moved too fast\" and know-your-customer rules4:31 \u2013 The security clearance Jensen didn't disclose6:01 \u2013 Not reading the room: the GTC \"sorry I was gone\" joke8:07 \u2013",
+   "title": "Jensen's rough Senate hearing: What it means for Nvidia stock"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year.",
-   "title": "What Warren Buffett knew that Jensen Huang still doesn't"
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html",
+   "source": "Yahoo Finance",
+   "summary": "Nvidia CEO Jensen Huang faced sharp questions from members of the Senate Banking Committee Thursday.",
+   "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/video/why-jensen-huangs-2-main-defenses-dont-really-add-up-192432991.html",
    "source": "Yahoo Finance Video",
-   "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
-   "title": "Warren Buffett dies at 96: What the greatest investor taught us"
+   "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nYahoo Finance Breaking Business News Reporter Jake Conley outlines two key disconnects he noticed in Huang's testimony.",
+   "title": "Why Jensen Huang's 2 main defenses don't really add up"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "a15866a8e2db",
+  "digest": "b9e0f910c958",
   "items": [
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html",
-    "plain": "Amazon is growing its own artificial intelligence chip business, which could become a major competitor to Nvidia.",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html",
+    "plain": "Nvidia leader Jensen Huang spoke to senators about rules for sending computer chips abroad and chip smuggling into China.",
     "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Amazon's (AMZN) blossoming AI chip business and whether it can become a legitimate competitor to Nvidia (NVDA).",
-    "tag": "bad",
-    "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
-    "why": "More strong competitors reduce Nvidia's market share."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html",
-    "plain": "Tech companies are increasingly competing and doing business with each other in the same markets.",
-    "source": "Yahoo Finance",
-    "summary": "Chipmakers are building AI models, cloud providers are designing chips, and chatbot makers are getting into gadgets. The same companies increasingly compete and do business with one another, sometimes in the same market.",
+    "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nDeirdre Bosa takes a closer look at Huang's public statement about computers loaded with Nvidia chips being smuggled into China.",
     "tag": "mixed",
-    "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart",
-    "why": "Partners can quickly turn into tough rivals."
+    "title": "What to make of Jensen Huang's admission on Chinese smuggling",
+    "why": "It shows rule compliance challenges in foreign markets."
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html",
-    "plain": "Tesla talked with Intel about making its artificial intelligence chips if its own project falls behind.",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
+    "plain": "Nvidia stated that the leader's congressional testimony proves the company cares about national security.",
     "source": "Yahoo Finance",
-    "summary": "Tesla has held talks with Intel about making its AI chips if Terafab, Tesla's joint chipmaking project with SpaceX, falls behind schedule, The Information reported.",
-    "tag": "neutral",
-    "title": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
-    "why": "This involves other companies and does not directly affect Nvidia."
+    "summary": "Nvidia says CEO Jensen Huang showed his commitment to national security during the his testimony before the Senate Banking Committee.",
+    "tag": "good",
+    "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
+    "why": "It supports trust with government officials."
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/video/what-nvidias-jensen-huang-can-learn-from-warren-buffett-about-succession-planning-155130063.html",
-    "plain": "Experts are comparing the leadership plans of Nvidia's boss with those of Warren Buffett.",
-    "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi explores the very different approaches that legendary investor and founder of Berkshire Hathaway (BRK-B, BRK-A) Warren Buffett and Nvidia (NVDA) CEO Jensen Huang have taken to succession planning.",
-    "tag": "neutral",
-    "title": "What Nvidia's Jensen Huang can learn from Warren Buffett about succession planning",
-    "why": "Discusses leadership styles without changing the business."
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html",
+    "plain": "Senators doubted the leader's claim that he saw no red flags regarding Megaspeed.",
+    "source": "Yahoo Finance",
+    "summary": "Nvidia CEO Jensen Huang saw 'no red flags' with Megaspeed. Senators weren't buying it.",
+    "tag": "bad",
+    "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
+    "why": "Lawmakers are skeptical of company practices."
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
-    "plain": "Financial commentators are sharing advice from the late Warren Buffett and discussing market trends.",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+    "plain": "The leader spent three hours answering questions from a Senate panel while the share price dropped.",
     "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year.",
-    "tag": "neutral",
-    "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-    "why": "Offers general commentary rather than direct business changes."
+    "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.\n\n0:00 \u2013 What we learned from Jensen's three-hour Senate hearing1:39 \u2013 Sozzi: \"This is not Nvidia six months ago\"3:32 \u2013 Two disconnects: \"we moved too fast\" and know-your-customer rules4:31 \u2013 The security clearance Jensen didn't disclose6:01 \u2013 Not reading the room: the GTC \"sorry I was gone\" joke8:07 \u2013",
+    "tag": "bad",
+    "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+    "why": "Government scrutiny creates negative public attention."
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
-    "plain": "Famous investor Warren Buffett has died at age ninety-six, leading to reflections on his investing legacy.",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html",
+    "plain": "The leader faced difficult questions from members of the Senate Banking Committee.",
+    "source": "Yahoo Finance",
+    "summary": "Nvidia CEO Jensen Huang faced sharp questions from members of the Senate Banking Committee Thursday.",
+    "tag": "bad",
+    "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony",
+    "why": "Tough questioning highlights regulatory pressure."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/video/why-jensen-huangs-2-main-defenses-dont-really-add-up-192432991.html",
+    "plain": "A reporter pointed out problems in the two main defenses the leader gave during the hearing.",
     "source": "Yahoo Finance Video",
-    "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
-    "tag": "neutral",
-    "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-    "why": "A historical news event unrelated to Nvidia's operations."
+    "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nYahoo Finance Breaking Business News Reporter Jake Conley outlines two key disconnects he noticed in Huang's testimony.",
+    "tag": "bad",
+    "title": "Why Jensen Huang's 2 main defenses don't really add up",
+    "why": "Weak defenses increase regulatory scrutiny."
    }
   ],
-  "overview": "Nvidia faces growing competition from Amazon in the artificial intelligence chip market. Meanwhile, other technology companies are increasingly competing and working together."
+  "overview": "Nvidia's leader answered tough questions from senators about rules on shipping computer chips to China. Lawmakers questioned his statements while the company defended his actions."
  },
- "news_fetched": "2026-12-02",
+ "news_fetched": "2026-12-03",
  "profile": {
   "beta": 2.247,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 42000.0,
-  "forward_pe": 9.158232,
+  "forward_pe": 9.067598,
   "high_52w": 243.37,
   "industry": "Semiconductors",
   "long_name": "NVIDIA Corporation",
   "low_52w": 124.5,
-  "market_cap": 3672154832896.0,
-  "pe": 15.907426,
+  "market_cap": 3635813810176.0,
+  "pe": 16.172932,
   "profit_margin": 0.62535,
   "quote_type": "EQUITY",
   "revenue": 361808003072.0,

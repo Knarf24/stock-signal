@@ -79,6 +79,10 @@
   [
    "2026-09-01",
    5.0
+  ],
+  [
+   "2026-12-02",
+   5.0
   ]
  ],
  "explain": {
@@ -102,128 +106,128 @@
  },
  "news": [
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/video/ai-is-starting-to-take-american-jobs-goldman-sachs-152542892.html",
    "source": "Yahoo Finance Video",
-   "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
-   "title": "Warren Buffett dies at 96: What the greatest investor taught us"
+   "summary": "A new report from Goldman Sachs (GS) indicates that AI may be starting to take American jobs.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look at the data.",
+   "title": "AI is starting to take American jobs: Goldman Sachs"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://247wallst.com/investing/2026/12/02/warren-buffett-built-a-158-billion-fortune-following-a-few-simple-rules-they-still-work-today/",
+   "date": "2026-12-03",
+   "link": "https://www.tikr.com/blog/micron-soars-5-on-goldman-upgrade-analyst-sees-demand-holding-despite-a-reversal-in-investor-sentiment?ref=yahoofinance&tlnk=yf-261203-vvxw263c",
+   "source": "TIKR",
+   "summary": "Key TakeawaysMicron rose 5% after Goldman Sachs upgraded it to Buy and cut its price target to $1,100 from $1,250. Goldman sees tight DRAM supply through 2027 and resilient server demand, which Dell\u2019s record AI backlog backs up.",
+   "title": "Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding \u201cDespite a Reversal in Investor Sentiment\u201d"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/",
+   "source": "Motley Fool",
+   "summary": "Chip stocks are jumping, but a new rating is helping.",
+   "title": "Why Micron Stock Is Up Today"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://247wallst.com/investing/2026/12/03/sandisk-rallies-9-with-100-in-sight-is-sndk-the-best-value-in-tech-today/",
    "source": "24/7 Wall St.",
-   "summary": "At 11, Warren Buffett sold his first stock too early and watched it soar fivefold. That cheap mistake shaped five principles anyone can use, no billions required, and Wall Street still struggles to follow them.",
-   "title": "Warren Buffett Built a $158 Billion Fortune Following a Few Simple Rules. They Still Work Today."
+   "summary": "SanDisk trades at the lowest multiple among memory stocks while revenue explodes, yet that bargain price might hide a warning. Does a cheap chip stock signal opportunity, or a market betting that peak earnings are already here?",
+   "title": "SanDisk Rallies 9% With $100 in Sight: Is SNDK the Best Value in Tech Today?"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-launches-insights-iq-ai-141500493.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-bets-etifs-private-markets-153500146.html",
    "source": "Zacks",
-   "summary": "JPM's Insights IQ gives advisors easier access to proprietary market research. Can the AI tool help attract assets and grow recurring management fees?",
-   "title": "JPMorgan Launches Insights IQ: Can AI Drive Asset Management Growth?"
+   "summary": "BLK's proposed ETIFs could broaden retail access to private markets, attract fresh capital and strengthen its management fee mix.",
+   "title": "BlackRock Bets on ETIFs: Can Private Markets Fuel Further Growth?"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://www.foxbusiness.com/economy/goldman-sachs-says-resumes-less-predictive-success-ai-reshapes-how-evaluates-talent",
-   "source": "Fox Business",
-   "summary": "Goldman Sachs' Jacquelin Arthur says AI makes resumes less predictive of success, with the firm weighing AI fluency, agility and communication skills.",
-   "title": "Goldman Sachs says resumes are less predictive of success as AI reshapes how it evaluates talent"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-goldman-sachs-fund-132817270.html",
-   "source": "MT Newswires",
-   "summary": "Goldman Sachs Group (GS) has raised $6.2 billion for the second fund within its growth equity arm, B",
-   "title": "Market Chatter: Goldman Sachs Fund Raises $6.2 Billion for Global Equity Fund, With Investments in Anthropic, Others"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-group-inc-gs-130003921.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/options/articles/goldman-acquires-neos-investments-gain-152500520.html",
    "source": "Zacks",
-   "summary": "Goldman (GS) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-   "title": "The Goldman Sachs Group, Inc. (GS) is Attracting Investor Attention: Here is What You Should Know"
+   "summary": "GS's NEOS acquisition expands its options-based income ETF lineup, but can the deal drive sustained asset inflows and higher recurring management fees?",
+   "title": "Goldman Acquires NEOS Investments: Can It Gain Ground in Active ETFs?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "5b981f02b917",
+  "digest": "9148e129d5d4",
   "items": [
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
-    "plain": "Famous investor Warren Buffett has died at age 96, prompting reflections on his long career and investment lessons.",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/video/ai-is-starting-to-take-american-jobs-goldman-sachs-152542892.html",
+    "plain": "Goldman Sachs published a report saying that artificial intelligence may be starting to take American jobs.",
     "source": "Yahoo Finance Video",
-    "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
+    "summary": "A new report from Goldman Sachs (GS) indicates that AI may be starting to take American jobs.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look at the data.",
     "tag": "neutral",
-    "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-    "why": "This is a general industry remembrance and does not directly impact the business."
+    "title": "AI is starting to take American jobs: Goldman Sachs",
+    "why": "This is research data, not a direct business transaction."
    },
    {
-    "date": "2026-12-02",
-    "link": "https://247wallst.com/investing/2026/12/02/warren-buffett-built-a-158-billion-fortune-following-a-few-simple-rules-they-still-work-today/",
-    "plain": "Articles highlight the simple investment rules that helped Warren Buffett build a massive fortune over his lifetime.",
-    "source": "24/7 Wall St.",
-    "summary": "At 11, Warren Buffett sold his first stock too early and watched it soar fivefold. That cheap mistake shaped five principles anyone can use, no billions required, and Wall Street still struggles to follow them.",
-    "tag": "neutral",
-    "title": "Warren Buffett Built a $158 Billion Fortune Following a Few Simple Rules. They Still Work Today.",
-    "why": "This is educational content about an investor rather than company news."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-launches-insights-iq-ai-141500493.html",
-    "plain": "JPMorgan launched a new artificial intelligence tool to help its advisors access market research and grow management fees.",
-    "source": "Zacks",
-    "summary": "JPM's Insights IQ gives advisors easier access to proprietary market research. Can the AI tool help attract assets and grow recurring management fees?",
-    "tag": "neutral",
-    "title": "JPMorgan Launches Insights IQ: Can AI Drive Asset Management Growth?",
-    "why": "This news is about a competitor and does not involve Goldman Sachs directly."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.foxbusiness.com/economy/goldman-sachs-says-resumes-less-predictive-success-ai-reshapes-how-evaluates-talent",
-    "plain": "Goldman Sachs stated that traditional resumes are less useful now, focusing instead on artificial intelligence skills, agility, and communication.",
-    "source": "Fox Business",
-    "summary": "Goldman Sachs' Jacquelin Arthur says AI makes resumes less predictive of success, with the firm weighing AI fluency, agility and communication skills.",
-    "tag": "neutral",
-    "title": "Goldman Sachs says resumes are less predictive of success as AI reshapes how it evaluates talent",
-    "why": "Updating hiring methods changes internal human resources practices."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-goldman-sachs-fund-132817270.html",
-    "plain": "A Goldman Sachs growth fund successfully raised $6.2 billion to invest in companies like Anthropic.",
-    "source": "MT Newswires",
-    "summary": "Goldman Sachs Group (GS) has raised $6.2 billion for the second fund within its growth equity arm, B",
+    "date": "2026-12-03",
+    "link": "https://www.tikr.com/blog/micron-soars-5-on-goldman-upgrade-analyst-sees-demand-holding-despite-a-reversal-in-investor-sentiment?ref=yahoofinance&tlnk=yf-261203-vvxw263c",
+    "plain": "Goldman Sachs upgraded its opinion on a technology company named Micron, which helped Micron's stock rise.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysMicron rose 5% after Goldman Sachs upgraded it to Buy and cut its price target to $1,100 from $1,250. Goldman sees tight DRAM supply through 2027 and resilient server demand, which Dell\u2019s record AI backlog backs up.",
     "tag": "good",
-    "title": "Market Chatter: Goldman Sachs Fund Raises $6.2 Billion for Global Equity Fund, With Investments in Anthropic, Others",
-    "why": "Raising billions in capital brings in more fee revenue for the firm."
+    "title": "Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding \u201cDespite a Reversal in Investor Sentiment\u201d",
+    "why": "Shows analytical influence in the financial market."
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-group-inc-gs-130003921.html",
-    "plain": "Online financial websites note that Goldman Sachs stock has been getting a lot of attention from website users lately.",
-    "source": "Zacks",
-    "summary": "Goldman (GS) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+    "date": "2026-12-03",
+    "link": "https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/",
+    "plain": "Chip stocks are rising, and a new rating from analysts helped push the prices higher.",
+    "source": "Motley Fool",
+    "summary": "Chip stocks are jumping, but a new rating is helping.",
     "tag": "neutral",
-    "title": "The Goldman Sachs Group, Inc. (GS) is Attracting Investor Attention: Here is What You Should Know",
-    "why": "Tracking public interest in stock views does not change day-to-day business operations."
+    "title": "Why Micron Stock Is Up Today",
+    "why": "Describes general market movement rather than Goldman's own business."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://247wallst.com/investing/2026/12/03/sandisk-rallies-9-with-100-in-sight-is-sndk-the-best-value-in-tech-today/",
+    "plain": "SanDisk shares rallied with revenue growing quickly, though the low price might hide warning signs.",
+    "source": "24/7 Wall St.",
+    "summary": "SanDisk trades at the lowest multiple among memory stocks while revenue explodes, yet that bargain price might hide a warning. Does a cheap chip stock signal opportunity, or a market betting that peak earnings are already here?",
+    "tag": "neutral",
+    "title": "SanDisk Rallies 9% With $100 in Sight: Is SNDK the Best Value in Tech Today?",
+    "why": "This is about SanDisk, not Goldman Sachs."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-bets-etifs-private-markets-153500146.html",
+    "plain": "BlackRock is planning new funds to help everyday people invest in private markets and bring in fresh money.",
+    "source": "Zacks",
+    "summary": "BLK's proposed ETIFs could broaden retail access to private markets, attract fresh capital and strengthen its management fee mix.",
+    "tag": "neutral",
+    "title": "BlackRock Bets on ETIFs: Can Private Markets Fuel Further Growth?",
+    "why": "This news is about BlackRock, not Goldman Sachs."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/options/articles/goldman-acquires-neos-investments-gain-152500520.html",
+    "plain": "Goldman Sachs bought NEOS Investments to expand its lineup of exchange traded funds and grow regular fee income.",
+    "source": "Zacks",
+    "summary": "GS's NEOS acquisition expands its options-based income ETF lineup, but can the deal drive sustained asset inflows and higher recurring management fees?",
+    "tag": "good",
+    "title": "Goldman Acquires NEOS Investments: Can It Gain Ground in Active ETFs?",
+    "why": "Expands product offerings and creates new fee revenue."
    }
   ],
-  "overview": "Goldman Sachs is changing how it evaluates job candidates by using artificial intelligence instead of traditional resumes, and its growth equity fund raised $6.2 billion for investments."
+  "overview": "Goldman Sachs published a report about artificial intelligence and jobs, upgraded a technology company called Micron, and bought an investment firm named NEOS Investments to grow its fund products."
  },
- "news_fetched": "2026-12-02",
+ "news_fetched": "2026-12-03",
  "profile": {
   "beta": 1.272,
   "city": "New York",
   "country": "United States",
   "employees": 47500.0,
-  "forward_pe": 11.440336,
+  "forward_pe": 11.332602,
   "high_52w": 1153.99,
   "industry": "Capital Markets",
   "long_name": "The Goldman Sachs Group, Inc.",
   "low_52w": 772.74,
-  "market_cap": 245336702976.0,
-  "pe": 12.229762,
+  "market_cap": 243026329600.0,
+  "pe": 11.9378,
   "profit_margin": 0.31208,
   "quote_type": "EQUITY",
   "revenue": 71036002304.0,

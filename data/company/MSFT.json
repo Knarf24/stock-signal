@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
    "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year.",
-   "title": "What Warren Buffett knew that Jensen Huang still doesn't"
+   "summary": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\"",
+   "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
-   "title": "Warren Buffett dies at 96: What the greatest investor taught us"
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html",
+   "source": "Insider Monkey",
+   "summary": "For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The rally since then has been based on broad runs across healthcare, industrials, consumer, and financials. One can certainly not ignore the technology segment, and it is such [\u2026]",
+   "title": "5 Best Dow Jones Stocks To Buy Right Now"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html",
-   "source": "Yahoo Finance",
-   "summary": "Microsoft CEO Satya Nadella honors Warren Buffett.",
-   "title": "Microsoft CEO Satya Nadella honors Warren Buffett"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.investors.com/research/microsoft-msft-stock-buy-now-december-2026/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "Microsoft stock is at risk of roundtripping recent gains as competition from Anthropic's Claude heats up.",
-   "title": "Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now?"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-gets-tough-reality-165742524.html",
-   "source": "GuruFocus.com",
-   "summary": "The analyst lowered earnings expectations following delays in IREN's Microsoft data center project but maintained a Buy rating.",
-   "title": "IREN stock gets a tough reality check from Wall Street"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.tikr.com/blog/nvidias-cfo-sees-no-sign-of-an-ai-capex-peak-the-buy-side-is-pricing-one-probably-in-2027?ref=yahoofinance&tlnk=yf-261202-c594v3c8",
+   "date": "2026-12-03",
+   "link": "https://www.tikr.com/blog/snowflake-admits-it-ai-margins-are-lower-the-microsoft-contract-is-great-news-but-it-cant-save-snowflake-from-a-less-profitable-future?ref=yahoofinance&tlnk=yf-261203-jh3gpr3q",
    "source": "TIKR",
-   "summary": "Key TakeawaysNvidia CFO Colette Kress said Tuesday there\u2019s \u201cno data\u201d showing AI spending will peak in 2027 or 2028. Bernstein\u2019s Stacy Rasgon says the buy side is already pricing a 2027 capex peak, and Nvidia trades at 10.",
-   "title": "Nvidia\u2019s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One \u201cProbably in 2027\u201d"
+   "summary": "Key TakeawaysSnowflake grew product revenue 45% to $1. 68 billion last quarter, signed a multibillion-dollar contract with Microsoft, and raised its full-year product revenue guide to $6.",
+   "title": "Snowflake Admits It: \u201cAI Margins Are Lower.\u201d The Microsoft Contract Is Great News, But It Can\u2019t Save Snowflake From a Less-Profitable Future"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.customerexperiencedive.com/news/qualtrics-appoints-former-microsoft-amazon-executive-chief-customer-office/876322/",
+   "source": "CX Dive",
+   "summary": "Gabriele Masili will lead the company\u2019s post-sales organization, supporting a shift at Qualtrics to use AI to anticipate customer needs\u00a0and act on them right away.",
+   "title": "Qualtrics appoints Microsoft, Amazon veteran chief customer officer"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss",
+   "source": "Moby",
+   "summary": "Bitcoin fell almost $10,000 last night after the NSA to Elon Musk fudded Bitcoin",
+   "title": "Cloudflare CEO\u2019s Ominous Cryptography Tweet Nukes Bitcoin"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "http://videos.coindesk.com/previews/MZP1ak46",
+   "source": "CoinDesk",
+   "summary": "A joint warning from U.S. agencies and major tech companies urging a faster shift to quantum-resistant security sent Bitcoin to an eight-month low, even though the NSA never mentioned crypto. Prominent holders sold and dormant Satoshi-era wallets moved coins, but the quantum risk to bitcoin remains unproven. CoinDesk's Uyen Truong hosts \"CoinDesk Daily.\"",
+   "title": "Quantum warning sends Bitcoin to $52K"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "a3f3f88d66a6",
+  "digest": "d7532887b9d1",
   "items": [
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
     "plain": "",
     "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year.",
+    "summary": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\"",
     "tag": "neutral",
-    "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+    "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
     "why": ""
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html",
     "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
+    "source": "Insider Monkey",
+    "summary": "For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The rally since then has been based on broad runs across healthcare, industrials, consumer, and financials. One can certainly not ignore the technology segment, and it is such [\u2026]",
     "tag": "neutral",
-    "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+    "title": "5 Best Dow Jones Stocks To Buy Right Now",
     "why": ""
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html",
-    "plain": "Microsoft leader Satya Nadella publicly honored Warren Buffett after his passing.",
-    "source": "Yahoo Finance",
-    "summary": "Microsoft CEO Satya Nadella honors Warren Buffett.",
-    "tag": "neutral",
-    "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
-    "why": "This is a personal tribute with no business impact."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.investors.com/research/microsoft-msft-stock-buy-now-december-2026/?src=A00220&yptr=yahoo",
-    "plain": "Microsoft faces new market pressure and strong competition from a rival artificial intelligence tool called Claude.",
-    "source": "Investor's Business Daily",
-    "summary": "Microsoft stock is at risk of roundtripping recent gains as competition from Anthropic's Claude heats up.",
-    "tag": "bad",
-    "title": "Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now?",
-    "why": "Stiff competition can hurt product sales and market share."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-gets-tough-reality-165742524.html",
-    "plain": "An analyst lowered profit expectations because a Microsoft data center project with IREN was delayed.",
-    "source": "GuruFocus.com",
-    "summary": "The analyst lowered earnings expectations following delays in IREN's Microsoft data center project but maintained a Buy rating.",
-    "tag": "bad",
-    "title": "IREN stock gets a tough reality check from Wall Street",
-    "why": "Project delays slow down business growth and future earnings."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.tikr.com/blog/nvidias-cfo-sees-no-sign-of-an-ai-capex-peak-the-buy-side-is-pricing-one-probably-in-2027?ref=yahoofinance&tlnk=yf-261202-c594v3c8",
-    "plain": "",
+    "date": "2026-12-03",
+    "link": "https://www.tikr.com/blog/snowflake-admits-it-ai-margins-are-lower-the-microsoft-contract-is-great-news-but-it-cant-save-snowflake-from-a-less-profitable-future?ref=yahoofinance&tlnk=yf-261203-jh3gpr3q",
+    "plain": "Snowflake signed a multibillion-dollar contract with Microsoft while growing its own product revenue.",
     "source": "TIKR",
-    "summary": "Key TakeawaysNvidia CFO Colette Kress said Tuesday there\u2019s \u201cno data\u201d showing AI spending will peak in 2027 or 2028. Bernstein\u2019s Stacy Rasgon says the buy side is already pricing a 2027 capex peak, and Nvidia trades at 10.",
+    "summary": "Key TakeawaysSnowflake grew product revenue 45% to $1. 68 billion last quarter, signed a multibillion-dollar contract with Microsoft, and raised its full-year product revenue guide to $6.",
+    "tag": "good",
+    "title": "Snowflake Admits It: \u201cAI Margins Are Lower.\u201d The Microsoft Contract Is Great News, But It Can\u2019t Save Snowflake From a Less-Profitable Future",
+    "why": "It brings new business and large deals to Microsoft."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.customerexperiencedive.com/news/qualtrics-appoints-former-microsoft-amazon-executive-chief-customer-office/876322/",
+    "plain": "Qualtrics hired a former Microsoft and Amazon veteran as its new chief customer officer to use artificial intelligence.",
+    "source": "CX Dive",
+    "summary": "Gabriele Masili will lead the company\u2019s post-sales organization, supporting a shift at Qualtrics to use AI to anticipate customer needs\u00a0and act on them right away.",
     "tag": "neutral",
-    "title": "Nvidia\u2019s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One \u201cProbably in 2027\u201d",
+    "title": "Qualtrics appoints Microsoft, Amazon veteran chief customer officer",
+    "why": "It involves executive hiring at another company."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss",
+    "plain": "",
+    "source": "Moby",
+    "summary": "Bitcoin fell almost $10,000 last night after the NSA to Elon Musk fudded Bitcoin",
+    "tag": "neutral",
+    "title": "Cloudflare CEO\u2019s Ominous Cryptography Tweet Nukes Bitcoin",
+    "why": ""
+   },
+   {
+    "date": "2026-12-03",
+    "link": "http://videos.coindesk.com/previews/MZP1ak46",
+    "plain": "",
+    "source": "CoinDesk",
+    "summary": "A joint warning from U.S. agencies and major tech companies urging a faster shift to quantum-resistant security sent Bitcoin to an eight-month low, even though the NSA never mentioned crypto. Prominent holders sold and dormant Satoshi-era wallets moved coins, but the quantum risk to bitcoin remains unproven. CoinDesk's Uyen Truong hosts \"CoinDesk Daily.\"",
+    "tag": "bad",
+    "title": "Quantum warning sends Bitcoin to $52K",
     "why": ""
    }
   ],
-  "overview": "Microsoft's leader honored a famous investor who passed away, while a data center project faced delays and the company saw rising competition."
+  "overview": "Microsoft signed a large contract with Snowflake and hired a former executive to a customer role, while other tech companies faced unrelated news about artificial intelligence and security."
  },
- "news_fetched": "2026-12-02",
+ "news_fetched": "2026-12-03",
  "profile": {
   "beta": 1.045,
   "city": "Redmond",
   "country": "United States",
   "employees": 223000.0,
-  "forward_pe": 19.589884,
+  "forward_pe": 19.299067,
   "high_52w": 559.15,
   "industry": "Software - Infrastructure",
   "long_name": "Microsoft Corporation",
   "low_52w": 349.2,
-  "market_cap": 3524620451840.0,
-  "pe": 24.771399,
+  "market_cap": 3468849577984.0,
+  "pe": 24.379436,
   "profit_margin": 0.41169998,
   "quote_type": "EQUITY",
   "revenue": 346444988416.0,

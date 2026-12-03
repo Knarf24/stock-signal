@@ -61,128 +61,128 @@
  },
  "news": [
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/video/google-went-ai-slump-number-120000112.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Two months ago, Google looked stuck in AI. Then it shipped four Gemini 4 models, and on Nov. 29 developers on OpenRouter spent more on Google's models than Anthropic's. Host Ejaaz Ahamadeen breaks down Sergey Brin's return, Google's own TPU chips, why it rents compute to its rivals, and why he now ranks it number two.",
-   "title": "How Google went from an AI slump to number two"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/technology/ai/articles/former-google-chief-scientist-jeff-171439921.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- Former Google chief scientist Jeff Dean has secured $1.2 billion in seed funding for Discovery Loop, a new artificial intelligence startup he co-founded with several prominent Alphabet veterans, the Financial Times reported. The oversubscribed round underscores sustained institutional appetite for foundational AI ventures led by marquee technical talent, even as capital requirements for frontier research continue to escalate.",
-   "title": "Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup - FT"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.wsj.com/politics/policy/google-to-invest-17-billion-in-new-georgia-data-center-campus-1710d215?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "Google\u2019s investment plans in Georgia come a month after widespread Democratic victories in the midterm elections, sparking market concerns that regulations would slow the development of data centers in the U.S.",
-   "title": "Google to Invest $17 Billion in New Georgia Data-Center Campus"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.trefis.com/stock/googl/articles/630575/what-is-alphabet-no-longer-telling-you/2026-12-02",
-   "source": "Trefis",
-   "summary": "If you own Alphabet at about $300 a share, you are paying about 7.8 times the company's sales over the past year, against 3.2 times for the S&P 500. At that price you need to know what the company does with its money, and management's message on that has changed. In 2024 it talked about cutting costs. On its October call it talked about building capacity for AI, and the bill now shows up in the cash left over. What does that shift mean for what you own.",
-   "title": "What Is Alphabet No Longer Telling You?"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.tikr.com/blog/nvidias-cfo-sees-no-sign-of-an-ai-capex-peak-the-buy-side-is-pricing-one-probably-in-2027?ref=yahoofinance&tlnk=yf-261202-c594v3c8",
+   "date": "2026-12-03",
+   "link": "https://www.tikr.com/blog/a-stark-warning-the-ai-debt-crisis-is-getting-worse-heres-who-falls-first?ref=yahoofinance&tlnk=yf-261203-mc8j3w32",
    "source": "TIKR",
-   "summary": "Key TakeawaysNvidia CFO Colette Kress said Tuesday there\u2019s \u201cno data\u201d showing AI spending will peak in 2027 or 2028. Bernstein\u2019s Stacy Rasgon says the buy side is already pricing a 2027 capex peak, and Nvidia trades at 10.",
-   "title": "Nvidia\u2019s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One \u201cProbably in 2027\u201d"
+   "summary": "Key TakeawaysThe cost of insuring CoreWeave\u2019s debt against default has hit 1,332 basis points, and bond investors expect Anthropic\u2019s debt to be rated junk. If borrowing costs keep rising, CoreWeave and Anthropic look first in line for trouble, with Oracle and SoftBank next.",
+   "title": "A Stark Warning: The \u201cAI Debt Crisis Is Getting Worse.\u201d Here\u2019s Who Falls First."
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Amazon's (AMZN) blossoming AI chip business and whether it can become a legitimate competitor to Nvidia (NVDA).",
-   "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google"
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html",
+   "source": "Insider Monkey",
+   "summary": "For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The rally since then has been based on broad runs across healthcare, industrials, consumer, and financials. One can certainly not ignore the technology segment, and it is such [\u2026]",
+   "title": "5 Best Dow Jones Stocks To Buy Right Now"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/",
+   "source": "Motley Fool",
+   "summary": "Alphabet's stock isn't as cheap as it appears.",
+   "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/",
+   "source": "Motley Fool",
+   "summary": "Berkshire's cash and Treasury bills are worth nearly double its stakes in four of its largest stock holdings combined.",
+   "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html",
+   "source": "Simply Wall St.",
+   "summary": "Alphabet (NasdaqGS:GOOGL) plans to invest US$17b in a new Google data center campus in Georgia, announced in early December 2026. The project comes as Georgia officials debate a temporary pause on new data centers and expand oversight of large computing facilities. Google states it will fund its own grid upgrades and power supply for the campus to address energy and infrastructure concerns. The US$17b Georgia data center campus decision is worth weighing against the rest of our findings on...",
+   "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/",
+   "source": "24/7 Wall St.",
+   "summary": "Jim Cramer admits he doesn't care for one hot memory stock, even as a chart analyst makes the bullish case for it. His preference comes down to quality, and a looming Fed decision could test it.",
+   "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "f2cff5915591",
+  "digest": "9d624eb5242d",
   "items": [
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/video/google-went-ai-slump-number-120000112.html",
-    "plain": "Google launched new AI models and saw high spending from developers, improving its position in the artificial intelligence market.",
-    "source": "Yahoo Finance Video",
-    "summary": "Two months ago, Google looked stuck in AI. Then it shipped four Gemini 4 models, and on Nov. 29 developers on OpenRouter spent more on Google's models than Anthropic's. Host Ejaaz Ahamadeen breaks down Sergey Brin's return, Google's own TPU chips, why it rents compute to its rivals, and why he now ranks it number two.",
-    "tag": "good",
-    "title": "How Google went from an AI slump to number two",
-    "why": "New product success increases demand and revenue for Google."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/technology/ai/articles/former-google-chief-scientist-jeff-171439921.html",
-    "plain": "A former top Google scientist raised a large amount of money to start a new artificial intelligence company.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- Former Google chief scientist Jeff Dean has secured $1.2 billion in seed funding for Discovery Loop, a new artificial intelligence startup he co-founded with several prominent Alphabet veterans, the Financial Times reported. The oversubscribed round underscores sustained institutional appetite for foundational AI ventures led by marquee technical talent, even as capital requirements for frontier research continue to escalate.",
-    "tag": "neutral",
-    "title": "Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup - FT",
-    "why": "It involves former employees rather than Google itself."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.wsj.com/politics/policy/google-to-invest-17-billion-in-new-georgia-data-center-campus-1710d215?siteid=yhoof2&yptr=yahoo",
-    "plain": "Google plans to invest seventeen billion dollars to build a new data center campus in Georgia.",
-    "source": "The Wall Street Journal",
-    "summary": "Google\u2019s investment plans in Georgia come a month after widespread Democratic victories in the midterm elections, sparking market concerns that regulations would slow the development of data centers in the U.S.",
-    "tag": "neutral",
-    "title": "Google to Invest $17 Billion in New Georgia Data-Center Campus",
-    "why": "It shows continued infrastructure spending for future growth."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.trefis.com/stock/googl/articles/630575/what-is-alphabet-no-longer-telling-you/2026-12-02",
-    "plain": "Alphabet's stock price sits around three hundred dollars, and management shifted its message from cutting costs to building artificial intelligence capacity.",
-    "source": "Trefis",
-    "summary": "If you own Alphabet at about $300 a share, you are paying about 7.8 times the company's sales over the past year, against 3.2 times for the S&P 500. At that price you need to know what the company does with its money, and management's message on that has changed. In 2024 it talked about cutting costs. On its October call it talked about building capacity for AI, and the bill now shows up in the cash left over. What does that shift mean for what you own.",
-    "tag": "mixed",
-    "title": "What Is Alphabet No Longer Telling You?",
-    "why": "Higher spending on artificial intelligence increases costs for the company."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.tikr.com/blog/nvidias-cfo-sees-no-sign-of-an-ai-capex-peak-the-buy-side-is-pricing-one-probably-in-2027?ref=yahoofinance&tlnk=yf-261202-c594v3c8",
-    "plain": "Chipmaker Nvidia stated there is no data showing that spending on artificial intelligence will peak soon.",
+    "date": "2026-12-03",
+    "link": "https://www.tikr.com/blog/a-stark-warning-the-ai-debt-crisis-is-getting-worse-heres-who-falls-first?ref=yahoofinance&tlnk=yf-261203-mc8j3w32",
+    "plain": "Rising borrowing costs create financial trouble for artificial intelligence companies.",
     "source": "TIKR",
-    "summary": "Key TakeawaysNvidia CFO Colette Kress said Tuesday there\u2019s \u201cno data\u201d showing AI spending will peak in 2027 or 2028. Bernstein\u2019s Stacy Rasgon says the buy side is already pricing a 2027 capex peak, and Nvidia trades at 10.",
-    "tag": "good",
-    "title": "Nvidia\u2019s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One \u201cProbably in 2027\u201d",
-    "why": "Continuous high spending by the industry benefits artificial intelligence providers."
+    "summary": "Key TakeawaysThe cost of insuring CoreWeave\u2019s debt against default has hit 1,332 basis points, and bond investors expect Anthropic\u2019s debt to be rated junk. If borrowing costs keep rising, CoreWeave and Anthropic look first in line for trouble, with Oracle and SoftBank next.",
+    "tag": "bad",
+    "title": "A Stark Warning: The \u201cAI Debt Crisis Is Getting Worse.\u201d Here\u2019s Who Falls First.",
+    "why": "Higher debt costs harm the overall artificial intelligence industry."
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html",
-    "plain": "Amazon is growing its artificial intelligence chip business to compete with other major technology companies.",
-    "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Amazon's (AMZN) blossoming AI chip business and whether it can become a legitimate competitor to Nvidia (NVDA).",
-    "tag": "bad",
-    "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
-    "why": "Increased competition from large rivals threatens market share."
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html",
+    "plain": "The Dow Jones stock index reached record highs with gains across multiple business sectors.",
+    "source": "Insider Monkey",
+    "summary": "For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The rally since then has been based on broad runs across healthcare, industrials, consumer, and financials. One can certainly not ignore the technology segment, and it is such [\u2026]",
+    "tag": "neutral",
+    "title": "5 Best Dow Jones Stocks To Buy Right Now",
+    "why": "General market growth does not directly impact Alphabet's business operations."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/",
+    "plain": "Financial analysts debate whether Alphabet shares are priced fairly.",
+    "source": "Motley Fool",
+    "summary": "Alphabet's stock isn't as cheap as it appears.",
+    "tag": "neutral",
+    "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
+    "why": "Opinions on share pricing do not affect everyday business operations."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/",
+    "plain": "Berkshire Hathaway holds a very large cash reserve for future leadership.",
+    "source": "Motley Fool",
+    "summary": "Berkshire's cash and Treasury bills are worth nearly double its stakes in four of its largest stock holdings combined.",
+    "tag": "neutral",
+    "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
+    "why": "Another company holding cash has no impact on Alphabet."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html",
+    "plain": "Alphabet is spending 17 billion dollars to build a new data center campus in Georgia.",
+    "source": "Simply Wall St.",
+    "summary": "Alphabet (NasdaqGS:GOOGL) plans to invest US$17b in a new Google data center campus in Georgia, announced in early December 2026. The project comes as Georgia officials debate a temporary pause on new data centers and expand oversight of large computing facilities. Google states it will fund its own grid upgrades and power supply for the campus to address energy and infrastructure concerns. The US$17b Georgia data center campus decision is worth weighing against the rest of our findings on...",
+    "tag": "mixed",
+    "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?",
+    "why": "Large investments cost money but build future computing capacity."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/",
+    "plain": "Media personalities discuss preferences for specific computer memory chip makers.",
+    "source": "24/7 Wall St.",
+    "summary": "Jim Cramer admits he doesn't care for one hot memory stock, even as a chart analyst makes the bullish case for it. His preference comes down to quality, and a looming Fed decision could test it.",
+    "tag": "neutral",
+    "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
+    "why": "Commentary on memory chip makers does not directly change Alphabet's business."
    }
   ],
-  "overview": "Google made a strong comeback in artificial intelligence with new models, while its former chief scientist raised money for a new startup. At the same time, Google is spending heavily on data centers and shifting its focus toward building AI capacity."
+  "overview": "Recent news discusses Alphabet spending billions on a new data center in Georgia while managing general tech industry trends."
  },
- "news_fetched": "2026-12-02",
+ "news_fetched": "2026-12-03",
  "profile": {
   "beta": 1.226,
   "city": "Mountain View",
   "country": "United States",
   "employees": 204757.0,
-  "forward_pe": 19.208845,
+  "forward_pe": 18.933367,
   "high_52w": 408.61,
   "industry": "Internet Content & Information",
   "long_name": "Alphabet Inc.",
   "low_52w": 262.73,
-  "market_cap": 3612530442240.0,
-  "pe": 15.344387,
+  "market_cap": 3586282487808.0,
+  "pe": 15.130186,
   "profit_margin": 0.50031,
   "quote_type": "EQUITY",
   "revenue": 471097999360.0,

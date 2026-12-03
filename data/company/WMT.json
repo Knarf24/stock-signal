@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/targets-bold-store-makeover-fuels-162259821.html",
-   "source": "GuruFocus.com",
-   "summary": "The retail giant is rediscovering what keeps shoppers coming back.",
-   "title": "Target's Bold Store Makeover Fuels Remarkable Stock Rally"
+   "date": "2026-12-03",
+   "link": "https://www.nrn.com/quick-service/taco-bell-parent-yum-brands-hires-a-chief-ai-officer",
+   "source": "Nation's Restaurant News",
+   "summary": "Former Walmart data officer Harshil Patel becomes one of just a few CAIOs in the restaurant industry.",
+   "title": "Taco Bell parent Yum Brands hires a chief AI officer"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://www.trefis.com/stock/wmt/articles/630554/what-would-thinner-margins-do-to-walmart-stock/2026-12-02",
-   "source": "Trefis",
-   "summary": "For questions about this article or underlying research, email help@trefis.com.",
-   "title": "What Would Thinner Margins Do To Walmart Stock?"
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html",
+   "source": "Simply Wall St.",
+   "summary": "Walmart (NasdaqGS:WMT) is expanding Sam's Club in Texas with four new clubs and extensive upgrades to existing sites. The Texas build out adds new membership warehouse capacity in the retailer's largest U.S. state presence and supports local hiring. Walmex is rolling out next generation AI powered stores in Mexico that integrate data driven operations with omnichannel shopping features. These Sam's Club Texas projects and Walmex AI store launches are part of a broader shift in Walmart's...",
+   "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://www.tikr.com/blog/trump-says-dont-let-the-dummies-fool-you-on-tariffs-walmart-gets-until-february?ref=yahoofinance&tlnk=yf-261202-5pq5mjrp",
-   "source": "TIKR",
-   "summary": "Key TakeawaysPresident Trump defended his tariffs on Dec. 1, but the new duties on 14 economies probably can\u2019t take effect before February.",
-   "title": "Trump Says \u201cDon\u2019t Let the Dummies Fool You\u201d on Tariffs. Walmart Gets Until February"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/roth-cuts-target-sell-says-135743428.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- Roth Capital downgraded Target to Sell and kept its $142 price target on the stock in a note on Wednesday, saying the retailer faces considerable risks heading into fiscal 2027 despite recent earnings beats.",
-   "title": "Roth cuts Target to Sell, says tariff refunds overstate earnings"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/02/celsius-vs-monster-beverage-which-energy-drink-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Celsius's Pepsi tie and rapid growth face off against Monster's steady profits, so which stock is the better fit for your portfolio?",
-   "title": "Celsius vs. Monster Beverage: Which Energy Drink Stock Is a Better Buy for 2027?"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/whats-krogers-probability-earnings-beat-135000224.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html",
    "source": "Zacks",
-   "summary": "Kroger is poised for a potential Q3 earnings beat as private-label momentum, digital growth and cost savings may help offset consumer and margin pressures.",
-   "title": "What's Kroger's Probability of an Earnings Beat This Season?"
+   "summary": "COST's November sales jump 11.9% as competitive pricing, strong comparable sales across regions and rising digital demand reinforce its value-driven strategy.",
+   "title": "Costco's November Sales Surge as Its Value Strategy Pays Off"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
+   "source": "24/7 Wall St.",
+   "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing.",
+   "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting."
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walmarts-biggest-india-investment-enters-154718451.html",
+   "source": "GuruFocus.com",
+   "summary": "The retail giant's ambitious overseas expansion enters another phase.",
+   "title": "Walmart's Biggest India Investment Enters New Chapter"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-makes-major-leadership-move-150800017.html",
+   "source": "GuruFocus.com",
+   "summary": "Flipkart appoints new leadership amid profitability and IPO goals.",
+   "title": "Walmart makes a major leadership move ahead of potential IPO"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "5f2020f22121",
+  "digest": "c322b905d23e",
   "items": [
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/targets-bold-store-makeover-fuels-162259821.html",
-    "plain": "Target updated its stores and saw its stock rally.",
-    "source": "GuruFocus.com",
-    "summary": "The retail giant is rediscovering what keeps shoppers coming back.",
+    "date": "2026-12-03",
+    "link": "https://www.nrn.com/quick-service/taco-bell-parent-yum-brands-hires-a-chief-ai-officer",
+    "plain": "A former Walmart data officer left the company to become the new artificial intelligence chief at the company that owns Taco Bell.",
+    "source": "Nation's Restaurant News",
+    "summary": "Former Walmart data officer Harshil Patel becomes one of just a few CAIOs in the restaurant industry.",
     "tag": "neutral",
-    "title": "Target's Bold Store Makeover Fuels Remarkable Stock Rally",
-    "why": "This news is about a rival company, not Walmart."
+    "title": "Taco Bell parent Yum Brands hires a chief AI officer",
+    "why": "It shows Walmart talent is in demand, but does not directly impact sales."
    },
    {
-    "date": "2026-12-02",
-    "link": "https://www.trefis.com/stock/wmt/articles/630554/what-would-thinner-margins-do-to-walmart-stock/2026-12-02",
-    "plain": "An article discusses how thinner profit margins might affect Walmart.",
-    "source": "Trefis",
-    "summary": "For questions about this article or underlying research, email help@trefis.com.",
-    "tag": "neutral",
-    "title": "What Would Thinner Margins Do To Walmart Stock?",
-    "why": "It is just a general question about company profit margins."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.tikr.com/blog/trump-says-dont-let-the-dummies-fool-you-on-tariffs-walmart-gets-until-february?ref=yahoofinance&tlnk=yf-261202-5pq5mjrp",
-    "plain": "New trade taxes called tariffs are delayed for Walmart until February.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysPresident Trump defended his tariffs on Dec. 1, but the new duties on 14 economies probably can\u2019t take effect before February.",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html",
+    "plain": "Walmart is building four new Sam's Club warehouses in Texas and upgrading others, while also launching new technology stores in Mexico.",
+    "source": "Simply Wall St.",
+    "summary": "Walmart (NasdaqGS:WMT) is expanding Sam's Club in Texas with four new clubs and extensive upgrades to existing sites. The Texas build out adds new membership warehouse capacity in the retailer's largest U.S. state presence and supports local hiring. Walmex is rolling out next generation AI powered stores in Mexico that integrate data driven operations with omnichannel shopping features. These Sam's Club Texas projects and Walmex AI store launches are part of a broader shift in Walmart's...",
     "tag": "good",
-    "title": "Trump Says \u201cDon\u2019t Let the Dummies Fool You\u201d on Tariffs. Walmart Gets Until February",
-    "why": "Delaying extra taxes saves money for now."
+    "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands",
+    "why": "Opening new stores and technology helps grow the business and customer reach."
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/roth-cuts-target-sell-says-135743428.html",
-    "plain": "An analyst cut Target stock to a sell rating due to risks.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- Roth Capital downgraded Target to Sell and kept its $142 price target on the stock in a note on Wednesday, saying the retailer faces considerable risks heading into fiscal 2027 despite recent earnings beats.",
-    "tag": "neutral",
-    "title": "Roth cuts Target to Sell, says tariff refunds overstate earnings",
-    "why": "This is about competitor Target, not Walmart."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/02/celsius-vs-monster-beverage-which-energy-drink-stock-is-a-better-buy-for-2027/",
-    "plain": "An article compares energy drink brands Celsius and Monster Beverage.",
-    "source": "Motley Fool",
-    "summary": "Celsius's Pepsi tie and rapid growth face off against Monster's steady profits, so which stock is the better fit for your portfolio?",
-    "tag": "neutral",
-    "title": "Celsius vs. Monster Beverage: Which Energy Drink Stock Is a Better Buy for 2027?",
-    "why": "This compares other beverage brands, not Walmart."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/whats-krogers-probability-earnings-beat-135000224.html",
-    "plain": "Kroger is expected to do well in upcoming earnings.",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html",
+    "plain": "Competitor Costco saw its sales jump by nearly twelve percent in November due to low prices and high demand.",
     "source": "Zacks",
-    "summary": "Kroger is poised for a potential Q3 earnings beat as private-label momentum, digital growth and cost savings may help offset consumer and margin pressures.",
+    "summary": "COST's November sales jump 11.9% as competitive pricing, strong comparable sales across regions and rising digital demand reinforce its value-driven strategy.",
+    "tag": "bad",
+    "title": "Costco's November Sales Surge as Its Value Strategy Pays Off",
+    "why": "Strong competitor sales can draw shoppers away from Walmart stores."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
+    "plain": "An investor named Michael Burry placed financial bets against ten well known companies, though the specific names were not listed.",
+    "source": "24/7 Wall St.",
+    "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing.",
     "tag": "neutral",
-    "title": "What's Kroger's Probability of an Earnings Beat This Season?",
-    "why": "This news is about competitor Kroger, not Walmart."
+    "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting.",
+    "why": "Investor betting behavior does not change everyday retail store operations."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walmarts-biggest-india-investment-enters-154718451.html",
+    "plain": "Walmart is moving forward with its major overseas investments and expansion plans in international markets.",
+    "source": "GuruFocus.com",
+    "summary": "The retail giant's ambitious overseas expansion enters another phase.",
+    "tag": "good",
+    "title": "Walmart's Biggest India Investment Enters New Chapter",
+    "why": "Expanding overseas helps the company grow and find new shoppers."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-makes-major-leadership-move-150800017.html",
+    "plain": "Flipkart, which is owned by Walmart, named new leaders as it works toward becoming more profitable and preparing to offer stock to the public.",
+    "source": "GuruFocus.com",
+    "summary": "Flipkart appoints new leadership amid profitability and IPO goals.",
+    "tag": "good",
+    "title": "Walmart makes a major leadership move ahead of potential IPO",
+    "why": "Better leadership and profitability strengthen the value of Walmart's overseas business."
    }
   ],
-  "overview": "Recent news discusses competitor Target remodeling stores, upcoming trade taxes called tariffs affecting Walmart until February, and general retail industry updates."
+  "overview": "Walmart is expanding stores and technology in the US and Mexico, bringing in new leaders for its global businesses, and seeing major shifts among competing stores."
  },
- "news_fetched": "2026-12-02",
+ "news_fetched": "2026-12-03",
  "profile": {
   "beta": 0.526,
   "city": "Bentonville",
   "country": "United States",
   "employees": 2100000.0,
-  "forward_pe": 39.7144,
+  "forward_pe": 39.06182,
   "high_52w": 135.16,
   "industry": "Discount Stores",
   "long_name": "Walmart Inc.",
   "low_52w": 102.15,
-  "market_cap": 1015227088896.0,
-  "pe": 46.4529,
+  "market_cap": 998044008448.0,
+  "pe": 47.742424,
   "profit_margin": 0.02802,
   "quote_type": "EQUITY",
   "revenue": 745178988544.0,

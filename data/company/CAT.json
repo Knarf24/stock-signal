@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-03",
+   "link": "https://www.tikr.com/blog/ge-vernova-rises-4-as-ceo-lifts-q4-orders-outlook-sees-250-billion-backlog-in-2027?ref=yahoofinance&tlnk=yf-261203-j5ccjj88",
+   "source": "TIKR",
+   "summary": "Key TakeawaysGE Vernova jumped 4% after its CEO lifted the fourth-quarter gas orders outlook to 15 to 20 GW. He said SoftBank\u2019s project, under 8 GW, is moving forward.",
+   "title": "GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.investors.com/news/tariff-refunds-flatter-u-s-earnings-growth-target-rtx-lowes/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "Companies that paid the Trump tariffs are now getting their money back. Who got the biggest payouts? How did they account for tariff refunds?",
+   "title": "Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much?"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/03/caterpillar-vs-honeywell-technologies-which-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Caterpillar's dealer network and Honeywell's automation pivot take different routes to growth, and the valuation gap may tip the scale for 2027 investors.",
+   "title": "Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/highways-ai-data-centers-why-114515322.html",
+   "source": "Investing.com",
+   "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+   "title": "From Highways to AI Data Centers: Why Caterpillar Made the Dec. 1 Cut"
+  },
+  {
    "date": "2026-12-02",
    "link": "https://www.trefis.com/stock/cat/articles/630418/is-caterpillar-stock-paying-you-enough-for-the-swings/2026-12-02",
    "source": "Trefis",
@@ -113,116 +141,88 @@
    "source": "Barrons.com",
    "summary": "As Democrats prepare to take power in the state, businesses are bracing for the end of generous tax breaks and the arrival of new rules. How it could shake out.",
    "title": "Texas Is a Capitalist Paradise. What Happens Now?"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.tikr.com/blog/could-caterpillar-actually-climb-69-or-is-j-p-morgan-totally-wrong?ref=yahoofinance&tlnk=yf-261202-qwq75h37",
-   "source": "TIKR",
-   "summary": "Key TakeawaysJ. P. Morgan kept its Overweight rating and $1,000 price target on Caterpillar on Dec.",
-   "title": "Could Caterpillar Actually Climb 69%? Or Is J.P. Morgan Totally Wrong?"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/technology/ai/articles/caterpillar-2-gigawatt-data-center-002650386.html",
-   "source": "Insider Monkey",
-   "summary": "We just published our list of the Morgan Stanley\u2019s 13 Best Data Center and Memory Stocks To Buy for 2027, and Caterpillar Inc. (NYSE:CAT) ranked ninth. Data center developers continue to commit money, but access to electricity increasingly determines when they can put it to work. In its October report, Powering Artificial Intelligence, the International [\u2026]",
-   "title": "Caterpillar\u2019s 2-Gigawatt Data Center Order Brings a 2027 Execution Test"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://www.investors.com/news/baaja-republicans-pass-11th-hour-energy-bill-why-it-matters-investors/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "The BAAJA permitting bill would streamline energy, data center and other infrastructure projects.",
-   "title": "Republicans Pass 11th-Hour Energy Bill: Why It Matters"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-nvda-stock-jensen-huang/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "Stock Market Today: The Dow Jones index gains Tuesday. Nvidia rises as Jensen Huang speaks on Capitol Hill. Amazon makes an AI move.",
-   "title": "Stock Market Today: Dow Up, Nvidia Pops As Jensen Huang Says This; AI Play Offers Entry"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "07f2bbeb0928",
+  "digest": "49decc0862e6",
   "items": [
+   {
+    "date": "2026-12-03",
+    "link": "https://www.tikr.com/blog/ge-vernova-rises-4-as-ceo-lifts-q4-orders-outlook-sees-250-billion-backlog-in-2027?ref=yahoofinance&tlnk=yf-261203-j5ccjj88",
+    "plain": "GE Vernova stock rose 4 percent after its chief executive officer raised the fourth quarter orders outlook and mentioned a large project.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysGE Vernova jumped 4% after its CEO lifted the fourth-quarter gas orders outlook to 15 to 20 GW. He said SoftBank\u2019s project, under 8 GW, is moving forward.",
+    "tag": "neutral",
+    "title": "GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027",
+    "why": "This news is about another company, not Caterpillar."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.investors.com/news/tariff-refunds-flatter-u-s-earnings-growth-target-rtx-lowes/?src=A00220&yptr=yahoo",
+    "plain": "Companies that paid Trump tariffs are receiving money back, raising questions about how much these refunds help earnings growth.",
+    "source": "Investor's Business Daily",
+    "summary": "Companies that paid the Trump tariffs are now getting their money back. Who got the biggest payouts? How did they account for tariff refunds?",
+    "tag": "neutral",
+    "title": "Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much?",
+    "why": "It discusses general tariff refunds without mentioning Caterpillar."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/03/caterpillar-vs-honeywell-technologies-which-stock-is-a-better-buy-for-2027/",
+    "plain": "Articles compared Caterpillar and Honeywell, looking at how Caterpillar uses its dealer network for growth.",
+    "source": "Motley Fool",
+    "summary": "Caterpillar's dealer network and Honeywell's automation pivot take different routes to growth, and the valuation gap may tip the scale for 2027 investors.",
+    "tag": "neutral",
+    "title": "Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
+    "why": "It compares two companies for investors without giving new business updates."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/highways-ai-data-centers-why-114515322.html",
+    "plain": "Caterpillar made changes connected to artificial intelligence data centers instead of just building highways.",
+    "source": "Investing.com",
+    "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+    "tag": "good",
+    "title": "From Highways to AI Data Centers: Why Caterpillar Made the Dec. 1 Cut",
+    "why": "Expanding into artificial intelligence data centers opens a new market."
+   },
    {
     "date": "2026-12-02",
     "link": "https://www.trefis.com/stock/cat/articles/630418/is-caterpillar-stock-paying-you-enough-for-the-swings/2026-12-02",
-    "plain": "An article asks if owning Caterpillar stock gives you enough reward for the ups and downs in value.",
+    "plain": "An article questioned whether Caterpillar stock pays enough money to balance its price swings.",
     "source": "Trefis",
     "summary": "For questions about this article or underlying research, email help@trefis.com.",
     "tag": "neutral",
     "title": "Is Caterpillar Stock Paying You Enough For The Swings?",
-    "why": "This is a general question about stock price volatility, not business operations."
+    "why": "It discusses stock market price changes rather than business operations."
    },
    {
     "date": "2026-12-02",
     "link": "https://www.barrons.com/articles/texas-energy-taxes-democrats-musk-4e3a0e4c?siteid=yhoof2&yptr=yahoo",
-    "plain": "As political power shifts in Texas, businesses are preparing for possible new rules and the loss of tax breaks.",
+    "plain": "Businesses in Texas are preparing for possible new rules and the end of tax breaks as political power shifts.",
     "source": "Barrons.com",
     "summary": "As Democrats prepare to take power in the state, businesses are bracing for the end of generous tax breaks and the arrival of new rules. How it could shake out.",
-    "tag": "mixed",
+    "tag": "neutral",
     "title": "Texas Is a Capitalist Paradise. What Happens Now?",
-    "why": "Policy changes could create uncertainty for business operations in the state."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.tikr.com/blog/could-caterpillar-actually-climb-69-or-is-j-p-morgan-totally-wrong?ref=yahoofinance&tlnk=yf-261202-qwq75h37",
-    "plain": "A financial firm kept its positive rating and high price target for Caterpillar shares.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysJ. P. Morgan kept its Overweight rating and $1,000 price target on Caterpillar on Dec.",
-    "tag": "neutral",
-    "title": "Could Caterpillar Actually Climb 69%? Or Is J.P. Morgan Totally Wrong?",
-    "why": "Analyst opinions about stock prices do not directly impact business operations."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/technology/ai/articles/caterpillar-2-gigawatt-data-center-002650386.html",
-    "plain": "Caterpillar received a large two-gigawatt order for data centers, which will test its ability to deliver by 2027.",
-    "source": "Insider Monkey",
-    "summary": "We just published our list of the Morgan Stanley\u2019s 13 Best Data Center and Memory Stocks To Buy for 2027, and Caterpillar Inc. (NYSE:CAT) ranked ninth. Data center developers continue to commit money, but access to electricity increasingly determines when they can put it to work. In its October report, Powering Artificial Intelligence, the International [\u2026]",
-    "tag": "good",
-    "title": "Caterpillar\u2019s 2-Gigawatt Data Center Order Brings a 2027 Execution Test",
-    "why": "Securing a massive new order increases potential equipment sales."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://www.investors.com/news/baaja-republicans-pass-11th-hour-energy-bill-why-it-matters-investors/?src=A00220&yptr=yahoo",
-    "plain": "Lawmakers passed a new bill to make the approval process faster for energy and data center projects.",
-    "source": "Investor's Business Daily",
-    "summary": "The BAAJA permitting bill would streamline energy, data center and other infrastructure projects.",
-    "tag": "good",
-    "title": "Republicans Pass 11th-Hour Energy Bill: Why It Matters",
-    "why": "Faster project approvals can lead to higher demand for infrastructure equipment."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-nvda-stock-jensen-huang/?src=A00220&yptr=yahoo",
-    "plain": "The stock market went up with gains for the Dow Jones index and tech companies like Nvidia.",
-    "source": "Investor's Business Daily",
-    "summary": "Stock Market Today: The Dow Jones index gains Tuesday. Nvidia rises as Jensen Huang speaks on Capitol Hill. Amazon makes an AI move.",
-    "tag": "neutral",
-    "title": "Stock Market Today: Dow Up, Nvidia Pops As Jensen Huang Says This; AI Play Offers Entry",
-    "why": "General market movements do not directly affect Caterpillar's core business."
+    "why": "This is about Texas businesses in general, not specifically Caterpillar."
    }
   ],
-  "overview": "Recent news covers stock analysis and ratings, potential policy changes in Texas, and a massive data center order that creates a test for Caterpillar's power equipment."
+  "overview": "Recent news discusses Caterpillar shifting its focus toward artificial intelligence data centers and how it compares to other companies."
  },
- "news_fetched": "2026-12-02",
+ "news_fetched": "2026-12-03",
  "profile": {
   "beta": 1.64,
   "city": "Irving",
   "country": "United States",
   "employees": 118000.0,
-  "forward_pe": 18.540096,
+  "forward_pe": 18.53543,
   "high_52w": 1073.46,
   "industry": "Farm & Heavy Construction Machinery",
   "long_name": "Caterpillar Inc.",
   "low_52w": 508.11,
-  "market_cap": 272845111296.0,
-  "pe": 22.697374,
+  "market_cap": 272776462336.0,
+  "pe": 23.395212,
   "profit_margin": 0.15212,
   "quote_type": "EQUITY",
   "revenue": 77772996608.0,

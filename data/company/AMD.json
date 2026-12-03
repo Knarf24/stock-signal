@@ -20,128 +20,128 @@
  },
  "news": [
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
    "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year.",
-   "title": "What Warren Buffett knew that Jensen Huang still doesn't"
+   "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.\n\n0:00 \u2013 What we learned from Jensen's three-hour Senate hearing1:39 \u2013 Sozzi: \"This is not Nvidia six months ago\"3:32 \u2013 Two disconnects: \"we moved too fast\" and know-your-customer rules4:31 \u2013 The security clearance Jensen didn't disclose6:01 \u2013 Not reading the room: the GTC \"sorry I was gone\" joke8:07 \u2013",
+   "title": "Jensen's rough Senate hearing: What it means for Nvidia stock"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-expands-171339512.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
+   "source": "Reuters",
+   "summary": "By Noel Randewich and Shashwat Chauhan Dec 3 (Reuters) - US stocks ended mixed on Thursday, as cybersecurity shares rose due to worries about encryption, while Nvidia dipped after CEO Jensen Huang",
+   "title": "Wall Street ends mixed after US senators grill Nvidia CEO"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
    "source": "Simply Wall St.",
-   "summary": "Advanced Micro Devices (NasdaqGS:AMD) and Hewlett Packard Enterprise announced an expanded AI infrastructure partnership featuring the new AMD Helios AI Rack. The collaboration includes modular AI software and an enlarged HPE server portfolio powered by 6th Gen AMD EPYC processors for enterprise workloads. The AMD Helios AI Rack introduces integrated high-bandwidth memory and liquid cooling options aimed at data center scale AI deployments. The launch of the AMD Helios AI Rack and HPE...",
-   "title": "Advanced Micro Devices (AMD) Expands AI Push With Helios Rack And New EPYC Servers"
+   "summary": "Advanced Micro Devices has been on a powerful multi year run in the market, and the question now is whether the cash the business can produce really lines up with where the stock trades today. Over the past 3 years, AMD has delivered a share price gain of about 292%, which puts a lot of faith in the company\u2019s future cash generation under the microscope. Fresh partnerships around AI hardware and infrastructure, from collaborations with OpenAI and HPE to design wins in areas like autonomous...",
+   "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-chairmans-stock-sale-171136023.html",
-   "source": "GuruFocus.com",
-   "summary": "Strong business fundamentals are taking a backseat to sentiment.",
-   "title": "Astera Labs Chairman's Stock Sale Plan Rattles Investors"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://247wallst.com/investing/2026/12/02/chip-stocks-just-had-their-best-start-to-december-since-1997/",
-   "source": "24/7 Wall St.",
-   "summary": "Semiconductors just posted a December opener that hasn't been matched since 1997, and that year's story ended badly. Before you buy the rebound through SOXX or SMH, check what the next three weeks of earnings and hearings could do to it.",
-   "title": "Chip Stocks Just Had Their Best Start to December Since 1997"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://247wallst.com/investing/2026/12/02/intel-is-down-58-from-its-52-week-high-is-intc-stock-destined-to-double-in-2027/",
-   "source": "24/7 Wall St.",
-   "summary": "Intel's custom chip business has exploded from $200 million to over $5 billion, yet Wall Street's targets and a looming server shortage cap the upside. What would it take for 2027 to break the ceiling?",
-   "title": "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027?"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html",
    "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Amazon's (AMZN) blossoming AI chip business and whether it can become a legitimate competitor to Nvidia (NVDA).",
-   "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google"
+   "summary": "Following Nvidia (NVDA) CEO Jensen Huang's three-and-a-half-hour Senate Banking Committee hearing, the Yahoo Finance team hits the set to share their main takeaways.\n\nThe panel includes Yahoo Finance Executive Editor Brian Sozzi, \"The 8:30\" Hosts Julie Hyman, Pras Subramanian, and Jake Conley, and Senior Business Reporter Brooke DiPalma.",
+   "title": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/-flash-heard-encryption-worries-drive-a-rally-for-defenders-DHDXcjIkbtDxzBpRAHKh?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "An urgent warning that existing encryption standards are under threat is boosting stocks of companies that could benefit from the needed defense, including \u201cpicks and shovels\u201d for building it.",
+   "title": "\u26a1Flash Heard: Encryption Worries Drive a Rally for Defenders"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
+   "source": "Yahoo Finance",
+   "summary": "Nvidia stock fell 3% ahead of CEO Jensen Huang questioning on Capitol Hill.",
+   "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "6ba609d40873",
+  "digest": "5e4de7f38835",
   "items": [
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
-    "plain": "A video discussion mentioned market contributions and a quote from Warren Buffett, noting Nvidia fell to last place in S&P contribution this year.",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+    "plain": "Nvidia's leader spent three hours answering questions from senators.",
     "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year.",
+    "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.\n\n0:00 \u2013 What we learned from Jensen's three-hour Senate hearing1:39 \u2013 Sozzi: \"This is not Nvidia six months ago\"3:32 \u2013 Two disconnects: \"we moved too fast\" and know-your-customer rules4:31 \u2013 The security clearance Jensen didn't disclose6:01 \u2013 Not reading the room: the GTC \"sorry I was gone\" joke8:07 \u2013",
     "tag": "neutral",
-    "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-    "why": "It is a general market commentary not about AMD's business operations."
+    "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+    "why": "It shows political attention, but does not directly change operations."
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-expands-171339512.html",
-    "plain": "AMD and Hewlett Packard Enterprise expanded their partnership to launch the new Helios AI Rack and servers powered by AMD processors.",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
+    "plain": "The stock market finished the day mixed after senators questioned the head of Nvidia.",
+    "source": "Reuters",
+    "summary": "By Noel Randewich and Shashwat Chauhan Dec 3 (Reuters) - US stocks ended mixed on Thursday, as cybersecurity shares rose due to worries about encryption, while Nvidia dipped after CEO Jensen Huang",
+    "tag": "neutral",
+    "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
+    "why": "This is a general market reaction, not a direct business change."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
+    "plain": "AMD grew its share price greatly over three years, while making new partnerships for artificial intelligence hardware.",
     "source": "Simply Wall St.",
-    "summary": "Advanced Micro Devices (NasdaqGS:AMD) and Hewlett Packard Enterprise announced an expanded AI infrastructure partnership featuring the new AMD Helios AI Rack. The collaboration includes modular AI software and an enlarged HPE server portfolio powered by 6th Gen AMD EPYC processors for enterprise workloads. The AMD Helios AI Rack introduces integrated high-bandwidth memory and liquid cooling options aimed at data center scale AI deployments. The launch of the AMD Helios AI Rack and HPE...",
+    "summary": "Advanced Micro Devices has been on a powerful multi year run in the market, and the question now is whether the cash the business can produce really lines up with where the stock trades today. Over the past 3 years, AMD has delivered a share price gain of about 292%, which puts a lot of faith in the company\u2019s future cash generation under the microscope. Fresh partnerships around AI hardware and infrastructure, from collaborations with OpenAI and HPE to design wins in areas like autonomous...",
     "tag": "good",
-    "title": "Advanced Micro Devices (AMD) Expands AI Push With Helios Rack And New EPYC Servers",
-    "why": "New product partnerships can increase sales for business customers."
+    "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
+    "why": "New partnerships and market growth strengthen the company's business position."
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-chairmans-stock-sale-171136023.html",
-    "plain": "An executive at Astera Labs planned a stock sale, which worried some investors about market sentiment.",
-    "source": "GuruFocus.com",
-    "summary": "Strong business fundamentals are taking a backseat to sentiment.",
-    "tag": "neutral",
-    "title": "Astera Labs Chairman's Stock Sale Plan Rattles Investors",
-    "why": "This news is about a different company, not AMD."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://247wallst.com/investing/2026/12/02/chip-stocks-just-had-their-best-start-to-december-since-1997/",
-    "plain": "Chip stocks experienced a very strong start to December, matching a trend last seen in 1997.",
-    "source": "24/7 Wall St.",
-    "summary": "Semiconductors just posted a December opener that hasn't been matched since 1997, and that year's story ended badly. Before you buy the rebound through SOXX or SMH, check what the next three weeks of earnings and hearings could do to it.",
-    "tag": "good",
-    "title": "Chip Stocks Just Had Their Best Start to December Since 1997",
-    "why": "Strong sector momentum reflects well on overall chip demand."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://247wallst.com/investing/2026/12/02/intel-is-down-58-from-its-52-week-high-is-intc-stock-destined-to-double-in-2027/",
-    "plain": "Intel's custom chip business grew significantly, though a server shortage and other factors cap its potential.",
-    "source": "24/7 Wall St.",
-    "summary": "Intel's custom chip business has exploded from $200 million to over $5 billion, yet Wall Street's targets and a looming server shortage cap the upside. What would it take for 2027 to break the ceiling?",
-    "tag": "neutral",
-    "title": "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027?",
-    "why": "This report is about Intel's business, not AMD."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html",
-    "plain": "A report analyzed whether Amazon's growing artificial intelligence chip business could become a major competitor to Nvidia.",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html",
+    "plain": "Financial commentators discussed the main lessons from a long Senate hearing involving Nvidia's leader.",
     "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Amazon's (AMZN) blossoming AI chip business and whether it can become a legitimate competitor to Nvidia (NVDA).",
+    "summary": "Following Nvidia (NVDA) CEO Jensen Huang's three-and-a-half-hour Senate Banking Committee hearing, the Yahoo Finance team hits the set to share their main takeaways.\n\nThe panel includes Yahoo Finance Executive Editor Brian Sozzi, \"The 8:30\" Hosts Julie Hyman, Pras Subramanian, and Jake Conley, and Senior Business Reporter Brooke DiPalma.",
     "tag": "neutral",
-    "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
-    "why": "The focus is on Amazon and Nvidia, not AMD."
+    "title": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill",
+    "why": "This is commentary on a political event rather than a business action."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/-flash-heard-encryption-worries-drive-a-rally-for-defenders-DHDXcjIkbtDxzBpRAHKh?siteid=yhoof2&yptr=yahoo",
+    "plain": "Worries about encryption standards caused security and defense company stocks to rise.",
+    "source": "The Wall Street Journal",
+    "summary": "An urgent warning that existing encryption standards are under threat is boosting stocks of companies that could benefit from the needed defense, including \u201cpicks and shovels\u201d for building it.",
+    "tag": "neutral",
+    "title": "\u26a1Flash Heard: Encryption Worries Drive a Rally for Defenders",
+    "why": "This affects security companies rather than chip makers like AMD."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
+    "plain": "Nvidia stock trimmed its losses while other chip companies saw their stocks rally.",
+    "source": "Yahoo Finance",
+    "summary": "Nvidia stock fell 3% ahead of CEO Jensen Huang questioning on Capitol Hill.",
+    "tag": "good",
+    "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
+    "why": "A general rise in the chip sector helps the broader industry environment."
    }
   ],
-  "overview": "Recent news focuses on broader tech market trends and AMD expanding its artificial intelligence partnerships with new server products."
+  "overview": "Recent news focuses mostly on a Senate hearing involving Nvidia's leader, while AMD continues to see strong market growth driven by new artificial intelligence partnerships."
  },
- "news_fetched": "2026-12-02",
+ "news_fetched": "2026-12-03",
  "profile": {
   "beta": 2.542,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 31000.0,
-  "forward_pe": 26.1772,
+  "forward_pe": 27.854324,
   "high_52w": 658.52,
   "industry": "Semiconductors",
   "long_name": "Advanced Micro Devices, Inc.",
   "low_52w": 188.22,
-  "market_cap": 764176891904.0,
-  "pe": 98.65813,
+  "market_cap": 811693834240.0,
+  "pe": 104.79274,
   "profit_margin": 0.16769,
   "quote_type": "EQUITY",
   "revenue": 45435998208.0,

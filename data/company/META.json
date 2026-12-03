@@ -65,128 +65,128 @@
  },
  "news": [
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
    "source": "Yahoo Finance Video",
-   "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
-   "title": "Warren Buffett dies at 96: What the greatest investor taught us"
+   "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.\n\n0:00 \u2013 What we learned from Jensen's three-hour Senate hearing1:39 \u2013 Sozzi: \"This is not Nvidia six months ago\"3:32 \u2013 Two disconnects: \"we moved too fast\" and know-your-customer rules4:31 \u2013 The security clearance Jensen didn't disclose6:01 \u2013 Not reading the room: the GTC \"sorry I was gone\" joke8:07 \u2013",
+   "title": "Jensen's rough Senate hearing: What it means for Nvidia stock"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-makes-surprising-u-turn-164145977.html",
-   "source": "GuruFocus.com",
-   "summary": "Wall Street's biggest concern could be overshadowing an opportunity.",
-   "title": "Scotiabank Makes Surprising U-Turn on Meta Stock"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/healthcare/articles/thermo-fisher-scientific-tmo-rebounds-161237647.html",
-   "source": "Insider Monkey",
-   "summary": "Coronation Fund Managers, an independent global investment manager, released its third-quarter 2026 investor letter for the \u201cCoronation Global Equity Strategy\u201d. The letter can be downloaded here. The strategy focuses on capital growth through strategic investments in both developed and emerging market equities. The aim is to outperform the MSCI All Country World Index over five [\u2026]",
-   "title": "Thermo Fisher Scientific (TMO) Rebounds as Organic Revenue Growth Improves"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/healthcare/articles/protects-iqvia-holdings-iqv-against-160948035.html",
-   "source": "Insider Monkey",
-   "summary": "Coronation Fund Managers, an independent global investment manager, released its third-quarter 2026 investor letter for the \u201cCoronation Global Equity Strategy\u201d. The letter can be downloaded here. The strategy focuses on capital growth through strategic investments in both developed and emerging market equities. The aim is to outperform the MSCI All Country World Index over five [\u2026]",
-   "title": "Here\u2019s What Protects IQVIA Holdings (IQV) Against AI Replication"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-unmatched-distribution-160658946.html",
-   "source": "Insider Monkey",
-   "summary": "Coronation Fund Managers, an independent global investment manager, released its third-quarter 2026 investor letter for the \u201cCoronation Global Equity Strategy\u201d. The letter can be downloaded here. The strategy focuses on capital growth through strategic investments in both developed and emerging market equities. The aim is to outperform the MSCI All Country World Index over five [\u2026]",
-   "title": "Meta Platforms\u2019 (META) Unmatched Distribution Powers Muse to 5 Million U.S. Downloads in Record 22 Days"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html",
    "source": "Yahoo Finance",
-   "summary": "Chipmakers are building AI models, cloud providers are designing chips, and chatbot makers are getting into gadgets. The same companies increasingly compete and do business with one another, sometimes in the same market.",
-   "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart"
+   "summary": "Meta is open to developing a smartphone-like device.",
+   "title": "Meta considers smartphone and 'constellation' of other AI devices"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.fool.com/investing/2026/12/03/market-sell-off-2-consumer-tech-giants-trading-below-20-times-forward-earnings/",
+   "source": "Motley Fool",
+   "summary": "The market sell-off has knocked two of the most familiar names in consumer tech down to reasonable prices.",
+   "title": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.fool.com/investing/2026/12/03/this-jeff-bezos-quote-shows-why-agentic-ai-shopping-is-taking-off-which-stocks-will-win/",
+   "source": "Motley Fool",
+   "summary": "This holiday season could ring in the new shopping technology.",
+   "title": "This Jeff Bezos Quote Shows Why Agentic AI Shopping Is Taking Off. Which Stocks Will Win?"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.thestreet.com/investing/bofa-mongodb-stock-good-not-good-enough",
+   "source": "TheStreet",
+   "summary": "The database company topped estimates, yet one missing ingredient keeps MongoDB stock from earning a richer valuation.",
+   "title": "BofA calls MongoDB stock 'good but not good enough' after beat"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://starterstory.videonest.co/videos/2537245/bro-makes-600k-mrr-hunting-down-copycats-on-the-in-VoyMpbTEIu",
+   "source": "Starter Story",
+   "summary": "Meet the guy Oliver. He started Tabs Chocolate at 19, scaled it to $11M a year, and sold it for millions. Now he\u2019s building Bustem, which finds and takes down the copycats, counterfeits, and unauthorized resellers ripping off e-commerce brands.Version one was pure software. He beta tested it for free with about 30 brands.Full video: https://www.youtube.com/watch?v=PoEJ9t9rUb4",
+   "title": "Bro makes $600K MRR hunting down copycats on the internet \ud83e\udd2f"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "2595889d0a0a",
+  "digest": "a9cdaee5139b",
   "items": [
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
     "plain": "",
     "source": "Yahoo Finance Video",
-    "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
+    "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.\n\n0:00 \u2013 What we learned from Jensen's three-hour Senate hearing1:39 \u2013 Sozzi: \"This is not Nvidia six months ago\"3:32 \u2013 Two disconnects: \"we moved too fast\" and know-your-customer rules4:31 \u2013 The security clearance Jensen didn't disclose6:01 \u2013 Not reading the room: the GTC \"sorry I was gone\" joke8:07 \u2013",
     "tag": "neutral",
-    "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+    "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
     "why": ""
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-makes-surprising-u-turn-164145977.html",
-    "plain": "Scotiabank made a surprising U-turn regarding Meta stock.",
-    "source": "GuruFocus.com",
-    "summary": "Wall Street's biggest concern could be overshadowing an opportunity.",
-    "tag": "neutral",
-    "title": "Scotiabank Makes Surprising U-Turn on Meta Stock",
-    "why": "It shows a shift in opinion without stating business impact."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/healthcare/articles/thermo-fisher-scientific-tmo-rebounds-161237647.html",
-    "plain": "",
-    "source": "Insider Monkey",
-    "summary": "Coronation Fund Managers, an independent global investment manager, released its third-quarter 2026 investor letter for the \u201cCoronation Global Equity Strategy\u201d. The letter can be downloaded here. The strategy focuses on capital growth through strategic investments in both developed and emerging market equities. The aim is to outperform the MSCI All Country World Index over five [\u2026]",
-    "tag": "good",
-    "title": "Thermo Fisher Scientific (TMO) Rebounds as Organic Revenue Growth Improves",
-    "why": ""
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/healthcare/articles/protects-iqvia-holdings-iqv-against-160948035.html",
-    "plain": "",
-    "source": "Insider Monkey",
-    "summary": "Coronation Fund Managers, an independent global investment manager, released its third-quarter 2026 investor letter for the \u201cCoronation Global Equity Strategy\u201d. The letter can be downloaded here. The strategy focuses on capital growth through strategic investments in both developed and emerging market equities. The aim is to outperform the MSCI All Country World Index over five [\u2026]",
-    "tag": "neutral",
-    "title": "Here\u2019s What Protects IQVIA Holdings (IQV) Against AI Replication",
-    "why": ""
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-unmatched-distribution-160658946.html",
-    "plain": "Meta's distribution helped Muse reach five million U.S. downloads in twenty two days.",
-    "source": "Insider Monkey",
-    "summary": "Coronation Fund Managers, an independent global investment manager, released its third-quarter 2026 investor letter for the \u201cCoronation Global Equity Strategy\u201d. The letter can be downloaded here. The strategy focuses on capital growth through strategic investments in both developed and emerging market equities. The aim is to outperform the MSCI All Country World Index over five [\u2026]",
-    "tag": "good",
-    "title": "Meta Platforms\u2019 (META) Unmatched Distribution Powers Muse to 5 Million U.S. Downloads in Record 22 Days",
-    "why": "Reaching millions fast shows strong reach for their platform."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html",
-    "plain": "",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html",
+    "plain": "Meta is looking into making a smartphone and a group of other artificial intelligence devices.",
     "source": "Yahoo Finance",
-    "summary": "Chipmakers are building AI models, cloud providers are designing chips, and chatbot makers are getting into gadgets. The same companies increasingly compete and do business with one another, sometimes in the same market.",
+    "summary": "Meta is open to developing a smartphone-like device.",
+    "tag": "good",
+    "title": "Meta considers smartphone and 'constellation' of other AI devices",
+    "why": "New hardware products can help Meta reach more customers."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.fool.com/investing/2026/12/03/market-sell-off-2-consumer-tech-giants-trading-below-20-times-forward-earnings/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "The market sell-off has knocked two of the most familiar names in consumer tech down to reasonable prices.",
     "tag": "neutral",
-    "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart",
+    "title": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
+    "why": ""
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.fool.com/investing/2026/12/03/this-jeff-bezos-quote-shows-why-agentic-ai-shopping-is-taking-off-which-stocks-will-win/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "This holiday season could ring in the new shopping technology.",
+    "tag": "good",
+    "title": "This Jeff Bezos Quote Shows Why Agentic AI Shopping Is Taking Off. Which Stocks Will Win?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.thestreet.com/investing/bofa-mongodb-stock-good-not-good-enough",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "The database company topped estimates, yet one missing ingredient keeps MongoDB stock from earning a richer valuation.",
+    "tag": "good",
+    "title": "BofA calls MongoDB stock 'good but not good enough' after beat",
+    "why": ""
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://starterstory.videonest.co/videos/2537245/bro-makes-600k-mrr-hunting-down-copycats-on-the-in-VoyMpbTEIu",
+    "plain": "",
+    "source": "Starter Story",
+    "summary": "Meet the guy Oliver. He started Tabs Chocolate at 19, scaled it to $11M a year, and sold it for millions. Now he\u2019s building Bustem, which finds and takes down the copycats, counterfeits, and unauthorized resellers ripping off e-commerce brands.Version one was pure software. He beta tested it for free with about 30 brands.Full video: https://www.youtube.com/watch?v=PoEJ9t9rUb4",
+    "tag": "neutral",
+    "title": "Bro makes $600K MRR hunting down copycats on the internet \ud83e\udd2f",
     "why": ""
    }
   ],
-  "overview": "Recent news about Meta Platforms includes a U-turn on stock views by Scotiabank and a report on the rapid download success of Muse powered by Meta."
+  "overview": "Meta is thinking about building a smartphone and other new artificial intelligence gadgets."
  },
- "news_fetched": "2026-12-02",
+ "news_fetched": "2026-12-03",
  "profile": {
   "beta": 1.279,
   "city": "Menlo Park",
   "country": "United States",
   "employees": 66775.0,
-  "forward_pe": 18.193947,
+  "forward_pe": 17.58955,
   "high_52w": 779.82,
   "industry": "Internet Content & Information",
   "long_name": "Meta Platforms, Inc.",
   "low_52w": 520.26,
-  "market_cap": 1653734637568.0,
-  "pe": 21.34411,
+  "market_cap": 1604066869248.0,
+  "pe": 21.409418,
   "profit_margin": 0.31145,
   "quote_type": "EQUITY",
   "revenue": 241605001216.0,

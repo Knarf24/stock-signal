@@ -90,128 +90,128 @@
  },
  "news": [
   {
-   "date": "2026-12-02",
-   "link": "https://247wallst.com/investing/2026/12/02/united-states-antimony-rises-5-as-critical-minerals-extend-weeks-rebound-critical-metals-jumps-8-usa-rare-earth-gains-6/",
+   "date": "2026-12-03",
+   "link": "https://247wallst.com/investing/2026/12/03/ford-stock-just-had-its-worst-day-since-may-time-to-buy-the-dip/",
    "source": "24/7 Wall St.",
-   "summary": "Critical minerals stocks are bouncing hard, yet every name in this group still trades below its January start. Does the rally rest on real revenue and cash, or only on momentum and Washington's supply chain push?",
-   "title": "United States Antimony Rises 5% as Critical Minerals Extend Week\u2019s Rebound; Critical Metals Jumps 8%, USA Rare Earth Gains 6%"
+   "summary": "A carbon monoxide recall with no fix until August 2027 hit Ford just as rate hike odds climbed past 90%. Cheap multiples and a fat dividend tempt bargain hunters, but one price level may decide who is right.",
+   "title": "Ford Stock Just Had Its Worst Day Since May. Time to Buy the Dip?"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/fords-2-2b-germany-setback-113300709.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mps-strategic-partnerships-fuel-rare-151000278.html",
    "source": "Zacks",
-   "summary": "F faces a $2.2 billion hit from its Germany plant closure, but truck strength and emerging revenue streams could offset rising cost pressures and EV losses.",
-   "title": "Ford's $2.2B Germany Setback: Buy, Hold or Sell F Stock Now?"
+   "summary": "MP Materials is advancing its mine-to-magnet strategy through GM magnet deliveries, an Apple partnership and expanded government support.",
+   "title": "Can MP's Strategic Partnerships Fuel Its Rare Earth Ambitions?"
   },
   {
-   "date": "2026-12-01",
-   "link": "https://www.cnn.com/2026/12/01/business/video/warren-buffett-obit-legendary-investor-digvid?cid=external-feeds_iluminar_yahoo",
-   "source": "CNN Business",
-   "summary": "Warren Buffett, the \u201cOracle of Omaha\u201d whose investing wisdom led him to become one of the world\u2019s richest people and most generous philanthropists, died on Tuesday. He was 96.",
-   "title": "Warren Buffett, legendary investor, dies at 96"
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/economy/articles/nvidia-focus-145500667.html",
+   "source": "Zacks",
+   "summary": "NVIDIA in Focus",
+   "title": "NVIDIA in Focus"
   },
   {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/moody-affirms-gm-baa2-rating-211022050.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- Moody\u2019s Ratings revised its credit outlook for General Motors Company (NASDAQ:GM) to positive from stable on Tuesday, signaling growing confidence in the automaker\u2019s ability to expand profit margins and maintain balance-sheet discipline despite persistent industry headwinds. While affirming GM\u2019s Baa2 senior unsecured rating, the agency noted that sustained operational improvements over the next 12 to 18 months could position the company for a potential credit upgrade.",
-   "title": "Moody\u2019s affirms GM\u2019s Baa2 rating, revises outlook to positive on profit trajectory"
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/economy/articles/jobless-claims-fall-1969-levels-143600502.html",
+   "source": "Zacks",
+   "summary": "This week we eclipse every new jobless claims headline we've seen since at least August of 1969.",
+   "title": "New Jobless Claims Fall to 1969 Levels, Huang Back on the Hill"
   },
   {
-   "date": "2026-12-01",
-   "link": "https://www.trefis.com/stock/gm/articles/630136/could-gm-be-the-value-stock-your-portfolio-needs/2026-12-01",
+   "date": "2026-12-03",
+   "link": "https://www.trefis.com/stock/f/articles/630824/chinese-car-ban-vote-nears-buy-ford-or-gm/2026-12-03",
    "source": "Trefis",
-   "summary": "General Motors stock closed at $84.43 on Monday, or about 19 times the profit of the past year, while the typical S&P 500 company costs about 22 times. That profit figure still carries a $3.3 billion loss from the quarter that ended in December 2025, and the same quarter a year earlier also ended in a loss. So the question for a value buyer is whether this is a sound carmaker on sale, or a fair price for one whose earnings have shrunk.",
-   "title": "Could GM Be The Value Stock Your Portfolio Needs?"
+   "summary": "Today's big story: Buy, Sell Or Hold Nvidia Stock At $152.",
+   "title": "Chinese Car Ban Vote Nears. Buy Ford Or GM?"
   },
   {
-   "date": "2026-12-01",
-   "link": "https://247wallst.com/investing/2026/12/01/mp-materials-and-usa-rare-earth-climb-6-as-thailands-planned-mining-chemical-ban-keeps-non-china-supply-in-focus-united-states-antimony-surges-12/",
-   "source": "24/7 Wall St.",
-   "summary": "A chemical ban from Thailand could choke the mines that feed China's rare earth dominance, and Wall Street is already bidding up the alternatives. But the rules are still unwritten, and the rally has a history of fading fast.",
-   "title": "MP Materials and USA Rare Earth Climb 6% as Thailand\u2019s Planned Mining Chemical Ban Keeps Non-China Supply in Focus; United States Antimony Surges 12%"
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/fords-recall-woes-deepen-investors-115900517.html",
+   "source": "Zacks",
+   "summary": "F is recalling more than 700,000 SUVs over a carbon monoxide risk, adding to a growing recall tally and putting warranty costs in focus for investors.",
+   "title": "Ford's Recall Woes Deepen: Should Investors Be Concerned?"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "e12d0debac43",
+  "by": "rules",
+  "digest": "51805298fc8f",
   "items": [
    {
-    "date": "2026-12-02",
-    "link": "https://247wallst.com/investing/2026/12/02/united-states-antimony-rises-5-as-critical-minerals-extend-weeks-rebound-critical-metals-jumps-8-usa-rare-earth-gains-6/",
+    "date": "2026-12-03",
+    "link": "https://247wallst.com/investing/2026/12/03/ford-stock-just-had-its-worst-day-since-may-time-to-buy-the-dip/",
     "plain": "",
     "source": "24/7 Wall St.",
-    "summary": "Critical minerals stocks are bouncing hard, yet every name in this group still trades below its January start. Does the rally rest on real revenue and cash, or only on momentum and Washington's supply chain push?",
-    "tag": "good",
-    "title": "United States Antimony Rises 5% as Critical Minerals Extend Week\u2019s Rebound; Critical Metals Jumps 8%, USA Rare Earth Gains 6%",
+    "summary": "A carbon monoxide recall with no fix until August 2027 hit Ford just as rate hike odds climbed past 90%. Cheap multiples and a fat dividend tempt bargain hunters, but one price level may decide who is right.",
+    "tag": "bad",
+    "title": "Ford Stock Just Had Its Worst Day Since May. Time to Buy the Dip?",
     "why": ""
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/fords-2-2b-germany-setback-113300709.html",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mps-strategic-partnerships-fuel-rare-151000278.html",
     "plain": "",
     "source": "Zacks",
-    "summary": "F faces a $2.2 billion hit from its Germany plant closure, but truck strength and emerging revenue streams could offset rising cost pressures and EV losses.",
-    "tag": "neutral",
-    "title": "Ford's $2.2B Germany Setback: Buy, Hold or Sell F Stock Now?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://www.cnn.com/2026/12/01/business/video/warren-buffett-obit-legendary-investor-digvid?cid=external-feeds_iluminar_yahoo",
-    "plain": "",
-    "source": "CNN Business",
-    "summary": "Warren Buffett, the \u201cOracle of Omaha\u201d whose investing wisdom led him to become one of the world\u2019s richest people and most generous philanthropists, died on Tuesday. He was 96.",
-    "tag": "neutral",
-    "title": "Warren Buffett, legendary investor, dies at 96",
-    "why": ""
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/moody-affirms-gm-baa2-rating-211022050.html",
-    "plain": "A major credit rating agency changed its outlook for General Motors to positive because the company is growing its profits.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- Moody\u2019s Ratings revised its credit outlook for General Motors Company (NASDAQ:GM) to positive from stable on Tuesday, signaling growing confidence in the automaker\u2019s ability to expand profit margins and maintain balance-sheet discipline despite persistent industry headwinds. While affirming GM\u2019s Baa2 senior unsecured rating, the agency noted that sustained operational improvements over the next 12 to 18 months could position the company for a potential credit upgrade.",
+    "summary": "MP Materials is advancing its mine-to-magnet strategy through GM magnet deliveries, an Apple partnership and expanded government support.",
     "tag": "good",
-    "title": "Moody\u2019s affirms GM\u2019s Baa2 rating, revises outlook to positive on profit trajectory",
-    "why": "Positive credit ratings make it cheaper for the company to borrow money."
+    "title": "Can MP's Strategic Partnerships Fuel Its Rare Earth Ambitions?",
+    "why": ""
    },
    {
-    "date": "2026-12-01",
-    "link": "https://www.trefis.com/stock/gm/articles/630136/could-gm-be-the-value-stock-your-portfolio-needs/2026-12-01",
-    "plain": "Stock analysts discussed whether General Motors shares are priced fairly compared to the broader market and past losses.",
-    "source": "Trefis",
-    "summary": "General Motors stock closed at $84.43 on Monday, or about 19 times the profit of the past year, while the typical S&P 500 company costs about 22 times. That profit figure still carries a $3.3 billion loss from the quarter that ended in December 2025, and the same quarter a year earlier also ended in a loss. So the question for a value buyer is whether this is a sound carmaker on sale, or a fair price for one whose earnings have shrunk.",
-    "tag": "neutral",
-    "title": "Could GM Be The Value Stock Your Portfolio Needs?",
-    "why": "Discusses stock market pricing without changing day to day car operations."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://247wallst.com/investing/2026/12/01/mp-materials-and-usa-rare-earth-climb-6-as-thailands-planned-mining-chemical-ban-keeps-non-china-supply-in-focus-united-states-antimony-surges-12/",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/economy/articles/nvidia-focus-145500667.html",
     "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "A chemical ban from Thailand could choke the mines that feed China's rare earth dominance, and Wall Street is already bidding up the alternatives. But the rules are still unwritten, and the rally has a history of fading fast.",
-    "tag": "mixed",
-    "title": "MP Materials and USA Rare Earth Climb 6% as Thailand\u2019s Planned Mining Chemical Ban Keeps Non-China Supply in Focus; United States Antimony Surges 12%",
+    "source": "Zacks",
+    "summary": "NVIDIA in Focus",
+    "tag": "neutral",
+    "title": "NVIDIA in Focus",
+    "why": ""
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/economy/articles/jobless-claims-fall-1969-levels-143600502.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "This week we eclipse every new jobless claims headline we've seen since at least August of 1969.",
+    "tag": "bad",
+    "title": "New Jobless Claims Fall to 1969 Levels, Huang Back on the Hill",
+    "why": ""
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.trefis.com/stock/f/articles/630824/chinese-car-ban-vote-nears-buy-ford-or-gm/2026-12-03",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: Buy, Sell Or Hold Nvidia Stock At $152.",
+    "tag": "bad",
+    "title": "Chinese Car Ban Vote Nears. Buy Ford Or GM?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/fords-recall-woes-deepen-investors-115900517.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "F is recalling more than 700,000 SUVs over a carbon monoxide risk, adding to a growing recall tally and putting warranty costs in focus for investors.",
+    "tag": "bad",
+    "title": "Ford's Recall Woes Deepen: Should Investors Be Concerned?",
     "why": ""
    }
   ],
-  "overview": "Recent news shows credit experts view General Motors more positively due to strong profits, while stock analysts debate its value compared to other companies."
+  "overview": null
  },
- "news_fetched": "2026-12-02",
+ "news_fetched": "2026-12-03",
  "profile": {
   "beta": 1.418,
   "city": "Detroit",
   "country": "United States",
   "employees": 156000.0,
-  "forward_pe": 5.7091823,
+  "forward_pe": 5.541702,
   "high_52w": 93.7,
   "industry": "Auto Manufacturers",
   "long_name": "General Motors Company",
   "low_52w": 70.43,
-  "market_cap": 70967812096.0,
-  "pe": 18.40919,
+  "market_cap": 68816764928.0,
+  "pe": 17.851204,
   "profit_margin": 0.021170001,
   "quote_type": "EQUITY",
   "revenue": 186952007680.0,

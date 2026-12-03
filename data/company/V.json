@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-mastercard-ma-being-forced-141243065.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html",
+   "source": "Insider Monkey",
+   "summary": "For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The rally since then has been based on broad runs across healthcare, industrials, consumer, and financials. One can certainly not ignore the technology segment, and it is such [\u2026]",
+   "title": "5 Best Dow Jones Stocks To Buy Right Now"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/technology/ai/articles/visa-turn-ai-powered-fraud-171100433.html",
+   "source": "Zacks",
+   "summary": "Visa's AI-powered fraud defenses blocked a surge in holiday scams, while stronger security could boost transaction volumes and expand revenues from risk management services.",
+   "title": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html",
+   "source": "Zacks",
+   "summary": "MA surges 39.5% in six months, outpacing Visa and AmEx, but can strong earnings and expanding services justify its premium valuation after the rally?",
+   "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.tikr.com/blog/starbucks-stock-funds-bought-sold-13f-whos-right?ref=yahoofinance&tlnk=yf-261203-hcjrq8j8",
+   "source": "TIKR",
+   "summary": "Key TakeawaysFive big funds bought Starbucks (SBUX:NASDAQ) in the quarter ended Sept. 30, and six sold, led by Cartenna Capital\u2019s $117 million add and Polen Capital\u2019s $178 million cut.",
+   "title": "5 Big Funds Bought Starbucks Last Quarter, While 6 Sold. Who\u2019s Right?"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-stock-payment-rivals-facing-131130844.html",
    "source": "Simply Wall St.",
-   "summary": "Mastercard (NYSE:MA) and Visa have been ordered by the UK Payment Systems Regulator to open detailed books on their UK card operations. The PSR requirement covers granular financial data on issuing and acquiring activities for UK cards, including profit breakdowns. The watchdog describes this as the first time it has sought this level of insight into the card networks' UK profitability. The PSR's new demand for UK card financial disclosures is only one piece of what matters for Mastercard's...",
-   "title": "Why Is Mastercard (MA) Being Forced To Reveal UK Card Profit Details?"
+   "summary": "Crypto markets just took a hit after the NSA warned current encryption may not be safe forever. That shock is spilling into digital payments and card networks where every transaction relies on trust in the pipes. This shake up could punish some businesses and reward others that adapt fastest, creating a rare reset moment for investors. This article walks through 3 stocks exposed to that story and how the same headline can mean opportunity instead of just risk. The three stocks covered next...",
+   "title": "Mastercard Stock And Payment Rivals Facing The Next Security Reset"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-boosts-shareholder-returns-dividend-121200524.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-taps-fetchs-13-122600443.html",
    "source": "Zacks",
-   "summary": "MA raises its dividend by 15% and authorizes a $16 billion buyback, backed by strong earnings growth and cash reserves.",
-   "title": "Mastercard Boosts Shareholder Returns With Dividend Hike, $16B Buyback"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/visa-ramps-fraud-defense-time-113900556.html",
-   "source": "Zacks",
-   "summary": "V is expanding its fraud defenses to capture revenues beyond card processing, but how much of that growth potential is already baked into its share price?",
-   "title": "Visa Ramps Up Fraud Defense: Time for You to Go on the Offensive?"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.electronicpaymentsinternational.com/news/visa-completes-2-4bn-acquisition-of-fraud-intelligence-firm-biocatch/",
-   "source": "Electronic Payments",
-   "summary": "The technology will help clients detect account takeovers, scams, money mules, and application fraud.",
-   "title": "Visa completes $2.4bn acquisition of fraud intelligence firm BioCatch"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.fool.com/investing/2026/12/02/visa-has-had-5-declines-of-20-or-more-since-going-public-in-2008-it-set-a-new-high-after-each-one/",
-   "source": "Motley Fool",
-   "summary": "Visa stock has jumped some 46% since March.",
-   "title": "Visa Has Had 5 Declines of 20% or More Since Going Public in 2008. It Set a New High After Each One."
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.electronicpaymentsinternational.com/news/psr-tightens-oversight-mastercard-visa-card-operations/",
-   "source": "Electronic Payments",
-   "summary": "The first Regulatory Financial Statements are due by 1 December 2027 and must cover financial information for 2024 to 2026.",
-   "title": "PSR tightens oversight of Mastercard and Visa\u2019s UK card operations"
+   "summary": "AmEx taps Fetch's 13 million users with a no-annual-fee secured card, offering full rewards and a pathway to unsecured credit.",
+   "title": "American Express Taps Fetch's 13 Million Users: What Lies Ahead?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "22f2dc90f375",
+  "digest": "c6c1eba122ee",
   "items": [
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-mastercard-ma-being-forced-141243065.html",
-    "plain": "UK regulators ordered Visa and Mastercard to share detailed profit and financial records for their card operations.",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html",
+    "plain": "",
+    "source": "Insider Monkey",
+    "summary": "For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The rally since then has been based on broad runs across healthcare, industrials, consumer, and financials. One can certainly not ignore the technology segment, and it is such [\u2026]",
+    "tag": "neutral",
+    "title": "5 Best Dow Jones Stocks To Buy Right Now",
+    "why": ""
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/technology/ai/articles/visa-turn-ai-powered-fraud-171100433.html",
+    "plain": "Visa used artificial intelligence to stop a surge of holiday scams, which could increase money made from security services.",
+    "source": "Zacks",
+    "summary": "Visa's AI-powered fraud defenses blocked a surge in holiday scams, while stronger security could boost transaction volumes and expand revenues from risk management services.",
+    "tag": "good",
+    "title": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
+    "why": "Stopping scams builds trust and can increase the money made from risk services."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html",
+    "plain": "A competitor named Mastercard grew faster over six months compared to Visa and American Express.",
+    "source": "Zacks",
+    "summary": "MA surges 39.5% in six months, outpacing Visa and AmEx, but can strong earnings and expanding services justify its premium valuation after the rally?",
+    "tag": "mixed",
+    "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
+    "why": "Faster growth by a rival shows strong competition in the payment market."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.tikr.com/blog/starbucks-stock-funds-bought-sold-13f-whos-right?ref=yahoofinance&tlnk=yf-261203-hcjrq8j8",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysFive big funds bought Starbucks (SBUX:NASDAQ) in the quarter ended Sept. 30, and six sold, led by Cartenna Capital\u2019s $117 million add and Polen Capital\u2019s $178 million cut.",
+    "tag": "neutral",
+    "title": "5 Big Funds Bought Starbucks Last Quarter, While 6 Sold. Who\u2019s Right?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-stock-payment-rivals-facing-131130844.html",
+    "plain": "Security warnings about encryption being unsafe in the future are affecting digital payments and card networks.",
     "source": "Simply Wall St.",
-    "summary": "Mastercard (NYSE:MA) and Visa have been ordered by the UK Payment Systems Regulator to open detailed books on their UK card operations. The PSR requirement covers granular financial data on issuing and acquiring activities for UK cards, including profit breakdowns. The watchdog describes this as the first time it has sought this level of insight into the card networks' UK profitability. The PSR's new demand for UK card financial disclosures is only one piece of what matters for Mastercard's...",
+    "summary": "Crypto markets just took a hit after the NSA warned current encryption may not be safe forever. That shock is spilling into digital payments and card networks where every transaction relies on trust in the pipes. This shake up could punish some businesses and reward others that adapt fastest, creating a rare reset moment for investors. This article walks through 3 stocks exposed to that story and how the same headline can mean opportunity instead of just risk. The three stocks covered next...",
     "tag": "bad",
-    "title": "Why Is Mastercard (MA) Being Forced To Reveal UK Card Profit Details?",
-    "why": "More regulatory control can lead to lower fees and profits."
+    "title": "Mastercard Stock And Payment Rivals Facing The Next Security Reset",
+    "why": "Security threats can disrupt trust in payment networks if they do not adapt."
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-boosts-shareholder-returns-dividend-121200524.html",
-    "plain": "Mastercard increased payments to its shareholders and announced a huge stock repurchase program.",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-taps-fetchs-13-122600443.html",
+    "plain": "",
     "source": "Zacks",
-    "summary": "MA raises its dividend by 15% and authorizes a $16 billion buyback, backed by strong earnings growth and cash reserves.",
+    "summary": "AmEx taps Fetch's 13 million users with a no-annual-fee secured card, offering full rewards and a pathway to unsecured credit.",
     "tag": "neutral",
-    "title": "Mastercard Boosts Shareholder Returns With Dividend Hike, $16B Buyback",
-    "why": "This news is about a competitor rather than Visa."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-ramps-fraud-defense-time-113900556.html",
-    "plain": "Visa is growing its fraud defense services to make money from new areas outside of regular card processing.",
-    "source": "Zacks",
-    "summary": "V is expanding its fraud defenses to capture revenues beyond card processing, but how much of that growth potential is already baked into its share price?",
-    "tag": "good",
-    "title": "Visa Ramps Up Fraud Defense: Time for You to Go on the Offensive?",
-    "why": "New services help the company earn more money."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.electronicpaymentsinternational.com/news/visa-completes-2-4bn-acquisition-of-fraud-intelligence-firm-biocatch/",
-    "plain": "Visa finished buying a fraud intelligence company named BioCatch for two point four billion dollars.",
-    "source": "Electronic Payments",
-    "summary": "The technology will help clients detect account takeovers, scams, money mules, and application fraud.",
-    "tag": "good",
-    "title": "Visa completes $2.4bn acquisition of fraud intelligence firm BioCatch",
-    "why": "It improves security technology to help clients stop scams."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.fool.com/investing/2026/12/02/visa-has-had-5-declines-of-20-or-more-since-going-public-in-2008-it-set-a-new-high-after-each-one/",
-    "plain": "Historical data shows that Visa's stock price has recovered and reached new highs after previous major drops.",
-    "source": "Motley Fool",
-    "summary": "Visa stock has jumped some 46% since March.",
-    "tag": "neutral",
-    "title": "Visa Has Had 5 Declines of 20% or More Since Going Public in 2008. It Set a New High After Each One.",
-    "why": "This discusses past stock price movements rather than business operations."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.electronicpaymentsinternational.com/news/psr-tightens-oversight-mastercard-visa-card-operations/",
-    "plain": "The UK watchdog set a deadline for Visa to submit its first financial statements covering recent years.",
-    "source": "Electronic Payments",
-    "summary": "The first Regulatory Financial Statements are due by 1 December 2027 and must cover financial information for 2024 to 2026.",
-    "tag": "bad",
-    "title": "PSR tightens oversight of Mastercard and Visa\u2019s UK card operations",
-    "why": "Strict government oversight increases reporting burdens and scrutiny."
+    "title": "American Express Taps Fetch's 13 Million Users: What Lies Ahead?",
+    "why": ""
    }
   ],
-  "overview": "Visa is facing stricter oversight in the United Kingdom regarding its profits and is expanding its fraud prevention tools by completing a major company purchase."
+  "overview": "Recent news focuses on Visa using artificial intelligence to stop holiday scams and facing security warnings across the payment industry."
  },
- "news_fetched": "2026-12-02",
+ "news_fetched": "2026-12-03",
  "profile": {
   "beta": 0.786,
   "city": "San Francisco",
   "country": "United States",
   "employees": 34800.0,
-  "forward_pe": 25.21178,
+  "forward_pe": 25.117641,
   "high_52w": 442.23,
   "industry": "Credit Services",
   "long_name": "Visa Inc.",
   "low_52w": 293.89,
-  "market_cap": 806286852096.0,
-  "pe": 35.0763,
+  "market_cap": 802909716480.0,
+  "pe": 34.929382,
   "profit_margin": 0.51203996,
   "quote_type": "EQUITY",
   "revenue": 45902999552.0,

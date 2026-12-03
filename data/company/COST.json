@@ -109,128 +109,128 @@
  },
  "news": [
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/technology/article/the-price-of-ai-is-starting-to-matter-as-much-as-what-it-can-do-110000721.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/article/costco-is-cashing-in-on-americans-fear-of-an-ai-fueled-power-grid-catastrophe-154853822.html",
    "source": "Yahoo Finance",
-   "summary": "The end of tokenmaxxing was also the end of AI's introductory pricing.",
-   "title": "The price of AI is starting to matter as much as what it can do"
+   "summary": "Costco appears to be benefiting from a key consumer trend.",
+   "title": "Costco is cashing in on Americans' fear of an AI-fueled power-grid catastrophe"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/targets-bold-store-makeover-fuels-162259821.html",
-   "source": "GuruFocus.com",
-   "summary": "The retail giant is rediscovering what keeps shoppers coming back.",
-   "title": "Target's Bold Store Makeover Fuels Remarkable Stock Rally"
+   "date": "2026-12-03",
+   "link": "https://www.proactiveinvestors.com/companies/news/1102940/costco-sales-growth-accelerates-as-bank-of-america-raises-earnings-forecasts-1102940.html",
+   "source": "Proactive",
+   "summary": "Bank of America has raised its earnings forecasts for Costco Wholesale Corporation (NASDAQ:COST, XETRA:CTO), the United States warehouse retailer, after stronger first-quarter sales growth and accelerating November trading. The bank reiterated its Buy rating and increased its financial 2027...",
+   "title": "Costco sales growth accelerates as Bank of America raises earnings forecasts"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://www.investors.com/news/warren-buffett-berkshire-hathaway-byd-charlie-munger/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "BYD went from a battery manufacturer to the largest electric vehicle company in the world.",
-   "title": "Warren Buffett Invested In BYD In 2008. It Netted Him A Fortune."
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/video/a-new-crypto-winter-bitcoin-plunges-on-ai-encryption-fears-171731597.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Bitcoin is in free fall, Robinhood is getting drilled, and cybersecurity stocks are ripping after an NSA warning and a cryptic \"do not ignore this\" post from Cloudflare CEO Matthew Prince about AI's threat to encryption. Yahoo Finance Executive Editor Brian Sozzi calls it a new crypto winter with no obvious way out, then puts Jensen Huang on notice ahead of his live Senate hearing: a $300,000 Maybach and jokes about his two-week absence are not what Nvidia shareholders need.",
+   "title": "A new crypto winter: bitcoin plunges on AI encryption fears"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://www.tikr.com/blog/michael-burry-bets-against-apple-one-of-the-markets-generals-heres-what-its-buyback-shows?ref=yahoofinance&tlnk=yf-261202-h35vpvjr",
-   "source": "TIKR",
-   "summary": "Key TakeawaysMichael Burry disclosed Apple puts expiring in summer 2027 and named Apple among 10 stocks he\u2019s shorting, most from a list he calls the market\u2019s \u201cGenerals. \u201dApple trades at 37.",
-   "title": "Michael Burry Takes a Bearish Position on Apple, One of the Market\u2019s \u201cGenerals.\u201d Here\u2019s What Its Buyback Shows"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/media-advertising/articles/walmarts-advertising-business-booms-sustain-132500482.html",
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html",
    "source": "Zacks",
-   "summary": "Walmart's 37% surge in U.S. advertising highlights the growing potential of its retail media business, fueled by marketplace expansion and connected TV.",
-   "title": "Walmart's Advertising Business Booms: Can It Sustain the Momentum?"
+   "summary": "COST's November sales jump 11.9% as competitive pricing, strong comparable sales across regions and rising digital demand reinforce its value-driven strategy.",
+   "title": "Costco's November Sales Surge as Its Value Strategy Pays Off"
   },
   {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorts-apple-costco-130011267.html",
-   "source": "Benzinga",
-   "summary": "Quick Read Michael Burry has disclosed short positions in 10 major companies, including Apple, Costco, JPMorgan, Coca-Cola and Morgan Stanley. He argues these so-called market \u201cGenerals\u201d are overpriced, with valuations that could leave investors exposed if a prolonged bear market...",
-   "title": "Michael Burry Shorts Apple, Costco, JPMorgan and 7 Other 'Safe' Stocks He Calls the 'Generals'"
+   "date": "2026-12-03",
+   "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
+   "source": "24/7 Wall St.",
+   "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing.",
+   "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting."
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-apos-strong-sales-160546959.html",
+   "source": "MT Newswires",
+   "summary": "Costco Wholesale (COST) is likely to continue gaining market share amid a price-sensitive backdrop,",
+   "title": "Costco Wholesale's Strong Sales to Support Share Gains, BofA Says"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "b4328c3e41de",
+  "digest": "1b5d38462141",
   "items": [
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/technology/article/the-price-of-ai-is-starting-to-matter-as-much-as-what-it-can-do-110000721.html",
-    "plain": "",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/article/costco-is-cashing-in-on-americans-fear-of-an-ai-fueled-power-grid-catastrophe-154853822.html",
+    "plain": "Costco is benefiting from a key consumer trend.",
     "source": "Yahoo Finance",
-    "summary": "The end of tokenmaxxing was also the end of AI's introductory pricing.",
-    "tag": "neutral",
-    "title": "The price of AI is starting to matter as much as what it can do",
-    "why": ""
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/targets-bold-store-makeover-fuels-162259821.html",
-    "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "The retail giant is rediscovering what keeps shoppers coming back.",
+    "summary": "Costco appears to be benefiting from a key consumer trend.",
     "tag": "good",
-    "title": "Target's Bold Store Makeover Fuels Remarkable Stock Rally",
-    "why": ""
+    "title": "Costco is cashing in on Americans' fear of an AI-fueled power-grid catastrophe",
+    "why": "It brings more customers and sales to the business."
    },
    {
-    "date": "2026-12-02",
-    "link": "https://www.investors.com/news/warren-buffett-berkshire-hathaway-byd-charlie-munger/?src=A00220&yptr=yahoo",
-    "plain": "",
-    "source": "Investor's Business Daily",
-    "summary": "BYD went from a battery manufacturer to the largest electric vehicle company in the world.",
-    "tag": "neutral",
-    "title": "Warren Buffett Invested In BYD In 2008. It Netted Him A Fortune.",
-    "why": ""
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.tikr.com/blog/michael-burry-bets-against-apple-one-of-the-markets-generals-heres-what-its-buyback-shows?ref=yahoofinance&tlnk=yf-261202-h35vpvjr",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysMichael Burry disclosed Apple puts expiring in summer 2027 and named Apple among 10 stocks he\u2019s shorting, most from a list he calls the market\u2019s \u201cGenerals. \u201dApple trades at 37.",
+    "date": "2026-12-03",
+    "link": "https://www.proactiveinvestors.com/companies/news/1102940/costco-sales-growth-accelerates-as-bank-of-america-raises-earnings-forecasts-1102940.html",
+    "plain": "Costco's sales growth sped up and a bank raised its profit expectations.",
+    "source": "Proactive",
+    "summary": "Bank of America has raised its earnings forecasts for Costco Wholesale Corporation (NASDAQ:COST, XETRA:CTO), the United States warehouse retailer, after stronger first-quarter sales growth and accelerating November trading. The bank reiterated its Buy rating and increased its financial 2027...",
     "tag": "good",
-    "title": "Michael Burry Takes a Bearish Position on Apple, One of the Market\u2019s \u201cGenerals.\u201d Here\u2019s What Its Buyback Shows",
-    "why": ""
+    "title": "Costco sales growth accelerates as Bank of America raises earnings forecasts",
+    "why": "Higher sales mean more money coming into the company."
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/media-advertising/articles/walmarts-advertising-business-booms-sustain-132500482.html",
-    "plain": "",
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/video/a-new-crypto-winter-bitcoin-plunges-on-ai-encryption-fears-171731597.html",
+    "plain": "Bitcoin dropped sharply and cybersecurity stocks rose following warnings about artificial intelligence.",
+    "source": "Yahoo Finance Video",
+    "summary": "Bitcoin is in free fall, Robinhood is getting drilled, and cybersecurity stocks are ripping after an NSA warning and a cryptic \"do not ignore this\" post from Cloudflare CEO Matthew Prince about AI's threat to encryption. Yahoo Finance Executive Editor Brian Sozzi calls it a new crypto winter with no obvious way out, then puts Jensen Huang on notice ahead of his live Senate hearing: a $300,000 Maybach and jokes about his two-week absence are not what Nvidia shareholders need.",
+    "tag": "neutral",
+    "title": "A new crypto winter: bitcoin plunges on AI encryption fears",
+    "why": "This news is about cryptocurrency and security, not Costco."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html",
+    "plain": "Costco sales jumped by eleven point nine percent in November.",
     "source": "Zacks",
-    "summary": "Walmart's 37% surge in U.S. advertising highlights the growing potential of its retail media business, fueled by marketplace expansion and connected TV.",
-    "tag": "neutral",
-    "title": "Walmart's Advertising Business Booms: Can It Sustain the Momentum?",
-    "why": ""
+    "summary": "COST's November sales jump 11.9% as competitive pricing, strong comparable sales across regions and rising digital demand reinforce its value-driven strategy.",
+    "tag": "good",
+    "title": "Costco's November Sales Surge as Its Value Strategy Pays Off",
+    "why": "Stronger sales and online demand help the business grow."
    },
    {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorts-apple-costco-130011267.html",
-    "plain": "An investor named Michael Burry made a bet that Costco and nine other major companies are priced too high.",
-    "source": "Benzinga",
-    "summary": "Quick Read Michael Burry has disclosed short positions in 10 major companies, including Apple, Costco, JPMorgan, Coca-Cola and Morgan Stanley. He argues these so-called market \u201cGenerals\u201d are overpriced, with valuations that could leave investors exposed if a prolonged bear market...",
+    "date": "2026-12-03",
+    "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
+    "plain": "An investor named Michael Burry placed bets against several major company stocks.",
+    "source": "24/7 Wall St.",
+    "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing.",
     "tag": "neutral",
-    "title": "Michael Burry Shorts Apple, Costco, JPMorgan and 7 Other 'Safe' Stocks He Calls the 'Generals'",
-    "why": "It reflects an investor opinion rather than a business change."
+    "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting.",
+    "why": "The report does not discuss Costco's business operations."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-apos-strong-sales-160546959.html",
+    "plain": "A bank says Costco will likely keep winning more customers who care about prices.",
+    "source": "MT Newswires",
+    "summary": "Costco Wholesale (COST) is likely to continue gaining market share amid a price-sensitive backdrop,",
+    "tag": "good",
+    "title": "Costco Wholesale's Strong Sales to Support Share Gains, BofA Says",
+    "why": "Winning market share means beating competitors and growing sales."
    }
   ],
-  "overview": "Recent news covers general tech and retail trends, noting that an investor named Michael Burry has placed short bets against Costco and other major companies."
+  "overview": "Recent news shows Costco experiencing strong sales growth and gaining market share as shoppers look for good value."
  },
- "news_fetched": "2026-12-02",
+ "news_fetched": "2026-12-03",
  "profile": {
   "beta": 0.852,
   "city": "Issaquah",
   "country": "United States",
   "employees": 355000.0,
-  "forward_pe": 43.49441,
+  "forward_pe": 43.70551,
   "high_52w": 1123.67,
   "industry": "Discount Stores",
   "long_name": "Costco Wholesale Corporation",
   "low_52w": 844.06,
-  "market_cap": 482997665792.0,
-  "pe": 52.63013,
+  "market_cap": 485341855744.0,
+  "pe": 52.229855,
   "profit_margin": 0.03043,
   "quote_type": "EQUITY",
   "revenue": 303154003968.0,

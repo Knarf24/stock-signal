@@ -102,6 +102,27 @@
  },
  "news": [
   {
+   "date": "2026-12-03",
+   "link": "https://247wallst.com/personal-finance/2026/12/03/a-4000-monthly-dividend-paycheck-that-grows-6-a-year-becomes-7160-after-10-years-heres-how-to-build-it/",
+   "source": "24/7 Wall St.",
+   "summary": "A $4,000 dividend check feels safe until inflation starts shrinking it. One yield tier keeps the paycheck rising while the other two quietly erode it, and the portfolio that wins may surprise you with how little it yields at first.",
+   "title": "A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here\u2019s How to Build It"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.fool.com/investing/2026/12/03/what-usd1000-month-from-schd-etf-costs-now/",
+   "source": "Motley Fool",
+   "summary": "The math is simple, but this year's rally has made the price tag much higher than it was in January.",
+   "title": "Here's What $1,000 a Month From SCHD Costs Now"
+  },
+  {
+   "date": "2026-12-02",
+   "link": "https://www.fool.com/investing/2026/12/02/3-dividend-stocks-to-gift-yourself-this-holiday-season-and-hold-forever/",
+   "source": "Motley Fool",
+   "summary": "These three stocks could pay you for decades.",
+   "title": "3 Dividend Stocks to Gift Yourself This Holiday Season and Hold Forever"
+  },
+  {
    "date": "2026-12-02",
    "link": "https://www.marketbeat.com/instant-alerts/event-procter-gamble-sees-share-gains-but-cfo-warns-against-reading-too-much-into-us-sales-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance",
    "source": "MarketBeat",
@@ -121,109 +142,88 @@
    "source": "Simply Wall St.",
    "summary": "Procter & Gamble spent much of 2026 in the headlines for its plan to cut up to 30% of its supply workforce and plow those savings into automation and AI driven productivity, while also leaning on Amazon\u2019s new logistics offering to keep products moving. For Procter & Gamble shareholders, the return from the start of the year was 24.8%, including dividends. If you were deciding on 1 January whether to buy, what had to be believed before any of that news hit the tape? The easy part of this move...",
    "title": "What Procter & Gamble Doubters Missed"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://247wallst.com/investing/2026/12/02/you-probably-paid-these-3-companies-this-week-their-dividends-pay-you-back/",
-   "source": "24/7 Wall St.",
-   "summary": "Your phone bill, your drive-thru order and your laundry aisle haul keep three giants flush with cash. Which one has the safest payout, and which carries a debt load that keeps its raises small?",
-   "title": "You Probably Paid These 3 Companies This Week. Their Dividends Pay You Back"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.fool.com/investing/2026/12/02/id-put-5000-into-each-of-these-3-dividend-stocks-before-the-ball-drops-on-2027/",
-   "source": "Motley Fool",
-   "summary": "These stocks can pay you nearly $438 the first year you hold them.",
-   "title": "I'd Put $5,000 Into Each of These 3 Dividend Stocks Before the Ball Drops on 2027"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://www.fool.com/investing/2026/12/01/if-you-d-invested-usd5-000-in-schd-10-years-ago-here-s-what-you-d-have-in-passive-income/",
-   "source": "Motley Fool",
-   "summary": "SCHD generated stable, income-driven gains over the past decade.",
-   "title": "If You'd Invested $5,000 in SCHD 10 Years Ago, Here's What You'd Have in Passive Income"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "4b32964915f1",
+  "digest": "f50f9686e67d",
   "items": [
+   {
+    "date": "2026-12-03",
+    "link": "https://247wallst.com/personal-finance/2026/12/03/a-4000-monthly-dividend-paycheck-that-grows-6-a-year-becomes-7160-after-10-years-heres-how-to-build-it/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A $4,000 dividend check feels safe until inflation starts shrinking it. One yield tier keeps the paycheck rising while the other two quietly erode it, and the portfolio that wins may surprise you with how little it yields at first.",
+    "tag": "good",
+    "title": "A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here\u2019s How to Build It",
+    "why": ""
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.fool.com/investing/2026/12/03/what-usd1000-month-from-schd-etf-costs-now/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "The math is simple, but this year's rally has made the price tag much higher than it was in January.",
+    "tag": "neutral",
+    "title": "Here's What $1,000 a Month From SCHD Costs Now",
+    "why": ""
+   },
+   {
+    "date": "2026-12-02",
+    "link": "https://www.fool.com/investing/2026/12/02/3-dividend-stocks-to-gift-yourself-this-holiday-season-and-hold-forever/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "These three stocks could pay you for decades.",
+    "tag": "neutral",
+    "title": "3 Dividend Stocks to Gift Yourself This Holiday Season and Hold Forever",
+    "why": ""
+   },
    {
     "date": "2026-12-02",
     "link": "https://www.marketbeat.com/instant-alerts/event-procter-gamble-sees-share-gains-but-cfo-warns-against-reading-too-much-into-us-sales-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "Procter & Gamble is gaining market share and seeing strong United States sales, but its chief financial officer warned not to expect those high sales numbers to continue.",
+    "plain": "Procter and Gamble is seeing early signs that restructuring and product changes help stabilize its market share.",
     "source": "MarketBeat",
     "summary": "Procter & Gamble (NYSE:PG) is seeing early signs that its restructuring and targeted product interventions are helping stabilize market share, but its chief financial officer cautioned against extrapolating recent strong U.S. sales data. At a Morgan Stanley conference, CFO Andre Schulten said t",
-    "tag": "mixed",
+    "tag": "good",
     "title": "Procter & Gamble Sees Share Gains, but CFO Warns Against Reading Too Much Into U.S. Sales",
-    "why": "Good market share growth, but uncertain future U.S. sales."
+    "why": "Stabilizing market share helps secure the company's customer base."
    },
    {
     "date": "2026-12-02",
     "link": "https://finance.yahoo.com/markets/stocks/articles/ted-todd-top-5-pure-160222516.html",
-    "plain": "Following the death of investor Warren Buffett, people are looking back at the long lasting brands he favored in his portfolio, including Procter & Gamble.",
+    "plain": "",
     "source": "Insider Monkey",
     "summary": "Warren Buffett\u2019s death on December 1, 2026, at 96 has renewed attention to the investments that defined his career. The portfolio he oversaw before a new generation of investment managers arrived offers a useful way to revisit his approach to brands, banking, and business durability. Todd Combs was hired in 2010 and began managing investments [\u2026]",
     "tag": "neutral",
     "title": "Before Ted and Todd: Top 5 Pure Warren Buffett Stocks From the Pre-2011 Era (And the 3 He Never Sold)",
-    "why": "Historical interest in the company without new business updates."
+    "why": ""
    },
    {
     "date": "2026-12-02",
     "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-doubters-missed-141126022.html",
-    "plain": "Procter & Gamble cut thirty percent of its supply workers to invest in automation and artificial intelligence, while using Amazon for shipping.",
+    "plain": "The company planned to cut supply workers and invest in automation and artificial intelligence to boost productivity.",
     "source": "Simply Wall St.",
     "summary": "Procter & Gamble spent much of 2026 in the headlines for its plan to cut up to 30% of its supply workforce and plow those savings into automation and AI driven productivity, while also leaning on Amazon\u2019s new logistics offering to keep products moving. For Procter & Gamble shareholders, the return from the start of the year was 24.8%, including dividends. If you were deciding on 1 January whether to buy, what had to be believed before any of that news hit the tape? The easy part of this move...",
     "tag": "good",
     "title": "What Procter & Gamble Doubters Missed",
-    "why": "Lower worker costs and better technology improve future efficiency."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://247wallst.com/investing/2026/12/02/you-probably-paid-these-3-companies-this-week-their-dividends-pay-you-back/",
-    "plain": "Everyday purchases of laundry products keep Procter & Gamble supplied with cash to pay out money to people who own shares.",
-    "source": "24/7 Wall St.",
-    "summary": "Your phone bill, your drive-thru order and your laundry aisle haul keep three giants flush with cash. Which one has the safest payout, and which carries a debt load that keeps its raises small?",
-    "tag": "good",
-    "title": "You Probably Paid These 3 Companies This Week. Their Dividends Pay You Back",
-    "why": "Steady everyday product sales keep cash flow strong."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.fool.com/investing/2026/12/02/id-put-5000-into-each-of-these-3-dividend-stocks-before-the-ball-drops-on-2027/",
-    "plain": "Financial writers suggest putting money into dividend stocks like Procter & Gamble before the year ends to collect yearly cash payouts.",
-    "source": "Motley Fool",
-    "summary": "These stocks can pay you nearly $438 the first year you hold them.",
-    "tag": "neutral",
-    "title": "I'd Put $5,000 Into Each of These 3 Dividend Stocks Before the Ball Drops on 2027",
-    "why": "Opinion piece about dividend payouts rather than company operations."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://www.fool.com/investing/2026/12/01/if-you-d-invested-usd5-000-in-schd-10-years-ago-here-s-what-you-d-have-in-passive-income/",
-    "plain": "An exchange traded fund that includes stable income stocks generated steady gains over the past ten years.",
-    "source": "Motley Fool",
-    "summary": "SCHD generated stable, income-driven gains over the past decade.",
-    "tag": "neutral",
-    "title": "If You'd Invested $5,000 in SCHD 10 Years Ago, Here's What You'd Have in Passive Income",
-    "why": "Discusses a broad fund rather than Procter & Gamble specifically."
+    "why": "Lower operating costs and automation improve long term efficiency."
    }
   ],
-  "overview": "Procter & Gamble is working to improve its supply chain using technology and automation, while keeping its focus on strong brands and steady cash flow."
+  "overview": "Procter and Gamble is working to improve its products and supply chain using automation, while leaders urge caution about recent sales data."
  },
- "news_fetched": "2026-12-02",
+ "news_fetched": "2026-12-03",
  "profile": {
   "beta": 0.361,
   "city": "Cincinnati",
   "country": "United States",
   "employees": 104000.0,
-  "forward_pe": 23.411552,
-  "high_52w": 174.56,
+  "forward_pe": 23.571701,
+  "high_52w": 175.37,
   "industry": "Household & Personal Products",
   "long_name": "The Procter & Gamble Company",
   "low_52w": 137.62,
-  "market_cap": 403201556480.0,
-  "pe": 26.357576,
+  "market_cap": 405959671808.0,
+  "pe": 26.378012,
   "profit_margin": 0.18229,
   "quote_type": "EQUITY",
   "revenue": 87921999872.0,

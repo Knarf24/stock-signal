@@ -77,6 +77,20 @@
  },
  "news": [
   {
+   "date": "2026-12-03",
+   "link": "https://www.thestreet.com/travel/delta-air-lines-is-coming-back-to-singapore-yes-really",
+   "source": "TheStreet",
+   "summary": "A new Delta route from Seattle to Singapore is set to launch in December 2026.",
+   "title": "Delta Air Lines is coming back to Singapore (yes, really)"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-drew-051414393.html",
+   "source": "Simply Wall St.",
+   "summary": "Event driven interest in Delta Air Lines stock Delta Air Lines (DAL) drew fresh attention after Stanley Druckenmiller's Duquesne Family Office exited its position in the third quarter, even as the carrier reported record third quarter revenue and cut 2026 earnings guidance. At a share price of US$82.71, Delta Air Lines has given investors a 5.0% 90 day share price return and a 23.9% total shareholder return over one year, even though the stock has eased slightly over the past month as the...",
+   "title": "Delta Air Lines (DAL) Drew Fresh Attention, Is The Stock Already Fully Valued?"
+  },
+  {
    "date": "2026-12-02",
    "link": "https://www.wsj.com/livecoverage/warren-buffett-dead/card/the-investment-that-foiled-buffett-airlines-ErKiN1z5s8vuGnRZHQtQ?siteid=yhoof2&yptr=yahoo",
    "source": "The Wall Street Journal",
@@ -103,102 +117,88 @@
    "source": "MarketBeat",
    "summary": "Delta Air Lines (NYSE:DAL) expects to receive more than $9 billion in remuneration from its American Express partnership this year and wants to introduce additional financial products starting in 2027, executives said at the Morgan Stanley Global Consumer & Retail conference. Dwight James, Delt",
    "title": "Delta Air Lines Eyes New Financial Products as AmEx Partnership Nears $9 Billion Payout"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://www.tikr.com/blog/stanley-druckenmiller-and-6-other-big-funds-sold-delta-air-lines-last-quarter-while-7-bought-whos-right?ref=yahoofinance&tlnk=yf-261201-g3w4x92f",
-   "source": "TIKR",
-   "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 7 bought Delta Air Lines and 7 sold, and Stanley Druckenmiller\u2019s Duquesne Family Office sold its whole stake.",
-   "title": "Stanley Druckenmiller and 6 Other Big Funds Sold Delta Air Lines Last Quarter, While 7 Bought. Who\u2019s Right?"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ge-gains-solid-traction-commercial-124400638.html",
-   "source": "Zacks",
-   "summary": "GE's Commercial Engines & Services growth accelerates on surging LEAP engine demand, major airline orders and rising services revenues.",
-   "title": "GE Gains From Solid Traction in Commercial Engines Unit: Will It Last?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "df1bbe73b6ec",
+  "digest": "3c7472c8b0e1",
   "items": [
+   {
+    "date": "2026-12-03",
+    "link": "https://www.thestreet.com/travel/delta-air-lines-is-coming-back-to-singapore-yes-really",
+    "plain": "Delta is starting a new flight route from Seattle to Singapore in December 2026.",
+    "source": "TheStreet",
+    "summary": "A new Delta route from Seattle to Singapore is set to launch in December 2026.",
+    "tag": "good",
+    "title": "Delta Air Lines is coming back to Singapore (yes, really)",
+    "why": "New flight routes help the airline bring in more money from travelers."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-drew-051414393.html",
+    "plain": "An investment office sold its Delta shares, even though Delta made record sales in the third quarter.",
+    "source": "Simply Wall St.",
+    "summary": "Event driven interest in Delta Air Lines stock Delta Air Lines (DAL) drew fresh attention after Stanley Druckenmiller's Duquesne Family Office exited its position in the third quarter, even as the carrier reported record third quarter revenue and cut 2026 earnings guidance. At a share price of US$82.71, Delta Air Lines has given investors a 5.0% 90 day share price return and a 23.9% total shareholder return over one year, even though the stock has eased slightly over the past month as the...",
+    "tag": "mixed",
+    "title": "Delta Air Lines (DAL) Drew Fresh Attention, Is The Stock Already Fully Valued?",
+    "why": "High sales are positive, but lowering profit expectations causes concern."
+   },
    {
     "date": "2026-12-02",
     "link": "https://www.wsj.com/livecoverage/warren-buffett-dead/card/the-investment-that-foiled-buffett-airlines-ErKiN1z5s8vuGnRZHQtQ?siteid=yhoof2&yptr=yahoo",
-    "plain": "A major investor struggled to make money in the airline industry.",
+    "plain": "A famous investor named Warren Buffett found the airline industry very hard to succeed in.",
     "source": "The Wall Street Journal",
     "summary": "There was one industry Warren Buffett just couldn\u2019t crack: airlines.",
     "tag": "neutral",
     "title": "An Industry That Foiled Buffett: Airlines",
-    "why": "It is a past observation about the airline industry overall."
+    "why": "This is a general historical observation about the airline industry."
    },
    {
     "date": "2026-12-02",
     "link": "https://www.trefis.com/stock/dal/articles/629927/bread-cooking-oil-flights-prices-most-likely-to-rise/2026-12-02",
-    "plain": "Flight prices are expected to go up alongside other everyday goods.",
+    "plain": "Flight prices are expected to rise along with other everyday costs like bread and cooking oil.",
     "source": "Trefis",
     "summary": "Today's big story: Why Is The Fed Worried About Inflation.",
     "tag": "good",
     "title": "Bread, Cooking Oil, Flights: Prices Most Likely To Rise",
-    "why": "Higher ticket prices can bring in more money for airlines."
+    "why": "Higher ticket prices can increase overall revenue for the airline."
    },
    {
     "date": "2026-12-02",
     "link": "https://www.trefis.com/stock/aal/articles/630524/what-could-send-american-airlines-stock-higher/2026-12-02",
-    "plain": "A rival airline had rising sales but kept very little profit.",
+    "plain": "American Airlines is selling much more, but keeping very little of that money as profit.",
     "source": "Trefis",
     "summary": "If you own American Airlines stock or are weighing it, the question is what could lift it meaningfully from here. The shares closed at $12.59 on Tuesday, December 1, about 31% below their highest close of the past year. The hard part is that American is selling a lot more and keeping almost none of it. Sales rose about 19% from a year earlier in the quarter ended September, yet the airline still lost about $270 million. Its best chance of changing that sits at the front of the plane, and the que",
     "tag": "neutral",
     "title": "What Could Send American Airlines Stock Higher?",
-    "why": "This news is about American Airlines, not Delta."
+    "why": "This news is about a different airline, not Delta."
    },
    {
     "date": "2026-12-02",
     "link": "https://www.marketbeat.com/instant-alerts/event-delta-air-lines-eyes-new-financial-products-as-amex-partnership-nears-9-billion-payout-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "Delta expects over nine billion dollars from American Express and plans new money products.",
+    "plain": "Delta expects over nine billion dollars from its American Express partnership and plans new financial products.",
     "source": "MarketBeat",
     "summary": "Delta Air Lines (NYSE:DAL) expects to receive more than $9 billion in remuneration from its American Express partnership this year and wants to introduce additional financial products starting in 2027, executives said at the Morgan Stanley Global Consumer & Retail conference. Dwight James, Delt",
     "tag": "good",
     "title": "Delta Air Lines Eyes New Financial Products as AmEx Partnership Nears $9 Billion Payout",
-    "why": "It brings in huge revenue and creates new business opportunities."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://www.tikr.com/blog/stanley-druckenmiller-and-6-other-big-funds-sold-delta-air-lines-last-quarter-while-7-bought-whos-right?ref=yahoofinance&tlnk=yf-261201-g3w4x92f",
-    "plain": "Some large investment funds bought Delta shares while others sold them.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 7 bought Delta Air Lines and 7 sold, and Stanley Druckenmiller\u2019s Duquesne Family Office sold its whole stake.",
-    "tag": "neutral",
-    "title": "Stanley Druckenmiller and 6 Other Big Funds Sold Delta Air Lines Last Quarter, While 7 Bought. Who\u2019s Right?",
-    "why": "Trading activity by outside investors does not change airline operations."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ge-gains-solid-traction-commercial-124400638.html",
-    "plain": "An engine maker is growing its business due to strong demand from airlines.",
-    "source": "Zacks",
-    "summary": "GE's Commercial Engines & Services growth accelerates on surging LEAP engine demand, major airline orders and rising services revenues.",
-    "tag": "good",
-    "title": "GE Gains From Solid Traction in Commercial Engines Unit: Will It Last?",
-    "why": "It shows strong demand for aircraft equipment."
+    "why": "Extra money from partnerships and new products boosts company income."
    }
   ],
-  "overview": "Delta is expecting billions from its credit card partnership and planning new money products, while facing broader industry news about rising prices and changing investor ownership."
+  "overview": "Delta is adding a new flight route to Singapore, expecting a huge payout from its credit card partner, and making plans for new financial products."
  },
- "news_fetched": "2026-12-02",
+ "news_fetched": "2026-12-03",
  "profile": {
   "beta": 1.421,
   "city": "Atlanta",
   "country": "United States",
   "employees": 100000.0,
-  "forward_pe": 11.259895,
+  "forward_pe": 11.399677,
   "high_52w": 95.68,
   "industry": "Airlines",
   "long_name": "Delta Air Lines, Inc.",
   "low_52w": 55.28,
-  "market_cap": 54586990592.0,
-  "pe": 16.560877,
+  "market_cap": 55264641024.0,
+  "pe": 16.40625,
   "profit_margin": 0.04581,
   "quote_type": "EQUITY",
   "revenue": 71799996416.0,
