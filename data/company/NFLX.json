@@ -23,6 +23,13 @@
  "news": [
   {
    "date": "2026-12-03",
+   "link": "https://www.fool.com/investing/2026/12/03/netflix-is-a-once-in-a-decade-opportunity-at-this-price/",
+   "source": "Motley Fool",
+   "summary": "Shares trade 44% below their 52-week high, even as the business continues to become more profitable. Here is why patient investors should care.",
+   "title": "Netflix Is a Once-in-a-Decade Opportunity at This Price"
+  },
+  {
+   "date": "2026-12-03",
    "link": "https://www.fool.com/investing/2026/12/03/market-sell-off-2-consumer-tech-giants-trading-below-20-times-forward-earnings/",
    "source": "Motley Fool",
    "summary": "The market sell-off has knocked two of the most familiar names in consumer tech down to reasonable prices.",
@@ -55,85 +62,78 @@
    "source": "Motley Fool",
    "summary": "The streaming giant began 2026 worth almost twice as much as Disney, but its lead is down to around 10%.",
    "title": "Is Netflix Stock a Buy With Disney Closing In on Its Market Value?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.tikr.com/blog/disney-is-now-just-10-away-from-netflixs-market-cap-as-streaming-profit-nearly-doubles?ref=yahoofinance&tlnk=yf-261203-r4m45mrx",
-   "source": "TIKR",
-   "summary": "Key TakeawaysDisney\u2019s market value is now about 10% short of Netflix\u2019s, after the stock rose more than 40% from its March low. Disney\u2019s streaming operating income rose 97% in fiscal 2026, a scale Skydance and Comcast are still working toward.",
-   "title": "Disney Is Now \u201cJust 10% Away\u201d From Netflix\u2019s Market Cap as Streaming Profit Nearly Doubles"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "0e6ec9d462fe",
+  "digest": "83ab28f67ed9",
   "items": [
    {
     "date": "2026-12-03",
+    "link": "https://www.fool.com/investing/2026/12/03/netflix-is-a-once-in-a-decade-opportunity-at-this-price/",
+    "plain": "Netflix shares are trading lower than usual, even though the company is making more profit.",
+    "source": "Motley Fool",
+    "summary": "Shares trade 44% below their 52-week high, even as the business continues to become more profitable. Here is why patient investors should care.",
+    "tag": "good",
+    "title": "Netflix Is a Once-in-a-Decade Opportunity at This Price",
+    "why": "Higher profit helps the business grow."
+   },
+   {
+    "date": "2026-12-03",
     "link": "https://www.fool.com/investing/2026/12/03/market-sell-off-2-consumer-tech-giants-trading-below-20-times-forward-earnings/",
-    "plain": "A general market drop has lowered the price of consumer tech stocks like Netflix relative to their expected earnings.",
+    "plain": "A general market drop has lowered the stock prices of two big technology companies.",
     "source": "Motley Fool",
     "summary": "The market sell-off has knocked two of the most familiar names in consumer tech down to reasonable prices.",
     "tag": "neutral",
     "title": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
-    "why": "It reflects broader market drops rather than company changes."
+    "why": "General market drops do not change how the business runs."
    },
    {
     "date": "2026-12-03",
     "link": "https://247wallst.com/investing/2026/12/03/netflix-has-crashed-before-heres-what-buyers-got-after-the-2022-collapse/",
-    "plain": "Netflix shares have lost over a third of their value this year during a period of heavy selling.",
+    "plain": "Netflix shares lost a lot of value this year, similar to a previous drop in 2022.",
     "source": "24/7 Wall St.",
     "summary": "Netflix shares have lost more than a third of their value this year, and the last time panic hit this hard, the sellers were the ones who regretted it. Does 2026 follow the same script, or does one key difference change everything?",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "Netflix Has Crashed Before. Here\u2019s What Buyers Got After the 2022 Collapse.",
-    "why": "A falling stock value shows reduced confidence from investors."
+    "why": "Stock price changes do not change daily operations."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.tikr.com/blog/netflix-spent-a-record-4-8-billion-on-its-own-stock-its-ad-forecast-just-shrank-by-300-million?ref=yahoofinance&tlnk=yf-261203-c5rr6q7c",
-    "plain": "Netflix spent a record $4.8 billion buying back its own stock, even as its advertising sales forecast shrank by $300 million.",
+    "plain": "Netflix spent a record amount buying back its own stock, but its advertising forecast went down.",
     "source": "TIKR",
     "summary": "Key TakeawaysNetflix bought back a record $4. 8 billion of stock last quarter, retiring 63.",
     "tag": "mixed",
     "title": "Netflix Spent a Record $4.8 Billion on Its Own Stock. Its Ad Forecast Just Shrank by $300 Million",
-    "why": "Stock buybacks reward owners, but lower ad sales hurt revenue."
+    "why": "Buying stock reduces shares, but lower ad sales mean less revenue."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.tikr.com/blog/netflix-radford-studio-center-trump-film-production-legislation?ref=yahoofinance&tlnk=yf-261203-vcwjm44x",
-    "plain": "Netflix bought the Radford Studio Center lot in Los Angeles for $380 million to gain more US production space.",
+    "plain": "Netflix bought a large movie studio lot in Los Angeles for 380 million dollars.",
     "source": "TIKR",
     "summary": "Key TakeawaysNetflix (NFLX:NASDAQ) bought the Radford Studio Center lot in Los Angeles for $380 million, days before President Trump said legislation to bring film and TV production back to the US is moving quickly. The lot gives Netflix US stage space at a bargain, and with a 29.",
     "tag": "good",
     "title": "Trump Says Legislation to Bring Back Film Production Is \u201cMoving Along Quickly.\u201d Netflix Just Bought an LA Lot",
-    "why": "Owning studio space helps Netflix produce its own content directly."
+    "why": "Owning studio space helps create more shows."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.fool.com/investing/2026/12/02/is-netflix-stock-a-buy-with-disney-closing-in-on-its-market-value/",
-    "plain": "Netflix started the year worth twice as much as Disney, but Disney has gained ground and is now close to its market value.",
+    "plain": "Disney's total market value is now very close to catching up with Netflix.",
     "source": "Motley Fool",
     "summary": "The streaming giant began 2026 worth almost twice as much as Disney, but its lead is down to around 10%.",
     "tag": "bad",
     "title": "Is Netflix Stock a Buy With Disney Closing In on Its Market Value?",
-    "why": "A smaller lead means Disney is catching up in overall size."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.tikr.com/blog/disney-is-now-just-10-away-from-netflixs-market-cap-as-streaming-profit-nearly-doubles?ref=yahoofinance&tlnk=yf-261203-r4m45mrx",
-    "plain": "Disney is now close to Netflix in total market value after its streaming profit nearly doubled.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysDisney\u2019s market value is now about 10% short of Netflix\u2019s, after the stock rose more than 40% from its March low. Disney\u2019s streaming operating income rose 97% in fiscal 2026, a scale Skydance and Comcast are still working toward.",
-    "tag": "bad",
-    "title": "Disney Is Now \u201cJust 10% Away\u201d From Netflix\u2019s Market Cap as Streaming Profit Nearly Doubles",
-    "why": "Disney is growing its streaming profits faster and closing the gap."
+    "why": "Competitors gaining ground threatens market leadership."
    }
   ],
-  "overview": "Recent news covers Netflix facing stock drops and rising competition from Disney, while the company spends billions buying its own shares and expands its studio space in Los Angeles."
+  "overview": "Netflix is buying back its stock, purchasing a major studio lot, and facing a lower ad forecast, while its share price drops."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 1.606,
+  "beta": 1.59,
   "city": "Los Gatos",
   "country": "United States",
   "employees": 16000.0,
@@ -143,7 +143,7 @@
   "long_name": "Netflix, Inc.",
   "low_52w": 56.56,
   "market_cap": 245476163584.0,
-  "pe": 17.277456,
+  "pe": 17.377907,
   "profit_margin": 0.29691,
   "quote_type": "EQUITY",
   "revenue": 49734631424.0,

@@ -1,10 +1,6 @@
 {
  "dividends": [
   [
-   "2021-11-30",
-   1.38
-  ],
-  [
    "2022-02-28",
    1.38
   ],
@@ -214,9 +210,9 @@
   ],
   "overview": "Recent news highlights McDonald's long history of increasing payments to shareholders and notes efforts to fix sales in France."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 0.431,
+  "beta": 0.399,
   "city": "Chicago",
   "country": "United States",
   "employees": 150000.0,
@@ -226,7 +222,7 @@
   "long_name": "McDonald's Corporation",
   "low_52w": 229.2,
   "market_cap": 198325518336.0,
-  "pe": 22.231012,
+  "pe": 22.039215,
   "profit_margin": 0.32377,
   "quote_type": "EQUITY",
   "revenue": 27782000640.0,

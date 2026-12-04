@@ -102,6 +102,20 @@
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "link": "https://247wallst.com/investing/etf/2026/12/04/the-dogs-dividend-etf-that-pays-more-than-schd/",
+   "source": "24/7 Wall St.",
+   "summary": "A little-known fund borrows the Dogs of the Dow playbook and spreads it across every sector, chasing more income than a $122 billion favorite. But a few trade-offs could quietly eat into the payoff.",
+   "title": "The \u201cDogs\u201d Dividend ETF That Pays More Than SCHD"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/terry-smith-cutting-big-tech-231202084.html",
+   "source": "Insider Monkey",
+   "summary": "We just published Terry Smith Is Fleeing Big Tech\u2014and Betting on These 10 Stocks, and The Procter & Gamble Company (NYSE:PG) ranked 10th on this list. At the Fundsmith shareholder meeting in February 2026, he described the approach in three steps: \u201cOnly invest in good companies, try not to overpay, try and do nothing.\u201d The [\u2026]",
+   "title": "Terry Smith Is Cutting Big Tech. Why Is He Still Betting on Procter and Gamble (PG)?"
+  },
+  {
    "date": "2026-12-03",
    "link": "https://247wallst.com/personal-finance/2026/12/03/a-4000-monthly-dividend-paycheck-that-grows-6-a-year-becomes-7160-after-10-years-heres-how-to-build-it/",
    "source": "24/7 Wall St.",
@@ -128,26 +142,32 @@
    "source": "MarketBeat",
    "summary": "Procter & Gamble (NYSE:PG) is seeing early signs that its restructuring and targeted product interventions are helping stabilize market share, but its chief financial officer cautioned against extrapolating recent strong U.S. sales data. At a Morgan Stanley conference, CFO Andre Schulten said t",
    "title": "Procter & Gamble Sees Share Gains, but CFO Warns Against Reading Too Much Into U.S. Sales"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ted-todd-top-5-pure-160222516.html",
-   "source": "Insider Monkey",
-   "summary": "Warren Buffett\u2019s death on December 1, 2026, at 96 has renewed attention to the investments that defined his career. The portfolio he oversaw before a new generation of investment managers arrived offers a useful way to revisit his approach to brands, banking, and business durability. Todd Combs was hired in 2010 and began managing investments [\u2026]",
-   "title": "Before Ted and Todd: Top 5 Pure Warren Buffett Stocks From the Pre-2011 Era (And the 3 He Never Sold)"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-doubters-missed-141126022.html",
-   "source": "Simply Wall St.",
-   "summary": "Procter & Gamble spent much of 2026 in the headlines for its plan to cut up to 30% of its supply workforce and plow those savings into automation and AI driven productivity, while also leaning on Amazon\u2019s new logistics offering to keep products moving. For Procter & Gamble shareholders, the return from the start of the year was 24.8%, including dividends. If you were deciding on 1 January whether to buy, what had to be believed before any of that news hit the tape? The easy part of this move...",
-   "title": "What Procter & Gamble Doubters Missed"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "f50f9686e67d",
+  "by": "rules",
+  "digest": "7735bf8f7176",
   "items": [
+   {
+    "date": "2026-12-04",
+    "link": "https://247wallst.com/investing/etf/2026/12/04/the-dogs-dividend-etf-that-pays-more-than-schd/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A little-known fund borrows the Dogs of the Dow playbook and spreads it across every sector, chasing more income than a $122 billion favorite. But a few trade-offs could quietly eat into the payoff.",
+    "tag": "neutral",
+    "title": "The \u201cDogs\u201d Dividend ETF That Pays More Than SCHD",
+    "why": ""
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/terry-smith-cutting-big-tech-231202084.html",
+    "plain": "",
+    "source": "Insider Monkey",
+    "summary": "We just published Terry Smith Is Fleeing Big Tech\u2014and Betting on These 10 Stocks, and The Procter & Gamble Company (NYSE:PG) ranked 10th on this list. At the Fundsmith shareholder meeting in February 2026, he described the approach in three steps: \u201cOnly invest in good companies, try not to overpay, try and do nothing.\u201d The [\u2026]",
+    "tag": "neutral",
+    "title": "Terry Smith Is Cutting Big Tech. Why Is He Still Betting on Procter and Gamble (PG)?",
+    "why": ""
+   },
    {
     "date": "2026-12-03",
     "link": "https://247wallst.com/personal-finance/2026/12/03/a-4000-monthly-dividend-paycheck-that-grows-6-a-year-becomes-7160-after-10-years-heres-how-to-build-it/",
@@ -164,7 +184,7 @@
     "plain": "",
     "source": "Motley Fool",
     "summary": "The math is simple, but this year's rally has made the price tag much higher than it was in January.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Here's What $1,000 a Month From SCHD Costs Now",
     "why": ""
    },
@@ -181,49 +201,29 @@
    {
     "date": "2026-12-02",
     "link": "https://www.marketbeat.com/instant-alerts/event-procter-gamble-sees-share-gains-but-cfo-warns-against-reading-too-much-into-us-sales-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "Procter and Gamble is seeing early signs that restructuring and product changes help stabilize its market share.",
+    "plain": "",
     "source": "MarketBeat",
     "summary": "Procter & Gamble (NYSE:PG) is seeing early signs that its restructuring and targeted product interventions are helping stabilize market share, but its chief financial officer cautioned against extrapolating recent strong U.S. sales data. At a Morgan Stanley conference, CFO Andre Schulten said t",
-    "tag": "good",
+    "tag": "mixed",
     "title": "Procter & Gamble Sees Share Gains, but CFO Warns Against Reading Too Much Into U.S. Sales",
-    "why": "Stabilizing market share helps secure the company's customer base."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ted-todd-top-5-pure-160222516.html",
-    "plain": "",
-    "source": "Insider Monkey",
-    "summary": "Warren Buffett\u2019s death on December 1, 2026, at 96 has renewed attention to the investments that defined his career. The portfolio he oversaw before a new generation of investment managers arrived offers a useful way to revisit his approach to brands, banking, and business durability. Todd Combs was hired in 2010 and began managing investments [\u2026]",
-    "tag": "neutral",
-    "title": "Before Ted and Todd: Top 5 Pure Warren Buffett Stocks From the Pre-2011 Era (And the 3 He Never Sold)",
     "why": ""
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-doubters-missed-141126022.html",
-    "plain": "The company planned to cut supply workers and invest in automation and artificial intelligence to boost productivity.",
-    "source": "Simply Wall St.",
-    "summary": "Procter & Gamble spent much of 2026 in the headlines for its plan to cut up to 30% of its supply workforce and plow those savings into automation and AI driven productivity, while also leaning on Amazon\u2019s new logistics offering to keep products moving. For Procter & Gamble shareholders, the return from the start of the year was 24.8%, including dividends. If you were deciding on 1 January whether to buy, what had to be believed before any of that news hit the tape? The easy part of this move...",
-    "tag": "good",
-    "title": "What Procter & Gamble Doubters Missed",
-    "why": "Lower operating costs and automation improve long term efficiency."
    }
   ],
-  "overview": "Procter and Gamble is working to improve its products and supply chain using automation, while leaders urge caution about recent sales data."
+  "overview": null
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 0.361,
+  "beta": 0.334,
   "city": "Cincinnati",
   "country": "United States",
   "employees": 104000.0,
-  "forward_pe": 23.571701,
+  "forward_pe": 23.549103,
   "high_52w": 175.37,
   "industry": "Household & Personal Products",
   "long_name": "The Procter & Gamble Company",
   "low_52w": 137.62,
   "market_cap": 405959671808.0,
-  "pe": 26.378012,
+  "pe": 26.259369,
   "profit_margin": 0.18229,
   "quote_type": "EQUITY",
   "revenue": 87921999872.0,

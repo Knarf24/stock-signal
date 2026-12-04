@@ -20,118 +20,118 @@
  },
  "news": [
   {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/tesla-chair-on-spacex-merger-talks-we-have-not-yet-reached-agreement-212350338.html",
-   "source": "Yahoo Finance Video",
-   "summary": "At Tesla's December 3, 2026 shareholder meeting, Board Chair Robyn Denholm announces that Tesla (TSLA) and SpaceX (SPCX) have each formed special committees to evaluate a potential combination of the two companies, though no agreement has been reached yet and the topic will not be addressed during Q&amp;A.",
-   "title": "Tesla Chair on SpaceX merger talks: \u2018We have not yet reached agreement\u2019"
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/energy/articles/week-electric-vehicles-battery-boom-103922120.html",
+   "source": "Simply Wall St.",
+   "summary": "The electric vehicle industry is experiencing significant growth, with the global market for EV battery materials projected to expand from USD 68.5 billion in 2025 to USD 258 billion by 2035, driven by rising EV adoption and increased gigafactory capacity. This surge is boosting demand for critical materials such as lithium, nickel, cobalt, and manganese, essential for cathode, anode, electrolyte, and separator production. Major players in the industry are actively investing in capacity...",
+   "title": "This Week In Electric Vehicles - Battery Boom Fuels Global Material Demand Expansion"
   },
   {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html",
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/article/elon-musk-just-predicted-the-end-of-money-you-may-have-10-years-to-prepare-102650383.html",
    "source": "Yahoo Finance",
-   "summary": "Two of the biggest companies in the world \u2014 SpaceX and Tesla \u2014 could be one by Christmas.",
-   "title": "Tesla and SpaceX could merge by Christmas: Report"
+   "summary": "Musk questions the future of money.",
+   "title": "Elon Musk just predicted the end of money. You may have 10 years to prepare"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/",
+   "source": "Unchained",
+   "summary": "The Tesla CEO guessed Bitcoin\u2019s long-term future is good but stopped short of advising anyone to buy, as bitcoin fell roughly 10% amid quantum-computing fears.",
+   "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC \u2018Extremely Good Engineered Scarcity\u2019"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/energy/articles/zacks-investment-ideas-feature-highlights-061400694.html",
+   "source": "Zacks",
+   "summary": "BE's 4.3 GW SpaceX deal highlights its fuel-cell technology as AI data centers seek reliable on-site power amid growing grid bottlenecks.",
+   "title": "Zacks Investment Ideas feature highlights: Bloom Energy, Tesla and SpaceX"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.tikr.com/blog/musk-promises-robotaxi-highway-operations-coming-soon-as-tesla-passes-10-million-autonomous-miles?ref=yahoofinance&tlnk=yf-261204-xxjqw3h9",
+   "source": "TIKR",
+   "summary": "Key TakeawaysTesla\u2019s robotaxi fleet passed 10 million autonomous miles this week by its own count, more than three times its last measured total. Elon Musk says highway operations are coming soon, but FSD is about 1% of Tesla\u2019s revenue.",
+   "title": "Musk Promises Robotaxi \u201cHighway Operations Coming Soon\u201d as Tesla Passes 10 Million Autonomous Miles"
   },
   {
    "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\"",
-   "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/article/subaru-bmw-top-consumer-reports-auto-brands-again-tesla-notches-best-ever-finish-150000734.html",
+   "link": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html",
    "source": "Yahoo Finance",
-   "summary": "Consumer Reports named Subaru the top brand in its 2027 Overall Brand Report Card for the third year in a row, with BMW the runner-up by less than a point.",
-   "title": "Subaru, BMW top Consumer Reports' auto brands again; Tesla notches best-ever finish"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/tesla-shareholder-meeting-will-elon-musk-discuss-spacex-merger-144132288.html",
-   "source": "Yahoo Finance Video",
-   "summary": "\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley outline expectations for Tesla's (TSLA) shareholder meeting on Thursday at 4:00 p.m., especially as all eyes are on the possibility of a merger with SpaceX (SPCX).",
-   "title": "Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.fool.com/investing/2026/12/03/spacex-and-tesla-are-both-betting-big-on-this-usd100-billion-business/",
-   "source": "Motley Fool",
-   "summary": "Terafab is meant to make the AI chips that both Musk-led companies say they can't buy enough of.",
-   "title": "SpaceX and Tesla Are Both Betting Big on This $100 Billion Business"
+   "summary": "Tesla shareholders tuning in Thursday to hear what Elon Musk had to say about a potential SpaceX merger came away very disappointed. Musk didn't say a word about it.",
+   "title": "Tesla leaves shareholders in the dark on potential SpaceX merger"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9af771849973",
+  "digest": "7841797f7fd3",
   "items": [
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/tesla-chair-on-spacex-merger-talks-we-have-not-yet-reached-agreement-212350338.html",
-    "plain": "Tesla and SpaceX formed special committees to look at joining the two companies, but no agreement has been reached yet.",
-    "source": "Yahoo Finance Video",
-    "summary": "At Tesla's December 3, 2026 shareholder meeting, Board Chair Robyn Denholm announces that Tesla (TSLA) and SpaceX (SPCX) have each formed special committees to evaluate a potential combination of the two companies, though no agreement has been reached yet and the topic will not be addressed during Q&amp;A.",
-    "tag": "neutral",
-    "title": "Tesla Chair on SpaceX merger talks: \u2018We have not yet reached agreement\u2019",
-    "why": "Discussing a merger does not mean a deal is done."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html",
-    "plain": "A report suggests that Tesla and SpaceX could potentially become one company by Christmas.",
-    "source": "Yahoo Finance",
-    "summary": "Two of the biggest companies in the world \u2014 SpaceX and Tesla \u2014 could be one by Christmas.",
-    "tag": "neutral",
-    "title": "Tesla and SpaceX could merge by Christmas: Report",
-    "why": "A report of a possibility is not a confirmed deal."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-    "plain": "An official at Nvidia faced questions from the Senate Banking Committee about company conduct.",
-    "source": "Yahoo Finance Video",
-    "summary": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\"",
-    "tag": "neutral",
-    "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-    "why": "This news is about another company, Nvidia."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/article/subaru-bmw-top-consumer-reports-auto-brands-again-tesla-notches-best-ever-finish-150000734.html",
-    "plain": "Tesla achieved its best ever finish in an annual brand report card by Consumer Reports.",
-    "source": "Yahoo Finance",
-    "summary": "Consumer Reports named Subaru the top brand in its 2027 Overall Brand Report Card for the third year in a row, with BMW the runner-up by less than a point.",
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/energy/articles/week-electric-vehicles-battery-boom-103922120.html",
+    "plain": "The electric vehicle market is growing fast, which increases the global demand for battery materials.",
+    "source": "Simply Wall St.",
+    "summary": "The electric vehicle industry is experiencing significant growth, with the global market for EV battery materials projected to expand from USD 68.5 billion in 2025 to USD 258 billion by 2035, driven by rising EV adoption and increased gigafactory capacity. This surge is boosting demand for critical materials such as lithium, nickel, cobalt, and manganese, essential for cathode, anode, electrolyte, and separator production. Major players in the industry are actively investing in capacity...",
     "tag": "good",
-    "title": "Subaru, BMW top Consumer Reports' auto brands again; Tesla notches best-ever finish",
-    "why": "Higher ratings can help improve brand reputation and customer trust."
+    "title": "This Week In Electric Vehicles - Battery Boom Fuels Global Material Demand Expansion",
+    "why": "Higher electric vehicle adoption increases the need for car batteries."
    },
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/tesla-shareholder-meeting-will-elon-musk-discuss-spacex-merger-144132288.html",
-    "plain": "Hosts discussed expectations for a Tesla shareholder meeting focusing on a possible merger with SpaceX.",
-    "source": "Yahoo Finance Video",
-    "summary": "\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley outline expectations for Tesla's (TSLA) shareholder meeting on Thursday at 4:00 p.m., especially as all eyes are on the possibility of a merger with SpaceX (SPCX).",
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/article/elon-musk-just-predicted-the-end-of-money-you-may-have-10-years-to-prepare-102650383.html",
+    "plain": "Elon Musk publicly questioned the future of money, suggesting big changes in ten years.",
+    "source": "Yahoo Finance",
+    "summary": "Musk questions the future of money.",
     "tag": "neutral",
-    "title": "Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?",
-    "why": "Discussion of a potential event is not a business change."
+    "title": "Elon Musk just predicted the end of money. You may have 10 years to prepare",
+    "why": "This is a general opinion and does not affect daily car sales."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/",
+    "plain": "Elon Musk called Bitcoin well-engineered scarcity while Bitcoin prices fell due to quantum computing fears.",
+    "source": "Unchained",
+    "summary": "The Tesla CEO guessed Bitcoin\u2019s long-term future is good but stopped short of advising anyone to buy, as bitcoin fell roughly 10% amid quantum-computing fears.",
+    "tag": "neutral",
+    "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC \u2018Extremely Good Engineered Scarcity\u2019",
+    "why": "Digital currency comments do not change car production or manufacturing."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/energy/articles/zacks-investment-ideas-feature-highlights-061400694.html",
+    "plain": "An investment report highlighted Tesla alongside SpaceX and another energy company working on power solutions.",
+    "source": "Zacks",
+    "summary": "BE's 4.3 GW SpaceX deal highlights its fuel-cell technology as AI data centers seek reliable on-site power amid growing grid bottlenecks.",
+    "tag": "neutral",
+    "title": "Zacks Investment Ideas feature highlights: Bloom Energy, Tesla and SpaceX",
+    "why": "This is a feature mention in an article without direct operational news."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.tikr.com/blog/musk-promises-robotaxi-highway-operations-coming-soon-as-tesla-passes-10-million-autonomous-miles?ref=yahoofinance&tlnk=yf-261204-xxjqw3h9",
+    "plain": "Tesla's robotaxi fleet reached ten million self-driving miles, and highway operations are planned soon.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysTesla\u2019s robotaxi fleet passed 10 million autonomous miles this week by its own count, more than three times its last measured total. Elon Musk says highway operations are coming soon, but FSD is about 1% of Tesla\u2019s revenue.",
+    "tag": "good",
+    "title": "Musk Promises Robotaxi \u201cHighway Operations Coming Soon\u201d as Tesla Passes 10 Million Autonomous Miles",
+    "why": "Reaching more autonomous driving miles shows progress in software development."
    },
    {
     "date": "2026-12-03",
-    "link": "https://www.fool.com/investing/2026/12/03/spacex-and-tesla-are-both-betting-big-on-this-usd100-billion-business/",
-    "plain": "Tesla and SpaceX are both betting big on Terafab to make artificial intelligence chips.",
-    "source": "Motley Fool",
-    "summary": "Terafab is meant to make the AI chips that both Musk-led companies say they can't buy enough of.",
-    "tag": "good",
-    "title": "SpaceX and Tesla Are Both Betting Big on This $100 Billion Business",
-    "why": "Securing needed chips supports the production of company technology."
+    "link": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html",
+    "plain": "Elon Musk did not mention any potential SpaceX merger during a recent shareholder meeting.",
+    "source": "Yahoo Finance",
+    "summary": "Tesla shareholders tuning in Thursday to hear what Elon Musk had to say about a potential SpaceX merger came away very disappointed. Musk didn't say a word about it.",
+    "tag": "neutral",
+    "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+    "why": "Silence on a potential merger leaves business plans unchanged."
    }
   ],
-  "overview": "Tesla and SpaceX formed special committees to look into a possible merger. Meanwhile, Tesla achieved its highest ever finish in a recent auto brand report card."
+  "overview": "Recent news covers broad electric vehicle market trends, Elon Musk discussing Bitcoin, and updates on Tesla's robotaxi progress and shareholder topics."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 1.743,
+  "beta": 1.713,
   "city": "Austin",
   "country": "United States",
   "employees": 134785.0,

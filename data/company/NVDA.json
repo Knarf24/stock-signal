@@ -105,11 +105,25 @@
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+   "source": "Yahoo Finance",
+   "summary": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors awaited November jobs data.",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.fool.com/investing/2026/12/04/is-palantir-still-a-millionaire-maker-stock/",
+   "source": "Motley Fool",
+   "summary": "The AI data analytics company's business has never looked better, and longtime shareholders have already scored big.",
+   "title": "Is Palantir Still a Millionaire-Maker Stock?"
+  },
+  {
    "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nDeirdre Bosa takes a closer look at Huang's public statement about computers loaded with Nvidia chips being smuggled into China.",
-   "title": "What to make of Jensen Huang's admission on Chinese smuggling"
+   "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-095357227.html",
+   "source": "Yahoo Finance",
+   "summary": "Nvidia CEO Jensen Huang saw 'no red flags' with Megaspeed. Senators weren't buying it.",
+   "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony"
   },
   {
    "date": "2026-12-03",
@@ -120,103 +134,89 @@
   },
   {
    "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html",
-   "source": "Yahoo Finance",
-   "summary": "Nvidia CEO Jensen Huang saw 'no red flags' with Megaspeed. Senators weren't buying it.",
-   "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+   "link": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
    "source": "Yahoo Finance Video",
-   "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.\n\n0:00 \u2013 What we learned from Jensen's three-hour Senate hearing1:39 \u2013 Sozzi: \"This is not Nvidia six months ago\"3:32 \u2013 Two disconnects: \"we moved too fast\" and know-your-customer rules4:31 \u2013 The security clearance Jensen didn't disclose6:01 \u2013 Not reading the room: the GTC \"sorry I was gone\" joke8:07 \u2013",
-   "title": "Jensen's rough Senate hearing: What it means for Nvidia stock"
+   "summary": "Jensen Huang said something on Capitol Hill today that hits Nvidia's business directly: for the first time, he publicly admitted computers loaded with Nvidia chips are being smuggled into China. Deirdre Bosa explains why that admission means Washington is about to make tracking those chips Nvidia's job, and why the $10 billion in sales billed to Singapore in a single quarter, a line Nvidia quietly stopped reporting, is now the number to watch.",
+   "title": "Nvidia admits its chips reach China: What that costs shareholders"
   },
   {
    "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html",
-   "source": "Yahoo Finance",
-   "summary": "Nvidia CEO Jensen Huang faced sharp questions from members of the Senate Banking Committee Thursday.",
-   "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/why-jensen-huangs-2-main-defenses-dont-really-add-up-192432991.html",
+   "link": "https://finance.yahoo.com/video/why-trump-is-backing-away-from-being-jensen-huangs-political-shield-220024450.html",
    "source": "Yahoo Finance Video",
-   "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nYahoo Finance Breaking Business News Reporter Jake Conley outlines two key disconnects he noticed in Huang's testimony.",
-   "title": "Why Jensen Huang's 2 main defenses don't really add up"
+   "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nRobust.AI and Geometric Intelligence founder Gary Marcus sits down with Deirdre Bosa to take a closer look at President Trump's tone shift when it comes to Huang.",
+   "title": "Why Trump is backing away from being Jensen Huang's political shield"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "b9e0f910c958",
+  "digest": "e1100f7f60e4",
   "items": [
    {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+    "plain": "Stock markets fell as an OpenAI report revived fears about artificial intelligence and people waited for jobs data.",
+    "source": "Yahoo Finance",
+    "summary": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors awaited November jobs data.",
+    "tag": "neutral",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+    "why": "It is general market news not specific to Nvidia."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.fool.com/investing/2026/12/04/is-palantir-still-a-millionaire-maker-stock/",
+    "plain": "An article discusses whether Palantir is a millionaire maker stock because its business looks strong.",
+    "source": "Motley Fool",
+    "summary": "The AI data analytics company's business has never looked better, and longtime shareholders have already scored big.",
+    "tag": "neutral",
+    "title": "Is Palantir Still a Millionaire-Maker Stock?",
+    "why": "This is about a different company, Palantir."
+   },
+   {
     "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html",
-    "plain": "Nvidia leader Jensen Huang spoke to senators about rules for sending computer chips abroad and chip smuggling into China.",
-    "source": "Yahoo Finance Video",
-    "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nDeirdre Bosa takes a closer look at Huang's public statement about computers loaded with Nvidia chips being smuggled into China.",
-    "tag": "mixed",
-    "title": "What to make of Jensen Huang's admission on Chinese smuggling",
-    "why": "It shows rule compliance challenges in foreign markets."
+    "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-095357227.html",
+    "plain": "Nvidia leader Jensen Huang testified before Congress, where senators doubted his claims about Megaspeed.",
+    "source": "Yahoo Finance",
+    "summary": "Nvidia CEO Jensen Huang saw 'no red flags' with Megaspeed. Senators weren't buying it.",
+    "tag": "bad",
+    "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony",
+    "why": "Congressional doubt creates political pressure and regulatory risks."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
-    "plain": "Nvidia stated that the leader's congressional testimony proves the company cares about national security.",
+    "plain": "Nvidia stated that CEO Jensen Huang showed his commitment to national security during his Senate hearing.",
     "source": "Yahoo Finance",
     "summary": "Nvidia says CEO Jensen Huang showed his commitment to national security during the his testimony before the Senate Banking Committee.",
     "tag": "good",
     "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
-    "why": "It supports trust with government officials."
+    "why": "Defending national security helps maintain a good relationship with the government."
    },
    {
     "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html",
-    "plain": "Senators doubted the leader's claim that he saw no red flags regarding Megaspeed.",
-    "source": "Yahoo Finance",
-    "summary": "Nvidia CEO Jensen Huang saw 'no red flags' with Megaspeed. Senators weren't buying it.",
-    "tag": "bad",
-    "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
-    "why": "Lawmakers are skeptical of company practices."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
-    "plain": "The leader spent three hours answering questions from a Senate panel while the share price dropped.",
+    "link": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
+    "plain": "Jensen Huang admitted that computers with Nvidia chips are smuggled into China, which may lead to stricter tracking rules.",
     "source": "Yahoo Finance Video",
-    "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.\n\n0:00 \u2013 What we learned from Jensen's three-hour Senate hearing1:39 \u2013 Sozzi: \"This is not Nvidia six months ago\"3:32 \u2013 Two disconnects: \"we moved too fast\" and know-your-customer rules4:31 \u2013 The security clearance Jensen didn't disclose6:01 \u2013 Not reading the room: the GTC \"sorry I was gone\" joke8:07 \u2013",
+    "summary": "Jensen Huang said something on Capitol Hill today that hits Nvidia's business directly: for the first time, he publicly admitted computers loaded with Nvidia chips are being smuggled into China. Deirdre Bosa explains why that admission means Washington is about to make tracking those chips Nvidia's job, and why the $10 billion in sales billed to Singapore in a single quarter, a line Nvidia quietly stopped reporting, is now the number to watch.",
     "tag": "bad",
-    "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-    "why": "Government scrutiny creates negative public attention."
+    "title": "Nvidia admits its chips reach China: What that costs shareholders",
+    "why": "Stricter government rules and tracking could hurt sales and operations."
    },
    {
     "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html",
-    "plain": "The leader faced difficult questions from members of the Senate Banking Committee.",
-    "source": "Yahoo Finance",
-    "summary": "Nvidia CEO Jensen Huang faced sharp questions from members of the Senate Banking Committee Thursday.",
-    "tag": "bad",
-    "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony",
-    "why": "Tough questioning highlights regulatory pressure."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/why-jensen-huangs-2-main-defenses-dont-really-add-up-192432991.html",
-    "plain": "A reporter pointed out problems in the two main defenses the leader gave during the hearing.",
+    "link": "https://finance.yahoo.com/video/why-trump-is-backing-away-from-being-jensen-huangs-political-shield-220024450.html",
+    "plain": "Nvidia chief Jensen Huang testified before the Senate Banking Committee to defend how the company follows export rules.",
     "source": "Yahoo Finance Video",
-    "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nYahoo Finance Breaking Business News Reporter Jake Conley outlines two key disconnects he noticed in Huang's testimony.",
-    "tag": "bad",
-    "title": "Why Jensen Huang's 2 main defenses don't really add up",
-    "why": "Weak defenses increase regulatory scrutiny."
+    "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nRobust.AI and Geometric Intelligence founder Gary Marcus sits down with Deirdre Bosa to take a closer look at President Trump's tone shift when it comes to Huang.",
+    "tag": "mixed",
+    "title": "Why Trump is backing away from being Jensen Huang's political shield",
+    "why": "Defending rules shows compliance, but dealing with politicians brings ongoing scrutiny."
    }
   ],
-  "overview": "Nvidia's leader answered tough questions from senators about rules on shipping computer chips to China. Lawmakers questioned his statements while the company defended his actions."
+  "overview": "Nvidia faces increased political and regulatory scrutiny as its CEO testifies in Congress about export rules and chip smuggling into China."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 2.247,
+  "beta": 2.318,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 42000.0,
@@ -226,7 +226,7 @@
   "long_name": "NVIDIA Corporation",
   "low_52w": 124.5,
   "market_cap": 3635813810176.0,
-  "pe": 16.172932,
+  "pe": 16.295456,
   "profit_margin": 0.62535,
   "quote_type": "EQUITY",
   "revenue": 361808003072.0,

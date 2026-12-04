@@ -102,6 +102,13 @@
  "news": [
   {
    "date": "2026-12-03",
+   "link": "https://www.barrons.com/advisor/articles/merrill-lynch-recruits-financial-advisors-f943fb63?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "The new additions hail from UBS, Morgan Stanley, JPMorgan, Edward Jones, and Janney Montgomery Scott.",
+   "title": "Merrill Has Gone on a Hiring Tear in Recent Weeks, Recruiting Financial Advisors With $3.4 Billion"
+  },
+  {
+   "date": "2026-12-03",
    "link": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html",
    "source": "TipRanks",
    "summary": "Bank of America (BofA) analyst Vivek Arya sees no sign of a slowdown in the chip industry. In a recent note, the 5-star analyst said strong demand and large buyback plans will continue to support semiconductor stocks. He cited roughly $290 billion in combined buyback authorizations from Nvidia (NVDA), Micron (MU), and Lam Research (LRCX). He also pointed to steady demand at KLA (KLAC) and Texas Instruments (TXN). However, he said industry concerns are more focused on 2028, when infrastructure li",
@@ -134,95 +141,88 @@
    "source": "GuruFocus.com",
    "summary": "The next wave of technology spending could favor incumbents.",
    "title": "Bank of America Names Top Software Stocks for AI Boom"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://stocktwits.com/news-articles/markets/equity/crm-stock-eyes-4-month-low-after-q4-outlook-prompts-wall-street-price-target-cuts-citi-warns-of-increased-uncertainty-into-fy-28/cN55oyeR9Ab",
-   "source": "Stocktwits",
-   "summary": "Bernstein, BofA and UBS lowered their price targets, while Citi maintained its \u2018Neutral\u2019 rating and $198 target.",
-   "title": "CRM Stock Eyes 4-Month Low After Q4 Outlook Prompts Wall Street Price Target Cuts: Citi Warns Of 'Increased Uncertainty' Into FY28"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "50b7cf4154a3",
+  "digest": "5da4d323771e",
   "items": [
    {
     "date": "2026-12-03",
+    "link": "https://www.barrons.com/advisor/articles/merrill-lynch-recruits-financial-advisors-f943fb63?siteid=yhoof2&yptr=yahoo",
+    "plain": "Merrill, which is part of Bank of America, hired new financial advisors who managed 3.4 billion dollars at other firms.",
+    "source": "Barrons.com",
+    "summary": "The new additions hail from UBS, Morgan Stanley, JPMorgan, Edward Jones, and Janney Montgomery Scott.",
+    "tag": "good",
+    "title": "Merrill Has Gone on a Hiring Tear in Recent Weeks, Recruiting Financial Advisors With $3.4 Billion",
+    "why": "More advisors can help bring in more wealthy clients."
+   },
+   {
+    "date": "2026-12-03",
     "link": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html",
-    "plain": "Bank of America predicts strong demand and massive stock buybacks will keep the computer chip industry growing without any slowdown.",
+    "plain": "A Bank of America analyst said that demand for computer chips will stay strong and support the chip industry.",
     "source": "TipRanks",
     "summary": "Bank of America (BofA) analyst Vivek Arya sees no sign of a slowdown in the chip industry. In a recent note, the 5-star analyst said strong demand and large buyback plans will continue to support semiconductor stocks. He cited roughly $290 billion in combined buyback authorizations from Nvidia (NVDA), Micron (MU), and Lam Research (LRCX). He also pointed to steady demand at KLA (KLAC) and Texas Instruments (TXN). However, he said industry concerns are more focused on 2028, when infrastructure li",
     "tag": "neutral",
     "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
-    "why": "It shows analyst research but does not directly affect bank operations."
+    "why": "This is market research rather than a direct business action."
    },
    {
     "date": "2026-12-03",
     "link": "https://247wallst.com/investing/2026/12/03/bank-of-america-warns-of-3-rate-hikes-4-high-yield-energy-stocks-built-to-profit-right-now/",
-    "plain": "Bank of America warns that the Federal Reserve might raise interest rates three times, which could hurt certain dividend-paying stocks.",
+    "plain": "Bank of America warned that three interest rate hikes could happen, which might cause trouble for certain stock payouts.",
     "source": "24/7 Wall St.",
     "summary": "Three Fed hikes could hit dividend stocks hard, yet some energy payers have the cash flow and debt profile to shrug them off. Which four earn a spot, and what single risk could still undercut their checks?",
     "tag": "neutral",
     "title": "Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now",
-    "why": "It is a market warning rather than a direct business event for the bank."
+    "why": "It shares economic warnings without changing the bank's core operations."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.proactiveinvestors.com/companies/news/1102940/costco-sales-growth-accelerates-as-bank-of-america-raises-earnings-forecasts-1102940.html",
-    "plain": "Bank of America raised its profit expectations for Costco after seeing faster sales growth for the warehouse retailer.",
+    "plain": "Bank of America raised its profit expectations for Costco after seeing faster sales growth at the retailer.",
     "source": "Proactive",
     "summary": "Bank of America has raised its earnings forecasts for Costco Wholesale Corporation (NASDAQ:COST, XETRA:CTO), the United States warehouse retailer, after stronger first-quarter sales growth and accelerating November trading. The bank reiterated its Buy rating and increased its financial 2027...",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Costco sales growth accelerates as Bank of America raises earnings forecasts",
-    "why": "Shows the bank's research and analysis work is active and engaged."
+    "why": "It reflects research on another company rather than direct bank earnings."
    },
    {
     "date": "2026-12-03",
     "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-just-weighed-in-on-warren-buffetts-5-biggest-stock-bets-he-likes-this-one-better-than-all-of-them/",
-    "plain": "A market commentator discussed major stock bets made by Warren Buffett and compared them to other options.",
+    "plain": "A TV commentator discussed Warren Buffett stock bets, including companies like Apple, Coca-Cola, and Alphabet.",
     "source": "24/7 Wall St.",
     "summary": "Apple, Coca-Cola, and Alphabet all sit in Buffett's portfolio, yet Jim Cramer says none of them is the smartest way to follow the Oracle of Omaha. One overlooked alternative offers a hidden advantage the big five can't match.",
     "tag": "neutral",
     "title": "Jim Cramer Just Weighed In on Warren Buffett\u2019s 5 Biggest Stock Bets. He Likes This One Better Than All of Them.",
-    "why": "The bank is not involved in this commentary."
+    "why": "The bank is not mentioned as the main subject of the commentary."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/technology/ai/articles/bank-america-names-top-software-130929939.html",
-    "plain": "Bank of America named its top software stocks that are expected to benefit from the ongoing boom in artificial intelligence.",
+    "plain": "Bank of America shared its list of top software stocks that could benefit the most from artificial intelligence spending.",
     "source": "GuruFocus.com",
     "summary": "The next wave of technology spending could favor incumbents.",
     "tag": "neutral",
     "title": "Bank of America Names Top Software Stocks for AI Boom",
-    "why": "It reflects analyst reporting rather than direct bank revenue."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://stocktwits.com/news-articles/markets/equity/crm-stock-eyes-4-month-low-after-q4-outlook-prompts-wall-street-price-target-cuts-citi-warns-of-increased-uncertainty-into-fy-28/cN55oyeR9Ab",
-    "plain": "Bank of America and other financial firms lowered their price targets for a company named CRM after a weak outlook.",
-    "source": "Stocktwits",
-    "summary": "Bernstein, BofA and UBS lowered their price targets, while Citi maintained its \u2018Neutral\u2019 rating and $198 target.",
-    "tag": "neutral",
-    "title": "CRM Stock Eyes 4-Month Low After Q4 Outlook Prompts Wall Street Price Target Cuts: Citi Warns Of 'Increased Uncertainty' Into FY28",
-    "why": "Adjusting research targets for other companies does not change the bank's own revenue."
+    "why": "This is published research and analysis rather than a direct bank project."
    }
   ],
-  "overview": "Bank of America analysts are tracking chip demand, predicting rate hikes, raising profit forecasts for Costco, and adjusting technology stock outlooks."
+  "overview": "Recent news shows Bank of America hiring wealth managers, analyzing chip demand, warning about interest rate hikes, and updating retail forecasts."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 1.192,
+  "beta": 1.187,
   "city": "Charlotte",
   "country": "United States",
   "employees": 210000.0,
-  "forward_pe": 9.171849,
+  "forward_pe": 9.182117,
   "high_52w": 65.23,
   "industry": "Banks - Diversified",
   "long_name": "Bank of America Corporation",
   "low_52w": 46.12,
   "market_cap": 327690944512.0,
-  "pe": 11.334129,
+  "pe": 11.582928,
   "profit_margin": 0.28064,
   "quote_type": "EQUITY",
   "revenue": 114874998784.0,

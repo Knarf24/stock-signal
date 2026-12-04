@@ -102,6 +102,20 @@
  "news": [
   {
    "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/terry-smith-fleeing-big-tech-231040585.html",
+   "source": "Insider Monkey",
+   "summary": "Terry Smith has built his reputation on a very simple investment philosophy: buy good companies, don\u2019t pay too much, and hold them for the long term. He\u2019s making some significant changes to his portfolio, though, particularly in some of the big US tech names. Smith has had a long and eventful career in financial services. [\u2026]",
+   "title": "Terry Smith Is Fleeing Big Tech\u2014and Betting on These 5 Stocks"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.fool.com/investing/2026/12/03/visa-s-new-dividend-gives-2008-ipo-investors-a-28-yield-on-their-original-investment/",
+   "source": "Motley Fool",
+   "summary": "Visa isn\u2019t a high-yield investment -- unless you were an early investor.",
+   "title": "Visa's New Dividend Gives 2008 IPO Investors a 28% Yield on Their Original Investment"
+  },
+  {
+   "date": "2026-12-03",
    "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html",
    "source": "Insider Monkey",
    "summary": "For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The rally since then has been based on broad runs across healthcare, industrials, consumer, and financials. One can certainly not ignore the technology segment, and it is such [\u2026]",
@@ -127,92 +141,78 @@
    "source": "TIKR",
    "summary": "Key TakeawaysFive big funds bought Starbucks (SBUX:NASDAQ) in the quarter ended Sept. 30, and six sold, led by Cartenna Capital\u2019s $117 million add and Polen Capital\u2019s $178 million cut.",
    "title": "5 Big Funds Bought Starbucks Last Quarter, While 6 Sold. Who\u2019s Right?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-stock-payment-rivals-facing-131130844.html",
-   "source": "Simply Wall St.",
-   "summary": "Crypto markets just took a hit after the NSA warned current encryption may not be safe forever. That shock is spilling into digital payments and card networks where every transaction relies on trust in the pipes. This shake up could punish some businesses and reward others that adapt fastest, creating a rare reset moment for investors. This article walks through 3 stocks exposed to that story and how the same headline can mean opportunity instead of just risk. The three stocks covered next...",
-   "title": "Mastercard Stock And Payment Rivals Facing The Next Security Reset"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-taps-fetchs-13-122600443.html",
-   "source": "Zacks",
-   "summary": "AmEx taps Fetch's 13 million users with a no-annual-fee secured card, offering full rewards and a pathway to unsecured credit.",
-   "title": "American Express Taps Fetch's 13 Million Users: What Lies Ahead?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c6c1eba122ee",
+  "digest": "2b508aa612b2",
   "items": [
    {
     "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/terry-smith-fleeing-big-tech-231040585.html",
+    "plain": "A famous investor named Terry Smith is making major changes to his list of owned stocks.",
+    "source": "Insider Monkey",
+    "summary": "Terry Smith has built his reputation on a very simple investment philosophy: buy good companies, don\u2019t pay too much, and hold them for the long term. He\u2019s making some significant changes to his portfolio, though, particularly in some of the big US tech names. Smith has had a long and eventful career in financial services. [\u2026]",
+    "tag": "neutral",
+    "title": "Terry Smith Is Fleeing Big Tech\u2014and Betting on These 5 Stocks",
+    "why": "This is general portfolio news without any direct business impact."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.fool.com/investing/2026/12/03/visa-s-new-dividend-gives-2008-ipo-investors-a-28-yield-on-their-original-investment/",
+    "plain": "Visa's current regular payment to shareholders gives people who bought the stock in 2008 a very high return.",
+    "source": "Motley Fool",
+    "summary": "Visa isn\u2019t a high-yield investment -- unless you were an early investor.",
+    "tag": "good",
+    "title": "Visa's New Dividend Gives 2008 IPO Investors a 28% Yield on Their Original Investment",
+    "why": "Shows the company generates strong and growing cash returns over time."
+   },
+   {
+    "date": "2026-12-03",
     "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html",
-    "plain": "",
+    "plain": "Visa is named as one of the best stocks in a major market index that has been setting records.",
     "source": "Insider Monkey",
     "summary": "For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The rally since then has been based on broad runs across healthcare, industrials, consumer, and financials. One can certainly not ignore the technology segment, and it is such [\u2026]",
     "tag": "neutral",
     "title": "5 Best Dow Jones Stocks To Buy Right Now",
-    "why": ""
+    "why": "General market mention rather than direct company business news."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/technology/ai/articles/visa-turn-ai-powered-fraud-171100433.html",
-    "plain": "Visa used artificial intelligence to stop a surge of holiday scams, which could increase money made from security services.",
+    "plain": "Visa used artificial intelligence to block holiday scams, which helps increase transaction safety and sales.",
     "source": "Zacks",
     "summary": "Visa's AI-powered fraud defenses blocked a surge in holiday scams, while stronger security could boost transaction volumes and expand revenues from risk management services.",
     "tag": "good",
     "title": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
-    "why": "Stopping scams builds trust and can increase the money made from risk services."
+    "why": "Stops fraud and increases revenue from security services."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html",
-    "plain": "A competitor named Mastercard grew faster over six months compared to Visa and American Express.",
+    "plain": "A competitor named Mastercard has grown its stock price much faster than Visa over six months.",
     "source": "Zacks",
     "summary": "MA surges 39.5% in six months, outpacing Visa and AmEx, but can strong earnings and expanding services justify its premium valuation after the rally?",
-    "tag": "mixed",
+    "tag": "neutral",
     "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
-    "why": "Faster growth by a rival shows strong competition in the payment market."
+    "why": "Compares stock prices rather than core business operations."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.tikr.com/blog/starbucks-stock-funds-bought-sold-13f-whos-right?ref=yahoofinance&tlnk=yf-261203-hcjrq8j8",
-    "plain": "",
+    "plain": "Several large investment funds bought shares of Starbucks while others sold them.",
     "source": "TIKR",
     "summary": "Key TakeawaysFive big funds bought Starbucks (SBUX:NASDAQ) in the quarter ended Sept. 30, and six sold, led by Cartenna Capital\u2019s $117 million add and Polen Capital\u2019s $178 million cut.",
     "tag": "neutral",
     "title": "5 Big Funds Bought Starbucks Last Quarter, While 6 Sold. Who\u2019s Right?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-stock-payment-rivals-facing-131130844.html",
-    "plain": "Security warnings about encryption being unsafe in the future are affecting digital payments and card networks.",
-    "source": "Simply Wall St.",
-    "summary": "Crypto markets just took a hit after the NSA warned current encryption may not be safe forever. That shock is spilling into digital payments and card networks where every transaction relies on trust in the pipes. This shake up could punish some businesses and reward others that adapt fastest, creating a rare reset moment for investors. This article walks through 3 stocks exposed to that story and how the same headline can mean opportunity instead of just risk. The three stocks covered next...",
-    "tag": "bad",
-    "title": "Mastercard Stock And Payment Rivals Facing The Next Security Reset",
-    "why": "Security threats can disrupt trust in payment networks if they do not adapt."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-taps-fetchs-13-122600443.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "AmEx taps Fetch's 13 million users with a no-annual-fee secured card, offering full rewards and a pathway to unsecured credit.",
-    "tag": "neutral",
-    "title": "American Express Taps Fetch's 13 Million Users: What Lies Ahead?",
-    "why": ""
+    "why": "This news is about Starbucks, not Visa."
    }
   ],
-  "overview": "Recent news focuses on Visa using artificial intelligence to stop holiday scams and facing security warnings across the payment industry."
+  "overview": "Recent news highlights Visa's strong dividend returns for early investors, its inclusion in top stock lists, and its use of artificial intelligence to stop holiday scams and grow revenue."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 0.786,
+  "beta": 0.768,
   "city": "San Francisco",
   "country": "United States",
   "employees": 34800.0,

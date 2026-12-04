@@ -103,24 +103,17 @@
  "news": [
   {
    "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\"",
-   "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin"
+   "link": "https://finance.yahoo.com/news/ford-carbon-monoxide-recall-renews-223112937.html",
+   "source": "Reuters",
+   "summary": "Dec 3 (Reuters) - Ford Motor\u2019s recall of nearly 800,000 sport utility vehicles because of a defect linked to two deaths has renewed scrutiny of whether the company moved quickly enough to address vehicle problems, safety advocates said on Thursday. The Detroit automaker said on Wednesday it \u200cwas recalling Bronco Sport and Escape SUVs globally over a faulty part that may allow carbon monoxide to enter the vehicle interior.",
+   "title": "Ford carbon monoxide recall renews safety questions, advocates say"
   },
   {
    "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/700k-ford-broncos-escapes-recalled-for-exhaust-leaks-143538836.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Ford (F) has recalled 700,000 vehicles over carbon monoxide exhaust leaks following the deaths of two passengers over the summer.\n\nThe 8:30 Hosts Pras Subramanian, Julie Hyman, and Jake Conley discuss this headline further.",
-   "title": "700K Ford Broncos, Escapes recalled for exhaust leaks"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/article/fords-28k-fathom-to-feature-new-in-house-built-hands-free-driving-system-140000117.html",
-   "source": "Yahoo Finance",
-   "summary": "Ford is putting Latitude AI, its wholly owned self-driving subsidiary, in charge of the hands-free driving system on its upcoming $28,350 Fathom electric pickup, as the automaker looks to bring advanced driver assistance to buyers who can't afford a luxury vehicle.",
-   "title": "Ford's $28K Fathom to feature new, in-house built hands-free driving system"
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-stellantis-slides-as-ubs-downgrades-to-sell-on-cash-flow-doubts/",
+   "source": "Motley Fool",
+   "summary": "On Dec. 3, Stellantis shares dropped after UBS cut its rating and target, flagging weak cash generation ahead of a 2027 turnaround.",
+   "title": "Stock Market Today, Dec. 3: Stellantis Slides as UBS Downgrades to Sell on Cash Flow Doubts"
   },
   {
    "date": "2026-12-03",
@@ -142,41 +135,38 @@
    "source": "Simply Wall St.",
    "summary": "Ford Motor (NYSE:F) plans to close its historic Cologne Niehl vehicle plant in Germany by 2028, ending nearly 100 years of production there. The shutdown is part of a broader overhaul of Ford's European operations in response to sustained losses, higher costs and intense competition. Management expects special charges of up to US$2.2b tied to the Cologne Niehl exit, including job cuts and related restructuring expenses. The planned closure of Ford's Cologne Niehl plant by 2028 is a key...",
    "title": "What Is Ford Motor (F) Signaling By Closing Its Historic Cologne Plant?"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.fool.com/earnings/takeaways/2026/12/03/blue-bird-3-key-takeaways-for-long-term-investors/",
+   "source": "Motley Fool",
+   "summary": "Blue Bird's push into commercial vehicles could widen its market, but it remains to be seen whether that expansion outpaces near-term tariff and raw material pressure.",
+   "title": "Blue Bird: 3 Key Takeaways for Long-Term Investors"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "d5a7fbd261d5",
+  "digest": "6bbfce178168",
   "items": [
    {
     "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\"",
-    "tag": "neutral",
-    "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-    "why": ""
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/700k-ford-broncos-escapes-recalled-for-exhaust-leaks-143538836.html",
-    "plain": "Ford recalled 700,000 Broncos and Escapes because of carbon monoxide leaks linked to two deaths.",
-    "source": "Yahoo Finance Video",
-    "summary": "Ford (F) has recalled 700,000 vehicles over carbon monoxide exhaust leaks following the deaths of two passengers over the summer.\n\nThe 8:30 Hosts Pras Subramanian, Julie Hyman, and Jake Conley discuss this headline further.",
+    "link": "https://finance.yahoo.com/news/ford-carbon-monoxide-recall-renews-223112937.html",
+    "plain": "Ford recalled nearly 800,000 SUVs globally because a faulty part can let carbon monoxide enter the cabin.",
+    "source": "Reuters",
+    "summary": "Dec 3 (Reuters) - Ford Motor\u2019s recall of nearly 800,000 sport utility vehicles because of a defect linked to two deaths has renewed scrutiny of whether the company moved quickly enough to address vehicle problems, safety advocates said on Thursday. The Detroit automaker said on Wednesday it \u200cwas recalling Bronco Sport and Escape SUVs globally over a faulty part that may allow carbon monoxide to enter the vehicle interior.",
     "tag": "bad",
-    "title": "700K Ford Broncos, Escapes recalled for exhaust leaks",
-    "why": "It creates safety risks and hurts the company reputation."
+    "title": "Ford carbon monoxide recall renews safety questions, advocates say",
+    "why": "Safety defects harm the company reputation and cost money."
    },
    {
     "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/article/fords-28k-fathom-to-feature-new-in-house-built-hands-free-driving-system-140000117.html",
-    "plain": "Ford plans to put its own hands-free driving system into an upcoming affordable electric pickup truck named the Fathom.",
-    "source": "Yahoo Finance",
-    "summary": "Ford is putting Latitude AI, its wholly owned self-driving subsidiary, in charge of the hands-free driving system on its upcoming $28,350 Fathom electric pickup, as the automaker looks to bring advanced driver assistance to buyers who can't afford a luxury vehicle.",
-    "tag": "good",
-    "title": "Ford's $28K Fathom to feature new, in-house built hands-free driving system",
-    "why": "It brings advanced technology to lower priced vehicles."
+    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-stellantis-slides-as-ubs-downgrades-to-sell-on-cash-flow-doubts/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "On Dec. 3, Stellantis shares dropped after UBS cut its rating and target, flagging weak cash generation ahead of a 2027 turnaround.",
+    "tag": "neutral",
+    "title": "Stock Market Today, Dec. 3: Stellantis Slides as UBS Downgrades to Sell on Cash Flow Doubts",
+    "why": ""
    },
    {
     "date": "2026-12-03",
@@ -191,29 +181,39 @@
    {
     "date": "2026-12-03",
     "link": "https://www.trefis.com/stock/f/articles/631122/why-is-ford-stock-falling/2026-12-03",
-    "plain": "Ford stock fell after a major vehicle recall and news of stopping production at a factory in Germany.",
+    "plain": "Ford recalled about 704,000 SUVs for carbon monoxide risks and announced the closure of a German factory.",
     "source": "Trefis",
     "summary": "Ford Motor stock fell 6.9% on Wednesday, December 2, while the S&P 500 ended the day flat. The drop came on the day Ford recalled about 704,000 SUVs over a carbon monoxide risk, one session after it said it would stop building cars at a plant in Germany. Other carmakers fell too, but Ford fell much further, and the stock now sits close to its lowest close of the past year.",
     "tag": "bad",
     "title": "Why Is Ford Stock Falling?",
-    "why": "Recalls and plant closures can cost the company money."
+    "why": "Recalls and factory shutdowns create high costs for the business."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/markets/stocks/articles/ford-motor-f-signaling-closing-181158733.html",
-    "plain": "Ford plans to close its old car factory in Germany by 2028 because of money losses and high costs.",
+    "plain": "Ford plans to close its factory in Cologne, Germany, by 2028 to stop losing money in Europe.",
     "source": "Simply Wall St.",
     "summary": "Ford Motor (NYSE:F) plans to close its historic Cologne Niehl vehicle plant in Germany by 2028, ending nearly 100 years of production there. The shutdown is part of a broader overhaul of Ford's European operations in response to sustained losses, higher costs and intense competition. Management expects special charges of up to US$2.2b tied to the Cologne Niehl exit, including job cuts and related restructuring expenses. The planned closure of Ford's Cologne Niehl plant by 2028 is a key...",
     "tag": "bad",
     "title": "What Is Ford Motor (F) Signaling By Closing Its Historic Cologne Plant?",
-    "why": "Closing a major factory involves high costs and job cuts."
+    "why": "Closing a major plant shows ongoing financial losses in Europe."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.fool.com/earnings/takeaways/2026/12/03/blue-bird-3-key-takeaways-for-long-term-investors/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Blue Bird's push into commercial vehicles could widen its market, but it remains to be seen whether that expansion outpaces near-term tariff and raw material pressure.",
+    "tag": "neutral",
+    "title": "Blue Bird: 3 Key Takeaways for Long-Term Investors",
+    "why": ""
    }
   ],
-  "overview": "Ford recently recalled hundreds of thousands of vehicles due to safety issues, announced plans to close a historic plant in Germany, and revealed a new affordable electric pickup."
+  "overview": "Ford is facing safety questions due to a major vehicle recall and is planning to close a historic plant in Germany to cut losses."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 1.909,
+  "beta": 1.883,
   "city": "Dearborn",
   "country": "United States",
   "employees": 169000.0,

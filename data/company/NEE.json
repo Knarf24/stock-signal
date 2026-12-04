@@ -144,75 +144,75 @@
   }
  ],
  "news_ai": {
-  "by": "rules",
+  "by": "gemini",
   "digest": "465e06d1d4e0",
   "items": [
    {
     "date": "2026-12-03",
     "link": "https://www.tikr.com/blog/ken-fisher-and-4-other-big-funds-sold-entergy-last-quarter-while-6-bought-whos-right?ref=yahoofinance&tlnk=yf-261203-5f8fj5g8",
-    "plain": "",
+    "plain": "A large investment fund significantly cut its holdings in NextEra Energy and other power companies.",
     "source": "TIKR",
     "summary": "Key TakeawaysSix big funds bought Entergy in the third quarter and five sold, including Ken Fisher\u2019s Fisher Investments, which cut its stake by 85%. The biggest moves were a new $135 million stake on the buying side and a $52 million cut on the selling side, and one seller trimmed NextEra Energy and Southern by about as much as Entergy.",
-    "tag": "bad",
+    "tag": "mixed",
     "title": "Ken Fisher and 4 Other Big Funds Sold Entergy Last Quarter, While 6 Bought. Who\u2019s Right?",
-    "why": ""
+    "why": "Some major investors are reducing their stakes while others are buying."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/markets/stocks/articles/aep-stands-top-defensive-utility-143954533.html",
-    "plain": "",
+    "plain": "American Electric Power is highlighted as a safe choice with steady regulated earnings during unsteady market conditions.",
     "source": "Investing.com",
     "summary": "Investing.com -- The best fit for a choppy market is American Electric Power (AEP). It combines low volatility, regulated revenue, a 3.0% dividend yield, and 9.0% analyst-target upside.",
     "tag": "neutral",
     "title": "AEP stands out as the top defensive utility in a choppy market",
-    "why": ""
+    "why": "This is about a different company and does not affect operations."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.tikr.com/blog/trump-calls-permitting-reform-a-big-deal-thats-great-news-for-ge-vernova?ref=yahoofinance&tlnk=yf-261203-qg26vv5v",
-    "plain": "",
+    "plain": "Congress passed a law to speed up project approvals and require data centers to pay for their own electricity.",
     "source": "TIKR",
     "summary": "Key TakeawaysCongress passed the Bipartisan American Affordability and Jobs Act on Dec. 1, speeding up permitting and making data centers pay for their own power.",
     "tag": "neutral",
     "title": "Trump Calls Permitting Reform \u201ca Big Deal.\u201d That\u2019s Great News for GE Vernova",
-    "why": ""
+    "why": "This news focuses on a different company."
    },
    {
     "date": "2026-12-02",
     "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-rises-market-214501047.html",
-    "plain": "",
+    "plain": "NextEra Energy shares rose by about two percent in the latest trading session.",
     "source": "Zacks",
     "summary": "NextEra Energy (NEE) closed at $87.47 in the latest trading session, marking a +2.03% move from the prior day.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "NextEra Energy (NEE) Rises As Market Takes a Dip: Key Facts",
-    "why": ""
+    "why": "Share price changes reflect stock market trading rather than business operations."
    },
    {
     "date": "2026-12-02",
     "link": "https://www.fool.com/investing/2026/12/02/3-utility-dividend-stocks-to-hold-through-market-volatility/",
-    "plain": "",
+    "plain": "NextEra Energy is suggested as a reliable company that pays steady cash distributions to its shareholders during market drops.",
     "source": "Motley Fool",
     "summary": "If you are worried about a bear market, consider buying reliable dividend-paying utilities like NextEra Energy.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "3 Utility Dividend Stocks to Hold Through Market Volatility",
-    "why": ""
+    "why": "Reliable dividend payments show financial stability."
    },
    {
     "date": "2026-12-02",
     "link": "https://247wallst.com/investing/2026/12/02/congress-just-passed-a-major-permitting-overhaul-these-stocks-could-win/",
-    "plain": "",
+    "plain": "Congress passed a major update to federal permitting rules, causing some power grid stocks to rise.",
     "source": "24/7 Wall St.",
     "summary": "The House just cleared the widest federal permitting rewrite in years, and some grid stocks jumped before the final vote. Before you chase the rally, ask which companies the bill actually helps and which gains the market already booked.",
     "tag": "good",
     "title": "Congress Just Passed a Major Permitting Overhaul. These Stocks Could Win",
-    "why": ""
+    "why": "Faster permits can help energy companies build projects quicker."
    }
   ],
-  "overview": null
+  "overview": "Recent news shows some large investors shifting their shares in power companies, while a new law speeds up project approvals."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 0.6,
+  "beta": 0.588,
   "city": "Juno Beach",
   "country": "United States",
   "employees": 17400.0,

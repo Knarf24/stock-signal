@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "link": "https://www.fool.com/investing/2026/12/04/starbucks-yields-23-heres-how-much-10000-invested-pays-2027/",
+   "source": "Motley Fool",
+   "summary": "The stock is up 29% this year, but the yield is still attractive.",
+   "title": "Starbucks Stock Yields 2.3%. Here's How Much $10,000 Invested Pays in 2027, Even Without Another Raise."
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.thestreet.com/restaurants/starbucks-coffeehouse-changes-2027",
+   "source": "TheStreet",
+   "summary": "Starbucks is rolling out another wave of coffeehouse improvements in 2027, changing the in-store experience for customers as it works to win back business.",
+   "title": "Starbucks announces sweeping changes across 2,000 coffeehouses"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-signaling-openness-m-021313301.html",
+   "source": "Simply Wall St.",
+   "summary": "Starbucks (NasdaqGS:SBUX) CFO Cathy Smith signaled openness to future mergers and acquisitions as part of the long term growth plan. Smith highlighted Starbucks Rewards membership data, delivery partnerships and AI investments as assets the company could contribute in potential deals. The finance chief described M&A as a possible complement to store remodels and operational changes that have been discussed in recent updates. Smith's comments on potential M&A appear alongside a broader shift...",
+   "title": "What Is Starbucks (SBUX) Signaling With Its New Openness To M&A?"
+  },
+  {
    "date": "2026-12-03",
    "link": "https://www.tikr.com/blog/how-many-shares-of-starbucks-mcdonalds-or-darden-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261203-m4f9cx38",
    "source": "TIKR",
@@ -120,99 +141,78 @@
    "source": "QSR",
    "summary": "Whether Starbucks\u2019 social-frenzied rumor to acquire Chipotle was smoke or not, CFO Cathy Smith does believe one M&A reality to be true: If the coffee giant ever did acquire another brand, it has the leverage to make an impact. Speaking Wednesday at the Morgan Stanley Global Consumer & Retail Conference, Smith, who joined the brand [\u2026]",
    "title": "Starbucks Thinks it Could Bring a Lot to the M&A Table"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/03/target-and-uber-both-have-bull-cases-here-s-which-stock-i-prefer/",
-   "source": "Motley Fool",
-   "summary": "Target leans on its store network while Uber's ride and delivery platform reaches 215 million consumers.",
-   "title": "Target and Uber Both Have Bull Cases. Here's Which Stock I Prefer."
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-yum-yum-down-0-153023785.html",
-   "source": "Zacks",
-   "summary": "Yum (YUM) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "title": "Why Is Yum (YUM) Down 0.7% Since Last Earnings Report?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/franchise-governance-reforms-lift-mcdonalds-134200803.html",
-   "source": "Zacks",
-   "summary": "MCD's France turnaround hinges on governance reforms, franchisee alignment and beverage expansion to restore sales growth in 2027.",
-   "title": "Can Franchise Governance Reforms Lift McDonald's Sales in France?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "8114a5769488",
+  "digest": "3c71f92832aa",
   "items": [
+   {
+    "date": "2026-12-04",
+    "link": "https://www.fool.com/investing/2026/12/04/starbucks-yields-23-heres-how-much-10000-invested-pays-2027/",
+    "plain": "Starbucks stock went up in price this year, and its share price pays a yearly cash reward called a dividend.",
+    "source": "Motley Fool",
+    "summary": "The stock is up 29% this year, but the yield is still attractive.",
+    "tag": "neutral",
+    "title": "Starbucks Stock Yields 2.3%. Here's How Much $10,000 Invested Pays in 2027, Even Without Another Raise.",
+    "why": "It shows share performance and cash rewards for owning parts of the company."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.thestreet.com/restaurants/starbucks-coffeehouse-changes-2027",
+    "plain": "Starbucks is changing how two thousand of its coffee shops work to bring back customers.",
+    "source": "TheStreet",
+    "summary": "Starbucks is rolling out another wave of coffeehouse improvements in 2027, changing the in-store experience for customers as it works to win back business.",
+    "tag": "good",
+    "title": "Starbucks announces sweeping changes across 2,000 coffeehouses",
+    "why": "Better shop experiences can help the company win back more customers."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-signaling-openness-m-021313301.html",
+    "plain": "Starbucks said it might buy or join with other companies in the future to help grow its business.",
+    "source": "Simply Wall St.",
+    "summary": "Starbucks (NasdaqGS:SBUX) CFO Cathy Smith signaled openness to future mergers and acquisitions as part of the long term growth plan. Smith highlighted Starbucks Rewards membership data, delivery partnerships and AI investments as assets the company could contribute in potential deals. The finance chief described M&A as a possible complement to store remodels and operational changes that have been discussed in recent updates. Smith's comments on potential M&A appear alongside a broader shift...",
+    "tag": "neutral",
+    "title": "What Is Starbucks (SBUX) Signaling With Its New Openness To M&A?",
+    "why": "Joining other brands can help the business grow in new ways."
+   },
    {
     "date": "2026-12-03",
     "link": "https://www.tikr.com/blog/how-many-shares-of-starbucks-mcdonalds-or-darden-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261203-m4f9cx38",
-    "plain": "An article calculated how much money you need to invest in Starbucks to receive one thousand dollars a month in cash payouts.",
+    "plain": "Articles compared how much money investors need to spend on different restaurant stocks to get regular cash payouts.",
     "source": "TIKR",
     "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about $435,100 of McDonald\u2019s stock, about $451,300 of Darden Restaurants, or about $520,800 of Starbucks. McDonald\u2019s takes the fewest dollars, and its free cash flow has covered a rising dividend every year for a decade.",
     "tag": "neutral",
     "title": "How Many Shares of Starbucks, McDonald\u2019s or Darden Pay $1,000 a Month in Dividends?",
-    "why": "It is just a math calculation for investors."
+    "why": "It explains payouts compared to other food companies without changing business operations."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.trefis.com/stock/sbux/articles/630985/why-should-starbucks-stock-holders-watch-one-number-closely/2026-12-03",
-    "plain": "Starbucks keeps less profit from each dollar of sales now compared to two years ago, falling from fourteen cents to eleven cents.",
+    "plain": "Starbucks is keeping less profit from each dollar of sales compared to two years ago.",
     "source": "Trefis",
     "summary": "If you own Starbucks, the number to watch is how much operating profit it keeps from each dollar of sales. Over the twelve months to September 2026, that came to about 11 cents, down from about 14 cents two years earlier. It matters now because the stock closed on Wednesday, December 2, at its highest level of the past year. You are paying a top-of-the-range price for a business whose profit on each sale has only partly come back.",
     "tag": "bad",
     "title": "Why Should Starbucks Stock Holders Watch One Number Closely?",
-    "why": "Making less profit per sale hurts the business."
+    "why": "Keeping less profit from sales means the business makes less money per item sold."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.qsrmagazine.com/story/starbucks-thinks-it-could-bring-a-lot-to-the-ma-table/",
-    "plain": "The chief financial officer said Starbucks has the financial power to make a big impact if it ever buys another company.",
+    "plain": "The chief financial officer said Starbucks has strong assets to offer if it ever buys another company.",
     "source": "QSR",
     "summary": "Whether Starbucks\u2019 social-frenzied rumor to acquire Chipotle was smoke or not, CFO Cathy Smith does believe one M&A reality to be true: If the coffee giant ever did acquire another brand, it has the leverage to make an impact. Speaking Wednesday at the Morgan Stanley Global Consumer & Retail Conference, Smith, who joined the brand [\u2026]",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Starbucks Thinks it Could Bring a Lot to the M&A Table",
-    "why": "Strong buying power helps expand the business."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/03/target-and-uber-both-have-bull-cases-here-s-which-stock-i-prefer/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Target leans on its store network while Uber's ride and delivery platform reaches 215 million consumers.",
-    "tag": "neutral",
-    "title": "Target and Uber Both Have Bull Cases. Here's Which Stock I Prefer.",
-    "why": ""
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-yum-yum-down-0-153023785.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "Yum (YUM) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-    "tag": "neutral",
-    "title": "Why Is Yum (YUM) Down 0.7% Since Last Earnings Report?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/franchise-governance-reforms-lift-mcdonalds-134200803.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "MCD's France turnaround hinges on governance reforms, franchisee alignment and beverage expansion to restore sales growth in 2027.",
-    "tag": "neutral",
-    "title": "Can Franchise Governance Reforms Lift McDonald's Sales in France?",
-    "why": ""
+    "why": "It shows the company feels strong and ready if it decides to buy other brands."
    }
   ],
-  "overview": "Recent news about Starbucks discusses dividend payments compared to other restaurant chains, its profit margins on sales, and its potential ability to buy other companies."
+  "overview": "Recent news focuses on Starbucks changing its coffee shops, open finances for growth, and how much money investors make from owning shares."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 1.012,
+  "beta": 0.981,
   "city": "Seattle",
   "country": "United States",
   "employees": 306000.0,
@@ -222,7 +222,7 @@
   "long_name": "Starbucks Corporation",
   "low_52w": 81.97,
   "market_cap": 124726935552.0,
-  "pe": 49.502262,
+  "pe": 49.727272,
   "profit_margin": 0.06665,
   "quote_type": "EQUITY",
   "revenue": 37910601728.0,

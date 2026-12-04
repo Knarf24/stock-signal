@@ -102,118 +102,118 @@
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-eli-070500739.html",
+   "source": "Zacks",
+   "summary": "LLY, MA, MRVL and SPRU feature in new analyst reports, highlighting growth drivers, strategic opportunities and key business risks.",
+   "title": "The Zacks Analyst Blog Highlights Eli Lilly, Mastercard, Marvell and Spruce Power"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.tikr.com/blog/hims-hers-sinks-33-since-its-profit-outlook-cut-intentionally-pacing-marketing-spend?ref=yahoofinance&tlnk=yf-261204-wf6wjfwr",
+   "source": "TIKR",
+   "summary": "Key TakeawaysHims & Hers Health (HIMS) stock has fallen approximately 33% since its Nov. 9 earnings report, when the company lowered its 2026 profit outlook.",
+   "title": "Hims & Hers Sinks 33% Since Its Profit Outlook Cut: \u201cIntentionally Pacing Marketing Spend\u201d"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.fool.com/investing/2026/12/03/prediction-novo-stock-will-be-worth-this-much-by-2030/",
+   "source": "Motley Fool",
+   "summary": "Novo\u2019s pipeline could drive the stock higher by the end of the decade.",
+   "title": "Prediction: Novo Stock Will Be Worth This Much by 2030"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.barrons.com/articles/pharma-stocks-drug-prices-704b62fc?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Democratic control of the next Congress could drive a renewed focus on drug prices, whether in the form of investigations or proposed legislation.",
+   "title": "Why Pharma Stocks Might Not Get Another Break on Drug Prices"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-eli-lilly-212600169.html",
+   "source": "Zacks",
+   "summary": "Eli Lilly, Mastercard and Marvell outpace their industries as GLP-1 drug demand, digital payment adoption and AI infrastructure fuel their growth prospects.",
+   "title": "Top Analyst Reports for Eli Lilly, Mastercard & Marvell"
+  },
+  {
    "date": "2026-12-03",
    "link": "https://www.investors.com/news/technology/novo-stock-ozempic-pill-high-dose/?src=A00220&yptr=yahoo",
    "source": "Investor's Business Daily",
    "summary": "The FDA approved a higher-dose version of Novo Nordisk's Ozempic pill on Thursday. Novo stock jumped, flirting with its 200-day line.",
    "title": "FDA Signs Off On Novo's New Pill, But Lilly's Lead May Be Ironclad"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://247wallst.com/investing/2026/12/03/novo-nordisk-stock-is-72-below-its-record-does-the-new-ozempic-pill-make-it-a-buy/",
-   "source": "24/7 Wall St.",
-   "summary": "The FDA just handed Novo Nordisk a stronger Ozempic pill, yet Wall Street barely blinked. Behind the approval sit shrinking prices, slowing growth, and a rival sprinting toward records, and the real test of this stock comes down to something other than the drug.",
-   "title": "Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill Make It a Buy?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://247wallst.com/investing/2026/12/03/the-dow-is-up-6-5-in-7-days-while-nvidia-drags-tech-down/",
-   "source": "24/7 Wall St.",
-   "summary": "The Dow just strung together its longest winning streak in over a year while the Nasdaq slid and Nvidia lost $120 billion in a day. A jobs report and a Fed decision could decide whether blue chips keep leading.",
-   "title": "The Dow Is Up 6.5% in 7 Days While Nvidia Drags Tech Down"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
-   "source": "24/7 Wall St.",
-   "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing.",
-   "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting."
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
-   "source": "BioPharma Dive",
-   "summary": "The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss.",
-   "title": "Arrowhead details updated data for RNAi obesity drug"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/healthcare/articles/qulipta-ubrelvy-expand-abbvies-reach-161600031.html",
-   "source": "Zacks",
-   "summary": "ABBV's Qulipta and Ubrelvy top $2.2 billion in sales through September 2026. Could phase III results in menstrual migraine prevention extend their reach?",
-   "title": "Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "dce708154fff",
+  "digest": "b0c430e55ad6",
   "items": [
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-eli-070500739.html",
+    "plain": "Analysts published a new report about Eli Lilly, looking at its future growth and business risks.",
+    "source": "Zacks",
+    "summary": "LLY, MA, MRVL and SPRU feature in new analyst reports, highlighting growth drivers, strategic opportunities and key business risks.",
+    "tag": "neutral",
+    "title": "The Zacks Analyst Blog Highlights Eli Lilly, Mastercard, Marvell and Spruce Power",
+    "why": "It is just a general report discussing business risks and growth."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.tikr.com/blog/hims-hers-sinks-33-since-its-profit-outlook-cut-intentionally-pacing-marketing-spend?ref=yahoofinance&tlnk=yf-261204-wf6wjfwr",
+    "plain": "A competitor company named Hims and Hers saw its stock drop after lowering its profit outlook for the year.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysHims & Hers Health (HIMS) stock has fallen approximately 33% since its Nov. 9 earnings report, when the company lowered its 2026 profit outlook.",
+    "tag": "neutral",
+    "title": "Hims & Hers Sinks 33% Since Its Profit Outlook Cut: \u201cIntentionally Pacing Marketing Spend\u201d",
+    "why": "This news is about a rival company, not Eli Lilly directly."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.fool.com/investing/2026/12/03/prediction-novo-stock-will-be-worth-this-much-by-2030/",
+    "plain": "A financial article made predictions about how much another drug company named Novo will be worth by 2030.",
+    "source": "Motley Fool",
+    "summary": "Novo\u2019s pipeline could drive the stock higher by the end of the decade.",
+    "tag": "neutral",
+    "title": "Prediction: Novo Stock Will Be Worth This Much by 2030",
+    "why": "This prediction is about a rival company, not Eli Lilly."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.barrons.com/articles/pharma-stocks-drug-prices-704b62fc?siteid=yhoof2&yptr=yahoo",
+    "plain": "Politicians in Congress might focus more on lowering drug prices through investigations and new laws.",
+    "source": "Barrons.com",
+    "summary": "Democratic control of the next Congress could drive a renewed focus on drug prices, whether in the form of investigations or proposed legislation.",
+    "tag": "bad",
+    "title": "Why Pharma Stocks Might Not Get Another Break on Drug Prices",
+    "why": "Lower drug prices could mean less money for drug companies."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-eli-lilly-212600169.html",
+    "plain": "Eli Lilly is growing faster than other companies because many people want to buy its popular health drugs.",
+    "source": "Zacks",
+    "summary": "Eli Lilly, Mastercard and Marvell outpace their industries as GLP-1 drug demand, digital payment adoption and AI infrastructure fuel their growth prospects.",
+    "tag": "good",
+    "title": "Top Analyst Reports for Eli Lilly, Mastercard & Marvell",
+    "why": "High demand for products helps the company make more money."
+   },
    {
     "date": "2026-12-03",
     "link": "https://www.investors.com/news/technology/novo-stock-ozempic-pill-high-dose/?src=A00220&yptr=yahoo",
-    "plain": "The health agency approved a higher dose of a rival pill made by Novo Nordisk.",
+    "plain": "Health regulators approved a new pill made by a competitor, but Eli Lilly still holds a strong lead.",
     "source": "Investor's Business Daily",
     "summary": "The FDA approved a higher-dose version of Novo Nordisk's Ozempic pill on Thursday. Novo stock jumped, flirting with its 200-day line.",
-    "tag": "mixed",
+    "tag": "good",
     "title": "FDA Signs Off On Novo's New Pill, But Lilly's Lead May Be Ironclad",
-    "why": "A competitor got a new approval, but Eli Lilly keeps a strong lead."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://247wallst.com/investing/2026/12/03/novo-nordisk-stock-is-72-below-its-record-does-the-new-ozempic-pill-make-it-a-buy/",
-    "plain": "A rival received a stronger pill approval while facing lower prices and slowing growth.",
-    "source": "24/7 Wall St.",
-    "summary": "The FDA just handed Novo Nordisk a stronger Ozempic pill, yet Wall Street barely blinked. Behind the approval sit shrinking prices, slowing growth, and a rival sprinting toward records, and the real test of this stock comes down to something other than the drug.",
-    "tag": "neutral",
-    "title": "Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill Make It a Buy?",
-    "why": "The report focuses on the competitor's financial situation rather than Eli Lilly."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://247wallst.com/investing/2026/12/03/the-dow-is-up-6-5-in-7-days-while-nvidia-drags-tech-down/",
-    "plain": "The stock market rose while technology stocks fell due to various economic reports.",
-    "source": "24/7 Wall St.",
-    "summary": "The Dow just strung together its longest winning streak in over a year while the Nasdaq slid and Nvidia lost $120 billion in a day. A jobs report and a Fed decision could decide whether blue chips keep leading.",
-    "tag": "neutral",
-    "title": "The Dow Is Up 6.5% in 7 Days While Nvidia Drags Tech Down",
-    "why": "This is general stock market news unrelated to Eli Lilly."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
-    "plain": "An investor placed financial bets against several well-known company stocks.",
-    "source": "24/7 Wall St.",
-    "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing.",
-    "tag": "neutral",
-    "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting.",
-    "why": "This discusses broad investor bets rather than Eli Lilly's business operations."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
-    "plain": "Arrowhead shared new data for its own obesity and diabetes drug.",
-    "source": "BioPharma Dive",
-    "summary": "The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss.",
-    "tag": "mixed",
-    "title": "Arrowhead details updated data for RNAi obesity drug",
-    "why": "Another company is trying to enter the obesity and diabetes drug market."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/healthcare/articles/qulipta-ubrelvy-expand-abbvies-reach-161600031.html",
-    "plain": "AbbVie reported strong sales for its migraine drugs and seeks to expand their use.",
-    "source": "Zacks",
-    "summary": "ABBV's Qulipta and Ubrelvy top $2.2 billion in sales through September 2026. Could phase III results in menstrual migraine prevention extend their reach?",
-    "tag": "neutral",
-    "title": "Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?",
-    "why": "This covers a different company's migraine treatments and sales."
+    "why": "Eli Lilly is keeping its strong lead despite new rival products."
    }
   ],
-  "overview": "Recent news covers competitor updates, broader stock market movements, and other drugmakers working on obesity and migraine treatments."
+  "overview": "Recent news highlights strong demand for Eli Lilly and its weight loss drugs, alongside industry challenges like potential government drug price controls and new competition."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 0.389,
+  "beta": 0.402,
   "city": "Indianapolis",
   "country": "United States",
   "employees": 50000.0,
@@ -223,7 +223,7 @@
   "long_name": "Eli Lilly and Company",
   "low_52w": 850.51,
   "market_cap": 1238981804032.0,
-  "pe": 45.146057,
+  "pe": 45.785057,
   "profit_margin": 0.31898,
   "quote_type": "EQUITY",
   "revenue": 86461997056.0,

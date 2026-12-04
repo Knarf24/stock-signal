@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-eli-070500739.html",
+   "source": "Zacks",
+   "summary": "LLY, MA, MRVL and SPRU feature in new analyst reports, highlighting growth drivers, strategic opportunities and key business risks.",
+   "title": "The Zacks Analyst Blog Highlights Eli Lilly, Mastercard, Marvell and Spruce Power"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/terry-smith-fleeing-big-tech-231040585.html",
+   "source": "Insider Monkey",
+   "summary": "Terry Smith has built his reputation on a very simple investment philosophy: buy good companies, don\u2019t pay too much, and hold them for the long term. He\u2019s making some significant changes to his portfolio, though, particularly in some of the big US tech names. Smith has had a long and eventful career in financial services. [\u2026]",
+   "title": "Terry Smith Is Fleeing Big Tech\u2014and Betting on These 5 Stocks"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-eli-lilly-212600169.html",
+   "source": "Zacks",
+   "summary": "Eli Lilly, Mastercard and Marvell outpace their industries as GLP-1 drug demand, digital payment adoption and AI infrastructure fuel their growth prospects.",
+   "title": "Top Analyst Reports for Eli Lilly, Mastercard & Marvell"
+  },
+  {
    "date": "2026-12-03",
    "link": "https://finance.yahoo.com/technology/ai/articles/visa-turn-ai-powered-fraud-171100433.html",
    "source": "Zacks",
@@ -120,99 +141,78 @@
    "source": "Simply Wall St.",
    "summary": "Crypto markets just took a hit after the NSA warned current encryption may not be safe forever. That shock is spilling into digital payments and card networks where every transaction relies on trust in the pipes. This shake up could punish some businesses and reward others that adapt fastest, creating a rare reset moment for investors. This article walks through 3 stocks exposed to that story and how the same headline can mean opportunity instead of just risk. The three stocks covered next...",
    "title": "Mastercard Stock And Payment Rivals Facing The Next Security Reset"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-mastercard-incorporated-ma-130004599.html",
-   "source": "Zacks",
-   "summary": "Zacks.com users have recently been watching MasterCard (MA) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
-   "title": "Is Trending Stock Mastercard Incorporated (MA) a Buy Now?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-taps-fetchs-13-122600443.html",
-   "source": "Zacks",
-   "summary": "AmEx taps Fetch's 13 million users with a no-annual-fee secured card, offering full rewards and a pathway to unsecured credit.",
-   "title": "American Express Taps Fetch's 13 Million Users: What Lies Ahead?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.trefis.com/stock/ma/articles/630978/what-was-mastercard-telling-you-before-its-stock-ran/2026-12-03",
-   "source": "Trefis",
-   "summary": "Mastercard shares rose about 43% in the six months from June 3 to December 2, 2026, while the S&P 500 lost about 1.5% over the same dates. The biggest one-day gain in that stretch, about 4%, came on October 29, when the company reported revenue up 14% for the quarter ended September. For anyone who missed the run, the question is whether that growth was visible before June, and whether it still is.",
-   "title": "What Was Mastercard Telling You Before Its Stock Ran?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "7badf1cfa223",
+  "digest": "973d370bd38e",
   "items": [
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-eli-070500739.html",
+    "plain": "An analyst report discussed the growth opportunities and business risks for Mastercard and other companies.",
+    "source": "Zacks",
+    "summary": "LLY, MA, MRVL and SPRU feature in new analyst reports, highlighting growth drivers, strategic opportunities and key business risks.",
+    "tag": "neutral",
+    "title": "The Zacks Analyst Blog Highlights Eli Lilly, Mastercard, Marvell and Spruce Power",
+    "why": "It is just a general report discussing business risks."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/terry-smith-fleeing-big-tech-231040585.html",
+    "plain": "An experienced investor named Terry Smith is making major changes to the stocks he owns.",
+    "source": "Insider Monkey",
+    "summary": "Terry Smith has built his reputation on a very simple investment philosophy: buy good companies, don\u2019t pay too much, and hold them for the long term. He\u2019s making some significant changes to his portfolio, though, particularly in some of the big US tech names. Smith has had a long and eventful career in financial services. [\u2026]",
+    "tag": "neutral",
+    "title": "Terry Smith Is Fleeing Big Tech\u2014and Betting on These 5 Stocks",
+    "why": "An investor adjusting their personal stock collection."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-eli-lilly-212600169.html",
+    "plain": "Mastercard is growing faster than its industry because more people are using digital payments.",
+    "source": "Zacks",
+    "summary": "Eli Lilly, Mastercard and Marvell outpace their industries as GLP-1 drug demand, digital payment adoption and AI infrastructure fuel their growth prospects.",
+    "tag": "good",
+    "title": "Top Analyst Reports for Eli Lilly, Mastercard & Marvell",
+    "why": "More people using digital payments increases their business growth."
+   },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/technology/ai/articles/visa-turn-ai-powered-fraud-171100433.html",
     "plain": "Visa used artificial intelligence to block holiday scams and protect transactions.",
     "source": "Zacks",
     "summary": "Visa's AI-powered fraud defenses blocked a surge in holiday scams, while stronger security could boost transaction volumes and expand revenues from risk management services.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
-    "why": "Better security builds trust and can increase transaction volume."
+    "why": "This news is about a competitor, not Mastercard."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html",
-    "plain": "Mastercard stock price rose significantly over a six-month period, beating competitors.",
+    "plain": "Mastercard value went up 39.5 percent in six months, growing faster than its competitors.",
     "source": "Zacks",
     "summary": "MA surges 39.5% in six months, outpacing Visa and AmEx, but can strong earnings and expanding services justify its premium valuation after the rally?",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
-    "why": "Stock price movements reflect market trading rather than direct business operations."
+    "why": "Strong earnings and expanding services help the business."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-stock-payment-rivals-facing-131130844.html",
-    "plain": "A security warning about encryption threatens digital payments and forces card networks to adapt.",
+    "plain": "A warning about digital encryption safety is causing a security reset for payment networks.",
     "source": "Simply Wall St.",
     "summary": "Crypto markets just took a hit after the NSA warned current encryption may not be safe forever. That shock is spilling into digital payments and card networks where every transaction relies on trust in the pipes. This shake up could punish some businesses and reward others that adapt fastest, creating a rare reset moment for investors. This article walks through 3 stocks exposed to that story and how the same headline can mean opportunity instead of just risk. The three stocks covered next...",
-    "tag": "mixed",
+    "tag": "bad",
     "title": "Mastercard Stock And Payment Rivals Facing The Next Security Reset",
-    "why": "It creates risks for networks, but rewards companies that upgrade fastest."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-mastercard-incorporated-ma-130004599.html",
-    "plain": "Online users are showing increased interest in looking at Mastercard stock data.",
-    "source": "Zacks",
-    "summary": "Zacks.com users have recently been watching MasterCard (MA) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
-    "tag": "neutral",
-    "title": "Is Trending Stock Mastercard Incorporated (MA) a Buy Now?",
-    "why": "Public attention does not directly change day-to-day business results."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-taps-fetchs-13-122600443.html",
-    "plain": "American Express partnered with a reward app to reach millions of new card users.",
-    "source": "Zacks",
-    "summary": "AmEx taps Fetch's 13 million users with a no-annual-fee secured card, offering full rewards and a pathway to unsecured credit.",
-    "tag": "neutral",
-    "title": "American Express Taps Fetch's 13 Million Users: What Lies Ahead?",
-    "why": "This describes a competitor's business action rather than Mastercard's."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.trefis.com/stock/ma/articles/630978/what-was-mastercard-telling-you-before-its-stock-ran/2026-12-03",
-    "plain": "Mastercard shares went up after the company reported a fourteen percent jump in quarterly revenue.",
-    "source": "Trefis",
-    "summary": "Mastercard shares rose about 43% in the six months from June 3 to December 2, 2026, while the S&P 500 lost about 1.5% over the same dates. The biggest one-day gain in that stretch, about 4%, came on October 29, when the company reported revenue up 14% for the quarter ended September. For anyone who missed the run, the question is whether that growth was visible before June, and whether it still is.",
-    "tag": "good",
-    "title": "What Was Mastercard Telling You Before Its Stock Ran?",
-    "why": "Higher revenue means the core business is bringing in more money."
+    "why": "Security threats create risks for payment networks."
    }
   ],
-  "overview": "Recent news covers Mastercard's rising share price, strong recent earnings growth, and broader industry challenges related to new security and encryption standards."
+  "overview": "Mastercard is growing thanks to more digital payments, but the company also faces warnings about the future security of digital transactions."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 0.77,
+  "beta": 0.752,
   "city": "Purchase",
   "country": "United States",
   "employees": 39800.0,

@@ -129,9 +129,9 @@
   ],
   "overview": "The latest news does not mention Boeing or provide any updates on its current business operations."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 1.331,
+  "beta": 1.315,
   "city": "Arlington",
   "country": "United States",
   "employees": 182000.0,
@@ -141,7 +141,7 @@
   "long_name": "The Boeing Company",
   "low_52w": 155.56,
   "market_cap": 137545531392.0,
-  "pe": 17.912283,
+  "pe": 17.838644,
   "profit_margin": 0.08066,
   "quote_type": "EQUITY",
   "revenue": 94913003520.0,

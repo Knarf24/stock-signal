@@ -102,6 +102,13 @@
  "news": [
   {
    "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/energy/articles/exxonmobil-xom-targets-data-center-221336344.html",
+   "source": "Simply Wall St.",
+   "summary": "ExxonMobil Holdings (NYSE:XOM) is moving into data center electricity supply, pairing natural gas power with carbon capture systems. The company is targeting large scale data center operators that require dedicated energy solutions aligned with emissions reduction goals. Management plans to use its existing expertise in carbon capture to integrate emissions controls directly into new power projects for data centers. ExxonMobil's push into data center power and carbon capture sits against a...",
+   "title": "ExxonMobil (XOM) Targets Data Center Power With Carbon Capture"
+  },
+  {
+   "date": "2026-12-03",
    "link": "https://247wallst.com/personal-finance/2026/12/03/every-dollar-she-has-is-in-cds-heres-what-a-71-year-olds-750000-will-pay-a-month-in-dividend-etfs-instead/",
    "source": "24/7 Wall St.",
    "summary": "A lower CD renewal rate can shrink a retiree's monthly check overnight. Swapping into dividend ETFs could lift her income, but each fund in the mix carries a catch that can quietly cost her later.",
@@ -134,85 +141,78 @@
    "source": "Zacks",
    "summary": "This week we eclipse every new jobless claims headline we've seen since at least August of 1969.",
    "title": "New Jobless Claims Fall to 1969 Levels, Huang Back on the Hill"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/energy/articles/oil-prices-stay-elevated-exxonmobils-140900177.html",
-   "source": "Zacks",
-   "summary": "XOM's low-cost Permian and Guyana assets position it to benefit from elevated oil prices.",
-   "title": "Oil Prices Stay Elevated: Will ExxonMobil's Upstream Benefit?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c10d6b8c7f21",
+  "digest": "02363f805852",
   "items": [
    {
     "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/energy/articles/exxonmobil-xom-targets-data-center-221336344.html",
+    "plain": "ExxonMobil plans to supply power to data centers using natural gas combined with technology that captures carbon emissions.",
+    "source": "Simply Wall St.",
+    "summary": "ExxonMobil Holdings (NYSE:XOM) is moving into data center electricity supply, pairing natural gas power with carbon capture systems. The company is targeting large scale data center operators that require dedicated energy solutions aligned with emissions reduction goals. Management plans to use its existing expertise in carbon capture to integrate emissions controls directly into new power projects for data centers. ExxonMobil's push into data center power and carbon capture sits against a...",
+    "tag": "good",
+    "title": "ExxonMobil (XOM) Targets Data Center Power With Carbon Capture",
+    "why": "It opens a brand new market to sell energy."
+   },
+   {
+    "date": "2026-12-03",
     "link": "https://247wallst.com/personal-finance/2026/12/03/every-dollar-she-has-is-in-cds-heres-what-a-71-year-olds-750000-will-pay-a-month-in-dividend-etfs-instead/",
-    "plain": "A retiree looks at moving money from bank certificates of deposit into funds that pay dividends.",
+    "plain": "A personal finance story discusses how a retiree might move money from bank certificates of deposit into funds that pay dividends.",
     "source": "24/7 Wall St.",
     "summary": "A lower CD renewal rate can shrink a retiree's monthly check overnight. Swapping into dividend ETFs could lift her income, but each fund in the mix carries a catch that can quietly cost her later.",
     "tag": "neutral",
     "title": "Every Dollar She Has Is in CDs. Here\u2019s What a 71-Year-Old\u2019s $750,000 Will Pay a Month in Dividend ETFs Instead",
-    "why": "This is a personal financial choice unrelated to company operations."
+    "why": "This is general retirement advice and does not involve ExxonMobil."
    },
    {
     "date": "2026-12-03",
     "link": "https://247wallst.com/investing/2026/12/03/bank-of-america-warns-of-3-rate-hikes-4-high-yield-energy-stocks-built-to-profit-right-now/",
-    "plain": "A bank warns of interest rate hikes, but notes some energy companies have strong cash to handle them.",
+    "plain": "Analysts warn of interest rate hikes that could affect stocks, but note that some energy companies have strong cash to handle it.",
     "source": "24/7 Wall St.",
     "summary": "Three Fed hikes could hit dividend stocks hard, yet some energy payers have the cash flow and debt profile to shrug them off. Which four earn a spot, and what single risk could still undercut their checks?",
     "tag": "neutral",
     "title": "Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now",
-    "why": "It discusses general market conditions rather than direct company news."
+    "why": "It discusses general market conditions rather than direct company actions."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.barrons.com/articles/exxon-chevron-oil-stocks-anti-tech-trade-093d2701?siteid=yhoof2&yptr=yahoo",
-    "plain": "Oil companies have strong cash flows, contrasting with the high spending of technology firms.",
+    "plain": "Oil companies are noted for having strong cash flow, unlike technology companies that spend heavily on artificial intelligence.",
     "source": "Barrons.com",
     "summary": "Oil firms\u2019 strong cash flows are effectively the antithesis of hyperscalers\u2019 sky-high spending on the artificial-intelligence buildout.",
     "tag": "good",
     "title": "Why Oil Stocks Will Be the Anti-Tech Trade in 2027",
-    "why": "Strong cash flow helps the business stay financially healthy."
+    "why": "It highlights the strong financial position of oil businesses."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/energy/articles/chevrons-2027-capex-plan-capital-152800876.html",
-    "plain": "Chevron announced a spending plan focusing on lower shale costs and high-return projects.",
+    "plain": "Competitor Chevron announced a spending plan focused on disciplined budgets and high return projects to grow cash flow.",
     "source": "Zacks",
     "summary": "CVX's $18.5-$19.5 billion 2027 capex plan emphasizes capital discipline, lower shale spending and high-return projects to drive long-term cash flow growth.",
     "tag": "neutral",
     "title": "Chevron's 2027 Capex Plan: Can Capital Discipline Fuel Growth?",
-    "why": "This news is about a competitor, not ExxonMobil."
+    "why": "This news is about another company, Chevron, not ExxonMobil."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/economy/articles/jobless-claims-fall-1969-levels-143600502.html",
-    "plain": "New jobless claims have fallen to levels not seen since 1969.",
+    "plain": "New claims for unemployment benefits have dropped to levels not seen since 1969.",
     "source": "Zacks",
     "summary": "This week we eclipse every new jobless claims headline we've seen since at least August of 1969.",
     "tag": "neutral",
     "title": "New Jobless Claims Fall to 1969 Levels, Huang Back on the Hill",
-    "why": "This is macroeconomic employment news, not company news."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/energy/articles/oil-prices-stay-elevated-exxonmobils-140900177.html",
-    "plain": "ExxonMobil has low-cost assets in the Permian and Guyana that help it benefit from high oil prices.",
-    "source": "Zacks",
-    "summary": "XOM's low-cost Permian and Guyana assets position it to benefit from elevated oil prices.",
-    "tag": "good",
-    "title": "Oil Prices Stay Elevated: Will ExxonMobil's Upstream Benefit?",
-    "why": "Low costs and high oil prices increase profits."
+    "why": "It is general economic news about jobs."
    }
   ],
-  "overview": "Recent news discusses broader energy market trends, oil prices, and how strong cash flows from oil firms compare to technology spending."
+  "overview": "Recent news about ExxonMobil highlights new power projects for data centers using carbon capture technology, alongside broader oil market and economic trends."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 0.141,
+  "beta": 0.193,
   "city": "Spring",
   "country": "United States",
   "employees": 57900.0,

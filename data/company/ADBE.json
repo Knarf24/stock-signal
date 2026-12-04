@@ -130,9 +130,9 @@
   ],
   "overview": "Recent news about Adobe focuses on its upcoming financial results, how well its tools are being adopted by customers, and stock market comparisons."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 1.383,
+  "beta": 1.394,
   "city": "San Jose",
   "country": "United States",
   "employees": 31360.0,
@@ -142,7 +142,7 @@
   "long_name": "Adobe Inc.",
   "low_52w": 190.12,
   "market_cap": 84771651584.0,
-  "pe": 12.161363,
+  "pe": 12.4391775,
   "profit_margin": 0.28048,
   "quote_type": "EQUITY",
   "revenue": 25969999872.0,

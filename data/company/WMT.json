@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-offers-buy-back-flipkart-094748703.html",
+   "source": "MT Newswires",
+   "summary": "Walmart (WMT) is allowing Flipkart employees to sell back shares in the Indian subsidiary, Bloomberg",
+   "title": "Walmart Offers to Buy Back Flipkart Employee Shares as IPO Plans Delayed"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.retail-insight-network.com/news/flipkart-names-rohit-bhagat-ceo/",
+   "source": "Retail Insight Network",
+   "summary": "Bhagat has been chairman of PhonePe\u2019s \u2013 Walmart\u2019s financial services subsidiary\u2013 board for almost six years.",
+   "title": "Walmart-owned Flipkart names Rohit Bhagat as CEO"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html",
+   "source": "Zacks",
+   "summary": "COST's November sales climbed 11.9%, driven by strong comparable sales and digital growth, while WMT and BJ also delivered solid retail momentum.",
+   "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club"
+  },
+  {
    "date": "2026-12-03",
    "link": "https://www.nrn.com/quick-service/taco-bell-parent-yum-brands-hires-a-chief-ai-officer",
    "source": "Nation's Restaurant News",
@@ -120,99 +141,78 @@
    "source": "Zacks",
    "summary": "COST's November sales jump 11.9% as competitive pricing, strong comparable sales across regions and rising digital demand reinforce its value-driven strategy.",
    "title": "Costco's November Sales Surge as Its Value Strategy Pays Off"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
-   "source": "24/7 Wall St.",
-   "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing.",
-   "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting."
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/walmarts-biggest-india-investment-enters-154718451.html",
-   "source": "GuruFocus.com",
-   "summary": "The retail giant's ambitious overseas expansion enters another phase.",
-   "title": "Walmart's Biggest India Investment Enters New Chapter"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-makes-major-leadership-move-150800017.html",
-   "source": "GuruFocus.com",
-   "summary": "Flipkart appoints new leadership amid profitability and IPO goals.",
-   "title": "Walmart makes a major leadership move ahead of potential IPO"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c322b905d23e",
+  "digest": "475850918dc0",
   "items": [
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-offers-buy-back-flipkart-094748703.html",
+    "plain": "Walmart offered to buy back shares from workers at its online shopping business in India because a public stock offering was delayed.",
+    "source": "MT Newswires",
+    "summary": "Walmart (WMT) is allowing Flipkart employees to sell back shares in the Indian subsidiary, Bloomberg",
+    "tag": "mixed",
+    "title": "Walmart Offers to Buy Back Flipkart Employee Shares as IPO Plans Delayed",
+    "why": "It costs money now, but helps keep workers happy while waiting."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.retail-insight-network.com/news/flipkart-names-rohit-bhagat-ceo/",
+    "plain": "The online shopping business owned by Walmart named a new chief executive officer who has experience with its digital payment service.",
+    "source": "Retail Insight Network",
+    "summary": "Bhagat has been chairman of PhonePe\u2019s \u2013 Walmart\u2019s financial services subsidiary\u2013 board for almost six years.",
+    "tag": "good",
+    "title": "Walmart-owned Flipkart names Rohit Bhagat as CEO",
+    "why": "New leadership helps guide business growth and daily operations."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html",
+    "plain": "Financial analysts highlighted Walmart and other stores for having strong sales and good retail momentum lately.",
+    "source": "Zacks",
+    "summary": "COST's November sales climbed 11.9%, driven by strong comparable sales and digital growth, while WMT and BJ also delivered solid retail momentum.",
+    "tag": "good",
+    "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
+    "why": "Strong sales mean more money coming into the business."
+   },
    {
     "date": "2026-12-03",
     "link": "https://www.nrn.com/quick-service/taco-bell-parent-yum-brands-hires-a-chief-ai-officer",
-    "plain": "A former Walmart data officer left the company to become the new artificial intelligence chief at the company that owns Taco Bell.",
+    "plain": "A former data officer who used to work at Walmart was hired by another company to lead its artificial intelligence work.",
     "source": "Nation's Restaurant News",
     "summary": "Former Walmart data officer Harshil Patel becomes one of just a few CAIOs in the restaurant industry.",
     "tag": "neutral",
     "title": "Taco Bell parent Yum Brands hires a chief AI officer",
-    "why": "It shows Walmart talent is in demand, but does not directly impact sales."
+    "why": "This news involves a former worker moving to a different company."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html",
-    "plain": "Walmart is building four new Sam's Club warehouses in Texas and upgrading others, while also launching new technology stores in Mexico.",
+    "plain": "Walmart is opening four new warehouse clubs in Texas, hiring local workers, and bringing new technology stores to Mexico.",
     "source": "Simply Wall St.",
     "summary": "Walmart (NasdaqGS:WMT) is expanding Sam's Club in Texas with four new clubs and extensive upgrades to existing sites. The Texas build out adds new membership warehouse capacity in the retailer's largest U.S. state presence and supports local hiring. Walmex is rolling out next generation AI powered stores in Mexico that integrate data driven operations with omnichannel shopping features. These Sam's Club Texas projects and Walmex AI store launches are part of a broader shift in Walmart's...",
     "tag": "good",
     "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands",
-    "why": "Opening new stores and technology helps grow the business and customer reach."
+    "why": "Opening new locations helps the company reach more shoppers."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html",
-    "plain": "Competitor Costco saw its sales jump by nearly twelve percent in November due to low prices and high demand.",
+    "plain": "Another store company saw its sales jump in November due to low prices and strong digital demand.",
     "source": "Zacks",
     "summary": "COST's November sales jump 11.9% as competitive pricing, strong comparable sales across regions and rising digital demand reinforce its value-driven strategy.",
-    "tag": "bad",
-    "title": "Costco's November Sales Surge as Its Value Strategy Pays Off",
-    "why": "Strong competitor sales can draw shoppers away from Walmart stores."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
-    "plain": "An investor named Michael Burry placed financial bets against ten well known companies, though the specific names were not listed.",
-    "source": "24/7 Wall St.",
-    "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing.",
     "tag": "neutral",
-    "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting.",
-    "why": "Investor betting behavior does not change everyday retail store operations."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/walmarts-biggest-india-investment-enters-154718451.html",
-    "plain": "Walmart is moving forward with its major overseas investments and expansion plans in international markets.",
-    "source": "GuruFocus.com",
-    "summary": "The retail giant's ambitious overseas expansion enters another phase.",
-    "tag": "good",
-    "title": "Walmart's Biggest India Investment Enters New Chapter",
-    "why": "Expanding overseas helps the company grow and find new shoppers."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-makes-major-leadership-move-150800017.html",
-    "plain": "Flipkart, which is owned by Walmart, named new leaders as it works toward becoming more profitable and preparing to offer stock to the public.",
-    "source": "GuruFocus.com",
-    "summary": "Flipkart appoints new leadership amid profitability and IPO goals.",
-    "tag": "good",
-    "title": "Walmart makes a major leadership move ahead of potential IPO",
-    "why": "Better leadership and profitability strengthen the value of Walmart's overseas business."
+    "title": "Costco's November Sales Surge as Its Value Strategy Pays Off",
+    "why": "This describes a competitor rather than Walmart itself."
    }
   ],
-  "overview": "Walmart is expanding stores and technology in the US and Mexico, bringing in new leaders for its global businesses, and seeing major shifts among competing stores."
+  "overview": "Walmart is buying back shares from employees at its international online shopping business, appointing a new leader for that unit, expanding its warehouse clubs in Texas, and growing technology use in Mexico stores."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 0.526,
+  "beta": 0.508,
   "city": "Bentonville",
   "country": "United States",
   "employees": 2100000.0,

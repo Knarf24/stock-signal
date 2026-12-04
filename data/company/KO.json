@@ -1,10 +1,6 @@
 {
  "dividends": [
   [
-   "2021-11-30",
-   0.42
-  ],
-  [
    "2022-03-14",
    0.44
   ],
@@ -105,6 +101,20 @@
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-successor-greg-abel-27-berkshire-hathaway-359-billion-portfolio-3-stocks-yielding-41-annually/",
+   "source": "Motley Fool",
+   "summary": "The Oracle of Omaha\u2019s longtime understudy is overseeing annual yields relative to Berkshire\u2019s cost basis of up to 65%!",
+   "title": "Warren Buffett's Successor, Greg Abel, Has 27% of Berkshire Hathaway's $359 Billion Portfolio Invested in 3 Stocks Yielding at Least 41% Annually"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-lands-7-021511561.html",
+   "source": "Simply Wall St.",
+   "summary": "Coca-Cola (NYSE:KO) has signed a global beverage agreement with Regal Cinemas that will take effect across the circuit in 2027. The deal covers drinks poured at roughly 7,600 Regal screens worldwide, replacing PepsiCo as the primary fountain supplier. Regal patrons are expected to see Coca-Cola branded soft drinks and related beverages phased in as existing contracts roll into the new pact. The Regal partnership reshapes where Coca-Cola reaches moviegoers, and it also fits into broader...",
+   "title": "Coca-Cola (KO) Lands 7,600 Screen Cinema Pouring Deal Starting In 2027"
+  },
+  {
    "date": "2026-12-03",
    "link": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/",
    "source": "Motley Fool",
@@ -127,96 +137,82 @@
   },
   {
    "date": "2026-12-03",
-   "link": "https://www.fool.com/investing/2026/12/03/what-usd1000-month-from-schd-etf-costs-now/",
-   "source": "Motley Fool",
-   "summary": "The math is simple, but this year's rally has made the price tag much higher than it was in January.",
-   "title": "Here's What $1,000 a Month From SCHD Costs Now"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.fool.com/investing/2026/12/03/will-greg-abel-keep-berkshire-hathaway-s-stakes-in-apple-american-express-coca-cola-and-alphabet-after-warren-buffett/",
-   "source": "Motley Fool",
-   "summary": "Greg Abel's first year as CEO suggests Berkshire's biggest stock bets aren't going anywhere.",
-   "title": "Will Greg Abel Keep Berkshire Hathaway\u2019s Stakes in Apple, American Express, Coca-Cola, and Alphabet After Warren Buffett?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
-   "source": "24/7 Wall St.",
-   "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing.",
-   "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting."
+   "link": "https://www.barchart.com/story/news/9126321/michael-burry-just-announced-he-is-betting-against-blue-chip-coca-cola-stock-heres-why",
+   "source": "Barchart",
+   "summary": "Michael Burry revealed he has a short position in the Coca-Cola Company.",
+   "title": "Michael Burry Just Announced He Is Betting Against Blue-Chip Coca-Cola Stock. Here\u2019s Why."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "7d5ece879856",
+  "digest": "bc1994add251",
   "items": [
+   {
+    "date": "2026-12-04",
+    "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-successor-greg-abel-27-berkshire-hathaway-359-billion-portfolio-3-stocks-yielding-41-annually/",
+    "plain": "An investment firm managed by Warren Buffett's successor keeps a large portion of its money in a few high-paying stocks including Coca-Cola.",
+    "source": "Motley Fool",
+    "summary": "The Oracle of Omaha\u2019s longtime understudy is overseeing annual yields relative to Berkshire\u2019s cost basis of up to 65%!",
+    "tag": "neutral",
+    "title": "Warren Buffett's Successor, Greg Abel, Has 27% of Berkshire Hathaway's $359 Billion Portfolio Invested in 3 Stocks Yielding at Least 41% Annually",
+    "why": "Holding shares does not change everyday business operations."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-lands-7-021511561.html",
+    "plain": "Coca-Cola signed a major deal to supply drinks to about 7,600 movie theater screens starting in 2027, replacing a competitor.",
+    "source": "Simply Wall St.",
+    "summary": "Coca-Cola (NYSE:KO) has signed a global beverage agreement with Regal Cinemas that will take effect across the circuit in 2027. The deal covers drinks poured at roughly 7,600 Regal screens worldwide, replacing PepsiCo as the primary fountain supplier. Regal patrons are expected to see Coca-Cola branded soft drinks and related beverages phased in as existing contracts roll into the new pact. The Regal partnership reshapes where Coca-Cola reaches moviegoers, and it also fits into broader...",
+    "tag": "good",
+    "title": "Coca-Cola (KO) Lands 7,600 Screen Cinema Pouring Deal Starting In 2027",
+    "why": "Selling drinks in thousands of new theaters increases sales."
+   },
    {
     "date": "2026-12-03",
     "link": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/",
-    "plain": "Berkshire Hathaway holds a massive amount of cash and government bills.",
+    "plain": "A news report discussed how much cash Berkshire Hathaway holds and its large investments, including its stake in Coca-Cola.",
     "source": "Motley Fool",
     "summary": "Berkshire's cash and Treasury bills are worth nearly double its stakes in four of its largest stock holdings combined.",
     "tag": "neutral",
     "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
-    "why": "This describes a large investor's overall cash savings."
+    "why": "This is general commentary about an investor's overall cash and holdings."
    },
    {
     "date": "2026-12-03",
     "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-coca-cola-is-the-only-safety-stock-thats-still-safe/",
-    "plain": "An analyst views Coca-Cola as a steady business with strong cash flow, though another investor is betting against it.",
+    "plain": "A financial commentator praised Coca-Cola for having steady cash flow, while noting other investors have different views.",
     "source": "24/7 Wall St.",
     "summary": "Jim Cramer admires Coca-Cola's cash flows but refuses to buy the stock, and Michael Burry is betting against it. Why does a business this steady leave investors exposed, and what could finally hand Cramer his pullback?",
-    "tag": "mixed",
+    "tag": "neutral",
     "title": "Jim Cramer: Coca-Cola Is \u201cthe Only Safety Stock That\u2019s Still Safe\u201d",
-    "why": "Steady cash flow helps business stability, but negative bets create questions."
+    "why": "Commentators talking about cash flow do not change business results."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/markets/stocks/articles/mark-cuban-once-picked-warren-193005843.html",
-    "plain": "Warren Buffett has consistent eating habits and his portfolio includes major companies like Coca-Cola.",
+    "plain": "An article mentioned that Warren Buffett enjoys Diet Coke and that his company owns shares of Coca-Cola.",
     "source": "Benzinga",
     "summary": "Quick Read Warren Buffett\u2019s daily routine reportedly includes Diet Coke and breakfast at McDonald\u2019s, reflecting his famously consistent eating habits. His investment portfolio looks different: Berkshire Hathaway holds major stakes in companies including Apple, American Express, Coca-Cola and Alphabet. Have...",
     "tag": "neutral",
     "title": "Mark Cuban Once Picked Up Warren Buffett\u2019s Dairy Queen Tab: \u2018Nothing Was Better Than Eating Ice Cream and Talking About Everything\u2019",
-    "why": "This highlights existing long-term company ownership without new business impacts."
+    "why": "Personal food habits and existing share ownership have no new business impact."
    },
    {
     "date": "2026-12-03",
-    "link": "https://www.fool.com/investing/2026/12/03/what-usd1000-month-from-schd-etf-costs-now/",
-    "plain": "An analysis shows the higher cost needed to receive a thousand dollars a month from a dividend fund.",
-    "source": "Motley Fool",
-    "summary": "The math is simple, but this year's rally has made the price tag much higher than it was in January.",
+    "link": "https://www.barchart.com/story/news/9126321/michael-burry-just-announced-he-is-betting-against-blue-chip-coca-cola-stock-heres-why",
+    "plain": "An investor announced he is betting against the success of Coca-Cola's stock.",
+    "source": "Barchart",
+    "summary": "Michael Burry revealed he has a short position in the Coca-Cola Company.",
     "tag": "neutral",
-    "title": "Here's What $1,000 a Month From SCHD Costs Now",
-    "why": "This focuses on fund costs rather than company operations."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.fool.com/investing/2026/12/03/will-greg-abel-keep-berkshire-hathaway-s-stakes-in-apple-american-express-coca-cola-and-alphabet-after-warren-buffett/",
-    "plain": "Expectations suggest that Berkshire Hathaway will keep its major stock investments, including Coca-Cola, under new leadership.",
-    "source": "Motley Fool",
-    "summary": "Greg Abel's first year as CEO suggests Berkshire's biggest stock bets aren't going anywhere.",
-    "tag": "good",
-    "title": "Will Greg Abel Keep Berkshire Hathaway\u2019s Stakes in Apple, American Express, Coca-Cola, and Alphabet After Warren Buffett?",
-    "why": "Stable ownership by a major investor maintains steady support."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
-    "plain": "An investor is betting against several household name stocks, including some held by Berkshire Hathaway.",
-    "source": "24/7 Wall St.",
-    "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing.",
-    "tag": "bad",
-    "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting.",
-    "why": "Negative market bets against the stock can create public concern."
+    "title": "Michael Burry Just Announced He Is Betting Against Blue-Chip Coca-Cola Stock. Here\u2019s Why.",
+    "why": "Stock market bets by external investors do not affect product sales."
    }
   ],
-  "overview": "Recent news discusses Coca-Cola as a major investment held by Berkshire Hathaway, while analysts debate its safety as a steady business amid broader market changes."
+  "overview": "Recent news focuses on big investors holding Coca-Cola shares, a large new cinema contract replacing a competitor, and different opinions from commentators about the company's stability."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 0.269,
+  "beta": 0.262,
   "city": "Atlanta",
   "country": "United States",
   "employees": 65900.0,

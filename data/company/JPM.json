@@ -103,32 +103,32 @@
  },
  "news": [
   {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\"",
-   "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin"
+   "date": "2026-12-04",
+   "link": "https://beincrypto.com/anthropic-nasdaq-100-ant-stock-falling/",
+   "source": "BeInCrypto",
+   "summary": "Anthropic joins the Nasdaq-100 on December 21, yet ANT stock fell 6% from its record. Why the stock is falling?",
+   "title": "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets?"
   },
   {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-jpm-hard-ignore-hedge-213029090.html",
-   "source": "Insider Monkey",
-   "summary": "We just published the list of the 10 Best Dow Jones Stocks To Buy Right Now and JPMorgan Chase & Co. (NYSE:JPM) ranked 7th on this list. For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The rally [\u2026]",
-   "title": "JPMorgan (JPM) Has Been Hard to Ignore as Hedge Funds Remained Keen on Dow Jones Stocks"
+   "date": "2026-12-04",
+   "link": "https://www.cryptoprowl.com/releases/jpmorgan-sees-near-term-bitcoin-and-gold-recovery-as-momentum-traders-cover-shorts-8216",
+   "source": "CryptoProwl",
+   "summary": "JPMorgan (NYSE: $JPM) analysts said momentum traders appear to have started closing out large bets against Bitcoin ...",
+   "title": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts"
   },
   {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-chase-jpm-hit-cyber-190819677.html",
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nwpx-infrastructure-nwpx-stock-fair-010858840.html",
    "source": "Simply Wall St.",
-   "summary": "JPMorgan Chase (NYSE:JPM) reported a cybersecurity related technical incident that caused transaction delays and service disruptions for some customers. The disruption affected online and mobile banking access, with clients reporting payment errors and delayed account updates during the incident window. The bank said it had contained the issue and restored normal service, while reviewing systems linked to the affected infrastructure. This cybersecurity disruption at JPMorgan Chase sits...",
-   "title": "JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking"
+   "summary": "NWPX Infrastructure has seen its fair value estimate reset from US$111 to US$101, alongside a separate move by JPMorgan that has taken its target from US$130 to US$120 and now to US$100. Recent Street commentary frames these changes as a shift toward more measured expectations that put greater emphasis on execution, revenue trends, and how margins might track over the next few years. As you read on, you will see how these evolving targets and narratives can help you track what is really...",
+   "title": "NWPX Infrastructure (NWPX) Stock Fair Value Moves Lower As Analysts Cut Growth Expectations"
   },
   {
    "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-pops-5-183849440.html",
-   "source": "TipRanks",
-   "summary": "Shares of AI developer Anthropic (ANT) popped by 4.71% to $117.05 in Thursday\u2019s pre-market session. If the gains hold through the regular session, the stock could set a new all-time high. Anthropic shares hit an all-time intraday high of $115.10 on November 19, the day the company began trading on Nasdaq. Its initial public offering (IPO) price was $83.00 per share. Notably, ANT stock closed at $111.78 on Wednesday, December 2, its highest official closing price to date. Why Anthropic Shares Are",
-   "title": "Anthropic Stock (ANT) Pops 5% Before the Bell, Chasing New All-Time High"
+   "link": "https://www.barrons.com/advisor/articles/merrill-lynch-recruits-financial-advisors-f943fb63?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "The new additions hail from UBS, Morgan Stanley, JPMorgan, Edward Jones, and Janney Montgomery Scott.",
+   "title": "Merrill Has Gone on a Hiring Tear in Recent Weeks, Recruiting Financial Advisors With $3.4 Billion"
   },
   {
    "date": "2026-12-03",
@@ -139,92 +139,92 @@
   },
   {
    "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-signals-qualtrics-loan-stay-164146813.html",
-   "source": "Bloomberg",
-   "summary": "JPMorgan Chase & Co. has paused a bond deal for software firm Qualtrics International Inc., after discussions with investors broke down over the sale price, according to people familiar with the matter.",
-   "title": "JPMorgan Signals Qualtrics Loan to Stay \u2018Hung\u2019 After Low Bids"
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-stock-214502662.html",
+   "source": "Zacks",
+   "summary": "In the latest trading session, JPMorgan Chase & Co. (JPM) closed at $320.91, marking a -1.29% move from the previous day.",
+   "title": "JPMorgan Chase & Co. (JPM) Stock Dips While Market Gains: Key Facts"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "6bd3202ef829",
+  "digest": "8d3737a709d6",
   "items": [
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\"",
+    "date": "2026-12-04",
+    "link": "https://beincrypto.com/anthropic-nasdaq-100-ant-stock-falling/",
+    "plain": "A company named Anthropic joined a major stock market index, but its stock price still dropped overnight.",
+    "source": "BeInCrypto",
+    "summary": "Anthropic joins the Nasdaq-100 on December 21, yet ANT stock fell 6% from its record. Why the stock is falling?",
     "tag": "neutral",
-    "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-    "why": ""
+    "title": "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets?",
+    "why": "This news is about another company, not JPMorgan Chase."
    },
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-jpm-hard-ignore-hedge-213029090.html",
-    "plain": "Large private investment funds showed strong interest in JPMorgan shares as part of a popular group of major company stocks.",
-    "source": "Insider Monkey",
-    "summary": "We just published the list of the 10 Best Dow Jones Stocks To Buy Right Now and JPMorgan Chase & Co. (NYSE:JPM) ranked 7th on this list. For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The rally [\u2026]",
-    "tag": "good",
-    "title": "JPMorgan (JPM) Has Been Hard to Ignore as Hedge Funds Remained Keen on Dow Jones Stocks",
-    "why": "High interest from big investors reflects positively on the bank's standing."
+    "date": "2026-12-04",
+    "link": "https://www.cryptoprowl.com/releases/jpmorgan-sees-near-term-bitcoin-and-gold-recovery-as-momentum-traders-cover-shorts-8216",
+    "plain": "JPMorgan experts said traders are closing out large bets that the prices of Bitcoin and gold would fall.",
+    "source": "CryptoProwl",
+    "summary": "JPMorgan (NYSE: $JPM) analysts said momentum traders appear to have started closing out large bets against Bitcoin ...",
+    "tag": "neutral",
+    "title": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts",
+    "why": "It is a market observation rather than direct business income."
    },
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-chase-jpm-hit-cyber-190819677.html",
-    "plain": "A computer security incident at JPMorgan caused payment delays and temporarily blocked customers from using online and mobile banking.",
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nwpx-infrastructure-nwpx-stock-fair-010858840.html",
+    "plain": "JPMorgan lowered its target price for NWPX Infrastructure as analysts expect slower growth and revenue for that company.",
     "source": "Simply Wall St.",
-    "summary": "JPMorgan Chase (NYSE:JPM) reported a cybersecurity related technical incident that caused transaction delays and service disruptions for some customers. The disruption affected online and mobile banking access, with clients reporting payment errors and delayed account updates during the incident window. The bank said it had contained the issue and restored normal service, while reviewing systems linked to the affected infrastructure. This cybersecurity disruption at JPMorgan Chase sits...",
-    "tag": "bad",
-    "title": "JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking",
-    "why": "Service disruptions frustrate customers and can damage trust in the bank's technology."
+    "summary": "NWPX Infrastructure has seen its fair value estimate reset from US$111 to US$101, alongside a separate move by JPMorgan that has taken its target from US$130 to US$120 and now to US$100. Recent Street commentary frames these changes as a shift toward more measured expectations that put greater emphasis on execution, revenue trends, and how margins might track over the next few years. As you read on, you will see how these evolving targets and narratives can help you track what is really...",
+    "tag": "neutral",
+    "title": "NWPX Infrastructure (NWPX) Stock Fair Value Moves Lower As Analysts Cut Growth Expectations",
+    "why": "Adjusting research estimates for another firm does not directly change JPMorgan's own revenue."
    },
    {
     "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-pops-5-183849440.html",
-    "plain": "",
-    "source": "TipRanks",
-    "summary": "Shares of AI developer Anthropic (ANT) popped by 4.71% to $117.05 in Thursday\u2019s pre-market session. If the gains hold through the regular session, the stock could set a new all-time high. Anthropic shares hit an all-time intraday high of $115.10 on November 19, the day the company began trading on Nasdaq. Its initial public offering (IPO) price was $83.00 per share. Notably, ANT stock closed at $111.78 on Wednesday, December 2, its highest official closing price to date. Why Anthropic Shares Are",
-    "tag": "neutral",
-    "title": "Anthropic Stock (ANT) Pops 5% Before the Bell, Chasing New All-Time High",
-    "why": ""
+    "link": "https://www.barrons.com/advisor/articles/merrill-lynch-recruits-financial-advisors-f943fb63?siteid=yhoof2&yptr=yahoo",
+    "plain": "A rival firm named Merrill hired away financial advisors who used to work at JPMorgan and other companies.",
+    "source": "Barrons.com",
+    "summary": "The new additions hail from UBS, Morgan Stanley, JPMorgan, Edward Jones, and Janney Montgomery Scott.",
+    "tag": "bad",
+    "title": "Merrill Has Gone on a Hiring Tear in Recent Weeks, Recruiting Financial Advisors With $3.4 Billion",
+    "why": "Losing experienced advisors to competitors can hurt wealth management client relationships."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.wsj.com/business/health-care-roundup-market-talk-23fb50d7?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
+    "plain": "A news roundup provided market insights on several different health care companies.",
     "source": "The Wall Street Journal",
     "summary": "Find insight on Sanofi, CSL, BeOne Medicines and more in the latest Market Talks covering Health Care.",
     "tag": "neutral",
     "title": "Health Care Roundup: Market Talk",
-    "why": ""
+    "why": "This article discusses health care firms instead of JPMorgan."
    },
    {
     "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-signals-qualtrics-loan-stay-164146813.html",
-    "plain": "JPMorgan paused a financial deal to sell loans for a software company after investors offered prices that were too low.",
-    "source": "Bloomberg",
-    "summary": "JPMorgan Chase & Co. has paused a bond deal for software firm Qualtrics International Inc., after discussions with investors broke down over the sale price, according to people familiar with the matter.",
-    "tag": "bad",
-    "title": "JPMorgan Signals Qualtrics Loan to Stay \u2018Hung\u2019 After Low Bids",
-    "why": "Failed deals mean the bank misses out on expected business fees."
+    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-stock-214502662.html",
+    "plain": "The stock price of JPMorgan went down slightly in the latest trading session while the overall market rose.",
+    "source": "Zacks",
+    "summary": "In the latest trading session, JPMorgan Chase & Co. (JPM) closed at $320.91, marking a -1.29% move from the previous day.",
+    "tag": "neutral",
+    "title": "JPMorgan Chase & Co. (JPM) Stock Dips While Market Gains: Key Facts",
+    "why": "Daily stock price shifts do not reflect the underlying business operations."
    }
   ],
-  "overview": "Recent news shows JPMorgan attracting strong interest from large private investment pools, while dealing with a technical cyber issue and a paused loan deal."
+  "overview": "Recent news covers JPMorgan analysts sharing views on Bitcoin and gold, adjusting price targets for another company, and losing some financial advisors to a rival."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 1.02,
+  "beta": 1.026,
   "city": "New York",
   "country": "United States",
   "employees": 322964.0,
-  "forward_pe": 12.496315,
+  "forward_pe": 12.5027075,
   "high_52w": 366.5,
   "industry": "Banks - Diversified",
   "long_name": "JPMorgan Chase & Co.",
   "low_52w": 279.1,
   "market_cap": 852211662848.0,
-  "pe": 13.46099,
+  "pe": 13.638334,
   "profit_margin": 0.34592,
   "quote_type": "EQUITY",
   "revenue": 190732992512.0,

@@ -102,6 +102,20 @@
  "news": [
   {
    "date": "2026-12-03",
+   "link": "https://www.barrons.com/articles/pharma-stocks-drug-prices-704b62fc?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Democratic control of the next Congress could drive a renewed focus on drug prices, whether in the form of investigations or proposed legislation.",
+   "title": "Why Pharma Stocks Might Not Get Another Break on Drug Prices"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://www.fool.com/investing/2026/12/03/could-pfizer-stock-double-by-2031-here-s-what-it-would-take/",
+   "source": "Motley Fool",
+   "summary": "The company\u2019s impending patent cliffs look priced in.",
+   "title": "Could Pfizer Stock Double by 2031? Here's What It Would Take"
+  },
+  {
+   "date": "2026-12-03",
    "link": "https://www.tikr.com/blog/moderna-sinks-6-as-deutsche-bank-cuts-to-sell-sees-no-realistic-scenario-for-upside?ref=yahoofinance&tlnk=yf-261203-h935c4hj",
    "source": "TIKR",
    "summary": "Key TakeawaysModerna shares fell 6% today after Deutsche Bank cut the stock to Sell from Hold with a $175 target. Deutsche\u2019s call looks right: the Street\u2019s average target is already lower, and 2027 cash costs should far outrun revenue.",
@@ -127,92 +141,78 @@
    "source": "Zacks",
    "summary": "ABBV's Qulipta and Ubrelvy top $2.2 billion in sales through September 2026. Could phase III results in menstrual migraine prevention extend their reach?",
    "title": "Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/healthcare/articles/pfizer-shares-climb-fda-reviews-153219742.html",
-   "source": "GuruFocus.com",
-   "summary": "Pfizer Moves to Expand Litfulo Beyond Hair Loss With New FDA Filing",
-   "title": "Pfizer Shares Climb as FDA Reviews New Use for Blockbuster Hair Loss Drug"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/healthcare/articles/why-pfizer-pfe-down-7-153018724.html",
-   "source": "Zacks",
-   "summary": "Pfizer (PFE) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "title": "Why Is Pfizer (PFE) Down 7.1% Since Last Earnings Report?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "72d558c940ee",
+  "digest": "e11e63d0ec05",
   "items": [
    {
     "date": "2026-12-03",
+    "link": "https://www.barrons.com/articles/pharma-stocks-drug-prices-704b62fc?siteid=yhoof2&yptr=yahoo",
+    "plain": "Lawmakers in Congress might investigate or propose new laws to lower the prices that drug companies can charge.",
+    "source": "Barrons.com",
+    "summary": "Democratic control of the next Congress could drive a renewed focus on drug prices, whether in the form of investigations or proposed legislation.",
+    "tag": "bad",
+    "title": "Why Pharma Stocks Might Not Get Another Break on Drug Prices",
+    "why": "Lower drug prices mean the company brings in less money."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.fool.com/investing/2026/12/03/could-pfizer-stock-double-by-2031-here-s-what-it-would-take/",
+    "plain": "The upcoming expiration of legal protections that stop others from copying Pfizer's medicines is already expected.",
+    "source": "Motley Fool",
+    "summary": "The company\u2019s impending patent cliffs look priced in.",
+    "tag": "neutral",
+    "title": "Could Pfizer Stock Double by 2031? Here's What It Would Take",
+    "why": "Investors already expect the loss of exclusive sales."
+   },
+   {
+    "date": "2026-12-03",
     "link": "https://www.tikr.com/blog/moderna-sinks-6-as-deutsche-bank-cuts-to-sell-sees-no-realistic-scenario-for-upside?ref=yahoofinance&tlnk=yf-261203-h935c4hj",
-    "plain": "",
+    "plain": "A bank downgraded a competitor because its future costs will be much higher than its sales.",
     "source": "TIKR",
     "summary": "Key TakeawaysModerna shares fell 6% today after Deutsche Bank cut the stock to Sell from Hold with a $175 target. Deutsche\u2019s call looks right: the Street\u2019s average target is already lower, and 2027 cash costs should far outrun revenue.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "Moderna Sinks 6% as Deutsche Bank Cuts to Sell, Sees No \u201cRealistic Scenario\u201d for Upside",
-    "why": ""
+    "why": "This news is about a rival company, not Pfizer."
    },
    {
     "date": "2026-12-03",
     "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
-    "plain": "",
+    "plain": "An investor is betting that several well-known stocks will lose value during a market crash.",
     "source": "24/7 Wall St.",
     "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing.",
     "tag": "neutral",
     "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting.",
-    "why": ""
+    "why": "It discusses general market bets rather than Pfizer's business operations."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/healthcare/articles/fda-accepts-pfizers-filing-expanded-161700162.html",
-    "plain": "The health agency accepted Pfizer's request to review Litfulo for a skin condition, with a decision expected in late 2027.",
+    "plain": "Health regulators agreed to review Pfizer's request to use its treatment called Litfulo for a skin condition.",
     "source": "Zacks",
     "summary": "PFE's Litfulo filing for vitiligo wins FDA review, with a decision due in the second half of 2027 as the company eyes a competitive oral treatment market.",
     "tag": "good",
     "title": "FDA Accepts Pfizer's Filing for Expanded Use of Litfulo in Vitiligo",
-    "why": "It could let Pfizer sell its medicine to more patients."
+    "why": "Approval could allow the company to sell its medicine to more patients."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/healthcare/articles/qulipta-ubrelvy-expand-abbvies-reach-161600031.html",
-    "plain": "",
+    "plain": "A competing company is seeing high sales for its migraine treatments and testing them for new uses.",
     "source": "Zacks",
     "summary": "ABBV's Qulipta and Ubrelvy top $2.2 billion in sales through September 2026. Could phase III results in menstrual migraine prevention extend their reach?",
     "tag": "neutral",
     "title": "Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/healthcare/articles/pfizer-shares-climb-fda-reviews-153219742.html",
-    "plain": "Pfizer is asking the health agency to approve its hair loss drug for a new use.",
-    "source": "GuruFocus.com",
-    "summary": "Pfizer Moves to Expand Litfulo Beyond Hair Loss With New FDA Filing",
-    "tag": "good",
-    "title": "Pfizer Shares Climb as FDA Reviews New Use for Blockbuster Hair Loss Drug",
-    "why": "Expanding product uses can increase sales for the company."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/healthcare/articles/why-pfizer-pfe-down-7-153018724.html",
-    "plain": "Pfizer's stock price dropped after its financial report a month ago, and people are looking at future earnings estimates.",
-    "source": "Zacks",
-    "summary": "Pfizer (PFE) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-    "tag": "neutral",
-    "title": "Why Is Pfizer (PFE) Down 7.1% Since Last Earnings Report?",
-    "why": "Past financial reports and future estimates show normal business tracking."
+    "why": "This news is about a competitor's products, not Pfizer."
    }
   ],
-  "overview": "Pfizer recently submitted a request to the government for a new use of its medicine Litfulo, while facing ongoing stock price questions after its last earnings report."
+  "overview": "Pfizer faces potential pressure on drug prices from Congress, while also working to get health regulators to approve a new use for one of its treatments."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 0.297,
+  "beta": 0.312,
   "city": "New York",
   "country": "United States",
   "employees": 75000.0,

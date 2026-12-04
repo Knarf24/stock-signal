@@ -106,11 +106,11 @@
  },
  "news": [
   {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/ai-is-starting-to-take-american-jobs-goldman-sachs-152542892.html",
-   "source": "Yahoo Finance Video",
-   "summary": "A new report from Goldman Sachs (GS) indicates that AI may be starting to take American jobs.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look at the data.",
-   "title": "AI is starting to take American jobs: Goldman Sachs"
+   "date": "2026-12-04",
+   "link": "https://www.tikr.com/blog/micron-has-slid-since-its-june-high-why-goldman-sachs-finally-sees-45-upside?ref=yahoofinance&tlnk=yf-261204-82495mjx",
+   "source": "TIKR",
+   "summary": "Key TakeawaysGoldman Sachs upgraded Micron to Buy from Neutral on Dec. 3 and cut its price target to $1,100 from $1,250, 45% above the Dec.",
+   "title": "Micron Has Slid Since Its June High: Why Goldman Sachs Finally Sees 45% Upside"
   },
   {
    "date": "2026-12-03",
@@ -142,82 +142,82 @@
   },
   {
    "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/options/articles/goldman-acquires-neos-investments-gain-152500520.html",
-   "source": "Zacks",
-   "summary": "GS's NEOS acquisition expands its options-based income ETF lineup, but can the deal drive sustained asset inflows and higher recurring management fees?",
-   "title": "Goldman Acquires NEOS Investments: Can It Gain Ground in Active ETFs?"
+   "link": "https://finance.yahoo.com/video/ai-is-starting-to-take-american-jobs-goldman-sachs-152542892.html",
+   "source": "Yahoo Finance Video",
+   "summary": "A new report from Goldman Sachs (GS) indicates that AI may be starting to take American jobs.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look at the data.",
+   "title": "AI is starting to take American jobs: Goldman Sachs"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9148e129d5d4",
+  "digest": "8ddd70973eca",
   "items": [
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/ai-is-starting-to-take-american-jobs-goldman-sachs-152542892.html",
-    "plain": "Goldman Sachs published a report saying that artificial intelligence may be starting to take American jobs.",
-    "source": "Yahoo Finance Video",
-    "summary": "A new report from Goldman Sachs (GS) indicates that AI may be starting to take American jobs.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look at the data.",
+    "date": "2026-12-04",
+    "link": "https://www.tikr.com/blog/micron-has-slid-since-its-june-high-why-goldman-sachs-finally-sees-45-upside?ref=yahoofinance&tlnk=yf-261204-82495mjx",
+    "plain": "Goldman Sachs upgraded its rating on Micron to buy and adjusted its target price.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysGoldman Sachs upgraded Micron to Buy from Neutral on Dec. 3 and cut its price target to $1,100 from $1,250, 45% above the Dec.",
     "tag": "neutral",
-    "title": "AI is starting to take American jobs: Goldman Sachs",
-    "why": "This is research data, not a direct business transaction."
+    "title": "Micron Has Slid Since Its June High: Why Goldman Sachs Finally Sees 45% Upside",
+    "why": "Rating changes are standard advisory work for the bank."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.tikr.com/blog/micron-soars-5-on-goldman-upgrade-analyst-sees-demand-holding-despite-a-reversal-in-investor-sentiment?ref=yahoofinance&tlnk=yf-261203-vvxw263c",
-    "plain": "Goldman Sachs upgraded its opinion on a technology company named Micron, which helped Micron's stock rise.",
+    "plain": "Micron stock rose after Goldman upgraded it, pointing to strong demand for computer memory chips.",
     "source": "TIKR",
     "summary": "Key TakeawaysMicron rose 5% after Goldman Sachs upgraded it to Buy and cut its price target to $1,100 from $1,250. Goldman sees tight DRAM supply through 2027 and resilient server demand, which Dell\u2019s record AI backlog backs up.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding \u201cDespite a Reversal in Investor Sentiment\u201d",
-    "why": "Shows analytical influence in the financial market."
+    "why": "Stock price movements do not directly change bank earnings."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/",
-    "plain": "Chip stocks are rising, and a new rating from analysts helped push the prices higher.",
+    "plain": "Chip stocks went up because a new analyst rating helped boost investor confidence.",
     "source": "Motley Fool",
     "summary": "Chip stocks are jumping, but a new rating is helping.",
     "tag": "neutral",
     "title": "Why Micron Stock Is Up Today",
-    "why": "Describes general market movement rather than Goldman's own business."
+    "why": "General market rises do not directly impact bank operations."
    },
    {
     "date": "2026-12-03",
     "link": "https://247wallst.com/investing/2026/12/03/sandisk-rallies-9-with-100-in-sight-is-sndk-the-best-value-in-tech-today/",
-    "plain": "SanDisk shares rallied with revenue growing quickly, though the low price might hide warning signs.",
+    "plain": "SanDisk shares rallied while trading at a low price compared to its earnings.",
     "source": "24/7 Wall St.",
     "summary": "SanDisk trades at the lowest multiple among memory stocks while revenue explodes, yet that bargain price might hide a warning. Does a cheap chip stock signal opportunity, or a market betting that peak earnings are already here?",
     "tag": "neutral",
     "title": "SanDisk Rallies 9% With $100 in Sight: Is SNDK the Best Value in Tech Today?",
-    "why": "This is about SanDisk, not Goldman Sachs."
+    "why": "This news is about another company, not Goldman Sachs."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-bets-etifs-private-markets-153500146.html",
-    "plain": "BlackRock is planning new funds to help everyday people invest in private markets and bring in fresh money.",
+    "plain": "BlackRock is betting on new funds to help everyday people invest in private markets.",
     "source": "Zacks",
     "summary": "BLK's proposed ETIFs could broaden retail access to private markets, attract fresh capital and strengthen its management fee mix.",
     "tag": "neutral",
     "title": "BlackRock Bets on ETIFs: Can Private Markets Fuel Further Growth?",
-    "why": "This news is about BlackRock, not Goldman Sachs."
+    "why": "This news is about a different financial firm."
    },
    {
     "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/options/articles/goldman-acquires-neos-investments-gain-152500520.html",
-    "plain": "Goldman Sachs bought NEOS Investments to expand its lineup of exchange traded funds and grow regular fee income.",
-    "source": "Zacks",
-    "summary": "GS's NEOS acquisition expands its options-based income ETF lineup, but can the deal drive sustained asset inflows and higher recurring management fees?",
-    "tag": "good",
-    "title": "Goldman Acquires NEOS Investments: Can It Gain Ground in Active ETFs?",
-    "why": "Expands product offerings and creates new fee revenue."
+    "link": "https://finance.yahoo.com/video/ai-is-starting-to-take-american-jobs-goldman-sachs-152542892.html",
+    "plain": "A new report from Goldman Sachs shows that artificial intelligence may be starting to replace American jobs.",
+    "source": "Yahoo Finance Video",
+    "summary": "A new report from Goldman Sachs (GS) indicates that AI may be starting to take American jobs.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look at the data.",
+    "tag": "neutral",
+    "title": "AI is starting to take American jobs: Goldman Sachs",
+    "why": "Publishing economic research builds industry reputation without immediate financial impact."
    }
   ],
-  "overview": "Goldman Sachs published a report about artificial intelligence and jobs, upgraded a technology company called Micron, and bought an investment firm named NEOS Investments to grow its fund products."
+  "overview": "Goldman Sachs changed its rating on a major chip company and released a new report about artificial intelligence taking jobs."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 1.272,
+  "beta": 1.285,
   "city": "New York",
   "country": "United States",
   "employees": 47500.0,

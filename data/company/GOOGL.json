@@ -61,118 +61,118 @@
  },
  "news": [
   {
-   "date": "2026-12-03",
-   "link": "https://www.tikr.com/blog/a-stark-warning-the-ai-debt-crisis-is-getting-worse-heres-who-falls-first?ref=yahoofinance&tlnk=yf-261203-mc8j3w32",
-   "source": "TIKR",
-   "summary": "Key TakeawaysThe cost of insuring CoreWeave\u2019s debt against default has hit 1,332 basis points, and bond investors expect Anthropic\u2019s debt to be rated junk. If borrowing costs keep rising, CoreWeave and Anthropic look first in line for trouble, with Oracle and SoftBank next.",
-   "title": "A Stark Warning: The \u201cAI Debt Crisis Is Getting Worse.\u201d Here\u2019s Who Falls First."
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html",
-   "source": "Insider Monkey",
-   "summary": "For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The rally since then has been based on broad runs across healthcare, industrials, consumer, and financials. One can certainly not ignore the technology segment, and it is such [\u2026]",
-   "title": "5 Best Dow Jones Stocks To Buy Right Now"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/",
-   "source": "Motley Fool",
-   "summary": "Alphabet's stock isn't as cheap as it appears.",
-   "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/",
-   "source": "Motley Fool",
-   "summary": "Berkshire's cash and Treasury bills are worth nearly double its stakes in four of its largest stock holdings combined.",
-   "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html",
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html",
    "source": "Simply Wall St.",
-   "summary": "Alphabet (NasdaqGS:GOOGL) plans to invest US$17b in a new Google data center campus in Georgia, announced in early December 2026. The project comes as Georgia officials debate a temporary pause on new data centers and expand oversight of large computing facilities. Google states it will fund its own grid upgrades and power supply for the campus to address energy and infrastructure concerns. The US$17b Georgia data center campus decision is worth weighing against the rest of our findings on...",
-   "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?"
+   "summary": "AI adoption is moving fast and policy makers are trying to catch up. The Trump AI task force has pushed major tech groups like Alphabet, Microsoft and Nvidia to bring in external auditors for their models by year end, which puts real scrutiny on the systems that run in big cloud environments. That focus on governance keeps attention on AI infrastructure providers. This article walks through three Canadian listed stocks linked to global cloud and AI platforms from this screener. The stocks...",
+   "title": "3 Canadian AI Stocks To Own In December 2026"
   },
   {
-   "date": "2026-12-03",
-   "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/",
-   "source": "24/7 Wall St.",
-   "summary": "Jim Cramer admits he doesn't care for one hot memory stock, even as a chart analyst makes the bullish case for it. His preference comes down to quality, and a looming Fed decision could test it.",
-   "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%"
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html",
+   "source": "Yahoo Finance",
+   "summary": "The panic in bitcoin continues.",
+   "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/",
+   "source": "Motley Fool",
+   "summary": "The consumer tech juggernaut is joining the AI race without the huge construction bills its rivals are paying.",
+   "title": "1 Stat That Makes Apple Hard to Ignore This December"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-saudi-095520518.html",
+   "source": "MT Newswires",
+   "summary": "Alphabet's (GOOG, GOOGL) Google has bought millions of dollars' worth of political violence insuranc",
+   "title": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.fool.com/investing/2026/12/04/elon-musk-just-delivered-some-very-good-news-for-spacex-stock-but-there-s-a-catch/",
+   "source": "Motley Fool",
+   "summary": "Two of SpaceX's biggest AI customers could pay it $48 billion annually.",
+   "title": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch."
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://stocktwits.com/news-articles/markets/equity/wulf-stock-slumps-4-overnight-anthropic-partner-tera-wulf-reportedly-looks-to-raise-5-b-in-bonds/cN54V0CR9rg",
+   "source": "Stocktwits",
+   "summary": "According to a Financial Times report citing people familiar with the matter, TeraWulf is looking to raise about $5 billion in bonds to build facilities in Kentucky.",
+   "title": "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9d624eb5242d",
+  "digest": "924564000c99",
   "items": [
    {
-    "date": "2026-12-03",
-    "link": "https://www.tikr.com/blog/a-stark-warning-the-ai-debt-crisis-is-getting-worse-heres-who-falls-first?ref=yahoofinance&tlnk=yf-261203-mc8j3w32",
-    "plain": "Rising borrowing costs create financial trouble for artificial intelligence companies.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysThe cost of insuring CoreWeave\u2019s debt against default has hit 1,332 basis points, and bond investors expect Anthropic\u2019s debt to be rated junk. If borrowing costs keep rising, CoreWeave and Anthropic look first in line for trouble, with Oracle and SoftBank next.",
-    "tag": "bad",
-    "title": "A Stark Warning: The \u201cAI Debt Crisis Is Getting Worse.\u201d Here\u2019s Who Falls First.",
-    "why": "Higher debt costs harm the overall artificial intelligence industry."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html",
-    "plain": "The Dow Jones stock index reached record highs with gains across multiple business sectors.",
-    "source": "Insider Monkey",
-    "summary": "For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The rally since then has been based on broad runs across healthcare, industrials, consumer, and financials. One can certainly not ignore the technology segment, and it is such [\u2026]",
-    "tag": "neutral",
-    "title": "5 Best Dow Jones Stocks To Buy Right Now",
-    "why": "General market growth does not directly impact Alphabet's business operations."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/",
-    "plain": "Financial analysts debate whether Alphabet shares are priced fairly.",
-    "source": "Motley Fool",
-    "summary": "Alphabet's stock isn't as cheap as it appears.",
-    "tag": "neutral",
-    "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
-    "why": "Opinions on share pricing do not affect everyday business operations."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/",
-    "plain": "Berkshire Hathaway holds a very large cash reserve for future leadership.",
-    "source": "Motley Fool",
-    "summary": "Berkshire's cash and Treasury bills are worth nearly double its stakes in four of its largest stock holdings combined.",
-    "tag": "neutral",
-    "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
-    "why": "Another company holding cash has no impact on Alphabet."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html",
-    "plain": "Alphabet is spending 17 billion dollars to build a new data center campus in Georgia.",
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html",
+    "plain": "A government task force is making Alphabet and other tech companies use outside auditors to check their artificial intelligence models.",
     "source": "Simply Wall St.",
-    "summary": "Alphabet (NasdaqGS:GOOGL) plans to invest US$17b in a new Google data center campus in Georgia, announced in early December 2026. The project comes as Georgia officials debate a temporary pause on new data centers and expand oversight of large computing facilities. Google states it will fund its own grid upgrades and power supply for the campus to address energy and infrastructure concerns. The US$17b Georgia data center campus decision is worth weighing against the rest of our findings on...",
+    "summary": "AI adoption is moving fast and policy makers are trying to catch up. The Trump AI task force has pushed major tech groups like Alphabet, Microsoft and Nvidia to bring in external auditors for their models by year end, which puts real scrutiny on the systems that run in big cloud environments. That focus on governance keeps attention on AI infrastructure providers. This article walks through three Canadian listed stocks linked to global cloud and AI platforms from this screener. The stocks...",
     "tag": "mixed",
-    "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?",
-    "why": "Large investments cost money but build future computing capacity."
+    "title": "3 Canadian AI Stocks To Own In December 2026",
+    "why": "It increases rules and oversight for artificial intelligence systems."
    },
    {
-    "date": "2026-12-03",
-    "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/",
-    "plain": "Media personalities discuss preferences for specific computer memory chip makers.",
-    "source": "24/7 Wall St.",
-    "summary": "Jim Cramer admits he doesn't care for one hot memory stock, even as a chart analyst makes the bullish case for it. His preference comes down to quality, and a looming Fed decision could test it.",
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html",
+    "plain": "",
+    "source": "Yahoo Finance",
+    "summary": "The panic in bitcoin continues.",
     "tag": "neutral",
-    "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-    "why": "Commentary on memory chip makers does not directly change Alphabet's business."
+    "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+    "why": ""
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "The consumer tech juggernaut is joining the AI race without the huge construction bills its rivals are paying.",
+    "tag": "neutral",
+    "title": "1 Stat That Makes Apple Hard to Ignore This December",
+    "why": ""
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-saudi-095520518.html",
+    "plain": "Alphabet bought millions of dollars in political violence insurance for its data centers in Saudi Arabia before refinancing.",
+    "source": "MT Newswires",
+    "summary": "Alphabet's (GOOG, GOOGL) Google has bought millions of dollars' worth of political violence insuranc",
+    "tag": "neutral",
+    "title": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing",
+    "why": "It protects company property from political risks."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.fool.com/investing/2026/12/04/elon-musk-just-delivered-some-very-good-news-for-spacex-stock-but-there-s-a-catch/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Two of SpaceX's biggest AI customers could pay it $48 billion annually.",
+    "tag": "neutral",
+    "title": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
+    "why": ""
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://stocktwits.com/news-articles/markets/equity/wulf-stock-slumps-4-overnight-anthropic-partner-tera-wulf-reportedly-looks-to-raise-5-b-in-bonds/cN54V0CR9rg",
+    "plain": "",
+    "source": "Stocktwits",
+    "summary": "According to a Financial Times report citing people familiar with the matter, TeraWulf is looking to raise about $5 billion in bonds to build facilities in Kentucky.",
+    "tag": "neutral",
+    "title": "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds",
+    "why": ""
    }
   ],
-  "overview": "Recent news discusses Alphabet spending billions on a new data center in Georgia while managing general tech industry trends."
+  "overview": "Alphabet is facing new rules for its artificial intelligence systems and is getting special insurance for its data centers in Saudi Arabia."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 1.226,
+  "beta": 1.197,
   "city": "Mountain View",
   "country": "United States",
   "employees": 204757.0,

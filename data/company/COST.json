@@ -109,11 +109,32 @@
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/economy/policy/articles/target-stock-leads-tariff-refund-071314939.html",
+   "source": "Simply Wall St.",
+   "summary": "Tariffs rarely make front-page headlines for long, yet the prospect of up to $31b in potential refunds has quietly turned import-heavy consumer and retail stocks into a live policy story. Cash that once went to Washington might end up back on corporate balance sheets, or not, depending on how the legal fight plays out. This piece unpacks that trade shock and walks through 3 stocks that sit closest to the action. The three import-heavy stocks covered below are only a small sample of the...",
+   "title": "Target Stock Leads A Tariff Refund Story Retail Investors May Want To Track"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html",
+   "source": "Zacks",
+   "summary": "COST's November sales climbed 11.9%, driven by strong comparable sales and digital growth, while WMT and BJ also delivered solid retail momentum.",
+   "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.tikr.com/blog/doordash-is-buying-instacarts-37-billion-of-orders-ubers-grocery-business-runs-at-about-15-billion?ref=yahoofinance&tlnk=yf-261204-cr366mmq",
+   "source": "TIKR",
+   "summary": "Key TakeawaysDoorDash is buying Instacart for $17 billion, adding $37. 2 billion of 2025 grocery and retail orders.",
+   "title": "DoorDash Is Buying Instacart\u2019s $37 Billion of Orders. Uber\u2019s Grocery Business Runs at About $15 Billion"
+  },
+  {
    "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/article/costco-is-cashing-in-on-americans-fear-of-an-ai-fueled-power-grid-catastrophe-154853822.html",
-   "source": "Yahoo Finance",
-   "summary": "Costco appears to be benefiting from a key consumer trend.",
-   "title": "Costco is cashing in on Americans' fear of an AI-fueled power-grid catastrophe"
+   "link": "https://www.barchart.com/story/news/9130012/as-nvidia-and-other-ai-stocks-bleed-red-for-2026-powerhouse-costco-stock-is-up-more-than-25",
+   "source": "Barchart",
+   "summary": "Costco\u2019s YTD gain stands in stark contrast to Nvidia and other AI stocks bleeding red in 2026, highlighting the retailer\u2019s resilience and investor appeal.",
+   "title": "As Nvidia and Other AI Stocks Bleed Red for 2026, Powerhouse Costco Stock Is Up More Than 25%"
   },
   {
    "date": "2026-12-03",
@@ -128,99 +149,78 @@
    "source": "Yahoo Finance Video",
    "summary": "Bitcoin is in free fall, Robinhood is getting drilled, and cybersecurity stocks are ripping after an NSA warning and a cryptic \"do not ignore this\" post from Cloudflare CEO Matthew Prince about AI's threat to encryption. Yahoo Finance Executive Editor Brian Sozzi calls it a new crypto winter with no obvious way out, then puts Jensen Huang on notice ahead of his live Senate hearing: a $300,000 Maybach and jokes about his two-week absence are not what Nvidia shareholders need.",
    "title": "A new crypto winter: bitcoin plunges on AI encryption fears"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html",
-   "source": "Zacks",
-   "summary": "COST's November sales jump 11.9% as competitive pricing, strong comparable sales across regions and rising digital demand reinforce its value-driven strategy.",
-   "title": "Costco's November Sales Surge as Its Value Strategy Pays Off"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
-   "source": "24/7 Wall St.",
-   "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing.",
-   "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting."
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-apos-strong-sales-160546959.html",
-   "source": "MT Newswires",
-   "summary": "Costco Wholesale (COST) is likely to continue gaining market share amid a price-sensitive backdrop,",
-   "title": "Costco Wholesale's Strong Sales to Support Share Gains, BofA Says"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "1b5d38462141",
+  "digest": "a4c8d314ff98",
   "items": [
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/article/costco-is-cashing-in-on-americans-fear-of-an-ai-fueled-power-grid-catastrophe-154853822.html",
-    "plain": "Costco is benefiting from a key consumer trend.",
-    "source": "Yahoo Finance",
-    "summary": "Costco appears to be benefiting from a key consumer trend.",
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/economy/policy/articles/target-stock-leads-tariff-refund-071314939.html",
+    "plain": "Import heavy retail stocks are watching a potential legal fight over billions in tax refunds on imported goods.",
+    "source": "Simply Wall St.",
+    "summary": "Tariffs rarely make front-page headlines for long, yet the prospect of up to $31b in potential refunds has quietly turned import-heavy consumer and retail stocks into a live policy story. Cash that once went to Washington might end up back on corporate balance sheets, or not, depending on how the legal fight plays out. This piece unpacks that trade shock and walks through 3 stocks that sit closest to the action. The three import-heavy stocks covered below are only a small sample of the...",
+    "tag": "neutral",
+    "title": "Target Stock Leads A Tariff Refund Story Retail Investors May Want To Track",
+    "why": "Refunds might return cash to companies, but the legal outcome is uncertain."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html",
+    "plain": "Costco reported that its sales jumped by nearly twelve percent in November due to strong online and store purchases.",
+    "source": "Zacks",
+    "summary": "COST's November sales climbed 11.9%, driven by strong comparable sales and digital growth, while WMT and BJ also delivered solid retail momentum.",
     "tag": "good",
-    "title": "Costco is cashing in on Americans' fear of an AI-fueled power-grid catastrophe",
-    "why": "It brings more customers and sales to the business."
+    "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
+    "why": "Higher sales mean more money coming into the business."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.tikr.com/blog/doordash-is-buying-instacarts-37-billion-of-orders-ubers-grocery-business-runs-at-about-15-billion?ref=yahoofinance&tlnk=yf-261204-cr366mmq",
+    "plain": "DoorDash is buying Instacart in a multi billion dollar deal involving grocery and retail orders.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysDoorDash is buying Instacart for $17 billion, adding $37. 2 billion of 2025 grocery and retail orders.",
+    "tag": "neutral",
+    "title": "DoorDash Is Buying Instacart\u2019s $37 Billion of Orders. Uber\u2019s Grocery Business Runs at About $15 Billion",
+    "why": "It shows big changes in the delivery market where some stores sell products."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.barchart.com/story/news/9130012/as-nvidia-and-other-ai-stocks-bleed-red-for-2026-powerhouse-costco-stock-is-up-more-than-25",
+    "plain": "Costco stock gained over twenty five percent while technology stocks dropped during the year.",
+    "source": "Barchart",
+    "summary": "Costco\u2019s YTD gain stands in stark contrast to Nvidia and other AI stocks bleeding red in 2026, highlighting the retailer\u2019s resilience and investor appeal.",
+    "tag": "neutral",
+    "title": "As Nvidia and Other AI Stocks Bleed Red for 2026, Powerhouse Costco Stock Is Up More Than 25%",
+    "why": "Stock price movement does not directly change everyday business operations."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.proactiveinvestors.com/companies/news/1102940/costco-sales-growth-accelerates-as-bank-of-america-raises-earnings-forecasts-1102940.html",
-    "plain": "Costco's sales growth sped up and a bank raised its profit expectations.",
+    "plain": "A major bank raised its profit expectations for Costco after strong sales growth in late 2026.",
     "source": "Proactive",
     "summary": "Bank of America has raised its earnings forecasts for Costco Wholesale Corporation (NASDAQ:COST, XETRA:CTO), the United States warehouse retailer, after stronger first-quarter sales growth and accelerating November trading. The bank reiterated its Buy rating and increased its financial 2027...",
     "tag": "good",
     "title": "Costco sales growth accelerates as Bank of America raises earnings forecasts",
-    "why": "Higher sales mean more money coming into the company."
+    "why": "Growing sales and higher profit expectations show the business is performing well."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/video/a-new-crypto-winter-bitcoin-plunges-on-ai-encryption-fears-171731597.html",
-    "plain": "Bitcoin dropped sharply and cybersecurity stocks rose following warnings about artificial intelligence.",
+    "plain": "Bitcoin and crypto values plunged following warnings about artificial intelligence threats to encryption.",
     "source": "Yahoo Finance Video",
     "summary": "Bitcoin is in free fall, Robinhood is getting drilled, and cybersecurity stocks are ripping after an NSA warning and a cryptic \"do not ignore this\" post from Cloudflare CEO Matthew Prince about AI's threat to encryption. Yahoo Finance Executive Editor Brian Sozzi calls it a new crypto winter with no obvious way out, then puts Jensen Huang on notice ahead of his live Senate hearing: a $300,000 Maybach and jokes about his two-week absence are not what Nvidia shareholders need.",
     "tag": "neutral",
     "title": "A new crypto winter: bitcoin plunges on AI encryption fears",
-    "why": "This news is about cryptocurrency and security, not Costco."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html",
-    "plain": "Costco sales jumped by eleven point nine percent in November.",
-    "source": "Zacks",
-    "summary": "COST's November sales jump 11.9% as competitive pricing, strong comparable sales across regions and rising digital demand reinforce its value-driven strategy.",
-    "tag": "good",
-    "title": "Costco's November Sales Surge as Its Value Strategy Pays Off",
-    "why": "Stronger sales and online demand help the business grow."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
-    "plain": "An investor named Michael Burry placed bets against several major company stocks.",
-    "source": "24/7 Wall St.",
-    "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing.",
-    "tag": "neutral",
-    "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting.",
-    "why": "The report does not discuss Costco's business operations."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-apos-strong-sales-160546959.html",
-    "plain": "A bank says Costco will likely keep winning more customers who care about prices.",
-    "source": "MT Newswires",
-    "summary": "Costco Wholesale (COST) is likely to continue gaining market share amid a price-sensitive backdrop,",
-    "tag": "good",
-    "title": "Costco Wholesale's Strong Sales to Support Share Gains, BofA Says",
-    "why": "Winning market share means beating competitors and growing sales."
+    "why": "Digital currency drops do not relate to Costco's warehouse retail business."
    }
   ],
-  "overview": "Recent news shows Costco experiencing strong sales growth and gaining market share as shoppers look for good value."
+  "overview": "Recent news shows Costco growing its sales significantly while analysts raise their profit forecasts for the company."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 0.852,
+  "beta": 0.823,
   "city": "Issaquah",
   "country": "United States",
   "employees": 355000.0,

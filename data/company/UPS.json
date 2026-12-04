@@ -210,9 +210,9 @@
   ],
   "overview": "UPS is making news as experts look at its earnings and holiday shipping updates. The company is trying to improve its delivery profits while handling busy holiday rush weeks."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 0.948,
+  "beta": 0.917,
   "city": "Atlanta",
   "country": "United States",
   "employees": 460000.0,
@@ -222,7 +222,7 @@
   "long_name": "United Parcel Service, Inc.",
   "low_52w": 91.56,
   "market_cap": 101435547648.0,
-  "pe": 22.953756,
+  "pe": 22.691427,
   "profit_margin": 0.0484,
   "quote_type": "EQUITY",
   "revenue": 91367997440.0,

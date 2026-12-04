@@ -102,11 +102,32 @@
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "link": "https://www.fool.com/investing/2026/12/04/worried-about-a-crash-these-3-dividend-kings-have-raised-their-payouts-through-every-recession-since-1980-here-s-why-i-d-buy-them-now/",
+   "source": "Motley Fool",
+   "summary": "Stock prices fall in a crash. These three companies have kept raising their dividends anyway.",
+   "title": "Worried About a Crash? These 3 Dividend Kings Have Raised Their Payouts Through Every Recession Since 1980. Here's Why I'd Buy Them Now."
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-elliott-turnaround-push-040502684.html",
+   "source": "Insider Monkey",
+   "summary": "PepsiCo, Inc. (NASDAQ:PEP) ranks tenth in our list of 10 Best Stocks to Buy for 2027 According to Billionaire Singer. Elliott Investment Management\u2019s November 16 filing gives investors a new view of billionaire Paul Singer\u2019s holdings ahead of 2027. Singer established the firm in 1977 after graduating from Harvard with a law degree. He continues [\u2026]",
+   "title": "PepsiCo (PEP): Elliott\u2019s Turnaround Push Faces a Profitability Test"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-lands-7-021511561.html",
+   "source": "Simply Wall St.",
+   "summary": "Coca-Cola (NYSE:KO) has signed a global beverage agreement with Regal Cinemas that will take effect across the circuit in 2027. The deal covers drinks poured at roughly 7,600 Regal screens worldwide, replacing PepsiCo as the primary fountain supplier. Regal patrons are expected to see Coca-Cola branded soft drinks and related beverages phased in as existing contracts roll into the new pact. The Regal partnership reshapes where Coca-Cola reaches moviegoers, and it also fits into broader...",
+   "title": "Coca-Cola (KO) Lands 7,600 Screen Cinema Pouring Deal Starting In 2027"
+  },
+  {
    "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\"",
-   "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin"
+   "link": "https://www.fool.com/investing/2026/12/03/this-dividend-king-pays-you-more-every-year-heres-what-10000-invested-in-2016-pays-today/",
+   "source": "Motley Fool",
+   "summary": "This stock's hefty 4.2% dividend yield will generate significant income over many years.",
+   "title": "This Dividend King Pays You More Every Year. Here's What $10,000 Invested in 2016 Pays Today."
   },
   {
    "date": "2026-12-03",
@@ -121,99 +142,78 @@
    "source": "TIKR",
    "summary": "Key TakeawaysEnterprise Products Partners yields 6. 4% and PepsiCo yields 4.",
    "title": "Enterprise Products or PepsiCo: The One Dividend Stock I\u2019d Hold for the Next 20 Years"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.trefis.com/stock/pep/articles/630883/why-is-everyone-ignoring-pepsico-s-high-cash-yield/2026-12-03",
-   "source": "Trefis",
-   "summary": "Should you own PepsiCo (PEP) for its cash? Over the past year it produced free cash flow worth about 5.4% of its stock market value, against 4.3% for the median S&P 500 company. Counting its sizable debt, the yield is closer to 4.5%. A yield that high means either the stock is on sale or the market expects the business to shrink, and PepsiCo's reported figures point to the first, while a cut profit outlook explains the doubt.",
-   "title": "Why Is Everyone Ignoring PepsiCo's High Cash Yield?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.just-drinks.com/news/coca-cola-takes-over-from-pepsico-as-regal-cinema-drinks-supplier/",
-   "source": "Just Drinks",
-   "summary": "Regal Global Entertainment said its tie-up with PepsiCo will conclude at the end of this month.",
-   "title": "Coca-Cola takes over from PepsiCo as Regal cinema drinks supplier"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.tikr.com/blog/michael-burry-is-shorting-coca-cola-on-expectation-of-measly-returns-its-price-mix-growth-is-already-slowing?ref=yahoofinance&tlnk=yf-261203-m5r9vvp5",
-   "source": "TIKR",
-   "summary": "Key TakeawaysMichael Burry says he\u2019s shorting Coca-Cola, Costco and other widely owned stocks he calls overvalued. Coca-Cola trades at 27x forward earnings, near its five-year high, while price/mix rose just 1% last quarter.",
-   "title": "Michael Burry Is Shorting Coca-Cola on Expectation of \u201cMeasly Returns.\u201d Its Price/Mix Growth Is Already Slowing"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "ef047891a6c0",
+  "digest": "ed2fec2a64af",
   "items": [
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\"",
+    "date": "2026-12-04",
+    "link": "https://www.fool.com/investing/2026/12/04/worried-about-a-crash-these-3-dividend-kings-have-raised-their-payouts-through-every-recession-since-1980-here-s-why-i-d-buy-them-now/",
+    "plain": "The company has consistently raised the cash rewards it gives to shareholders through every economic crash since 1980.",
+    "source": "Motley Fool",
+    "summary": "Stock prices fall in a crash. These three companies have kept raising their dividends anyway.",
+    "tag": "good",
+    "title": "Worried About a Crash? These 3 Dividend Kings Have Raised Their Payouts Through Every Recession Since 1980. Here's Why I'd Buy Them Now.",
+    "why": "Shows steady financial health and reliable cash generation over decades."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-elliott-turnaround-push-040502684.html",
+    "plain": "An investment firm's push for a turnaround at PepsiCo is facing a test of its profitability.",
+    "source": "Insider Monkey",
+    "summary": "PepsiCo, Inc. (NASDAQ:PEP) ranks tenth in our list of 10 Best Stocks to Buy for 2027 According to Billionaire Singer. Elliott Investment Management\u2019s November 16 filing gives investors a new view of billionaire Paul Singer\u2019s holdings ahead of 2027. Singer established the firm in 1977 after graduating from Harvard with a law degree. He continues [\u2026]",
     "tag": "neutral",
-    "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-    "why": ""
+    "title": "PepsiCo (PEP): Elliott\u2019s Turnaround Push Faces a Profitability Test",
+    "why": "It shows outside pressure to improve profits, but results are not yet clear."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-lands-7-021511561.html",
+    "plain": "Regal Cinemas replaced PepsiCo with Coca-Cola as its primary drink supplier across 7600 screens starting in 2027.",
+    "source": "Simply Wall St.",
+    "summary": "Coca-Cola (NYSE:KO) has signed a global beverage agreement with Regal Cinemas that will take effect across the circuit in 2027. The deal covers drinks poured at roughly 7,600 Regal screens worldwide, replacing PepsiCo as the primary fountain supplier. Regal patrons are expected to see Coca-Cola branded soft drinks and related beverages phased in as existing contracts roll into the new pact. The Regal partnership reshapes where Coca-Cola reaches moviegoers, and it also fits into broader...",
+    "tag": "bad",
+    "title": "Coca-Cola (KO) Lands 7,600 Screen Cinema Pouring Deal Starting In 2027",
+    "why": "PepsiCo loses a massive movie theater customer and future sales to a rival."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://www.fool.com/investing/2026/12/03/this-dividend-king-pays-you-more-every-year-heres-what-10000-invested-in-2016-pays-today/",
+    "plain": "The stock provides regular cash payments to shareholders that grow larger every year.",
+    "source": "Motley Fool",
+    "summary": "This stock's hefty 4.2% dividend yield will generate significant income over many years.",
+    "tag": "good",
+    "title": "This Dividend King Pays You More Every Year. Here's What $10,000 Invested in 2016 Pays Today.",
+    "why": "Demonstrates consistent returns for those who hold the company's shares."
    },
    {
     "date": "2026-12-03",
     "link": "https://247wallst.com/personal-finance/2026/12/03/a-4000-monthly-dividend-paycheck-that-grows-6-a-year-becomes-7160-after-10-years-heres-how-to-build-it/",
-    "plain": "",
+    "plain": "Articles discuss how rising cash payments from certain stocks can help protect investors from inflation over ten years.",
     "source": "24/7 Wall St.",
     "summary": "A $4,000 dividend check feels safe until inflation starts shrinking it. One yield tier keeps the paycheck rising while the other two quietly erode it, and the portfolio that wins may surprise you with how little it yields at first.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here\u2019s How to Build It",
-    "why": ""
+    "why": "Discusses general investment income strategies rather than specific company actions."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.tikr.com/blog/enterprise-products-or-pepsico-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261203-w2v9rwcr",
-    "plain": "An article compares holding PepsiCo stock for the next twenty years against another company based on how much money they pay out.",
+    "plain": "Financial articles compare the regular cash payouts of PepsiCo and another company.",
     "source": "TIKR",
     "summary": "Key TakeawaysEnterprise Products Partners yields 6. 4% and PepsiCo yields 4.",
     "tag": "neutral",
     "title": "Enterprise Products or PepsiCo: The One Dividend Stock I\u2019d Hold for the Next 20 Years",
-    "why": "This is a comparison article with no direct business impact."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.trefis.com/stock/pep/articles/630883/why-is-everyone-ignoring-pepsico-s-high-cash-yield/2026-12-03",
-    "plain": "An article discusses PepsiCo's strong cash generation compared to the typical company in the stock market.",
-    "source": "Trefis",
-    "summary": "Should you own PepsiCo (PEP) for its cash? Over the past year it produced free cash flow worth about 5.4% of its stock market value, against 4.3% for the median S&P 500 company. Counting its sizable debt, the yield is closer to 4.5%. A yield that high means either the stock is on sale or the market expects the business to shrink, and PepsiCo's reported figures point to the first, while a cut profit outlook explains the doubt.",
-    "tag": "good",
-    "title": "Why Is Everyone Ignoring PepsiCo's High Cash Yield?",
-    "why": "Generating high cash flow means the business is taking in plenty of money."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.just-drinks.com/news/coca-cola-takes-over-from-pepsico-as-regal-cinema-drinks-supplier/",
-    "plain": "Regal cinemas announced that its drink supply partnership with PepsiCo will end at the end of the month, switching to Coca-Cola instead.",
-    "source": "Just Drinks",
-    "summary": "Regal Global Entertainment said its tie-up with PepsiCo will conclude at the end of this month.",
-    "tag": "bad",
-    "title": "Coca-Cola takes over from PepsiCo as Regal cinema drinks supplier",
-    "why": "PepsiCo lost a major customer and venue for selling its drinks."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.tikr.com/blog/michael-burry-is-shorting-coca-cola-on-expectation-of-measly-returns-its-price-mix-growth-is-already-slowing?ref=yahoofinance&tlnk=yf-261203-m5r9vvp5",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysMichael Burry says he\u2019s shorting Coca-Cola, Costco and other widely owned stocks he calls overvalued. Coca-Cola trades at 27x forward earnings, near its five-year high, while price/mix rose just 1% last quarter.",
-    "tag": "good",
-    "title": "Michael Burry Is Shorting Coca-Cola on Expectation of \u201cMeasly Returns.\u201d Its Price/Mix Growth Is Already Slowing",
-    "why": ""
+    "why": "Merely compares payout percentages without new business developments."
    }
   ],
-  "overview": "Recent news discusses PepsiCo's cash earnings relative to other companies, a comparison of long term holding options, and the loss of a major drink supplier contract."
+  "overview": "Recent news highlights PepsiCo's long history of increasing cash payments to shareholders and a major business loss to a competitor."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 0.321,
+  "beta": 0.305,
   "city": "Purchase",
   "country": "United States",
   "employees": 306000.0,
@@ -223,7 +223,7 @@
   "long_name": "PepsiCo, Inc.",
   "low_52w": 123.47,
   "market_cap": 190116003840.0,
-  "pe": 17.548428,
+  "pe": 17.771975,
   "profit_margin": 0.11091,
   "quote_type": "EQUITY",
   "revenue": 98241003520.0,

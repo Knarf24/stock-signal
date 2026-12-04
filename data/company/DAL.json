@@ -77,6 +77,27 @@
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-could-benefit-031248651.html",
+   "source": "Simply Wall St.",
+   "summary": "Oil markets are caught between forecasts of future oversupply and near term price support from shipping risks, and that tug of war is creating an unusual moment for investors. If fuel trends become less of a swing factor, companies that rely heavily on energy could see their cost base feel more predictable, while others may lose pricing power. This article walks through three airlines from the Global Oil-Importing Airlines and Passenger Travel Beneficiaries screener that are closely tied to...",
+   "title": "3 Airline Stocks That Could Benefit Most From Lower Oil Prices"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/card-partnership-growth-require-action-011300325.html",
+   "source": "Simply Wall St.",
+   "summary": "Delta Air Lines highlighted that its partnership with American Express is expected to generate more than US$9b in remuneration this year, with management targeting US$10b annually and planning to expand into debit, buy now pay later, and high yield savings products starting in 2027. The push to turn loyalty members into users of a broader suite of financial tools signals Delta Air Lines is leaning on fee based, non ticket income as a meaningful contributor to profit alongside its core flying...",
+   "title": "Should Card Partnership Growth Require Action From Delta (DAL) Investors?"
+  },
+  {
+   "date": "2026-12-03",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-beats-214502694.html",
+   "source": "Zacks",
+   "summary": "Delta Air Lines (DAL) concluded the recent trading session at $84, signifying a +1.56% move from its prior day's close.",
+   "title": "Delta Air Lines (DAL) Beats Stock Market Upswing: What Investors Need to Know"
+  },
+  {
    "date": "2026-12-03",
    "link": "https://www.thestreet.com/travel/delta-air-lines-is-coming-back-to-singapore-yes-really",
    "source": "TheStreet",
@@ -96,33 +117,42 @@
    "source": "The Wall Street Journal",
    "summary": "There was one industry Warren Buffett just couldn\u2019t crack: airlines.",
    "title": "An Industry That Foiled Buffett: Airlines"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.trefis.com/stock/dal/articles/629927/bread-cooking-oil-flights-prices-most-likely-to-rise/2026-12-02",
-   "source": "Trefis",
-   "summary": "Today's big story: Why Is The Fed Worried About Inflation.",
-   "title": "Bread, Cooking Oil, Flights: Prices Most Likely To Rise"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.trefis.com/stock/aal/articles/630524/what-could-send-american-airlines-stock-higher/2026-12-02",
-   "source": "Trefis",
-   "summary": "If you own American Airlines stock or are weighing it, the question is what could lift it meaningfully from here. The shares closed at $12.59 on Tuesday, December 1, about 31% below their highest close of the past year. The hard part is that American is selling a lot more and keeping almost none of it. Sales rose about 19% from a year earlier in the quarter ended September, yet the airline still lost about $270 million. Its best chance of changing that sits at the front of the plane, and the que",
-   "title": "What Could Send American Airlines Stock Higher?"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.marketbeat.com/instant-alerts/event-delta-air-lines-eyes-new-financial-products-as-amex-partnership-nears-9-billion-payout-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "source": "MarketBeat",
-   "summary": "Delta Air Lines (NYSE:DAL) expects to receive more than $9 billion in remuneration from its American Express partnership this year and wants to introduce additional financial products starting in 2027, executives said at the Morgan Stanley Global Consumer & Retail conference. Dwight James, Delt",
-   "title": "Delta Air Lines Eyes New Financial Products as AmEx Partnership Nears $9 Billion Payout"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "3c7472c8b0e1",
+  "digest": "ce72bec1f007",
   "items": [
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-could-benefit-031248651.html",
+    "plain": "Lower oil prices could make fuel costs more predictable for airlines.",
+    "source": "Simply Wall St.",
+    "summary": "Oil markets are caught between forecasts of future oversupply and near term price support from shipping risks, and that tug of war is creating an unusual moment for investors. If fuel trends become less of a swing factor, companies that rely heavily on energy could see their cost base feel more predictable, while others may lose pricing power. This article walks through three airlines from the Global Oil-Importing Airlines and Passenger Travel Beneficiaries screener that are closely tied to...",
+    "tag": "good",
+    "title": "3 Airline Stocks That Could Benefit Most From Lower Oil Prices",
+    "why": "Lower fuel costs save the airline money on operations."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/card-partnership-growth-require-action-011300325.html",
+    "plain": "Delta expects its credit card partnership with American Express to make over nine billion dollars this year and plans to offer more financial products.",
+    "source": "Simply Wall St.",
+    "summary": "Delta Air Lines highlighted that its partnership with American Express is expected to generate more than US$9b in remuneration this year, with management targeting US$10b annually and planning to expand into debit, buy now pay later, and high yield savings products starting in 2027. The push to turn loyalty members into users of a broader suite of financial tools signals Delta Air Lines is leaning on fee based, non ticket income as a meaningful contributor to profit alongside its core flying...",
+    "tag": "good",
+    "title": "Should Card Partnership Growth Require Action From Delta (DAL) Investors?",
+    "why": "This brings in a lot of extra money beyond just flying."
+   },
+   {
+    "date": "2026-12-03",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-beats-214502694.html",
+    "plain": "Delta's share price went up by a small amount after a day of trading.",
+    "source": "Zacks",
+    "summary": "Delta Air Lines (DAL) concluded the recent trading session at $84, signifying a +1.56% move from its prior day's close.",
+    "tag": "neutral",
+    "title": "Delta Air Lines (DAL) Beats Stock Market Upswing: What Investors Need to Know",
+    "why": "Daily stock price changes do not change day-to-day business operations."
+   },
    {
     "date": "2026-12-03",
     "link": "https://www.thestreet.com/travel/delta-air-lines-is-coming-back-to-singapore-yes-really",
@@ -131,64 +161,34 @@
     "summary": "A new Delta route from Seattle to Singapore is set to launch in December 2026.",
     "tag": "good",
     "title": "Delta Air Lines is coming back to Singapore (yes, really)",
-    "why": "New flight routes help the airline bring in more money from travelers."
+    "why": "New routes attract more customers and bring in more ticket sales."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-drew-051414393.html",
-    "plain": "An investment office sold its Delta shares, even though Delta made record sales in the third quarter.",
+    "plain": "An investment firm sold all its shares in Delta while the airline reported high revenue and reduced its future earnings forecast.",
     "source": "Simply Wall St.",
     "summary": "Event driven interest in Delta Air Lines stock Delta Air Lines (DAL) drew fresh attention after Stanley Druckenmiller's Duquesne Family Office exited its position in the third quarter, even as the carrier reported record third quarter revenue and cut 2026 earnings guidance. At a share price of US$82.71, Delta Air Lines has given investors a 5.0% 90 day share price return and a 23.9% total shareholder return over one year, even though the stock has eased slightly over the past month as the...",
     "tag": "mixed",
     "title": "Delta Air Lines (DAL) Drew Fresh Attention, Is The Stock Already Fully Valued?",
-    "why": "High sales are positive, but lowering profit expectations causes concern."
+    "why": "Record revenue is great, but lower earnings forecasts suggest challenges ahead."
    },
    {
     "date": "2026-12-02",
     "link": "https://www.wsj.com/livecoverage/warren-buffett-dead/card/the-investment-that-foiled-buffett-airlines-ErKiN1z5s8vuGnRZHQtQ?siteid=yhoof2&yptr=yahoo",
-    "plain": "A famous investor named Warren Buffett found the airline industry very hard to succeed in.",
+    "plain": "A famous investor named Warren Buffett struggled to make money in the airline industry in the past.",
     "source": "The Wall Street Journal",
     "summary": "There was one industry Warren Buffett just couldn\u2019t crack: airlines.",
     "tag": "neutral",
     "title": "An Industry That Foiled Buffett: Airlines",
-    "why": "This is a general historical observation about the airline industry."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.trefis.com/stock/dal/articles/629927/bread-cooking-oil-flights-prices-most-likely-to-rise/2026-12-02",
-    "plain": "Flight prices are expected to rise along with other everyday costs like bread and cooking oil.",
-    "source": "Trefis",
-    "summary": "Today's big story: Why Is The Fed Worried About Inflation.",
-    "tag": "good",
-    "title": "Bread, Cooking Oil, Flights: Prices Most Likely To Rise",
-    "why": "Higher ticket prices can increase overall revenue for the airline."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.trefis.com/stock/aal/articles/630524/what-could-send-american-airlines-stock-higher/2026-12-02",
-    "plain": "American Airlines is selling much more, but keeping very little of that money as profit.",
-    "source": "Trefis",
-    "summary": "If you own American Airlines stock or are weighing it, the question is what could lift it meaningfully from here. The shares closed at $12.59 on Tuesday, December 1, about 31% below their highest close of the past year. The hard part is that American is selling a lot more and keeping almost none of it. Sales rose about 19% from a year earlier in the quarter ended September, yet the airline still lost about $270 million. Its best chance of changing that sits at the front of the plane, and the que",
-    "tag": "neutral",
-    "title": "What Could Send American Airlines Stock Higher?",
-    "why": "This news is about a different airline, not Delta."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.marketbeat.com/instant-alerts/event-delta-air-lines-eyes-new-financial-products-as-amex-partnership-nears-9-billion-payout-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "Delta expects over nine billion dollars from its American Express partnership and plans new financial products.",
-    "source": "MarketBeat",
-    "summary": "Delta Air Lines (NYSE:DAL) expects to receive more than $9 billion in remuneration from its American Express partnership this year and wants to introduce additional financial products starting in 2027, executives said at the Morgan Stanley Global Consumer & Retail conference. Dwight James, Delt",
-    "tag": "good",
-    "title": "Delta Air Lines Eyes New Financial Products as AmEx Partnership Nears $9 Billion Payout",
-    "why": "Extra money from partnerships and new products boosts company income."
+    "why": "This is a historical industry observation with no direct business impact today."
    }
   ],
-  "overview": "Delta is adding a new flight route to Singapore, expecting a huge payout from its credit card partner, and making plans for new financial products."
+  "overview": "Delta Air Lines is expanding its financial partnerships and launching a new flight route, while also managing changes in fuel costs and facing questions about its future earnings."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 1.421,
+  "beta": 1.393,
   "city": "Atlanta",
   "country": "United States",
   "employees": 100000.0,

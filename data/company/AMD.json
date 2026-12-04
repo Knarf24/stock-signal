@@ -20,118 +20,118 @@
  },
  "news": [
   {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.\n\n0:00 \u2013 What we learned from Jensen's three-hour Senate hearing1:39 \u2013 Sozzi: \"This is not Nvidia six months ago\"3:32 \u2013 Two disconnects: \"we moved too fast\" and know-your-customer rules4:31 \u2013 The security clearance Jensen didn't disclose6:01 \u2013 Not reading the room: the GTC \"sorry I was gone\" joke8:07 \u2013",
-   "title": "Jensen's rough Senate hearing: What it means for Nvidia stock"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
-   "source": "Reuters",
-   "summary": "By Noel Randewich and Shashwat Chauhan Dec 3 (Reuters) - US stocks ended mixed on Thursday, as cybersecurity shares rose due to worries about encryption, while Nvidia dipped after CEO Jensen Huang",
-   "title": "Wall Street ends mixed after US senators grill Nvidia CEO"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
-   "source": "Simply Wall St.",
-   "summary": "Advanced Micro Devices has been on a powerful multi year run in the market, and the question now is whether the cash the business can produce really lines up with where the stock trades today. Over the past 3 years, AMD has delivered a share price gain of about 292%, which puts a lot of faith in the company\u2019s future cash generation under the microscope. Fresh partnerships around AI hardware and infrastructure, from collaborations with OpenAI and HPE to design wins in areas like autonomous...",
-   "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Following Nvidia (NVDA) CEO Jensen Huang's three-and-a-half-hour Senate Banking Committee hearing, the Yahoo Finance team hits the set to share their main takeaways.\n\nThe panel includes Yahoo Finance Executive Editor Brian Sozzi, \"The 8:30\" Hosts Julie Hyman, Pras Subramanian, and Jake Conley, and Senior Business Reporter Brooke DiPalma.",
-   "title": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/-flash-heard-encryption-worries-drive-a-rally-for-defenders-DHDXcjIkbtDxzBpRAHKh?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "An urgent warning that existing encryption standards are under threat is boosting stocks of companies that could benefit from the needed defense, including \u201cpicks and shovels\u201d for building it.",
-   "title": "\u26a1Flash Heard: Encryption Worries Drive a Rally for Defenders"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
    "source": "Yahoo Finance",
-   "summary": "Nvidia stock fell 3% ahead of CEO Jensen Huang questioning on Capitol Hill.",
-   "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies"
+   "summary": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors awaited November jobs data.",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/",
+   "source": "24/7 Wall St.",
+   "summary": "Nvidia is down 3.5% before the bell and Broadcom, Oracle and AMD are falling with it after The Wall Street Journal reported that OpenAI's annualized revenue stalled at $50 billion. Here is who sells to OpenAI, how far each stock has dropped, and what Nvidia's past declines show.",
+   "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI\u2019s Revenue Stalled at $50 Billion"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- Global AI chip stocks fell on Friday after the Wall Street Journal reported that OpenAI\u2019s annualised revenue has stalled at about $50 billion, nearly 20% below its internal target, deepening doubts over whether the biggest buyer of AI computing can fund its spending plans.",
+   "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+   "source": "Reuters",
+   "summary": "Dec 4 (Reuters) - Nasdaq 100 futures dropped more than 2% on Friday as doubts about the strength of the AI trade resurfaced, pushing investors to the sidelines ahead of a November jobs report that",
+   "title": "Wall St futures retreat as OpenAI report rekindles AI concerns"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW",
+   "source": "Stocktwits",
+   "summary": "OpenAI has reportedly struggled to increase its revenue in part due to the lackluster debut of its latest model, GPT-6.2, The Wall Street Journal reported.",
+   "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.tikr.com/blog/opinion-oracles-abilene-ai-data-center-will-earn-nothing-just-10-11-billion-a-year-on-a-70-billion-build-per-ed-zitron?ref=yahoofinance&tlnk=yf-261204-p43vfg2x",
+   "source": "TIKR",
+   "summary": "Key TakeawaysEd Zitron estimates Oracle\u2019s Abilene campus will bring in $10 billion to $11 billion of revenue a year on a build he puts at about $70 billion. At Oracle\u2019s targeted 30% to 40% adjusted gross margin for AI infrastructure, that\u2019s roughly $3 billion to $4 billion of gross profit a year.",
+   "title": "Opinion: Oracle\u2019s Abilene AI Data Center Will Earn \u201cNothing\u201d, Just 10-11 Billion a Year on a $70 Billion Build, per Ed Zitron"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "5e4de7f38835",
+  "digest": "d3b4e79062fb",
   "items": [
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
-    "plain": "Nvidia's leader spent three hours answering questions from senators.",
-    "source": "Yahoo Finance Video",
-    "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.\n\n0:00 \u2013 What we learned from Jensen's three-hour Senate hearing1:39 \u2013 Sozzi: \"This is not Nvidia six months ago\"3:32 \u2013 Two disconnects: \"we moved too fast\" and know-your-customer rules4:31 \u2013 The security clearance Jensen didn't disclose6:01 \u2013 Not reading the room: the GTC \"sorry I was gone\" joke8:07 \u2013",
-    "tag": "neutral",
-    "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-    "why": "It shows political attention, but does not directly change operations."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
-    "plain": "The stock market finished the day mixed after senators questioned the head of Nvidia.",
-    "source": "Reuters",
-    "summary": "By Noel Randewich and Shashwat Chauhan Dec 3 (Reuters) - US stocks ended mixed on Thursday, as cybersecurity shares rose due to worries about encryption, while Nvidia dipped after CEO Jensen Huang",
-    "tag": "neutral",
-    "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-    "why": "This is a general market reaction, not a direct business change."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
-    "plain": "AMD grew its share price greatly over three years, while making new partnerships for artificial intelligence hardware.",
-    "source": "Simply Wall St.",
-    "summary": "Advanced Micro Devices has been on a powerful multi year run in the market, and the question now is whether the cash the business can produce really lines up with where the stock trades today. Over the past 3 years, AMD has delivered a share price gain of about 292%, which puts a lot of faith in the company\u2019s future cash generation under the microscope. Fresh partnerships around AI hardware and infrastructure, from collaborations with OpenAI and HPE to design wins in areas like autonomous...",
-    "tag": "good",
-    "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-    "why": "New partnerships and market growth strengthen the company's business position."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html",
-    "plain": "Financial commentators discussed the main lessons from a long Senate hearing involving Nvidia's leader.",
-    "source": "Yahoo Finance Video",
-    "summary": "Following Nvidia (NVDA) CEO Jensen Huang's three-and-a-half-hour Senate Banking Committee hearing, the Yahoo Finance team hits the set to share their main takeaways.\n\nThe panel includes Yahoo Finance Executive Editor Brian Sozzi, \"The 8:30\" Hosts Julie Hyman, Pras Subramanian, and Jake Conley, and Senior Business Reporter Brooke DiPalma.",
-    "tag": "neutral",
-    "title": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill",
-    "why": "This is commentary on a political event rather than a business action."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/-flash-heard-encryption-worries-drive-a-rally-for-defenders-DHDXcjIkbtDxzBpRAHKh?siteid=yhoof2&yptr=yahoo",
-    "plain": "Worries about encryption standards caused security and defense company stocks to rise.",
-    "source": "The Wall Street Journal",
-    "summary": "An urgent warning that existing encryption standards are under threat is boosting stocks of companies that could benefit from the needed defense, including \u201cpicks and shovels\u201d for building it.",
-    "tag": "neutral",
-    "title": "\u26a1Flash Heard: Encryption Worries Drive a Rally for Defenders",
-    "why": "This affects security companies rather than chip makers like AMD."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
-    "plain": "Nvidia stock trimmed its losses while other chip companies saw their stocks rally.",
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+    "plain": "Stock markets fell as a report about OpenAI brought back worries about artificial intelligence.",
     "source": "Yahoo Finance",
-    "summary": "Nvidia stock fell 3% ahead of CEO Jensen Huang questioning on Capitol Hill.",
-    "tag": "good",
-    "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
-    "why": "A general rise in the chip sector helps the broader industry environment."
+    "summary": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors awaited November jobs data.",
+    "tag": "neutral",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+    "why": "General market news does not directly change the company's business operations."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/",
+    "plain": "AMD stock fell after reports that OpenAI, a major artificial intelligence buyer, saw its revenue stall.",
+    "source": "24/7 Wall St.",
+    "summary": "Nvidia is down 3.5% before the bell and Broadcom, Oracle and AMD are falling with it after The Wall Street Journal reported that OpenAI's annualized revenue stalled at $50 billion. Here is who sells to OpenAI, how far each stock has dropped, and what Nvidia's past declines show.",
+    "tag": "bad",
+    "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI\u2019s Revenue Stalled at $50 Billion",
+    "why": "Slowing revenue for a top buyer can mean lower future chip sales."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+    "plain": "Global artificial intelligence chip stocks dropped because OpenAI made less money than expected.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- Global AI chip stocks fell on Friday after the Wall Street Journal reported that OpenAI\u2019s annualised revenue has stalled at about $50 billion, nearly 20% below its internal target, deepening doubts over whether the biggest buyer of AI computing can fund its spending plans.",
+    "tag": "bad",
+    "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+    "why": "Lower revenue for big customers reduces their ability to buy hardware."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+    "plain": "Stock futures dropped as doubts about the artificial intelligence market grew before a jobs report.",
+    "source": "Reuters",
+    "summary": "Dec 4 (Reuters) - Nasdaq 100 futures dropped more than 2% on Friday as doubts about the strength of the AI trade resurfaced, pushing investors to the sidelines ahead of a November jobs report that",
+    "tag": "neutral",
+    "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
+    "why": "Broader market concerns do not change the company's daily business operations."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW",
+    "plain": "Several company stocks dropped because OpenAI struggled to increase sales due to a new model.",
+    "source": "Stocktwits",
+    "summary": "OpenAI has reportedly struggled to increase its revenue in part due to the lackluster debut of its latest model, GPT-6.2, The Wall Street Journal reported.",
+    "tag": "bad",
+    "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+    "why": "Customer sales struggles can reduce demand for new chips."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.tikr.com/blog/opinion-oracles-abilene-ai-data-center-will-earn-nothing-just-10-11-billion-a-year-on-a-70-billion-build-per-ed-zitron?ref=yahoofinance&tlnk=yf-261204-p43vfg2x",
+    "plain": "An analyst estimated that a large artificial intelligence data center project will bring in low returns.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysEd Zitron estimates Oracle\u2019s Abilene campus will bring in $10 billion to $11 billion of revenue a year on a build he puts at about $70 billion. At Oracle\u2019s targeted 30% to 40% adjusted gross margin for AI infrastructure, that\u2019s roughly $3 billion to $4 billion of gross profit a year.",
+    "tag": "mixed",
+    "title": "Opinion: Oracle\u2019s Abilene AI Data Center Will Earn \u201cNothing\u201d, Just 10-11 Billion a Year on a $70 Billion Build, per Ed Zitron",
+    "why": "High costs and lower returns could slow down future data center building."
    }
   ],
-  "overview": "Recent news focuses mostly on a Senate hearing involving Nvidia's leader, while AMD continues to see strong market growth driven by new artificial intelligence partnerships."
+  "overview": "Recent news reports that AMD shares fell alongside other chip companies after a report said a major artificial intelligence buyer missed its revenue targets, raising worries about future spending."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 2.542,
+  "beta": 2.573,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 31000.0,

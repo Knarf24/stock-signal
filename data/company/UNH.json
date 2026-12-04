@@ -101,6 +101,13 @@
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "link": "https://www.tikr.com/blog/the-3-highest-yielding-dividend-stocks-among-ken-fishers-top-holdings-3?ref=yahoofinancedividend&tlnk=yf-261204-xvxf5fqm",
+   "source": "TIKR",
+   "summary": "Key TakeawaysFisher Investments\u2019 13F for the quarter ended Sept. 30 shows that ExxonMobil, Morgan Stanley and UnitedHealth have the highest yields among its positions of 1% or more, at 2.",
+   "title": "The 3 Highest-Yielding Dividend Stocks Among Ken Fisher\u2019s Top Holdings"
+  },
+  {
    "date": "2026-12-03",
    "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-group-unh-grabbing-hedge-212913015.html",
    "source": "Insider Monkey",
@@ -134,85 +141,78 @@
    "source": "The Fly",
    "summary": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
    "title": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://247wallst.com/investing/2026/12/03/wes-moss-explains-how-one-stock-can-sink-the-dow-on-a-good-market-day/",
-   "source": "24/7 Wall St.",
-   "summary": "The Dow dropped hard while the broader market barely flinched, and one company explained about half the damage. Wes Moss says the quirk behind that gap could change how retirees read every market headline.",
-   "title": "Wes Moss Explains How One Stock Can Sink the Dow on a Good Market Day"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "e15d70a4f4e7",
+  "digest": "b6a02bc66786",
   "items": [
+   {
+    "date": "2026-12-04",
+    "link": "https://www.tikr.com/blog/the-3-highest-yielding-dividend-stocks-among-ken-fishers-top-holdings-3?ref=yahoofinancedividend&tlnk=yf-261204-xvxf5fqm",
+    "plain": "UnitedHealth is listed as one of the highest-yielding dividend stocks in a large investment firm portfolio.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysFisher Investments\u2019 13F for the quarter ended Sept. 30 shows that ExxonMobil, Morgan Stanley and UnitedHealth have the highest yields among its positions of 1% or more, at 2.",
+    "tag": "neutral",
+    "title": "The 3 Highest-Yielding Dividend Stocks Among Ken Fisher\u2019s Top Holdings",
+    "why": "It shows large investors hold the stock, but does not directly change business operations."
+   },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-group-unh-grabbing-hedge-212913015.html",
-    "plain": "UnitedHealth ranked high on a list of large stocks that professional investment funds are paying attention to.",
+    "plain": "UnitedHealth was ranked among the top stocks to own in a prominent market index.",
     "source": "Insider Monkey",
     "summary": "We just published the list of the 10 Best Dow Jones Stocks To Buy Right Now and UnitedHealth Group Inc. (NYSE:UNH) ranked 8th on this list. For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The rally since [\u2026]",
-    "tag": "good",
+    "tag": "neutral",
     "title": "UnitedHealth Group (UNH) Grabbing Hedge Funds\u2019 Attention Amid Broader Down Jones Rally",
-    "why": "Higher attention can bring more money into the company."
+    "why": "Being on a popular stock list does not change day to day business."
    },
    {
     "date": "2026-12-03",
     "link": "https://247wallst.com/investing/2026/12/03/the-dow-is-up-6-5-in-7-days-while-nvidia-drags-tech-down/",
-    "plain": "A major stock market index that includes UnitedHealth has been rising for several days in a row.",
+    "plain": "The wider stock market index containing large companies has experienced a winning streak.",
     "source": "24/7 Wall St.",
     "summary": "The Dow just strung together its longest winning streak in over a year while the Nasdaq slid and Nvidia lost $120 billion in a day. A jobs report and a Fed decision could decide whether blue chips keep leading.",
     "tag": "neutral",
     "title": "The Dow Is Up 6.5% in 7 Days While Nvidia Drags Tech Down",
-    "why": "General market trends do not directly change day to day operations."
+    "why": "General market trends affect many companies equally without specific operational impact."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.healthcaredive.com/news/unitedhealthcare-limits-coverage-changes-speeds-payment-noel-pledge/876187/",
-    "plain": "The company promised to make fewer coverage changes and pay doctors faster next year to improve relationships.",
+    "plain": "UnitedHealth promised to change coverage rules and pay doctors faster next year to improve relations.",
     "source": "Healthcare Dive",
     "summary": "The changes, announced by CEO Tim Noel at a healthcare conference Wednesday, come as the insurance juggernaut works to improve its often acrimonious relationship with clinicians.",
     "tag": "good",
     "title": "UnitedHealthcare pledges fewer coverage changes, faster doctor payments in 2027",
-    "why": "Better relationships with doctors can make business run smoother."
+    "why": "Better relationships with doctors can make the healthcare network run more smoothly."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/healthcare/articles/raymond-james-bullish-unitedhealth-humana-145129256.html",
-    "plain": "Financial analysts updated their rating on UnitedHealth stock following a drop in share prices caused by new policies.",
+    "plain": "An investment firm upgraded its rating on UnitedHealth stock following recent price drops.",
     "source": "Investing.com",
     "summary": "Investing.com -- Raymond James upgraded UnitedHealth Group and Humana to Strong Buy from Outperform in a note Thursday, saying the recent policy-driven sell-off in managed care stocks offers a compelling entry point.",
     "tag": "neutral",
     "title": "Raymond James bullish on UnitedHealth, Humana after pullback",
-    "why": "Analyst ratings reflect stock prices rather than daily business operations."
+    "why": "Analyst ratings reflect stock opinions rather than direct company business changes."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/markets/stocks/articles/micron-upgraded-instacart-downgraded-wall-143705030.html",
-    "plain": "Wall Street analysts shared various rating updates for multiple companies, including upgrades and downgrades.",
+    "plain": "Wall Street analysts shared various rating updates on different companies.",
     "source": "The Fly",
     "summary": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
     "tag": "neutral",
     "title": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
-    "why": "This is general commentary about other companies without business impact."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://247wallst.com/investing/2026/12/03/wes-moss-explains-how-one-stock-can-sink-the-dow-on-a-good-market-day/",
-    "plain": "Market commentators discussed how the movement of a single stock can heavily impact the wider stock market index.",
-    "source": "24/7 Wall St.",
-    "summary": "The Dow dropped hard while the broader market barely flinched, and one company explained about half the damage. Wes Moss says the quirk behind that gap could change how retirees read every market headline.",
-    "tag": "neutral",
-    "title": "Wes Moss Explains How One Stock Can Sink the Dow on a Good Market Day",
-    "why": "It discusses market math rather than company business operations."
+    "why": "General analyst commentary does not impact the company's daily business operations."
    }
   ],
-  "overview": "UnitedHealth is being noticed by professional investors as the stock market rises and plans fewer insurance rule changes."
+  "overview": "Recent news highlights UnitedHealth being chosen by large investors and plans to improve relationships with doctors by changing its policies."
  },
- "news_fetched": "2026-12-03",
+ "news_fetched": "2026-12-04",
  "profile": {
-  "beta": 0.52,
+  "beta": 0.557,
   "city": "Eden Prairie",
   "country": "United States",
   "employees": 390000.0,
@@ -222,7 +222,7 @@
   "long_name": "UnitedHealth Group Incorporated",
   "low_52w": 255.97,
   "market_cap": 325229314048.0,
-  "pe": 20.717464,
+  "pe": 20.506779,
   "profit_margin": 0.03529,
   "quote_type": "EQUITY",
   "revenue": 450059010048.0,
