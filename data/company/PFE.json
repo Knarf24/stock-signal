@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "link": "https://www.fool.com/investing/2026/12/04/where-will-biontech-be-in-5-years-its-bristol-myers-partnership-is-advancing-a-potential-cancer-blockbuster/",
+   "source": "Motley Fool",
+   "summary": "BioNTech\u2019s COVID windfall is fading.",
+   "title": "Where Will BioNTech Be in 5 Years? Its Bristol Myers Partnership Is Advancing a Potential Cancer Blockbuster"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.trefis.com/stock/pfe/articles/631373/what-is-the-biggest-threat-to-pfizer-stock-now/2026-12-04",
+   "source": "Trefis",
+   "summary": "If you own Pfizer stock, the past year has been kind to you. Counting dividends, it returned about 20%, and at Thursday's close the dividend alone came to about 6% of the share price a year. Holding on from here rests on two things about Pfizer itself. Its newer drugs, many of them from companies it bought, have to grow fast enough to make up for older drugs that are about to lose patent protection. And its cash has to keep paying that dividend while they do. The first is where things could go w",
+   "title": "What Is The Biggest Threat To Pfizer Stock Now?"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
+   "source": "BioPharma Dive",
+   "summary": "New results indicated Pfizer\u2019s next-generation pneumococcal vaccine might have an edge over Vaxcyte\u2019s in infants. Elsewhere, Incyte is eyeing a label expansion and GSK is testing whether\u00a0Shingrix might protect heart health.",
+   "title": "Vaxcyte data sparks investor angst; Ardelyx cuts staff"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stock-trades-above-110600421.html",
+   "source": "Zacks",
+   "summary": "LLY trades above its 50- and 200-day SMAs as booming obesity drug sales and pipeline progress fuel growth, but does its premium valuation warrant caution?",
+   "title": "Eli Lilly Stock Trades Above 50- and 200-Day SMAs: Buy, Sell or Hold?"
+  },
+  {
    "date": "2026-12-03",
    "link": "https://www.barrons.com/articles/pharma-stocks-drug-prices-704b62fc?siteid=yhoof2&yptr=yahoo",
    "source": "Barrons.com",
@@ -113,116 +141,88 @@
    "source": "Motley Fool",
    "summary": "The company\u2019s impending patent cliffs look priced in.",
    "title": "Could Pfizer Stock Double by 2031? Here's What It Would Take"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.tikr.com/blog/moderna-sinks-6-as-deutsche-bank-cuts-to-sell-sees-no-realistic-scenario-for-upside?ref=yahoofinance&tlnk=yf-261203-h935c4hj",
-   "source": "TIKR",
-   "summary": "Key TakeawaysModerna shares fell 6% today after Deutsche Bank cut the stock to Sell from Hold with a $175 target. Deutsche\u2019s call looks right: the Street\u2019s average target is already lower, and 2027 cash costs should far outrun revenue.",
-   "title": "Moderna Sinks 6% as Deutsche Bank Cuts to Sell, Sees No \u201cRealistic Scenario\u201d for Upside"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
-   "source": "24/7 Wall St.",
-   "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing.",
-   "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting."
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/healthcare/articles/fda-accepts-pfizers-filing-expanded-161700162.html",
-   "source": "Zacks",
-   "summary": "PFE's Litfulo filing for vitiligo wins FDA review, with a decision due in the second half of 2027 as the company eyes a competitive oral treatment market.",
-   "title": "FDA Accepts Pfizer's Filing for Expanded Use of Litfulo in Vitiligo"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/healthcare/articles/qulipta-ubrelvy-expand-abbvies-reach-161600031.html",
-   "source": "Zacks",
-   "summary": "ABBV's Qulipta and Ubrelvy top $2.2 billion in sales through September 2026. Could phase III results in menstrual migraine prevention extend their reach?",
-   "title": "Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "e11e63d0ec05",
+  "digest": "7de5db48dbf7",
   "items": [
+   {
+    "date": "2026-12-04",
+    "link": "https://www.fool.com/investing/2026/12/04/where-will-biontech-be-in-5-years-its-bristol-myers-partnership-is-advancing-a-potential-cancer-blockbuster/",
+    "plain": "BioNTech is advancing a potential cancer medicine with Bristol Myers, while its pandemic profits fade away.",
+    "source": "Motley Fool",
+    "summary": "BioNTech\u2019s COVID windfall is fading.",
+    "tag": "neutral",
+    "title": "Where Will BioNTech Be in 5 Years? Its Bristol Myers Partnership Is Advancing a Potential Cancer Blockbuster",
+    "why": "This news is about BioNTech, not Pfizer directly."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.trefis.com/stock/pfe/articles/631373/what-is-the-biggest-threat-to-pfizer-stock-now/2026-12-04",
+    "plain": "Pfizer's newer medicines must grow fast to replace older drugs losing their legal protections.",
+    "source": "Trefis",
+    "summary": "If you own Pfizer stock, the past year has been kind to you. Counting dividends, it returned about 20%, and at Thursday's close the dividend alone came to about 6% of the share price a year. Holding on from here rests on two things about Pfizer itself. Its newer drugs, many of them from companies it bought, have to grow fast enough to make up for older drugs that are about to lose patent protection. And its cash has to keep paying that dividend while they do. The first is where things could go w",
+    "tag": "mixed",
+    "title": "What Is The Biggest Threat To Pfizer Stock Now?",
+    "why": "New drug sales must offset losses from expiring patents."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
+    "plain": "New test results show Pfizer's next vaccine for infants might be better than a rival company's vaccine.",
+    "source": "BioPharma Dive",
+    "summary": "New results indicated Pfizer\u2019s next-generation pneumococcal vaccine might have an edge over Vaxcyte\u2019s in infants. Elsewhere, Incyte is eyeing a label expansion and GSK is testing whether\u00a0Shingrix might protect heart health.",
+    "tag": "good",
+    "title": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
+    "why": "Being better than competitors can help boost future sales."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stock-trades-above-110600421.html",
+    "plain": "Eli Lilly shares trade high due to strong sales of weight loss drugs.",
+    "source": "Zacks",
+    "summary": "LLY trades above its 50- and 200-day SMAs as booming obesity drug sales and pipeline progress fuel growth, but does its premium valuation warrant caution?",
+    "tag": "neutral",
+    "title": "Eli Lilly Stock Trades Above 50- and 200-Day SMAs: Buy, Sell or Hold?",
+    "why": "This headline discusses Eli Lilly instead of Pfizer."
+   },
    {
     "date": "2026-12-03",
     "link": "https://www.barrons.com/articles/pharma-stocks-drug-prices-704b62fc?siteid=yhoof2&yptr=yahoo",
-    "plain": "Lawmakers in Congress might investigate or propose new laws to lower the prices that drug companies can charge.",
+    "plain": "A political shift could bring new investigations or laws aimed at lowering prescription drug prices.",
     "source": "Barrons.com",
     "summary": "Democratic control of the next Congress could drive a renewed focus on drug prices, whether in the form of investigations or proposed legislation.",
     "tag": "bad",
     "title": "Why Pharma Stocks Might Not Get Another Break on Drug Prices",
-    "why": "Lower drug prices mean the company brings in less money."
+    "why": "Lower drug prices can reduce company earnings."
    },
    {
     "date": "2026-12-03",
     "link": "https://www.fool.com/investing/2026/12/03/could-pfizer-stock-double-by-2031-here-s-what-it-would-take/",
-    "plain": "The upcoming expiration of legal protections that stop others from copying Pfizer's medicines is already expected.",
+    "plain": "The coming expiration of Pfizer drug patents is already expected by the market.",
     "source": "Motley Fool",
     "summary": "The company\u2019s impending patent cliffs look priced in.",
     "tag": "neutral",
     "title": "Could Pfizer Stock Double by 2031? Here's What It Would Take",
-    "why": "Investors already expect the loss of exclusive sales."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.tikr.com/blog/moderna-sinks-6-as-deutsche-bank-cuts-to-sell-sees-no-realistic-scenario-for-upside?ref=yahoofinance&tlnk=yf-261203-h935c4hj",
-    "plain": "A bank downgraded a competitor because its future costs will be much higher than its sales.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysModerna shares fell 6% today after Deutsche Bank cut the stock to Sell from Hold with a $175 target. Deutsche\u2019s call looks right: the Street\u2019s average target is already lower, and 2027 cash costs should far outrun revenue.",
-    "tag": "neutral",
-    "title": "Moderna Sinks 6% as Deutsche Bank Cuts to Sell, Sees No \u201cRealistic Scenario\u201d for Upside",
-    "why": "This news is about a rival company, not Pfizer."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
-    "plain": "An investor is betting that several well-known stocks will lose value during a market crash.",
-    "source": "24/7 Wall St.",
-    "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing.",
-    "tag": "neutral",
-    "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting.",
-    "why": "It discusses general market bets rather than Pfizer's business operations."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/healthcare/articles/fda-accepts-pfizers-filing-expanded-161700162.html",
-    "plain": "Health regulators agreed to review Pfizer's request to use its treatment called Litfulo for a skin condition.",
-    "source": "Zacks",
-    "summary": "PFE's Litfulo filing for vitiligo wins FDA review, with a decision due in the second half of 2027 as the company eyes a competitive oral treatment market.",
-    "tag": "good",
-    "title": "FDA Accepts Pfizer's Filing for Expanded Use of Litfulo in Vitiligo",
-    "why": "Approval could allow the company to sell its medicine to more patients."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/healthcare/articles/qulipta-ubrelvy-expand-abbvies-reach-161600031.html",
-    "plain": "A competing company is seeing high sales for its migraine treatments and testing them for new uses.",
-    "source": "Zacks",
-    "summary": "ABBV's Qulipta and Ubrelvy top $2.2 billion in sales through September 2026. Could phase III results in menstrual migraine prevention extend their reach?",
-    "tag": "neutral",
-    "title": "Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?",
-    "why": "This news is about a competitor's products, not Pfizer."
+    "why": "Expected challenges are already factored into views on the business."
    }
   ],
-  "overview": "Pfizer faces potential pressure on drug prices from Congress, while also working to get health regulators to approve a new use for one of its treatments."
+  "overview": "Pfizer faces challenges as older drugs lose patent protection, but new medicines and positive vaccine data offer potential growth."
  },
- "news_fetched": "2026-12-04",
+ "news_fetched": "2026-12-05",
  "profile": {
   "beta": 0.312,
   "city": "New York",
   "country": "United States",
   "employees": 75000.0,
-  "forward_pe": 9.589436,
+  "forward_pe": 9.772285,
   "high_52w": 31.44,
   "industry": "Drug Manufacturers - General",
   "long_name": "Pfizer Inc.",
   "low_52w": 23.62,
-  "market_cap": 161419853824.0,
-  "pe": 40.45714,
+  "market_cap": 164497784832.0,
+  "pe": 41.228573,
   "profit_margin": 0.06339,
   "quote_type": "EQUITY",
   "revenue": 63623999488.0,

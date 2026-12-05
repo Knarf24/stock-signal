@@ -102,127 +102,127 @@
  },
  "news": [
   {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/news/ford-carbon-monoxide-recall-renews-223112937.html",
-   "source": "Reuters",
-   "summary": "Dec 3 (Reuters) - Ford Motor\u2019s recall of nearly 800,000 sport utility vehicles because of a defect linked to two deaths has renewed scrutiny of whether the company moved quickly enough to address vehicle problems, safety advocates said on Thursday. The Detroit automaker said on Wednesday it \u200cwas recalling Bronco Sport and Escape SUVs globally over a faulty part that may allow carbon monoxide to enter the vehicle interior.",
-   "title": "Ford carbon monoxide recall renews safety questions, advocates say"
+   "date": "2026-12-04",
+   "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-dcbe767b?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "Find insight on Ford, BMW, Michelin and more in the latest Market Talks covering the auto and transport sector.",
+   "title": "Auto & Transport Roundup: Market Talk"
   },
   {
-   "date": "2026-12-03",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-stellantis-slides-as-ubs-downgrades-to-sell-on-cash-flow-doubts/",
-   "source": "Motley Fool",
-   "summary": "On Dec. 3, Stellantis shares dropped after UBS cut its rating and target, flagging weak cash generation ahead of a 2027 turnaround.",
-   "title": "Stock Market Today, Dec. 3: Stellantis Slides as UBS Downgrades to Sell on Cash Flow Doubts"
+   "date": "2026-12-04",
+   "link": "https://www.thestreet.com/automotive/ford-recall-800000-suvs-carbon-monoxide-hidden-threat",
+   "source": "TheStreet",
+   "summary": "Two popular Ford models are facing a serious safety issue that owners shouldn\u2019t ignore.",
+   "title": "Ford recalls 800,000 SUVs over dangerous hidden threat"
   },
   {
-   "date": "2026-12-03",
-   "link": "https://247wallst.com/investing/2026/12/03/ford-stock-just-had-its-worst-day-since-may-time-to-buy-the-dip/",
+   "date": "2026-12-04",
+   "link": "https://247wallst.com/investing/2026/12/04/morgan-stanleys-andrew-percoco-just-upgraded-rivian-on-r2-demand-heres-what-it-means-for-a-62-year-old-with-100000-in-rivian-stock/",
    "source": "24/7 Wall St.",
-   "summary": "A carbon monoxide recall with no fix until August 2027 hit Ford just as rate hike odds climbed past 90%. Cheap multiples and a fat dividend tempt bargain hunters, but one price level may decide who is right.",
-   "title": "Ford Stock Just Had Its Worst Day Since May. Time to Buy the Dip?"
+   "summary": "Morgan Stanley's most skeptical Rivian analyst just changed his tune, but the upgrade comes with a catch that leaves the stock leaning on a single SUV. What does that mean for retirees holding a big, battered position?",
+   "title": "Morgan Stanley\u2019s Andrew Percoco Just Upgraded Rivian on R2 Demand. Here\u2019s What It Means for a 62-Year-Old With $100,000 in Rivian Stock"
   },
   {
-   "date": "2026-12-03",
-   "link": "https://www.trefis.com/stock/f/articles/631122/why-is-ford-stock-falling/2026-12-03",
-   "source": "Trefis",
-   "summary": "Ford Motor stock fell 6.9% on Wednesday, December 2, while the S&P 500 ended the day flat. The drop came on the day Ford recalled about 704,000 SUVs over a carbon monoxide risk, one session after it said it would stop building cars at a plant in Germany. Other carmakers fell too, but Ford fell much further, and the stock now sits close to its lowest close of the past year.",
-   "title": "Why Is Ford Stock Falling?"
+   "date": "2026-12-04",
+   "link": "https://www.barchart.com/story/news/9145651/ford-is-having-a-terrible-run-this-month-why-2027-could-be-better-for-f-stock",
+   "source": "Barchart",
+   "summary": "Ford is having a dismal run this month and has extended its YTD losses to over 13%. However, it seems to have bottomed out near these levels and could rebound next year.",
+   "title": "Ford Is Having a Terrible Run This Month. Why 2027 Could Be Better for F Stock."
   },
   {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ford-motor-f-signaling-closing-181158733.html",
-   "source": "Simply Wall St.",
-   "summary": "Ford Motor (NYSE:F) plans to close its historic Cologne Niehl vehicle plant in Germany by 2028, ending nearly 100 years of production there. The shutdown is part of a broader overhaul of Ford's European operations in response to sustained losses, higher costs and intense competition. Management expects special charges of up to US$2.2b tied to the Cologne Niehl exit, including job cuts and related restructuring expenses. The planned closure of Ford's Cologne Niehl plant by 2028 is a key...",
-   "title": "What Is Ford Motor (F) Signaling By Closing Its Historic Cologne Plant?"
+   "date": "2026-12-04",
+   "link": "https://www.telegraph.co.uk/business/2026/12/04/tsunami-of-regulation-is-killing-europes-car-industry-warns/",
+   "source": "The Telegraph",
+   "summary": "Europe is killing its own automotive industry with a \u201ctsunami of regulation\u201d, the French car giant Renault has warned.",
+   "title": "\u2018Tsunami of regulation\u2019 is killing Europe\u2019s car industry, warns Renault boss"
   },
   {
-   "date": "2026-12-03",
-   "link": "https://www.fool.com/earnings/takeaways/2026/12/03/blue-bird-3-key-takeaways-for-long-term-investors/",
-   "source": "Motley Fool",
-   "summary": "Blue Bird's push into commercial vehicles could widen its market, but it remains to be seen whether that expansion outpaces near-term tariff and raw material pressure.",
-   "title": "Blue Bird: 3 Key Takeaways for Long-Term Investors"
+   "date": "2026-12-04",
+   "link": "https://uk.finance.yahoo.com/news/tsunami-regulation-killing-europe-car-172401606.html",
+   "source": "The Telegraph",
+   "summary": "Europe is killing its own automotive industry with a \u201ctsunami of regulation\u201d, the French car giant Renault has warned.",
+   "title": "\u2018Tsunami of regulation\u2019 is killing Europe\u2019s car industry, warns Renault boss"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "6bbfce178168",
+  "digest": "88ecb286dac0",
   "items": [
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/news/ford-carbon-monoxide-recall-renews-223112937.html",
-    "plain": "Ford recalled nearly 800,000 SUVs globally because a faulty part can let carbon monoxide enter the cabin.",
-    "source": "Reuters",
-    "summary": "Dec 3 (Reuters) - Ford Motor\u2019s recall of nearly 800,000 sport utility vehicles because of a defect linked to two deaths has renewed scrutiny of whether the company moved quickly enough to address vehicle problems, safety advocates said on Thursday. The Detroit automaker said on Wednesday it \u200cwas recalling Bronco Sport and Escape SUVs globally over a faulty part that may allow carbon monoxide to enter the vehicle interior.",
-    "tag": "bad",
-    "title": "Ford carbon monoxide recall renews safety questions, advocates say",
-    "why": "Safety defects harm the company reputation and cost money."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-stellantis-slides-as-ubs-downgrades-to-sell-on-cash-flow-doubts/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "On Dec. 3, Stellantis shares dropped after UBS cut its rating and target, flagging weak cash generation ahead of a 2027 turnaround.",
+    "date": "2026-12-04",
+    "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-dcbe767b?siteid=yhoof2&yptr=yahoo",
+    "plain": "Market discussions cover insights on Ford and other transport companies.",
+    "source": "The Wall Street Journal",
+    "summary": "Find insight on Ford, BMW, Michelin and more in the latest Market Talks covering the auto and transport sector.",
     "tag": "neutral",
-    "title": "Stock Market Today, Dec. 3: Stellantis Slides as UBS Downgrades to Sell on Cash Flow Doubts",
-    "why": ""
+    "title": "Auto & Transport Roundup: Market Talk",
+    "why": "It only provides general market commentary."
    },
    {
-    "date": "2026-12-03",
-    "link": "https://247wallst.com/investing/2026/12/03/ford-stock-just-had-its-worst-day-since-may-time-to-buy-the-dip/",
-    "plain": "",
+    "date": "2026-12-04",
+    "link": "https://www.thestreet.com/automotive/ford-recall-800000-suvs-carbon-monoxide-hidden-threat",
+    "plain": "Ford recalls 800,000 SUVs because of a serious safety issue.",
+    "source": "TheStreet",
+    "summary": "Two popular Ford models are facing a serious safety issue that owners shouldn\u2019t ignore.",
+    "tag": "bad",
+    "title": "Ford recalls 800,000 SUVs over dangerous hidden threat",
+    "why": "Vehicle safety issues can damage consumer trust and increase costs."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://247wallst.com/investing/2026/12/04/morgan-stanleys-andrew-percoco-just-upgraded-rivian-on-r2-demand-heres-what-it-means-for-a-62-year-old-with-100000-in-rivian-stock/",
+    "plain": "An analyst upgraded Rivian due to demand for its new SUV.",
     "source": "24/7 Wall St.",
-    "summary": "A carbon monoxide recall with no fix until August 2027 hit Ford just as rate hike odds climbed past 90%. Cheap multiples and a fat dividend tempt bargain hunters, but one price level may decide who is right.",
+    "summary": "Morgan Stanley's most skeptical Rivian analyst just changed his tune, but the upgrade comes with a catch that leaves the stock leaning on a single SUV. What does that mean for retirees holding a big, battered position?",
     "tag": "neutral",
-    "title": "Ford Stock Just Had Its Worst Day Since May. Time to Buy the Dip?",
-    "why": ""
+    "title": "Morgan Stanley\u2019s Andrew Percoco Just Upgraded Rivian on R2 Demand. Here\u2019s What It Means for a 62-Year-Old With $100,000 in Rivian Stock",
+    "why": "This news is about a competitor, not Ford."
    },
    {
-    "date": "2026-12-03",
-    "link": "https://www.trefis.com/stock/f/articles/631122/why-is-ford-stock-falling/2026-12-03",
-    "plain": "Ford recalled about 704,000 SUVs for carbon monoxide risks and announced the closure of a German factory.",
-    "source": "Trefis",
-    "summary": "Ford Motor stock fell 6.9% on Wednesday, December 2, while the S&P 500 ended the day flat. The drop came on the day Ford recalled about 704,000 SUVs over a carbon monoxide risk, one session after it said it would stop building cars at a plant in Germany. Other carmakers fell too, but Ford fell much further, and the stock now sits close to its lowest close of the past year.",
+    "date": "2026-12-04",
+    "link": "https://www.barchart.com/story/news/9145651/ford-is-having-a-terrible-run-this-month-why-2027-could-be-better-for-f-stock",
+    "plain": "Ford experienced a difficult month with ongoing losses in its stock price.",
+    "source": "Barchart",
+    "summary": "Ford is having a dismal run this month and has extended its YTD losses to over 13%. However, it seems to have bottomed out near these levels and could rebound next year.",
     "tag": "bad",
-    "title": "Why Is Ford Stock Falling?",
-    "why": "Recalls and factory shutdowns create high costs for the business."
+    "title": "Ford Is Having a Terrible Run This Month. Why 2027 Could Be Better for F Stock.",
+    "why": "Lower stock value reflects poor recent market performance."
    },
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ford-motor-f-signaling-closing-181158733.html",
-    "plain": "Ford plans to close its factory in Cologne, Germany, by 2028 to stop losing money in Europe.",
-    "source": "Simply Wall St.",
-    "summary": "Ford Motor (NYSE:F) plans to close its historic Cologne Niehl vehicle plant in Germany by 2028, ending nearly 100 years of production there. The shutdown is part of a broader overhaul of Ford's European operations in response to sustained losses, higher costs and intense competition. Management expects special charges of up to US$2.2b tied to the Cologne Niehl exit, including job cuts and related restructuring expenses. The planned closure of Ford's Cologne Niehl plant by 2028 is a key...",
-    "tag": "bad",
-    "title": "What Is Ford Motor (F) Signaling By Closing Its Historic Cologne Plant?",
-    "why": "Closing a major plant shows ongoing financial losses in Europe."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.fool.com/earnings/takeaways/2026/12/03/blue-bird-3-key-takeaways-for-long-term-investors/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Blue Bird's push into commercial vehicles could widen its market, but it remains to be seen whether that expansion outpaces near-term tariff and raw material pressure.",
+    "date": "2026-12-04",
+    "link": "https://www.telegraph.co.uk/business/2026/12/04/tsunami-of-regulation-is-killing-europes-car-industry-warns/",
+    "plain": "Renault warned that heavy regulations are hurting the European car industry.",
+    "source": "The Telegraph",
+    "summary": "Europe is killing its own automotive industry with a \u201ctsunami of regulation\u201d, the French car giant Renault has warned.",
     "tag": "neutral",
-    "title": "Blue Bird: 3 Key Takeaways for Long-Term Investors",
-    "why": ""
+    "title": "\u2018Tsunami of regulation\u2019 is killing Europe\u2019s car industry, warns Renault boss",
+    "why": "It is a general warning about European rules, not specific to Ford."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://uk.finance.yahoo.com/news/tsunami-regulation-killing-europe-car-172401606.html",
+    "plain": "Renault warned that heavy regulations are hurting the European car industry.",
+    "source": "The Telegraph",
+    "summary": "Europe is killing its own automotive industry with a \u201ctsunami of regulation\u201d, the French car giant Renault has warned.",
+    "tag": "neutral",
+    "title": "\u2018Tsunami of regulation\u2019 is killing Europe\u2019s car industry, warns Renault boss",
+    "why": "It is a general warning about European rules, not specific to Ford."
    }
   ],
-  "overview": "Ford is facing safety questions due to a major vehicle recall and is planning to close a historic plant in Germany to cut losses."
+  "overview": "Recent news about Ford includes market discussions, a major vehicle recall, and stock performance trends."
  },
- "news_fetched": "2026-12-04",
+ "news_fetched": "2026-12-05",
  "profile": {
   "beta": 1.883,
   "city": "Dearborn",
   "country": "United States",
   "employees": 169000.0,
-  "forward_pe": 6.0612226,
+  "forward_pe": 6.414615,
   "high_52w": 17.78,
   "industry": "Auto Manufacturers",
   "long_name": "Ford Motor Company",
   "low_52w": 11.05,
-  "market_cap": 45203222528.0,
+  "market_cap": 47838744576.0,
   "profit_margin": -0.041690003,
   "quote_type": "EQUITY",
   "revenue": 186965000192.0,

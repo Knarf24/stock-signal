@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "link": "https://www.tikr.com/blog/a-1500000-portfolio-in-hr-block-simon-property-and-dominion-pays-59295-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261204-q4gx2p8m",
+   "source": "TIKR",
+   "summary": "Key TakeawaysA $1. 5 million portfolio split evenly across H&R Block, Simon Property Group and Dominion Energy pays about $57,800 a year in dividends, or about $4,820 a month.",
+   "title": "A $1,500,000 Portfolio in H&R Block, Simon Property and Dominion Pays $57,810 a Year in Dividends. Here\u2019s What Happens if One Cuts"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/three-defensive-stocks-hedge-against-143637706.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- The strongest hedge against a choppy AI trade is sector diversification, not another technology stock. This trio spans healthcare, consumer staples, and utilities.",
+   "title": "Three defensive stocks to hedge against market volatility: AMGN, PEP, and NEE"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.trefis.com/stock/nee/articles/631446/do-nextera-s-dividends-make-up-for-its-lagging-stock/2026-12-04",
+   "source": "Trefis",
+   "summary": "NextEra Energy sells electricity, most of it through its Florida utility, and its dividend came to about 2.8% of the share price at the Thursday, December 3 close. Over the past five years, though, the share price has fallen far behind the stock market. So once every dividend is counted, how much do you think a five-year holder made.",
+   "title": "Do NextEra's Dividends Make Up For Its Lagging Stock?"
+  },
+  {
    "date": "2026-12-03",
    "link": "https://www.tikr.com/blog/ken-fisher-and-4-other-big-funds-sold-entergy-last-quarter-while-6-bought-whos-right?ref=yahoofinance&tlnk=yf-261203-5f8fj5g8",
    "source": "TIKR",
@@ -120,97 +141,76 @@
    "source": "TIKR",
    "summary": "Key TakeawaysCongress passed the Bipartisan American Affordability and Jobs Act on Dec. 1, speeding up permitting and making data centers pay for their own power.",
    "title": "Trump Calls Permitting Reform \u201ca Big Deal.\u201d That\u2019s Great News for GE Vernova"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-rises-market-214501047.html",
-   "source": "Zacks",
-   "summary": "NextEra Energy (NEE) closed at $87.47 in the latest trading session, marking a +2.03% move from the prior day.",
-   "title": "NextEra Energy (NEE) Rises As Market Takes a Dip: Key Facts"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.fool.com/investing/2026/12/02/3-utility-dividend-stocks-to-hold-through-market-volatility/",
-   "source": "Motley Fool",
-   "summary": "If you are worried about a bear market, consider buying reliable dividend-paying utilities like NextEra Energy.",
-   "title": "3 Utility Dividend Stocks to Hold Through Market Volatility"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://247wallst.com/investing/2026/12/02/congress-just-passed-a-major-permitting-overhaul-these-stocks-could-win/",
-   "source": "24/7 Wall St.",
-   "summary": "The House just cleared the widest federal permitting rewrite in years, and some grid stocks jumped before the final vote. Before you chase the rally, ask which companies the bill actually helps and which gains the market already booked.",
-   "title": "Congress Just Passed a Major Permitting Overhaul. These Stocks Could Win"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "465e06d1d4e0",
+  "digest": "eb62b6411880",
   "items": [
+   {
+    "date": "2026-12-04",
+    "link": "https://www.tikr.com/blog/a-1500000-portfolio-in-hr-block-simon-property-and-dominion-pays-59295-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261204-q4gx2p8m",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysA $1. 5 million portfolio split evenly across H&R Block, Simon Property Group and Dominion Energy pays about $57,800 a year in dividends, or about $4,820 a month.",
+    "tag": "bad",
+    "title": "A $1,500,000 Portfolio in H&R Block, Simon Property and Dominion Pays $57,810 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+    "why": ""
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/three-defensive-stocks-hedge-against-143637706.html",
+    "plain": "Financial analysts suggest NextEra Energy as a safe stock to help protect money when the wider market gets shaky.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- The strongest hedge against a choppy AI trade is sector diversification, not another technology stock. This trio spans healthcare, consumer staples, and utilities.",
+    "tag": "neutral",
+    "title": "Three defensive stocks to hedge against market volatility: AMGN, PEP, and NEE",
+    "why": "It shows steady demand, but does not directly change operations."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.trefis.com/stock/nee/articles/631446/do-nextera-s-dividends-make-up-for-its-lagging-stock/2026-12-04",
+    "plain": "NextEra sells electricity mostly in Florida and pays dividends, but its share price has grown slower than the broader market.",
+    "source": "Trefis",
+    "summary": "NextEra Energy sells electricity, most of it through its Florida utility, and its dividend came to about 2.8% of the share price at the Thursday, December 3 close. Over the past five years, though, the share price has fallen far behind the stock market. So once every dividend is counted, how much do you think a five-year holder made.",
+    "tag": "neutral",
+    "title": "Do NextEra's Dividends Make Up For Its Lagging Stock?",
+    "why": "Slow stock price growth does not change daily power sales."
+   },
    {
     "date": "2026-12-03",
     "link": "https://www.tikr.com/blog/ken-fisher-and-4-other-big-funds-sold-entergy-last-quarter-while-6-bought-whos-right?ref=yahoofinance&tlnk=yf-261203-5f8fj5g8",
-    "plain": "A large investment fund significantly cut its holdings in NextEra Energy and other power companies.",
+    "plain": "A large investment fund trimmed its holdings in NextEra Energy alongside other power companies last quarter.",
     "source": "TIKR",
     "summary": "Key TakeawaysSix big funds bought Entergy in the third quarter and five sold, including Ken Fisher\u2019s Fisher Investments, which cut its stake by 85%. The biggest moves were a new $135 million stake on the buying side and a $52 million cut on the selling side, and one seller trimmed NextEra Energy and Southern by about as much as Entergy.",
-    "tag": "mixed",
+    "tag": "neutral",
     "title": "Ken Fisher and 4 Other Big Funds Sold Entergy Last Quarter, While 6 Bought. Who\u2019s Right?",
-    "why": "Some major investors are reducing their stakes while others are buying."
+    "why": "Fund managers regularly adjust holdings based on their portfolio strategies."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/markets/stocks/articles/aep-stands-top-defensive-utility-143954533.html",
-    "plain": "American Electric Power is highlighted as a safe choice with steady regulated earnings during unsteady market conditions.",
+    "plain": "",
     "source": "Investing.com",
     "summary": "Investing.com -- The best fit for a choppy market is American Electric Power (AEP). It combines low volatility, regulated revenue, a 3.0% dividend yield, and 9.0% analyst-target upside.",
     "tag": "neutral",
     "title": "AEP stands out as the top defensive utility in a choppy market",
-    "why": "This is about a different company and does not affect operations."
+    "why": ""
    },
    {
     "date": "2026-12-03",
     "link": "https://www.tikr.com/blog/trump-calls-permitting-reform-a-big-deal-thats-great-news-for-ge-vernova?ref=yahoofinance&tlnk=yf-261203-qg26vv5v",
-    "plain": "Congress passed a law to speed up project approvals and require data centers to pay for their own electricity.",
+    "plain": "",
     "source": "TIKR",
     "summary": "Key TakeawaysCongress passed the Bipartisan American Affordability and Jobs Act on Dec. 1, speeding up permitting and making data centers pay for their own power.",
     "tag": "neutral",
     "title": "Trump Calls Permitting Reform \u201ca Big Deal.\u201d That\u2019s Great News for GE Vernova",
-    "why": "This news focuses on a different company."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-rises-market-214501047.html",
-    "plain": "NextEra Energy shares rose by about two percent in the latest trading session.",
-    "source": "Zacks",
-    "summary": "NextEra Energy (NEE) closed at $87.47 in the latest trading session, marking a +2.03% move from the prior day.",
-    "tag": "neutral",
-    "title": "NextEra Energy (NEE) Rises As Market Takes a Dip: Key Facts",
-    "why": "Share price changes reflect stock market trading rather than business operations."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.fool.com/investing/2026/12/02/3-utility-dividend-stocks-to-hold-through-market-volatility/",
-    "plain": "NextEra Energy is suggested as a reliable company that pays steady cash distributions to its shareholders during market drops.",
-    "source": "Motley Fool",
-    "summary": "If you are worried about a bear market, consider buying reliable dividend-paying utilities like NextEra Energy.",
-    "tag": "good",
-    "title": "3 Utility Dividend Stocks to Hold Through Market Volatility",
-    "why": "Reliable dividend payments show financial stability."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://247wallst.com/investing/2026/12/02/congress-just-passed-a-major-permitting-overhaul-these-stocks-could-win/",
-    "plain": "Congress passed a major update to federal permitting rules, causing some power grid stocks to rise.",
-    "source": "24/7 Wall St.",
-    "summary": "The House just cleared the widest federal permitting rewrite in years, and some grid stocks jumped before the final vote. Before you chase the rally, ask which companies the bill actually helps and which gains the market already booked.",
-    "tag": "good",
-    "title": "Congress Just Passed a Major Permitting Overhaul. These Stocks Could Win",
-    "why": "Faster permits can help energy companies build projects quicker."
+    "why": ""
    }
   ],
-  "overview": "Recent news shows some large investors shifting their shares in power companies, while a new law speeds up project approvals."
+  "overview": "Recent news highlights NextEra Energy as a stable utility company used by major funds to protect against market swings, while analysts examine its long-term share price performance."
  },
- "news_fetched": "2026-12-04",
+ "news_fetched": "2026-12-05",
  "profile": {
   "beta": 0.588,
   "city": "Juno Beach",

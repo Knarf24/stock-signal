@@ -102,10 +102,31 @@
  "news": [
   {
    "date": "2026-12-04",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/04/kraft-heinz-vs-starbucks-which-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Starbucks is winning customers back, but its overseas stores are slow. Kraft Heinz has trusted brands, but fewer people are buying.",
+   "title": "Kraft Heinz vs. Starbucks: Which Stock Is a Better Buy for 2027?"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.trefis.com/stock/sbux/articles/631394/should-one-gap-scare-you-about-starbucks-stock/2026-12-04",
+   "source": "Trefis",
+   "summary": "Starbucks paid its shareholders $2.8 billion in dividends over the twelve months to September 2026, more than the $2.5 billion of profit it reported for the same period. If you own the stock for its income, that gap is the number to watch, because a dividend larger than profit has to come out of the cash the business brings in or out of its balance sheet. The stock closed at $109.40 on Thursday, just below its highest close of the past year, so holders have a lot riding on profit that keeps reco",
+   "title": "Should One Gap Scare You About Starbucks Stock?"
+  },
+  {
+   "date": "2026-12-04",
    "link": "https://www.fool.com/investing/2026/12/04/starbucks-yields-23-heres-how-much-10000-invested-pays-2027/",
    "source": "Motley Fool",
    "summary": "The stock is up 29% this year, but the yield is still attractive.",
    "title": "Starbucks Stock Yields 2.3%. Here's How Much $10,000 Invested Pays in 2027, Even Without Another Raise."
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.barchart.com/story/news/9136360/is-starbucks-stock-outperforming-the-nasdaq",
+   "source": "Barchart",
+   "summary": "Starbucks has outpaced the Nasdaq Composite over the past three months, and analyst sentiment toward SBUX stock remains upbeat.",
+   "title": "Is Starbucks Stock Outperforming the Nasdaq?"
   },
   {
    "date": "2026-12-04",
@@ -120,109 +141,88 @@
    "source": "Simply Wall St.",
    "summary": "Starbucks (NasdaqGS:SBUX) CFO Cathy Smith signaled openness to future mergers and acquisitions as part of the long term growth plan. Smith highlighted Starbucks Rewards membership data, delivery partnerships and AI investments as assets the company could contribute in potential deals. The finance chief described M&A as a possible complement to store remodels and operational changes that have been discussed in recent updates. Smith's comments on potential M&A appear alongside a broader shift...",
    "title": "What Is Starbucks (SBUX) Signaling With Its New Openness To M&A?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.tikr.com/blog/how-many-shares-of-starbucks-mcdonalds-or-darden-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261203-m4f9cx38",
-   "source": "TIKR",
-   "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about $435,100 of McDonald\u2019s stock, about $451,300 of Darden Restaurants, or about $520,800 of Starbucks. McDonald\u2019s takes the fewest dollars, and its free cash flow has covered a rising dividend every year for a decade.",
-   "title": "How Many Shares of Starbucks, McDonald\u2019s or Darden Pay $1,000 a Month in Dividends?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.trefis.com/stock/sbux/articles/630985/why-should-starbucks-stock-holders-watch-one-number-closely/2026-12-03",
-   "source": "Trefis",
-   "summary": "If you own Starbucks, the number to watch is how much operating profit it keeps from each dollar of sales. Over the twelve months to September 2026, that came to about 11 cents, down from about 14 cents two years earlier. It matters now because the stock closed on Wednesday, December 2, at its highest level of the past year. You are paying a top-of-the-range price for a business whose profit on each sale has only partly come back.",
-   "title": "Why Should Starbucks Stock Holders Watch One Number Closely?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.qsrmagazine.com/story/starbucks-thinks-it-could-bring-a-lot-to-the-ma-table/",
-   "source": "QSR",
-   "summary": "Whether Starbucks\u2019 social-frenzied rumor to acquire Chipotle was smoke or not, CFO Cathy Smith does believe one M&A reality to be true: If the coffee giant ever did acquire another brand, it has the leverage to make an impact. Speaking Wednesday at the Morgan Stanley Global Consumer & Retail Conference, Smith, who joined the brand [\u2026]",
-   "title": "Starbucks Thinks it Could Bring a Lot to the M&A Table"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "3c71f92832aa",
+  "digest": "bba417999f8c",
   "items": [
    {
     "date": "2026-12-04",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/04/kraft-heinz-vs-starbucks-which-stock-is-a-better-buy-for-2027/",
+    "plain": "Starbucks is winning customers back at home, but its stores in other countries are experiencing slow business.",
+    "source": "Motley Fool",
+    "summary": "Starbucks is winning customers back, but its overseas stores are slow. Kraft Heinz has trusted brands, but fewer people are buying.",
+    "tag": "mixed",
+    "title": "Kraft Heinz vs. Starbucks: Which Stock Is a Better Buy for 2027?",
+    "why": "Gaining shoppers helps sales, but weak overseas business hurts overall growth."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.trefis.com/stock/sbux/articles/631394/should-one-gap-scare-you-about-starbucks-stock/2026-12-04",
+    "plain": "The company paid 2.8 billion dollars to shareholders, which was more than its 2.5 billion dollars in profit.",
+    "source": "Trefis",
+    "summary": "Starbucks paid its shareholders $2.8 billion in dividends over the twelve months to September 2026, more than the $2.5 billion of profit it reported for the same period. If you own the stock for its income, that gap is the number to watch, because a dividend larger than profit has to come out of the cash the business brings in or out of its balance sheet. The stock closed at $109.40 on Thursday, just below its highest close of the past year, so holders have a lot riding on profit that keeps reco",
+    "tag": "bad",
+    "title": "Should One Gap Scare You About Starbucks Stock?",
+    "why": "Paying out more cash than earned profit can drain company reserves."
+   },
+   {
+    "date": "2026-12-04",
     "link": "https://www.fool.com/investing/2026/12/04/starbucks-yields-23-heres-how-much-10000-invested-pays-2027/",
-    "plain": "Starbucks stock went up in price this year, and its share price pays a yearly cash reward called a dividend.",
+    "plain": "The company offers a cash payout to owners, and its stock price is up 29 percent this year.",
     "source": "Motley Fool",
     "summary": "The stock is up 29% this year, but the yield is still attractive.",
     "tag": "neutral",
     "title": "Starbucks Stock Yields 2.3%. Here's How Much $10,000 Invested Pays in 2027, Even Without Another Raise.",
-    "why": "It shows share performance and cash rewards for owning parts of the company."
+    "why": "Stock price movements do not directly alter daily coffee shop operations."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.barchart.com/story/news/9136360/is-starbucks-stock-outperforming-the-nasdaq",
+    "plain": "Market analysts feel positive about Starbucks after its shares beat a major market index over three months.",
+    "source": "Barchart",
+    "summary": "Starbucks has outpaced the Nasdaq Composite over the past three months, and analyst sentiment toward SBUX stock remains upbeat.",
+    "tag": "neutral",
+    "title": "Is Starbucks Stock Outperforming the Nasdaq?",
+    "why": "Analyst opinions and stock prices do not change daily store sales."
    },
    {
     "date": "2026-12-04",
     "link": "https://www.thestreet.com/restaurants/starbucks-coffeehouse-changes-2027",
-    "plain": "Starbucks is changing how two thousand of its coffee shops work to bring back customers.",
+    "plain": "Starbucks plans to improve two thousand coffee shops in 2027 to create better visits and win back shoppers.",
     "source": "TheStreet",
     "summary": "Starbucks is rolling out another wave of coffeehouse improvements in 2027, changing the in-store experience for customers as it works to win back business.",
     "tag": "good",
     "title": "Starbucks announces sweeping changes across 2,000 coffeehouses",
-    "why": "Better shop experiences can help the company win back more customers."
+    "why": "Better store experiences can encourage more people to visit and buy."
    },
    {
     "date": "2026-12-04",
     "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-signaling-openness-m-021313301.html",
-    "plain": "Starbucks said it might buy or join with other companies in the future to help grow its business.",
+    "plain": "The finance chief said Starbucks is open to buying or combining with other businesses to help long-term growth.",
     "source": "Simply Wall St.",
     "summary": "Starbucks (NasdaqGS:SBUX) CFO Cathy Smith signaled openness to future mergers and acquisitions as part of the long term growth plan. Smith highlighted Starbucks Rewards membership data, delivery partnerships and AI investments as assets the company could contribute in potential deals. The finance chief described M&A as a possible complement to store remodels and operational changes that have been discussed in recent updates. Smith's comments on potential M&A appear alongside a broader shift...",
-    "tag": "neutral",
+    "tag": "good",
     "title": "What Is Starbucks (SBUX) Signaling With Its New Openness To M&A?",
-    "why": "Joining other brands can help the business grow in new ways."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.tikr.com/blog/how-many-shares-of-starbucks-mcdonalds-or-darden-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261203-m4f9cx38",
-    "plain": "Articles compared how much money investors need to spend on different restaurant stocks to get regular cash payouts.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about $435,100 of McDonald\u2019s stock, about $451,300 of Darden Restaurants, or about $520,800 of Starbucks. McDonald\u2019s takes the fewest dollars, and its free cash flow has covered a rising dividend every year for a decade.",
-    "tag": "neutral",
-    "title": "How Many Shares of Starbucks, McDonald\u2019s or Darden Pay $1,000 a Month in Dividends?",
-    "why": "It explains payouts compared to other food companies without changing business operations."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.trefis.com/stock/sbux/articles/630985/why-should-starbucks-stock-holders-watch-one-number-closely/2026-12-03",
-    "plain": "Starbucks is keeping less profit from each dollar of sales compared to two years ago.",
-    "source": "Trefis",
-    "summary": "If you own Starbucks, the number to watch is how much operating profit it keeps from each dollar of sales. Over the twelve months to September 2026, that came to about 11 cents, down from about 14 cents two years earlier. It matters now because the stock closed on Wednesday, December 2, at its highest level of the past year. You are paying a top-of-the-range price for a business whose profit on each sale has only partly come back.",
-    "tag": "bad",
-    "title": "Why Should Starbucks Stock Holders Watch One Number Closely?",
-    "why": "Keeping less profit from sales means the business makes less money per item sold."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.qsrmagazine.com/story/starbucks-thinks-it-could-bring-a-lot-to-the-ma-table/",
-    "plain": "The chief financial officer said Starbucks has strong assets to offer if it ever buys another company.",
-    "source": "QSR",
-    "summary": "Whether Starbucks\u2019 social-frenzied rumor to acquire Chipotle was smoke or not, CFO Cathy Smith does believe one M&A reality to be true: If the coffee giant ever did acquire another brand, it has the leverage to make an impact. Speaking Wednesday at the Morgan Stanley Global Consumer & Retail Conference, Smith, who joined the brand [\u2026]",
-    "tag": "neutral",
-    "title": "Starbucks Thinks it Could Bring a Lot to the M&A Table",
-    "why": "It shows the company feels strong and ready if it decides to buy other brands."
+    "why": "Teaming up with other businesses can open new paths to grow."
    }
   ],
-  "overview": "Recent news focuses on Starbucks changing its coffee shops, open finances for growth, and how much money investors make from owning shares."
+  "overview": "Starbucks is working to win back customers by updating thousands of cafes and considering deals with other companies. However, its international shops are slow, and it paid out more cash to investors than it made in profit."
  },
- "news_fetched": "2026-12-04",
+ "news_fetched": "2026-12-05",
  "profile": {
   "beta": 0.981,
   "city": "Seattle",
   "country": "United States",
   "employees": 306000.0,
-  "forward_pe": 29.353367,
+  "forward_pe": 29.345318,
   "high_52w": 112.12,
   "industry": "Restaurants",
   "long_name": "Starbucks Corporation",
   "low_52w": 81.97,
-  "market_cap": 124726935552.0,
-  "pe": 49.727272,
+  "market_cap": 124692733952.0,
+  "pe": 49.48869,
   "profit_margin": 0.06665,
   "quote_type": "EQUITY",
   "revenue": 37910601728.0,

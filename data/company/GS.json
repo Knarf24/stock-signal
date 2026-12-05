@@ -106,128 +106,128 @@
  },
  "news": [
   {
+   "date": "2026-12-05",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-recession-proof-020135686.html",
+   "source": "Insider Monkey",
+   "summary": "A November report by The Wall Street Journal said October\u2019s market rout forced hedge funds to unwind positions at their fastest pace in more than a decade, reduce leverage and cut staff. Morgan Stanley estimated that stock-picking funds\u2019 market exposure had fallen approximately 9% since June, while more than 40% of those funds were flat [\u2026]",
+   "title": "5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027"
+  },
+  {
+   "date": "2026-12-05",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/short-sellers-eyeing-goldman-sachs-014722604.html",
+   "source": "Insider Monkey",
+   "summary": "We just published the list of the 10 Worst Dow Jones Stocks to Buy Right Now and The Goldman Sachs Group Inc. (NYSE:GS) ranked 8th on this list. During the first quarter of 2026, the Dow Jones Industrial Average index crossed 50,000 for the first time and has repeatedly broken its record highs this year. This [\u2026]",
+   "title": "Short Sellers Have Been Eyeing Goldman Sachs (GS): Here is Why"
+  },
+  {
    "date": "2026-12-04",
-   "link": "https://www.tikr.com/blog/micron-has-slid-since-its-june-high-why-goldman-sachs-finally-sees-45-upside?ref=yahoofinance&tlnk=yf-261204-82495mjx",
-   "source": "TIKR",
-   "summary": "Key TakeawaysGoldman Sachs upgraded Micron to Buy from Neutral on Dec. 3 and cut its price target to $1,100 from $1,250, 45% above the Dec.",
-   "title": "Micron Has Slid Since Its June High: Why Goldman Sachs Finally Sees 45% Upside"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.tikr.com/blog/micron-soars-5-on-goldman-upgrade-analyst-sees-demand-holding-despite-a-reversal-in-investor-sentiment?ref=yahoofinance&tlnk=yf-261203-vvxw263c",
-   "source": "TIKR",
-   "summary": "Key TakeawaysMicron rose 5% after Goldman Sachs upgraded it to Buy and cut its price target to $1,100 from $1,250. Goldman sees tight DRAM supply through 2027 and resilient server demand, which Dell\u2019s record AI backlog backs up.",
-   "title": "Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding \u201cDespite a Reversal in Investor Sentiment\u201d"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/",
-   "source": "Motley Fool",
-   "summary": "Chip stocks are jumping, but a new rating is helping.",
-   "title": "Why Micron Stock Is Up Today"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://247wallst.com/investing/2026/12/03/sandisk-rallies-9-with-100-in-sight-is-sndk-the-best-value-in-tech-today/",
-   "source": "24/7 Wall St.",
-   "summary": "SanDisk trades at the lowest multiple among memory stocks while revenue explodes, yet that bargain price might hide a warning. Does a cheap chip stock signal opportunity, or a market betting that peak earnings are already here?",
-   "title": "SanDisk Rallies 9% With $100 in Sight: Is SNDK the Best Value in Tech Today?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-bets-etifs-private-markets-153500146.html",
-   "source": "Zacks",
-   "summary": "BLK's proposed ETIFs could broaden retail access to private markets, attract fresh capital and strengthen its management fee mix.",
-   "title": "BlackRock Bets on ETIFs: Can Private Markets Fuel Further Growth?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/ai-is-starting-to-take-american-jobs-goldman-sachs-152542892.html",
+   "link": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
    "source": "Yahoo Finance Video",
-   "summary": "A new report from Goldman Sachs (GS) indicates that AI may be starting to take American jobs.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look at the data.",
-   "title": "AI is starting to take American jobs: Goldman Sachs"
+   "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.",
+   "title": "The US lost 6,000 jobs in November: The Fed will hike anyway"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-sandisk-rises-despite-goldman-sachs-target-cut-and-competition-headlines/",
+   "source": "Motley Fool",
+   "summary": "Sandisk shares climbed as investors weighed fresh competition from Japan against a lower price target, today, Dec. 4, 2026.",
+   "title": "Stock Market Today, Dec. 4: Sandisk Rises Despite Goldman Sachs Target Cut and Competition Headlines"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-declines-more-214503879.html",
+   "source": "Zacks",
+   "summary": "Goldman Sachs (GS) concluded the recent trading session at $819.5, signifying a -2.74% move from its prior day's close.",
+   "title": "Goldman Sachs (GS) Declines More Than Market: Some Information for Investors"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.thestreet.com/employment/goldman-sachs-ai-jobs-hiring",
+   "source": "TheStreet",
+   "summary": "A Wall Street research report shows which professions are feeling the effect of AI first.",
+   "title": "Goldman Sachs sees early signs of AI taking American jobs"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "8ddd70973eca",
+  "digest": "a5a32e88611b",
   "items": [
    {
+    "date": "2026-12-05",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-recession-proof-020135686.html",
+    "plain": "Big investment funds sold off assets quickly and cut staff after a market drop, reducing their market exposure.",
+    "source": "Insider Monkey",
+    "summary": "A November report by The Wall Street Journal said October\u2019s market rout forced hedge funds to unwind positions at their fastest pace in more than a decade, reduce leverage and cut staff. Morgan Stanley estimated that stock-picking funds\u2019 market exposure had fallen approximately 9% since June, while more than 40% of those funds were flat [\u2026]",
+    "tag": "bad",
+    "title": "5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027",
+    "why": "Clients trading less and cutting staff means lower fees for the bank."
+   },
+   {
+    "date": "2026-12-05",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/short-sellers-eyeing-goldman-sachs-014722604.html",
+    "plain": "Goldman Sachs was ranked as one of the worst stocks on the Dow Jones index during a record-breaking year.",
+    "source": "Insider Monkey",
+    "summary": "We just published the list of the 10 Worst Dow Jones Stocks to Buy Right Now and The Goldman Sachs Group Inc. (NYSE:GS) ranked 8th on this list. During the first quarter of 2026, the Dow Jones Industrial Average index crossed 50,000 for the first time and has repeatedly broken its record highs this year. This [\u2026]",
+    "tag": "bad",
+    "title": "Short Sellers Have Been Eyeing Goldman Sachs (GS): Here is Why",
+    "why": "Being ranked poorly reflects negative sentiment about the company."
+   },
+   {
     "date": "2026-12-04",
-    "link": "https://www.tikr.com/blog/micron-has-slid-since-its-june-high-why-goldman-sachs-finally-sees-45-upside?ref=yahoofinance&tlnk=yf-261204-82495mjx",
-    "plain": "Goldman Sachs upgraded its rating on Micron to buy and adjusted its target price.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysGoldman Sachs upgraded Micron to Buy from Neutral on Dec. 3 and cut its price target to $1,100 from $1,250, 45% above the Dec.",
-    "tag": "neutral",
-    "title": "Micron Has Slid Since Its June High: Why Goldman Sachs Finally Sees 45% Upside",
-    "why": "Rating changes are standard advisory work for the bank."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.tikr.com/blog/micron-soars-5-on-goldman-upgrade-analyst-sees-demand-holding-despite-a-reversal-in-investor-sentiment?ref=yahoofinance&tlnk=yf-261203-vvxw263c",
-    "plain": "Micron stock rose after Goldman upgraded it, pointing to strong demand for computer memory chips.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysMicron rose 5% after Goldman Sachs upgraded it to Buy and cut its price target to $1,100 from $1,250. Goldman sees tight DRAM supply through 2027 and resilient server demand, which Dell\u2019s record AI backlog backs up.",
-    "tag": "neutral",
-    "title": "Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding \u201cDespite a Reversal in Investor Sentiment\u201d",
-    "why": "Stock price movements do not directly change bank earnings."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/",
-    "plain": "Chip stocks went up because a new analyst rating helped boost investor confidence.",
-    "source": "Motley Fool",
-    "summary": "Chip stocks are jumping, but a new rating is helping.",
-    "tag": "neutral",
-    "title": "Why Micron Stock Is Up Today",
-    "why": "General market rises do not directly impact bank operations."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://247wallst.com/investing/2026/12/03/sandisk-rallies-9-with-100-in-sight-is-sndk-the-best-value-in-tech-today/",
-    "plain": "SanDisk shares rallied while trading at a low price compared to its earnings.",
-    "source": "24/7 Wall St.",
-    "summary": "SanDisk trades at the lowest multiple among memory stocks while revenue explodes, yet that bargain price might hide a warning. Does a cheap chip stock signal opportunity, or a market betting that peak earnings are already here?",
-    "tag": "neutral",
-    "title": "SanDisk Rallies 9% With $100 in Sight: Is SNDK the Best Value in Tech Today?",
-    "why": "This news is about another company, not Goldman Sachs."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-bets-etifs-private-markets-153500146.html",
-    "plain": "BlackRock is betting on new funds to help everyday people invest in private markets.",
-    "source": "Zacks",
-    "summary": "BLK's proposed ETIFs could broaden retail access to private markets, attract fresh capital and strengthen its management fee mix.",
-    "tag": "neutral",
-    "title": "BlackRock Bets on ETIFs: Can Private Markets Fuel Further Growth?",
-    "why": "This news is about a different financial firm."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/ai-is-starting-to-take-american-jobs-goldman-sachs-152542892.html",
-    "plain": "A new report from Goldman Sachs shows that artificial intelligence may be starting to replace American jobs.",
+    "link": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
+    "plain": "The economy lost jobs in November, but central bank officials are still expected to raise interest rates soon.",
     "source": "Yahoo Finance Video",
-    "summary": "A new report from Goldman Sachs (GS) indicates that AI may be starting to take American jobs.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look at the data.",
+    "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.",
     "tag": "neutral",
-    "title": "AI is starting to take American jobs: Goldman Sachs",
-    "why": "Publishing economic research builds industry reputation without immediate financial impact."
+    "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
+    "why": "Broader economic changes affect financial markets in mixed ways."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-sandisk-rises-despite-goldman-sachs-target-cut-and-competition-headlines/",
+    "plain": "Sandisk shares rose despite Goldman Sachs lowering its price target and fresh competition from Japan.",
+    "source": "Motley Fool",
+    "summary": "Sandisk shares climbed as investors weighed fresh competition from Japan against a lower price target, today, Dec. 4, 2026.",
+    "tag": "neutral",
+    "title": "Stock Market Today, Dec. 4: Sandisk Rises Despite Goldman Sachs Target Cut and Competition Headlines",
+    "why": "The target cut did not stop the company from growing."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-declines-more-214503879.html",
+    "plain": "Goldman Sachs shares dropped by more than two percent in a single trading session.",
+    "source": "Zacks",
+    "summary": "Goldman Sachs (GS) concluded the recent trading session at $819.5, signifying a -2.74% move from its prior day's close.",
+    "tag": "neutral",
+    "title": "Goldman Sachs (GS) Declines More Than Market: Some Information for Investors",
+    "why": "Daily price changes reflect normal market movement rather than business operations."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.thestreet.com/employment/goldman-sachs-ai-jobs-hiring",
+    "plain": "A research report by the bank shows early signs that artificial intelligence is starting to replace American jobs.",
+    "source": "TheStreet",
+    "summary": "A Wall Street research report shows which professions are feeling the effect of AI first.",
+    "tag": "neutral",
+    "title": "Goldman Sachs sees early signs of AI taking American jobs",
+    "why": "Research findings do not directly change the bank's daily earnings."
    }
   ],
-  "overview": "Goldman Sachs changed its rating on a major chip company and released a new report about artificial intelligence taking jobs."
+  "overview": "Goldman Sachs faces criticism as a poor stock choice on a major list, while dealing with market shifts, job loss reports, and artificial intelligence changes."
  },
- "news_fetched": "2026-12-04",
+ "news_fetched": "2026-12-05",
  "profile": {
   "beta": 1.285,
   "city": "New York",
   "country": "United States",
   "employees": 47500.0,
-  "forward_pe": 11.332602,
+  "forward_pe": 11.022309,
   "high_52w": 1153.99,
   "industry": "Capital Markets",
   "long_name": "The Goldman Sachs Group, Inc.",
   "low_52w": 772.74,
-  "market_cap": 243026329600.0,
-  "pe": 11.9378,
+  "market_cap": 236372148224.0,
+  "pe": 11.610938,
   "profit_margin": 0.31208,
   "quote_type": "EQUITY",
   "revenue": 71036002304.0,

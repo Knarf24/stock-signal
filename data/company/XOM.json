@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/energy/articles/xoms-strong-balance-sheet-offers-141300422.html",
+   "source": "Zacks",
+   "summary": "ExxonMobil's low debt levels and strong balance sheet provide a cushion against oil price volatility while supporting acquisitions and shareholder returns.",
+   "title": "XOM's Strong Balance Sheet Offers a Cushion Against Oil Volatility"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/eog-resources-looks-undervalued-investors-134200836.html",
+   "source": "Zacks",
+   "summary": "EOG trades at a steep industry discount, backed by strong oil prices, low debt and steady dividends, but its natural gas expansion warrants investor caution.",
+   "title": "EOG Resources Looks Undervalued: Should Investors Buy or Wait?"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/chevron-stock-gains-39-4-124300794.html",
+   "source": "Zacks",
+   "summary": "CVX's 39.4% YTD rally faces a test in 2027 as upstream expansion and cost efficiencies clash with commodity volatility and refining margin risks.",
+   "title": "Chevron Stock Gains 39.4% YTD: Can the Rally Continue Into 2027?"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.trefis.com/stock/xom/articles/629954/inflation-fell-all-8-times-gas-price-gains-faded/2026-12-04",
+   "source": "Trefis",
+   "summary": "Today's big story: What's Next With Nvidia Stock.",
+   "title": "Inflation Fell All 8 Times Gas Price Gains Faded"
+  },
+  {
    "date": "2026-12-03",
    "link": "https://finance.yahoo.com/energy/articles/exxonmobil-xom-targets-data-center-221336344.html",
    "source": "Simply Wall St.",
@@ -113,116 +141,88 @@
    "source": "24/7 Wall St.",
    "summary": "A lower CD renewal rate can shrink a retiree's monthly check overnight. Swapping into dividend ETFs could lift her income, but each fund in the mix carries a catch that can quietly cost her later.",
    "title": "Every Dollar She Has Is in CDs. Here\u2019s What a 71-Year-Old\u2019s $750,000 Will Pay a Month in Dividend ETFs Instead"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://247wallst.com/investing/2026/12/03/bank-of-america-warns-of-3-rate-hikes-4-high-yield-energy-stocks-built-to-profit-right-now/",
-   "source": "24/7 Wall St.",
-   "summary": "Three Fed hikes could hit dividend stocks hard, yet some energy payers have the cash flow and debt profile to shrug them off. Which four earn a spot, and what single risk could still undercut their checks?",
-   "title": "Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.barrons.com/articles/exxon-chevron-oil-stocks-anti-tech-trade-093d2701?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "Oil firms\u2019 strong cash flows are effectively the antithesis of hyperscalers\u2019 sky-high spending on the artificial-intelligence buildout.",
-   "title": "Why Oil Stocks Will Be the Anti-Tech Trade in 2027"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/energy/articles/chevrons-2027-capex-plan-capital-152800876.html",
-   "source": "Zacks",
-   "summary": "CVX's $18.5-$19.5 billion 2027 capex plan emphasizes capital discipline, lower shale spending and high-return projects to drive long-term cash flow growth.",
-   "title": "Chevron's 2027 Capex Plan: Can Capital Discipline Fuel Growth?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/economy/articles/jobless-claims-fall-1969-levels-143600502.html",
-   "source": "Zacks",
-   "summary": "This week we eclipse every new jobless claims headline we've seen since at least August of 1969.",
-   "title": "New Jobless Claims Fall to 1969 Levels, Huang Back on the Hill"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "02363f805852",
+  "digest": "f2d2aa6990a6",
   "items": [
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/energy/articles/xoms-strong-balance-sheet-offers-141300422.html",
+    "plain": "ExxonMobil has low debt and plenty of cash, which helps the company handle changing oil prices and fund new purchases.",
+    "source": "Zacks",
+    "summary": "ExxonMobil's low debt levels and strong balance sheet provide a cushion against oil price volatility while supporting acquisitions and shareholder returns.",
+    "tag": "good",
+    "title": "XOM's Strong Balance Sheet Offers a Cushion Against Oil Volatility",
+    "why": "Low debt and cash protect the company when oil prices change."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/eog-resources-looks-undervalued-investors-134200836.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "EOG trades at a steep industry discount, backed by strong oil prices, low debt and steady dividends, but its natural gas expansion warrants investor caution.",
+    "tag": "neutral",
+    "title": "EOG Resources Looks Undervalued: Should Investors Buy or Wait?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/chevron-stock-gains-39-4-124300794.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "CVX's 39.4% YTD rally faces a test in 2027 as upstream expansion and cost efficiencies clash with commodity volatility and refining margin risks.",
+    "tag": "good",
+    "title": "Chevron Stock Gains 39.4% YTD: Can the Rally Continue Into 2027?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.trefis.com/stock/xom/articles/629954/inflation-fell-all-8-times-gas-price-gains-faded/2026-12-04",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: What's Next With Nvidia Stock.",
+    "tag": "good",
+    "title": "Inflation Fell All 8 Times Gas Price Gains Faded",
+    "why": ""
+   },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/energy/articles/exxonmobil-xom-targets-data-center-221336344.html",
-    "plain": "ExxonMobil plans to supply power to data centers using natural gas combined with technology that captures carbon emissions.",
+    "plain": "ExxonMobil plans to supply electricity to data centers using natural gas combined with technology to capture carbon emissions.",
     "source": "Simply Wall St.",
     "summary": "ExxonMobil Holdings (NYSE:XOM) is moving into data center electricity supply, pairing natural gas power with carbon capture systems. The company is targeting large scale data center operators that require dedicated energy solutions aligned with emissions reduction goals. Management plans to use its existing expertise in carbon capture to integrate emissions controls directly into new power projects for data centers. ExxonMobil's push into data center power and carbon capture sits against a...",
     "tag": "good",
     "title": "ExxonMobil (XOM) Targets Data Center Power With Carbon Capture",
-    "why": "It opens a brand new market to sell energy."
+    "why": "It creates a new way to sell energy to data centers."
    },
    {
     "date": "2026-12-03",
     "link": "https://247wallst.com/personal-finance/2026/12/03/every-dollar-she-has-is-in-cds-heres-what-a-71-year-olds-750000-will-pay-a-month-in-dividend-etfs-instead/",
-    "plain": "A personal finance story discusses how a retiree might move money from bank certificates of deposit into funds that pay dividends.",
+    "plain": "",
     "source": "24/7 Wall St.",
     "summary": "A lower CD renewal rate can shrink a retiree's monthly check overnight. Swapping into dividend ETFs could lift her income, but each fund in the mix carries a catch that can quietly cost her later.",
     "tag": "neutral",
     "title": "Every Dollar She Has Is in CDs. Here\u2019s What a 71-Year-Old\u2019s $750,000 Will Pay a Month in Dividend ETFs Instead",
-    "why": "This is general retirement advice and does not involve ExxonMobil."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://247wallst.com/investing/2026/12/03/bank-of-america-warns-of-3-rate-hikes-4-high-yield-energy-stocks-built-to-profit-right-now/",
-    "plain": "Analysts warn of interest rate hikes that could affect stocks, but note that some energy companies have strong cash to handle it.",
-    "source": "24/7 Wall St.",
-    "summary": "Three Fed hikes could hit dividend stocks hard, yet some energy payers have the cash flow and debt profile to shrug them off. Which four earn a spot, and what single risk could still undercut their checks?",
-    "tag": "neutral",
-    "title": "Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now",
-    "why": "It discusses general market conditions rather than direct company actions."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.barrons.com/articles/exxon-chevron-oil-stocks-anti-tech-trade-093d2701?siteid=yhoof2&yptr=yahoo",
-    "plain": "Oil companies are noted for having strong cash flow, unlike technology companies that spend heavily on artificial intelligence.",
-    "source": "Barrons.com",
-    "summary": "Oil firms\u2019 strong cash flows are effectively the antithesis of hyperscalers\u2019 sky-high spending on the artificial-intelligence buildout.",
-    "tag": "good",
-    "title": "Why Oil Stocks Will Be the Anti-Tech Trade in 2027",
-    "why": "It highlights the strong financial position of oil businesses."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/energy/articles/chevrons-2027-capex-plan-capital-152800876.html",
-    "plain": "Competitor Chevron announced a spending plan focused on disciplined budgets and high return projects to grow cash flow.",
-    "source": "Zacks",
-    "summary": "CVX's $18.5-$19.5 billion 2027 capex plan emphasizes capital discipline, lower shale spending and high-return projects to drive long-term cash flow growth.",
-    "tag": "neutral",
-    "title": "Chevron's 2027 Capex Plan: Can Capital Discipline Fuel Growth?",
-    "why": "This news is about another company, Chevron, not ExxonMobil."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/economy/articles/jobless-claims-fall-1969-levels-143600502.html",
-    "plain": "New claims for unemployment benefits have dropped to levels not seen since 1969.",
-    "source": "Zacks",
-    "summary": "This week we eclipse every new jobless claims headline we've seen since at least August of 1969.",
-    "tag": "neutral",
-    "title": "New Jobless Claims Fall to 1969 Levels, Huang Back on the Hill",
-    "why": "It is general economic news about jobs."
+    "why": ""
    }
   ],
-  "overview": "Recent news about ExxonMobil highlights new power projects for data centers using carbon capture technology, alongside broader oil market and economic trends."
+  "overview": "ExxonMobil has a strong financial position with low debt and is exploring new power projects for data centers using carbon capture."
  },
- "news_fetched": "2026-12-04",
+ "news_fetched": "2026-12-05",
  "profile": {
   "beta": 0.193,
   "city": "Spring",
   "country": "United States",
   "employees": 57900.0,
-  "forward_pe": 12.924861,
+  "forward_pe": 12.99935,
   "high_52w": 188.5,
   "industry": "Oil & Gas Integrated",
   "long_name": "ExxonMobil Holdings Corporation",
   "low_52w": 114.61,
-  "market_cap": 658264096768.0,
-  "pe": 16.60185,
+  "market_cap": 662057844736.0,
+  "pe": 16.69753,
   "profit_margin": 0.10463,
   "quote_type": "EQUITY",
   "revenue": 388231987200.0,

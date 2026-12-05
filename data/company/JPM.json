@@ -104,127 +104,127 @@
  "news": [
   {
    "date": "2026-12-04",
-   "link": "https://beincrypto.com/anthropic-nasdaq-100-ant-stock-falling/",
-   "source": "BeInCrypto",
-   "summary": "Anthropic joins the Nasdaq-100 on December 21, yet ANT stock fell 6% from its record. Why the stock is falling?",
-   "title": "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets?"
+   "link": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.",
+   "title": "The US lost 6,000 jobs in November: The Fed will hike anyway"
   },
   {
    "date": "2026-12-04",
-   "link": "https://www.cryptoprowl.com/releases/jpmorgan-sees-near-term-bitcoin-and-gold-recovery-as-momentum-traders-cover-shorts-8216",
-   "source": "CryptoProwl",
-   "summary": "JPMorgan (NYSE: $JPM) analysts said momentum traders appear to have started closing out large bets against Bitcoin ...",
-   "title": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nwpx-infrastructure-nwpx-stock-fair-010858840.html",
-   "source": "Simply Wall St.",
-   "summary": "NWPX Infrastructure has seen its fair value estimate reset from US$111 to US$101, alongside a separate move by JPMorgan that has taken its target from US$130 to US$120 and now to US$100. Recent Street commentary frames these changes as a shift toward more measured expectations that put greater emphasis on execution, revenue trends, and how margins might track over the next few years. As you read on, you will see how these evolving targets and narratives can help you track what is really...",
-   "title": "NWPX Infrastructure (NWPX) Stock Fair Value Moves Lower As Analysts Cut Growth Expectations"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.barrons.com/advisor/articles/merrill-lynch-recruits-financial-advisors-f943fb63?siteid=yhoof2&yptr=yahoo",
+   "link": "https://www.barrons.com/articles/warren-buffett-jensen-huang-nvidia-berkshire-af2514eb?siteid=yhoof2&yptr=yahoo",
    "source": "Barrons.com",
-   "summary": "The new additions hail from UBS, Morgan Stanley, JPMorgan, Edward Jones, and Janney Montgomery Scott.",
-   "title": "Merrill Has Gone on a Hiring Tear in Recent Weeks, Recruiting Financial Advisors With $3.4 Billion"
+   "summary": "The Berkshire succession plan was logical, linear and defensible. It\u2019s a different story at Nvidia.",
+   "title": "Buffett Created a Succession Blueprint. Huang Created a Mess."
   },
   {
-   "date": "2026-12-03",
-   "link": "https://www.wsj.com/business/health-care-roundup-market-talk-23fb50d7?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "Find insight on Sanofi, CSL, BeOne Medicines and more in the latest Market Talks covering Health Care.",
-   "title": "Health Care Roundup: Market Talk"
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-strong-january-2027-catalysts-205232187.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- January could bring a fresh set of catalysts for stocks, from quarterly earnings reports and product launches to regulatory decisions and investor events.",
+   "title": "Stocks with strong January 2027 catalysts: earnings, FDA dates and more"
   },
   {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-stock-214502662.html",
-   "source": "Zacks",
-   "summary": "In the latest trading session, JPMorgan Chase & Co. (JPM) closed at $320.91, marking a -1.29% move from the previous day.",
-   "title": "JPMorgan Chase & Co. (JPM) Stock Dips While Market Gains: Key Facts"
+   "date": "2026-12-04",
+   "link": "https://247wallst.com/investing/2026/12/04/jpmorgan-has-raised-its-dividend-57-while-keeping-its-payout-ratio-below-one-third/",
+   "source": "24/7 Wall St.",
+   "summary": "JPMorgan keeps handing shareholders bigger checks while quietly pulling back on buybacks. Management has a clear ranking of where capital goes first, and one warning sign could change how generous the next raise turns out to be.",
+   "title": "JPMorgan Has Raised Its Dividend 57% While Keeping Its Payout Ratio Below One-Third"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bt-group-lse-bt-stock-191558506.html",
+   "source": "Simply Wall St.",
+   "summary": "Recent price target moves for BT Group now cluster around \u00a31.70 at the cautious end and \u00a33.30 at the more optimistic end, giving you a wide range of outcomes to consider. These changes reflect very different views on BT Group's ability to deliver on its plans and how the market may value its earnings power. Read on to see what is driving these views and how you can keep track of the evolving BT Group story. Analyst Price Targets don't always capture the full story. Head over to our Company...",
+   "title": "BT Group (LSE:BT.A) Stock Fair Value Edges Higher As Analysts Draw Fresh Price Target Split"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://247wallst.com/investing/2026/12/04/jpmorgan-just-warned-wall-street-not-to-confuse-a-stock-market-bounce-with-a-recovery-100-years-of-history-suggests-it-has-a-point/",
+   "source": "24/7 Wall St.",
+   "summary": "Tech stocks roared back after the correction, and JPMorgan's trading desk refuses to cheer. Its warning points to a mechanical force behind the rally and a pattern from past crashes that should make anyone buying this dip pause.",
+   "title": "JPMorgan Just Warned Wall Street Not to Confuse a Stock Market Bounce With a Recovery. 100 Years of History Suggests It Has a Point."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "8d3737a709d6",
+  "digest": "a8e6b53824b9",
   "items": [
    {
     "date": "2026-12-04",
-    "link": "https://beincrypto.com/anthropic-nasdaq-100-ant-stock-falling/",
-    "plain": "A company named Anthropic joined a major stock market index, but its stock price still dropped overnight.",
-    "source": "BeInCrypto",
-    "summary": "Anthropic joins the Nasdaq-100 on December 21, yet ANT stock fell 6% from its record. Why the stock is falling?",
+    "link": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
+    "plain": "A JPMorgan expert discussed how the economy lost jobs in November, but central bank interest rate hikes are still expected to happen.",
+    "source": "Yahoo Finance Video",
+    "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.",
     "tag": "neutral",
-    "title": "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets?",
-    "why": "This news is about another company, not JPMorgan Chase."
+    "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
+    "why": "It is general economic news rather than direct business action."
    },
    {
     "date": "2026-12-04",
-    "link": "https://www.cryptoprowl.com/releases/jpmorgan-sees-near-term-bitcoin-and-gold-recovery-as-momentum-traders-cover-shorts-8216",
-    "plain": "JPMorgan experts said traders are closing out large bets that the prices of Bitcoin and gold would fall.",
-    "source": "CryptoProwl",
-    "summary": "JPMorgan (NYSE: $JPM) analysts said momentum traders appear to have started closing out large bets against Bitcoin ...",
-    "tag": "neutral",
-    "title": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts",
-    "why": "It is a market observation rather than direct business income."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nwpx-infrastructure-nwpx-stock-fair-010858840.html",
-    "plain": "JPMorgan lowered its target price for NWPX Infrastructure as analysts expect slower growth and revenue for that company.",
-    "source": "Simply Wall St.",
-    "summary": "NWPX Infrastructure has seen its fair value estimate reset from US$111 to US$101, alongside a separate move by JPMorgan that has taken its target from US$130 to US$120 and now to US$100. Recent Street commentary frames these changes as a shift toward more measured expectations that put greater emphasis on execution, revenue trends, and how margins might track over the next few years. As you read on, you will see how these evolving targets and narratives can help you track what is really...",
-    "tag": "neutral",
-    "title": "NWPX Infrastructure (NWPX) Stock Fair Value Moves Lower As Analysts Cut Growth Expectations",
-    "why": "Adjusting research estimates for another firm does not directly change JPMorgan's own revenue."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.barrons.com/advisor/articles/merrill-lynch-recruits-financial-advisors-f943fb63?siteid=yhoof2&yptr=yahoo",
-    "plain": "A rival firm named Merrill hired away financial advisors who used to work at JPMorgan and other companies.",
+    "link": "https://www.barrons.com/articles/warren-buffett-jensen-huang-nvidia-berkshire-af2514eb?siteid=yhoof2&yptr=yahoo",
+    "plain": "",
     "source": "Barrons.com",
-    "summary": "The new additions hail from UBS, Morgan Stanley, JPMorgan, Edward Jones, and Janney Montgomery Scott.",
-    "tag": "bad",
-    "title": "Merrill Has Gone on a Hiring Tear in Recent Weeks, Recruiting Financial Advisors With $3.4 Billion",
-    "why": "Losing experienced advisors to competitors can hurt wealth management client relationships."
+    "summary": "The Berkshire succession plan was logical, linear and defensible. It\u2019s a different story at Nvidia.",
+    "tag": "neutral",
+    "title": "Buffett Created a Succession Blueprint. Huang Created a Mess.",
+    "why": ""
    },
    {
-    "date": "2026-12-03",
-    "link": "https://www.wsj.com/business/health-care-roundup-market-talk-23fb50d7?siteid=yhoof2&yptr=yahoo",
-    "plain": "A news roundup provided market insights on several different health care companies.",
-    "source": "The Wall Street Journal",
-    "summary": "Find insight on Sanofi, CSL, BeOne Medicines and more in the latest Market Talks covering Health Care.",
-    "tag": "neutral",
-    "title": "Health Care Roundup: Market Talk",
-    "why": "This article discusses health care firms instead of JPMorgan."
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-strong-january-2027-catalysts-205232187.html",
+    "plain": "",
+    "source": "Investing.com",
+    "summary": "Investing.com -- January could bring a fresh set of catalysts for stocks, from quarterly earnings reports and product launches to regulatory decisions and investor events.",
+    "tag": "good",
+    "title": "Stocks with strong January 2027 catalysts: earnings, FDA dates and more",
+    "why": ""
    },
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-stock-214502662.html",
-    "plain": "The stock price of JPMorgan went down slightly in the latest trading session while the overall market rose.",
-    "source": "Zacks",
-    "summary": "In the latest trading session, JPMorgan Chase & Co. (JPM) closed at $320.91, marking a -1.29% move from the previous day.",
+    "date": "2026-12-04",
+    "link": "https://247wallst.com/investing/2026/12/04/jpmorgan-has-raised-its-dividend-57-while-keeping-its-payout-ratio-below-one-third/",
+    "plain": "JPMorgan raised its dividend payments to shareholders by fifty-seven percent while buying back fewer of its own shares.",
+    "source": "24/7 Wall St.",
+    "summary": "JPMorgan keeps handing shareholders bigger checks while quietly pulling back on buybacks. Management has a clear ranking of where capital goes first, and one warning sign could change how generous the next raise turns out to be.",
+    "tag": "good",
+    "title": "JPMorgan Has Raised Its Dividend 57% While Keeping Its Payout Ratio Below One-Third",
+    "why": "It shows strong cash flow and rewards shareholders."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bt-group-lse-bt-stock-191558506.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "Recent price target moves for BT Group now cluster around \u00a31.70 at the cautious end and \u00a33.30 at the more optimistic end, giving you a wide range of outcomes to consider. These changes reflect very different views on BT Group's ability to deliver on its plans and how the market may value its earnings power. Read on to see what is driving these views and how you can keep track of the evolving BT Group story. Analyst Price Targets don't always capture the full story. Head over to our Company...",
     "tag": "neutral",
-    "title": "JPMorgan Chase & Co. (JPM) Stock Dips While Market Gains: Key Facts",
-    "why": "Daily stock price shifts do not reflect the underlying business operations."
+    "title": "BT Group (LSE:BT.A) Stock Fair Value Edges Higher As Analysts Draw Fresh Price Target Split",
+    "why": ""
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://247wallst.com/investing/2026/12/04/jpmorgan-just-warned-wall-street-not-to-confuse-a-stock-market-bounce-with-a-recovery-100-years-of-history-suggests-it-has-a-point/",
+    "plain": "JPMorgan warned investors not to mistake a temporary stock market bounce for a real market recovery based on past history.",
+    "source": "24/7 Wall St.",
+    "summary": "Tech stocks roared back after the correction, and JPMorgan's trading desk refuses to cheer. Its warning points to a mechanical force behind the rally and a pattern from past crashes that should make anyone buying this dip pause.",
+    "tag": "neutral",
+    "title": "JPMorgan Just Warned Wall Street Not to Confuse a Stock Market Bounce With a Recovery. 100 Years of History Suggests It Has a Point.",
+    "why": "It is market commentary rather than a direct operational change."
    }
   ],
-  "overview": "Recent news covers JPMorgan analysts sharing views on Bitcoin and gold, adjusting price targets for another company, and losing some financial advisors to a rival."
+  "overview": "JPMorgan is managing job market data reactions, increasing payouts to shareholders, and warning that the current stock market rebound may not be a true recovery."
  },
- "news_fetched": "2026-12-04",
+ "news_fetched": "2026-12-05",
  "profile": {
   "beta": 1.026,
   "city": "New York",
   "country": "United States",
   "employees": 322964.0,
-  "forward_pe": 12.5027075,
+  "forward_pe": 12.38349,
   "high_52w": 366.5,
   "industry": "Banks - Diversified",
   "long_name": "JPMorgan Chase & Co.",
   "low_52w": 279.1,
-  "market_cap": 852211662848.0,
-  "pe": 13.638334,
+  "market_cap": 844085526528.0,
+  "pe": 13.462516,
   "profit_margin": 0.34592,
   "quote_type": "EQUITY",
   "revenue": 190732992512.0,

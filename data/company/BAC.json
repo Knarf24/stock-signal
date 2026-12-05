@@ -79,6 +79,10 @@
   [
    "2026-09-04",
    0.32
+  ],
+  [
+   "2026-12-04",
+   0.32
   ]
  ],
  "explain": {
@@ -101,128 +105,128 @@
  },
  "news": [
   {
-   "date": "2026-12-03",
-   "link": "https://www.barrons.com/advisor/articles/merrill-lynch-recruits-financial-advisors-f943fb63?siteid=yhoof2&yptr=yahoo",
+   "date": "2026-12-05",
+   "link": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "The lawyer by trade was viewed as a steady hand in the wake of the financial crisis, but now some say his cautious approach is costing the bank.",
+   "title": "Bank of America Investors Privately Ask if It\u2019s Time for Brian Moynihan to Go"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.thestreet.com/automotive/bank-of-america-spots-big-shift-hitting-used-car-buyers-in-2027",
+   "source": "TheStreet",
+   "summary": "Everyday drivers face a costly new market trap.",
+   "title": "Bank of America spots big shift hitting used-car buyers in 2027"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://247wallst.com/investing/2026/12/04/jpmorgan-has-raised-its-dividend-57-while-keeping-its-payout-ratio-below-one-third/",
+   "source": "24/7 Wall St.",
+   "summary": "JPMorgan keeps handing shareholders bigger checks while quietly pulling back on buybacks. Management has a clear ranking of where capital goes first, and one warning sign could change how generous the next raise turns out to be.",
+   "title": "JPMorgan Has Raised Its Dividend 57% While Keeping Its Payout Ratio Below One-Third"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.barrons.com/articles/gambling-digital-rips-regulation-underdog-prizepicks-dc05a596?siteid=yhoof2&yptr=yahoo",
    "source": "Barrons.com",
-   "summary": "The new additions hail from UBS, Morgan Stanley, JPMorgan, Edward Jones, and Janney Montgomery Scott.",
-   "title": "Merrill Has Gone on a Hiring Tear in Recent Weeks, Recruiting Financial Advisors With $3.4 Billion"
+   "summary": "New York\u2019s gambling regulator says increasingly popular digital rips are an \u201conline gambling trend masquerading as harmless entertainment.\u201d",
+   "title": "New York State Targets Gambling\u2019s Next \u2018Loophole\u2019"
   },
   {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html",
-   "source": "TipRanks",
-   "summary": "Bank of America (BofA) analyst Vivek Arya sees no sign of a slowdown in the chip industry. In a recent note, the 5-star analyst said strong demand and large buyback plans will continue to support semiconductor stocks. He cited roughly $290 billion in combined buyback authorizations from Nvidia (NVDA), Micron (MU), and Lam Research (LRCX). He also pointed to steady demand at KLA (KLAC) and Texas Instruments (TXN). However, he said industry concerns are more focused on 2028, when infrastructure li",
-   "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand"
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-might-missing-humana-hum-181148088.html",
+   "source": "Simply Wall St.",
+   "summary": "Bank of America\u2019s recent update on Humana (HUM) focused on one thing investors care about most: the broker flagged performance ahead of key financial targets and the possibility of higher 2028 guidance. Recent trading has reflected that optimism. Humana\u2019s share price is up 63.24% year to date, supported by a 72.87% total shareholder return over the past 12 months. However, the 3 year total shareholder return is slightly negative, which shows how recent this momentum shift has been. Spot other...",
+   "title": "What Investors Might Be Missing On Humana (HUM)"
   },
   {
-   "date": "2026-12-03",
-   "link": "https://247wallst.com/investing/2026/12/03/bank-of-america-warns-of-3-rate-hikes-4-high-yield-energy-stocks-built-to-profit-right-now/",
-   "source": "24/7 Wall St.",
-   "summary": "Three Fed hikes could hit dividend stocks hard, yet some energy payers have the cash flow and debt profile to shrug them off. Which four earn a spot, and what single risk could still undercut their checks?",
-   "title": "Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.proactiveinvestors.com/companies/news/1102940/costco-sales-growth-accelerates-as-bank-of-america-raises-earnings-forecasts-1102940.html",
-   "source": "Proactive",
-   "summary": "Bank of America has raised its earnings forecasts for Costco Wholesale Corporation (NASDAQ:COST, XETRA:CTO), the United States warehouse retailer, after stronger first-quarter sales growth and accelerating November trading. The bank reiterated its Buy rating and increased its financial 2027...",
-   "title": "Costco sales growth accelerates as Bank of America raises earnings forecasts"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-just-weighed-in-on-warren-buffetts-5-biggest-stock-bets-he-likes-this-one-better-than-all-of-them/",
-   "source": "24/7 Wall St.",
-   "summary": "Apple, Coca-Cola, and Alphabet all sit in Buffett's portfolio, yet Jim Cramer says none of them is the smartest way to follow the Oracle of Omaha. One overlooked alternative offers a hidden advantage the big five can't match.",
-   "title": "Jim Cramer Just Weighed In on Warren Buffett\u2019s 5 Biggest Stock Bets. He Likes This One Better Than All of Them."
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/technology/ai/articles/bank-america-names-top-software-130929939.html",
-   "source": "GuruFocus.com",
-   "summary": "The next wave of technology spending could favor incumbents.",
-   "title": "Bank of America Names Top Software Stocks for AI Boom"
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-faces-slowing-capital-174508266.html",
+   "source": "MT Newswires",
+   "summary": "Bank of America's (BAC) is facing headwinds in capital markets, though its net interest income is ex",
+   "title": "Bank of America Faces Slowing Capital Markets Growth, Morgan Stanley Says in Downgrade"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "5da4d323771e",
+  "digest": "9b595f264743",
   "items": [
    {
-    "date": "2026-12-03",
-    "link": "https://www.barrons.com/advisor/articles/merrill-lynch-recruits-financial-advisors-f943fb63?siteid=yhoof2&yptr=yahoo",
-    "plain": "Merrill, which is part of Bank of America, hired new financial advisors who managed 3.4 billion dollars at other firms.",
+    "date": "2026-12-05",
+    "link": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5?siteid=yhoof2&yptr=yahoo",
+    "plain": "Some investors are privately asking if the bank's leader should leave because his careful approach might be hurting growth.",
+    "source": "The Wall Street Journal",
+    "summary": "The lawyer by trade was viewed as a steady hand in the wake of the financial crisis, but now some say his cautious approach is costing the bank.",
+    "tag": "mixed",
+    "title": "Bank of America Investors Privately Ask if It\u2019s Time for Brian Moynihan to Go",
+    "why": "Cautious leadership might miss opportunities, though it keeps the bank steady."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.thestreet.com/automotive/bank-of-america-spots-big-shift-hitting-used-car-buyers-in-2027",
+    "plain": "The bank noticed a big shift that will make buying a used car more expensive for drivers.",
+    "source": "TheStreet",
+    "summary": "Everyday drivers face a costly new market trap.",
+    "tag": "neutral",
+    "title": "Bank of America spots big shift hitting used-car buyers in 2027",
+    "why": "It is an observation about the market rather than direct bank business."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://247wallst.com/investing/2026/12/04/jpmorgan-has-raised-its-dividend-57-while-keeping-its-payout-ratio-below-one-third/",
+    "plain": "A rival bank raised its shareholder payouts significantly while managing its money carefully.",
+    "source": "24/7 Wall St.",
+    "summary": "JPMorgan keeps handing shareholders bigger checks while quietly pulling back on buybacks. Management has a clear ranking of where capital goes first, and one warning sign could change how generous the next raise turns out to be.",
+    "tag": "neutral",
+    "title": "JPMorgan Has Raised Its Dividend 57% While Keeping Its Payout Ratio Below One-Third",
+    "why": "This is about a competitor and does not directly affect the company."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.barrons.com/articles/gambling-digital-rips-regulation-underdog-prizepicks-dc05a596?siteid=yhoof2&yptr=yahoo",
+    "plain": "New York regulators are targeting digital betting methods they view as online gambling.",
     "source": "Barrons.com",
-    "summary": "The new additions hail from UBS, Morgan Stanley, JPMorgan, Edward Jones, and Janney Montgomery Scott.",
+    "summary": "New York\u2019s gambling regulator says increasingly popular digital rips are an \u201conline gambling trend masquerading as harmless entertainment.\u201d",
+    "tag": "neutral",
+    "title": "New York State Targets Gambling\u2019s Next \u2018Loophole\u2019",
+    "why": "This news is about state gambling rules and does not mention the bank."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-might-missing-humana-hum-181148088.html",
+    "plain": "The bank gave an update on Humana, noting positive business performance and higher targets.",
+    "source": "Simply Wall St.",
+    "summary": "Bank of America\u2019s recent update on Humana (HUM) focused on one thing investors care about most: the broker flagged performance ahead of key financial targets and the possibility of higher 2028 guidance. Recent trading has reflected that optimism. Humana\u2019s share price is up 63.24% year to date, supported by a 72.87% total shareholder return over the past 12 months. However, the 3 year total shareholder return is slightly negative, which shows how recent this momentum shift has been. Spot other...",
     "tag": "good",
-    "title": "Merrill Has Gone on a Hiring Tear in Recent Weeks, Recruiting Financial Advisors With $3.4 Billion",
-    "why": "More advisors can help bring in more wealthy clients."
+    "title": "What Investors Might Be Missing On Humana (HUM)",
+    "why": "Accurate analysis helps build trust with clients and investors."
    },
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html",
-    "plain": "A Bank of America analyst said that demand for computer chips will stay strong and support the chip industry.",
-    "source": "TipRanks",
-    "summary": "Bank of America (BofA) analyst Vivek Arya sees no sign of a slowdown in the chip industry. In a recent note, the 5-star analyst said strong demand and large buyback plans will continue to support semiconductor stocks. He cited roughly $290 billion in combined buyback authorizations from Nvidia (NVDA), Micron (MU), and Lam Research (LRCX). He also pointed to steady demand at KLA (KLAC) and Texas Instruments (TXN). However, he said industry concerns are more focused on 2028, when infrastructure li",
-    "tag": "neutral",
-    "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
-    "why": "This is market research rather than a direct business action."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://247wallst.com/investing/2026/12/03/bank-of-america-warns-of-3-rate-hikes-4-high-yield-energy-stocks-built-to-profit-right-now/",
-    "plain": "Bank of America warned that three interest rate hikes could happen, which might cause trouble for certain stock payouts.",
-    "source": "24/7 Wall St.",
-    "summary": "Three Fed hikes could hit dividend stocks hard, yet some energy payers have the cash flow and debt profile to shrug them off. Which four earn a spot, and what single risk could still undercut their checks?",
-    "tag": "neutral",
-    "title": "Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now",
-    "why": "It shares economic warnings without changing the bank's core operations."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.proactiveinvestors.com/companies/news/1102940/costco-sales-growth-accelerates-as-bank-of-america-raises-earnings-forecasts-1102940.html",
-    "plain": "Bank of America raised its profit expectations for Costco after seeing faster sales growth at the retailer.",
-    "source": "Proactive",
-    "summary": "Bank of America has raised its earnings forecasts for Costco Wholesale Corporation (NASDAQ:COST, XETRA:CTO), the United States warehouse retailer, after stronger first-quarter sales growth and accelerating November trading. The bank reiterated its Buy rating and increased its financial 2027...",
-    "tag": "neutral",
-    "title": "Costco sales growth accelerates as Bank of America raises earnings forecasts",
-    "why": "It reflects research on another company rather than direct bank earnings."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-just-weighed-in-on-warren-buffetts-5-biggest-stock-bets-he-likes-this-one-better-than-all-of-them/",
-    "plain": "A TV commentator discussed Warren Buffett stock bets, including companies like Apple, Coca-Cola, and Alphabet.",
-    "source": "24/7 Wall St.",
-    "summary": "Apple, Coca-Cola, and Alphabet all sit in Buffett's portfolio, yet Jim Cramer says none of them is the smartest way to follow the Oracle of Omaha. One overlooked alternative offers a hidden advantage the big five can't match.",
-    "tag": "neutral",
-    "title": "Jim Cramer Just Weighed In on Warren Buffett\u2019s 5 Biggest Stock Bets. He Likes This One Better Than All of Them.",
-    "why": "The bank is not mentioned as the main subject of the commentary."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/technology/ai/articles/bank-america-names-top-software-130929939.html",
-    "plain": "Bank of America shared its list of top software stocks that could benefit the most from artificial intelligence spending.",
-    "source": "GuruFocus.com",
-    "summary": "The next wave of technology spending could favor incumbents.",
-    "tag": "neutral",
-    "title": "Bank of America Names Top Software Stocks for AI Boom",
-    "why": "This is published research and analysis rather than a direct bank project."
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-faces-slowing-capital-174508266.html",
+    "plain": "A firm downgraded the bank because its capital markets business is growing more slowly.",
+    "source": "MT Newswires",
+    "summary": "Bank of America's (BAC) is facing headwinds in capital markets, though its net interest income is ex",
+    "tag": "bad",
+    "title": "Bank of America Faces Slowing Capital Markets Growth, Morgan Stanley Says in Downgrade",
+    "why": "Slower growth in capital markets means less money made from those services."
    }
   ],
-  "overview": "Recent news shows Bank of America hiring wealth managers, analyzing chip demand, warning about interest rate hikes, and updating retail forecasts."
+  "overview": "Recent news covers questions about leadership, auto market trends, competitor comparisons, and analysis of other companies."
  },
- "news_fetched": "2026-12-04",
+ "news_fetched": "2026-12-05",
  "profile": {
   "beta": 1.187,
   "city": "Charlotte",
   "country": "United States",
   "employees": 210000.0,
-  "forward_pe": 9.182117,
+  "forward_pe": 9.048706,
   "high_52w": 65.23,
   "industry": "Banks - Diversified",
   "long_name": "Bank of America Corporation",
   "low_52w": 46.12,
-  "market_cap": 327690944512.0,
-  "pe": 11.582928,
+  "market_cap": 322929786880.0,
+  "pe": 11.169451,
   "profit_margin": 0.28064,
   "quote_type": "EQUITY",
   "revenue": 114874998784.0,

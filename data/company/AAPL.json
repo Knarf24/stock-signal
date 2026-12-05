@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/crypto/article/mark-cuban-still-owns-millions-in-crypto-his-brutal-warning-should-worry-bitcoin-bulls-105228158.html",
-   "source": "Yahoo Finance",
-   "summary": "Marc Cuban shares his latest concerns on crypto amidst a deep pullback in prices.",
-   "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/",
+   "date": "2026-12-05",
+   "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-said-he-didn-t-understand-tech-here-s-how-apple-became-berkshire-hathaway-s-biggest-winner-of-all-time/",
    "source": "Motley Fool",
-   "summary": "The consumer tech juggernaut is joining the AI race without the huge construction bills its rivals are paying.",
-   "title": "1 Stat That Makes Apple Hard to Ignore This December"
+   "summary": "Buffett learned to see Apple as a business whose customers he could understand.",
+   "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time."
+  },
+  {
+   "date": "2026-12-05",
+   "link": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats",
+   "source": "TheStreet",
+   "summary": "Standard Chartered revises Bitcoin\u2019s price targets through 2030.",
+   "title": "Standard Chartered revises Bitcoin price targets on AI threats"
   },
   {
    "date": "2026-12-04",
-   "link": "https://www.tikr.com/blog/george-soros-berkshire-hathaway-and-another-famous-investor-own-apple-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261204-v66v5f22",
+   "link": "https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html",
+   "source": "Yahoo Finance Video",
+   "summary": "The Market Hang panel turns to Nvidia, where Tengler pulled a buy order and invokes the \"cockroach theory\" on Jensen Huang, why Amazon, Microsoft and Apple are the \"adults in the room,\" whether this is 1999 again, a spirited fight over AI schools and charter schools, and each manager's one big takeaway for 2027.",
+   "title": "Three money managers who won't touch crypto, and one who will"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.barrons.com/articles/warren-buffett-35929127?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "What was his secret sauce? Deep research, a focus on blue-chip companies, and the ability to make quick decisions.",
+   "title": "Warren Buffett: How He Did It"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.tikr.com/blog/trump-says-tsmc-has-close-to-100-of-the-market-its-265-billion-u-s-investment-has-a-price?ref=yahoofinance&tlnk=yf-261204-gxc934gm",
    "source": "TIKR",
-   "summary": "Key TakeawaysSoros Fund Management cut its Apple stake by 26% in the third quarter. Berkshire Hathaway kept all 227.",
-   "title": "George Soros, Berkshire Hathaway and Another Famous Investor Own Apple. Here\u2019s Who Sold Recently"
+   "summary": "Key TakeawaysPresident Trump praised TSMC\u2019s $265 billion U. S.",
+   "title": "Trump Says TSMC Has \u201cClose to 100% of the Market.\u201d Its $265 Billion U.S. Investment Has a Price"
   },
   {
    "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-061518354.html",
-   "source": "Simply Wall St.",
-   "summary": "Apple has climbed to a recent close of US$346.85 after a strong multi\u2011year run. This puts a sharper spotlight on whether that share price lines up with the cash flows the business can generate over time. Over the past 5 years the stock has returned 103.6%, so a lot of future cash generation is already riding on the current valuation debate. Fresh developments in foldable iPhones, AI enabled products and legal disputes can reshape expectations for margins, capital spending and ultimately the...",
-   "title": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://www.marketbeat.com/instant-alerts/event-mp-materials-sees-robotics-demand-grow-as-china-export-curbs-drive-magnet-supply-concerns-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "source": "MarketBeat",
-   "summary": "MP Materials (NYSE:MP) is seeing growing interest from robotics and other technology customers seeking rare earth magnets outside China, Chief Financial Officer Ryan Corbett said during a fireside chat with Deutsche Bank analyst Corinne Blanchard. Corbett said the company\u2019s vertically integrated su",
-   "title": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://www.cryptoprowl.com/releases/01-quantum-says-its-quantum-safe-products-are-ready-as-nsa-urges-faster-encryption-upgrades-8214",
-   "source": "CryptoProwl",
-   "summary": "Toronto-based cybersecurity company 01 Quantum (TSXV: $ONE) (OTC: $OONEF) said Thursday its post-quantum security p...",
-   "title": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades"
+   "link": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm",
+   "source": "Stocktwits",
+   "summary": "Anthropic is now the seventh-largest U.S.-listed company by market cap, above Tesla but below AI and rocket launch company SpaceX.",
+   "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "3cd4f516c8ea",
+  "by": "gemini",
+  "digest": "3801b7bd28e9",
   "items": [
    {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/crypto/article/mark-cuban-still-owns-millions-in-crypto-his-brutal-warning-should-worry-bitcoin-bulls-105228158.html",
-    "plain": "",
-    "source": "Yahoo Finance",
-    "summary": "Marc Cuban shares his latest concerns on crypto amidst a deep pullback in prices.",
-    "tag": "bad",
-    "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/",
-    "plain": "",
+    "date": "2026-12-05",
+    "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-said-he-didn-t-understand-tech-here-s-how-apple-became-berkshire-hathaway-s-biggest-winner-of-all-time/",
+    "plain": "Warren Buffett realized he could understand Apple as a business, making it his most successful investment over time.",
     "source": "Motley Fool",
-    "summary": "The consumer tech juggernaut is joining the AI race without the huge construction bills its rivals are paying.",
+    "summary": "Buffett learned to see Apple as a business whose customers he could understand.",
+    "tag": "good",
+    "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
+    "why": "It shows strong consumer loyalty and business success."
+   },
+   {
+    "date": "2026-12-05",
+    "link": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "Standard Chartered revises Bitcoin\u2019s price targets through 2030.",
     "tag": "neutral",
-    "title": "1 Stat That Makes Apple Hard to Ignore This December",
+    "title": "Standard Chartered revises Bitcoin price targets on AI threats",
     "why": ""
    },
    {
     "date": "2026-12-04",
-    "link": "https://www.tikr.com/blog/george-soros-berkshire-hathaway-and-another-famous-investor-own-apple-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261204-v66v5f22",
+    "link": "https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html",
+    "plain": "Money managers called Amazon, Microsoft, and Apple the adults in the room during a panel discussion.",
+    "source": "Yahoo Finance Video",
+    "summary": "The Market Hang panel turns to Nvidia, where Tengler pulled a buy order and invokes the \"cockroach theory\" on Jensen Huang, why Amazon, Microsoft and Apple are the \"adults in the room,\" whether this is 1999 again, a spirited fight over AI schools and charter schools, and each manager's one big takeaway for 2027.",
+    "tag": "good",
+    "title": "Three money managers who won't touch crypto, and one who will",
+    "why": "It highlights the company as a stable and reliable business."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.barrons.com/articles/warren-buffett-35929127?siteid=yhoof2&yptr=yahoo",
+    "plain": "",
+    "source": "Barrons.com",
+    "summary": "What was his secret sauce? Deep research, a focus on blue-chip companies, and the ability to make quick decisions.",
+    "tag": "neutral",
+    "title": "Warren Buffett: How He Did It",
+    "why": ""
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.tikr.com/blog/trump-says-tsmc-has-close-to-100-of-the-market-its-265-billion-u-s-investment-has-a-price?ref=yahoofinance&tlnk=yf-261204-gxc934gm",
     "plain": "",
     "source": "TIKR",
-    "summary": "Key TakeawaysSoros Fund Management cut its Apple stake by 26% in the third quarter. Berkshire Hathaway kept all 227.",
-    "tag": "bad",
-    "title": "George Soros, Berkshire Hathaway and Another Famous Investor Own Apple. Here\u2019s Who Sold Recently",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-061518354.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Apple has climbed to a recent close of US$346.85 after a strong multi\u2011year run. This puts a sharper spotlight on whether that share price lines up with the cash flows the business can generate over time. Over the past 5 years the stock has returned 103.6%, so a lot of future cash generation is already riding on the current valuation debate. Fresh developments in foldable iPhones, AI enabled products and legal disputes can reshape expectations for margins, capital spending and ultimately the...",
-    "tag": "good",
-    "title": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.marketbeat.com/instant-alerts/event-mp-materials-sees-robotics-demand-grow-as-china-export-curbs-drive-magnet-supply-concerns-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "",
-    "source": "MarketBeat",
-    "summary": "MP Materials (NYSE:MP) is seeing growing interest from robotics and other technology customers seeking rare earth magnets outside China, Chief Financial Officer Ryan Corbett said during a fireside chat with Deutsche Bank analyst Corinne Blanchard. Corbett said the company\u2019s vertically integrated su",
+    "summary": "Key TakeawaysPresident Trump praised TSMC\u2019s $265 billion U. S.",
     "tag": "neutral",
-    "title": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns",
+    "title": "Trump Says TSMC Has \u201cClose to 100% of the Market.\u201d Its $265 Billion U.S. Investment Has a Price",
     "why": ""
    },
    {
     "date": "2026-12-04",
-    "link": "https://www.cryptoprowl.com/releases/01-quantum-says-its-quantum-safe-products-are-ready-as-nsa-urges-faster-encryption-upgrades-8214",
+    "link": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm",
     "plain": "",
-    "source": "CryptoProwl",
-    "summary": "Toronto-based cybersecurity company 01 Quantum (TSXV: $ONE) (OTC: $OONEF) said Thursday its post-quantum security p...",
+    "source": "Stocktwits",
+    "summary": "Anthropic is now the seventh-largest U.S.-listed company by market cap, above Tesla but below AI and rocket launch company SpaceX.",
     "tag": "neutral",
-    "title": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+    "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
     "why": ""
    }
   ],
-  "overview": null
+  "overview": "Recent news discusses Apple as a stable business that famous investors understand well, while also mentioning broader technology and cryptocurrency topics."
  },
- "news_fetched": "2026-12-04",
+ "news_fetched": "2026-12-05",
  "profile": {
   "beta": 1.071,
   "city": "Cupertino",
   "country": "United States",
   "employees": 167000.0,
-  "forward_pe": 32.806095,
+  "forward_pe": 32.713406,
   "high_52w": 360.83,
   "industry": "Consumer Electronics",
   "long_name": "Apple Inc.",
   "low_52w": 243.42,
-  "market_cap": 5040487530496.0,
-  "pe": 39.059685,
+  "market_cap": 5026245771264.0,
+  "pe": 38.51559,
   "profit_margin": 0.27604,
   "quote_type": "EQUITY",
   "revenue": 478833999872.0,

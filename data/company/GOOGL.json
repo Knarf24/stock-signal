@@ -61,128 +61,128 @@
  },
  "news": [
   {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html",
-   "source": "Simply Wall St.",
-   "summary": "AI adoption is moving fast and policy makers are trying to catch up. The Trump AI task force has pushed major tech groups like Alphabet, Microsoft and Nvidia to bring in external auditors for their models by year end, which puts real scrutiny on the systems that run in big cloud environments. That focus on governance keeps attention on AI infrastructure providers. This article walks through three Canadian listed stocks linked to global cloud and AI platforms from this screener. The stocks...",
-   "title": "3 Canadian AI Stocks To Own In December 2026"
+   "date": "2026-12-05",
+   "link": "https://www.thestreet.com/crypto/policy/google-reveals-major-deadline-amid-quantum-risks",
+   "source": "TheStreet",
+   "summary": "Websites have until March 15, 2027, to replace certificates that rely on the affected keys or face warnings in Chrome.",
+   "title": "Google reveals major deadline amid quantum risks"
+  },
+  {
+   "date": "2026-12-05",
+   "link": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats",
+   "source": "TheStreet",
+   "summary": "Standard Chartered revises Bitcoin\u2019s price targets through 2030.",
+   "title": "Standard Chartered revises Bitcoin price targets on AI threats"
   },
   {
    "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html",
-   "source": "Yahoo Finance",
-   "summary": "The panic in bitcoin continues.",
-   "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens"
+   "link": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.",
+   "title": "The US lost 6,000 jobs in November: The Fed will hike anyway"
   },
   {
    "date": "2026-12-04",
-   "link": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/",
-   "source": "Motley Fool",
-   "summary": "The consumer tech juggernaut is joining the AI race without the huge construction bills its rivals are paying.",
-   "title": "1 Stat That Makes Apple Hard to Ignore This December"
+   "link": "https://www.barrons.com/articles/warren-buffett-35929127?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "What was his secret sauce? Deep research, a focus on blue-chip companies, and the ability to make quick decisions.",
+   "title": "Warren Buffett: How He Did It"
   },
   {
    "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-saudi-095520518.html",
-   "source": "MT Newswires",
-   "summary": "Alphabet's (GOOG, GOOGL) Google has bought millions of dollars' worth of political violence insuranc",
-   "title": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing"
+   "link": "https://www.barrons.com/articles/ai-sec-filings-investing-eb7cd191?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Companies appear to be using artificial intelligence to write reports filed with the SEC.",
+   "title": "We Found a Use for AI: SEC Filings"
   },
   {
    "date": "2026-12-04",
-   "link": "https://www.fool.com/investing/2026/12/04/elon-musk-just-delivered-some-very-good-news-for-spacex-stock-but-there-s-a-catch/",
-   "source": "Motley Fool",
-   "summary": "Two of SpaceX's biggest AI customers could pay it $48 billion annually.",
-   "title": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch."
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://stocktwits.com/news-articles/markets/equity/wulf-stock-slumps-4-overnight-anthropic-partner-tera-wulf-reportedly-looks-to-raise-5-b-in-bonds/cN54V0CR9rg",
-   "source": "Stocktwits",
-   "summary": "According to a Financial Times report citing people familiar with the matter, TeraWulf is looking to raise about $5 billion in bonds to build facilities in Kentucky.",
-   "title": "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds"
+   "link": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Stocks are selling off on a report that OpenAI's annualized revenue stalled at $50 billion, nearly 20% below its own target. Deirdre Bosa explains why a noisy, unaudited run-rate number can still rattle the entire market: Microsoft, Oracle, Amazon, and the neoclouds are spending hundreds of billions as \"AI landlords,\" and roughly a third of the hyperscaler backlog is rented by one private tenant, OpenAI.",
+   "title": "OpenAI's miss exposes the AI trade's concentration problem"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "924564000c99",
+  "digest": "2fa33e90372f",
   "items": [
    {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html",
-    "plain": "A government task force is making Alphabet and other tech companies use outside auditors to check their artificial intelligence models.",
-    "source": "Simply Wall St.",
-    "summary": "AI adoption is moving fast and policy makers are trying to catch up. The Trump AI task force has pushed major tech groups like Alphabet, Microsoft and Nvidia to bring in external auditors for their models by year end, which puts real scrutiny on the systems that run in big cloud environments. That focus on governance keeps attention on AI infrastructure providers. This article walks through three Canadian listed stocks linked to global cloud and AI platforms from this screener. The stocks...",
-    "tag": "mixed",
-    "title": "3 Canadian AI Stocks To Own In December 2026",
-    "why": "It increases rules and oversight for artificial intelligence systems."
+    "date": "2026-12-05",
+    "link": "https://www.thestreet.com/crypto/policy/google-reveals-major-deadline-amid-quantum-risks",
+    "plain": "Google told websites they must replace older security keys by March 15, 2027, or Chrome will show security warnings.",
+    "source": "TheStreet",
+    "summary": "Websites have until March 15, 2027, to replace certificates that rely on the affected keys or face warnings in Chrome.",
+    "tag": "neutral",
+    "title": "Google reveals major deadline amid quantum risks",
+    "why": "It is a routine security update for web safety."
+   },
+   {
+    "date": "2026-12-05",
+    "link": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats",
+    "plain": "Standard Chartered changed its Bitcoin price targets because of artificial intelligence threats.",
+    "source": "TheStreet",
+    "summary": "Standard Chartered revises Bitcoin\u2019s price targets through 2030.",
+    "tag": "neutral",
+    "title": "Standard Chartered revises Bitcoin price targets on AI threats",
+    "why": "It discusses cryptocurrency pricing rather than Google operations."
    },
    {
     "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html",
-    "plain": "",
-    "source": "Yahoo Finance",
-    "summary": "The panic in bitcoin continues.",
+    "link": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
+    "plain": "The United States lost 6,000 jobs in November, but experts expect interest rates to rise anyway.",
+    "source": "Yahoo Finance Video",
+    "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.",
     "tag": "neutral",
-    "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
-    "why": ""
+    "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
+    "why": "This is macro economic news, not specific to Google."
    },
    {
     "date": "2026-12-04",
-    "link": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "The consumer tech juggernaut is joining the AI race without the huge construction bills its rivals are paying.",
+    "link": "https://www.barrons.com/articles/warren-buffett-35929127?siteid=yhoof2&yptr=yahoo",
+    "plain": "A report examined Warren Buffett's investment strategy, highlighting deep research and fast decisions.",
+    "source": "Barrons.com",
+    "summary": "What was his secret sauce? Deep research, a focus on blue-chip companies, and the ability to make quick decisions.",
     "tag": "neutral",
-    "title": "1 Stat That Makes Apple Hard to Ignore This December",
-    "why": ""
+    "title": "Warren Buffett: How He Did It",
+    "why": "It is a historical profile of an investor."
    },
    {
     "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-saudi-095520518.html",
-    "plain": "Alphabet bought millions of dollars in political violence insurance for its data centers in Saudi Arabia before refinancing.",
-    "source": "MT Newswires",
-    "summary": "Alphabet's (GOOG, GOOGL) Google has bought millions of dollars' worth of political violence insuranc",
+    "link": "https://www.barrons.com/articles/ai-sec-filings-investing-eb7cd191?siteid=yhoof2&yptr=yahoo",
+    "plain": "Companies appear to be using artificial intelligence to write official reports for the government.",
+    "source": "Barrons.com",
+    "summary": "Companies appear to be using artificial intelligence to write reports filed with the SEC.",
     "tag": "neutral",
-    "title": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing",
-    "why": "It protects company property from political risks."
+    "title": "We Found a Use for AI: SEC Filings",
+    "why": "It describes general business software use."
    },
    {
     "date": "2026-12-04",
-    "link": "https://www.fool.com/investing/2026/12/04/elon-musk-just-delivered-some-very-good-news-for-spacex-stock-but-there-s-a-catch/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Two of SpaceX's biggest AI customers could pay it $48 billion annually.",
+    "link": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html",
+    "plain": "Reports say OpenAI missed its revenue targets, causing worry because many companies spend heavily on artificial intelligence.",
+    "source": "Yahoo Finance Video",
+    "summary": "Stocks are selling off on a report that OpenAI's annualized revenue stalled at $50 billion, nearly 20% below its own target. Deirdre Bosa explains why a noisy, unaudited run-rate number can still rattle the entire market: Microsoft, Oracle, Amazon, and the neoclouds are spending hundreds of billions as \"AI landlords,\" and roughly a third of the hyperscaler backlog is rented by one private tenant, OpenAI.",
     "tag": "neutral",
-    "title": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://stocktwits.com/news-articles/markets/equity/wulf-stock-slumps-4-overnight-anthropic-partner-tera-wulf-reportedly-looks-to-raise-5-b-in-bonds/cN54V0CR9rg",
-    "plain": "",
-    "source": "Stocktwits",
-    "summary": "According to a Financial Times report citing people familiar with the matter, TeraWulf is looking to raise about $5 billion in bonds to build facilities in Kentucky.",
-    "tag": "neutral",
-    "title": "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds",
-    "why": ""
+    "title": "OpenAI's miss exposes the AI trade's concentration problem",
+    "why": "It concerns a competitor and broad industry spending."
    }
   ],
-  "overview": "Alphabet is facing new rules for its artificial intelligence systems and is getting special insurance for its data centers in Saudi Arabia."
+  "overview": "Google set a deadline for websites to update security keys to prevent quantum risks, while broader news focused on artificial intelligence, jobs, and the economy."
  },
- "news_fetched": "2026-12-04",
+ "news_fetched": "2026-12-05",
  "profile": {
   "beta": 1.197,
   "city": "Mountain View",
   "country": "United States",
   "employees": 204757.0,
-  "forward_pe": 18.933367,
+  "forward_pe": 18.52317,
   "high_52w": 408.61,
   "industry": "Internet Content & Information",
   "long_name": "Alphabet Inc.",
   "low_52w": 262.73,
-  "market_cap": 3586282487808.0,
-  "pe": 15.130186,
+  "market_cap": 3508584841216.0,
+  "pe": 14.802386,
   "profit_margin": 0.50031,
   "quote_type": "EQUITY",
   "revenue": 471097999360.0,

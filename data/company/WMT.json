@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-offers-buy-back-flipkart-094748703.html",
-   "source": "MT Newswires",
-   "summary": "Walmart (WMT) is allowing Flipkart employees to sell back shares in the Indian subsidiary, Bloomberg",
-   "title": "Walmart Offers to Buy Back Flipkart Employee Shares as IPO Plans Delayed"
+   "date": "2026-12-05",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-recession-proof-020135686.html",
+   "source": "Insider Monkey",
+   "summary": "A November report by The Wall Street Journal said October\u2019s market rout forced hedge funds to unwind positions at their fastest pace in more than a decade, reduce leverage and cut staff. Morgan Stanley estimated that stock-picking funds\u2019 market exposure had fallen approximately 9% since June, while more than 40% of those funds were flat [\u2026]",
+   "title": "5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027"
+  },
+  {
+   "date": "2026-12-05",
+   "link": "https://www.barrons.com/articles/the-gift-of-retail-stocks-f2f60243?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Big picks for fans of consumer stocks.",
+   "title": "The Gift of Retail Stocks"
   },
   {
    "date": "2026-12-04",
-   "link": "https://www.retail-insight-network.com/news/flipkart-names-rohit-bhagat-ceo/",
-   "source": "Retail Insight Network",
-   "summary": "Bhagat has been chairman of PhonePe\u2019s \u2013 Walmart\u2019s financial services subsidiary\u2013 board for almost six years.",
-   "title": "Walmart-owned Flipkart names Rohit Bhagat as CEO"
+   "link": "https://247wallst.com/investing/2026/12/04/doug-mcmillon-started-at-walmart-unloading-trucks-for-6-50-an-hour-in-1984-and-retired-as-ceo-with-more-than-500-million-in-stock-disney-just-gave-him-the-board-seat-bob-iger-is-leaving/",
+   "source": "24/7 Wall St.",
+   "summary": "Doug McMillon was 17 when Walmart paid him $6.50 an hour to unload trucks. He retired as CEO with more than $500 million of its stock, and Disney just elected him to its board as Bob Iger leaves. What the filings show, and three dates for retirees who own Disney.",
+   "title": "Doug McMillon Started at Walmart Unloading Trucks for $6.50 an Hour in 1984 and Retired as CEO With More Than $500 Million in Stock. Disney Just Gave Him the Board Seat Bob Iger Is Leaving"
   },
   {
    "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html",
-   "source": "Zacks",
-   "summary": "COST's November sales climbed 11.9%, driven by strong comparable sales and digital growth, while WMT and BJ also delivered solid retail momentum.",
-   "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club"
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/04/colgate-palmolive-vs-on-holding-which-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Colgate-Palmolive's defensive appeal goes head-to-head with On's premium growth, and the article weighs which profile suits a 2027 portfolio best.",
+   "title": "Colgate-Palmolive vs. On Holding: Which Stock Is a Better Buy for 2027?"
   },
   {
-   "date": "2026-12-03",
-   "link": "https://www.nrn.com/quick-service/taco-bell-parent-yum-brands-hires-a-chief-ai-officer",
-   "source": "Nation's Restaurant News",
-   "summary": "Former Walmart data officer Harshil Patel becomes one of just a few CAIOs in the restaurant industry.",
-   "title": "Taco Bell parent Yum Brands hires a chief AI officer"
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/video/gary-vaynerchuck-latest-investment-214424468.html",
+   "source": "Bloomberg",
+   "summary": "VaynerX Chairman Gary Vaynerchuck and CRWD CEO Ryan Chen join Bloomberg's Romaine Bostick to discuss how the consumer incentive app is disrupting marketing and the creator economy.",
+   "title": "Gary Vaynerchuck on His Latest Investment"
   },
   {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html",
-   "source": "Simply Wall St.",
-   "summary": "Walmart (NasdaqGS:WMT) is expanding Sam's Club in Texas with four new clubs and extensive upgrades to existing sites. The Texas build out adds new membership warehouse capacity in the retailer's largest U.S. state presence and supports local hiring. Walmex is rolling out next generation AI powered stores in Mexico that integrate data driven operations with omnichannel shopping features. These Sam's Club Texas projects and Walmex AI store launches are part of a broader shift in Walmart's...",
-   "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html",
-   "source": "Zacks",
-   "summary": "COST's November sales jump 11.9% as competitive pricing, strong comparable sales across regions and rising digital demand reinforce its value-driven strategy.",
-   "title": "Costco's November Sales Surge as Its Value Strategy Pays Off"
+   "date": "2026-12-04",
+   "link": "https://www.barrons.com/articles/warren-buffett-jensen-huang-nvidia-berkshire-af2514eb?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "The Berkshire succession plan was logical, linear and defensible. It\u2019s a different story at Nvidia.",
+   "title": "Buffett Created a Succession Blueprint. Huang Created a Mess."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "475850918dc0",
+  "digest": "f6976ce5a173",
   "items": [
    {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-offers-buy-back-flipkart-094748703.html",
-    "plain": "Walmart offered to buy back shares from workers at its online shopping business in India because a public stock offering was delayed.",
-    "source": "MT Newswires",
-    "summary": "Walmart (WMT) is allowing Flipkart employees to sell back shares in the Indian subsidiary, Bloomberg",
-    "tag": "mixed",
-    "title": "Walmart Offers to Buy Back Flipkart Employee Shares as IPO Plans Delayed",
-    "why": "It costs money now, but helps keep workers happy while waiting."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.retail-insight-network.com/news/flipkart-names-rohit-bhagat-ceo/",
-    "plain": "The online shopping business owned by Walmart named a new chief executive officer who has experience with its digital payment service.",
-    "source": "Retail Insight Network",
-    "summary": "Bhagat has been chairman of PhonePe\u2019s \u2013 Walmart\u2019s financial services subsidiary\u2013 board for almost six years.",
-    "tag": "good",
-    "title": "Walmart-owned Flipkart names Rohit Bhagat as CEO",
-    "why": "New leadership helps guide business growth and daily operations."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html",
-    "plain": "Financial analysts highlighted Walmart and other stores for having strong sales and good retail momentum lately.",
-    "source": "Zacks",
-    "summary": "COST's November sales climbed 11.9%, driven by strong comparable sales and digital growth, while WMT and BJ also delivered solid retail momentum.",
-    "tag": "good",
-    "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
-    "why": "Strong sales mean more money coming into the business."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.nrn.com/quick-service/taco-bell-parent-yum-brands-hires-a-chief-ai-officer",
-    "plain": "A former data officer who used to work at Walmart was hired by another company to lead its artificial intelligence work.",
-    "source": "Nation's Restaurant News",
-    "summary": "Former Walmart data officer Harshil Patel becomes one of just a few CAIOs in the restaurant industry.",
+    "date": "2026-12-05",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-recession-proof-020135686.html",
+    "plain": "Hedge funds and professional investors have been reducing their market exposure and cutting staff following a market rout.",
+    "source": "Insider Monkey",
+    "summary": "A November report by The Wall Street Journal said October\u2019s market rout forced hedge funds to unwind positions at their fastest pace in more than a decade, reduce leverage and cut staff. Morgan Stanley estimated that stock-picking funds\u2019 market exposure had fallen approximately 9% since June, while more than 40% of those funds were flat [\u2026]",
     "tag": "neutral",
-    "title": "Taco Bell parent Yum Brands hires a chief AI officer",
-    "why": "This news involves a former worker moving to a different company."
+    "title": "5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027",
+    "why": "This describes broader investor actions rather than Walmart's operations."
    },
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html",
-    "plain": "Walmart is opening four new warehouse clubs in Texas, hiring local workers, and bringing new technology stores to Mexico.",
-    "source": "Simply Wall St.",
-    "summary": "Walmart (NasdaqGS:WMT) is expanding Sam's Club in Texas with four new clubs and extensive upgrades to existing sites. The Texas build out adds new membership warehouse capacity in the retailer's largest U.S. state presence and supports local hiring. Walmex is rolling out next generation AI powered stores in Mexico that integrate data driven operations with omnichannel shopping features. These Sam's Club Texas projects and Walmex AI store launches are part of a broader shift in Walmart's...",
+    "date": "2026-12-05",
+    "link": "https://www.barrons.com/articles/the-gift-of-retail-stocks-f2f60243?siteid=yhoof2&yptr=yahoo",
+    "plain": "Barron's featured retail stocks as big picks for consumers.",
+    "source": "Barrons.com",
+    "summary": "Big picks for fans of consumer stocks.",
     "tag": "good",
-    "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands",
-    "why": "Opening new locations helps the company reach more shoppers."
+    "title": "The Gift of Retail Stocks",
+    "why": "Positive attention on retail stocks can encourage customer shopping."
    },
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html",
-    "plain": "Another store company saw its sales jump in November due to low prices and strong digital demand.",
-    "source": "Zacks",
-    "summary": "COST's November sales jump 11.9% as competitive pricing, strong comparable sales across regions and rising digital demand reinforce its value-driven strategy.",
+    "date": "2026-12-04",
+    "link": "https://247wallst.com/investing/2026/12/04/doug-mcmillon-started-at-walmart-unloading-trucks-for-6-50-an-hour-in-1984-and-retired-as-ceo-with-more-than-500-million-in-stock-disney-just-gave-him-the-board-seat-bob-iger-is-leaving/",
+    "plain": "Former Walmart chief executive officer Doug McMillon joined the board of directors at Disney.",
+    "source": "24/7 Wall St.",
+    "summary": "Doug McMillon was 17 when Walmart paid him $6.50 an hour to unload trucks. He retired as CEO with more than $500 million of its stock, and Disney just elected him to its board as Bob Iger leaves. What the filings show, and three dates for retirees who own Disney.",
     "tag": "neutral",
-    "title": "Costco's November Sales Surge as Its Value Strategy Pays Off",
-    "why": "This describes a competitor rather than Walmart itself."
+    "title": "Doug McMillon Started at Walmart Unloading Trucks for $6.50 an Hour in 1984 and Retired as CEO With More Than $500 Million in Stock. Disney Just Gave Him the Board Seat Bob Iger Is Leaving",
+    "why": "This concerns a leadership role at a different company."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/04/colgate-palmolive-vs-on-holding-which-stock-is-a-better-buy-for-2027/",
+    "plain": "An article compares Colgate-Palmolive and On Holding for portfolios.",
+    "source": "Motley Fool",
+    "summary": "Colgate-Palmolive's defensive appeal goes head-to-head with On's premium growth, and the article weighs which profile suits a 2027 portfolio best.",
+    "tag": "neutral",
+    "title": "Colgate-Palmolive vs. On Holding: Which Stock Is a Better Buy for 2027?",
+    "why": "Walmart is not mentioned in this comparison."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/video/gary-vaynerchuck-latest-investment-214424468.html",
+    "plain": "Gary Vaynerchuck discussed a consumer incentive app on Bloomberg.",
+    "source": "Bloomberg",
+    "summary": "VaynerX Chairman Gary Vaynerchuck and CRWD CEO Ryan Chen join Bloomberg's Romaine Bostick to discuss how the consumer incentive app is disrupting marketing and the creator economy.",
+    "tag": "neutral",
+    "title": "Gary Vaynerchuck on His Latest Investment",
+    "why": "Walmart is not part of this discussion."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.barrons.com/articles/warren-buffett-jensen-huang-nvidia-berkshire-af2514eb?siteid=yhoof2&yptr=yahoo",
+    "plain": "An article compares the succession plans of Berkshire Hathaway and Nvidia.",
+    "source": "Barrons.com",
+    "summary": "The Berkshire succession plan was logical, linear and defensible. It\u2019s a different story at Nvidia.",
+    "tag": "neutral",
+    "title": "Buffett Created a Succession Blueprint. Huang Created a Mess.",
+    "why": "This news is about other companies."
    }
   ],
-  "overview": "Walmart is buying back shares from employees at its international online shopping business, appointing a new leader for that unit, expanding its warehouse clubs in Texas, and growing technology use in Mexico stores."
+  "overview": "Recent news mentions Walmart in discussions about popular consumer stocks and notes that its former chief executive officer joined the board of directors at Disney."
  },
- "news_fetched": "2026-12-04",
+ "news_fetched": "2026-12-05",
  "profile": {
   "beta": 0.508,
   "city": "Bentonville",
   "country": "United States",
   "employees": 2100000.0,
-  "forward_pe": 39.06182,
+  "forward_pe": 39.28496,
   "high_52w": 135.16,
   "industry": "Discount Stores",
   "long_name": "Walmart Inc.",
   "low_52w": 102.15,
-  "market_cap": 998044008448.0,
-  "pe": 47.742424,
+  "market_cap": 1003745312768.0,
+  "pe": 48.015152,
   "profit_margin": 0.02802,
   "quote_type": "EQUITY",
   "revenue": 745178988544.0,

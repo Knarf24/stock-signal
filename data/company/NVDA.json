@@ -105,128 +105,128 @@
  },
  "news": [
   {
+   "date": "2026-12-05",
+   "link": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
+   "source": "Yahoo Finance",
+   "summary": "House lawmakers say the Nvidia CEO showed \"willful blindness\" to his role in national security.",
+   "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony"
+  },
+  {
+   "date": "2026-12-05",
+   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-031435599.html",
+   "source": "Simply Wall St.",
+   "summary": "Nvidia\u2019s latest governance and export-control headaches have turned one of the market\u2019s biggest AI champions into a source of fresh questions. When a giant like Nvidia faces probes into internal controls and chip shipments, attention often shifts to alternative AI semiconductor and hardware stocks that might either sidestep similar risks or gain relative appeal. This article walks through 3 such companies from our screener and explains why their exposure to this news matters to you now. The...",
+   "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock"
+  },
+  {
+   "date": "2026-12-05",
+   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
+   "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas"
+  },
+  {
    "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+   "link": "https://finance.yahoo.com/technology/article/nvidia-delays-10-q-report-after-revealing-a-breakdown-in-internal-safeguards-what-else-dont-investors-know-232919684.html",
    "source": "Yahoo Finance",
-   "summary": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors awaited November jobs data.",
-   "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck"
+   "summary": "Nvidia's situation gets even worse.",
+   "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?"
   },
   {
    "date": "2026-12-04",
-   "link": "https://www.fool.com/investing/2026/12/04/is-palantir-still-a-millionaire-maker-stock/",
-   "source": "Motley Fool",
-   "summary": "The AI data analytics company's business has never looked better, and longtime shareholders have already scored big.",
-   "title": "Is Palantir Still a Millionaire-Maker Stock?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-095357227.html",
+   "link": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
    "source": "Yahoo Finance",
-   "summary": "Nvidia CEO Jensen Huang saw 'no red flags' with Megaspeed. Senators weren't buying it.",
-   "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony"
+   "summary": "Nvidia is delaying filing its quarterly results, citing Huang's affairs.",
+   "title": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees"
   },
   {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
+   "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html",
    "source": "Yahoo Finance",
-   "summary": "Nvidia says CEO Jensen Huang showed his commitment to national security during the his testimony before the Senate Banking Committee.",
-   "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Jensen Huang said something on Capitol Hill today that hits Nvidia's business directly: for the first time, he publicly admitted computers loaded with Nvidia chips are being smuggled into China. Deirdre Bosa explains why that admission means Washington is about to make tracking those chips Nvidia's job, and why the $10 billion in sales billed to Singapore in a single quarter, a line Nvidia quietly stopped reporting, is now the number to watch.",
-   "title": "Nvidia admits its chips reach China: What that costs shareholders"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/video/why-trump-is-backing-away-from-being-jensen-huangs-political-shield-220024450.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nRobust.AI and Geometric Intelligence founder Gary Marcus sits down with Deirdre Bosa to take a closer look at President Trump's tone shift when it comes to Huang.",
-   "title": "Why Trump is backing away from being Jensen Huang's political shield"
+   "summary": "Micron's memory boom and Nvidia's Washington troubles have flipped the chip trade.",
+   "title": "Nvidia is 2026's worst chip stock as Micron races ahead"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "e1100f7f60e4",
+  "digest": "4c5244a145bd",
   "items": [
    {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
-    "plain": "Stock markets fell as an OpenAI report revived fears about artificial intelligence and people waited for jobs data.",
+    "date": "2026-12-05",
+    "link": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
+    "plain": "The Nvidia CEO said he did not recall things 138 times during testimony, leading lawmakers to mention willful blindness.",
     "source": "Yahoo Finance",
-    "summary": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors awaited November jobs data.",
-    "tag": "neutral",
-    "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
-    "why": "It is general market news not specific to Nvidia."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.fool.com/investing/2026/12/04/is-palantir-still-a-millionaire-maker-stock/",
-    "plain": "An article discusses whether Palantir is a millionaire maker stock because its business looks strong.",
-    "source": "Motley Fool",
-    "summary": "The AI data analytics company's business has never looked better, and longtime shareholders have already scored big.",
-    "tag": "neutral",
-    "title": "Is Palantir Still a Millionaire-Maker Stock?",
-    "why": "This is about a different company, Palantir."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-095357227.html",
-    "plain": "Nvidia leader Jensen Huang testified before Congress, where senators doubted his claims about Megaspeed.",
-    "source": "Yahoo Finance",
-    "summary": "Nvidia CEO Jensen Huang saw 'no red flags' with Megaspeed. Senators weren't buying it.",
+    "summary": "House lawmakers say the Nvidia CEO showed \"willful blindness\" to his role in national security.",
     "tag": "bad",
-    "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony",
-    "why": "Congressional doubt creates political pressure and regulatory risks."
+    "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
+    "why": "Government scrutiny and lawmaker criticism create legal and regulatory trouble."
    },
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
-    "plain": "Nvidia stated that CEO Jensen Huang showed his commitment to national security during his Senate hearing.",
-    "source": "Yahoo Finance",
-    "summary": "Nvidia says CEO Jensen Huang showed his commitment to national security during the his testimony before the Senate Banking Committee.",
-    "tag": "good",
-    "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
-    "why": "Defending national security helps maintain a good relationship with the government."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
-    "plain": "Jensen Huang admitted that computers with Nvidia chips are smuggled into China, which may lead to stricter tracking rules.",
-    "source": "Yahoo Finance Video",
-    "summary": "Jensen Huang said something on Capitol Hill today that hits Nvidia's business directly: for the first time, he publicly admitted computers loaded with Nvidia chips are being smuggled into China. Deirdre Bosa explains why that admission means Washington is about to make tracking those chips Nvidia's job, and why the $10 billion in sales billed to Singapore in a single quarter, a line Nvidia quietly stopped reporting, is now the number to watch.",
+    "date": "2026-12-05",
+    "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-031435599.html",
+    "plain": "Governance and export control issues at Nvidia are making people look at rival chip companies.",
+    "source": "Simply Wall St.",
+    "summary": "Nvidia\u2019s latest governance and export-control headaches have turned one of the market\u2019s biggest AI champions into a source of fresh questions. When a giant like Nvidia faces probes into internal controls and chip shipments, attention often shifts to alternative AI semiconductor and hardware stocks that might either sidestep similar risks or gain relative appeal. This article walks through 3 such companies from our screener and explains why their exposure to this news matters to you now. The...",
     "tag": "bad",
-    "title": "Nvidia admits its chips reach China: What that costs shareholders",
-    "why": "Stricter government rules and tracking could hurt sales and operations."
+    "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock",
+    "why": "Competitors gain attention and potential advantage when Nvidia faces trouble."
    },
    {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/video/why-trump-is-backing-away-from-being-jensen-huangs-political-shield-220024450.html",
-    "plain": "Nvidia chief Jensen Huang testified before the Senate Banking Committee to defend how the company follows export rules.",
-    "source": "Yahoo Finance Video",
-    "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nRobust.AI and Geometric Intelligence founder Gary Marcus sits down with Deirdre Bosa to take a closer look at President Trump's tone shift when it comes to Huang.",
-    "tag": "mixed",
-    "title": "Why Trump is backing away from being Jensen Huang's political shield",
-    "why": "Defending rules shows compliance, but dealing with politicians brings ongoing scrutiny."
+    "date": "2026-12-05",
+    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
+    "plain": "Nvidia delayed a key financial report and, along with OpenAI, pulled down the broader stock market.",
+    "source": "Investor's Business Daily",
+    "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
+    "tag": "bad",
+    "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+    "why": "Delayed financial filings disrupt normal business reporting."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/technology/article/nvidia-delays-10-q-report-after-revealing-a-breakdown-in-internal-safeguards-what-else-dont-investors-know-232919684.html",
+    "plain": "Nvidia delayed its required financial report after admitting a breakdown in internal safeguards.",
+    "source": "Yahoo Finance",
+    "summary": "Nvidia's situation gets even worse.",
+    "tag": "bad",
+    "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
+    "why": "Failing internal safeguards points to poor management controls."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
+    "plain": "Nvidia delayed its financial results because of the CEO's personal affairs with employees.",
+    "source": "Yahoo Finance",
+    "summary": "Nvidia is delaying filing its quarterly results, citing Huang's affairs.",
+    "tag": "bad",
+    "title": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
+    "why": "CEO personal conduct causing business reporting delays harms leadership stability."
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html",
+    "plain": "Nvidia is the worst performing chip stock of the year while Micron races ahead.",
+    "source": "Yahoo Finance",
+    "summary": "Micron's memory boom and Nvidia's Washington troubles have flipped the chip trade.",
+    "tag": "bad",
+    "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
+    "why": "Falling behind rivals while dealing with government trouble hurts market standing."
    }
   ],
-  "overview": "Nvidia faces increased political and regulatory scrutiny as its CEO testifies in Congress about export rules and chip smuggling into China."
+  "overview": "Nvidia faces government investigations, export control questions, and delayed financial reports linked to its internal safeguards and the CEO."
  },
- "news_fetched": "2026-12-04",
+ "news_fetched": "2026-12-05",
  "profile": {
   "beta": 2.318,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 42000.0,
-  "forward_pe": 9.067598,
+  "forward_pe": 8.359389,
   "high_52w": 243.37,
   "industry": "Semiconductors",
   "long_name": "NVIDIA Corporation",
   "low_52w": 124.5,
-  "market_cap": 3635813810176.0,
-  "pe": 16.295456,
+  "market_cap": 3351845011456.0,
+  "pe": 14.909774,
   "profit_margin": 0.62535,
   "quote_type": "EQUITY",
   "revenue": 361808003072.0,

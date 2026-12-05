@@ -21,6 +21,20 @@
  "news": [
   {
    "date": "2026-12-04",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-approach-ryaay-post-flat-165600019.html",
+   "source": "Zacks",
+   "summary": "RYAAY's flat November traffic, declining earnings estimates and premium valuation raise concerns, but its cost advantages support the case for staying invested.",
+   "title": "How Should Investors Approach RYAAY Post a Flat November 2026 Traffic?"
+  },
+  {
+   "date": "2026-12-04",
+   "link": "https://www.trefis.com/stock/aal/articles/631382/can-american-airlines-stock-hit-18-again/2026-12-04",
+   "source": "Trefis",
+   "summary": "If you own American Airlines stock or are thinking about buying it, the question is what could lift it meaningfully from Thursday's close of $12.55, about 31% below its highest close of the past year. The airline's sales are growing fast, but almost none of that has reached profit. One change inside American's planes could help close that gap, and it is already under way. What is it, and how far could it carry the stock.",
+   "title": "Can American Airlines Stock Hit $18 Again?"
+  },
+  {
+   "date": "2026-12-04",
    "link": "https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-could-benefit-031248651.html",
    "source": "Simply Wall St.",
    "summary": "Oil markets are caught between forecasts of future oversupply and near term price support from shipping risks, and that tug of war is creating an unusual moment for investors. If fuel trends become less of a swing factor, companies that rely heavily on energy could see their cost base feel more predictable, while others may lose pricing power. This article walks through three airlines from the Global Oil-Importing Airlines and Passenger Travel Beneficiaries screener that are closely tied to...",
@@ -46,50 +60,56 @@
    "source": "Trefis",
    "summary": "If you own American Airlines stock or are weighing it, the question is what could lift it meaningfully from here. The shares closed at $12.59 on Tuesday, December 1, about 31% below their highest close of the past year. The hard part is that American is selling a lot more and keeping almost none of it. Sales rose about 19% from a year earlier in the quarter ended September, yet the airline still lost about $270 million. Its best chance of changing that sits at the front of the plane, and the que",
    "title": "What Could Send American Airlines Stock Higher?"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153026697.html",
-   "source": "Associated Press",
-   "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  V 299,570,976 0.",
-   "title": "BC-Most Active Stocks"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://www.trefis.com/stock/aal/articles/630158/is-american-airlines-next-big-thing-already-here/2026-12-01",
-   "source": "Trefis",
-   "summary": "American Airlines is selling more tickets at higher prices, yet it is losing money. Sales rose about 19% from a year earlier in the quarter ended September, but the airline still posted a net loss of about $270 million. The stock closed at $12.85 on Monday, close to 30% below its highest close of the past year. A meaningfully higher price rests on one change inside its planes, and on a cost it cannot control. So what is that change, and is it working.",
-   "title": "Is American Airlines' Next Big Thing Already Here?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "2410c81f3d23",
+  "digest": "bdd462c8d9e5",
   "items": [
    {
     "date": "2026-12-04",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-approach-ryaay-post-flat-165600019.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "RYAAY's flat November traffic, declining earnings estimates and premium valuation raise concerns, but its cost advantages support the case for staying invested.",
+    "tag": "neutral",
+    "title": "How Should Investors Approach RYAAY Post a Flat November 2026 Traffic?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-04",
+    "link": "https://www.trefis.com/stock/aal/articles/631382/can-american-airlines-stock-hit-18-again/2026-12-04",
+    "plain": "American Airlines is growing its sales fast, but almost none of that money reaches actual profit.",
+    "source": "Trefis",
+    "summary": "If you own American Airlines stock or are thinking about buying it, the question is what could lift it meaningfully from Thursday's close of $12.55, about 31% below its highest close of the past year. The airline's sales are growing fast, but almost none of that has reached profit. One change inside American's planes could help close that gap, and it is already under way. What is it, and how far could it carry the stock.",
+    "tag": "mixed",
+    "title": "Can American Airlines Stock Hit $18 Again?",
+    "why": "Sales are growing, but profits remain very low."
+   },
+   {
+    "date": "2026-12-04",
     "link": "https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-could-benefit-031248651.html",
-    "plain": "Lower oil prices could help airlines by making fuel costs more predictable.",
+    "plain": "",
     "source": "Simply Wall St.",
     "summary": "Oil markets are caught between forecasts of future oversupply and near term price support from shipping risks, and that tug of war is creating an unusual moment for investors. If fuel trends become less of a swing factor, companies that rely heavily on energy could see their cost base feel more predictable, while others may lose pricing power. This article walks through three airlines from the Global Oil-Importing Airlines and Passenger Travel Beneficiaries screener that are closely tied to...",
-    "tag": "good",
+    "tag": "neutral",
     "title": "3 Airline Stocks That Could Benefit Most From Lower Oil Prices",
-    "why": "Lower fuel costs reduce the airline's operating expenses."
+    "why": ""
    },
    {
     "date": "2026-12-03",
     "link": "https://www.trefis.com/stock/aal/articles/630936/what-could-lift-american-airlines-stock-to-17/2026-12-03",
-    "plain": "High fuel prices hurt profits even though ticket sales were strong.",
+    "plain": "Higher fuel prices erased strong sales for American Airlines, prompting the company to focus on selling more front-row seats.",
     "source": "Trefis",
     "summary": "American Airlines stock fell about 11% over the past year, while the S&P 500 rose about 10%. Management has said a big jump in fuel prices more than offset strong sales in the quarter that ended in September, and fuel is out of its hands. How American sells the front of its planes is not, and that is where a lift for the stock could start. So how much of the business sits up front.",
     "tag": "bad",
     "title": "What Could Lift American Airlines Stock To $17?",
-    "why": "Expensive fuel cancels out money made from selling tickets."
+    "why": "Higher fuel costs wiped out strong quarterly sales gains."
    },
    {
     "date": "2026-12-02",
     "link": "https://finance.yahoo.com/markets/stocks/articles/why-american-airlines-aal-dipped-221502501.html",
-    "plain": "The airline's stock price dropped slightly in the latest trading session.",
+    "plain": "American Airlines shares dropped by a little over one percent in the latest trading session.",
     "source": "Zacks",
     "summary": "In the most recent trading session, American Airlines (AAL) closed at $12.45, indicating a -1.11% shift from the previous trading day.",
     "tag": "neutral",
@@ -99,48 +119,28 @@
    {
     "date": "2026-12-02",
     "link": "https://www.trefis.com/stock/aal/articles/630524/what-could-send-american-airlines-stock-higher/2026-12-02",
-    "plain": "Ticket sales rose, but the airline kept almost none of the money.",
+    "plain": "American Airlines increased its sales by nineteen percent compared to last year, but kept almost none of it as profit.",
     "source": "Trefis",
     "summary": "If you own American Airlines stock or are weighing it, the question is what could lift it meaningfully from here. The shares closed at $12.59 on Tuesday, December 1, about 31% below their highest close of the past year. The hard part is that American is selling a lot more and keeping almost none of it. Sales rose about 19% from a year earlier in the quarter ended September, yet the airline still lost about $270 million. Its best chance of changing that sits at the front of the plane, and the que",
-    "tag": "bad",
+    "tag": "mixed",
     "title": "What Could Send American Airlines Stock Higher?",
-    "why": "High costs prevent the airline from keeping sales revenue."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153026697.html",
-    "plain": "The company was listed among the most active stocks on the market.",
-    "source": "Associated Press",
-    "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  V 299,570,976 0.",
-    "tag": "neutral",
-    "title": "BC-Most Active Stocks",
-    "why": "Trading activity reflects market interest rather than business performance."
-   },
-   {
-    "date": "2026-12-01",
-    "link": "https://www.trefis.com/stock/aal/articles/630158/is-american-airlines-next-big-thing-already-here/2026-12-01",
-    "plain": "Sales rose by nineteen percent, but the airline still lost two hundred seventy million dollars.",
-    "source": "Trefis",
-    "summary": "American Airlines is selling more tickets at higher prices, yet it is losing money. Sales rose about 19% from a year earlier in the quarter ended September, but the airline still posted a net loss of about $270 million. The stock closed at $12.85 on Monday, close to 30% below its highest close of the past year. A meaningfully higher price rests on one change inside its planes, and on a cost it cannot control. So what is that change, and is it working.",
-    "tag": "bad",
-    "title": "Is American Airlines' Next Big Thing Already Here?",
-    "why": "The airline loses money despite selling more tickets."
+    "why": "Higher sales did not successfully translate into higher profits."
    }
   ],
-  "overview": "Recent news shows American Airlines making more money from ticket sales, but high fuel costs and other expenses are wiping out those gains and leaving the company with losses."
+  "overview": "American Airlines is seeing fast growth in sales, but high fuel costs and low profit margins are holding the company back."
  },
- "news_fetched": "2026-12-04",
+ "news_fetched": "2026-12-05",
  "profile": {
   "beta": 1.422,
   "city": "Fort Worth",
   "country": "United States",
   "employees": 141100.0,
-  "forward_pe": 11.540547,
+  "forward_pe": 11.273874,
   "high_52w": 18.79,
   "industry": "Airlines",
   "long_name": "American Airlines Group Inc.",
   "low_52w": 10.09,
-  "market_cap": 8315861504.0,
+  "market_cap": 8123702272.0,
   "profit_margin": -0.00789,
   "quote_type": "EQUITY",
   "revenue": 60980998144.0,
