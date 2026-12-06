@@ -65,6 +65,17 @@ Based on DataCamp's [Stock Market Predictions with LSTM in Python](https://www.d
   rise more often than they fall) and momentum.
 - **PyTorch instead of TensorFlow 1.x**, % changes instead of raw prices, and many stocks trained together.
 
+## How it fits together
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/architecture/architecture-dark.svg">
+  <img src="docs/architecture/architecture-light.svg" alt="Stock Signal architecture: a GitHub Action runs update.py every weekday after the close. It downloads prices, company profiles and news from Yahoo Finance or Stooq, falling back to saved copies, then the LSTM pipeline retrains a PyTorch ensemble and writes the site's JSON files; plain-English company cards use Google Gemini when a key is set. GitHub Pages serves those files to the web page, which keeps the practice portfolio in localStorage." width="640">
+</picture>
+
+All the heavy work happens once a weekday in GitHub Actions. The page only reads ready-made JSON, so it opens instantly and needs no server.
+Every box is linked to the code it describes in the [interactive version](https://frank-ncube-portfolio.vercel.app/architecture/stock-signal.html).
+The diagram was made with [Archify](https://github.com/tt-a1i/archify) from `docs/architecture/architecture.archify.json`, checked against commit `60749cf`.
+
 ## Optional: AI summaries (free)
 
 Create a free key at https://aistudio.google.com (Get API key, no billing) and add it as a repository secret named

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1, "diagram_type": "architecture",
+  "meta": { "title": "Stock Signal: how it works", "output": "stock-signal.html", "quality_profile": "showcase", "locale": "en", "feedback_links": false,
+    "repository": { "url": "https://github.com/knarf24/stock-signal", "provider": "github", "link_mode": "web", "revision": "60749cf8147ee3f5d085b144307fc3391097637d" } },
+  "layout": { "mode": "auto" },
+  "components": [
+    { "id": "user", "type": "external", "label": "Visitor", "sublabel": "learning to invest" },
+    { "id": "page", "type": "frontend", "label": "Web page", "sublabel": "app.js, plain JS",
+      "explanation": "Reads the ready-made JSON files and draws Discover, company pages, news, the weekly calls, the scorecard and the practice portfolio. No Python runs in the browser.",
+      "sources": [ { "path": "web/app.js", "line": 28, "end_line": 32, "label": "reads JSON" } ] },
+    { "id": "portfolio", "type": "database", "label": "Practice portfolio", "sublabel": "localStorage",
+      "sources": [ { "path": "web/app.js", "line": 230, "end_line": 233 } ] },
+    { "id": "json", "type": "database", "label": "Site data", "sublabel": "web/data/*.json",
+      "explanation": "summary.json (cards and scorecard), one detail file per stock, and history.json, the live record of every weekday's call checked a week later.",
+      "sources": [ { "path": "stocksignal/pipeline.py", "line": 184, "end_line": 185 }, { "path": "stocksignal/pipeline.py", "line": 254, "end_line": 255 }, { "path": "stocksignal/pipeline.py", "line": 289, "end_line": 290 } ] },
+    { "id": "job", "type": "backend", "label": "Daily job", "sublabel": "update.py, weekdays",
+      "explanation": "A GitHub Action runs after the US market closes: tests on made-up prices, then update.py downloads prices and company data, retrains and writes the site data, commits it and redeploys.",
+      "sources": [ { "path": ".github/workflows/update-and-deploy.yml", "line": 1, "end_line": 60 }, { "path": "update.py", "line": 12, "end_line": 34 } ] },
+    { "id": "pipeline", "type": "backend", "label": "LSTM pipeline", "sublabel": "PyTorch, 3-model ensemble",
+      "explanation": "Builds 60-day inputs, splits train / validation / test by date with a 5-day gap, trains an averaged LSTM ensemble, scores it against simple baselines, then retrains on everything for this week's up/down call.",
+      "sources": [ { "path": "stocksignal/pipeline.py", "line": 89, "end_line": 103 }, { "path": "stocksignal/model.py", "line": 9, "end_line": 20 }, { "path": "stocksignal/features.py", "line": 1, "end_line": 10 } ] },
+    { "id": "ai", "type": "backend", "label": "Plain-English cards", "sublabel": "ai.py",
+      "explanation": "Writes company cards and news summaries with Gemini when GEMINI_API_KEY is set; otherwise uses the company's own profile text and simple word rules.",
+      "sources": [ { "path": "stocksignal/ai.py", "line": 61, "end_line": 78 }, { "path": "stocksignal/pipeline.py", "line": 229, "end_line": 231 } ] },
+    { "id": "saved", "type": "database", "label": "Saved copies", "sublabel": "data/prices + data/company",
+      "sources": [ { "path": "stocksignal/data.py", "line": 59, "end_line": 75 }, { "path": "stocksignal/company.py", "line": 1, "end_line": 5 } ] },
+    { "id": "market", "type": "external", "label": "Yahoo Finance / Stooq", "sublabel": "free, no key",
+      "sources": [ { "path": "stocksignal/data.py", "line": 1, "end_line": 6 }, { "path": "stocksignal/company.py", "line": 73, "end_line": 80 } ] },
+    { "id": "gemini", "type": "external", "label": "Google Gemini", "sublabel": "optional, free tier",
+      "sources": [ { "path": "stocksignal/ai.py", "line": 75, "end_line": 76 } ] },
+    { "id": "site", "type": "cloud", "label": "GitHub Pages", "sublabel": "static site",
+      "sources": [ { "path": "build_site.sh", "line": 1, "end_line": 7 }, { "path": ".github/workflows/update-and-deploy.yml", "line": 62, "end_line": 77 } ] }
+  ],
+  "boundaries": [
+    { "kind": "region", "label": "GitHub Actions (weekdays after the close)", "wraps": ["job", "pipeline", "ai"] },
+    { "kind": "region", "label": "Visitor's browser", "wraps": ["page", "portfolio"] }
+  ],
+  "connections": [
+    { "id": "open", "from": "user", "to": "page", "label": "opens", "variant": "emphasis" },
+    { "id": "serve", "from": "site", "to": "page", "label": "serves", "variant": "emphasis" },
+    { "id": "save", "from": "page", "to": "portfolio", "label": "pretend trades" },
+    { "id": "pub", "from": "json", "to": "site", "label": "published with" },
+    { "id": "fetch", "from": "job", "to": "market", "label": "prices, profile, news" },
+    { "id": "fallback", "from": "saved", "to": "job", "label": "fallback copy" },
+    { "id": "train", "from": "job", "to": "pipeline", "label": "run()", "variant": "emphasis" },
+    { "id": "cards", "from": "pipeline", "to": "ai", "label": "per company" },
+    { "id": "llm", "from": "ai", "to": "gemini", "label": "if key set", "variant": "dashed" },
+    { "id": "write", "from": "pipeline", "to": "json", "label": "writes", "variant": "emphasis" }
+  ],
+  "cards": [
+    { "dot": "emerald", "title": "Honest by design", "items": ["Test period is scored once; a separate validation period picks the stopping point", "Every call is compared with 'always up', momentum and the tutorial's averages"] },
+    { "dot": "amber", "title": "Not financial advice", "items": ["The AI is told to explain, never to recommend", "The practice portfolio uses pretend money and stays in the browser"] }
+  ]
+}
