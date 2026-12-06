@@ -96,20 +96,10 @@ def train_ensemble(X, y, Xv=None, yv=None, epochs=None):
     return nets, best
 
 
-def run(prices, sources=None, out_dir=WEB_DATA, now=None, companies=None, save_companies=False):
-    """prices: {ticker: DataFrame of Date/Open/High/Low/Close/Volume}.
-    companies: {ticker: dict from company.fetch()} (profile, dividends, news)."""
-    companies = companies or {}
-    torch.set_num_threads(max(1, os.cpu_count() or 1))
-    sources = sources or {}
-    watch = [w for w in config.WATCHLIST if w["ticker"] in prices]
-    market = prices[config.MARKET]
-    frames = {w["ticker"]: F.build(prices[w["ticker"]], market) for w in watch}
-    split = F.split_dates(market["Date"])
+def _honest_test(frames, watch, split):
+    """Learn on train, stop on validation, score on the untouched test.
+    Returns (train windows, validation windows, best epochs, per-stock results, pooled results)."""
     (tr0, tr1), (va0, va1), (te0, te1) = split["train"], split["val"], split["test"]
-    print("Train %s..%s  Validation %s..%s  Test %s..%s" % tuple(_day(x) for x in (tr0, tr1, va0, va1, te0, te1)))
-
-    # ---- 1. Honest test: learn on train, stop on validation, score on untouched test ----
     mean, std = F.norm_stats(frames.values(), tr1)
     parts = {"train": ([], []), "val": ([], [])}
     for fr in frames.values():
@@ -168,8 +158,12 @@ def run(prices, sources=None, out_dir=WEB_DATA, now=None, companies=None, save_c
     overall["margin"] = margin(len(truth_all) / max(len(watch), 1))  # stocks move together
     overall["up_call_share"] = _r(np.concatenate(pooled["lstm"]).mean())
     overall["thirds"] = thirds(np.concatenate(pooled["rank"]), np.concatenate(pooled["fwd"]))
+    return Xtr, Xva, best_epochs, per, overall
 
-    # ---- 2. Live model: same recipe, retrained on everything up to the latest labelled day ----
+
+def _train_live(frames, market, best_epochs):
+    """Same recipe, retrained on everything up to the latest labelled day.
+    Returns (mean, std, nets, epochs)."""
     last_labeled = pd.Timestamp(sorted(market["Date"])[-(config.HORIZON + 1)])
     mean2, std2 = F.norm_stats(frames.values(), last_labeled)
     Xs, ys = [], []
@@ -180,7 +174,11 @@ def run(prices, sources=None, out_dir=WEB_DATA, now=None, companies=None, save_c
     live_epochs = int(np.median(best_epochs))
     print("  Live model (%d epochs on %d windows):" % (live_epochs, sum(len(x) for x in Xs)))
     live_nets, _ = train_ensemble(np.concatenate(Xs), np.concatenate(ys), epochs=live_epochs)
+    return mean2, std2, live_nets, live_epochs
 
+
+def _load_history(out_dir):
+    """The saved live calls, so each call is logged once and scored when its week has passed."""
     os.makedirs(out_dir, exist_ok=True)
     hist_path = os.path.join(out_dir, "history.json")
     history = []
@@ -188,90 +186,105 @@ def run(prices, sources=None, out_dir=WEB_DATA, now=None, companies=None, save_c
         with open(hist_path) as f:
             history = json.load(f)
 
-    cards = []
-    for w in watch:
-        t = w["ticker"]
-        fr = frames[t]
-        X, _, rows = F.windows(fr, mean2, std2, need_label=False)
-        p_all = M.predict(live_nets, X[-1:])
-        p_now = float(p_all[-1])
-        i_now = int(rows[-1])
-        asof = _day(fr["Date"].iloc[i_now])
-        close = float(fr["Close"].iloc[i_now])
+    return hist_path, history
 
-        if not any(h["ticker"] == t and h["date"] == asof for h in history):
-            history.append({"ticker": t, "date": asof, "p": _r(p_now, 3), "close": _r(close, 2), "outcome": None})
 
-        # Score live calls whose week has passed.
-        dates = list(fr["Date"].map(_day))
-        pos = {d: k for k, d in enumerate(dates)}
-        for h in history:
-            if h["ticker"] != t or h["outcome"] is not None or h["date"] not in pos:
-                continue
-            k = pos[h["date"]] + config.HORIZON
-            if k < len(dates):
-                went_up = fr["Close"].iloc[k] > fr["Close"].iloc[pos[h["date"]]]
-                h["end_date"] = dates[k]
-                h["end_close"] = _r(fr["Close"].iloc[k], 2)
-                h["outcome"] = int((h["p"] > 0.5) == bool(went_up))
+def _score_history(history, t, fr):
+    """Score live calls whose week has passed."""
+    dates = list(fr["Date"].map(_day))
+    pos = {d: k for k, d in enumerate(dates)}
+    for h in history:
+        if h["ticker"] != t or h["outcome"] is not None or h["date"] not in pos:
+            continue
+        k = pos[h["date"]] + config.HORIZON
+        if k < len(dates):
+            went_up = fr["Close"].iloc[k] > fr["Close"].iloc[pos[h["date"]]]
+            h["end_date"] = dates[k]
+            h["end_close"] = _r(fr["Close"].iloc[k], 2)
+            h["outcome"] = int((h["p"] > 0.5) == bool(went_up))
 
-        live = [h for h in history if h["ticker"] == t and h["outcome"] is not None]
-        tail = fr.iloc[-config.CHART_DAYS:]
-        ema20 = fr["Close"].ewm(span=20, adjust=False).mean().iloc[-config.CHART_DAYS:]
-        test_calls = per[t]["test_calls"]
-        chart_calls = [[d, *test_calls[d]] for d in tail["Date"].map(_day) if d in test_calls]
-        usual = float(fr["up"].dropna().mean())
-        prev_close = float(fr["Close"].iloc[i_now - 1])
-        week_ago = float(fr["Close"].iloc[i_now - config.HORIZON])
 
-        comp = companies.get(t) or {}
-        st = C.stats(prices[t], comp)
-        card_text = ai.explain(w, comp)
-        comp["explain"] = card_text
-        overview, news = ai.summarize_news(w, comp)
-        if save_companies:
-            C.save(t, comp)
-        prof = comp.get("profile") or {}
-        company_block = {
-            "profile": {k: prof.get(k) for k in ("long_name", "industry", "summary", "website", "city", "state",
-                                                  "country", "employees", "quote_type", "expense_ratio") if prof.get(k)},
-            "explain": card_text, "stats": st,
-            "news_overview": overview, "news": news, "news_date": comp.get("news_fetched"),
-        }
+def _company(t, w, prices, companies, save_companies):
+    """Company profile, stats, plain-language card and news for one stock.
+    Returns (stats, card text, news, the "company" block of the stock's JSON)."""
+    comp = companies.get(t) or {}
+    st = C.stats(prices[t], comp)
+    card_text = ai.explain(w, comp)
+    comp["explain"] = card_text
+    overview, news = ai.summarize_news(w, comp)
+    if save_companies:
+        C.save(t, comp)
+    prof = comp.get("profile") or {}
+    company_block = {
+        "profile": {k: prof.get(k) for k in ("long_name", "industry", "summary", "website", "city", "state",
+                                              "country", "employees", "quote_type", "expense_ratio") if prof.get(k)},
+        "explain": card_text, "stats": st,
+        "news_overview": overview, "news": news, "news_date": comp.get("news_fetched"),
+    }
+    return st, card_text, news, company_block
 
-        detail = {
-            "ticker": t, "name": w["name"], "sector": w["sector"], "asof": asof,
-            "close": _r(close, 2), "p_up": _r(p_now, 3), "usual_up": _r(usual, 3), "lean": lean(p_now, usual),
-            "chart": {"dates": list(tail["Date"].map(_day)),
-                      "close": [_r(x, 2) for x in tail["Close"]],
-                      "ema20": [_r(x, 2) for x in ema20]},
-            "past_calls": chart_calls,  # [date, chance of up, went up?] from the untouched test
-            "live_calls": [h for h in history if h["ticker"] == t][-60:],
-            "metrics": per[t]["metrics"], "price_error": per[t]["price_error"],
-            "source": sources.get(t, "saved copy"),
-            "company": company_block,
-        }
-        with open(os.path.join(out_dir, "%s.json" % t), "w") as f:
-            json.dump(detail, f, separators=(",", ":"))
 
-        cards.append({
-            "ticker": t, "name": w["name"], "sector": w["sector"], "asof": asof,
-            "close": _r(close, 2), "day_change": _r(close / prev_close - 1, 4),
-            "week_change": _r(close / week_ago - 1, 4),
-            "p_up": _r(p_now, 3), "usual_up": _r(usual, 3), "lean": lean(p_now, usual),
-            "spark": [_r(x, 2) for x in fr["Close"].iloc[-60:]],
-            "test_acc": per[t]["metrics"]["lstm"]["acc"], "always_up_acc": per[t]["metrics"]["always_up"]["acc"],
-            "live_right": sum(h["outcome"] for h in live), "live_n": len(live),
-            "price_error": per[t]["price_error"],
-            "one_liner": card_text.get("one_liner"),
-            "stats": {k: st.get(k) for k in ("change_1m", "change_ytd", "change_1y", "change_5y", "dividend_yield",
-                                             "swing", "volatility", "market_cap", "revenue_growth", "pe")},
-            "news_mood": _mood(news),
-        })
+def _stock_files(w, frames, prices, companies, save_companies, mean2, std2, live_nets, history, per, sources,
+                 out_dir):
+    """Today's call for one stock: logs it, scores old calls, writes <ticker>.json and returns its card."""
+    t = w["ticker"]
+    fr = frames[t]
+    X, _, rows = F.windows(fr, mean2, std2, need_label=False)
+    p_all = M.predict(live_nets, X[-1:])
+    p_now = float(p_all[-1])
+    i_now = int(rows[-1])
+    asof = _day(fr["Date"].iloc[i_now])
+    close = float(fr["Close"].iloc[i_now])
 
-    with open(hist_path, "w") as f:
-        json.dump(history, f, separators=(",", ":"))
+    if not any(h["ticker"] == t and h["date"] == asof for h in history):
+        history.append({"ticker": t, "date": asof, "p": _r(p_now, 3), "close": _r(close, 2), "outcome": None})
 
+    _score_history(history, t, fr)
+
+    live = [h for h in history if h["ticker"] == t and h["outcome"] is not None]
+    tail = fr.iloc[-config.CHART_DAYS:]
+    ema20 = fr["Close"].ewm(span=20, adjust=False).mean().iloc[-config.CHART_DAYS:]
+    test_calls = per[t]["test_calls"]
+    chart_calls = [[d, *test_calls[d]] for d in tail["Date"].map(_day) if d in test_calls]
+    usual = float(fr["up"].dropna().mean())
+    prev_close = float(fr["Close"].iloc[i_now - 1])
+    week_ago = float(fr["Close"].iloc[i_now - config.HORIZON])
+
+    st, card_text, news, company_block = _company(t, w, prices, companies, save_companies)
+
+    detail = {
+        "ticker": t, "name": w["name"], "sector": w["sector"], "asof": asof,
+        "close": _r(close, 2), "p_up": _r(p_now, 3), "usual_up": _r(usual, 3), "lean": lean(p_now, usual),
+        "chart": {"dates": list(tail["Date"].map(_day)),
+                  "close": [_r(x, 2) for x in tail["Close"]],
+                  "ema20": [_r(x, 2) for x in ema20]},
+        "past_calls": chart_calls,  # [date, chance of up, went up?] from the untouched test
+        "live_calls": [h for h in history if h["ticker"] == t][-60:],
+        "metrics": per[t]["metrics"], "price_error": per[t]["price_error"],
+        "source": sources.get(t, "saved copy"),
+        "company": company_block,
+    }
+    with open(os.path.join(out_dir, "%s.json" % t), "w") as f:
+        json.dump(detail, f, separators=(",", ":"))
+
+    return {
+        "ticker": t, "name": w["name"], "sector": w["sector"], "asof": asof,
+        "close": _r(close, 2), "day_change": _r(close / prev_close - 1, 4),
+        "week_change": _r(close / week_ago - 1, 4),
+        "p_up": _r(p_now, 3), "usual_up": _r(usual, 3), "lean": lean(p_now, usual),
+        "spark": [_r(x, 2) for x in fr["Close"].iloc[-60:]],
+        "test_acc": per[t]["metrics"]["lstm"]["acc"], "always_up_acc": per[t]["metrics"]["always_up"]["acc"],
+        "live_right": sum(h["outcome"] for h in live), "live_n": len(live),
+        "price_error": per[t]["price_error"],
+        "one_liner": card_text.get("one_liner"),
+        "stats": {k: st.get(k) for k in ("change_1m", "change_ytd", "change_1y", "change_5y", "dividend_yield",
+                                         "swing", "volatility", "market_cap", "revenue_growth", "pe")},
+        "news_mood": _mood(news),
+    }
+
+
+def _summary(now, cards, split, Xtr, Xva, best_epochs, live_epochs, overall, history):
+    """The site-wide summary.json: splits, training sizes, pooled test results, live record and cards."""
     scored = [h for h in history if h["outcome"] is not None]
     summary = {
         "updated": (now or datetime.now(timezone.utc)).strftime("%Y-%m-%dT%H:%MZ"),
@@ -286,6 +299,36 @@ def run(prices, sources=None, out_dir=WEB_DATA, now=None, companies=None, save_c
                  "since": min((h["date"] for h in history), default=None)},
         "cards": cards,
     }
+    return summary
+
+
+def run(prices, sources=None, out_dir=WEB_DATA, now=None, companies=None, save_companies=False):
+    """prices: {ticker: DataFrame of Date/Open/High/Low/Close/Volume}.
+    companies: {ticker: dict from company.fetch()} (profile, dividends, news)."""
+    companies = companies or {}
+    torch.set_num_threads(max(1, os.cpu_count() or 1))
+    sources = sources or {}
+    watch = [w for w in config.WATCHLIST if w["ticker"] in prices]
+    market = prices[config.MARKET]
+    frames = {w["ticker"]: F.build(prices[w["ticker"]], market) for w in watch}
+    split = F.split_dates(market["Date"])
+    (tr0, tr1), (va0, va1), (te0, te1) = split["train"], split["val"], split["test"]
+    print("Train %s..%s  Validation %s..%s  Test %s..%s" % tuple(_day(x) for x in (tr0, tr1, va0, va1, te0, te1)))
+
+    # ---- 1. Honest test: learn on train, stop on validation, score on untouched test ----
+    Xtr, Xva, best_epochs, per, overall = _honest_test(frames, watch, split)
+
+    # ---- 2. Live model: same recipe, retrained on everything up to the latest labelled day ----
+    mean2, std2, live_nets, live_epochs = _train_live(frames, market, best_epochs)
+
+    hist_path, history = _load_history(out_dir)
+    cards = [_stock_files(w, frames, prices, companies, save_companies, mean2, std2, live_nets, history, per,
+                          sources, out_dir) for w in watch]
+
+    with open(hist_path, "w") as f:
+        json.dump(history, f, separators=(",", ":"))
+
+    summary = _summary(now, cards, split, Xtr, Xva, best_epochs, live_epochs, overall, history)
     with open(os.path.join(out_dir, "summary.json"), "w") as f:
         json.dump(summary, f, separators=(",", ":"))
     return summary

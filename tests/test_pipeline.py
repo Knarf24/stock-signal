@@ -104,3 +104,20 @@ def test_both_yahoo_news_shapes_are_read():
                        "provider": {"displayName": "Q"}, "canonicalUrl": {"url": "https://x.com/b"}}}
     assert _news_item(old)["source"] == "P" and _news_item(old)["date"].startswith("2025")
     assert _news_item(new) == {"title": "B", "summary": "s", "link": "https://x.com/b", "source": "Q", "date": "2025-11-24"}
+
+
+def test_live_calls_are_scored_once_their_week_has_passed():
+    dates = pd.bdate_range("2026-01-05", periods=config.HORIZON + 3)
+    close = [100.0] * len(dates)
+    close[config.HORIZON] = 110.0  # up a week after day 0
+    fr = pd.DataFrame({"Date": dates, "Close": close})
+    day = lambda i: dates[i].strftime("%Y-%m-%d")
+    history = [
+        {"ticker": "AAA", "date": day(0), "p": 0.7, "close": 100.0, "outcome": None},  # said up, went up
+        {"ticker": "AAA", "date": day(1), "p": 0.7, "close": 100.0, "outcome": None},  # said up, stayed flat
+        {"ticker": "AAA", "date": day(len(dates) - 1), "p": 0.4, "close": 100.0, "outcome": None},  # week not over
+        {"ticker": "BBB", "date": day(0), "p": 0.7, "close": 100.0, "outcome": None},  # another stock
+    ]
+    pipeline._score_history(history, "AAA", fr)
+    assert [h["outcome"] for h in history] == [1, 0, None, None]
+    assert history[0]["end_date"] == day(config.HORIZON) and history[0]["end_close"] == 110.0
