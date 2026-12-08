@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-04",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/stocks-to-watch-nvidia-sandisk-coreweave-strategy-2yYNOrMOyITZc8bOfuPj?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "\u2198\ufe0f Nvidia (NVDA): The chip designer's stock fell 7.8% after WSJ's report of slowing growth at key customer OpenAI and continued fallout from CEO Jensen Huang's congressional grilling.",
-   "title": "Stocks to Watch Recap: Nvidia, CoreWeave, Strategy"
+   "date": "2026-12-08",
+   "link": "https://www.tikr.com/blog/9-big-funds-bought-slb-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-xm46wmgg",
+   "source": "TIKR",
+   "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 9 bought SLB and 7 sold, and one buyer\u2019s $540 million addition was more than 3x all the selling combined.",
+   "title": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who\u2019s Right?"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://247wallst.com/personal-finance/2026/12/04/with-the-10-year-treasury-above-5-1-2-million-offers-about-60840-a-year-heres-why-dividend-stocks-still-deserve-a-look/",
-   "source": "24/7 Wall St.",
-   "summary": "A fixed Treasury coupon looks unbeatable until inflation starts chewing on it for a decade. Six household-name stocks pay far less today, yet one math problem on a retiree's timeline could flip the whole comparison.",
-   "title": "With the 10-Year Treasury Above 5%, $1.2 Million Offers About $60,840 a Year. Here\u2019s Why Dividend Stocks Still Deserve a Look"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://www.kiplinger.com/investing/stocks/stocks-to-give-your-grandchildren",
-   "source": "Kiplinger",
-   "summary": "The best stocks to give your grandchildren have certain qualities in common. Here, we let you know what those are.",
-   "title": "7 Best Stocks to Gift Your Grandchildren"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-mcdonalds-mcd-1-1-153022995.html",
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bros-74-loyalty-penetration-translate-161500043.html",
    "source": "Zacks",
-   "summary": "McDonald's (MCD) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "title": "Why Is McDonald's (MCD) Up 1.1% Since Last Earnings Report?"
+   "summary": "Dutch Bros is sharpening its loyalty strategy through targeted incentives and beverage-based personalization to boost sales.",
+   "title": "Can BROS' 74% Loyalty Penetration Translate Into Higher Sales?"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://www.restaurantdive.com/news/value-wars-end-in-defeat-quality-competition/876304/",
-   "source": "Restaurant Dive",
-   "summary": "Recent value plays drove small and ephemeral traffic gains for restaurants. Now brands are emphasizing food quality over menu prices, BTIG found.",
-   "title": "The fast food value war is over. The quality war is just beginning."
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-archiq-smart-ordering-improve-140700562.html",
+   "source": "Zacks",
+   "summary": "MCD is expanding ArchIQ smart ordering tests across the United States and Australia to improve restaurant efficiency, order execution and the customer experience.",
+   "title": "Can McDonald's ArchIQ Smart Ordering Improve Restaurant Efficiency?"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://247wallst.com/investing/2026/12/04/forget-chasing-8-yields-these-5-dividend-stocks-offer-something-different/",
-   "source": "24/7 Wall St.",
-   "summary": "A screener's biggest yield often hides the next dividend cut. Three blue chips with decades of raises and two monthly payers show what income looks like when the payout survives every downturn, and each one carries a catch worth knowing.",
-   "title": "Forget Chasing 8% Yields. These 5 Dividend Stocks Offer Something Different"
+   "date": "2026-12-07",
+   "link": "https://uk.finance.yahoo.com/news/accenture-us-boss-sacked-over-134030664.html",
+   "source": "The Telegraph",
+   "summary": "Accenture has sacked its US chief executive after discovering he had a relationship with an employee.",
+   "title": "Accenture US boss sacked over relationship with employee"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://www.telegraph.co.uk/business/2026/12/07/accenture-us-boss-sacked-over-relationship-with-employee/",
+   "source": "The Telegraph",
+   "summary": "Accenture has sacked its US chief executive after discovering he had a relationship with an employee.",
+   "title": "Accenture US boss sacked over relationship with employee"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://www.packaging-gateway.com/news/eppa-president-antonio-amato/",
+   "source": "Packaging Gateway",
+   "summary": "Amato will support EPPA\u2019s work on contribution of paper-based packaging to Europe\u2019s circular economy.",
+   "title": "EPPA elects Antonio D\u2019Amato as new president"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "94c2cf48d4b9",
+  "digest": "4b4a5ad5f3c5",
   "items": [
    {
-    "date": "2026-12-04",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/stocks-to-watch-nvidia-sandisk-coreweave-strategy-2yYNOrMOyITZc8bOfuPj?siteid=yhoof2&yptr=yahoo",
+    "date": "2026-12-08",
+    "link": "https://www.tikr.com/blog/9-big-funds-bought-slb-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-xm46wmgg",
     "plain": "",
-    "source": "The Wall Street Journal",
-    "summary": "\u2198\ufe0f Nvidia (NVDA): The chip designer's stock fell 7.8% after WSJ's report of slowing growth at key customer OpenAI and continued fallout from CEO Jensen Huang's congressional grilling.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 9 bought SLB and 7 sold, and one buyer\u2019s $540 million addition was more than 3x all the selling combined.",
     "tag": "neutral",
-    "title": "Stocks to Watch Recap: Nvidia, CoreWeave, Strategy",
+    "title": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who\u2019s Right?",
     "why": ""
    },
    {
-    "date": "2026-12-04",
-    "link": "https://247wallst.com/personal-finance/2026/12/04/with-the-10-year-treasury-above-5-1-2-million-offers-about-60840-a-year-heres-why-dividend-stocks-still-deserve-a-look/",
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bros-74-loyalty-penetration-translate-161500043.html",
     "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "A fixed Treasury coupon looks unbeatable until inflation starts chewing on it for a decade. Six household-name stocks pay far less today, yet one math problem on a retiree's timeline could flip the whole comparison.",
-    "tag": "neutral",
-    "title": "With the 10-Year Treasury Above 5%, $1.2 Million Offers About $60,840 a Year. Here\u2019s Why Dividend Stocks Still Deserve a Look",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.kiplinger.com/investing/stocks/stocks-to-give-your-grandchildren",
-    "plain": "",
-    "source": "Kiplinger",
-    "summary": "The best stocks to give your grandchildren have certain qualities in common. Here, we let you know what those are.",
-    "tag": "neutral",
-    "title": "7 Best Stocks to Gift Your Grandchildren",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-mcdonalds-mcd-1-1-153022995.html",
-    "plain": "McDonald's reported its earnings thirty days ago, and people are looking at future estimates to see what happens next.",
     "source": "Zacks",
-    "summary": "McDonald's (MCD) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+    "summary": "Dutch Bros is sharpening its loyalty strategy through targeted incentives and beverage-based personalization to boost sales.",
     "tag": "neutral",
-    "title": "Why Is McDonald's (MCD) Up 1.1% Since Last Earnings Report?",
-    "why": "It is just a review of past financial results and future guesses."
+    "title": "Can BROS' 74% Loyalty Penetration Translate Into Higher Sales?",
+    "why": ""
    },
    {
-    "date": "2026-12-04",
-    "link": "https://www.restaurantdive.com/news/value-wars-end-in-defeat-quality-competition/876304/",
-    "plain": "Fast food brands are moving away from cheap menu deals and starting to focus more on food quality.",
-    "source": "Restaurant Dive",
-    "summary": "Recent value plays drove small and ephemeral traffic gains for restaurants. Now brands are emphasizing food quality over menu prices, BTIG found.",
-    "tag": "mixed",
-    "title": "The fast food value war is over. The quality war is just beginning.",
-    "why": "Quality focus may attract loyal customers but lose bargain hunters."
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-archiq-smart-ordering-improve-140700562.html",
+    "plain": "McDonald's is testing a new smart ordering technology in the United States and Australia to make restaurants faster and improve orders.",
+    "source": "Zacks",
+    "summary": "MCD is expanding ArchIQ smart ordering tests across the United States and Australia to improve restaurant efficiency, order execution and the customer experience.",
+    "tag": "good",
+    "title": "Can McDonald's ArchIQ Smart Ordering Improve Restaurant Efficiency?",
+    "why": "It helps the restaurants run faster and keeps customers happy."
    },
    {
-    "date": "2026-12-04",
-    "link": "https://247wallst.com/investing/2026/12/04/forget-chasing-8-yields-these-5-dividend-stocks-offer-something-different/",
+    "date": "2026-12-07",
+    "link": "https://uk.finance.yahoo.com/news/accenture-us-boss-sacked-over-134030664.html",
     "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "A screener's biggest yield often hides the next dividend cut. Three blue chips with decades of raises and two monthly payers show what income looks like when the payout survives every downturn, and each one carries a catch worth knowing.",
+    "source": "The Telegraph",
+    "summary": "Accenture has sacked its US chief executive after discovering he had a relationship with an employee.",
     "tag": "neutral",
-    "title": "Forget Chasing 8% Yields. These 5 Dividend Stocks Offer Something Different",
+    "title": "Accenture US boss sacked over relationship with employee",
+    "why": ""
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://www.telegraph.co.uk/business/2026/12/07/accenture-us-boss-sacked-over-relationship-with-employee/",
+    "plain": "",
+    "source": "The Telegraph",
+    "summary": "Accenture has sacked its US chief executive after discovering he had a relationship with an employee.",
+    "tag": "neutral",
+    "title": "Accenture US boss sacked over relationship with employee",
+    "why": ""
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://www.packaging-gateway.com/news/eppa-president-antonio-amato/",
+    "plain": "",
+    "source": "Packaging Gateway",
+    "summary": "Amato will support EPPA\u2019s work on contribution of paper-based packaging to Europe\u2019s circular economy.",
+    "tag": "neutral",
+    "title": "EPPA elects Antonio D\u2019Amato as new president",
     "why": ""
    }
   ],
-  "overview": "Recent news mentions McDonald's earnings report from last month and discusses a broader shift in the fast food industry away from low prices and toward food quality."
+  "overview": "McDonald's is testing a new smart ordering system to make restaurants faster and improve the customer experience."
  },
- "news_fetched": "2026-12-05",
+ "news_fetched": "2026-12-08",
  "profile": {
   "beta": 0.399,
   "city": "Chicago",
   "country": "United States",
   "employees": 150000.0,
-  "forward_pe": 20.866951,
+  "forward_pe": 20.82269,
   "high_52w": 341.75,
   "industry": "Restaurants",
   "long_name": "McDonald's Corporation",
   "low_52w": 229.2,
-  "market_cap": 200894578688.0,
-  "pe": 22.237501,
+  "market_cap": 200492285952.0,
+  "pe": 22.473892,
   "profit_margin": 0.32377,
   "quote_type": "EQUITY",
   "revenue": 27782000640.0,

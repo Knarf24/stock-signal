@@ -39,6 +39,10 @@
   [
    "2026-09-04",
    0.22
+  ],
+  [
+   "2026-12-07",
+   0.22
   ]
  ],
  "explain": {
@@ -61,128 +65,128 @@
  },
  "news": [
   {
-   "date": "2026-12-05",
-   "link": "https://www.thestreet.com/crypto/policy/google-reveals-major-deadline-amid-quantum-risks",
-   "source": "TheStreet",
-   "summary": "Websites have until March 15, 2027, to replace certificates that rely on the affected keys or face warnings in Chrome.",
-   "title": "Google reveals major deadline amid quantum risks"
+   "date": "2026-12-08",
+   "link": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/",
+   "source": "BeInCrypto",
+   "summary": "Bitcoin fell harder than Ethereum on quantum fears, and Tom Lee suggests Ethereum's early post-quantum work may be why.",
+   "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains"
   },
   {
-   "date": "2026-12-05",
-   "link": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats",
-   "source": "TheStreet",
-   "summary": "Standard Chartered revises Bitcoin\u2019s price targets through 2030.",
-   "title": "Standard Chartered revises Bitcoin price targets on AI threats"
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/technology/articles/amazon-favored-build-uk-biggest-000209506.html",
+   "source": "Investing.com",
+   "summary": "Investing.com-- Amazon is the favorite to build the UK\u2019s biggest data center on the former Redcar Steelworks site in Teesside, North East England, ITV News reported on Monday, citing government sources.",
+   "title": "Amazon favored to build UK\u2019s biggest data center in Teesside- ITV"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
    "source": "Yahoo Finance Video",
-   "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.",
-   "title": "The US lost 6,000 jobs in November: The Fed will hike anyway"
+   "summary": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's bonds were yielding around 18% versus 5% for Treasuries, and the company chose to dilute shareholders with a $3 billion stock sale instead.",
+   "title": "Wall Street is sorting the AI trade by who can pay for it"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://www.barrons.com/articles/warren-buffett-35929127?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "What was his secret sauce? Deep research, a focus on blue-chip companies, and the ability to make quick decisions.",
-   "title": "Warren Buffett: How He Did It"
+   "date": "2026-12-07",
+   "link": "https://www.tikr.com/blog/teslas-29990-cybercab-only-moves-with-a-299-a-month-subscription-per-electrek-problem-for-consumers-recurring-revenue-for-tesla?ref=yahoofinance&tlnk=yf-261207-5f8856vq",
+   "source": "TIKR",
+   "summary": "Key TakeawaysTesla is selling its first Cybercabs to invited buyers at $29,990, and every one needs a $299-a-month autonomy subscription to move. For buyers, that\u2019s a tough deal: the two-seater only drives inside Tesla\u2019s service areas and can\u2019t earn money as a robotaxi yet.",
+   "title": "Tesla\u2019s $29,990 Cybercab \u201cOnly Moves With a $299-a-Month Subscription,\u201d per Electrek. Problem for Consumers, Recurring Revenue for Tesla"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://www.barrons.com/articles/ai-sec-filings-investing-eb7cd191?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "Companies appear to be using artificial intelligence to write reports filed with the SEC.",
-   "title": "We Found a Use for AI: SEC Filings"
+   "date": "2026-12-07",
+   "link": "https://www.tikr.com/blog/waymos-sensor-stack-is-an-albatross-says-top-vc-steve-jurvetson-thats-a-warning-for-alphabet?ref=yahoofinance&tlnk=yf-261207-rcgcm9pp",
+   "source": "TIKR",
+   "summary": "Key TakeawaysFuture Ventures co-founder Steve Jurvetson said on 20VC that Waymo\u2019s sensor stack is \u201can albatross,\u201d as Waymo reportedly weighs a share sale at about $140 billion. If he\u2019s right, Alphabet pays for that cost through Waymo\u2019s losses as the fleet grows.",
+   "title": "Waymo\u2019s Sensor Stack Is \u201can Albatross,\u201d Says Top VC Steve Jurvetson. That\u2019s a Warning for Alphabet"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html",
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/video/why-cisco-isnt-worried-about-ai-infrastructure-spending-ceo-explains-221842336.html",
    "source": "Yahoo Finance Video",
-   "summary": "Stocks are selling off on a report that OpenAI's annualized revenue stalled at $50 billion, nearly 20% below its own target. Deirdre Bosa explains why a noisy, unaudited run-rate number can still rattle the entire market: Microsoft, Oracle, Amazon, and the neoclouds are spending hundreds of billions as \"AI landlords,\" and roughly a third of the hyperscaler backlog is rented by one private tenant, OpenAI.",
-   "title": "OpenAI's miss exposes the AI trade's concentration problem"
+   "summary": "Cisco (CSCO) CEO Chuck Robbins sits down with Deirdre Bosa to share his thoughts on the neoclouds and whether capital is a worrisome bottleneck for the AI industry.",
+   "title": "Why Cisco isn't worried about AI infrastructure spending: CEO explains"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "2fa33e90372f",
+  "digest": "87263417df39",
   "items": [
    {
-    "date": "2026-12-05",
-    "link": "https://www.thestreet.com/crypto/policy/google-reveals-major-deadline-amid-quantum-risks",
-    "plain": "Google told websites they must replace older security keys by March 15, 2027, or Chrome will show security warnings.",
-    "source": "TheStreet",
-    "summary": "Websites have until March 15, 2027, to replace certificates that rely on the affected keys or face warnings in Chrome.",
-    "tag": "neutral",
-    "title": "Google reveals major deadline amid quantum risks",
-    "why": "It is a routine security update for web safety."
+    "date": "2026-12-08",
+    "link": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/",
+    "plain": "",
+    "source": "BeInCrypto",
+    "summary": "Bitcoin fell harder than Ethereum on quantum fears, and Tom Lee suggests Ethereum's early post-quantum work may be why.",
+    "tag": "bad",
+    "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
+    "why": ""
    },
    {
-    "date": "2026-12-05",
-    "link": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats",
-    "plain": "Standard Chartered changed its Bitcoin price targets because of artificial intelligence threats.",
-    "source": "TheStreet",
-    "summary": "Standard Chartered revises Bitcoin\u2019s price targets through 2030.",
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/technology/articles/amazon-favored-build-uk-biggest-000209506.html",
+    "plain": "",
+    "source": "Investing.com",
+    "summary": "Investing.com-- Amazon is the favorite to build the UK\u2019s biggest data center on the former Redcar Steelworks site in Teesside, North East England, ITV News reported on Monday, citing government sources.",
     "tag": "neutral",
-    "title": "Standard Chartered revises Bitcoin price targets on AI threats",
-    "why": "It discusses cryptocurrency pricing rather than Google operations."
+    "title": "Amazon favored to build UK\u2019s biggest data center in Teesside- ITV",
+    "why": ""
    },
    {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
-    "plain": "The United States lost 6,000 jobs in November, but experts expect interest rates to rise anyway.",
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
+    "plain": "Google and other major tech companies held up well in the market while smaller cloud companies faced financial pressure.",
     "source": "Yahoo Finance Video",
-    "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.",
-    "tag": "neutral",
-    "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
-    "why": "This is macro economic news, not specific to Google."
+    "summary": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's bonds were yielding around 18% versus 5% for Treasuries, and the company chose to dilute shareholders with a $3 billion stock sale instead.",
+    "tag": "good",
+    "title": "Wall Street is sorting the AI trade by who can pay for it",
+    "why": "Google has enough money to pay for artificial intelligence without heavy borrowing."
    },
    {
-    "date": "2026-12-04",
-    "link": "https://www.barrons.com/articles/warren-buffett-35929127?siteid=yhoof2&yptr=yahoo",
-    "plain": "A report examined Warren Buffett's investment strategy, highlighting deep research and fast decisions.",
-    "source": "Barrons.com",
-    "summary": "What was his secret sauce? Deep research, a focus on blue-chip companies, and the ability to make quick decisions.",
+    "date": "2026-12-07",
+    "link": "https://www.tikr.com/blog/teslas-29990-cybercab-only-moves-with-a-299-a-month-subscription-per-electrek-problem-for-consumers-recurring-revenue-for-tesla?ref=yahoofinance&tlnk=yf-261207-5f8856vq",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysTesla is selling its first Cybercabs to invited buyers at $29,990, and every one needs a $299-a-month autonomy subscription to move. For buyers, that\u2019s a tough deal: the two-seater only drives inside Tesla\u2019s service areas and can\u2019t earn money as a robotaxi yet.",
     "tag": "neutral",
-    "title": "Warren Buffett: How He Did It",
-    "why": "It is a historical profile of an investor."
+    "title": "Tesla\u2019s $29,990 Cybercab \u201cOnly Moves With a $299-a-Month Subscription,\u201d per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
+    "why": ""
    },
    {
-    "date": "2026-12-04",
-    "link": "https://www.barrons.com/articles/ai-sec-filings-investing-eb7cd191?siteid=yhoof2&yptr=yahoo",
-    "plain": "Companies appear to be using artificial intelligence to write official reports for the government.",
-    "source": "Barrons.com",
-    "summary": "Companies appear to be using artificial intelligence to write reports filed with the SEC.",
-    "tag": "neutral",
-    "title": "We Found a Use for AI: SEC Filings",
-    "why": "It describes general business software use."
+    "date": "2026-12-07",
+    "link": "https://www.tikr.com/blog/waymos-sensor-stack-is-an-albatross-says-top-vc-steve-jurvetson-thats-a-warning-for-alphabet?ref=yahoofinance&tlnk=yf-261207-rcgcm9pp",
+    "plain": "An investor warned that Waymo's expensive sensor equipment is a heavy burden as Waymo considers a share sale.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysFuture Ventures co-founder Steve Jurvetson said on 20VC that Waymo\u2019s sensor stack is \u201can albatross,\u201d as Waymo reportedly weighs a share sale at about $140 billion. If he\u2019s right, Alphabet pays for that cost through Waymo\u2019s losses as the fleet grows.",
+    "tag": "bad",
+    "title": "Waymo\u2019s Sensor Stack Is \u201can Albatross,\u201d Says Top VC Steve Jurvetson. That\u2019s a Warning for Alphabet",
+    "why": "High equipment costs increase financial losses for Alphabet as the fleet grows."
    },
    {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html",
-    "plain": "Reports say OpenAI missed its revenue targets, causing worry because many companies spend heavily on artificial intelligence.",
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/video/why-cisco-isnt-worried-about-ai-infrastructure-spending-ceo-explains-221842336.html",
+    "plain": "",
     "source": "Yahoo Finance Video",
-    "summary": "Stocks are selling off on a report that OpenAI's annualized revenue stalled at $50 billion, nearly 20% below its own target. Deirdre Bosa explains why a noisy, unaudited run-rate number can still rattle the entire market: Microsoft, Oracle, Amazon, and the neoclouds are spending hundreds of billions as \"AI landlords,\" and roughly a third of the hyperscaler backlog is rented by one private tenant, OpenAI.",
+    "summary": "Cisco (CSCO) CEO Chuck Robbins sits down with Deirdre Bosa to share his thoughts on the neoclouds and whether capital is a worrisome bottleneck for the AI industry.",
     "tag": "neutral",
-    "title": "OpenAI's miss exposes the AI trade's concentration problem",
-    "why": "It concerns a competitor and broad industry spending."
+    "title": "Why Cisco isn't worried about AI infrastructure spending: CEO explains",
+    "why": ""
    }
   ],
-  "overview": "Google set a deadline for websites to update security keys to prevent quantum risks, while broader news focused on artificial intelligence, jobs, and the economy."
+  "overview": "Recent news about Alphabet highlights financial concerns over Waymo's expensive equipment costs while noting that major tech companies like Google are holding up better than smaller cloud competitors."
  },
- "news_fetched": "2026-12-05",
+ "news_fetched": "2026-12-08",
  "profile": {
   "beta": 1.197,
   "city": "Mountain View",
   "country": "United States",
   "employees": 204757.0,
-  "forward_pe": 18.52317,
+  "forward_pe": 18.81041,
   "high_52w": 408.61,
   "industry": "Internet Content & Information",
   "long_name": "Alphabet Inc.",
   "low_52w": 262.73,
-  "market_cap": 3508584841216.0,
-  "pe": 14.802386,
+  "market_cap": 3537598414848.0,
+  "pe": 15.02611,
   "profit_margin": 0.50031,
   "quote_type": "EQUITY",
   "revenue": 471097999360.0,

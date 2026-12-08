@@ -1,10 +1,6 @@
 {
  "dividends": [
   [
-   "2021-12-01",
-   2.0
-  ],
-  [
    "2022-03-01",
    2.0
   ],
@@ -106,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-05",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-recession-proof-020135686.html",
-   "source": "Insider Monkey",
-   "summary": "A November report by The Wall Street Journal said October\u2019s market rout forced hedge funds to unwind positions at their fastest pace in more than a decade, reduce leverage and cut staff. Morgan Stanley estimated that stock-picking funds\u2019 market exposure had fallen approximately 9% since June, while more than 40% of those funds were flat [\u2026]",
-   "title": "5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/short-sellers-eyeing-goldman-sachs-014722604.html",
-   "source": "Insider Monkey",
-   "summary": "We just published the list of the 10 Worst Dow Jones Stocks to Buy Right Now and The Goldman Sachs Group Inc. (NYSE:GS) ranked 8th on this list. During the first quarter of 2026, the Dow Jones Industrial Average index crossed 50,000 for the first time and has repeatedly broken its record highs this year. This [\u2026]",
-   "title": "Short Sellers Have Been Eyeing Goldman Sachs (GS): Here is Why"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.",
-   "title": "The US lost 6,000 jobs in November: The Fed will hike anyway"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-sandisk-rises-despite-goldman-sachs-target-cut-and-competition-headlines/",
-   "source": "Motley Fool",
-   "summary": "Sandisk shares climbed as investors weighed fresh competition from Japan against a lower price target, today, Dec. 4, 2026.",
-   "title": "Stock Market Today, Dec. 4: Sandisk Rises Despite Goldman Sachs Target Cut and Competition Headlines"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-declines-more-214503879.html",
-   "source": "Zacks",
-   "summary": "Goldman Sachs (GS) concluded the recent trading session at $819.5, signifying a -2.74% move from its prior day's close.",
-   "title": "Goldman Sachs (GS) Declines More Than Market: Some Information for Investors"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://www.thestreet.com/employment/goldman-sachs-ai-jobs-hiring",
+   "date": "2026-12-07",
+   "link": "https://www.thestreet.com/travel/goldman-sachs-buy-rating-allegiant-airline-investors",
    "source": "TheStreet",
-   "summary": "A Wall Street research report shows which professions are feeling the effect of AI first.",
-   "title": "Goldman Sachs sees early signs of AI taking American jobs"
+   "summary": "The investment bank reinstated a Buy rating for the airline and travel company.",
+   "title": "Goldman Sachs sends strong signal to Allegiant stock investors"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/technology/articles/blue-origin-takes-10-billion-173142082.html",
+   "source": "GuruFocus.com",
+   "summary": "Bezos' rocket company raised more than $10 billion from outside backers for the first time",
+   "title": "Blue Origin Takes $10 Billion From Outsiders to Chase SpaceX"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://247wallst.com/investing/2026/12/07/dow-jones-today-what-investors-should-watch-in-noontime-trading/",
+   "source": "24/7 Wall St.",
+   "summary": "An AI selloff is rattling Wall Street, yet the Dow is bending far less than the Nasdaq. A surprise jobs miss, a looming Fed decision, and one overlooked portfolio blind spot could change how safe your blue chips really are.",
+   "title": "Dow Jones Today: What Investors Should Watch in Noontime Trading"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-flags-major-risk-142846190.html",
+   "source": "GuruFocus.com",
+   "summary": "Wall Street's most powerful growth engine could lose momentum.",
+   "title": "Goldman Sachs Flags Major Risk for Stock Market Investors"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://247wallst.com/investing/2026/12/07/eastman-and-ppg-have-72-combined-years-of-consecutive-dividend-growth/",
+   "source": "24/7 Wall St.",
+   "summary": "Goldman Sachs has raised its payout twice this year, yet the stock keeps sliding. Earnings aren't the real constraint on the next hike, and one regulatory number could decide whether the raises continue.",
+   "title": "Goldman Sachs Raised Its Dividend 25% This Year and Still Pays Out Less Than a Third of Its Earnings"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/technology/ai/articles/goldman-oppenheimer-sees-hyperscalers-defensive-123446614.html",
+   "source": "Bloomberg",
+   "summary": "The world\u2019s biggest AI infrastructure companies remain relatively defensive investments despite concerns over surging spending and stretched technology valuations, according to Peter Oppenheimer at Goldman Sachs Group Inc.",
+   "title": "Goldman\u2019s Oppenheimer Sees Hyperscalers as \u2018Defensive\u2019 AI Plays"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "a5a32e88611b",
+  "digest": "e95a4aec5a31",
   "items": [
    {
-    "date": "2026-12-05",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-recession-proof-020135686.html",
-    "plain": "Big investment funds sold off assets quickly and cut staff after a market drop, reducing their market exposure.",
-    "source": "Insider Monkey",
-    "summary": "A November report by The Wall Street Journal said October\u2019s market rout forced hedge funds to unwind positions at their fastest pace in more than a decade, reduce leverage and cut staff. Morgan Stanley estimated that stock-picking funds\u2019 market exposure had fallen approximately 9% since June, while more than 40% of those funds were flat [\u2026]",
-    "tag": "bad",
-    "title": "5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027",
-    "why": "Clients trading less and cutting staff means lower fees for the bank."
-   },
-   {
-    "date": "2026-12-05",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/short-sellers-eyeing-goldman-sachs-014722604.html",
-    "plain": "Goldman Sachs was ranked as one of the worst stocks on the Dow Jones index during a record-breaking year.",
-    "source": "Insider Monkey",
-    "summary": "We just published the list of the 10 Worst Dow Jones Stocks to Buy Right Now and The Goldman Sachs Group Inc. (NYSE:GS) ranked 8th on this list. During the first quarter of 2026, the Dow Jones Industrial Average index crossed 50,000 for the first time and has repeatedly broken its record highs this year. This [\u2026]",
-    "tag": "bad",
-    "title": "Short Sellers Have Been Eyeing Goldman Sachs (GS): Here is Why",
-    "why": "Being ranked poorly reflects negative sentiment about the company."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
-    "plain": "The economy lost jobs in November, but central bank officials are still expected to raise interest rates soon.",
-    "source": "Yahoo Finance Video",
-    "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.",
-    "tag": "neutral",
-    "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
-    "why": "Broader economic changes affect financial markets in mixed ways."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-sandisk-rises-despite-goldman-sachs-target-cut-and-competition-headlines/",
-    "plain": "Sandisk shares rose despite Goldman Sachs lowering its price target and fresh competition from Japan.",
-    "source": "Motley Fool",
-    "summary": "Sandisk shares climbed as investors weighed fresh competition from Japan against a lower price target, today, Dec. 4, 2026.",
-    "tag": "neutral",
-    "title": "Stock Market Today, Dec. 4: Sandisk Rises Despite Goldman Sachs Target Cut and Competition Headlines",
-    "why": "The target cut did not stop the company from growing."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-declines-more-214503879.html",
-    "plain": "Goldman Sachs shares dropped by more than two percent in a single trading session.",
-    "source": "Zacks",
-    "summary": "Goldman Sachs (GS) concluded the recent trading session at $819.5, signifying a -2.74% move from its prior day's close.",
-    "tag": "neutral",
-    "title": "Goldman Sachs (GS) Declines More Than Market: Some Information for Investors",
-    "why": "Daily price changes reflect normal market movement rather than business operations."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.thestreet.com/employment/goldman-sachs-ai-jobs-hiring",
-    "plain": "A research report by the bank shows early signs that artificial intelligence is starting to replace American jobs.",
+    "date": "2026-12-07",
+    "link": "https://www.thestreet.com/travel/goldman-sachs-buy-rating-allegiant-airline-investors",
+    "plain": "Goldman Sachs told people to buy shares in Allegiant, an airline and travel company.",
     "source": "TheStreet",
-    "summary": "A Wall Street research report shows which professions are feeling the effect of AI first.",
+    "summary": "The investment bank reinstated a Buy rating for the airline and travel company.",
+    "tag": "good",
+    "title": "Goldman Sachs sends strong signal to Allegiant stock investors",
+    "why": "It shows confidence in the airline company's business."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/technology/articles/blue-origin-takes-10-billion-173142082.html",
+    "plain": "A rocket company started by Jeff Bezos raised ten billion dollars from outside money backers.",
+    "source": "GuruFocus.com",
+    "summary": "Bezos' rocket company raised more than $10 billion from outside backers for the first time",
     "tag": "neutral",
-    "title": "Goldman Sachs sees early signs of AI taking American jobs",
-    "why": "Research findings do not directly change the bank's daily earnings."
+    "title": "Blue Origin Takes $10 Billion From Outsiders to Chase SpaceX",
+    "why": "This is general space industry news without direct business impact on Goldman Sachs."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://247wallst.com/investing/2026/12/07/dow-jones-today-what-investors-should-watch-in-noontime-trading/",
+    "plain": "The stock market is dealing with falling technology shares and questions about future jobs and interest rates.",
+    "source": "24/7 Wall St.",
+    "summary": "An AI selloff is rattling Wall Street, yet the Dow is bending far less than the Nasdaq. A surprise jobs miss, a looming Fed decision, and one overlooked portfolio blind spot could change how safe your blue chips really are.",
+    "tag": "neutral",
+    "title": "Dow Jones Today: What Investors Should Watch in Noontime Trading",
+    "why": "This is a broad market update rather than specific bank news."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-flags-major-risk-142846190.html",
+    "plain": "Goldman Sachs warned that a major growth engine driving the stock market might slow down.",
+    "source": "GuruFocus.com",
+    "summary": "Wall Street's most powerful growth engine could lose momentum.",
+    "tag": "neutral",
+    "title": "Goldman Sachs Flags Major Risk for Stock Market Investors",
+    "why": "It is a general market warning about future growth."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://247wallst.com/investing/2026/12/07/eastman-and-ppg-have-72-combined-years-of-consecutive-dividend-growth/",
+    "plain": "Goldman Sachs increased the regular cash payouts it gives to its shareholders twice this year.",
+    "source": "24/7 Wall St.",
+    "summary": "Goldman Sachs has raised its payout twice this year, yet the stock keeps sliding. Earnings aren't the real constraint on the next hike, and one regulatory number could decide whether the raises continue.",
+    "tag": "good",
+    "title": "Goldman Sachs Raised Its Dividend 25% This Year and Still Pays Out Less Than a Third of Its Earnings",
+    "why": "Sharing more profits with owners shows the bank has strong earnings."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/technology/ai/articles/goldman-oppenheimer-sees-hyperscalers-defensive-123446614.html",
+    "plain": "A Goldman Sachs expert said the biggest technology companies building artificial intelligence are relatively safe choices.",
+    "source": "Bloomberg",
+    "summary": "The world\u2019s biggest AI infrastructure companies remain relatively defensive investments despite concerns over surging spending and stretched technology valuations, according to Peter Oppenheimer at Goldman Sachs Group Inc.",
+    "tag": "good",
+    "title": "Goldman\u2019s Oppenheimer Sees Hyperscalers as \u2018Defensive\u2019 AI Plays",
+    "why": "Positive expert views can attract clients to invest in those companies."
    }
   ],
-  "overview": "Goldman Sachs faces criticism as a poor stock choice on a major list, while dealing with market shifts, job loss reports, and artificial intelligence changes."
+  "overview": "Recent news shows Goldman Sachs sharing market warnings, giving positive ratings to other companies, and increasing payouts to its own shareholders."
  },
- "news_fetched": "2026-12-05",
+ "news_fetched": "2026-12-08",
  "profile": {
   "beta": 1.285,
   "city": "New York",
   "country": "United States",
   "employees": 47500.0,
-  "forward_pe": 11.022309,
+  "forward_pe": 10.780209,
   "high_52w": 1153.99,
   "industry": "Capital Markets",
   "long_name": "The Goldman Sachs Group, Inc.",
   "low_52w": 772.74,
-  "market_cap": 236372148224.0,
-  "pe": 11.610938,
+  "market_cap": 231180320768.0,
+  "pe": 11.524083,
   "profit_margin": 0.31208,
   "quote_type": "EQUITY",
   "revenue": 71036002304.0,

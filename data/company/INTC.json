@@ -65,127 +65,127 @@
  },
  "news": [
   {
-   "date": "2026-12-05",
-   "link": "https://finance.yahoo.com/technology/ai/articles/asml-holding-enxtam-asml-machine-001935739.html",
-   "source": "Simply Wall St.",
-   "summary": "ASML Holding (ENXTAM:ASML) is facing scrutiny after a key fabrication machine delivery to Terafab was postponed in late 2026. Terafab, the Tesla and SpaceX semiconductor venture, is reporting unready testing lines that are slowing its AI chip production ramp. Management at Terafab is weighing contingency options that include AI chip manufacturing partnerships and licensing discussions with Intel and TSMC. The Terafab delay and ASML tool bottleneck highlight only one piece of today's AI chip...",
-   "title": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer\u2019s AI Chip Ramp"
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Brian Krzanich, the former CEO of Intel (INTC), joins Yahoo Finance Executive Editor Brian Sozzi to discuss how he grew as a leader after resigning from the top post over a relationship with a subordinate and the situation with Nvidia (NVDA) CEO Jensen Huang.",
+   "title": "Ex-Intel CEO learned after resignation that leaders need 'time to reflect'"
   },
   {
-   "date": "2026-12-05",
-   "link": "https://finance.yahoo.com/technology/ai/articles/space-exploration-technologies-spcx-rethinks-001739134.html",
-   "source": "Simply Wall St.",
-   "summary": "Space Exploration Technologies (NasdaqGS: SPCX) is facing Terafab joint venture delays linked to critical chip equipment readiness in late 2026. The Terafab semiconductor project backed by SpaceX and Tesla is reassessing its AI chip production schedule due to manufacturing bottlenecks. SpaceX is in early contingency talks with alternative partners, including Intel, to support planned AI hardware build out. Terafab's chip manufacturing delays and potential new partnerships matter, but...",
-   "title": "Space Exploration Technologies (SPCX) Rethinks Chip Plans As Terafab Delays Force Partner Search"
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/markets/article/former-intel-ceo-brian-krzanich-has-a-message-for-nvidias-jensen-huang-after-his-own-scandal-160450371.html",
+   "source": "Yahoo Finance",
+   "summary": "Some helpful advice to Jensen Huang from a top tech exec that has been there.",
+   "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://www.tikr.com/blog/trump-says-tsmc-has-close-to-100-of-the-market-its-265-billion-u-s-investment-has-a-price?ref=yahoofinance&tlnk=yf-261204-gxc934gm",
-   "source": "TIKR",
-   "summary": "Key TakeawaysPresident Trump praised TSMC\u2019s $265 billion U. S.",
-   "title": "Trump Says TSMC Has \u201cClose to 100% of the Market.\u201d Its $265 Billion U.S. Investment Has a Price"
+   "date": "2026-12-07",
+   "link": "https://www.barrons.com/articles/chip-equipment-makers-stock-839c6bd9?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "The market for wafer fabrication equipment is expected to more than double by 2029.",
+   "title": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-intel-intc-dipped-more-214503853.html",
-   "source": "Zacks",
-   "summary": "In the latest trading session, Intel (INTC) closed at $58.83, marking a -6.72% move from the previous day.",
-   "title": "Why Intel (INTC) Dipped More Than Broader Market Today"
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
+   "source": "Yahoo Finance",
+   "summary": "Nvidia stock led the chip sector lower on Monday, while Micron also sank on the heels of a downgrade.",
+   "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/stocks-to-watch-nvidia-sandisk-coreweave-strategy-2yYNOrMOyITZc8bOfuPj?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "\u2198\ufe0f Nvidia (NVDA): The chip designer's stock fell 7.8% after WSJ's report of slowing growth at key customer OpenAI and continued fallout from CEO Jensen Huang's congressional grilling.",
-   "title": "Stocks to Watch Recap: Nvidia, CoreWeave, Strategy"
+   "date": "2026-12-07",
+   "link": "https://www.fool.com/investing/2026/12/07/intel-stock-is-up-48-this-year-is-it-too-late-to-buy/",
+   "source": "Motley Fool",
+   "summary": "Intel shares briefly topped their 2000 dot-com bubble high in June before tumbling back to earth this autumn. Find out whether or not the chip veteran's 2028 manufacturing turnaround makes today's lower valuation a buying opportunity.",
+   "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy?"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-strong-january-2027-catalysts-205232187.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- January could bring a fresh set of catalysts for stocks, from quarterly earnings reports and product launches to regulatory decisions and investor events.",
-   "title": "Stocks with strong January 2027 catalysts: earnings, FDA dates and more"
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/technology/articles/5-most-popular-semiconductor-stocks-201322921.html",
+   "source": "Insider Monkey",
+   "summary": "On December 1, World Semiconductor Trade Statistics projected that global chip sales would grow 44.1% in 2027 to approximately $2.6 trillion. Memory and logic chips are expected to lead that expansion as spending on AI infrastructure continues to support demand for processors, storage and faster connections between servers. That upbeat forecast follows a sharp selloff [\u2026]",
+   "title": "5 Most Popular Semiconductor Stocks Among Hedge Funds Heading Into 2027"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "4fb318dea997",
+  "digest": "b1c283ea3011",
   "items": [
    {
-    "date": "2026-12-05",
-    "link": "https://finance.yahoo.com/technology/ai/articles/asml-holding-enxtam-asml-machine-001935739.html",
-    "plain": "A manufacturing partner faced machine delays and is now talking with Intel about chip making partnerships.",
-    "source": "Simply Wall St.",
-    "summary": "ASML Holding (ENXTAM:ASML) is facing scrutiny after a key fabrication machine delivery to Terafab was postponed in late 2026. Terafab, the Tesla and SpaceX semiconductor venture, is reporting unready testing lines that are slowing its AI chip production ramp. Management at Terafab is weighing contingency options that include AI chip manufacturing partnerships and licensing discussions with Intel and TSMC. The Terafab delay and ASML tool bottleneck highlight only one piece of today's AI chip...",
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html",
+    "plain": "A former Intel chief executive discussed his past resignation and leadership lessons in an interview.",
+    "source": "Yahoo Finance Video",
+    "summary": "Brian Krzanich, the former CEO of Intel (INTC), joins Yahoo Finance Executive Editor Brian Sozzi to discuss how he grew as a leader after resigning from the top post over a relationship with a subordinate and the situation with Nvidia (NVDA) CEO Jensen Huang.",
+    "tag": "neutral",
+    "title": "Ex-Intel CEO learned after resignation that leaders need 'time to reflect'",
+    "why": "This is past personal history rather than current business operations."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/markets/article/former-intel-ceo-brian-krzanich-has-a-message-for-nvidias-jensen-huang-after-his-own-scandal-160450371.html",
+    "plain": "A former Intel leader shared advice for the head of another technology company.",
+    "source": "Yahoo Finance",
+    "summary": "Some helpful advice to Jensen Huang from a top tech exec that has been there.",
+    "tag": "neutral",
+    "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal",
+    "why": "Giving advice does not directly change Intel's business results."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://www.barrons.com/articles/chip-equipment-makers-stock-839c6bd9?siteid=yhoof2&yptr=yahoo",
+    "plain": "An analyst expects the market for equipment that builds computer chips to grow significantly by 2029.",
+    "source": "Barrons.com",
+    "summary": "The market for wafer fabrication equipment is expected to more than double by 2029.",
     "tag": "good",
-    "title": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer\u2019s AI Chip Ramp",
-    "why": "New partnerships could bring more business to Intel's factories."
+    "title": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
+    "why": "Growing equipment markets support overall chip manufacturing demand."
    },
    {
-    "date": "2026-12-05",
-    "link": "https://finance.yahoo.com/technology/ai/articles/space-exploration-technologies-spcx-rethinks-001739134.html",
-    "plain": "SpaceX and Tesla hit manufacturing bottlenecks and are holding talks with Intel to support AI hardware.",
-    "source": "Simply Wall St.",
-    "summary": "Space Exploration Technologies (NasdaqGS: SPCX) is facing Terafab joint venture delays linked to critical chip equipment readiness in late 2026. The Terafab semiconductor project backed by SpaceX and Tesla is reassessing its AI chip production schedule due to manufacturing bottlenecks. SpaceX is in early contingency talks with alternative partners, including Intel, to support planned AI hardware build out. Terafab's chip manufacturing delays and potential new partnerships matter, but...",
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
+    "plain": "Shares of Nvidia and Micron fell following a downgrade by an analyst.",
+    "source": "Yahoo Finance",
+    "summary": "Nvidia stock led the chip sector lower on Monday, while Micron also sank on the heels of a downgrade.",
+    "tag": "neutral",
+    "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
+    "why": "This news is about other companies rather than Intel itself."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://www.fool.com/investing/2026/12/07/intel-stock-is-up-48-this-year-is-it-too-late-to-buy/",
+    "plain": "Intel shares rose forty eight percent this year as people look at its future manufacturing turnaround.",
+    "source": "Motley Fool",
+    "summary": "Intel shares briefly topped their 2000 dot-com bubble high in June before tumbling back to earth this autumn. Find out whether or not the chip veteran's 2028 manufacturing turnaround makes today's lower valuation a buying opportunity.",
     "tag": "good",
-    "title": "Space Exploration Technologies (SPCX) Rethinks Chip Plans As Terafab Delays Force Partner Search",
-    "why": "Working with major companies helps Intel win new manufacturing orders."
+    "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy?",
+    "why": "A manufacturing turnaround helps improve the company's long-term business strength."
    },
    {
-    "date": "2026-12-04",
-    "link": "https://www.tikr.com/blog/trump-says-tsmc-has-close-to-100-of-the-market-its-265-billion-u-s-investment-has-a-price?ref=yahoofinance&tlnk=yf-261204-gxc934gm",
-    "plain": "President Trump noted that another chip company holds a huge market share.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysPresident Trump praised TSMC\u2019s $265 billion U. S.",
-    "tag": "neutral",
-    "title": "Trump Says TSMC Has \u201cClose to 100% of the Market.\u201d Its $265 Billion U.S. Investment Has a Price",
-    "why": "It is a general industry comment without direct operational impact."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-intel-intc-dipped-more-214503853.html",
-    "plain": "Intel stock dropped in price during the latest trading session.",
-    "source": "Zacks",
-    "summary": "In the latest trading session, Intel (INTC) closed at $58.83, marking a -6.72% move from the previous day.",
-    "tag": "neutral",
-    "title": "Why Intel (INTC) Dipped More Than Broader Market Today",
-    "why": "Daily stock price changes do not change underlying business operations."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/stocks-to-watch-nvidia-sandisk-coreweave-strategy-2yYNOrMOyITZc8bOfuPj?siteid=yhoof2&yptr=yahoo",
-    "plain": "Nvidia stock fell following reports of slowing growth at a major customer.",
-    "source": "The Wall Street Journal",
-    "summary": "\u2198\ufe0f Nvidia (NVDA): The chip designer's stock fell 7.8% after WSJ's report of slowing growth at key customer OpenAI and continued fallout from CEO Jensen Huang's congressional grilling.",
-    "tag": "neutral",
-    "title": "Stocks to Watch Recap: Nvidia, CoreWeave, Strategy",
-    "why": "This news is about a different company, not Intel."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-strong-january-2027-catalysts-205232187.html",
-    "plain": "Upcoming events like earnings reports and product launches are expected across the stock market in January.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- January could bring a fresh set of catalysts for stocks, from quarterly earnings reports and product launches to regulatory decisions and investor events.",
-    "tag": "neutral",
-    "title": "Stocks with strong January 2027 catalysts: earnings, FDA dates and more",
-    "why": "It is a general market recap mentioning no specific Intel events."
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/technology/articles/5-most-popular-semiconductor-stocks-201322921.html",
+    "plain": "Global chip sales are projected to grow strongly in 2027 due to artificial intelligence demand.",
+    "source": "Insider Monkey",
+    "summary": "On December 1, World Semiconductor Trade Statistics projected that global chip sales would grow 44.1% in 2027 to approximately $2.6 trillion. Memory and logic chips are expected to lead that expansion as spending on AI infrastructure continues to support demand for processors, storage and faster connections between servers. That upbeat forecast follows a sharp selloff [\u2026]",
+    "tag": "good",
+    "title": "5 Most Popular Semiconductor Stocks Among Hedge Funds Heading Into 2027",
+    "why": "Higher industry sales create more customer demand for processors."
    }
   ],
-  "overview": "Intel is being considered as a potential partner by a delayed chip venture while experiencing typical daily stock price drops."
+  "overview": "Recent news discusses past leadership changes at Intel, broad chip industry trends, and market forecasts for manufacturing equipment and global sales."
  },
- "news_fetched": "2026-12-05",
+ "news_fetched": "2026-12-08",
  "profile": {
   "beta": 2.437,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 81100.0,
-  "forward_pe": 32.718407,
+  "forward_pe": 31.113522,
   "high_52w": 142.35,
   "industry": "Semiconductors",
   "long_name": "Intel Corporation",
   "low_52w": 34.95,
-  "market_cap": 310980640768.0,
+  "market_cap": 295726579712.0,
   "profit_margin": -0.20089,
   "quote_type": "EQUITY",
   "revenue": 59891998720.0,

@@ -77,6 +77,27 @@
  },
  "news": [
   {
+   "date": "2026-12-08",
+   "link": "https://www.fool.com/investing/2026/12/07/warren-buffett-sold-all-of-berkshires-airline-stocks-in-2020-berkshire-now-owns-about-54-billion-of-delta-air-lines/",
+   "source": "Motley Fool",
+   "summary": "The investment management company has returned to the once-beleaguered industry in a big way.",
+   "title": "Warren Buffett Sold All of Berkshire's Airline Stocks in 2020. Berkshire Now Owns About $5.4 Billion of Delta Air Lines."
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://www.trefis.com/stock/aal/articles/631809/is-american-airlines-stock-cheap-enough-yet/2026-12-07",
+   "source": "Trefis",
+   "summary": "If you have waited for a better price on American Airlines, you have one. It closed Friday at about $12, roughly a third below its highest close of the past year, set on July 1. The harder question is whether you would be early, because fuel costs have eaten into the airline's strong sales growth, and the next clear read on that comes with its report expected in January 2027.",
+   "title": "Is American Airlines Stock Cheap Enough Yet?"
+  },
+  {
+   "date": "2026-12-05",
+   "link": "https://247wallst.com/investing/2026/12/05/a-government-shutdown-could-hit-dec-11-the-same-week-as-the-fed-decision-and-cpi/",
+   "source": "24/7 Wall St.",
+   "summary": "A rate hike, a CPI report, and a funding deadline all land within 72 hours, yet only one of them threatens airline earnings directly. Find out why the same shutdown could barely touch SPY while it squeezes JETS.",
+   "title": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI"
+  },
+  {
    "date": "2026-12-04",
    "link": "https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-could-benefit-031248651.html",
    "source": "Simply Wall St.",
@@ -96,109 +117,88 @@
    "source": "Zacks",
    "summary": "Delta Air Lines (DAL) concluded the recent trading session at $84, signifying a +1.56% move from its prior day's close.",
    "title": "Delta Air Lines (DAL) Beats Stock Market Upswing: What Investors Need to Know"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.thestreet.com/travel/delta-air-lines-is-coming-back-to-singapore-yes-really",
-   "source": "TheStreet",
-   "summary": "A new Delta route from Seattle to Singapore is set to launch in December 2026.",
-   "title": "Delta Air Lines is coming back to Singapore (yes, really)"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-drew-051414393.html",
-   "source": "Simply Wall St.",
-   "summary": "Event driven interest in Delta Air Lines stock Delta Air Lines (DAL) drew fresh attention after Stanley Druckenmiller's Duquesne Family Office exited its position in the third quarter, even as the carrier reported record third quarter revenue and cut 2026 earnings guidance. At a share price of US$82.71, Delta Air Lines has given investors a 5.0% 90 day share price return and a 23.9% total shareholder return over one year, even though the stock has eased slightly over the past month as the...",
-   "title": "Delta Air Lines (DAL) Drew Fresh Attention, Is The Stock Already Fully Valued?"
-  },
-  {
-   "date": "2026-12-02",
-   "link": "https://www.wsj.com/livecoverage/warren-buffett-dead/card/the-investment-that-foiled-buffett-airlines-ErKiN1z5s8vuGnRZHQtQ?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "There was one industry Warren Buffett just couldn\u2019t crack: airlines.",
-   "title": "An Industry That Foiled Buffett: Airlines"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "ce72bec1f007",
+  "digest": "8ca4db464982",
   "items": [
+   {
+    "date": "2026-12-08",
+    "link": "https://www.fool.com/investing/2026/12/07/warren-buffett-sold-all-of-berkshires-airline-stocks-in-2020-berkshire-now-owns-about-54-billion-of-delta-air-lines/",
+    "plain": "Warren Buffett's company now owns about $5.4 billion worth of Delta Air Lines shares.",
+    "source": "Motley Fool",
+    "summary": "The investment management company has returned to the once-beleaguered industry in a big way.",
+    "tag": "good",
+    "title": "Warren Buffett Sold All of Berkshire's Airline Stocks in 2020. Berkshire Now Owns About $5.4 Billion of Delta Air Lines.",
+    "why": "A famous investor's large financial backing shows strong confidence in the airline."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://www.trefis.com/stock/aal/articles/631809/is-american-airlines-stock-cheap-enough-yet/2026-12-07",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "If you have waited for a better price on American Airlines, you have one. It closed Friday at about $12, roughly a third below its highest close of the past year, set on July 1. The harder question is whether you would be early, because fuel costs have eaten into the airline's strong sales growth, and the next clear read on that comes with its report expected in January 2027.",
+    "tag": "neutral",
+    "title": "Is American Airlines Stock Cheap Enough Yet?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-05",
+    "link": "https://247wallst.com/investing/2026/12/05/a-government-shutdown-could-hit-dec-11-the-same-week-as-the-fed-decision-and-cpi/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A rate hike, a CPI report, and a funding deadline all land within 72 hours, yet only one of them threatens airline earnings directly. Find out why the same shutdown could barely touch SPY while it squeezes JETS.",
+    "tag": "neutral",
+    "title": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI",
+    "why": ""
+   },
    {
     "date": "2026-12-04",
     "link": "https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-could-benefit-031248651.html",
-    "plain": "Lower oil prices could make fuel costs more predictable for airlines.",
+    "plain": "",
     "source": "Simply Wall St.",
     "summary": "Oil markets are caught between forecasts of future oversupply and near term price support from shipping risks, and that tug of war is creating an unusual moment for investors. If fuel trends become less of a swing factor, companies that rely heavily on energy could see their cost base feel more predictable, while others may lose pricing power. This article walks through three airlines from the Global Oil-Importing Airlines and Passenger Travel Beneficiaries screener that are closely tied to...",
-    "tag": "good",
+    "tag": "neutral",
     "title": "3 Airline Stocks That Could Benefit Most From Lower Oil Prices",
-    "why": "Lower fuel costs save the airline money on operations."
+    "why": ""
    },
    {
     "date": "2026-12-04",
     "link": "https://finance.yahoo.com/markets/stocks/articles/card-partnership-growth-require-action-011300325.html",
-    "plain": "Delta expects its credit card partnership with American Express to make over nine billion dollars this year and plans to offer more financial products.",
+    "plain": "Delta expects its American Express partnership to bring in over $9 billion this year and plans to offer new financial products by 2027.",
     "source": "Simply Wall St.",
     "summary": "Delta Air Lines highlighted that its partnership with American Express is expected to generate more than US$9b in remuneration this year, with management targeting US$10b annually and planning to expand into debit, buy now pay later, and high yield savings products starting in 2027. The push to turn loyalty members into users of a broader suite of financial tools signals Delta Air Lines is leaning on fee based, non ticket income as a meaningful contributor to profit alongside its core flying...",
     "tag": "good",
     "title": "Should Card Partnership Growth Require Action From Delta (DAL) Investors?",
-    "why": "This brings in a lot of extra money beyond just flying."
+    "why": "It brings in huge extra money beyond selling flight tickets."
    },
    {
     "date": "2026-12-03",
     "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-beats-214502694.html",
-    "plain": "Delta's share price went up by a small amount after a day of trading.",
+    "plain": "",
     "source": "Zacks",
     "summary": "Delta Air Lines (DAL) concluded the recent trading session at $84, signifying a +1.56% move from its prior day's close.",
-    "tag": "neutral",
-    "title": "Delta Air Lines (DAL) Beats Stock Market Upswing: What Investors Need to Know",
-    "why": "Daily stock price changes do not change day-to-day business operations."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.thestreet.com/travel/delta-air-lines-is-coming-back-to-singapore-yes-really",
-    "plain": "Delta is starting a new flight route from Seattle to Singapore in December 2026.",
-    "source": "TheStreet",
-    "summary": "A new Delta route from Seattle to Singapore is set to launch in December 2026.",
     "tag": "good",
-    "title": "Delta Air Lines is coming back to Singapore (yes, really)",
-    "why": "New routes attract more customers and bring in more ticket sales."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-drew-051414393.html",
-    "plain": "An investment firm sold all its shares in Delta while the airline reported high revenue and reduced its future earnings forecast.",
-    "source": "Simply Wall St.",
-    "summary": "Event driven interest in Delta Air Lines stock Delta Air Lines (DAL) drew fresh attention after Stanley Druckenmiller's Duquesne Family Office exited its position in the third quarter, even as the carrier reported record third quarter revenue and cut 2026 earnings guidance. At a share price of US$82.71, Delta Air Lines has given investors a 5.0% 90 day share price return and a 23.9% total shareholder return over one year, even though the stock has eased slightly over the past month as the...",
-    "tag": "mixed",
-    "title": "Delta Air Lines (DAL) Drew Fresh Attention, Is The Stock Already Fully Valued?",
-    "why": "Record revenue is great, but lower earnings forecasts suggest challenges ahead."
-   },
-   {
-    "date": "2026-12-02",
-    "link": "https://www.wsj.com/livecoverage/warren-buffett-dead/card/the-investment-that-foiled-buffett-airlines-ErKiN1z5s8vuGnRZHQtQ?siteid=yhoof2&yptr=yahoo",
-    "plain": "A famous investor named Warren Buffett struggled to make money in the airline industry in the past.",
-    "source": "The Wall Street Journal",
-    "summary": "There was one industry Warren Buffett just couldn\u2019t crack: airlines.",
-    "tag": "neutral",
-    "title": "An Industry That Foiled Buffett: Airlines",
-    "why": "This is a historical industry observation with no direct business impact today."
+    "title": "Delta Air Lines (DAL) Beats Stock Market Upswing: What Investors Need to Know",
+    "why": ""
    }
   ],
-  "overview": "Delta Air Lines is expanding its financial partnerships and launching a new flight route, while also managing changes in fuel costs and facing questions about its future earnings."
+  "overview": "Recent news shows Delta receiving major financial backing from Warren Buffett's company and expanding its partnership with American Express to offer more financial products."
  },
- "news_fetched": "2026-12-05",
+ "news_fetched": "2026-12-08",
  "profile": {
   "beta": 1.393,
   "city": "Atlanta",
   "country": "United States",
   "employees": 100000.0,
-  "forward_pe": 11.315536,
+  "forward_pe": 10.864673,
   "high_52w": 95.68,
   "industry": "Airlines",
   "long_name": "Delta Air Lines, Inc.",
   "low_52w": 55.28,
-  "market_cap": 54856732672.0,
-  "pe": 16.285156,
+  "market_cap": 53034315776.0,
+  "pe": 16.089819,
   "profit_margin": 0.04581,
   "quote_type": "EQUITY",
   "revenue": 71799996416.0,

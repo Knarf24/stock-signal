@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/video/gary-vaynerchuck-latest-investment-214424468.html",
-   "source": "Bloomberg",
-   "summary": "VaynerX Chairman Gary Vaynerchuck and CRWD CEO Ryan Chen join Bloomberg's Romaine Bostick to discuss how the consumer incentive app is disrupting marketing and the creator economy.",
-   "title": "Gary Vaynerchuck on His Latest Investment"
+   "date": "2026-12-08",
+   "link": "https://www.thestreet.com/retail/total-wine-warns-customers-could-lose-access-to-popular-drinks",
+   "source": "TheStreet",
+   "summary": "The national liquor retailer is facing a Dec. 11 deadline that threatens its fastest-growing beverage category.",
+   "title": "Total Wine warns customers could lose access to popular drinks"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/p-lowers-carter-rating-bb-212015011.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- S&P Global Ratings downgraded Carter\u2019s Inc (NYSE:CRI) to 'BB' from 'BB+' on Friday, citing a weaker business risk profile driven by eroded market share, persistent margin compression, and structural demographic headwinds. Alongside the issuer credit downgrade, the ratings agency lowered its issue-level rating on the childrenswear retailer\u2019s unsecured notes to 'BB' from 'BB+', while maintaining a stable outlook and a '3' recovery rating.",
-   "title": "S&P lowers Carter\u2019s rating to \u2019BB\u2019, cites demographic and competitive pressures"
+   "date": "2026-12-07",
+   "link": "https://www.thestreet.com/retail/ulta-beauty-nfl-partnership-target-split",
+   "source": "TheStreet",
+   "summary": "Ulta Beauty\u2019s surprise move beyond traditional retail could introduce its brand to millions of new consumers.",
+   "title": "Ulta Beauty strikes major partnership after Target breakup"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://www.fool.com/earnings/takeaways/2026/12/04/ulta-3-key-takeaways-for-long-term-investors/",
-   "source": "Motley Fool",
-   "summary": "Ulta's overhead rose faster than analysts expected, yet gross margin still edged up, so now the question is whether that trade-off holds.",
-   "title": "Ulta: 3 Key Takeaways for Long-Term Investors"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-return-6-7-152000944.html",
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/best-buy-online-sales-gain-151600235.html",
    "source": "Zacks",
-   "summary": "Dollar General advances toward its 6-7% operating margin target through inventory efficiencies and retail media growth, but cost pressures remain a hurdle.",
-   "title": "Can Dollar General Return to a 6-7% Operating Margin Over Time?"
+   "summary": "BBY's digital momentum builds as Marketplace expansion, international sellers and broader product selection support online sales growth.",
+   "title": "Best Buy Online Sales Gain Momentum as Marketplace Reach Expands"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/",
-   "source": "Marketing Dive",
-   "summary": "Unilever saw the number of influencers it works with globally jump from 20,000 to 500,000 in just two years.",
-   "title": "Influencers are changing holiday marketing: What advertisers need to know"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-target-corporation-130004501.html",
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-sustain-strong-e-commerce-134600205.html",
    "source": "Zacks",
-   "summary": "Target (TGT) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-   "title": "Here is What to Know Beyond Why Target Corporation (TGT) is a Trending Stock"
+   "summary": "Walmart's e-commerce growth gains momentum as faster deliveries, marketplace expansion and AI-powered shopping drive customer engagement ahead of fiscal 2028.",
+   "title": "Can Walmart Sustain Its Strong E-commerce Growth in Fiscal 2028?"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/costco-stock-faces-major-wall-112504791.html",
+   "source": "GuruFocus.com",
+   "summary": "Strong sales growth faces a valuation test ahead of quarterly earnings.",
+   "title": "Costco stock faces a major Wall Street test ahead of earnings"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://wwd.com/beauty-industry-news/color-cosmetics/jane-iredale-launch-target-beauty-studio-1239481438/",
+   "source": "WWD",
+   "summary": "The brand enters Target Beauty Studio with 100 stock keeping units, marking its first major retail partnership, while maintaining its professional channel roots.",
+   "title": "Jane Iredale to Launch at Target Beauty Studio"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "2208be94dfea",
+  "digest": "930ca9e34c0e",
   "items": [
    {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/video/gary-vaynerchuck-latest-investment-214424468.html",
+    "date": "2026-12-08",
+    "link": "https://www.thestreet.com/retail/total-wine-warns-customers-could-lose-access-to-popular-drinks",
     "plain": "",
-    "source": "Bloomberg",
-    "summary": "VaynerX Chairman Gary Vaynerchuck and CRWD CEO Ryan Chen join Bloomberg's Romaine Bostick to discuss how the consumer incentive app is disrupting marketing and the creator economy.",
-    "tag": "neutral",
-    "title": "Gary Vaynerchuck on His Latest Investment",
+    "source": "TheStreet",
+    "summary": "The national liquor retailer is facing a Dec. 11 deadline that threatens its fastest-growing beverage category.",
+    "tag": "bad",
+    "title": "Total Wine warns customers could lose access to popular drinks",
     "why": ""
    },
    {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/p-lowers-carter-rating-bb-212015011.html",
+    "date": "2026-12-07",
+    "link": "https://www.thestreet.com/retail/ulta-beauty-nfl-partnership-target-split",
     "plain": "",
-    "source": "Investing.com",
-    "summary": "Investing.com -- S&P Global Ratings downgraded Carter\u2019s Inc (NYSE:CRI) to 'BB' from 'BB+' on Friday, citing a weaker business risk profile driven by eroded market share, persistent margin compression, and structural demographic headwinds. Alongside the issuer credit downgrade, the ratings agency lowered its issue-level rating on the childrenswear retailer\u2019s unsecured notes to 'BB' from 'BB+', while maintaining a stable outlook and a '3' recovery rating.",
-    "tag": "neutral",
-    "title": "S&P lowers Carter\u2019s rating to \u2019BB\u2019, cites demographic and competitive pressures",
+    "source": "TheStreet",
+    "summary": "Ulta Beauty\u2019s surprise move beyond traditional retail could introduce its brand to millions of new consumers.",
+    "tag": "good",
+    "title": "Ulta Beauty strikes major partnership after Target breakup",
     "why": ""
    },
    {
-    "date": "2026-12-04",
-    "link": "https://www.fool.com/earnings/takeaways/2026/12/04/ulta-3-key-takeaways-for-long-term-investors/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Ulta's overhead rose faster than analysts expected, yet gross margin still edged up, so now the question is whether that trade-off holds.",
-    "tag": "neutral",
-    "title": "Ulta: 3 Key Takeaways for Long-Term Investors",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-return-6-7-152000944.html",
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/best-buy-online-sales-gain-151600235.html",
     "plain": "",
     "source": "Zacks",
-    "summary": "Dollar General advances toward its 6-7% operating margin target through inventory efficiencies and retail media growth, but cost pressures remain a hurdle.",
-    "tag": "neutral",
-    "title": "Can Dollar General Return to a 6-7% Operating Margin Over Time?",
+    "summary": "BBY's digital momentum builds as Marketplace expansion, international sellers and broader product selection support online sales growth.",
+    "tag": "good",
+    "title": "Best Buy Online Sales Gain Momentum as Marketplace Reach Expands",
     "why": ""
    },
    {
-    "date": "2026-12-04",
-    "link": "https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/",
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-sustain-strong-e-commerce-134600205.html",
     "plain": "",
-    "source": "Marketing Dive",
-    "summary": "Unilever saw the number of influencers it works with globally jump from 20,000 to 500,000 in just two years.",
-    "tag": "neutral",
-    "title": "Influencers are changing holiday marketing: What advertisers need to know",
+    "source": "Zacks",
+    "summary": "Walmart's e-commerce growth gains momentum as faster deliveries, marketplace expansion and AI-powered shopping drive customer engagement ahead of fiscal 2028.",
+    "tag": "good",
+    "title": "Can Walmart Sustain Its Strong E-commerce Growth in Fiscal 2028?",
     "why": ""
    },
    {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-target-corporation-130004501.html",
-    "plain": "Target is one of the most watched stocks by users on a financial website lately.",
-    "source": "Zacks",
-    "summary": "Target (TGT) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-stock-faces-major-wall-112504791.html",
+    "plain": "",
+    "source": "GuruFocus.com",
+    "summary": "Strong sales growth faces a valuation test ahead of quarterly earnings.",
     "tag": "neutral",
-    "title": "Here is What to Know Beyond Why Target Corporation (TGT) is a Trending Stock",
-    "why": "General public interest does not directly change everyday store operations."
+    "title": "Costco stock faces a major Wall Street test ahead of earnings",
+    "why": ""
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://wwd.com/beauty-industry-news/color-cosmetics/jane-iredale-launch-target-beauty-studio-1239481438/",
+    "plain": "Jane Iredale is launching products at Target Beauty Studio with one hundred items.",
+    "source": "WWD",
+    "summary": "The brand enters Target Beauty Studio with 100 stock keeping units, marking its first major retail partnership, while maintaining its professional channel roots.",
+    "tag": "good",
+    "title": "Jane Iredale to Launch at Target Beauty Studio",
+    "why": "New beauty brands attract more shoppers to buy products."
    }
   ],
-  "overview": "Recent news mentions Target as a heavily watched stock by online users, though no specific business events were reported."
+  "overview": "Recent news highlights store partnerships and expanding beauty selections at Target."
  },
- "news_fetched": "2026-12-05",
+ "news_fetched": "2026-12-08",
  "profile": {
   "beta": 0.883,
   "city": "Minneapolis",
   "country": "United States",
   "employees": 400000.0,
-  "forward_pe": 18.101381,
-  "high_52w": 180.825,
+  "forward_pe": 18.291773,
+  "high_52w": 180.86,
   "industry": "Discount Stores",
   "long_name": "Target Corporation",
-  "low_52w": 90.85,
-  "market_cap": 80062922752.0,
-  "pe": 16.434944,
+  "low_52w": 90.9,
+  "market_cap": 80905019392.0,
+  "pe": 16.607805,
   "profit_margin": 0.04488,
   "quote_type": "EQUITY",
   "revenue": 109501997056.0,

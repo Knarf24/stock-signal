@@ -109,128 +109,128 @@
  },
  "news": [
   {
-   "date": "2026-12-05",
-   "link": "https://www.thestreet.com/investing/stocks/costco-holiday-momentum-members-spent-more-november-analysts-impressed",
+   "date": "2026-12-08",
+   "link": "https://247wallst.com/investing/2026/12/07/berkshire-hathaway-sold-its-costco-stake-in-2020-charlie-munger-kept-his-own-shares-and-said-im-never-going-to-sell-a-share-costco-just-paid-holders-a-30-special-dividend-twice-the-size-of/",
+   "source": "24/7 Wall St.",
+   "summary": "Charlie Munger called himself \"a total addict\" of Costco and vowed never to sell. On Dec. 4, Costco paid holders a $30-a-share special dividend, twice its last one. Here is what that meant for 100 shares, and what to watch when Costco reports Thursday.",
+   "title": "Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, \u2018I\u2019m Never Going to Sell a Share.\u2019 Costco Just Paid Holders a $30 Special Dividend, Twice the Size of the Last One"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://www.thestreet.com/retail/clark-howard-says-never-buy-this-from-costco",
    "source": "TheStreet",
-   "summary": "Costco members spent more in November, and Wall Street expects the stock to keep rising.",
-   "title": "Costco's holiday momentum just left analysts impressed"
+   "summary": "Money expert warns Costco shoppers about a big-ticket purchase",
+   "title": "Money expert warns Costco shoppers about a big-ticket purchase"
   },
   {
-   "date": "2026-12-05",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-recession-proof-020135686.html",
-   "source": "Insider Monkey",
-   "summary": "A November report by The Wall Street Journal said October\u2019s market rout forced hedge funds to unwind positions at their fastest pace in more than a decade, reduce leverage and cut staff. Morgan Stanley estimated that stock-picking funds\u2019 market exposure had fallen approximately 9% since June, while more than 40% of those funds were flat [\u2026]",
-   "title": "5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027"
+   "date": "2026-12-07",
+   "link": "https://www.benzinga.com/news/social-media/26/12/63940358/costco-hot-dog-combo-vs-ai-retailer-made-more-from-one-item-than-leading-european-ai-company?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+   "source": "Benzinga Private Markets",
+   "summary": "Every once in a while, the $1.50 hot dog and soda combo from Costco Wholesale (NASDAQ:COST) makes headlines. Sometimes it\u2019s rumors or concerns the price could be changing. This time, it\u2019s making so much money for the retailer that it...",
+   "title": "Costco Hot Dog Combo vs. AI: Retailer Made More From One Item than Leading European AI Company"
   },
   {
-   "date": "2026-12-05",
-   "link": "https://www.barrons.com/articles/stocks-today-review-preview-358ea16c?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "The major indexes finished the week almost exactly flat, despite bouts of volatility.",
-   "title": "Review & Preview: Endless Volatility"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/video/gary-vaynerchuck-latest-investment-214424468.html",
-   "source": "Bloomberg",
-   "summary": "VaynerX Chairman Gary Vaynerchuck and CRWD CEO Ryan Chen join Bloomberg's Romaine Bostick to discuss how the consumer incentive app is disrupting marketing and the creator economy.",
-   "title": "Gary Vaynerchuck on His Latest Investment"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://www.investors.com/research/earnings-preview/broadcom-stock-ciena-freefall-fiscal-q4-earnings-adobe-ciena/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "Despite white-hot growth, Broadcom stock has not been able to attract buyers ahead of its quarterly earnings report.",
-   "title": "Earnings Calendar Spotlight On SailPoint As Security Software Stocks Shine"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/large-cap-dividend-stocks-yields-174257065.html",
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-week-212238792.html",
    "source": "Investing.com",
-   "summary": "Investing.com -- With investors repositioning portfolios ahead of the new year, high-dividend stocks could offer an alternative to chasing market momentum. Companies yielding more than 3%, with manageable payout ratios, may appeal to investors seeking income without taking on excessive dividend sustainability risk.",
-   "title": "Large-cap dividend stocks with yields above 3%"
+   "summary": "Investing.com -- The high-importance US calendar for Dec 7\u201311, 2026 holds 7 reports. Two stand out: AI-chip bellwether Broadcom (AVGO) and software heavyweight Adobe (ADBE), both on Dec 9. Consensus figures come from the calendar and may be revised before the reports.",
+   "title": "Key earnings reports to watch this week: Broadcom, Adobe and more"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://www.fool.com/investing/2026/12/07/the-2-best-dividend-stocks-to-buy-now-and-hold-forever/",
+   "source": "Motley Fool",
+   "summary": "Procter & Gamble and Costco offer a reliable blend of growth and income.",
+   "title": "The 2 Best Dividend Stocks to Buy Now and Hold Forever"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-spots-major-advantage-191603564.html",
+   "source": "GuruFocus.com",
+   "summary": "A shifting consumer landscape could work in Costco's favor.",
+   "title": "Bank of America Spots Major Advantage for Costco Stock"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "8c2af431af77",
+  "digest": "5066a5e995d9",
   "items": [
    {
-    "date": "2026-12-05",
-    "link": "https://www.thestreet.com/investing/stocks/costco-holiday-momentum-members-spent-more-november-analysts-impressed",
-    "plain": "Costco shoppers spent more money in November, which impressed professional financial experts.",
-    "source": "TheStreet",
-    "summary": "Costco members spent more in November, and Wall Street expects the stock to keep rising.",
+    "date": "2026-12-08",
+    "link": "https://247wallst.com/investing/2026/12/07/berkshire-hathaway-sold-its-costco-stake-in-2020-charlie-munger-kept-his-own-shares-and-said-im-never-going-to-sell-a-share-costco-just-paid-holders-a-30-special-dividend-twice-the-size-of/",
+    "plain": "Costco gave shareholders a special cash payment of $30 per share, which is twice as large as the previous one.",
+    "source": "24/7 Wall St.",
+    "summary": "Charlie Munger called himself \"a total addict\" of Costco and vowed never to sell. On Dec. 4, Costco paid holders a $30-a-share special dividend, twice its last one. Here is what that meant for 100 shares, and what to watch when Costco reports Thursday.",
     "tag": "good",
-    "title": "Costco's holiday momentum just left analysts impressed",
-    "why": "Higher customer spending increases store revenue."
+    "title": "Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, \u2018I\u2019m Never Going to Sell a Share.\u2019 Costco Just Paid Holders a $30 Special Dividend, Twice the Size of the Last One",
+    "why": "It shows the company has plenty of cash to share with owners."
    },
    {
-    "date": "2026-12-05",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-recession-proof-020135686.html",
-    "plain": "",
-    "source": "Insider Monkey",
-    "summary": "A November report by The Wall Street Journal said October\u2019s market rout forced hedge funds to unwind positions at their fastest pace in more than a decade, reduce leverage and cut staff. Morgan Stanley estimated that stock-picking funds\u2019 market exposure had fallen approximately 9% since June, while more than 40% of those funds were flat [\u2026]",
+    "date": "2026-12-08",
+    "link": "https://www.thestreet.com/retail/clark-howard-says-never-buy-this-from-costco",
+    "plain": "A money expert warned shoppers to be careful when buying expensive items at Costco.",
+    "source": "TheStreet",
+    "summary": "Money expert warns Costco shoppers about a big-ticket purchase",
     "tag": "neutral",
-    "title": "5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027",
-    "why": ""
+    "title": "Money expert warns Costco shoppers about a big-ticket purchase",
+    "why": "It is general shopping advice rather than business news."
    },
    {
-    "date": "2026-12-05",
-    "link": "https://www.barrons.com/articles/stocks-today-review-preview-358ea16c?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "Barrons.com",
-    "summary": "The major indexes finished the week almost exactly flat, despite bouts of volatility.",
-    "tag": "neutral",
-    "title": "Review & Preview: Endless Volatility",
-    "why": ""
+    "date": "2026-12-07",
+    "link": "https://www.benzinga.com/news/social-media/26/12/63940358/costco-hot-dog-combo-vs-ai-retailer-made-more-from-one-item-than-leading-european-ai-company?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+    "plain": "Costco makes a massive amount of money from its famous $1.50 hot dog and soda combo.",
+    "source": "Benzinga Private Markets",
+    "summary": "Every once in a while, the $1.50 hot dog and soda combo from Costco Wholesale (NASDAQ:COST) makes headlines. Sometimes it\u2019s rumors or concerns the price could be changing. This time, it\u2019s making so much money for the retailer that it...",
+    "tag": "good",
+    "title": "Costco Hot Dog Combo vs. AI: Retailer Made More From One Item than Leading European AI Company",
+    "why": "It brings in huge revenue and attracts loyal shoppers."
    },
    {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/video/gary-vaynerchuck-latest-investment-214424468.html",
-    "plain": "",
-    "source": "Bloomberg",
-    "summary": "VaynerX Chairman Gary Vaynerchuck and CRWD CEO Ryan Chen join Bloomberg's Romaine Bostick to discuss how the consumer incentive app is disrupting marketing and the creator economy.",
-    "tag": "neutral",
-    "title": "Gary Vaynerchuck on His Latest Investment",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.investors.com/research/earnings-preview/broadcom-stock-ciena-freefall-fiscal-q4-earnings-adobe-ciena/?src=A00220&yptr=yahoo",
-    "plain": "",
-    "source": "Investor's Business Daily",
-    "summary": "Despite white-hot growth, Broadcom stock has not been able to attract buyers ahead of its quarterly earnings report.",
-    "tag": "neutral",
-    "title": "Earnings Calendar Spotlight On SailPoint As Security Software Stocks Shine",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/large-cap-dividend-stocks-yields-174257065.html",
-    "plain": "",
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-week-212238792.html",
+    "plain": "Financial calendars list upcoming earnings reports for companies like Broadcom and Adobe.",
     "source": "Investing.com",
-    "summary": "Investing.com -- With investors repositioning portfolios ahead of the new year, high-dividend stocks could offer an alternative to chasing market momentum. Companies yielding more than 3%, with manageable payout ratios, may appeal to investors seeking income without taking on excessive dividend sustainability risk.",
+    "summary": "Investing.com -- The high-importance US calendar for Dec 7\u201311, 2026 holds 7 reports. Two stand out: AI-chip bellwether Broadcom (AVGO) and software heavyweight Adobe (ADBE), both on Dec 9. Consensus figures come from the calendar and may be revised before the reports.",
     "tag": "neutral",
-    "title": "Large-cap dividend stocks with yields above 3%",
-    "why": ""
+    "title": "Key earnings reports to watch this week: Broadcom, Adobe and more",
+    "why": "Costco is not the main focus of this report."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://www.fool.com/investing/2026/12/07/the-2-best-dividend-stocks-to-buy-now-and-hold-forever/",
+    "plain": "A publication recommended Costco as a top choice for people looking for steady company growth and income.",
+    "source": "Motley Fool",
+    "summary": "Procter & Gamble and Costco offer a reliable blend of growth and income.",
+    "tag": "good",
+    "title": "The 2 Best Dividend Stocks to Buy Now and Hold Forever",
+    "why": "Positive press can help attract more shareholders and shoppers."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-spots-major-advantage-191603564.html",
+    "plain": "Bank of America pointed out that changes in consumer habits could give Costco a big business advantage.",
+    "source": "GuruFocus.com",
+    "summary": "A shifting consumer landscape could work in Costco's favor.",
+    "tag": "good",
+    "title": "Bank of America Spots Major Advantage for Costco Stock",
+    "why": "Market trends are working in favor of the company."
    }
   ],
-  "overview": "Recent news highlights strong shopping activity by Costco members during the holiday season."
+  "overview": "Costco paid a large cash reward to its shareholders called a dividend, while experts discuss its famous hot dog meals and shoppers' big purchases."
  },
- "news_fetched": "2026-12-05",
+ "news_fetched": "2026-12-08",
  "profile": {
   "beta": 0.823,
   "city": "Issaquah",
   "country": "United States",
   "employees": 355000.0,
-  "forward_pe": 44.09577,
+  "forward_pe": 43.768356,
   "high_52w": 1123.67,
   "industry": "Discount Stores",
   "long_name": "Costco Wholesale Corporation",
   "low_52w": 844.06,
-  "market_cap": 489675653120.0,
-  "pe": 52.696236,
+  "market_cap": 485993250816.0,
+  "pe": 52.828995,
   "profit_margin": 0.03043,
   "quote_type": "EQUITY",
   "revenue": 303154003968.0,

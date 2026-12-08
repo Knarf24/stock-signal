@@ -103,128 +103,128 @@
  },
  "news": [
   {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.",
-   "title": "The US lost 6,000 jobs in November: The Fed will hike anyway"
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/technology/article/jpmorgan-the-ai-supercycle-remains-intact-despite-the-sell-off-in-ai-stocks-202516943.html",
+   "source": "Yahoo Finance",
+   "summary": "Wall Street has buried the AI trade, but JPMorgan's research team thinks investors are missing the bigger picture.",
+   "title": "JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://www.barrons.com/articles/warren-buffett-jensen-huang-nvidia-berkshire-af2514eb?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "The Berkshire succession plan was logical, linear and defensible. It\u2019s a different story at Nvidia.",
-   "title": "Buffett Created a Succession Blueprint. Huang Created a Mess."
+   "date": "2026-12-07",
+   "link": "https://beincrypto.com/jpmorgan-ranks-last-tokenization-index/",
+   "source": "BeInCrypto",
+   "summary": "JPMorgan's Kinexys ranks 21st of 21 tokenization platforms on the BeInCrypto Live Index, while US startups Securitize and Superstate lead. Here's why.",
+   "title": "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-strong-january-2027-catalysts-205232187.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- January could bring a fresh set of catalysts for stocks, from quarterly earnings reports and product launches to regulatory decisions and investor events.",
-   "title": "Stocks with strong January 2027 catalysts: earnings, FDA dates and more"
+   "date": "2026-12-07",
+   "link": "https://www.fool.com/investing/2026/12/07/why-ge-vernova-stock-got-mashed-on-monday/",
+   "source": "Motley Fool",
+   "summary": "Investors don't like it when their stock is downgraded, and they sure didn't appreciate this chop.",
+   "title": "Why GE Vernova Stock Got Mashed on Monday"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://247wallst.com/investing/2026/12/04/jpmorgan-has-raised-its-dividend-57-while-keeping-its-payout-ratio-below-one-third/",
-   "source": "24/7 Wall St.",
-   "summary": "JPMorgan keeps handing shareholders bigger checks while quietly pulling back on buybacks. Management has a clear ranking of where capital goes first, and one warning sign could change how generous the next raise turns out to be.",
-   "title": "JPMorgan Has Raised Its Dividend 57% While Keeping Its Payout Ratio Below One-Third"
+   "date": "2026-12-07",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/former-house-speaker-paul-ryan-to-join-jpmorgan-s-board-wLyfzOsmmiq3KL4a2YQr?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "JPMorgan Chase announced Monday that former House Speaker Paul Ryan has been elected to be a director of the company.",
+   "title": "Former House Speaker Paul Ryan to Join JPMorgan\u2019s Board"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bt-group-lse-bt-stock-191558506.html",
-   "source": "Simply Wall St.",
-   "summary": "Recent price target moves for BT Group now cluster around \u00a31.70 at the cautious end and \u00a33.30 at the more optimistic end, giving you a wide range of outcomes to consider. These changes reflect very different views on BT Group's ability to deliver on its plans and how the market may value its earnings power. Read on to see what is driving these views and how you can keep track of the evolving BT Group story. Analyst Price Targets don't always capture the full story. Head over to our Company...",
-   "title": "BT Group (LSE:BT.A) Stock Fair Value Edges Higher As Analysts Draw Fresh Price Target Split"
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-stocks-fall-6-190530002.html",
+   "source": "GuruFocus.com",
+   "summary": "JPMorgan downgrades GE Vernova to Neutral, cuts its target to $950, and warns AI capex leaders are signaling a spending peak.",
+   "title": "GE Vernova Stocks Fall 6.96% as JPMorgan Calls Peak Power Orders"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://247wallst.com/investing/2026/12/04/jpmorgan-just-warned-wall-street-not-to-confuse-a-stock-market-bounce-with-a-recovery-100-years-of-history-suggests-it-has-a-point/",
-   "source": "24/7 Wall St.",
-   "summary": "Tech stocks roared back after the correction, and JPMorgan's trading desk refuses to cheer. Its warning points to a mechanical force behind the rally and a pattern from past crashes that should make anyone buying this dip pause.",
-   "title": "JPMorgan Just Warned Wall Street Not to Confuse a Stock Market Bounce With a Recovery. 100 Years of History Suggests It Has a Point."
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-jpmorgan-talks-ai-174023934.html",
+   "source": "MT Newswires",
+   "summary": "JPMorgan Chase (JPM) is discussing direct integrations that would let AI agents use customers' Chase",
+   "title": "Market Chatter: JPMorgan in Talks With AI Firms on Direct Card Payment Integrations"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "a8e6b53824b9",
+  "digest": "7bb2ee445d64",
   "items": [
    {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
-    "plain": "A JPMorgan expert discussed how the economy lost jobs in November, but central bank interest rate hikes are still expected to happen.",
-    "source": "Yahoo Finance Video",
-    "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.",
-    "tag": "neutral",
-    "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
-    "why": "It is general economic news rather than direct business action."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.barrons.com/articles/warren-buffett-jensen-huang-nvidia-berkshire-af2514eb?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "Barrons.com",
-    "summary": "The Berkshire succession plan was logical, linear and defensible. It\u2019s a different story at Nvidia.",
-    "tag": "neutral",
-    "title": "Buffett Created a Succession Blueprint. Huang Created a Mess.",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-strong-january-2027-catalysts-205232187.html",
-    "plain": "",
-    "source": "Investing.com",
-    "summary": "Investing.com -- January could bring a fresh set of catalysts for stocks, from quarterly earnings reports and product launches to regulatory decisions and investor events.",
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/technology/article/jpmorgan-the-ai-supercycle-remains-intact-despite-the-sell-off-in-ai-stocks-202516943.html",
+    "plain": "JPMorgan researchers believe that artificial intelligence investments will keep growing strongly despite recent market drops.",
+    "source": "Yahoo Finance",
+    "summary": "Wall Street has buried the AI trade, but JPMorgan's research team thinks investors are missing the bigger picture.",
     "tag": "good",
-    "title": "Stocks with strong January 2027 catalysts: earnings, FDA dates and more",
-    "why": ""
+    "title": "JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks",
+    "why": "Strong technology spending helps bank business grow."
    },
    {
-    "date": "2026-12-04",
-    "link": "https://247wallst.com/investing/2026/12/04/jpmorgan-has-raised-its-dividend-57-while-keeping-its-payout-ratio-below-one-third/",
-    "plain": "JPMorgan raised its dividend payments to shareholders by fifty-seven percent while buying back fewer of its own shares.",
-    "source": "24/7 Wall St.",
-    "summary": "JPMorgan keeps handing shareholders bigger checks while quietly pulling back on buybacks. Management has a clear ranking of where capital goes first, and one warning sign could change how generous the next raise turns out to be.",
+    "date": "2026-12-07",
+    "link": "https://beincrypto.com/jpmorgan-ranks-last-tokenization-index/",
+    "plain": "JPMorgan ranks at the bottom of a digital token platform index even though it has processed seven billion dollars.",
+    "source": "BeInCrypto",
+    "summary": "JPMorgan's Kinexys ranks 21st of 21 tokenization platforms on the BeInCrypto Live Index, while US startups Securitize and Superstate lead. Here's why.",
+    "tag": "bad",
+    "title": "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
+    "why": "Falling behind rivals in new technology is harmful."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://www.fool.com/investing/2026/12/07/why-ge-vernova-stock-got-mashed-on-monday/",
+    "plain": "GE Vernova stock dropped after a downgrade.",
+    "source": "Motley Fool",
+    "summary": "Investors don't like it when their stock is downgraded, and they sure didn't appreciate this chop.",
+    "tag": "neutral",
+    "title": "Why GE Vernova Stock Got Mashed on Monday",
+    "why": "This news is about another company, not JPMorgan."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/former-house-speaker-paul-ryan-to-join-jpmorgan-s-board-wLyfzOsmmiq3KL4a2YQr?siteid=yhoof2&yptr=yahoo",
+    "plain": "Former House Speaker Paul Ryan was elected to join the board of directors at JPMorgan.",
+    "source": "The Wall Street Journal",
+    "summary": "JPMorgan Chase announced Monday that former House Speaker Paul Ryan has been elected to be a director of the company.",
+    "tag": "neutral",
+    "title": "Former House Speaker Paul Ryan to Join JPMorgan\u2019s Board",
+    "why": "Board changes have an unclear impact on daily business."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-stocks-fall-6-190530002.html",
+    "plain": "JPMorgan lowered its rating on an industrial company and warned that spending on artificial intelligence might peak soon.",
+    "source": "GuruFocus.com",
+    "summary": "JPMorgan downgrades GE Vernova to Neutral, cuts its target to $950, and warns AI capex leaders are signaling a spending peak.",
+    "tag": "neutral",
+    "title": "GE Vernova Stocks Fall 6.96% as JPMorgan Calls Peak Power Orders",
+    "why": "Bank research reports do not directly change bank profits."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-jpmorgan-talks-ai-174023934.html",
+    "plain": "JPMorgan is talking with artificial intelligence companies to let software agents make direct payments using customer accounts.",
+    "source": "MT Newswires",
+    "summary": "JPMorgan Chase (JPM) is discussing direct integrations that would let AI agents use customers' Chase",
     "tag": "good",
-    "title": "JPMorgan Has Raised Its Dividend 57% While Keeping Its Payout Ratio Below One-Third",
-    "why": "It shows strong cash flow and rewards shareholders."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bt-group-lse-bt-stock-191558506.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Recent price target moves for BT Group now cluster around \u00a31.70 at the cautious end and \u00a33.30 at the more optimistic end, giving you a wide range of outcomes to consider. These changes reflect very different views on BT Group's ability to deliver on its plans and how the market may value its earnings power. Read on to see what is driving these views and how you can keep track of the evolving BT Group story. Analyst Price Targets don't always capture the full story. Head over to our Company...",
-    "tag": "neutral",
-    "title": "BT Group (LSE:BT.A) Stock Fair Value Edges Higher As Analysts Draw Fresh Price Target Split",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://247wallst.com/investing/2026/12/04/jpmorgan-just-warned-wall-street-not-to-confuse-a-stock-market-bounce-with-a-recovery-100-years-of-history-suggests-it-has-a-point/",
-    "plain": "JPMorgan warned investors not to mistake a temporary stock market bounce for a real market recovery based on past history.",
-    "source": "24/7 Wall St.",
-    "summary": "Tech stocks roared back after the correction, and JPMorgan's trading desk refuses to cheer. Its warning points to a mechanical force behind the rally and a pattern from past crashes that should make anyone buying this dip pause.",
-    "tag": "neutral",
-    "title": "JPMorgan Just Warned Wall Street Not to Confuse a Stock Market Bounce With a Recovery. 100 Years of History Suggests It Has a Point.",
-    "why": "It is market commentary rather than a direct operational change."
+    "title": "Market Chatter: JPMorgan in Talks With AI Firms on Direct Card Payment Integrations",
+    "why": "New payment methods can bring in more transaction fees."
    }
   ],
-  "overview": "JPMorgan is managing job market data reactions, increasing payouts to shareholders, and warning that the current stock market rebound may not be a true recovery."
+  "overview": "Recent news shows JPMorgan working on artificial intelligence payment tools and adding political figures to its board, while facing criticism over its digital currency ranking."
  },
- "news_fetched": "2026-12-05",
+ "news_fetched": "2026-12-08",
  "profile": {
   "beta": 1.026,
   "city": "New York",
   "country": "United States",
   "employees": 322964.0,
-  "forward_pe": 12.38349,
+  "forward_pe": 12.263882,
   "high_52w": 366.5,
   "industry": "Banks - Diversified",
   "long_name": "JPMorgan Chase & Co.",
   "low_52w": 279.1,
-  "market_cap": 844085526528.0,
-  "pe": 13.462516,
+  "market_cap": 835932782592.0,
+  "pe": 13.203859,
   "profit_margin": 0.34592,
   "quote_type": "EQUITY",
   "revenue": 190732992512.0,

@@ -1,10 +1,6 @@
 {
  "dividends": [
   [
-   "2021-12-02",
-   0.21
-  ],
-  [
    "2022-03-03",
    0.21
   ],
@@ -105,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-05",
-   "link": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "The lawyer by trade was viewed as a steady hand in the wake of the financial crisis, but now some say his cautious approach is costing the bank.",
-   "title": "Bank of America Investors Privately Ask if It\u2019s Time for Brian Moynihan to Go"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://www.thestreet.com/automotive/bank-of-america-spots-big-shift-hitting-used-car-buyers-in-2027",
-   "source": "TheStreet",
-   "summary": "Everyday drivers face a costly new market trap.",
-   "title": "Bank of America spots big shift hitting used-car buyers in 2027"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://247wallst.com/investing/2026/12/04/jpmorgan-has-raised-its-dividend-57-while-keeping-its-payout-ratio-below-one-third/",
-   "source": "24/7 Wall St.",
-   "summary": "JPMorgan keeps handing shareholders bigger checks while quietly pulling back on buybacks. Management has a clear ranking of where capital goes first, and one warning sign could change how generous the next raise turns out to be.",
-   "title": "JPMorgan Has Raised Its Dividend 57% While Keeping Its Payout Ratio Below One-Third"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://www.barrons.com/articles/gambling-digital-rips-regulation-underdog-prizepicks-dc05a596?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "New York\u2019s gambling regulator says increasingly popular digital rips are an \u201conline gambling trend masquerading as harmless entertainment.\u201d",
-   "title": "New York State Targets Gambling\u2019s Next \u2018Loophole\u2019"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-might-missing-humana-hum-181148088.html",
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/technology/ai/articles/roblox-rblx-upgrade-puts-ai-070714550.html",
    "source": "Simply Wall St.",
-   "summary": "Bank of America\u2019s recent update on Humana (HUM) focused on one thing investors care about most: the broker flagged performance ahead of key financial targets and the possibility of higher 2028 guidance. Recent trading has reflected that optimism. Humana\u2019s share price is up 63.24% year to date, supported by a 72.87% total shareholder return over the past 12 months. However, the 3 year total shareholder return is slightly negative, which shows how recent this momentum shift has been. Spot other...",
-   "title": "What Investors Might Be Missing On Humana (HUM)"
+   "summary": "Roblox (NYSE:RBLX) was upgraded to Buy by Bank of America, highlighting the firm\u2019s AI driven game development tools. The bank cited Roblox\u2019s AI powered coding platform as a way to cut creation costs and speed up new experiences for users. Analysts at Bank of America framed AI assisted development as a potential long term edge for Roblox within interactive entertainment. Bank of America\u2019s Buy call on Roblox and its AI tooling arrives alongside other data points that reshape the wider...",
+   "title": "Roblox (RBLX) Upgrade Puts AI Game Development Tools Back In Focus"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-faces-slowing-capital-174508266.html",
-   "source": "MT Newswires",
-   "summary": "Bank of America's (BAC) is facing headwinds in capital markets, though its net interest income is ex",
-   "title": "Bank of America Faces Slowing Capital Markets Growth, Morgan Stanley Says in Downgrade"
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/economy/article/lower-income-consumers-are-leading-this-years-holiday-spending-growth-182430921.html",
+   "source": "Yahoo Finance",
+   "summary": "Low-income consumers aren't holding back spending this holiday season, bucking K-shaped economy trends.",
+   "title": "Lower-income consumers are leading this year's holiday spending growth"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://www.tikr.com/blog/bank-of-americas-80-target-says-robloxs-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261207-r6h4wmv2",
+   "source": "TIKR",
+   "summary": "Key TakeawaysBank of America upgraded Roblox to Buy from Neutral and raised its price target to $80 from $48, about 34% above Friday\u2019s close. The firm says AI tools that cut the cost of making games give Roblox\u2019s integrated platform the lead in a race Unity is also in.",
+   "title": "Bank of America\u2019s $80 Target Says Roblox\u2019s Selloff Went Too Far"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://247wallst.com/investing/2026/12/07/want-7100-in-passive-income-invest-62500-in-each-of-these-4-big-bank-stocks/",
+   "source": "24/7 Wall St.",
+   "summary": "Four big banks raised their payouts this year, yet none of them is a high-yielder, and one has a track record of slashing dividends. Which lender pays the most, and which hidden risk could threaten a retiree's paycheck?",
+   "title": "Want $7,100 In Passive Income? Invest $62,500 In Each of These 4 Big Bank Stocks"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://www.tikr.com/blog/coca-cola-bank-of-america-and-chevron-pay-berkshire-hathaway-2-billion-a-year-in-dividends?ref=yahoofinancedividend&tlnk=yf-261207-v4846r5r",
+   "source": "TIKR",
+   "summary": "Key TakeawaysBerkshire Hathaway\u2019s stakes in Coca-Cola, Bank of America and Chevron pay it about $2. 03 billion a year in dividends at current rates.",
+   "title": "Coca-Cola, Bank of America and Chevron Pay Berkshire Hathaway $2 Billion a Year in Dividends"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-spots-major-advantage-191603564.html",
+   "source": "GuruFocus.com",
+   "summary": "A shifting consumer landscape could work in Costco's favor.",
+   "title": "Bank of America Spots Major Advantage for Costco Stock"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "9b595f264743",
+  "by": "rules",
+  "digest": "bcdb096970db",
   "items": [
    {
-    "date": "2026-12-05",
-    "link": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5?siteid=yhoof2&yptr=yahoo",
-    "plain": "Some investors are privately asking if the bank's leader should leave because his careful approach might be hurting growth.",
-    "source": "The Wall Street Journal",
-    "summary": "The lawyer by trade was viewed as a steady hand in the wake of the financial crisis, but now some say his cautious approach is costing the bank.",
-    "tag": "mixed",
-    "title": "Bank of America Investors Privately Ask if It\u2019s Time for Brian Moynihan to Go",
-    "why": "Cautious leadership might miss opportunities, though it keeps the bank steady."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.thestreet.com/automotive/bank-of-america-spots-big-shift-hitting-used-car-buyers-in-2027",
-    "plain": "The bank noticed a big shift that will make buying a used car more expensive for drivers.",
-    "source": "TheStreet",
-    "summary": "Everyday drivers face a costly new market trap.",
-    "tag": "neutral",
-    "title": "Bank of America spots big shift hitting used-car buyers in 2027",
-    "why": "It is an observation about the market rather than direct bank business."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://247wallst.com/investing/2026/12/04/jpmorgan-has-raised-its-dividend-57-while-keeping-its-payout-ratio-below-one-third/",
-    "plain": "A rival bank raised its shareholder payouts significantly while managing its money carefully.",
-    "source": "24/7 Wall St.",
-    "summary": "JPMorgan keeps handing shareholders bigger checks while quietly pulling back on buybacks. Management has a clear ranking of where capital goes first, and one warning sign could change how generous the next raise turns out to be.",
-    "tag": "neutral",
-    "title": "JPMorgan Has Raised Its Dividend 57% While Keeping Its Payout Ratio Below One-Third",
-    "why": "This is about a competitor and does not directly affect the company."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.barrons.com/articles/gambling-digital-rips-regulation-underdog-prizepicks-dc05a596?siteid=yhoof2&yptr=yahoo",
-    "plain": "New York regulators are targeting digital betting methods they view as online gambling.",
-    "source": "Barrons.com",
-    "summary": "New York\u2019s gambling regulator says increasingly popular digital rips are an \u201conline gambling trend masquerading as harmless entertainment.\u201d",
-    "tag": "neutral",
-    "title": "New York State Targets Gambling\u2019s Next \u2018Loophole\u2019",
-    "why": "This news is about state gambling rules and does not mention the bank."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-might-missing-humana-hum-181148088.html",
-    "plain": "The bank gave an update on Humana, noting positive business performance and higher targets.",
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/technology/ai/articles/roblox-rblx-upgrade-puts-ai-070714550.html",
+    "plain": "",
     "source": "Simply Wall St.",
-    "summary": "Bank of America\u2019s recent update on Humana (HUM) focused on one thing investors care about most: the broker flagged performance ahead of key financial targets and the possibility of higher 2028 guidance. Recent trading has reflected that optimism. Humana\u2019s share price is up 63.24% year to date, supported by a 72.87% total shareholder return over the past 12 months. However, the 3 year total shareholder return is slightly negative, which shows how recent this momentum shift has been. Spot other...",
-    "tag": "good",
-    "title": "What Investors Might Be Missing On Humana (HUM)",
-    "why": "Accurate analysis helps build trust with clients and investors."
+    "summary": "Roblox (NYSE:RBLX) was upgraded to Buy by Bank of America, highlighting the firm\u2019s AI driven game development tools. The bank cited Roblox\u2019s AI powered coding platform as a way to cut creation costs and speed up new experiences for users. Analysts at Bank of America framed AI assisted development as a potential long term edge for Roblox within interactive entertainment. Bank of America\u2019s Buy call on Roblox and its AI tooling arrives alongside other data points that reshape the wider...",
+    "tag": "mixed",
+    "title": "Roblox (RBLX) Upgrade Puts AI Game Development Tools Back In Focus",
+    "why": ""
    },
    {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-faces-slowing-capital-174508266.html",
-    "plain": "A firm downgraded the bank because its capital markets business is growing more slowly.",
-    "source": "MT Newswires",
-    "summary": "Bank of America's (BAC) is facing headwinds in capital markets, though its net interest income is ex",
-    "tag": "bad",
-    "title": "Bank of America Faces Slowing Capital Markets Growth, Morgan Stanley Says in Downgrade",
-    "why": "Slower growth in capital markets means less money made from those services."
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/economy/article/lower-income-consumers-are-leading-this-years-holiday-spending-growth-182430921.html",
+    "plain": "",
+    "source": "Yahoo Finance",
+    "summary": "Low-income consumers aren't holding back spending this holiday season, bucking K-shaped economy trends.",
+    "tag": "good",
+    "title": "Lower-income consumers are leading this year's holiday spending growth",
+    "why": ""
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://www.tikr.com/blog/bank-of-americas-80-target-says-robloxs-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261207-r6h4wmv2",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysBank of America upgraded Roblox to Buy from Neutral and raised its price target to $80 from $48, about 34% above Friday\u2019s close. The firm says AI tools that cut the cost of making games give Roblox\u2019s integrated platform the lead in a race Unity is also in.",
+    "tag": "mixed",
+    "title": "Bank of America\u2019s $80 Target Says Roblox\u2019s Selloff Went Too Far",
+    "why": ""
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://247wallst.com/investing/2026/12/07/want-7100-in-passive-income-invest-62500-in-each-of-these-4-big-bank-stocks/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Four big banks raised their payouts this year, yet none of them is a high-yielder, and one has a track record of slashing dividends. Which lender pays the most, and which hidden risk could threaten a retiree's paycheck?",
+    "tag": "good",
+    "title": "Want $7,100 In Passive Income? Invest $62,500 In Each of These 4 Big Bank Stocks",
+    "why": ""
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://www.tikr.com/blog/coca-cola-bank-of-america-and-chevron-pay-berkshire-hathaway-2-billion-a-year-in-dividends?ref=yahoofinancedividend&tlnk=yf-261207-v4846r5r",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysBerkshire Hathaway\u2019s stakes in Coca-Cola, Bank of America and Chevron pay it about $2. 03 billion a year in dividends at current rates.",
+    "tag": "neutral",
+    "title": "Coca-Cola, Bank of America and Chevron Pay Berkshire Hathaway $2 Billion a Year in Dividends",
+    "why": ""
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-spots-major-advantage-191603564.html",
+    "plain": "",
+    "source": "GuruFocus.com",
+    "summary": "A shifting consumer landscape could work in Costco's favor.",
+    "tag": "neutral",
+    "title": "Bank of America Spots Major Advantage for Costco Stock",
+    "why": ""
    }
   ],
-  "overview": "Recent news covers questions about leadership, auto market trends, competitor comparisons, and analysis of other companies."
+  "overview": null
  },
- "news_fetched": "2026-12-05",
+ "news_fetched": "2026-12-08",
  "profile": {
   "beta": 1.187,
   "city": "Charlotte",
   "country": "United States",
   "employees": 210000.0,
-  "forward_pe": 9.048706,
+  "forward_pe": 8.998436,
   "high_52w": 65.23,
   "industry": "Banks - Diversified",
   "long_name": "Bank of America Corporation",
   "low_52w": 46.12,
-  "market_cap": 322929786880.0,
-  "pe": 11.169451,
+  "market_cap": 321135738880.0,
+  "pe": 11.107399,
   "profit_margin": 0.28064,
   "quote_type": "EQUITY",
   "revenue": 114874998784.0,

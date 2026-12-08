@@ -1,10 +1,6 @@
 {
  "dividends": [
   [
-   "2021-12-03",
-   0.305
-  ],
-  [
    "2022-03-04",
    0.305
   ],
@@ -105,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-05",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-worst-dow-jones-stocks-014447727.html",
-   "source": "Insider Monkey",
-   "summary": "During the first quarter of 2026, the Dow Jones Industrial Average index crossed 50,000 for the first time and has repeatedly broken its record highs this year. This shows how the rally continued throughout 2026. However, it is possible for investors to get carried away as any record-setting index can hide a notable gap between [\u2026]",
-   "title": "5 Worst Dow Jones Stocks to Buy Right Now"
+   "date": "2026-12-07",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/lululemon-lulu-stock-rebound-q3-184600442.html",
+   "source": "Zacks",
+   "summary": "Lululemon reports Q3 results after market hours on Tuesday, Dec. 8. With shares more than 50% below their 52-week high, can stronger holiday demand spark a rebound?",
+   "title": "Can Lululemon (LULU) Stock Rebound as Q3 Earnings Approach?"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://www.kiplinger.com/investing/stocks/stocks-to-give-your-grandchildren",
-   "source": "Kiplinger",
-   "summary": "The best stocks to give your grandchildren have certain qualities in common. Here, we let you know what those are.",
-   "title": "7 Best Stocks to Gift Your Grandchildren"
+   "date": "2026-12-07",
+   "link": "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/",
+   "source": "Retail Dive",
+   "summary": "A slow fall season created excess inventory heading into the four-day shopping period, which led to incremental discounts despite an overall year-over-year retail sales increase.",
+   "title": "Black Friday and Cyber Monday apparel spending driven by deep discounts"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://wwd.com/footwear-news/shoe-industry-news/nike-extends-shanghai-marathon-partnership-1239480351/",
+   "date": "2026-12-07",
+   "link": "https://wwd.com/footwear-news/shoe-industry-news/assortment-mix-academy-sports-outdoors-growth-2027-q3-1239483336/",
    "source": "Footwear News",
-   "summary": "The renewed deal comes ahead of the 30th anniversary of the Shanghai Marathon on Sunday.",
-   "title": "Nike Extends Shanghai Marathon Partnership to 2031"
+   "summary": "Can the assortment mix at the retailer continue to generate sustained growth into 2027.",
+   "title": "Analysts on Academy\u2019s Q3 Earnings: Gun Sales Poised to Overshadow Footwear and Apparel"
   },
   {
-   "date": "2026-12-04",
-   "link": "https://www.fool.com/investing/2026/12/04/is-nike-stock-a-bargain-or-a-trap-heading-into-2027/",
+   "date": "2026-12-07",
+   "link": "https://247wallst.com/investing/2026/12/07/nike-stock-is-down-80-from-its-record-is-it-time-to-buy-the-dip/",
+   "source": "24/7 Wall St.",
+   "summary": "Nike looks cheap on a low P/E and a fat dividend, but a credit downgrade, a one-time tariff windfall, and rising rates complicate the math. One date later this month could reveal whether the bargain is real.",
+   "title": "Nike Stock Is Down 80% From Its Record. Is It Time to Buy the Dip?"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://www.trefis.com/stock/nvda/articles/631926/own-nvidia-stock-history-is-on-your-side/2026-12-07",
+   "source": "Trefis",
+   "summary": "If you own Nvidia, Friday was another hard day. The stock fell nearly 8% after the company delayed its quarterly report, and it now sits about 42% below its October record. The giants we track are on your side: since 2012, each of their falls this deep got back to its old high within three years, and the cash their businesses brought in was higher two years on. Not every giant did: PayPal, Boeing, Disney and Nike, each worth more than $100 billion at its record, are still below it. For Nvidia, t",
+   "title": "Own Nvidia Stock? History Is On Your Side"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/06/dick-s-sporting-goods-vs-target-here-is-the-retail-stock-i-prefer-for-2027/",
    "source": "Motley Fool",
-   "summary": "Nike just gave investors a five-year scorecard. Whether the stock is cheap depends on one line of it.",
-   "title": "Is Nike Stock a Bargain or a Trap Heading Into 2027?"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/technology/ai/articles/doordash-hit-ai-enabled-cyberattack-044255662.html",
-   "source": "Benzinga",
-   "summary": "DoorDash Inc. (NASDAQ:DASH) disclosed that \"unauthorized actors\" used AI tools to access customer information in November. DoorDash Data Breach Exposes Customer Information According to a disclosure on its website, the compromised information included customers\u2019 names, email addresses, phone numbers and delivery addresses. However, the company said full bank account information, payment card details and passwords were not affected. DoorDash said it had \u201cshut down\u201d the unauthorized access, launch",
-   "title": "DoorDash Hit by AI-Enabled Cyberattack as Hackers Access Customer Data; Company Says It 'Shut Down' Unauthorized Access"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://www.fool.com/investing/2026/12/03/the-2-consumer-stocks-id-sell-before-2027-and-the-1-id-buy-with-the-proceeds/",
-   "source": "Motley Fool",
-   "summary": "It's time to sell these two former growth stock stars and put the proceeds into a more consistent growth story among consumer stocks.",
-   "title": "The 2 Consumer Stocks I'd Sell Before 2027, and the 1 I'd Buy With the Proceeds"
+   "summary": "Revenue at Dick's Sporting Goods is climbing, while Target's stores generated about $109.5 billion in sales, but valuation and risk tell a different story.",
+   "title": "Dick's Sporting Goods vs. Target: Here Is the Retail Stock I Prefer for 2027"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "6d8555b4ad6d",
+  "digest": "1f8f61aeaeee",
   "items": [
    {
-    "date": "2026-12-05",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/5-worst-dow-jones-stocks-014447727.html",
-    "plain": "",
-    "source": "Insider Monkey",
-    "summary": "During the first quarter of 2026, the Dow Jones Industrial Average index crossed 50,000 for the first time and has repeatedly broken its record highs this year. This shows how the rally continued throughout 2026. However, it is possible for investors to get carried away as any record-setting index can hide a notable gap between [\u2026]",
+    "date": "2026-12-07",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/lululemon-lulu-stock-rebound-q3-184600442.html",
+    "plain": "Lululemon is reporting its quarterly financial results soon, and people are wondering if holiday shopping will help its stock price go back up.",
+    "source": "Zacks",
+    "summary": "Lululemon reports Q3 results after market hours on Tuesday, Dec. 8. With shares more than 50% below their 52-week high, can stronger holiday demand spark a rebound?",
     "tag": "neutral",
-    "title": "5 Worst Dow Jones Stocks to Buy Right Now",
-    "why": ""
+    "title": "Can Lululemon (LULU) Stock Rebound as Q3 Earnings Approach?",
+    "why": "This is about a competitor and does not affect Nike directly."
    },
    {
-    "date": "2026-12-04",
-    "link": "https://www.kiplinger.com/investing/stocks/stocks-to-give-your-grandchildren",
-    "plain": "",
-    "source": "Kiplinger",
-    "summary": "The best stocks to give your grandchildren have certain qualities in common. Here, we let you know what those are.",
-    "tag": "neutral",
-    "title": "7 Best Stocks to Gift Your Grandchildren",
-    "why": ""
+    "date": "2026-12-07",
+    "link": "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/",
+    "plain": "Stores used deep discounts over the recent holiday shopping weekend to sell extra clothing items left over from a slow fall season.",
+    "source": "Retail Dive",
+    "summary": "A slow fall season created excess inventory heading into the four-day shopping period, which led to incremental discounts despite an overall year-over-year retail sales increase.",
+    "tag": "mixed",
+    "title": "Black Friday and Cyber Monday apparel spending driven by deep discounts",
+    "why": "More sales are good, but deep discounts mean lower profit margins."
    },
    {
-    "date": "2026-12-04",
-    "link": "https://wwd.com/footwear-news/shoe-industry-news/nike-extends-shanghai-marathon-partnership-1239480351/",
-    "plain": "Nike renewed its partnership agreement to sponsor the Shanghai Marathon through the year 2031.",
+    "date": "2026-12-07",
+    "link": "https://wwd.com/footwear-news/shoe-industry-news/assortment-mix-academy-sports-outdoors-growth-2027-q3-1239483336/",
+    "plain": "Analysts are looking at how a retailer sells guns, shoes, and clothes to see if it can keep growing into next year.",
     "source": "Footwear News",
-    "summary": "The renewed deal comes ahead of the 30th anniversary of the Shanghai Marathon on Sunday.",
-    "tag": "good",
-    "title": "Nike Extends Shanghai Marathon Partnership to 2031",
-    "why": "It keeps the brand visible to runners in a major market."
+    "summary": "Can the assortment mix at the retailer continue to generate sustained growth into 2027.",
+    "tag": "neutral",
+    "title": "Analysts on Academy\u2019s Q3 Earnings: Gun Sales Poised to Overshadow Footwear and Apparel",
+    "why": "It discusses another retailer without mentioning a direct impact on Nike."
    },
    {
-    "date": "2026-12-04",
-    "link": "https://www.fool.com/investing/2026/12/04/is-nike-stock-a-bargain-or-a-trap-heading-into-2027/",
-    "plain": "",
+    "date": "2026-12-07",
+    "link": "https://247wallst.com/investing/2026/12/07/nike-stock-is-down-80-from-its-record-is-it-time-to-buy-the-dip/",
+    "plain": "Nike's stock is down a lot, and its financial situation is complicated by a credit downgrade, higher interest rates, and a tax windfall.",
+    "source": "24/7 Wall St.",
+    "summary": "Nike looks cheap on a low P/E and a fat dividend, but a credit downgrade, a one-time tariff windfall, and rising rates complicate the math. One date later this month could reveal whether the bargain is real.",
+    "tag": "bad",
+    "title": "Nike Stock Is Down 80% From Its Record. Is It Time to Buy the Dip?",
+    "why": "A credit downgrade makes borrowing money harder and more expensive."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://www.trefis.com/stock/nvda/articles/631926/own-nvidia-stock-history-is-on-your-side/2026-12-07",
+    "plain": "Nvidia stock dropped after a delayed financial report, but history shows big companies usually recover within three years.",
+    "source": "Trefis",
+    "summary": "If you own Nvidia, Friday was another hard day. The stock fell nearly 8% after the company delayed its quarterly report, and it now sits about 42% below its October record. The giants we track are on your side: since 2012, each of their falls this deep got back to its old high within three years, and the cash their businesses brought in was higher two years on. Not every giant did: PayPal, Boeing, Disney and Nike, each worth more than $100 billion at its record, are still below it. For Nvidia, t",
+    "tag": "neutral",
+    "title": "Own Nvidia Stock? History Is On Your Side",
+    "why": "This news is about Nvidia, not Nike."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/06/dick-s-sporting-goods-vs-target-here-is-the-retail-stock-i-prefer-for-2027/",
+    "plain": "A report compares sales and risks between Dick's Sporting Goods and Target to see which store is a better choice for next year.",
     "source": "Motley Fool",
-    "summary": "Nike just gave investors a five-year scorecard. Whether the stock is cheap depends on one line of it.",
+    "summary": "Revenue at Dick's Sporting Goods is climbing, while Target's stores generated about $109.5 billion in sales, but valuation and risk tell a different story.",
     "tag": "neutral",
-    "title": "Is Nike Stock a Bargain or a Trap Heading Into 2027?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/technology/ai/articles/doordash-hit-ai-enabled-cyberattack-044255662.html",
-    "plain": "",
-    "source": "Benzinga",
-    "summary": "DoorDash Inc. (NASDAQ:DASH) disclosed that \"unauthorized actors\" used AI tools to access customer information in November. DoorDash Data Breach Exposes Customer Information According to a disclosure on its website, the compromised information included customers\u2019 names, email addresses, phone numbers and delivery addresses. However, the company said full bank account information, payment card details and passwords were not affected. DoorDash said it had \u201cshut down\u201d the unauthorized access, launch",
-    "tag": "neutral",
-    "title": "DoorDash Hit by AI-Enabled Cyberattack as Hackers Access Customer Data; Company Says It 'Shut Down' Unauthorized Access",
-    "why": ""
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://www.fool.com/investing/2026/12/03/the-2-consumer-stocks-id-sell-before-2027-and-the-1-id-buy-with-the-proceeds/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "It's time to sell these two former growth stock stars and put the proceeds into a more consistent growth story among consumer stocks.",
-    "tag": "neutral",
-    "title": "The 2 Consumer Stocks I'd Sell Before 2027, and the 1 I'd Buy With the Proceeds",
-    "why": ""
+    "title": "Dick's Sporting Goods vs. Target: Here Is the Retail Stock I Prefer for 2027",
+    "why": "It focuses on other retailers rather than Nike's business operations."
    }
   ],
-  "overview": "Recent news mentions Nike in general stock market lists and highlights a renewed long-term partnership with a major marathon event."
+  "overview": "Recent news discusses retail trends, competitor earnings, and factors impacting Nike such as a credit downgrade and a tax windfall."
  },
- "news_fetched": "2026-12-05",
+ "news_fetched": "2026-12-08",
  "profile": {
   "beta": 1.031,
   "city": "Beaverton",
   "country": "United States",
   "employees": 73000.0,
-  "forward_pe": 25.355629,
+  "forward_pe": 24.954199,
   "high_52w": 69.14,
   "industry": "Footwear & Accessories",
   "long_name": "NIKE, Inc.",
   "low_52w": 31.97,
-  "market_cap": 51599630336.0,
-  "pe": 16.701925,
+  "market_cap": 50782707712.0,
+  "pe": 16.4375,
   "profit_margin": 0.0674,
   "quote_type": "EQUITY",
   "revenue": 45890998272.0,

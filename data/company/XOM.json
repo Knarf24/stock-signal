@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/energy/articles/xoms-strong-balance-sheet-offers-141300422.html",
-   "source": "Zacks",
-   "summary": "ExxonMobil's low debt levels and strong balance sheet provide a cushion against oil price volatility while supporting acquisitions and shareholder returns.",
-   "title": "XOM's Strong Balance Sheet Offers a Cushion Against Oil Volatility"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/eog-resources-looks-undervalued-investors-134200836.html",
-   "source": "Zacks",
-   "summary": "EOG trades at a steep industry discount, backed by strong oil prices, low debt and steady dividends, but its natural gas expansion warrants investor caution.",
-   "title": "EOG Resources Looks Undervalued: Should Investors Buy or Wait?"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/chevron-stock-gains-39-4-124300794.html",
-   "source": "Zacks",
-   "summary": "CVX's 39.4% YTD rally faces a test in 2027 as upstream expansion and cost efficiencies clash with commodity volatility and refining margin risks.",
-   "title": "Chevron Stock Gains 39.4% YTD: Can the Rally Continue Into 2027?"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://www.trefis.com/stock/xom/articles/629954/inflation-fell-all-8-times-gas-price-gains-faded/2026-12-04",
-   "source": "Trefis",
-   "summary": "Today's big story: What's Next With Nvidia Stock.",
-   "title": "Inflation Fell All 8 Times Gas Price Gains Faded"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/energy/articles/exxonmobil-xom-targets-data-center-221336344.html",
-   "source": "Simply Wall St.",
-   "summary": "ExxonMobil Holdings (NYSE:XOM) is moving into data center electricity supply, pairing natural gas power with carbon capture systems. The company is targeting large scale data center operators that require dedicated energy solutions aligned with emissions reduction goals. Management plans to use its existing expertise in carbon capture to integrate emissions controls directly into new power projects for data centers. ExxonMobil's push into data center power and carbon capture sits against a...",
-   "title": "ExxonMobil (XOM) Targets Data Center Power With Carbon Capture"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://247wallst.com/personal-finance/2026/12/03/every-dollar-she-has-is-in-cds-heres-what-a-71-year-olds-750000-will-pay-a-month-in-dividend-etfs-instead/",
+   "date": "2026-12-07",
+   "link": "https://247wallst.com/personal-finance/2026/12/07/a-70-year-old-living-on-social-security-and-900-a-month-from-his-ira-will-sell-130000-of-exxon-stock-hes-held-since-1994-and-trigger-a-tax-torpedo/",
    "source": "24/7 Wall St.",
-   "summary": "A lower CD renewal rate can shrink a retiree's monthly check overnight. Swapping into dividend ETFs could lift her income, but each fund in the mix carries a catch that can quietly cost her later.",
-   "title": "Every Dollar She Has Is in CDs. Here\u2019s What a 71-Year-Old\u2019s $750,000 Will Pay a Month in Dividend ETFs Instead"
+   "summary": "His taxable income is nearly nothing today, and the roof still needs replacing. One stock sale could turn a quiet retirement budget into a surprise IRS bill, and a simple calendar move may soften the blow.",
+   "title": "A 70-Year-Old Living on Social Security and $900 a Month From His IRA Will Sell $130,000 of Exxon Stock He\u2019s Held Since 1994 and Trigger a Tax Torpedo"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://www.trefis.com/stock/xom/articles/631573/oil-fell-21-exxon-stock-9-what-s-priced-in/2026-12-07",
+   "source": "Trefis",
+   "summary": "Today's big story: Broadcom Stock At $317 Before Its Wednesday Report.",
+   "title": "Oil Fell 21%, Exxon Stock 9%. What's Priced In?"
+  },
+  {
+   "date": "2026-12-06",
+   "link": "https://247wallst.com/investing/2026/12/06/how-retirees-can-turn-250000-into-passive-income-with-these-4-dividend-stocks/",
+   "source": "24/7 Wall St.",
+   "summary": "When the paycheck stops, selling shares in a downturn can quietly shrink a nest egg for good. Four dividend payers across healthcare, energy, utilities and real estate offer another path, but one thing matters more than yield.",
+   "title": "How Retirees Can Turn $250,000 Into Passive Income With These 4 Dividend Stocks"
+  },
+  {
+   "date": "2026-12-05",
+   "link": "https://www.tikr.com/blog/how-many-shares-of-chevron-exxon-or-national-fuel-gas-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261205-c6pgrw8x",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 1,686 shares of Chevron, 2,804 shares of ExxonMobil or 5,406 shares of National Fuel Gas. Chevron\u2019s higher yield makes it the cheapest route, at about $358,000, against about $455,100 for ExxonMobil.",
+   "title": "How Many Shares of Chevron, Exxon or National Fuel Gas Pay $1,000 a Month in Dividends?"
+  },
+  {
+   "date": "2026-12-05",
+   "link": "https://247wallst.com/investing/2026/12/05/skip-the-stock-picking-90000-across-these-3-dividend-etfs-pays-more-than-2500-a-year/",
+   "source": "24/7 Wall St.",
+   "summary": "Three low-fee dividend funds promise to handle the stock screening for you, but each one hides a different risk, from bank exposure to oil dependence to a stock split that scrambles payout history. Which trio fits an income portfolio?",
+   "title": "Skip the Stock Picking: $90,000 Across These 3 Dividend ETFs Pays More Than $2,500 a Year"
+  },
+  {
+   "date": "2026-12-05",
+   "link": "https://247wallst.com/investing/2026/12/05/want-3700-in-passive-income-invest-25000-in-each-of-these-4-global-oil-stocks/",
+   "source": "24/7 Wall St.",
+   "summary": "Crude just tumbled nearly 20% in a month, yet one oil major with a battered dividend history still offers the richest payout of the group. Which of these four giants pays best, and what risk comes with it?",
+   "title": "Want $3,700 In Passive Income? Invest $25,000 In Each of These 4 Global Oil Stocks"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "f2d2aa6990a6",
+  "digest": "dd0e89b15dd2",
   "items": [
    {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/energy/articles/xoms-strong-balance-sheet-offers-141300422.html",
-    "plain": "ExxonMobil has low debt and plenty of cash, which helps the company handle changing oil prices and fund new purchases.",
-    "source": "Zacks",
-    "summary": "ExxonMobil's low debt levels and strong balance sheet provide a cushion against oil price volatility while supporting acquisitions and shareholder returns.",
-    "tag": "good",
-    "title": "XOM's Strong Balance Sheet Offers a Cushion Against Oil Volatility",
-    "why": "Low debt and cash protect the company when oil prices change."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/eog-resources-looks-undervalued-investors-134200836.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "EOG trades at a steep industry discount, backed by strong oil prices, low debt and steady dividends, but its natural gas expansion warrants investor caution.",
-    "tag": "neutral",
-    "title": "EOG Resources Looks Undervalued: Should Investors Buy or Wait?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/chevron-stock-gains-39-4-124300794.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "CVX's 39.4% YTD rally faces a test in 2027 as upstream expansion and cost efficiencies clash with commodity volatility and refining margin risks.",
-    "tag": "good",
-    "title": "Chevron Stock Gains 39.4% YTD: Can the Rally Continue Into 2027?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.trefis.com/stock/xom/articles/629954/inflation-fell-all-8-times-gas-price-gains-faded/2026-12-04",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "Today's big story: What's Next With Nvidia Stock.",
-    "tag": "good",
-    "title": "Inflation Fell All 8 Times Gas Price Gains Faded",
-    "why": ""
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/energy/articles/exxonmobil-xom-targets-data-center-221336344.html",
-    "plain": "ExxonMobil plans to supply electricity to data centers using natural gas combined with technology to capture carbon emissions.",
-    "source": "Simply Wall St.",
-    "summary": "ExxonMobil Holdings (NYSE:XOM) is moving into data center electricity supply, pairing natural gas power with carbon capture systems. The company is targeting large scale data center operators that require dedicated energy solutions aligned with emissions reduction goals. Management plans to use its existing expertise in carbon capture to integrate emissions controls directly into new power projects for data centers. ExxonMobil's push into data center power and carbon capture sits against a...",
-    "tag": "good",
-    "title": "ExxonMobil (XOM) Targets Data Center Power With Carbon Capture",
-    "why": "It creates a new way to sell energy to data centers."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://247wallst.com/personal-finance/2026/12/03/every-dollar-she-has-is-in-cds-heres-what-a-71-year-olds-750000-will-pay-a-month-in-dividend-etfs-instead/",
-    "plain": "",
+    "date": "2026-12-07",
+    "link": "https://247wallst.com/personal-finance/2026/12/07/a-70-year-old-living-on-social-security-and-900-a-month-from-his-ira-will-sell-130000-of-exxon-stock-hes-held-since-1994-and-trigger-a-tax-torpedo/",
+    "plain": "A retired person plans to sell some of their long-held Exxon shares to fix a roof, which may create a large tax bill.",
     "source": "24/7 Wall St.",
-    "summary": "A lower CD renewal rate can shrink a retiree's monthly check overnight. Swapping into dividend ETFs could lift her income, but each fund in the mix carries a catch that can quietly cost her later.",
+    "summary": "His taxable income is nearly nothing today, and the roof still needs replacing. One stock sale could turn a quiet retirement budget into a surprise IRS bill, and a simple calendar move may soften the blow.",
     "tag": "neutral",
-    "title": "Every Dollar She Has Is in CDs. Here\u2019s What a 71-Year-Old\u2019s $750,000 Will Pay a Month in Dividend ETFs Instead",
-    "why": ""
+    "title": "A 70-Year-Old Living on Social Security and $900 a Month From His IRA Will Sell $130,000 of Exxon Stock He\u2019s Held Since 1994 and Trigger a Tax Torpedo",
+    "why": "This is a personal sale and does not affect company operations."
+   },
+   {
+    "date": "2026-12-07",
+    "link": "https://www.trefis.com/stock/xom/articles/631573/oil-fell-21-exxon-stock-9-what-s-priced-in/2026-12-07",
+    "plain": "The price of oil dropped twenty-one percent, and Exxon stock fell nine percent.",
+    "source": "Trefis",
+    "summary": "Today's big story: Broadcom Stock At $317 Before Its Wednesday Report.",
+    "tag": "neutral",
+    "title": "Oil Fell 21%, Exxon Stock 9%. What's Priced In?",
+    "why": "Market price changes happen independently of company business results."
+   },
+   {
+    "date": "2026-12-06",
+    "link": "https://247wallst.com/investing/2026/12/06/how-retirees-can-turn-250000-into-passive-income-with-these-4-dividend-stocks/",
+    "plain": "Retirees can use dividend stocks to earn steady cash instead of selling shares during a market downturn.",
+    "source": "24/7 Wall St.",
+    "summary": "When the paycheck stops, selling shares in a downturn can quietly shrink a nest egg for good. Four dividend payers across healthcare, energy, utilities and real estate offer another path, but one thing matters more than yield.",
+    "tag": "neutral",
+    "title": "How Retirees Can Turn $250,000 Into Passive Income With These 4 Dividend Stocks",
+    "why": "General retirement advice does not change company business operations."
+   },
+   {
+    "date": "2026-12-05",
+    "link": "https://www.tikr.com/blog/how-many-shares-of-chevron-exxon-or-national-fuel-gas-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261205-c6pgrw8x",
+    "plain": "An investor needs to buy 2,804 shares of ExxonMobil to receive one thousand dollars a month in dividends.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 1,686 shares of Chevron, 2,804 shares of ExxonMobil or 5,406 shares of National Fuel Gas. Chevron\u2019s higher yield makes it the cheapest route, at about $358,000, against about $455,100 for ExxonMobil.",
+    "tag": "neutral",
+    "title": "How Many Shares of Chevron, Exxon or National Fuel Gas Pay $1,000 a Month in Dividends?",
+    "why": "This calculates share quantities for buyers rather than business performance."
+   },
+   {
+    "date": "2026-12-05",
+    "link": "https://247wallst.com/investing/2026/12/05/skip-the-stock-picking-90000-across-these-3-dividend-etfs-pays-more-than-2500-a-year/",
+    "plain": "Some funds that pay dividends include oil dependence as one of their hidden risks.",
+    "source": "24/7 Wall St.",
+    "summary": "Three low-fee dividend funds promise to handle the stock screening for you, but each one hides a different risk, from bank exposure to oil dependence to a stock split that scrambles payout history. Which trio fits an income portfolio?",
+    "tag": "neutral",
+    "title": "Skip the Stock Picking: $90,000 Across These 3 Dividend ETFs Pays More Than $2,500 a Year",
+    "why": "Fund risk descriptions do not directly alter company business."
+   },
+   {
+    "date": "2026-12-05",
+    "link": "https://247wallst.com/investing/2026/12/05/want-3700-in-passive-income-invest-25000-in-each-of-these-4-global-oil-stocks/",
+    "plain": "Global oil prices dropped nearly twenty percent in a month while oil giants continue to offer payouts.",
+    "source": "24/7 Wall St.",
+    "summary": "Crude just tumbled nearly 20% in a month, yet one oil major with a battered dividend history still offers the richest payout of the group. Which of these four giants pays best, and what risk comes with it?",
+    "tag": "neutral",
+    "title": "Want $3,700 In Passive Income? Invest $25,000 In Each of These 4 Global Oil Stocks",
+    "why": "Macroeconomic oil price swings are external market conditions."
    }
   ],
-  "overview": "ExxonMobil has a strong financial position with low debt and is exploring new power projects for data centers using carbon capture."
+  "overview": "Recent news discusses Exxon stock for personal retirement plans, how many shares are needed for steady payouts, and how lower oil prices affect dividend payments."
  },
- "news_fetched": "2026-12-05",
+ "news_fetched": "2026-12-08",
  "profile": {
   "beta": 0.193,
   "city": "Spring",
   "country": "United States",
   "employees": 57900.0,
-  "forward_pe": 12.99935,
+  "forward_pe": 12.987335,
   "high_52w": 188.5,
   "industry": "Oil & Gas Integrated",
   "long_name": "ExxonMobil Holdings Corporation",
   "low_52w": 114.61,
-  "market_cap": 662057844736.0,
-  "pe": 16.69753,
+  "market_cap": 661445935104.0,
+  "pe": 16.699278,
   "profit_margin": 0.10463,
   "quote_type": "EQUITY",
   "revenue": 388231987200.0,
