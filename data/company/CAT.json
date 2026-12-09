@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-could-31-undervalued-171148516.html",
+   "source": "Simply Wall St.",
+   "summary": "Caterpillar stock reaction after workforce initiative and recent selloff Caterpillar (CAT) has been pulled in two directions lately. A fresh workforce commitment in Georgia landed just as the stock gave back ground in the latest Dow driven selloff. Recent trading has been choppy for Caterpillar, with the share price falling 3.9% in the last session and down about 31.5% over 90 days, even though the one year total shareholder return is only slightly negative and the five year total shareholder...",
+   "title": "Caterpillar (CAT) Could Be 31% Undervalued After Recent Selloff"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://www.tikr.com/blog/cathie-wood-ken-fisher-and-another-famous-investor-own-caterpillar-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261208-hg77r4w6",
+   "source": "TIKR",
+   "summary": "Key TakeawaysARK Invest cut its Caterpillar stake 43% in the third quarter, while Fisher Investments and the Gates Foundation Trust held every share, according to their 13Fs for the quarter ended Sept. 30.",
+   "title": "Cathie Wood, Ken Fisher and Another Famous Investor Own Caterpillar. Here\u2019s Who Sold Recently"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://www.tikr.com/blog/ge-vernova-is-up-18-in-a-year-down-39-from-its-high-is-jpmorgan-right-about-peaking-power-orders?ref=yahoofinance&tlnk=yf-261208-wc562cfw",
+   "source": "TIKR",
+   "summary": "Key TakeawaysGE Vernova stock is up 18% over the past year but sits 39% below its July high after Rothschild & Co Redburn and JPMorgan downgraded it in two trading days. The business kept delivering: three raises lifted 2026 free cash flow guidance to $16-$17 billion, and the stock\u2019s biggest drops came on AI-spending worries from outside the company.",
+   "title": "GE Vernova Is Up 18% in a Year, Down 39% From Its High. Is JPMorgan Right About \u201cPeaking Power Orders\u201d?"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://www.trefis.com/stock/cat/articles/632107/would-you-love-to-own-caterpillar-stock-at-a-discount/2026-12-08",
+   "source": "Trefis",
+   "summary": "For questions about this article or underlying research, email help@trefis.com.",
+   "title": "Would You Love To Own Caterpillar Stock At A Discount?"
+  },
+  {
    "date": "2026-12-07",
    "link": "https://www.tikr.com/blog/two-firms-downgraded-ge-vernova-in-two-trading-days-is-the-selloff-overdone?ref=yahoofinance&tlnk=yf-261207-mv3cqv7m",
    "source": "TIKR",
@@ -113,116 +141,88 @@
    "source": "Investor's Business Daily",
    "summary": "Stock Market Today: The Dow slid Monday after Elon Musk's Tesla and SpaceX ended merger talks. Anthropic CEO Dario Amodei gave a warning.",
    "title": "Stock Market Today: Dow Falls, Megacaps Shine; Anthropic Skids Amid This Dario Amodei Warning (Live Coverage)"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jefferies-top-machinery-picks-2027-171413039.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- Jefferies has released its 2027 Machinery sector outlook, naming Caterpillar (NYSE: CAT) as its top pick while upgrading PACCAR (NASDAQ: PCAR) and downgrading Wabtec (NYSE: WAB). The firm says it remains bullish on Machinery overall but is becoming more selective as the cycle matures.",
-   "title": "Jefferies\u2019 top machinery picks for 2027"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://www.barrons.com/livecoverage/stock-markets-news-today-120726/card/it-s-more-than-nvidia-sinking-the-dow-TfG5FKqjagZW6aEpCgth?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "The Dow joined in on the Nvidia-led selloff, but the AI chipmaker wasn't the biggest drag.",
-   "title": "It's More Than Nvidia Sinking the Dow"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://www.tikr.com/blog/ge-vernova-sinks-7-on-jpmorgan-downgrade-analyst-flags-peaking-power-orders-and-fcf?ref=yahoofinance&tlnk=yf-261207-jc2789j3",
-   "source": "TIKR",
-   "summary": "Key TakeawaysGE Vernova fell 7% today after JPMorgan downgraded it to Neutral, one trading day after Redburn did the same. Analysts already expect GE Vernova\u2019s free cash flow to peak this year and roughly halve in 2027.",
-   "title": "GE Vernova Sinks 7% on JPMorgan Downgrade: Analyst Flags \u201cPeaking Power Orders and FCF\u201d"
-  },
-  {
-   "date": "2026-12-06",
-   "link": "https://www.fool.com/investing/2026/12/05/elon-musk-and-jensen-huang-agree-on-ais-biggest-bottleneck-2-industrial-stocks-that-sell-the-fix/",
-   "source": "Motley Fool",
-   "summary": "AI can't live without power, and power is increasingly hard to get.",
-   "title": "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "2e59d457fe54",
+  "digest": "ec0238089a24",
   "items": [
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-could-31-undervalued-171148516.html",
+    "plain": "Caterpillar made a new workforce commitment in Georgia while its share price dropped in a wider market selloff.",
+    "source": "Simply Wall St.",
+    "summary": "Caterpillar stock reaction after workforce initiative and recent selloff Caterpillar (CAT) has been pulled in two directions lately. A fresh workforce commitment in Georgia landed just as the stock gave back ground in the latest Dow driven selloff. Recent trading has been choppy for Caterpillar, with the share price falling 3.9% in the last session and down about 31.5% over 90 days, even though the one year total shareholder return is only slightly negative and the five year total shareholder...",
+    "tag": "neutral",
+    "title": "Caterpillar (CAT) Could Be 31% Undervalued After Recent Selloff",
+    "why": "Stock price drops do not change daily business operations."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.tikr.com/blog/cathie-wood-ken-fisher-and-another-famous-investor-own-caterpillar-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261208-hg77r4w6",
+    "plain": "Famous investment fund ARK Invest cut its Caterpillar shares by 43 percent, while other major holders kept all theirs.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysARK Invest cut its Caterpillar stake 43% in the third quarter, while Fisher Investments and the Gates Foundation Trust held every share, according to their 13Fs for the quarter ended Sept. 30.",
+    "tag": "neutral",
+    "title": "Cathie Wood, Ken Fisher and Another Famous Investor Own Caterpillar. Here\u2019s Who Sold Recently",
+    "why": "Investor share sales do not impact company factories or sales."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.tikr.com/blog/ge-vernova-is-up-18-in-a-year-down-39-from-its-high-is-jpmorgan-right-about-peaking-power-orders?ref=yahoofinance&tlnk=yf-261208-wc562cfw",
+    "plain": "GE Vernova saw its stock drop after downgrades, even though it raised its financial cash flow guidance.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysGE Vernova stock is up 18% over the past year but sits 39% below its July high after Rothschild & Co Redburn and JPMorgan downgraded it in two trading days. The business kept delivering: three raises lifted 2026 free cash flow guidance to $16-$17 billion, and the stock\u2019s biggest drops came on AI-spending worries from outside the company.",
+    "tag": "neutral",
+    "title": "GE Vernova Is Up 18% in a Year, Down 39% From Its High. Is JPMorgan Right About \u201cPeaking Power Orders\u201d?",
+    "why": "This news is about another company, not Caterpillar."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.trefis.com/stock/cat/articles/632107/would-you-love-to-own-caterpillar-stock-at-a-discount/2026-12-08",
+    "plain": "An article questioned if readers would want to buy Caterpillar stock at a discount price.",
+    "source": "Trefis",
+    "summary": "For questions about this article or underlying research, email help@trefis.com.",
+    "tag": "neutral",
+    "title": "Would You Love To Own Caterpillar Stock At A Discount?",
+    "why": "An opinion piece about share prices does not affect operations."
+   },
    {
     "date": "2026-12-07",
     "link": "https://www.tikr.com/blog/two-firms-downgraded-ge-vernova-in-two-trading-days-is-the-selloff-overdone?ref=yahoofinance&tlnk=yf-261207-mv3cqv7m",
-    "plain": "",
+    "plain": "Two firms downgraded GE Vernova and lowered their target prices for its stock.",
     "source": "TIKR",
     "summary": "Key TakeawaysJPMorgan downgraded GE Vernova to Neutral on Dec. 7 with a $950 target, days after Rothschild & Co Redburn went to Neutral and cut its target to $590.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "Two Firms Downgraded GE Vernova in Two Trading Days. Is the Selloff Overdone?",
-    "why": ""
+    "why": "This news talks about a different company."
    },
    {
     "date": "2026-12-07",
     "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo",
-    "plain": "",
+    "plain": "The stock market fell after Tesla and SpaceX ended merger talks and an artificial intelligence leader gave a warning.",
     "source": "Investor's Business Daily",
     "summary": "Stock Market Today: The Dow slid Monday after Elon Musk's Tesla and SpaceX ended merger talks. Anthropic CEO Dario Amodei gave a warning.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "Stock Market Today: Dow Falls, Megacaps Shine; Anthropic Skids Amid This Dario Amodei Warning (Live Coverage)",
-    "why": ""
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jefferies-top-machinery-picks-2027-171413039.html",
-    "plain": "Jefferies named Caterpillar its top machinery pick for 2027 while reviewing the machinery sector.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- Jefferies has released its 2027 Machinery sector outlook, naming Caterpillar (NYSE: CAT) as its top pick while upgrading PACCAR (NASDAQ: PCAR) and downgrading Wabtec (NYSE: WAB). The firm says it remains bullish on Machinery overall but is becoming more selective as the cycle matures.",
-    "tag": "good",
-    "title": "Jefferies\u2019 top machinery picks for 2027",
-    "why": "Being named a top pick can boost customer interest."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://www.barrons.com/livecoverage/stock-markets-news-today-120726/card/it-s-more-than-nvidia-sinking-the-dow-TfG5FKqjagZW6aEpCgth?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "Barrons.com",
-    "summary": "The Dow joined in on the Nvidia-led selloff, but the AI chipmaker wasn't the biggest drag.",
-    "tag": "neutral",
-    "title": "It's More Than Nvidia Sinking the Dow",
-    "why": ""
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://www.tikr.com/blog/ge-vernova-sinks-7-on-jpmorgan-downgrade-analyst-flags-peaking-power-orders-and-fcf?ref=yahoofinance&tlnk=yf-261207-jc2789j3",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysGE Vernova fell 7% today after JPMorgan downgraded it to Neutral, one trading day after Redburn did the same. Analysts already expect GE Vernova\u2019s free cash flow to peak this year and roughly halve in 2027.",
-    "tag": "bad",
-    "title": "GE Vernova Sinks 7% on JPMorgan Downgrade: Analyst Flags \u201cPeaking Power Orders and FCF\u201d",
-    "why": ""
-   },
-   {
-    "date": "2026-12-06",
-    "link": "https://www.fool.com/investing/2026/12/05/elon-musk-and-jensen-huang-agree-on-ais-biggest-bottleneck-2-industrial-stocks-that-sell-the-fix/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "AI can't live without power, and power is increasingly hard to get.",
-    "tag": "neutral",
-    "title": "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.",
-    "why": ""
+    "why": "General market events do not directly change Caterpillar business."
    }
   ],
-  "overview": "Financial experts named Caterpillar a top machinery pick for the year 2027 while evaluating the wider industrial sector."
+  "overview": "Recent news covers Caterpillar facing a choppy stock market, a new workforce commitment in Georgia, and large investors changing their company shares."
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "beta": 1.654,
   "city": "Irving",
   "country": "United States",
   "employees": 118000.0,
-  "forward_pe": 17.527365,
+  "forward_pe": 17.518349,
   "high_52w": 1073.46,
   "industry": "Farm & Heavy Construction Machinery",
   "long_name": "Caterpillar Inc.",
   "low_52w": 508.11,
-  "market_cap": 257941258240.0,
-  "pe": 22.122843,
+  "market_cap": 257808564224.0,
+  "pe": 22.120142,
   "profit_margin": 0.15212,
   "quote_type": "EQUITY",
   "revenue": 77772996608.0,

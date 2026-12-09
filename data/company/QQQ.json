@@ -103,123 +103,123 @@
  },
  "news": [
   {
-   "date": "2026-12-07",
-   "link": "https://247wallst.com/investing/etf/2026/12/07/a-monthly-paycheck-is-good-qdte-pays-weekly-heres-what-a-200000-position-collected-in-november/",
-   "source": "24/7 Wall St.",
-   "summary": "One Nasdaq-100 fund sends a check every week, but a single month can bring four paydays or five, and the share price may be sliding underneath them. What does that rhythm mean for retirees who budget around bills?",
-   "title": "A Monthly Paycheck Is Good. QDTE Pays Weekly. Here\u2019s What a $200,000 Position Collected in November"
+   "date": "2026-12-08",
+   "link": "https://www.fool.com/investing/2026/12/08/the-3-best-tech-etfs-for-new-investors/",
+   "source": "Motley Fool",
+   "summary": "The tech sector is filled with opportunities, and these tech ETFs ensure that you don't have to guess the next winner.",
+   "title": "The 3 Best Tech ETFs for New Investors"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181714291.html",
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/economy/policy/articles/fed-hike-ai-productivity-boom-182800143.html",
+   "source": "Zacks",
+   "summary": "Wednesday brings a rare collision of macro policy and single-stock catalysts that could set the market's tone in 2027.",
+   "title": "Fed Hike, AI Productivity Boom, and Nvidia 10-Q"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-181658646.html",
    "source": "MT Newswires",
-   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
-   "title": "Exchange-Traded Funds Lower as US Equities Decline After Midday"
+   "summary": "Broad Market Indicators Broad-market exchange-traded fund IWM fell while IVV rose. Actively tr",
+   "title": "Exchange-Traded Funds Mixed as US Equities Rise After Midday"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://247wallst.com/investing/etf/2026/12/07/tesla-and-spacex-called-off-merger-talks-the-two-stocks-make-up-22-of-cathie-woods-arkk/",
+   "date": "2026-12-08",
+   "link": "https://247wallst.com/investing/2026/12/08/mastercard-stock-just-hit-a-record-while-the-market-fell-time-to-take-profits/",
    "source": "24/7 Wall St.",
-   "summary": "One Monday headline hit two Musk companies very differently, and your ETF may be carrying more of the damage than you think. Check how the same stock can sit in three of your accounts at once.",
-   "title": "Tesla and SpaceX Called Off Merger Talks. The Two Stocks Make Up 22% of Cathie Wood\u2019s ARKK"
+   "summary": "While tech funds bled and the Nasdaq slid, one payments giant quietly set an all-time high. One cash flow warning sign and a hefty tax bill complicate the case for cashing out now.",
+   "title": "Mastercard Stock Just Hit a Record While the Market Fell. Time to Take Profits?"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://247wallst.com/investing/2026/12/07/2-legends-1-bubble-julian-robertson-quit-and-stanley-druckenmiller-chased-tech-in-2000/",
-   "source": "24/7 Wall St.",
-   "summary": "One legend sat out the dot-com mania and lost his firm. Another bailed, then bought the top and torched billions. With AI chips shaking Wall Street again, their opposite mistakes hold a warning for anyone deciding whether to stay in or step aside.",
-   "title": "2 Legends, 1 Bubble: Julian Robertson Quit and Stanley Druckenmiller Chased Tech in 2000"
+   "date": "2026-12-08",
+   "link": "https://www.trefis.com/stock/qqq/articles/632132/qqq-at-644-back-in-weeks-or-14-years/2026-12-08",
+   "source": "Trefis",
+   "summary": "If you own Invesco QQQ, the fund that tracks the Nasdaq-100, the AI bubble question comes down to how long you would wait to get back to even if prices fall hard from here. The price record can't say whether AI is a bubble, but it does show that wait. Six times since 1999, QQQ sat about as far below its record as it does today, and in four of them an owner was back to even within a year. The worst case was the one that looked most like a bubble: in 2000, the wait was more than 14 years.",
+   "title": "QQQ At $644: Back In Weeks Or 14 Years?"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141801128.html",
-   "source": "MT Newswires",
-   "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.3% and the actively tr",
-   "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Delayed Nvidia Filing Adds to AI Concerns"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/",
-   "source": "24/7 Wall St.",
-   "summary": "Two of Wall Street's most widely held stocks are sliding before the opening bell, and neither move has a clear explanation. With a Fed decision looming midweek, the real test for tech may be what comes after the rate call.",
-   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell"
+   "date": "2026-12-08",
+   "link": "https://www.trefis.com/stock/amzn/articles/632124/is-ai-a-bubble-for-qqq-follow-the-cash/2026-12-08",
+   "source": "Trefis",
+   "summary": "If you own QQQ and wonder whether AI is a bubble that will burst, the most useful thing to watch isn't stock prices. It's whether the companies paying for the AI build-out can still pay for it from their own cash. Microsoft, Amazon.com, Alphabet and Meta Platforms together put about 91% of the cash their businesses brought in over the past year back into data centers, servers and other equipment. A year earlier it was about 61%. We think a bust would start when the group spends more than its bus",
+   "title": "Is AI A Bubble For QQQ? Follow The Cash"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "4d8f2293c747",
+  "digest": "3a9d18e780ad",
   "items": [
    {
-    "date": "2026-12-07",
-    "link": "https://247wallst.com/investing/etf/2026/12/07/a-monthly-paycheck-is-good-qdte-pays-weekly-heres-what-a-200000-position-collected-in-november/",
-    "plain": "A specific fund pays out money every week, but the value of the shares can drop while people collect their weekly checks.",
-    "source": "24/7 Wall St.",
-    "summary": "One Nasdaq-100 fund sends a check every week, but a single month can bring four paydays or five, and the share price may be sliding underneath them. What does that rhythm mean for retirees who budget around bills?",
-    "tag": "mixed",
-    "title": "A Monthly Paycheck Is Good. QDTE Pays Weekly. Here\u2019s What a $200,000 Position Collected in November",
-    "why": "Weekly payments are helpful, but sliding share values can reduce overall wealth."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181714291.html",
-    "plain": "Broad market funds dropped in value as United States stocks fell after midday trading.",
-    "source": "MT Newswires",
-    "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
-    "tag": "bad",
-    "title": "Exchange-Traded Funds Lower as US Equities Decline After Midday",
-    "why": "Lower fund values mean lower overall market performance."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://247wallst.com/investing/etf/2026/12/07/tesla-and-spacex-called-off-merger-talks-the-two-stocks-make-up-22-of-cathie-woods-arkk/",
-    "plain": "Tesla and SpaceX called off their merger talks, impacting the stocks held inside certain exchange-traded funds.",
-    "source": "24/7 Wall St.",
-    "summary": "One Monday headline hit two Musk companies very differently, and your ETF may be carrying more of the damage than you think. Check how the same stock can sit in three of your accounts at once.",
+    "date": "2026-12-08",
+    "link": "https://www.fool.com/investing/2026/12/08/the-3-best-tech-etfs-for-new-investors/",
+    "plain": "An article lists top technology funds for new investors to buy without guessing individual winners.",
+    "source": "Motley Fool",
+    "summary": "The tech sector is filled with opportunities, and these tech ETFs ensure that you don't have to guess the next winner.",
     "tag": "neutral",
-    "title": "Tesla and SpaceX Called Off Merger Talks. The Two Stocks Make Up 22% of Cathie Wood\u2019s ARKK",
-    "why": "No direct operational change for the fund itself, only valuation shifts."
+    "title": "The 3 Best Tech ETFs for New Investors",
+    "why": "It mentions general fund options without affecting business operations."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://247wallst.com/investing/2026/12/07/2-legends-1-bubble-julian-robertson-quit-and-stanley-druckenmiller-chased-tech-in-2000/",
-    "plain": "Historical accounts show how famous investors made opposite mistakes during past tech booms and crashes.",
-    "source": "24/7 Wall St.",
-    "summary": "One legend sat out the dot-com mania and lost his firm. Another bailed, then bought the top and torched billions. With AI chips shaking Wall Street again, their opposite mistakes hold a warning for anyone deciding whether to stay in or step aside.",
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/economy/policy/articles/fed-hike-ai-productivity-boom-182800143.html",
+    "plain": "Economic policies and big company earnings reports are colliding to set the market tone.",
+    "source": "Zacks",
+    "summary": "Wednesday brings a rare collision of macro policy and single-stock catalysts that could set the market's tone in 2027.",
     "tag": "neutral",
-    "title": "2 Legends, 1 Bubble: Julian Robertson Quit and Stanley Druckenmiller Chased Tech in 2000",
-    "why": "This is a historical review rather than direct news about current fund business."
+    "title": "Fed Hike, AI Productivity Boom, and Nvidia 10-Q",
+    "why": "It describes broad market conditions rather than direct business changes."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141801128.html",
-    "plain": "Exchange-traded funds fell before the bell on Monday because a delayed Nvidia filing added to artificial intelligence concerns.",
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-181658646.html",
+    "plain": "Exchange traded funds showed mixed results while overall United States stock markets rose midday.",
     "source": "MT Newswires",
-    "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.3% and the actively tr",
-    "tag": "bad",
-    "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Delayed Nvidia Filing Adds to AI Concerns",
-    "why": "Delays and worries in top tech companies can pull down fund values."
+    "summary": "Broad Market Indicators Broad-market exchange-traded fund IWM fell while IVV rose. Actively tr",
+    "tag": "neutral",
+    "title": "Exchange-Traded Funds Mixed as US Equities Rise After Midday",
+    "why": "Daily market movements do not change underlying company businesses."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/",
-    "plain": "Major stock indexes focused on tech are sliding before the opening bell while waiting for a central bank decision.",
+    "date": "2026-12-08",
+    "link": "https://247wallst.com/investing/2026/12/08/mastercard-stock-just-hit-a-record-while-the-market-fell-time-to-take-profits/",
+    "plain": "A payments company hit a record high while technology funds and the Nasdaq dropped.",
     "source": "24/7 Wall St.",
-    "summary": "Two of Wall Street's most widely held stocks are sliding before the opening bell, and neither move has a clear explanation. With a Fed decision looming midweek, the real test for tech may be what comes after the rate call.",
+    "summary": "While tech funds bled and the Nasdaq slid, one payments giant quietly set an all-time high. One cash flow warning sign and a hefty tax bill complicate the case for cashing out now.",
+    "tag": "neutral",
+    "title": "Mastercard Stock Just Hit a Record While the Market Fell. Time to Take Profits?",
+    "why": "It focuses on stock prices and a specific payment company, not the fund business."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.trefis.com/stock/qqq/articles/632132/qqq-at-644-back-in-weeks-or-14-years/2026-12-08",
+    "plain": "Past data shows that when the fund dropped from records, it usually recovered within a year.",
+    "source": "Trefis",
+    "summary": "If you own Invesco QQQ, the fund that tracks the Nasdaq-100, the AI bubble question comes down to how long you would wait to get back to even if prices fall hard from here. The price record can't say whether AI is a bubble, but it does show that wait. Six times since 1999, QQQ sat about as far below its record as it does today, and in four of them an owner was back to even within a year. The worst case was the one that looked most like a bubble: in 2000, the wait was more than 14 years.",
+    "tag": "neutral",
+    "title": "QQQ At $644: Back In Weeks Or 14 Years?",
+    "why": "It looks at past recovery times rather than business operations."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.trefis.com/stock/amzn/articles/632124/is-ai-a-bubble-for-qqq-follow-the-cash/2026-12-08",
+    "plain": "Major tech companies are spending most of their cash on artificial intelligence data centers and equipment.",
+    "source": "Trefis",
+    "summary": "If you own QQQ and wonder whether AI is a bubble that will burst, the most useful thing to watch isn't stock prices. It's whether the companies paying for the AI build-out can still pay for it from their own cash. Microsoft, Amazon.com, Alphabet and Meta Platforms together put about 91% of the cash their businesses brought in over the past year back into data centers, servers and other equipment. A year earlier it was about 61%. We think a bust would start when the group spends more than its bus",
     "tag": "mixed",
-    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-    "why": "Uncertainty ahead of rate decisions creates a testing environment for tech stocks."
+    "title": "Is AI A Bubble For QQQ? Follow The Cash",
+    "why": "Heavy spending builds future technology but uses up current cash reserves."
    }
   ],
-  "overview": "Recent news discusses fund payout schedules, market declines, canceled merger talks, historical tech bubbles, and delayed filings affecting technology funds."
+  "overview": "Recent news discusses tech fund options, market trends, and whether the heavy spending on artificial intelligence by major tech companies is sustainable."
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "expense_ratio": 0.18,
   "fund_assets": 462439645184.0,
   "high_52w": 762.86,
   "long_name": "Invesco QQQ Trust",
   "low_52w": 555.6,
-  "pe": 24.194117,
+  "pe": 24.403322,
   "quote_type": "ETF",
   "summary": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index\u00ae, the adviser adjusts the securities from time to time to conform to periodic changes in the identity and/or relative weights of index securities. The composition and weighting of the securities portion of a portfolio deposit are also adjusted to conform to changes in the index."
  }

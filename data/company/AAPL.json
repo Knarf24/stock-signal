@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-08",
-   "link": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/",
-   "source": "BeInCrypto",
-   "summary": "Bitcoin fell harder than Ethereum on quantum fears, and Tom Lee suggests Ethereum's early post-quantum work may be why.",
-   "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains"
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-berkshire-045400578.html",
+   "source": "Zacks",
+   "summary": "Berkshire Hathaway, and Apple have been highlighted in this Value Investor article.",
+   "title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-wont-sell-apple-musk-telepocalypse-meta--costs/cN509DWR9ug",
+   "date": "2026-12-09",
+   "link": "https://www.fool.com/investing/2026/12/08/prediction-2-stocks-that-will-be-worth-more-than-apple-by-the-end-of-2027/",
+   "source": "Motley Fool",
+   "summary": "Apple's stock has gotten pricey thanks to it being viewed as an AI safe haven.",
+   "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://stocktwits.com/news-articles/markets/equity/cloudflare-denies-major-disruption-even-as-apple-flags-outage-net-stock-dips/cN5ji3jR9v5",
    "source": "Stocktwits",
-   "summary": "Eisman won\u2019t sell his \u201cvery expensive\u201d Apple shares because taxes could take 30% to 35% of his gains.",
-   "title": "\u2018Big Short\u2019 Investor Steve Eisman Won\u2019t Sell \u2018Very Expensive\u2019 Apple Stock \u2014 Weighs Musk\u2019s \u2018Telepocalypse\u2019 And Meta\u2019s Soaring Costs"
+   "summary": "Several Apple services, including App Store and Apple TV, face issues late Tuesday.",
+   "title": "NET Stock Falls In Overnight Trade:\u00a0Apple Services Report Disruption, Outage Rumors Swirl \u2014 But Cloudflare Says No Widespread Outage"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB",
-   "source": "Stocktwits",
-   "summary": "He asked followers to name other assets that belong in what he called the \"Rocky Balboa Club.\"",
-   "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes \u2013 AAPL, AMZN Also Make The List, Says Eric Balchunas"
+   "date": "2026-12-09",
+   "link": "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/",
+   "source": "Motley Fool",
+   "summary": "Apple continues to produce strong cash flows while other tech giants have been investing heavily in AI data centers.",
+   "title": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here\u2019s How Many Shares You\u2019d Need to Earn $1,000 a Year in Dividends."
   },
   {
-   "date": "2026-12-07",
-   "link": "https://www.barrons.com/articles/apple-stock-expensive-dont-sell-803e8fe4?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "Apple stock is trading at 36 times earnings expected over the next 12 months. Does that mean it should be treated like a consumer staple?",
-   "title": "Apple Stock Is Expensive. Don\u2019t Sell It."
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-dip-fed-010859861.html",
+   "source": "Investing.com",
+   "summary": "Investing.com-- U.S. stock futures fell early-Wednesday as a recovery in technology shares lost steam before the conclusion of a Federal Reserve meeting where the central bank is widely expected to hike interest rates.",
+   "title": "U.S. futures fall, Nasdaq down 1% with Fed rate hike, Nvidia filing in focus"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/technology/ai/articles/iphone-owners-claim-piece-apple-203818523.html",
-   "source": "Fortune",
-   "summary": "Class lawyers estimated last month that claimants will likely get at least $61 per iPhone if filings don\u2019t jump sharply, but no checks will go out before 2027.",
-   "title": "iPhone owners can claim a piece of Apple\u2019s $250 million Siri settlement\u2014and the fewer people who file by Dec. 21, the more everyone gets"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://www.mediapost.com/publications/article/419931/brave-sues-google-over-alleged-antitrust-violation.html",
-   "source": "MediaPost",
-   "summary": "\"Google's monopolistic conduct impeded Brave's ability to scale its general search services and expand,\" Brave alleges.",
-   "title": "Brave Sues Google Over Alleged Antitrust Violations"
+   "date": "2026-12-09",
+   "link": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/",
+   "source": "24/7 Wall St.",
+   "summary": "A 320-stock fund sounds like a safe way to own all of tech, and its fee is only 0.09%. But the real price of VGT never shows up on a fee table, and retirees drawing income may feel it first.",
+   "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "49e765d7e785",
+  "digest": "c57619de69da",
   "items": [
    {
-    "date": "2026-12-08",
-    "link": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/",
-    "plain": "",
-    "source": "BeInCrypto",
-    "summary": "Bitcoin fell harder than Ethereum on quantum fears, and Tom Lee suggests Ethereum's early post-quantum work may be why.",
-    "tag": "bad",
-    "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
-    "why": ""
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-berkshire-045400578.html",
+    "plain": "An investment publication highlighted Apple along with Berkshire Hathaway.",
+    "source": "Zacks",
+    "summary": "Berkshire Hathaway, and Apple have been highlighted in this Value Investor article.",
+    "tag": "neutral",
+    "title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple",
+    "why": "It is just a media mention with no direct business impact."
    },
    {
-    "date": "2026-12-08",
-    "link": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-wont-sell-apple-musk-telepocalypse-meta--costs/cN509DWR9ug",
-    "plain": "A well-known investor is keeping his expensive Apple shares because selling them would trigger steep taxes.",
+    "date": "2026-12-09",
+    "link": "https://www.fool.com/investing/2026/12/08/prediction-2-stocks-that-will-be-worth-more-than-apple-by-the-end-of-2027/",
+    "plain": "A report noted that Apple's stock price has risen because people view it as safe for artificial intelligence.",
+    "source": "Motley Fool",
+    "summary": "Apple's stock has gotten pricey thanks to it being viewed as an AI safe haven.",
+    "tag": "neutral",
+    "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
+    "why": "Stock price views do not change daily business operations."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://stocktwits.com/news-articles/markets/equity/cloudflare-denies-major-disruption-even-as-apple-flags-outage-net-stock-dips/cN5ji3jR9v5",
+    "plain": "Some Apple services like the App Store and Apple TV faced temporary connection issues.",
     "source": "Stocktwits",
-    "summary": "Eisman won\u2019t sell his \u201cvery expensive\u201d Apple shares because taxes could take 30% to 35% of his gains.",
-    "tag": "neutral",
-    "title": "\u2018Big Short\u2019 Investor Steve Eisman Won\u2019t Sell \u2018Very Expensive\u2019 Apple Stock \u2014 Weighs Musk\u2019s \u2018Telepocalypse\u2019 And Meta\u2019s Soaring Costs",
-    "why": "This is a personal tax choice, not an operational change."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB",
-    "plain": "An expert listed Apple among assets known for bouncing back after major crashes in the past.",
-    "source": "Stocktwits",
-    "summary": "He asked followers to name other assets that belong in what he called the \"Rocky Balboa Club.\"",
-    "tag": "neutral",
-    "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes \u2013 AAPL, AMZN Also Make The List, Says Eric Balchunas",
-    "why": "It mentions past comebacks without affecting current business operations."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://www.barrons.com/articles/apple-stock-expensive-dont-sell-803e8fe4?siteid=yhoof2&yptr=yahoo",
-    "plain": "Reports note that Apple stock is trading at a high price compared to its expected earnings.",
-    "source": "Barrons.com",
-    "summary": "Apple stock is trading at 36 times earnings expected over the next 12 months. Does that mean it should be treated like a consumer staple?",
-    "tag": "neutral",
-    "title": "Apple Stock Is Expensive. Don\u2019t Sell It.",
-    "why": "Stock valuation discussions do not change how the company operates."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/technology/ai/articles/iphone-owners-claim-piece-apple-203818523.html",
-    "plain": "iPhone owners can claim money from a large settlement involving Siri, with payouts expected after 2026.",
-    "source": "Fortune",
-    "summary": "Class lawyers estimated last month that claimants will likely get at least $61 per iPhone if filings don\u2019t jump sharply, but no checks will go out before 2027.",
+    "summary": "Several Apple services, including App Store and Apple TV, face issues late Tuesday.",
     "tag": "bad",
-    "title": "iPhone owners can claim a piece of Apple\u2019s $250 million Siri settlement\u2014and the fewer people who file by Dec. 21, the more everyone gets",
-    "why": "Paying out money for a legal settlement costs the company cash."
+    "title": "NET Stock Falls In Overnight Trade:\u00a0Apple Services Report Disruption, Outage Rumors Swirl \u2014 But Cloudflare Says No Widespread Outage",
+    "why": "Service outages stop customers from using and buying digital goods."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://www.mediapost.com/publications/article/419931/brave-sues-google-over-alleged-antitrust-violation.html",
-    "plain": "",
-    "source": "MediaPost",
-    "summary": "\"Google's monopolistic conduct impeded Brave's ability to scale its general search services and expand,\" Brave alleges.",
+    "date": "2026-12-09",
+    "link": "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/",
+    "plain": "Apple continues to generate strong cash while other technology companies spend heavily on data centers.",
+    "source": "Motley Fool",
+    "summary": "Apple continues to produce strong cash flows while other tech giants have been investing heavily in AI data centers.",
+    "tag": "good",
+    "title": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here\u2019s How Many Shares You\u2019d Need to Earn $1,000 a Year in Dividends.",
+    "why": "Strong cash flow gives the company healthy funds for its business."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-dip-fed-010859861.html",
+    "plain": "General stock market futures fell as people waited for a central bank meeting about interest rates.",
+    "source": "Investing.com",
+    "summary": "Investing.com-- U.S. stock futures fell early-Wednesday as a recovery in technology shares lost steam before the conclusion of a Federal Reserve meeting where the central bank is widely expected to hike interest rates.",
     "tag": "neutral",
-    "title": "Brave Sues Google Over Alleged Antitrust Violations",
-    "why": ""
+    "title": "U.S. futures fall, Nasdaq down 1% with Fed rate hike, Nvidia filing in focus",
+    "why": "General market trends affect the whole economy, not just Apple."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/",
+    "plain": "A large technology fund holds heavy investments in Apple, Microsoft, and Nvidia.",
+    "source": "24/7 Wall St.",
+    "summary": "A 320-stock fund sounds like a safe way to own all of tech, and its fee is only 0.09%. But the real price of VGT never shows up on a fee table, and retirees drawing income may feel it first.",
+    "tag": "neutral",
+    "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
+    "why": "Fund ownership details do not change how Apple runs its company."
    }
   ],
-  "overview": "Apple is dealing with a large legal settlement regarding Siri, while investors debate the high cost of its shares."
+  "overview": "Recent news highlights Apple's strong cash flow and temporary service disruptions, alongside discussions about its market value and role in investment funds."
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "beta": 1.071,
   "city": "Cupertino",
   "country": "United States",
   "employees": 167000.0,
-  "forward_pe": 33.044018,
+  "forward_pe": 33.478035,
   "high_52w": 360.83,
   "industry": "Consumer Electronics",
   "long_name": "Apple Inc.",
   "low_52w": 243.42,
-  "market_cap": 5078416097280.0,
-  "pe": 38.915367,
+  "market_cap": 5145118638080.0,
+  "pe": 38.90659,
   "profit_margin": 0.27604,
   "quote_type": "EQUITY",
   "revenue": 478833999872.0,

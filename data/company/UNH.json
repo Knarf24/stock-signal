@@ -101,128 +101,128 @@
  },
  "news": [
   {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/healthcare/articles/unhs-valuation-shrinks-earnings-estimates-154800554.html",
+   "source": "Zacks",
+   "summary": "UnitedHealth trades below its five-year valuation median as earnings estimates climb. Can improving margins outweigh Medicare Advantage policy uncertainty?",
+   "title": "UNH's Valuation Shrinks as Earnings Estimates Rise: Right Time to Buy?"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cvs-stock-hold-higher-eps-143000661.html",
+   "source": "Zacks",
+   "summary": "CVS Health raises its 2026 EPS and cash flow outlook as Aetna's margin recovery and pharmacy strength drive growth, but separation risks remain.",
+   "title": "Is CVS Stock a Hold on Its Higher EPS and Operating Cash Flow Targets?"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://www.healthcaredive.com/news/pcma-rebrand-pharmacy-benefits-alliance-pbm-lobby/876651/",
+   "source": "Healthcare Dive",
+   "summary": "The Pharmaceutical Care Management Association is taking \u201cnew year, new me\u201d literally, with a rebrand that goes into effect on Jan. 3.",
+   "title": "PCMA rebrands to Pharmacy Benefits Alliance at inflection point for PBMs"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/healthcare/articles/humanas-increased-reinsurance-improving-capital-125500876.html",
+   "source": "Zacks",
+   "summary": "HUM is increasing reinsurance use to reduce capital requirements, lower funding costs and preserve borrowing capacity while managing medical cost pressures.",
+   "title": "How Humana's Increased Reinsurance Use Is Improving Capital Efficiency"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://www.trefis.com/stock/unh/articles/632083/what-would-stubborn-medical-costs-do-to-unitedhealth-stock/2026-12-08",
+   "source": "Trefis",
+   "summary": "For questions about this article or underlying research, email help@trefis.com.",
+   "title": "What Would Stubborn Medical Costs Do To UnitedHealth Stock?"
+  },
+  {
    "date": "2026-12-07",
    "link": "https://www.tikr.com/blog/6-big-funds-bought-cencora-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-4mx9f5pw",
    "source": "TIKR",
    "summary": "Key TakeawaysSix of 460 big funds bought Cencora in the quarter ended Sept. 30 and five sold, and the stock is up 20% since then.",
    "title": "6 Big Funds Bought Cencora Last Quarter, While 5 Sold. Who\u2019s Right?"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/healthcare/articles/molina-healthcare-stock-beats-industry-123000357.html",
-   "source": "Zacks",
-   "summary": "MOH's contract wins, Medicare growth opportunities and strong cash generation support its outlook, but rising medical costs and premium valuation pose risks.",
-   "title": "Molina Healthcare Stock Beats the Industry: Is it Time to Buy or Hold?"
-  },
-  {
-   "date": "2026-12-06",
-   "link": "https://247wallst.com/investing/2026/12/06/4-healthcare-dividend-stocks-for-the-week-ahead/",
-   "source": "24/7 Wall St.",
-   "summary": "One insurer is sliding after a Wall Street downgrade, while a drugmaker faces the slow fade of its biggest franchise. Four healthcare payers each have a payout date circled on the calendar, and only some have the cash flow to back it up.",
-   "title": "4 Healthcare Dividend Stocks for the Week Ahead"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "https://finance.yahoo.com/healthcare/articles/raised-profit-guidance-impact-unitedhealth-231208287.html",
-   "source": "Simply Wall St.",
-   "summary": "UnitedHealth Group recently reported stronger third quarter 2026 earnings with a lower medical care ratio, raised 2026 adjusted EPS guidance to at least $20.50, and continued to rework coverage rules and prior authorization practices to reduce friction with clinicians. The business is pairing this tighter medical cost control with a $3.5 million workforce investment in Georgia and broader Optum execution, which together highlight how operating decisions in care delivery, technology, and...",
-   "title": "How Raised Profit Guidance Will Impact UnitedHealth Stock"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "https://www.tikr.com/blog/how-many-shares-of-unitedhealth-or-cigna-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261205-hjm8m8h6",
-   "source": "TIKR",
-   "summary": "Key TakeawaysAt today\u2019s prices, 1,294 shares of UnitedHealth Group (about $468,600) or 1,924 shares of Cigna Group (about $526,800) pay $1,000 a month in dividends. UnitedHealth\u2019s 2.",
-   "title": "How Many Shares of UnitedHealth or Cigna Pay $1,000 a Month in Dividends?"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/04/abbott-laboratories-vs-unitedhealth-which-healthcare-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Abbott and UnitedHealth pull in very different ways, one through medical devices and nutrition, the other through insurance and care delivery at massive scale.",
-   "title": "Abbott Laboratories vs. UnitedHealth: Which Healthcare Stock Is a Better Buy for 2027?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "d06ccd2a7b7f",
+  "digest": "890bdba05253",
   "items": [
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/healthcare/articles/unhs-valuation-shrinks-earnings-estimates-154800554.html",
+    "plain": "UnitedHealth shares trade below their typical five-year valuation while profit estimates rise, though questions remain about future government insurance policies.",
+    "source": "Zacks",
+    "summary": "UnitedHealth trades below its five-year valuation median as earnings estimates climb. Can improving margins outweigh Medicare Advantage policy uncertainty?",
+    "tag": "mixed",
+    "title": "UNH's Valuation Shrinks as Earnings Estimates Rise: Right Time to Buy?",
+    "why": "Higher profit estimates help, but insurance policy uncertainty creates risk."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cvs-stock-hold-higher-eps-143000661.html",
+    "plain": "Competitor CVS Health raised its profit and cash flow outlook due to better insurance margins, despite risks related to its business separation.",
+    "source": "Zacks",
+    "summary": "CVS Health raises its 2026 EPS and cash flow outlook as Aetna's margin recovery and pharmacy strength drive growth, but separation risks remain.",
+    "tag": "neutral",
+    "title": "Is CVS Stock a Hold on Its Higher EPS and Operating Cash Flow Targets?",
+    "why": "This news is about a rival company rather than UnitedHealth directly."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.healthcaredive.com/news/pcma-rebrand-pharmacy-benefits-alliance-pbm-lobby/876651/",
+    "plain": "An industry group representing pharmacy benefit managers is rebranding itself as the Pharmacy Benefits Alliance starting January 3.",
+    "source": "Healthcare Dive",
+    "summary": "The Pharmaceutical Care Management Association is taking \u201cnew year, new me\u201d literally, with a rebrand that goes into effect on Jan. 3.",
+    "tag": "neutral",
+    "title": "PCMA rebrands to Pharmacy Benefits Alliance at inflection point for PBMs",
+    "why": "A simple name change by an industry group does not directly impact business."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/healthcare/articles/humanas-increased-reinsurance-improving-capital-125500876.html",
+    "plain": "Competitor Humana is using more reinsurance to reduce capital needs, lower funding costs, and manage medical expenses.",
+    "source": "Zacks",
+    "summary": "HUM is increasing reinsurance use to reduce capital requirements, lower funding costs and preserve borrowing capacity while managing medical cost pressures.",
+    "tag": "neutral",
+    "title": "How Humana's Increased Reinsurance Use Is Improving Capital Efficiency",
+    "why": "This report focuses on Humana rather than UnitedHealth."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.trefis.com/stock/unh/articles/632083/what-would-stubborn-medical-costs-do-to-unitedhealth-stock/2026-12-08",
+    "plain": "An article asks about the potential effects of stubborn medical costs on UnitedHealth, but provides no specific details or research.",
+    "source": "Trefis",
+    "summary": "For questions about this article or underlying research, email help@trefis.com.",
+    "tag": "neutral",
+    "title": "What Would Stubborn Medical Costs Do To UnitedHealth Stock?",
+    "why": "The headline only offers contact information and contains no factual news."
+   },
    {
     "date": "2026-12-07",
     "link": "https://www.tikr.com/blog/6-big-funds-bought-cencora-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-4mx9f5pw",
-    "plain": "Large investment funds bought and sold shares of a company named Cencora.",
+    "plain": "A small number of large investment funds bought shares of Cencora last quarter while others sold.",
     "source": "TIKR",
     "summary": "Key TakeawaysSix of 460 big funds bought Cencora in the quarter ended Sept. 30 and five sold, and the stock is up 20% since then.",
     "tag": "neutral",
     "title": "6 Big Funds Bought Cencora Last Quarter, While 5 Sold. Who\u2019s Right?",
-    "why": "This news is about another company, not UnitedHealth."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/healthcare/articles/molina-healthcare-stock-beats-industry-123000357.html",
-    "plain": "Molina Healthcare won new contracts and grew its Medicare business, but faces rising medical costs.",
-    "source": "Zacks",
-    "summary": "MOH's contract wins, Medicare growth opportunities and strong cash generation support its outlook, but rising medical costs and premium valuation pose risks.",
-    "tag": "neutral",
-    "title": "Molina Healthcare Stock Beats the Industry: Is it Time to Buy or Hold?",
-    "why": "This news focuses entirely on a different healthcare company."
-   },
-   {
-    "date": "2026-12-06",
-    "link": "https://247wallst.com/investing/2026/12/06/4-healthcare-dividend-stocks-for-the-week-ahead/",
-    "plain": "One health insurer saw its share price drop after a Wall Street downgrade.",
-    "source": "24/7 Wall St.",
-    "summary": "One insurer is sliding after a Wall Street downgrade, while a drugmaker faces the slow fade of its biggest franchise. Four healthcare payers each have a payout date circled on the calendar, and only some have the cash flow to back it up.",
-    "tag": "neutral",
-    "title": "4 Healthcare Dividend Stocks for the Week Ahead",
-    "why": "The headline talks about general healthcare payers and stocks without naming UnitedHealth."
-   },
-   {
-    "date": "2026-12-05",
-    "link": "https://finance.yahoo.com/healthcare/articles/raised-profit-guidance-impact-unitedhealth-231208287.html",
-    "plain": "UnitedHealth reported strong third quarter profits, lowered its medical care ratio, and raised its profit forecast for the year.",
-    "source": "Simply Wall St.",
-    "summary": "UnitedHealth Group recently reported stronger third quarter 2026 earnings with a lower medical care ratio, raised 2026 adjusted EPS guidance to at least $20.50, and continued to rework coverage rules and prior authorization practices to reduce friction with clinicians. The business is pairing this tighter medical cost control with a $3.5 million workforce investment in Georgia and broader Optum execution, which together highlight how operating decisions in care delivery, technology, and...",
-    "tag": "good",
-    "title": "How Raised Profit Guidance Will Impact UnitedHealth Stock",
-    "why": "Higher earnings and better cost control help the company grow."
-   },
-   {
-    "date": "2026-12-05",
-    "link": "https://www.tikr.com/blog/how-many-shares-of-unitedhealth-or-cigna-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261205-hjm8m8h6",
-    "plain": "An analysis showed how many shares of UnitedHealth are needed to receive one thousand dollars a month in cash payouts.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysAt today\u2019s prices, 1,294 shares of UnitedHealth Group (about $468,600) or 1,924 shares of Cigna Group (about $526,800) pay $1,000 a month in dividends. UnitedHealth\u2019s 2.",
-    "tag": "neutral",
-    "title": "How Many Shares of UnitedHealth or Cigna Pay $1,000 a Month in Dividends?",
-    "why": "This describes stock purchase amounts and cash payouts for investors, not business operations."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/04/abbott-laboratories-vs-unitedhealth-which-healthcare-stock-is-a-better-buy-for-2027/",
-    "plain": "An article compared the business models of Abbott Laboratories and UnitedHealth.",
-    "source": "Motley Fool",
-    "summary": "Abbott and UnitedHealth pull in very different ways, one through medical devices and nutrition, the other through insurance and care delivery at massive scale.",
-    "tag": "neutral",
-    "title": "Abbott Laboratories vs. UnitedHealth: Which Healthcare Stock Is a Better Buy for 2027?",
-    "why": "It is a general comparison piece with no new business developments."
+    "why": "This article discusses Cencora, not UnitedHealth."
    }
   ],
-  "overview": "UnitedHealth reported strong quarterly earnings and raised its profit expectations by keeping medical costs lower."
+  "overview": "Recent news discusses UnitedHealth's valuation and profit estimates, alongside broader updates about competitors and the healthcare industry."
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "beta": 0.557,
   "city": "Eden Prairie",
   "country": "United States",
   "employees": 390000.0,
-  "forward_pe": 15.281124,
+  "forward_pe": 15.4146805,
   "high_52w": 461.62,
   "industry": "Healthcare Plans",
   "long_name": "UnitedHealth Group Incorporated",
   "low_52w": 255.97,
-  "market_cap": 321313701888.0,
-  "pe": 20.468037,
+  "market_cap": 323983835136.0,
+  "pe": 20.46293,
   "profit_margin": 0.03529,
   "quote_type": "EQUITY",
   "revenue": 450059010048.0,

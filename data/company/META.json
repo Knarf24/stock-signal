@@ -65,128 +65,128 @@
  },
  "news": [
   {
-   "date": "2026-12-08",
-   "link": "https://stocktwits.com/news-articles/markets/equity/reddit-wants-ai-agents-on-its-platform-here-s-how-ceo-huffman-plans-to-keep-them-in-check/cN50LaZR9uM",
+   "date": "2026-12-09",
+   "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj",
    "source": "Stocktwits",
-   "summary": "Steve Huffman calls AI agents the next computing wave as the company builds a \u2018paved road\u2019 for authorized third-party agents to access its platform safely.",
-   "title": "Reddit Wants AI Agents On Its Platform \u2014 Here\u2019s How CEO Huffman Plans To Keep Them In Check"
+   "summary": "ARK Investment Management bought shares in X-Energy worth $1.3 million even as it sold off shares in multiple technology companies, including Nvidia, Meta Platforms and CrowdStrike.",
+   "title": "Cathie Wood\u2019s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/applovin-corp-app-gets-double-051618216.html",
+   "source": "Insider Monkey",
+   "summary": "AppLovin Corp. (NASDAQ:APP) is one of the 10 Stocks Racking Up Massive Gains Despite Market Jitters. AppLovin extended gains for a second day on Tuesday, surging 11.40 percent to finish at $433.38 apiece, after being named a top pick by Stifel, alongside Meta Platforms. In a market note during the day, Stifel issued a buy [\u2026]",
+   "title": "AppLovin Corp. (APP) Gets Double Boost From Investors, Analyst"
   },
   {
    "date": "2026-12-08",
-   "link": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-wont-sell-apple-musk-telepocalypse-meta--costs/cN509DWR9ug",
-   "source": "Stocktwits",
-   "summary": "Eisman won\u2019t sell his \u201cvery expensive\u201d Apple shares because taxes could take 30% to 35% of his gains.",
-   "title": "\u2018Big Short\u2019 Investor Steve Eisman Won\u2019t Sell \u2018Very Expensive\u2019 Apple Stock \u2014 Weighs Musk\u2019s \u2018Telepocalypse\u2019 And Meta\u2019s Soaring Costs"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
+   "link": "https://finance.yahoo.com/video/how-metas-muse-ember-11-compares-to-anthropics-haiku--openais-gpt-6-215051870.html",
    "source": "Yahoo Finance Video",
-   "summary": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's bonds were yielding around 18% versus 5% for Treasuries, and the company chose to dilute shareholders with a $3 billion stock sale instead.",
-   "title": "Wall Street is sorting the AI trade by who can pay for it"
+   "summary": "Meta (META) just released Muse Ember 1.1, a trimmed-down version of its AI agent Muse. Deirdre Bosa outlines the key details to know, highlighting how it measures up to OpenAI's (OPAI.PVT) and Anthropic's (ANT) comparable models.",
+   "title": "How Meta's Muse Ember 1.1 compares to Anthropic's Haiku & OpenAI's GPT-6"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx",
-   "source": "TIKR",
-   "summary": "Key TakeawaysBloomberg Intelligence now expects neoclouds such as CoreWeave and Nebius to spend $515 billion less through 2030 than it forecast before. That\u2019s bad news for Nvidia, since analysts expect its revenue to reach $727 billion in fiscal 2028.",
-   "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030"
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/technology/article/meta-takes-on-openai-and-anthropic-with-a-smarter-cheaper-muse-ember-170710701.html",
+   "source": "Yahoo Finance",
+   "summary": "Meta (META) released a more capable version of its smallest AI model on Tuesday and cut the price by 30%, stepping up competition with OpenAI and Anthropic (ANT) for developers building AI agents.",
+   "title": "Meta takes on OpenAI and Anthropic with a smarter, cheaper Muse Ember"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/",
-   "source": "Motley Fool",
-   "summary": "The Nasdaq fell nearly 1.5% as Nvidia's mounting governance controversy and Anthropic's AI slowdown warnings intensified pressure on technology stocks.",
-   "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street"
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/video/fed-interest-rate-looms-nvidia-valuation-check-in-and-why-investors-are-rethinking-ai-trade-153032937.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi tackles all the latest market headlines, including  a closer look at the assumed Federal Interest rate hike and what it signals for investors. Plus, a deep dive into Wall Street's latest sentiment around the memory chip trade, which also includes Sandisk  (SNDK).\n\nSozzi sits down for a 1-on-1 with Yale School of Management Executive Fellow and \u201cPicking Presidents\u201d Author Gautam Mukunda to discuss why the merger of Tesla (TSLA) and SpaceX (SPCX) fell apart.",
+   "title": "Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://www.mediapost.com/publications/article/419940/meta-fights-bid-to-revive-suit-over-ads-for-pump-a.html",
-   "source": "MediaPost",
-   "summary": "\"Under Section 230, Meta is not responsible for the fraudulent statements of others,\" Meta argues in papers filed late last week with the Ninth Circuit Court of Appeals.",
-   "title": "Meta Fights Bid To Revive Suit Over Ads For Pump-And-Dump Scams"
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/video/3-things-meta-needs-to-get-right-to-stay-ahead-of-big-tech-152550275.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi shares three key areas that Meta (META)  needs to focus on to maintain its competitive edge and continue outperforming its Big Tech peers.",
+   "title": "3 things Meta needs to get right to stay ahead of Big Tech"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "f1594e447c10",
+  "by": "rules",
+  "digest": "5260df315d84",
   "items": [
    {
-    "date": "2026-12-08",
-    "link": "https://stocktwits.com/news-articles/markets/equity/reddit-wants-ai-agents-on-its-platform-here-s-how-ceo-huffman-plans-to-keep-them-in-check/cN50LaZR9uM",
-    "plain": "Reddit is planning how to let authorized artificial intelligence programs onto its platform safely.",
+    "date": "2026-12-09",
+    "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj",
+    "plain": "",
     "source": "Stocktwits",
-    "summary": "Steve Huffman calls AI agents the next computing wave as the company builds a \u2018paved road\u2019 for authorized third-party agents to access its platform safely.",
+    "summary": "ARK Investment Management bought shares in X-Energy worth $1.3 million even as it sold off shares in multiple technology companies, including Nvidia, Meta Platforms and CrowdStrike.",
     "tag": "neutral",
-    "title": "Reddit Wants AI Agents On Its Platform \u2014 Here\u2019s How CEO Huffman Plans To Keep Them In Check",
-    "why": "This is about Reddit, not Meta."
+    "title": "Cathie Wood\u2019s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
+    "why": ""
    },
    {
-    "date": "2026-12-08",
-    "link": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-wont-sell-apple-musk-telepocalypse-meta--costs/cN509DWR9ug",
-    "plain": "An investor named Steve Eisman noted that Meta has soaring costs.",
-    "source": "Stocktwits",
-    "summary": "Eisman won\u2019t sell his \u201cvery expensive\u201d Apple shares because taxes could take 30% to 35% of his gains.",
-    "tag": "bad",
-    "title": "\u2018Big Short\u2019 Investor Steve Eisman Won\u2019t Sell \u2018Very Expensive\u2019 Apple Stock \u2014 Weighs Musk\u2019s \u2018Telepocalypse\u2019 And Meta\u2019s Soaring Costs",
-    "why": "Higher costs mean the company spends more money to run its business."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
-    "plain": "Meta's stock held up well while smaller cloud companies faced selling pressure.",
-    "source": "Yahoo Finance Video",
-    "summary": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's bonds were yielding around 18% versus 5% for Treasuries, and the company chose to dilute shareholders with a $3 billion stock sale instead.",
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/applovin-corp-app-gets-double-051618216.html",
+    "plain": "",
+    "source": "Insider Monkey",
+    "summary": "AppLovin Corp. (NASDAQ:APP) is one of the 10 Stocks Racking Up Massive Gains Despite Market Jitters. AppLovin extended gains for a second day on Tuesday, surging 11.40 percent to finish at $433.38 apiece, after being named a top pick by Stifel, alongside Meta Platforms. In a market note during the day, Stifel issued a buy [\u2026]",
     "tag": "good",
-    "title": "Wall Street is sorting the AI trade by who can pay for it",
-    "why": "Showing financial strength while others struggle helps the company's market position."
+    "title": "AppLovin Corp. (APP) Gets Double Boost From Investors, Analyst",
+    "why": ""
    },
    {
-    "date": "2026-12-07",
-    "link": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx",
-    "plain": "Forecasters lowered expected spending by smaller cloud companies through the year 2030.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysBloomberg Intelligence now expects neoclouds such as CoreWeave and Nebius to spend $515 billion less through 2030 than it forecast before. That\u2019s bad news for Nvidia, since analysts expect its revenue to reach $727 billion in fiscal 2028.",
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/video/how-metas-muse-ember-11-compares-to-anthropics-haiku--openais-gpt-6-215051870.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Meta (META) just released Muse Ember 1.1, a trimmed-down version of its AI agent Muse. Deirdre Bosa outlines the key details to know, highlighting how it measures up to OpenAI's (OPAI.PVT) and Anthropic's (ANT) comparable models.",
     "tag": "neutral",
-    "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
-    "why": "This report is mainly about Nvidia and smaller cloud companies."
+    "title": "How Meta's Muse Ember 1.1 compares to Anthropic's Haiku & OpenAI's GPT-6",
+    "why": ""
    },
    {
-    "date": "2026-12-07",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/",
-    "plain": "The stock market fell because of controversies and warnings about artificial intelligence slowdowns.",
-    "source": "Motley Fool",
-    "summary": "The Nasdaq fell nearly 1.5% as Nvidia's mounting governance controversy and Anthropic's AI slowdown warnings intensified pressure on technology stocks.",
-    "tag": "mixed",
-    "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
-    "why": "Broader market pressures can affect technology companies generally."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://www.mediapost.com/publications/article/419940/meta-fights-bid-to-revive-suit-over-ads-for-pump-a.html",
-    "plain": "Meta is fighting in court to dismiss a lawsuit about fraudulent pump-and-dump scam ads.",
-    "source": "MediaPost",
-    "summary": "\"Under Section 230, Meta is not responsible for the fraudulent statements of others,\" Meta argues in papers filed late last week with the Ninth Circuit Court of Appeals.",
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/technology/article/meta-takes-on-openai-and-anthropic-with-a-smarter-cheaper-muse-ember-170710701.html",
+    "plain": "",
+    "source": "Yahoo Finance",
+    "summary": "Meta (META) released a more capable version of its smallest AI model on Tuesday and cut the price by 30%, stepping up competition with OpenAI and Anthropic (ANT) for developers building AI agents.",
     "tag": "bad",
-    "title": "Meta Fights Bid To Revive Suit Over Ads For Pump-And-Dump Scams",
-    "why": "Legal battles create potential costs and reputation risks for the company."
+    "title": "Meta takes on OpenAI and Anthropic with a smarter, cheaper Muse Ember",
+    "why": ""
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/video/fed-interest-rate-looms-nvidia-valuation-check-in-and-why-investors-are-rethinking-ai-trade-153032937.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi tackles all the latest market headlines, including  a closer look at the assumed Federal Interest rate hike and what it signals for investors. Plus, a deep dive into Wall Street's latest sentiment around the memory chip trade, which also includes Sandisk  (SNDK).\n\nSozzi sits down for a 1-on-1 with Yale School of Management Executive Fellow and \u201cPicking Presidents\u201d Author Gautam Mukunda to discuss why the merger of Tesla (TSLA) and SpaceX (SPCX) fell apart.",
+    "tag": "neutral",
+    "title": "Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade",
+    "why": ""
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/video/3-things-meta-needs-to-get-right-to-stay-ahead-of-big-tech-152550275.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi shares three key areas that Meta (META)  needs to focus on to maintain its competitive edge and continue outperforming its Big Tech peers.",
+    "tag": "neutral",
+    "title": "3 things Meta needs to get right to stay ahead of Big Tech",
+    "why": ""
    }
   ],
-  "overview": "Recent news focuses on Meta facing high costs for artificial intelligence, stock market pressures, and legal battles regarding online scams."
+  "overview": null
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "beta": 1.258,
   "city": "Menlo Park",
   "country": "United States",
   "employees": 66775.0,
-  "forward_pe": 18.296877,
+  "forward_pe": 18.517647,
   "high_52w": 779.82,
   "industry": "Internet Content & Information",
   "long_name": "Meta Platforms, Inc.",
   "low_52w": 520.26,
-  "market_cap": 1663090425856.0,
-  "pe": 21.464863,
+  "market_cap": 1688703991808.0,
+  "pe": 22.539066,
   "profit_margin": 0.31145,
   "quote_type": "EQUITY",
   "revenue": 241605001216.0,

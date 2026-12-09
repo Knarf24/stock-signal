@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-stock-may-trade-042708711.html",
+   "source": "Simply Wall St.",
+   "summary": "Starbucks has put in a strong run over the past year, so the real question for anyone looking at the stock today is whether that price now lines up with the earnings story behind it. The share price is up 35.1% over the past year, which puts more pressure on the earnings profile to justify where the stock now trades. Management is talking about using rewards data, delivery reach and AI tools to support long term expansion, which can feed into how investors think about future profit and cash...",
+   "title": "Starbucks (SBUX) Stock May Trade Above Fair Value After M And A Talk"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wendys-breakfast-reset-unlock-200m-173200575.html",
+   "source": "Zacks",
+   "summary": "WEN is making breakfast optional across its U.S. network, eyeing up to $200 million in restaurant-level EBITDA by shifting focus to stronger dayparts.",
+   "title": "Can Wendy's Breakfast Reset Unlock $200M in Restaurant EBITDA?"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://www.trefis.com/stock/sbux/articles/632166/should-you-pick-starbucks-stock-over-its-rivals/2026-12-08",
+   "source": "Trefis",
+   "summary": "Starbucks shares returned about 32% with dividends over the past year, the best of the six restaurant and drink companies in its peer group. They are also the most expensive of the six on earnings, even though Starbucks grew its sales the slowest. Picking it over its competitors at this price makes sense only if customers keep coming back to its coffeehouses and Starbucks turns those sales back into the profit margins it used to earn.",
+   "title": "Should You Pick Starbucks Stock Over Its Rivals?"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-rallies-12-3-months-132800717.html",
+   "source": "Zacks",
+   "summary": "MCD has gained 12.1% in three months, but its discounted valuation, earnings outlook and growth initiatives must be weighed against inflation and sales challenges.",
+   "title": "McDonald's Rallies 12% in 3 Months: Does Valuation Offer Upside?"
+  },
+  {
    "date": "2026-12-07",
    "link": "https://finance.yahoo.com/markets/stocks/articles/bros-74-loyalty-penetration-translate-161500043.html",
    "source": "Zacks",
@@ -113,116 +141,88 @@
    "source": "24/7 Wall St.",
    "summary": "A newly retired 61-year-old thinks a part-time barista job is her cheapest route to Medicare. But a calendar gap, a subsidy cliff, and a Social Security trap could turn that bridge into a costly detour.",
    "title": "A 61-Year-Old Will Need 240 Hours Behind a Starbucks Counter Before the Health Plan Opens to Her. After That, 20 Hours a Week Will Keep It Until Medicare"
-  },
-  {
-   "date": "2026-12-06",
-   "link": "https://247wallst.com/investing/2026/12/06/starbucks-has-raised-its-dividend-for-16-straight-years-but-the-raises-keep-getting-smaller/",
-   "source": "24/7 Wall St.",
-   "summary": "Starbucks just extended its dividend streak, but a negative equity balance, heavy debt, and a competing buyback plan put the next raise in question. One earnings target could decide whether income investors get a real payout or a token gesture.",
-   "title": "Starbucks Has Raised Its Dividend for 16 Straight Years, but the Raises Keep Getting Smaller"
-  },
-  {
-   "date": "2026-12-06",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/05/kimberly-clark-vs-starbucks-which-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Huggies maker Kimberly-Clark takes on the coffee giant, but which one earns a seat in your portfolio?",
-   "title": "Kimberly-Clark vs. Starbucks: Which Stock Is a Better Buy for 2027?"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/04/kraft-heinz-vs-starbucks-which-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Starbucks is winning customers back, but its overseas stores are slow. Kraft Heinz has trusted brands, but fewer people are buying.",
-   "title": "Kraft Heinz vs. Starbucks: Which Stock Is a Better Buy for 2027?"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://www.trefis.com/stock/sbux/articles/631394/should-one-gap-scare-you-about-starbucks-stock/2026-12-04",
-   "source": "Trefis",
-   "summary": "Starbucks paid its shareholders $2.8 billion in dividends over the twelve months to September 2026, more than the $2.5 billion of profit it reported for the same period. If you own the stock for its income, that gap is the number to watch, because a dividend larger than profit has to come out of the cash the business brings in or out of its balance sheet. The stock closed at $109.40 on Thursday, just below its highest close of the past year, so holders have a lot riding on profit that keeps reco",
-   "title": "Should One Gap Scare You About Starbucks Stock?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c79086c8a80a",
+  "digest": "bade89656bd3",
   "items": [
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-stock-may-trade-042708711.html",
+    "plain": "Starbucks leaders plan to use customer rewards data, delivery reach, and artificial intelligence tools to grow the business.",
+    "source": "Simply Wall St.",
+    "summary": "Starbucks has put in a strong run over the past year, so the real question for anyone looking at the stock today is whether that price now lines up with the earnings story behind it. The share price is up 35.1% over the past year, which puts more pressure on the earnings profile to justify where the stock now trades. Management is talking about using rewards data, delivery reach and AI tools to support long term expansion, which can feed into how investors think about future profit and cash...",
+    "tag": "good",
+    "title": "Starbucks (SBUX) Stock May Trade Above Fair Value After M And A Talk",
+    "why": "New tools and data help the company grow sales."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/wendys-breakfast-reset-unlock-200m-173200575.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "WEN is making breakfast optional across its U.S. network, eyeing up to $200 million in restaurant-level EBITDA by shifting focus to stronger dayparts.",
+    "tag": "neutral",
+    "title": "Can Wendy's Breakfast Reset Unlock $200M in Restaurant EBITDA?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.trefis.com/stock/sbux/articles/632166/should-you-pick-starbucks-stock-over-its-rivals/2026-12-08",
+    "plain": "Starbucks grew its sales slower than its competitors, yet its share price is the most expensive among its peer group.",
+    "source": "Trefis",
+    "summary": "Starbucks shares returned about 32% with dividends over the past year, the best of the six restaurant and drink companies in its peer group. They are also the most expensive of the six on earnings, even though Starbucks grew its sales the slowest. Picking it over its competitors at this price makes sense only if customers keep coming back to its coffeehouses and Starbucks turns those sales back into the profit margins it used to earn.",
+    "tag": "mixed",
+    "title": "Should You Pick Starbucks Stock Over Its Rivals?",
+    "why": "Slow sales growth makes high prices risky."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-rallies-12-3-months-132800717.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "MCD has gained 12.1% in three months, but its discounted valuation, earnings outlook and growth initiatives must be weighed against inflation and sales challenges.",
+    "tag": "good",
+    "title": "McDonald's Rallies 12% in 3 Months: Does Valuation Offer Upside?",
+    "why": ""
+   },
    {
     "date": "2026-12-07",
     "link": "https://finance.yahoo.com/markets/stocks/articles/bros-74-loyalty-penetration-translate-161500043.html",
-    "plain": "Dutch Bros is using a loyalty strategy to boost sales, competing with other coffee chains.",
+    "plain": "",
     "source": "Zacks",
     "summary": "Dutch Bros is sharpening its loyalty strategy through targeted incentives and beverage-based personalization to boost sales.",
     "tag": "neutral",
     "title": "Can BROS' 74% Loyalty Penetration Translate Into Higher Sales?",
-    "why": "It talks about a competitor, not Starbucks directly."
+    "why": ""
    },
    {
     "date": "2026-12-06",
     "link": "https://247wallst.com/personal-finance/2026/12/06/a-61-year-old-will-need-240-hours-behind-a-starbucks-counter-before-the-health-plan-opens-to-her-after-that-20-hours-a-week-will-keep-it-until-medicare/",
-    "plain": "A retiree plans to work part-time at Starbucks for health benefits, though rules make it a difficult path.",
+    "plain": "A worker must log 240 hours behind a Starbucks counter before health plan coverage opens.",
     "source": "24/7 Wall St.",
     "summary": "A newly retired 61-year-old thinks a part-time barista job is her cheapest route to Medicare. But a calendar gap, a subsidy cliff, and a Social Security trap could turn that bridge into a costly detour.",
     "tag": "neutral",
     "title": "A 61-Year-Old Will Need 240 Hours Behind a Starbucks Counter Before the Health Plan Opens to Her. After That, 20 Hours a Week Will Keep It Until Medicare",
-    "why": "Details one worker's health plan path without major business impact."
-   },
-   {
-    "date": "2026-12-06",
-    "link": "https://247wallst.com/investing/2026/12/06/starbucks-has-raised-its-dividend-for-16-straight-years-but-the-raises-keep-getting-smaller/",
-    "plain": "Starbucks raised its cash payout to shareholders for sixteen years, but the increases are getting smaller.",
-    "source": "24/7 Wall St.",
-    "summary": "Starbucks just extended its dividend streak, but a negative equity balance, heavy debt, and a competing buyback plan put the next raise in question. One earnings target could decide whether income investors get a real payout or a token gesture.",
-    "tag": "mixed",
-    "title": "Starbucks Has Raised Its Dividend for 16 Straight Years, but the Raises Keep Getting Smaller",
-    "why": "Smaller raises reflect heavy debt and financial pressure."
-   },
-   {
-    "date": "2026-12-06",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/05/kimberly-clark-vs-starbucks-which-stock-is-a-better-buy-for-2027/",
-    "plain": "Financial analysts compare Starbucks to another company to see which one is better to buy.",
-    "source": "Motley Fool",
-    "summary": "Huggies maker Kimberly-Clark takes on the coffee giant, but which one earns a seat in your portfolio?",
-    "tag": "neutral",
-    "title": "Kimberly-Clark vs. Starbucks: Which Stock Is a Better Buy for 2027?",
-    "why": "It is an opinion piece on which shares to purchase."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/04/kraft-heinz-vs-starbucks-which-stock-is-a-better-buy-for-2027/",
-    "plain": "Starbucks is winning back domestic customers, but overseas stores are seeing slow growth.",
-    "source": "Motley Fool",
-    "summary": "Starbucks is winning customers back, but its overseas stores are slow. Kraft Heinz has trusted brands, but fewer people are buying.",
-    "tag": "mixed",
-    "title": "Kraft Heinz vs. Starbucks: Which Stock Is a Better Buy for 2027?",
-    "why": "Gaining local customers helps, but slow overseas stores hurt growth."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.trefis.com/stock/sbux/articles/631394/should-one-gap-scare-you-about-starbucks-stock/2026-12-04",
-    "plain": "Starbucks paid out more cash to shareholders in a year than it made in profit.",
-    "source": "Trefis",
-    "summary": "Starbucks paid its shareholders $2.8 billion in dividends over the twelve months to September 2026, more than the $2.5 billion of profit it reported for the same period. If you own the stock for its income, that gap is the number to watch, because a dividend larger than profit has to come out of the cash the business brings in or out of its balance sheet. The stock closed at $109.40 on Thursday, just below its highest close of the past year, so holders have a lot riding on profit that keeps reco",
-    "tag": "bad",
-    "title": "Should One Gap Scare You About Starbucks Stock?",
-    "why": "Paying more than profit draws down cash and balance sheet reserves."
+    "why": "Standard employee benefit rules do not directly change business sales."
    }
   ],
-  "overview": "Recent news focuses on Starbucks paying out more money to shareholders than it makes in profit, alongside questions about its debt and worker health plans."
+  "overview": "Recent news covers Starbucks share price growth, plans to use rewards and technology, and the time required for part-time workers to qualify for health benefits."
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "beta": 0.981,
   "city": "Seattle",
   "country": "United States",
   "employees": 306000.0,
-  "forward_pe": 29.310436,
+  "forward_pe": 29.125303,
   "high_52w": 112.12,
   "industry": "Restaurants",
   "long_name": "Starbucks Corporation",
   "low_52w": 81.97,
-  "market_cap": 124544516096.0,
-  "pe": 49.429863,
+  "market_cap": 123757854720.0,
+  "pe": 49.11765,
   "profit_margin": 0.06665,
   "quote_type": "EQUITY",
   "revenue": 37910601728.0,

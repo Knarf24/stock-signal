@@ -78,6 +78,27 @@
  "news": [
   {
    "date": "2026-12-08",
+   "link": "https://thehustle.videonest.co/videos/1786823/why-airlines-don-t-own-their-planes-anymore-XvHeA-D2Wl",
+   "source": "The Hustle",
+   "summary": "Who owns it, then? Subscribe to The Hustle:\ud83d\udd17 https://clickhubspot.com/vu3lGet the 5-minute newsletter keeping 2M+ innovators in the loop\ud83d\udd17 https://clickhubspot.com/3klnAbout HubSpot: HubSpot is a customer platform that provides education, software, and support to help businesses grow better. The platform includes marketing, sales, service, commerce, operations, and website management products that start free and scale to meet our customers\u2019 needs at any stage of growth. Today, thousands of customers around the world use HubSpot\u2019s powerful and easy-to-use tools and apps to attract, engage, and d",
+   "title": "Why Airlines Don't Own Their Planes Anymore"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/delta-expands-pacific-network-seattle-154100215.html",
+   "source": "Zacks",
+   "summary": "DAL expands its trans-Pacific network with daily nonstop Seattle-Singapore flights in late 2027, targeting growing business and leisure travel demand.",
+   "title": "Delta Expands Pacific Network With New Seattle-Singapore Route in 2027"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://www.trefis.com/stock/aal/articles/632113/the-dates-that-matter-most-for-american-airlines-stock/2026-12-08",
+   "source": "Trefis",
+   "summary": "For questions about this article or underlying research, email help@trefis.com.",
+   "title": "The Dates That Matter Most For American Airlines Stock"
+  },
+  {
+   "date": "2026-12-08",
    "link": "https://www.fool.com/investing/2026/12/07/warren-buffett-sold-all-of-berkshires-airline-stocks-in-2020-berkshire-now-owns-about-54-billion-of-delta-air-lines/",
    "source": "Motley Fool",
    "summary": "The investment management company has returned to the once-beleaguered industry in a big way.",
@@ -96,42 +117,51 @@
    "source": "24/7 Wall St.",
    "summary": "A rate hike, a CPI report, and a funding deadline all land within 72 hours, yet only one of them threatens airline earnings directly. Find out why the same shutdown could barely touch SPY while it squeezes JETS.",
    "title": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-could-benefit-031248651.html",
-   "source": "Simply Wall St.",
-   "summary": "Oil markets are caught between forecasts of future oversupply and near term price support from shipping risks, and that tug of war is creating an unusual moment for investors. If fuel trends become less of a swing factor, companies that rely heavily on energy could see their cost base feel more predictable, while others may lose pricing power. This article walks through three airlines from the Global Oil-Importing Airlines and Passenger Travel Beneficiaries screener that are closely tied to...",
-   "title": "3 Airline Stocks That Could Benefit Most From Lower Oil Prices"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/card-partnership-growth-require-action-011300325.html",
-   "source": "Simply Wall St.",
-   "summary": "Delta Air Lines highlighted that its partnership with American Express is expected to generate more than US$9b in remuneration this year, with management targeting US$10b annually and planning to expand into debit, buy now pay later, and high yield savings products starting in 2027. The push to turn loyalty members into users of a broader suite of financial tools signals Delta Air Lines is leaning on fee based, non ticket income as a meaningful contributor to profit alongside its core flying...",
-   "title": "Should Card Partnership Growth Require Action From Delta (DAL) Investors?"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-beats-214502694.html",
-   "source": "Zacks",
-   "summary": "Delta Air Lines (DAL) concluded the recent trading session at $84, signifying a +1.56% move from its prior day's close.",
-   "title": "Delta Air Lines (DAL) Beats Stock Market Upswing: What Investors Need to Know"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "8ca4db464982",
+  "digest": "f0345c285c93",
   "items": [
    {
     "date": "2026-12-08",
+    "link": "https://thehustle.videonest.co/videos/1786823/why-airlines-don-t-own-their-planes-anymore-XvHeA-D2Wl",
+    "plain": "",
+    "source": "The Hustle",
+    "summary": "Who owns it, then? Subscribe to The Hustle:\ud83d\udd17 https://clickhubspot.com/vu3lGet the 5-minute newsletter keeping 2M+ innovators in the loop\ud83d\udd17 https://clickhubspot.com/3klnAbout HubSpot: HubSpot is a customer platform that provides education, software, and support to help businesses grow better. The platform includes marketing, sales, service, commerce, operations, and website management products that start free and scale to meet our customers\u2019 needs at any stage of growth. Today, thousands of customers around the world use HubSpot\u2019s powerful and easy-to-use tools and apps to attract, engage, and d",
+    "tag": "neutral",
+    "title": "Why Airlines Don't Own Their Planes Anymore",
+    "why": ""
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-expands-pacific-network-seattle-154100215.html",
+    "plain": "Delta is adding daily nonstop flights between Seattle and Singapore starting in late 2027.",
+    "source": "Zacks",
+    "summary": "DAL expands its trans-Pacific network with daily nonstop Seattle-Singapore flights in late 2027, targeting growing business and leisure travel demand.",
+    "tag": "good",
+    "title": "Delta Expands Pacific Network With New Seattle-Singapore Route in 2027",
+    "why": "New flight routes help bring in more paying passengers."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.trefis.com/stock/aal/articles/632113/the-dates-that-matter-most-for-american-airlines-stock/2026-12-08",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "For questions about this article or underlying research, email help@trefis.com.",
+    "tag": "neutral",
+    "title": "The Dates That Matter Most For American Airlines Stock",
+    "why": ""
+   },
+   {
+    "date": "2026-12-08",
     "link": "https://www.fool.com/investing/2026/12/07/warren-buffett-sold-all-of-berkshires-airline-stocks-in-2020-berkshire-now-owns-about-54-billion-of-delta-air-lines/",
-    "plain": "Warren Buffett's company now owns about $5.4 billion worth of Delta Air Lines shares.",
+    "plain": "An investment firm led by Warren Buffett now owns about $5.4 billion worth of Delta Air Lines.",
     "source": "Motley Fool",
     "summary": "The investment management company has returned to the once-beleaguered industry in a big way.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Warren Buffett Sold All of Berkshire's Airline Stocks in 2020. Berkshire Now Owns About $5.4 Billion of Delta Air Lines.",
-    "why": "A famous investor's large financial backing shows strong confidence in the airline."
+    "why": "Holding shares does not directly change everyday airline operations."
    },
    {
     "date": "2026-12-07",
@@ -152,53 +182,23 @@
     "tag": "neutral",
     "title": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI",
     "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-could-benefit-031248651.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Oil markets are caught between forecasts of future oversupply and near term price support from shipping risks, and that tug of war is creating an unusual moment for investors. If fuel trends become less of a swing factor, companies that rely heavily on energy could see their cost base feel more predictable, while others may lose pricing power. This article walks through three airlines from the Global Oil-Importing Airlines and Passenger Travel Beneficiaries screener that are closely tied to...",
-    "tag": "neutral",
-    "title": "3 Airline Stocks That Could Benefit Most From Lower Oil Prices",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/card-partnership-growth-require-action-011300325.html",
-    "plain": "Delta expects its American Express partnership to bring in over $9 billion this year and plans to offer new financial products by 2027.",
-    "source": "Simply Wall St.",
-    "summary": "Delta Air Lines highlighted that its partnership with American Express is expected to generate more than US$9b in remuneration this year, with management targeting US$10b annually and planning to expand into debit, buy now pay later, and high yield savings products starting in 2027. The push to turn loyalty members into users of a broader suite of financial tools signals Delta Air Lines is leaning on fee based, non ticket income as a meaningful contributor to profit alongside its core flying...",
-    "tag": "good",
-    "title": "Should Card Partnership Growth Require Action From Delta (DAL) Investors?",
-    "why": "It brings in huge extra money beyond selling flight tickets."
-   },
-   {
-    "date": "2026-12-03",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-beats-214502694.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "Delta Air Lines (DAL) concluded the recent trading session at $84, signifying a +1.56% move from its prior day's close.",
-    "tag": "good",
-    "title": "Delta Air Lines (DAL) Beats Stock Market Upswing: What Investors Need to Know",
-    "why": ""
    }
   ],
-  "overview": "Recent news shows Delta receiving major financial backing from Warren Buffett's company and expanding its partnership with American Express to offer more financial products."
+  "overview": "Delta is growing its flight routes while a major investor has returned to buy shares in the airline industry."
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "beta": 1.393,
   "city": "Atlanta",
   "country": "United States",
   "employees": 100000.0,
-  "forward_pe": 10.864673,
+  "forward_pe": 10.780838,
   "high_52w": 95.68,
   "industry": "Airlines",
   "long_name": "Delta Air Lines, Inc.",
   "low_52w": 55.28,
-  "market_cap": 53034315776.0,
-  "pe": 16.089819,
+  "market_cap": 52264562688.0,
+  "pe": 15.515626,
   "profit_margin": 0.04581,
   "quote_type": "EQUITY",
   "revenue": 71799996416.0,

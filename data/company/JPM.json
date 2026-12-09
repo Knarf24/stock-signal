@@ -103,128 +103,128 @@
  },
  "news": [
   {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/technology/article/jpmorgan-the-ai-supercycle-remains-intact-despite-the-sell-off-in-ai-stocks-202516943.html",
-   "source": "Yahoo Finance",
-   "summary": "Wall Street has buried the AI trade, but JPMorgan's research team thinks investors are missing the bigger picture.",
-   "title": "JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks"
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-050600503.html",
+   "source": "Zacks",
+   "summary": "Palo Alto Networks and JPMorgan have been highlighted in this Investment Ideas article.",
+   "title": "Zacks Investment Ideas feature highlights: Palo Alto Networks and JPMorgan"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://beincrypto.com/jpmorgan-ranks-last-tokenization-index/",
-   "source": "BeInCrypto",
-   "summary": "JPMorgan's Kinexys ranks 21st of 21 tokenization platforms on the BeInCrypto Live Index, while US startups Securitize and Superstate lead. Here's why.",
-   "title": "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume"
+   "date": "2026-12-08",
+   "link": "https://www.barrons.com/articles/citi-stock-price-internal-controls-0b6ad07f?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "The bank said that it has made \u201csignificant progress.\u201d",
+   "title": "Citi Is Still on the Hook for Sloppy Internal Controls After 6 Years"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://www.fool.com/investing/2026/12/07/why-ge-vernova-stock-got-mashed-on-monday/",
-   "source": "Motley Fool",
-   "summary": "Investors don't like it when their stock is downgraded, and they sure didn't appreciate this chop.",
-   "title": "Why GE Vernova Stock Got Mashed on Monday"
+   "date": "2026-12-08",
+   "link": "https://247wallst.com/investing/2026/12/08/jamie-dimon-bet-half-his-money-on-one-bank-stock-in-2000-after-he-was-fired-at-42-the-57-million-stake-is-now-worth-more-than-800-million-and-at-67-he-began-to-sell/",
+   "source": "24/7 Wall St.",
+   "summary": "Jamie Dimon was fired from Citigroup at 42. Sixteen months later he put about $57 million, half his money, into Bank One stock. That block is now worth about $831 million in JPMorgan shares, and at 67 he started to sell.",
+   "title": "Jamie Dimon Bet Half His Money on One Bank Stock in 2000 After He Was Fired at 42. The $57 Million Stake Is Now Worth More Than $800 Million, and at 67 He Began to Sell"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/former-house-speaker-paul-ryan-to-join-jpmorgan-s-board-wLyfzOsmmiq3KL4a2YQr?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "JPMorgan Chase announced Monday that former House Speaker Paul Ryan has been elected to be a director of the company.",
-   "title": "Former House Speaker Paul Ryan to Join JPMorgan\u2019s Board"
+   "date": "2026-12-08",
+   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-nvda-tesla-tsla/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "Earnings movers include Ollie's Bargain Outlet, AutoZone, Toll Brothers and SailPoint.",
+   "title": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-stocks-fall-6-190530002.html",
-   "source": "GuruFocus.com",
-   "summary": "JPMorgan downgrades GE Vernova to Neutral, cuts its target to $950, and warns AI capex leaders are signaling a spending peak.",
-   "title": "GE Vernova Stocks Fall 6.96% as JPMorgan Calls Peak Power Orders"
+   "date": "2026-12-08",
+   "link": "https://www.barrons.com/articles/jpmorgan-stock-data-leak-claims-jamie-dimon-4fb0c1ed?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "The bank says it has found no evidence of a leak. CEO Jamie Dimon has warned that rushing to guard against AI-powered cyberattacks could lead to more disruptions.",
+   "title": "JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries."
   },
   {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-jpmorgan-talks-ai-174023934.html",
-   "source": "MT Newswires",
-   "summary": "JPMorgan Chase (JPM) is discussing direct integrations that would let AI agents use customers' Chase",
-   "title": "Market Chatter: JPMorgan in Talks With AI Firms on Direct Card Payment Integrations"
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-investors-want-brian-moynihan-193007204.html",
+   "source": "Benzinga",
+   "summary": "Quick Read Bank of America shares have significantly underperformed major Wall Street rivals, falling 14.2% this year while JPMorgan, Goldman Sachs and Morgan Stanley have posted stronger gains. The gap has some shareholders questioning whether CEO Brian Moynihan should step...",
+   "title": "Why Some Investors Want Brian Moynihan Out as Bank of America Stock Lags Top Peers"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "7bb2ee445d64",
+  "digest": "7e55f1052a23",
   "items": [
    {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/technology/article/jpmorgan-the-ai-supercycle-remains-intact-despite-the-sell-off-in-ai-stocks-202516943.html",
-    "plain": "JPMorgan researchers believe that artificial intelligence investments will keep growing strongly despite recent market drops.",
-    "source": "Yahoo Finance",
-    "summary": "Wall Street has buried the AI trade, but JPMorgan's research team thinks investors are missing the bigger picture.",
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-050600503.html",
+    "plain": "Palo Alto Networks and JPMorgan were both featured together in a new investment ideas article.",
+    "source": "Zacks",
+    "summary": "Palo Alto Networks and JPMorgan have been highlighted in this Investment Ideas article.",
+    "tag": "neutral",
+    "title": "Zacks Investment Ideas feature highlights: Palo Alto Networks and JPMorgan",
+    "why": "It is just a media mention with no direct business impact."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.barrons.com/articles/citi-stock-price-internal-controls-0b6ad07f?siteid=yhoof2&yptr=yahoo",
+    "plain": "Competitor bank Citi is still dealing with poor internal controls after six years.",
+    "source": "Barrons.com",
+    "summary": "The bank said that it has made \u201csignificant progress.\u201d",
+    "tag": "neutral",
+    "title": "Citi Is Still on the Hook for Sloppy Internal Controls After 6 Years",
+    "why": "This news is about a rival bank, not JPMorgan directly."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://247wallst.com/investing/2026/12/08/jamie-dimon-bet-half-his-money-on-one-bank-stock-in-2000-after-he-was-fired-at-42-the-57-million-stake-is-now-worth-more-than-800-million-and-at-67-he-began-to-sell/",
+    "plain": "JPMorgan CEO Jamie Dimon started selling a massive stake of bank shares he bought decades ago.",
+    "source": "24/7 Wall St.",
+    "summary": "Jamie Dimon was fired from Citigroup at 42. Sixteen months later he put about $57 million, half his money, into Bank One stock. That block is now worth about $831 million in JPMorgan shares, and at 67 he started to sell.",
+    "tag": "neutral",
+    "title": "Jamie Dimon Bet Half His Money on One Bank Stock in 2000 After He Was Fired at 42. The $57 Million Stake Is Now Worth More Than $800 Million, and at 67 He Began to Sell",
+    "why": "Personal stock sales by the leader do not change daily business operations."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-nvda-tesla-tsla/?src=A00220&yptr=yahoo",
+    "plain": "The stock market rose overall with big gains for the Dow and cybersecurity companies.",
+    "source": "Investor's Business Daily",
+    "summary": "Earnings movers include Ollie's Bargain Outlet, AutoZone, Toll Brothers and SailPoint.",
+    "tag": "neutral",
+    "title": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
+    "why": "It describes general market movement rather than specific company results."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.barrons.com/articles/jpmorgan-stock-data-leak-claims-jamie-dimon-4fb0c1ed?siteid=yhoof2&yptr=yahoo",
+    "plain": "JPMorgan investigated and found no proof of a data leak, though its leader warned against rushed cybersecurity.",
+    "source": "Barrons.com",
+    "summary": "The bank says it has found no evidence of a leak. CEO Jamie Dimon has warned that rushing to guard against AI-powered cyberattacks could lead to more disruptions.",
+    "tag": "neutral",
+    "title": "JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries.",
+    "why": "Finding no data leak prevents reputational harm to the bank."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-investors-want-brian-moynihan-193007204.html",
+    "plain": "Bank of America is lagging behind strong gains made by rivals like JPMorgan.",
+    "source": "Benzinga",
+    "summary": "Quick Read Bank of America shares have significantly underperformed major Wall Street rivals, falling 14.2% this year while JPMorgan, Goldman Sachs and Morgan Stanley have posted stronger gains. The gap has some shareholders questioning whether CEO Brian Moynihan should step...",
     "tag": "good",
-    "title": "JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks",
-    "why": "Strong technology spending helps bank business grow."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://beincrypto.com/jpmorgan-ranks-last-tokenization-index/",
-    "plain": "JPMorgan ranks at the bottom of a digital token platform index even though it has processed seven billion dollars.",
-    "source": "BeInCrypto",
-    "summary": "JPMorgan's Kinexys ranks 21st of 21 tokenization platforms on the BeInCrypto Live Index, while US startups Securitize and Superstate lead. Here's why.",
-    "tag": "bad",
-    "title": "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
-    "why": "Falling behind rivals in new technology is harmful."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://www.fool.com/investing/2026/12/07/why-ge-vernova-stock-got-mashed-on-monday/",
-    "plain": "GE Vernova stock dropped after a downgrade.",
-    "source": "Motley Fool",
-    "summary": "Investors don't like it when their stock is downgraded, and they sure didn't appreciate this chop.",
-    "tag": "neutral",
-    "title": "Why GE Vernova Stock Got Mashed on Monday",
-    "why": "This news is about another company, not JPMorgan."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/former-house-speaker-paul-ryan-to-join-jpmorgan-s-board-wLyfzOsmmiq3KL4a2YQr?siteid=yhoof2&yptr=yahoo",
-    "plain": "Former House Speaker Paul Ryan was elected to join the board of directors at JPMorgan.",
-    "source": "The Wall Street Journal",
-    "summary": "JPMorgan Chase announced Monday that former House Speaker Paul Ryan has been elected to be a director of the company.",
-    "tag": "neutral",
-    "title": "Former House Speaker Paul Ryan to Join JPMorgan\u2019s Board",
-    "why": "Board changes have an unclear impact on daily business."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-stocks-fall-6-190530002.html",
-    "plain": "JPMorgan lowered its rating on an industrial company and warned that spending on artificial intelligence might peak soon.",
-    "source": "GuruFocus.com",
-    "summary": "JPMorgan downgrades GE Vernova to Neutral, cuts its target to $950, and warns AI capex leaders are signaling a spending peak.",
-    "tag": "neutral",
-    "title": "GE Vernova Stocks Fall 6.96% as JPMorgan Calls Peak Power Orders",
-    "why": "Bank research reports do not directly change bank profits."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-jpmorgan-talks-ai-174023934.html",
-    "plain": "JPMorgan is talking with artificial intelligence companies to let software agents make direct payments using customer accounts.",
-    "source": "MT Newswires",
-    "summary": "JPMorgan Chase (JPM) is discussing direct integrations that would let AI agents use customers' Chase",
-    "tag": "good",
-    "title": "Market Chatter: JPMorgan in Talks With AI Firms on Direct Card Payment Integrations",
-    "why": "New payment methods can bring in more transaction fees."
+    "title": "Why Some Investors Want Brian Moynihan Out as Bank of America Stock Lags Top Peers",
+    "why": "JPMorgan is performing better than its major competitors in the market."
    }
   ],
-  "overview": "Recent news shows JPMorgan working on artificial intelligence payment tools and adding political figures to its board, while facing criticism over its digital currency ranking."
+  "overview": "Recent news highlights JPMorgan being featured in investment ideas, investigating a data leak claim, and outperforming rivals in the stock market while its leader warns about rushed cybersecurity measures."
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "beta": 1.026,
   "city": "New York",
   "country": "United States",
   "employees": 322964.0,
-  "forward_pe": 12.263882,
+  "forward_pe": 12.137261,
   "high_52w": 366.5,
   "industry": "Banks - Diversified",
   "long_name": "JPMorgan Chase & Co.",
   "low_52w": 279.1,
-  "market_cap": 835932782592.0,
-  "pe": 13.203859,
+  "market_cap": 827302084608.0,
+  "pe": 13.206019,
   "profit_margin": 0.34592,
   "quote_type": "EQUITY",
   "revenue": 190732992512.0,

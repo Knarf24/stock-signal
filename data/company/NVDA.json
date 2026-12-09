@@ -101,128 +101,128 @@
  },
  "news": [
   {
+   "date": "2026-12-09",
+   "link": "https://www.fool.com/investing/2026/12/09/chip-stocks-plunged-in-november-is-it-time-to-buy-semiconductor-stocks-for-2027/",
+   "source": "Motley Fool",
+   "summary": "With chip stocks down significantly, here's how four of the big names stack up going into 2027.",
+   "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027?"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj",
+   "source": "Stocktwits",
+   "summary": "ARK Investment Management bought shares in X-Energy worth $1.3 million even as it sold off shares in multiple technology companies, including Nvidia, Meta Platforms and CrowdStrike.",
+   "title": "Cathie Wood\u2019s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63982008/stock-market-will-sp-500-open-up-or-down-today-91?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+   "source": "Benzinga Prediction Markets",
+   "summary": "U.S. stock futures are sliding early Wednesday, led by a pullback in technology stocks, as Wall Street braces for the Federal Reserve\u2019s final interest rate decision of 2026, Nvidia Corp.\u2019s (NASDAQ:NVDA) deadline to file its delayed 10-Q, and quarterly results...",
+   "title": "Stock Market: Will S&P 500 Open Up or Down Today?"
+  },
+  {
    "date": "2026-12-08",
-   "link": "https://www.intellinews.com/taiwan-weighs-tighter-export-controls-on-advanced-chips/",
-   "source": "IntelliNews",
-   "summary": "Taiwan is weighing stricter export controls on advanced chips to align with US rules and its commitments to Washington, the Ministry of Economic Affairs said on December 6, Taipei Times reported on December 7. Citing national security, Washington has stepped up its examination of whether artificial intelligence (AI) chips are being smuggled into China.",
-   "title": "Taiwan weighs tighter export controls on advanced chips"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's bonds were yielding around 18% versus 5% for Treasuries, and the company chose to dilute shareholders with a $3 billion stock sale instead.",
-   "title": "Wall Street is sorting the AI trade by who can pay for it"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/video/what-vances-call-for-stronger-export-controls-could-mean-for-open-source-ai-214054553.html",
-   "source": "Yahoo Finance Video",
-   "summary": "US Vice President JD Vance has called on Congress to establish stronger export controls around AI semiconductor chips in response to Nvidia (NVDA) CEO Jensen Huang's series of testimonies last week.\n\nIn the Loop Host Ejaaz Ahamadeen sits down with Deirdre Bosa to discuss what this signals about possible shifting tides in how the government views AI development.",
-   "title": "What Vance's call for stronger export controls could mean for open source AI"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html",
-   "source": "Yahoo Finance Video",
-   "summary": "CoreWeave (CRWV), Oracle (ORCL), Nebius (NBIS), and IREN (IREN) stocks are selling off on Monday as the AI build-out enters a more expensive \u2014 and selective \u2014 phase. Deirdre Bosa takes a closer look.",
-   "title": "Wall Street is getting pickier about the AI build-out. Here's how."
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Cerebras (CBRS) CEO Andrew Feldman joins Deirdre Bosa Live to discuss why they are partnering with Nvidia (NVDA) and AMD (AMD).",
-   "title": "Why Cerebras is partnering with Nvidia"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/technology/article/nvidias-secret-agreement-shareholder-lawsuit-send-stock-lower-211322549.html",
+   "link": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html",
    "source": "Yahoo Finance",
-   "summary": "Nvidia stock faced additional headwinds on Monday.",
-   "title": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower"
+   "summary": "The DOJ has unsealed an indictment charging a Chinese executive with facilitating Nvidia chip smuggling to China.",
+   "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html",
+   "source": "Yahoo Finance",
+   "summary": "Investors are on the hunt for non-tech plays into year-end.",
+   "title": "The next big trade may have nothing to do with AI"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html",
+   "source": "Yahoo Finance",
+   "summary": "Nvidia is far from out of the woods.",
+   "title": "Nvidia's legal headache may only be beginning: Expert"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "0c39aa10ccdc",
+  "digest": "826cea70a123",
   "items": [
    {
+    "date": "2026-12-09",
+    "link": "https://www.fool.com/investing/2026/12/09/chip-stocks-plunged-in-november-is-it-time-to-buy-semiconductor-stocks-for-2027/",
+    "plain": "Chip company stocks dropped a lot in value during November, leading people to look ahead toward the year 2027.",
+    "source": "Motley Fool",
+    "summary": "With chip stocks down significantly, here's how four of the big names stack up going into 2027.",
+    "tag": "neutral",
+    "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027?",
+    "why": "General market drops do not change how the company makes products."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj",
+    "plain": "An investment fund sold off some of its shares in Nvidia and other tech companies to buy energy shares instead.",
+    "source": "Stocktwits",
+    "summary": "ARK Investment Management bought shares in X-Energy worth $1.3 million even as it sold off shares in multiple technology companies, including Nvidia, Meta Platforms and CrowdStrike.",
+    "tag": "neutral",
+    "title": "Cathie Wood\u2019s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
+    "why": "An investor selling company shares does not impact daily business operations."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63982008/stock-market-will-sp-500-open-up-or-down-today-91?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+    "plain": "The stock market is dropping slightly while waiting for Nvidia to finally file its delayed financial report.",
+    "source": "Benzinga Prediction Markets",
+    "summary": "U.S. stock futures are sliding early Wednesday, led by a pullback in technology stocks, as Wall Street braces for the Federal Reserve\u2019s final interest rate decision of 2026, Nvidia Corp.\u2019s (NASDAQ:NVDA) deadline to file its delayed 10-Q, and quarterly results...",
+    "tag": "bad",
+    "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+    "why": "Delays in filing official financial reports create uncertainty for the business."
+   },
+   {
     "date": "2026-12-08",
-    "link": "https://www.intellinews.com/taiwan-weighs-tighter-export-controls-on-advanced-chips/",
-    "plain": "Taiwan is considering stricter export rules for advanced computer chips to match United States rules and protect national security.",
-    "source": "IntelliNews",
-    "summary": "Taiwan is weighing stricter export controls on advanced chips to align with US rules and its commitments to Washington, the Ministry of Economic Affairs said on December 6, Taipei Times reported on December 7. Citing national security, Washington has stepped up its examination of whether artificial intelligence (AI) chips are being smuggled into China.",
-    "tag": "bad",
-    "title": "Taiwan weighs tighter export controls on advanced chips",
-    "why": "Stricter rules can limit where and how many chips can be sold."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
-    "plain": "Smaller cloud companies that borrow money to buy Nvidia chips are facing financial pressure and cutting their spending forecasts.",
-    "source": "Yahoo Finance Video",
-    "summary": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's bonds were yielding around 18% versus 5% for Treasuries, and the company chose to dilute shareholders with a $3 billion stock sale instead.",
-    "tag": "bad",
-    "title": "Wall Street is sorting the AI trade by who can pay for it",
-    "why": "Fewer purchases by smaller cloud companies could lower Nvidia sales."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/video/what-vances-call-for-stronger-export-controls-could-mean-for-open-source-ai-214054553.html",
-    "plain": "The United States Vice President asked Congress to create stronger export controls for artificial intelligence computer chips.",
-    "source": "Yahoo Finance Video",
-    "summary": "US Vice President JD Vance has called on Congress to establish stronger export controls around AI semiconductor chips in response to Nvidia (NVDA) CEO Jensen Huang's series of testimonies last week.\n\nIn the Loop Host Ejaaz Ahamadeen sits down with Deirdre Bosa to discuss what this signals about possible shifting tides in how the government views AI development.",
-    "tag": "bad",
-    "title": "What Vance's call for stronger export controls could mean for open source AI",
-    "why": "New export limits can restrict global sales."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html",
-    "plain": "The artificial intelligence building phase is becoming more expensive and selective, affecting several technology companies.",
-    "source": "Yahoo Finance Video",
-    "summary": "CoreWeave (CRWV), Oracle (ORCL), Nebius (NBIS), and IREN (IREN) stocks are selling off on Monday as the AI build-out enters a more expensive \u2014 and selective \u2014 phase. Deirdre Bosa takes a closer look.",
-    "tag": "mixed",
-    "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
-    "why": "Selective spending changes how customers buy technology."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
-    "plain": "Cerebras and Nvidia are entering into a business partnership.",
-    "source": "Yahoo Finance Video",
-    "summary": "Cerebras (CBRS) CEO Andrew Feldman joins Deirdre Bosa Live to discuss why they are partnering with Nvidia (NVDA) and AMD (AMD).",
-    "tag": "good",
-    "title": "Why Cerebras is partnering with Nvidia",
-    "why": "Partnerships can help expand product reach and technology growth."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/technology/article/nvidias-secret-agreement-shareholder-lawsuit-send-stock-lower-211322549.html",
-    "plain": "Nvidia is dealing with a shareholder lawsuit and a secret agreement issue.",
+    "link": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html",
+    "plain": "United States officials charged a Chinese executive with helping to smuggle Nvidia computer chips into China.",
     "source": "Yahoo Finance",
-    "summary": "Nvidia stock faced additional headwinds on Monday.",
+    "summary": "The DOJ has unsealed an indictment charging a Chinese executive with facilitating Nvidia chip smuggling to China.",
     "tag": "bad",
-    "title": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower",
-    "why": "Lawsuits create legal trouble and negative attention for the company."
+    "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
+    "why": "Smuggling cases can complicate trade rules and government relations for the company."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html",
+    "plain": "People who put money into the market are searching for investments outside of technology as the year ends.",
+    "source": "Yahoo Finance",
+    "summary": "Investors are on the hunt for non-tech plays into year-end.",
+    "tag": "neutral",
+    "title": "The next big trade may have nothing to do with AI",
+    "why": "Broader market trends away from technology do not stop product sales."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html",
+    "plain": "An expert says that Nvidia is still dealing with ongoing legal problems that might continue.",
+    "source": "Yahoo Finance",
+    "summary": "Nvidia is far from out of the woods.",
+    "tag": "bad",
+    "title": "Nvidia's legal headache may only be beginning: Expert",
+    "why": "Ongoing legal trouble can distract management and cost the business money."
    }
   ],
-  "overview": "Nvidia faces new rules on chip exports, growing scrutiny over how customers pay for its technology, and a shareholder lawsuit."
+  "overview": "Recent news covers falling stock prices, a major investor selling shares, a delayed financial report filing, and a criminal smuggling indictment."
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "beta": 2.318,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 42000.0,
-  "forward_pe": 7.881228,
+  "forward_pe": 7.820404,
   "high_52w": 243.37,
   "industry": "Semiconductors",
   "long_name": "NVIDIA Corporation",
   "low_52w": 124.5,
-  "market_cap": 3160117608448.0,
-  "pe": 14.056927,
+  "market_cap": 3135729303552.0,
+  "pe": 14.054113,
   "profit_margin": 0.62535,
   "quote_type": "EQUITY",
   "revenue": 361808003072.0,

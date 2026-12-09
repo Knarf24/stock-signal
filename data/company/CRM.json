@@ -65,128 +65,128 @@
  },
  "news": [
   {
-   "date": "2026-12-07",
-   "link": "https://www.marketbeat.com/instant-alerts/event-salesforce-eyes-ai-agent-revenue-as-top-10-deals-hit-16-billion-2026-12-07/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "source": "MarketBeat",
-   "summary": "Salesforce (NYSE:CRM) executives said the company sees new opportunities to monetize artificial intelligence through premium subscriptions, agent usage and Slack, while acknowledging that customers are still learning how to forecast the costs of deploying AI agents. Speaking at a third-quarter inve",
-   "title": "Salesforce Eyes AI Agent Revenue as Top 10 Deals Hit $1.6 Billion"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/07/international-business-machines-vs-servicenow-which-tech-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Two AI-focused enterprise software names with very different balance sheets and profit margins, and the valuation gap may matter more than the headlines suggest.",
-   "title": "International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://www.thestreet.com/retail/the-childrens-place-bankruptcy-gift-card-deadline-december-12",
+   "date": "2026-12-09",
+   "link": "https://www.thestreet.com/investing/stocks/history-of-salesforce-company-timeline-facts-milestones",
    "source": "TheStreet",
-   "summary": "The retailer\u2019s bankruptcy has created another complication for customers heading into the final stretch of the holiday season.",
-   "title": "The Children\u2019s Place bankruptcy leaves customers in a bind"
+   "summary": "Salesforce evolved from a dot-com survivor to an AI powerhouse. Here\u2019s how it happened.",
+   "title": "History of Salesforce: Company timeline, facts & milestones"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-spacex-salesforce-200200066.html",
-   "source": "Zacks",
-   "summary": "SpaceX, Salesforce and Eaton feature in today's top stock reports as Starlink expansion, AI adoption and electrification drive growth amid financial risks.",
-   "title": "Top Stock Reports for SpaceX, Salesforce & Eaton"
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-could-bargain-211202940.html",
+   "source": "Simply Wall St.",
+   "summary": "Salesforce has been busy rolling out new AI products and partnerships while its share price has retreated, and that mix of product momentum and weaker recent returns puts a simple question in front of you as an investor. Is the current US$180.21 stock price adequately supported by the earnings that the business is generating today and is expected to produce in the years ahead? The share price has fallen 30.9% over the past 5 years, which raises the stakes for whether the current valuation...",
+   "title": "Salesforce (CRM) Stock Could Be A Bargain On Earnings"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/technology/article/blue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round-170146341.html",
-   "source": "Yahoo Finance",
-   "summary": "Blue Origin raised $10 billion and is now valued at more than $140 billion following its first outside funding round.",
-   "title": "Blue Origin raises $10B at valuation north of $140B in first outside funding round"
+   "date": "2026-12-08",
+   "link": "https://www.barrons.com/livecoverage/stock-market-news-today-120826/card/a-tech-stock-rally-is-boosting-the-market-Tlz7gBrzsZOhA2mLrEaf?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Fewer than half of the stocks in the S&P 500 are rising, but the index is now riding a solid gain.",
+   "title": "A Tech Stock Rally Is Boosting the Market"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://247wallst.com/investing/2026/12/07/salesforce-just-stopped-reporting-agentforce-revenue-heres-what-it-means-for-shareholders/",
-   "source": "24/7 Wall St.",
-   "summary": "Salesforce beat earnings estimates, yet the stock sank after one number quietly vanished from the report. Investors now face a harder question: is the AI engine still accelerating, or is the new reporting hiding a slowdown?",
-   "title": "Salesforce Just Stopped Reporting Agentforce Revenue. Here\u2019s What It Means for Shareholders"
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-50-billion-buyback-told-184130290.html",
+   "source": "Insider Monkey",
+   "summary": "We just published the list of 10 Stocks Jim Cramer Couldn\u2019t Stop Talking About This Year, and Salesforce, Inc. (NYSE:CRM) ranked 6th on this list. Jim Cramer mentioned that he sees a difference between the money pouring into AI infrastructure today and the spending that preceded the dot-com bust. On the December 1 episode of [\u2026]",
+   "title": "What Salesforce\u2019s $50 Billion Buyback Told Jim Cramer About the Sell-Off"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://www.fool.com/investing/2026/12/08/the-simple-strategy-behind-warren-buffett-s-fortune-is-a-timeless-lesson-in-long-term-investing/",
+   "source": "Motley Fool",
+   "summary": "It's not magic; it's time and the U.S. economy.",
+   "title": "The Simple Strategy Behind Warren Buffett's Fortune Is a Timeless Lesson in Long-Term Investing"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/08/docusign-vs-palantir-technologies-if-i-could-only-buy-one-stock-it-would-be-this/",
+   "source": "Motley Fool",
+   "summary": "Palantir's net margin of about 50.3% stands in sharp contrast to DocuSign's 10.4%, and their valuations sit worlds apart.",
+   "title": "DocuSign vs. Palantir Technologies: If I Could Only Buy One Stock, It Would Be This."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "a97141d33aaa",
+  "digest": "cefa58478677",
   "items": [
    {
-    "date": "2026-12-07",
-    "link": "https://www.marketbeat.com/instant-alerts/event-salesforce-eyes-ai-agent-revenue-as-top-10-deals-hit-16-billion-2026-12-07/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "Salesforce made one billion six hundred million dollars from its largest ten deals, finding new ways to charge money for artificial intelligence.",
-    "source": "MarketBeat",
-    "summary": "Salesforce (NYSE:CRM) executives said the company sees new opportunities to monetize artificial intelligence through premium subscriptions, agent usage and Slack, while acknowledging that customers are still learning how to forecast the costs of deploying AI agents. Speaking at a third-quarter inve",
-    "tag": "good",
-    "title": "Salesforce Eyes AI Agent Revenue as Top 10 Deals Hit $1.6 Billion",
-    "why": "It brings in huge revenue from new technology products."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/07/international-business-machines-vs-servicenow-which-tech-stock-is-a-better-buy-for-2027/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Two AI-focused enterprise software names with very different balance sheets and profit margins, and the valuation gap may matter more than the headlines suggest.",
-    "tag": "neutral",
-    "title": "International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://www.thestreet.com/retail/the-childrens-place-bankruptcy-gift-card-deadline-december-12",
-    "plain": "",
+    "date": "2026-12-09",
+    "link": "https://www.thestreet.com/investing/stocks/history-of-salesforce-company-timeline-facts-milestones",
+    "plain": "Salesforce grew from an internet boom survivor into a strong company focused on artificial intelligence.",
     "source": "TheStreet",
-    "summary": "The retailer\u2019s bankruptcy has created another complication for customers heading into the final stretch of the holiday season.",
+    "summary": "Salesforce evolved from a dot-com survivor to an AI powerhouse. Here\u2019s how it happened.",
+    "tag": "good",
+    "title": "History of Salesforce: Company timeline, facts & milestones",
+    "why": "New technology strengths help business growth."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-could-bargain-211202940.html",
+    "plain": "Salesforce is launching new artificial intelligence products and partnerships while its stock price has dropped.",
+    "source": "Simply Wall St.",
+    "summary": "Salesforce has been busy rolling out new AI products and partnerships while its share price has retreated, and that mix of product momentum and weaker recent returns puts a simple question in front of you as an investor. Is the current US$180.21 stock price adequately supported by the earnings that the business is generating today and is expected to produce in the years ahead? The share price has fallen 30.9% over the past 5 years, which raises the stakes for whether the current valuation...",
+    "tag": "good",
+    "title": "Salesforce (CRM) Stock Could Be A Bargain On Earnings",
+    "why": "Releasing new products expands business offerings."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.barrons.com/livecoverage/stock-market-news-today-120826/card/a-tech-stock-rally-is-boosting-the-market-Tlz7gBrzsZOhA2mLrEaf?siteid=yhoof2&yptr=yahoo",
+    "plain": "A broader tech stock rally is helping the overall stock market go up.",
+    "source": "Barrons.com",
+    "summary": "Fewer than half of the stocks in the S&P 500 are rising, but the index is now riding a solid gain.",
     "tag": "neutral",
-    "title": "The Children\u2019s Place bankruptcy leaves customers in a bind",
-    "why": ""
+    "title": "A Tech Stock Rally Is Boosting the Market",
+    "why": "This is general market news rather than specific company business news."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-spacex-salesforce-200200066.html",
-    "plain": "Salesforce was featured in a top stock report because customers adopting artificial intelligence are helping drive its business growth.",
-    "source": "Zacks",
-    "summary": "SpaceX, Salesforce and Eaton feature in today's top stock reports as Starlink expansion, AI adoption and electrification drive growth amid financial risks.",
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-50-billion-buyback-told-184130290.html",
+    "plain": "Salesforce announced a fifty billion dollar share buyback program, which means the company is buying back its own shares.",
+    "source": "Insider Monkey",
+    "summary": "We just published the list of 10 Stocks Jim Cramer Couldn\u2019t Stop Talking About This Year, and Salesforce, Inc. (NYSE:CRM) ranked 6th on this list. Jim Cramer mentioned that he sees a difference between the money pouring into AI infrastructure today and the spending that preceded the dot-com bust. On the December 1 episode of [\u2026]",
     "tag": "good",
-    "title": "Top Stock Reports for SpaceX, Salesforce & Eaton",
-    "why": "Increased adoption of artificial intelligence tools boosts business growth."
+    "title": "What Salesforce\u2019s $50 Billion Buyback Told Jim Cramer About the Sell-Off",
+    "why": "Buybacks show confidence in the company financial health."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/technology/article/blue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round-170146341.html",
-    "plain": "",
-    "source": "Yahoo Finance",
-    "summary": "Blue Origin raised $10 billion and is now valued at more than $140 billion following its first outside funding round.",
-    "tag": "good",
-    "title": "Blue Origin raises $10B at valuation north of $140B in first outside funding round",
-    "why": ""
+    "date": "2026-12-08",
+    "link": "https://www.fool.com/investing/2026/12/08/the-simple-strategy-behind-warren-buffett-s-fortune-is-a-timeless-lesson-in-long-term-investing/",
+    "plain": "An article discusses Warren Buffett's long-term investing strategy focused on time and the economy.",
+    "source": "Motley Fool",
+    "summary": "It's not magic; it's time and the U.S. economy.",
+    "tag": "neutral",
+    "title": "The Simple Strategy Behind Warren Buffett's Fortune Is a Timeless Lesson in Long-Term Investing",
+    "why": "This is general investing advice unrelated to company business operations."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://247wallst.com/investing/2026/12/07/salesforce-just-stopped-reporting-agentforce-revenue-heres-what-it-means-for-shareholders/",
-    "plain": "Salesforce stopped reporting specific revenue numbers for its new artificial intelligence tool, making it harder to track its sales progress.",
-    "source": "24/7 Wall St.",
-    "summary": "Salesforce beat earnings estimates, yet the stock sank after one number quietly vanished from the report. Investors now face a harder question: is the AI engine still accelerating, or is the new reporting hiding a slowdown?",
-    "tag": "mixed",
-    "title": "Salesforce Just Stopped Reporting Agentforce Revenue. Here\u2019s What It Means for Shareholders",
-    "why": "Hiding sales data makes it difficult to measure real product growth."
+    "date": "2026-12-08",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/08/docusign-vs-palantir-technologies-if-i-could-only-buy-one-stock-it-would-be-this/",
+    "plain": "An article compares the profit margins and market values of DocuSign and Palantir Technologies.",
+    "source": "Motley Fool",
+    "summary": "Palantir's net margin of about 50.3% stands in sharp contrast to DocuSign's 10.4%, and their valuations sit worlds apart.",
+    "tag": "neutral",
+    "title": "DocuSign vs. Palantir Technologies: If I Could Only Buy One Stock, It Would Be This.",
+    "why": "Salesforce is not the focus of this comparison."
    }
   ],
-  "overview": "Salesforce is growing its artificial intelligence products and making billions in big deals, but changes in how it reports sales have left some watchers questioning its growth speed."
+  "overview": "Recent news covers the history and growth of Salesforce, along with broader market trends and discussions about its stock price and share buybacks."
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "beta": 1.271,
   "city": "San Francisco",
   "country": "United States",
   "employees": 83334.0,
-  "forward_pe": 11.240286,
+  "forward_pe": 11.437104,
   "high_52w": 269.11,
   "industry": "Software - Application",
   "long_name": "Salesforce, Inc.",
   "low_52w": 146.32,
-  "market_cap": 143447162880.0,
-  "pe": 16.487648,
+  "market_cap": 145970479104.0,
+  "pe": 16.686079,
   "profit_margin": 0.21209998,
   "quote_type": "EQUITY",
   "revenue": 45309001728.0,

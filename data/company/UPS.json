@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-stock-drops-220002495.html",
+   "source": "Zacks",
+   "summary": "In the most recent trading session, United Parcel Service (UPS) closed at $114.55, indicating a -3.82% shift from the previous trading day.",
+   "title": "United Parcel Service (UPS) Stock Drops Despite Market Gains: Important Facts to Note"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ups-handling-70-more-packages-164048389.html",
+   "source": "Benzinga",
+   "summary": "Quick Read U.S. consumers spent a record $48.6 billion online from Thanksgiving through Cyber Monday, with more than half of their holiday shopping still left to complete. UPS expects fourth-quarter domestic revenue to grow despite handling fewer packages as it...",
+   "title": "UPS Is Handling About 70% More Packages Than Normal. CEO Says Holiday Orders Are Meeting Retailers\u2019 Forecasts"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://www.fool.com/investing/2026/12/08/nike-at-usd35-or-ups-at-usd119-which-beaten-down-dividend-stock-could-make-you-richer-by-2031/",
+   "source": "Motley Fool",
+   "summary": "Nike and UPS have fallen out of favor with investors, pushing their dividend yields to enticing levels. One of these turnaround stocks has the potential to grow a $1,000 investment into more money over the next five years.",
+   "title": "Nike at $35 or UPS at $119: Which Beaten-Down Dividend Stock Could Make You Richer by 2031?"
+  },
+  {
    "date": "2026-12-07",
    "link": "https://finance.yahoo.com/markets/stocks/articles/freight-stocks-sector-analysis-fedex-213151415.html",
    "source": "Investing.com",
@@ -116,113 +137,92 @@
   },
   {
    "date": "2026-12-07",
-   "link": "https://www.tikr.com/blog/ups-vs-a-o-smith-better-dividend-stock-10-years?ref=yahoofinancedividend&tlnk=yf-261207-qv26r2mq",
+   "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-ups-vs-pool?ref=yahoofinancedividend&tlnk=yf-261208-pjp2qx2g",
    "source": "TIKR",
-   "summary": "Key TakeawaysUnited Parcel Service (UPS:NYSE) yields 5. 5% and A.",
-   "title": "UPS vs. A. O. Smith: Which Dividend Stock Pays You More in 10 Years?"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://247wallst.com/investing/2026/12/07/4-high-yield-dividend-stocks-that-are-perfect-picks-for-2027/",
-   "source": "24/7 Wall St.",
-   "summary": "A telecom giant, a drugmaker, a delivery titan and a bank all promise fat payouts, but only some can truly afford them. One of these four runs coverage so thin that a turnaround has to deliver for the dividend to stay comfortable.",
-   "title": "4 High-Yield Dividend Stocks That Are Perfect Picks for 2027"
-  },
-  {
-   "date": "2026-12-06",
-   "link": "https://www.tikr.com/blog/a-1200000-portfolio-in-omega-healthcare-altria-and-ups-pays-69576-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261206-8hc57q84",
-   "source": "TIKR",
-   "summary": "Key TakeawaysA hypothetical $1,200,000 portfolio split evenly across Omega Healthcare Investors, Altria and UPS pays about $66,800 a year in dividends at today\u2019s prices, or about $5,570 a month. Altria and UPS both pay from free cash flow, and UPS\u2019s coverage is improving after it paid out more than its free cash flow in fiscal 2023 and fiscal 2025.",
-   "title": "A $1,200,000 Portfolio in Omega Healthcare, Altria and UPS Pays $66,789 a Year in Dividends. Here\u2019s What Happens if One Cuts"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
-   "source": "decrypt",
-   "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
-   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know"
+   "summary": "Key TakeawaysUPS yields 5. 5% and Pool yields 2.",
+   "title": "Better Dividend Stock for Retirees: UPS vs. Pool"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "589ce0e67128",
+  "digest": "86ca81e0a33f",
   "items": [
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-stock-drops-220002495.html",
+    "plain": "The share price for United Parcel Service went down by nearly four percent in the latest trading session.",
+    "source": "Zacks",
+    "summary": "In the most recent trading session, United Parcel Service (UPS) closed at $114.55, indicating a -3.82% shift from the previous trading day.",
+    "tag": "neutral",
+    "title": "United Parcel Service (UPS) Stock Drops Despite Market Gains: Important Facts to Note",
+    "why": "Daily share price changes do not change daily business operations."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ups-handling-70-more-packages-164048389.html",
+    "plain": "During the holidays, UPS is handling seventy percent more packages than normal and meeting retailer forecasts.",
+    "source": "Benzinga",
+    "summary": "Quick Read U.S. consumers spent a record $48.6 billion online from Thanksgiving through Cyber Monday, with more than half of their holiday shopping still left to complete. UPS expects fourth-quarter domestic revenue to grow despite handling fewer packages as it...",
+    "tag": "good",
+    "title": "UPS Is Handling About 70% More Packages Than Normal. CEO Says Holiday Orders Are Meeting Retailers\u2019 Forecasts",
+    "why": "High delivery volume means strong business activity during the peak season."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.fool.com/investing/2026/12/08/nike-at-usd35-or-ups-at-usd119-which-beaten-down-dividend-stock-could-make-you-richer-by-2031/",
+    "plain": "An article compared UPS and Nike as stocks that have fallen out of favor with investors.",
+    "source": "Motley Fool",
+    "summary": "Nike and UPS have fallen out of favor with investors, pushing their dividend yields to enticing levels. One of these turnaround stocks has the potential to grow a $1,000 investment into more money over the next five years.",
+    "tag": "neutral",
+    "title": "Nike at $35 or UPS at $119: Which Beaten-Down Dividend Stock Could Make You Richer by 2031?",
+    "why": "Investor sentiment shifts do not directly impact delivery operations."
+   },
    {
     "date": "2026-12-07",
     "link": "https://finance.yahoo.com/markets/stocks/articles/freight-stocks-sector-analysis-fedex-213151415.html",
-    "plain": "Analysts note that the shipping industry is seeing a supply-led recovery rather than a sudden jump in customer demand.",
+    "plain": "A sector analysis noted that freight is seeing a supply-led recovery rather than a demand boom.",
     "source": "Investing.com",
     "summary": "Investing.com -- Freight is a supply-led recovery, not a demand boom. Trucking executives keep making the same point.",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "Freight stocks sector analysis: FedEx screens best on value",
-    "why": "It describes general industry recovery trends rather than direct company performance."
+    "why": "Recovery helps business, but lack of demand boom limits major growth."
    },
    {
     "date": "2026-12-07",
     "link": "https://finance.yahoo.com/markets/stocks/articles/3-great-dividend-stocks-own-161010896.html",
-    "plain": "High interest rates keep borrowing costs high, making companies that pay reliable dividends attractive for steady cash flow.",
+    "plain": "UPS was highlighted as a reliable company that pays dividends, which are regular cash payments to shareholders.",
     "source": "Simply Wall St.",
     "summary": "The Federal Reserve is expected to lift interest rates again in December, which keeps borrowing costs high and puts steady income front and center for many portfolios. Reliable dividend payers offering yields above 3% can help keep cash flow coming even when markets feel jumpy. This article highlights three high-yield stocks with dividends that screen as covered, growing, and relatively stable. The three stocks highlighted here offer a compelling starting point if you want exposure to...",
     "tag": "neutral",
     "title": "3 Great Dividend Stocks To Own In December 2026",
-    "why": "It discusses general market conditions for dividend-paying companies."
+    "why": "Paying dividends reflects cash flow stability but is not an operational change."
    },
    {
     "date": "2026-12-07",
-    "link": "https://www.tikr.com/blog/ups-vs-a-o-smith-better-dividend-stock-10-years?ref=yahoofinancedividend&tlnk=yf-261207-qv26r2mq",
-    "plain": "An article compares the dividend payouts of United Parcel Service and another company over a ten-year period.",
+    "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-ups-vs-pool?ref=yahoofinancedividend&tlnk=yf-261208-pjp2qx2g",
+    "plain": "An article compared the dividend payouts of UPS and Pool to see which is better for retirees.",
     "source": "TIKR",
-    "summary": "Key TakeawaysUnited Parcel Service (UPS:NYSE) yields 5. 5% and A.",
+    "summary": "Key TakeawaysUPS yields 5. 5% and Pool yields 2.",
     "tag": "neutral",
-    "title": "UPS vs. A. O. Smith: Which Dividend Stock Pays You More in 10 Years?",
-    "why": "It is a comparison article about dividend payouts without operational news."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://247wallst.com/investing/2026/12/07/4-high-yield-dividend-stocks-that-are-perfect-picks-for-2027/",
-    "plain": "A delivery titan is highlighted for offering a high dividend payout, though some companies run thin coverage.",
-    "source": "24/7 Wall St.",
-    "summary": "A telecom giant, a drugmaker, a delivery titan and a bank all promise fat payouts, but only some can truly afford them. One of these four runs coverage so thin that a turnaround has to deliver for the dividend to stay comfortable.",
-    "tag": "neutral",
-    "title": "4 High-Yield Dividend Stocks That Are Perfect Picks for 2027",
-    "why": "It discusses dividend status without specific new business operations."
-   },
-   {
-    "date": "2026-12-06",
-    "link": "https://www.tikr.com/blog/a-1200000-portfolio-in-omega-healthcare-altria-and-ups-pays-69576-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261206-8hc57q84",
-    "plain": "UPS pays dividends from free cash flow, and its coverage is improving after paying out more than its free cash flow in past years.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysA hypothetical $1,200,000 portfolio split evenly across Omega Healthcare Investors, Altria and UPS pays about $66,800 a year in dividends at today\u2019s prices, or about $5,570 a month. Altria and UPS both pay from free cash flow, and UPS\u2019s coverage is improving after it paid out more than its free cash flow in fiscal 2023 and fiscal 2025.",
-    "tag": "good",
-    "title": "A $1,200,000 Portfolio in Omega Healthcare, Altria and UPS Pays $66,789 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-    "why": "Better cash flow coverage makes dividend payments more secure."
-   },
-   {
-    "date": "2026-12-05",
-    "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
-    "plain": "Businesses are questioning who should pay financially when artificial intelligence makes cyberattacks cheaper and faster.",
-    "source": "decrypt",
-    "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
-    "tag": "neutral",
-    "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know",
-    "why": "It discusses broad technology security questions across businesses."
+    "title": "Better Dividend Stock for Retirees: UPS vs. Pool",
+    "why": "Retiree comparisons focus on investor returns rather than company business performance."
    }
   ],
-  "overview": "Recent news focuses on UPS as a dividend payer, noting that its cash flow coverage is improving after previous tight periods."
+  "overview": "Recent news about UPS covers its share price changes, heavy holiday package delivery volumes, and its status as a dividend-paying stock for income seekers."
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "beta": 0.917,
   "city": "Atlanta",
   "country": "United States",
   "employees": 460000.0,
-  "forward_pe": 14.347413,
+  "forward_pe": 14.162643,
   "high_52w": 122.41,
   "industry": "Integrated Freight & Logistics",
   "long_name": "United Parcel Service, Inc.",
   "low_52w": 91.56,
-  "market_cap": 98830049280.0,
-  "pe": 22.364162,
+  "market_cap": 97535819776.0,
+  "pe": 22.373049,
   "profit_margin": 0.0484,
   "quote_type": "EQUITY",
   "revenue": 91367997440.0,

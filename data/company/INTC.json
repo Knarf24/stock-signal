@@ -65,127 +65,127 @@
  },
  "news": [
   {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Brian Krzanich, the former CEO of Intel (INTC), joins Yahoo Finance Executive Editor Brian Sozzi to discuss how he grew as a leader after resigning from the top post over a relationship with a subordinate and the situation with Nvidia (NVDA) CEO Jensen Huang.",
-   "title": "Ex-Intel CEO learned after resignation that leaders need 'time to reflect'"
+   "date": "2026-12-09",
+   "link": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO",
+   "source": "Stocktwits",
+   "summary": "The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips.",
+   "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share \u2014 But Bets AI Agents Could Double Its Opportunity"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/article/former-intel-ceo-brian-krzanich-has-a-message-for-nvidias-jensen-huang-after-his-own-scandal-160450371.html",
+   "date": "2026-12-08",
+   "link": "https://www.marketbeat.com/instant-alerts/event-intel-sees-pc-weakness-into-2027-as-server-demand-outruns-supply-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "source": "MarketBeat",
+   "summary": "Intel (NASDAQ:INTC) expects its PC business to remain weak into 2027 while data center demand continues to outpace supply, an executive said during a discussion hosted by Wells Fargo. John Pitzer, Intel\u2019s corporate vice president of global treasury and investor relations, said the company\u2019s third-q",
+   "title": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/technology/ai/articles/intel-intc-bringing-sovereign-ai-211133195.html",
+   "source": "Simply Wall St.",
+   "summary": "Intel (NasdaqGS: INTC) announced a collaboration with Duality Technologies and Red Hat to support customer-controlled sovereign AI deployments. The partners are combining Intel confidential computing and trust services with Duality\u2019s privacy solutions and Red Hat hybrid cloud software for regulated sectors. The architecture is designed so enterprises can keep sensitive AI data and models encrypted and controlled even on external infrastructure using environment verification and post-quantum...",
+   "title": "What Is Intel (INTC) Bringing To Sovereign AI For Regulated Cloud Use?"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
    "source": "Yahoo Finance",
-   "summary": "Some helpful advice to Jensen Huang from a top tech exec that has been there.",
-   "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal"
+   "summary": "Nvidia stock was on pace to snap a four-day losing streak on Tuesday.",
+   "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://www.barrons.com/articles/chip-equipment-makers-stock-839c6bd9?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "The market for wafer fabrication equipment is expected to more than double by 2029.",
-   "title": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says"
+   "date": "2026-12-08",
+   "link": "https://www.cnn.com/2026/12/08/business/video/tom-brady-raiders-bid-vod-hrzn?cid=external-feeds_iluminar_yahoo",
+   "source": "CNN Business",
+   "summary": "When the government owns part of a company, can it still regulate it fairly? On the latest episode of \u201cCNN Breaks It Down,\u201d CNN Senior Reporter Matt Egan explains why the incentives get murky. Go to cnn.com/BreaksItDown to watch.",
+   "title": "\u2018It\u2019s like Tom Brady calling Raiders games\u2019: The conflict in government stock ownership"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
-   "source": "Yahoo Finance",
-   "summary": "Nvidia stock led the chip sector lower on Monday, while Micron also sank on the heels of a downgrade.",
-   "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://www.fool.com/investing/2026/12/07/intel-stock-is-up-48-this-year-is-it-too-late-to-buy/",
-   "source": "Motley Fool",
-   "summary": "Intel shares briefly topped their 2000 dot-com bubble high in June before tumbling back to earth this autumn. Find out whether or not the chip veteran's 2028 manufacturing turnaround makes today's lower valuation a buying opportunity.",
-   "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy?"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/technology/articles/5-most-popular-semiconductor-stocks-201322921.html",
-   "source": "Insider Monkey",
-   "summary": "On December 1, World Semiconductor Trade Statistics projected that global chip sales would grow 44.1% in 2027 to approximately $2.6 trillion. Memory and logic chips are expected to lead that expansion as spending on AI infrastructure continues to support demand for processors, storage and faster connections between servers. That upbeat forecast follows a sharp selloff [\u2026]",
-   "title": "5 Most Popular Semiconductor Stocks Among Hedge Funds Heading Into 2027"
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-4-90-182215167.html",
+   "source": "GuruFocus.com",
+   "summary": "Intel has now fallen 11.8% across two sessions, extending a 44% three-month decline driven by PC weakness and manufacturing constraints.",
+   "title": "Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "b1c283ea3011",
+  "digest": "1771df473310",
   "items": [
    {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html",
-    "plain": "A former Intel chief executive discussed his past resignation and leadership lessons in an interview.",
-    "source": "Yahoo Finance Video",
-    "summary": "Brian Krzanich, the former CEO of Intel (INTC), joins Yahoo Finance Executive Editor Brian Sozzi to discuss how he grew as a leader after resigning from the top post over a relationship with a subordinate and the situation with Nvidia (NVDA) CEO Jensen Huang.",
-    "tag": "neutral",
-    "title": "Ex-Intel CEO learned after resignation that leaders need 'time to reflect'",
-    "why": "This is past personal history rather than current business operations."
+    "date": "2026-12-09",
+    "link": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO",
+    "plain": "Intel worries that Nvidia will take more market share for artificial intelligence server chips, but hopes new software agents will double its future opportunities.",
+    "source": "Stocktwits",
+    "summary": "The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips.",
+    "tag": "mixed",
+    "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share \u2014 But Bets AI Agents Could Double Its Opportunity",
+    "why": "Competition hurts sales, but new technology could bring more revenue."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/article/former-intel-ceo-brian-krzanich-has-a-message-for-nvidias-jensen-huang-after-his-own-scandal-160450371.html",
-    "plain": "A former Intel leader shared advice for the head of another technology company.",
+    "date": "2026-12-08",
+    "link": "https://www.marketbeat.com/instant-alerts/event-intel-sees-pc-weakness-into-2027-as-server-demand-outruns-supply-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
+    "plain": "An Intel executive stated that computer sales will stay weak until 2027, while high demand for data center servers is greater than what they can supply.",
+    "source": "MarketBeat",
+    "summary": "Intel (NASDAQ:INTC) expects its PC business to remain weak into 2027 while data center demand continues to outpace supply, an executive said during a discussion hosted by Wells Fargo. John Pitzer, Intel\u2019s corporate vice president of global treasury and investor relations, said the company\u2019s third-q",
+    "tag": "mixed",
+    "title": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
+    "why": "Weak computer sales hurt business, but high server demand brings income."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/technology/ai/articles/intel-intc-bringing-sovereign-ai-211133195.html",
+    "plain": "Intel teamed up with Duality Technologies and Red Hat to create secure artificial intelligence systems that keep sensitive data encrypted for regulated industries.",
+    "source": "Simply Wall St.",
+    "summary": "Intel (NasdaqGS: INTC) announced a collaboration with Duality Technologies and Red Hat to support customer-controlled sovereign AI deployments. The partners are combining Intel confidential computing and trust services with Duality\u2019s privacy solutions and Red Hat hybrid cloud software for regulated sectors. The architecture is designed so enterprises can keep sensitive AI data and models encrypted and controlled even on external infrastructure using environment verification and post-quantum...",
+    "tag": "good",
+    "title": "What Is Intel (INTC) Bringing To Sovereign AI For Regulated Cloud Use?",
+    "why": "New partnerships and secure products help attract business customers."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
+    "plain": "Nvidia stock experienced a series of losses as political comments were made and chip sector rebounds faded.",
     "source": "Yahoo Finance",
-    "summary": "Some helpful advice to Jensen Huang from a top tech exec that has been there.",
+    "summary": "Nvidia stock was on pace to snap a four-day losing streak on Tuesday.",
     "tag": "neutral",
-    "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal",
-    "why": "Giving advice does not directly change Intel's business results."
+    "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
+    "why": "This news is about another company, not Intel's direct business."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://www.barrons.com/articles/chip-equipment-makers-stock-839c6bd9?siteid=yhoof2&yptr=yahoo",
-    "plain": "An analyst expects the market for equipment that builds computer chips to grow significantly by 2029.",
-    "source": "Barrons.com",
-    "summary": "The market for wafer fabrication equipment is expected to more than double by 2029.",
-    "tag": "good",
-    "title": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
-    "why": "Growing equipment markets support overall chip manufacturing demand."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
-    "plain": "Shares of Nvidia and Micron fell following a downgrade by an analyst.",
-    "source": "Yahoo Finance",
-    "summary": "Nvidia stock led the chip sector lower on Monday, while Micron also sank on the heels of a downgrade.",
+    "date": "2026-12-08",
+    "link": "https://www.cnn.com/2026/12/08/business/video/tom-brady-raiders-bid-vod-hrzn?cid=external-feeds_iluminar_yahoo",
+    "plain": "A news report discussed the conflicts that arise when governments own parts of companies that they also regulate.",
+    "source": "CNN Business",
+    "summary": "When the government owns part of a company, can it still regulate it fairly? On the latest episode of \u201cCNN Breaks It Down,\u201d CNN Senior Reporter Matt Egan explains why the incentives get murky. Go to cnn.com/BreaksItDown to watch.",
     "tag": "neutral",
-    "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
-    "why": "This news is about other companies rather than Intel itself."
+    "title": "\u2018It\u2019s like Tom Brady calling Raiders games\u2019: The conflict in government stock ownership",
+    "why": "It is a general news discussion about government ownership."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://www.fool.com/investing/2026/12/07/intel-stock-is-up-48-this-year-is-it-too-late-to-buy/",
-    "plain": "Intel shares rose forty eight percent this year as people look at its future manufacturing turnaround.",
-    "source": "Motley Fool",
-    "summary": "Intel shares briefly topped their 2000 dot-com bubble high in June before tumbling back to earth this autumn. Find out whether or not the chip veteran's 2028 manufacturing turnaround makes today's lower valuation a buying opportunity.",
-    "tag": "good",
-    "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy?",
-    "why": "A manufacturing turnaround helps improve the company's long-term business strength."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/technology/articles/5-most-popular-semiconductor-stocks-201322921.html",
-    "plain": "Global chip sales are projected to grow strongly in 2027 due to artificial intelligence demand.",
-    "source": "Insider Monkey",
-    "summary": "On December 1, World Semiconductor Trade Statistics projected that global chip sales would grow 44.1% in 2027 to approximately $2.6 trillion. Memory and logic chips are expected to lead that expansion as spending on AI infrastructure continues to support demand for processors, storage and faster connections between servers. That upbeat forecast follows a sharp selloff [\u2026]",
-    "tag": "good",
-    "title": "5 Most Popular Semiconductor Stocks Among Hedge Funds Heading Into 2027",
-    "why": "Higher industry sales create more customer demand for processors."
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-4-90-182215167.html",
+    "plain": "Intel stock fell due to general market drops, adding to previous declines caused by weak computer sales and manufacturing limits.",
+    "source": "GuruFocus.com",
+    "summary": "Intel has now fallen 11.8% across two sessions, extending a 44% three-month decline driven by PC weakness and manufacturing constraints.",
+    "tag": "bad",
+    "title": "Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It",
+    "why": "Manufacturing limits and falling computer sales hurt operations."
    }
   ],
-  "overview": "Recent news discusses past leadership changes at Intel, broad chip industry trends, and market forecasts for manufacturing equipment and global sales."
+  "overview": "Intel faces weak personal computer sales and tough competition in artificial intelligence chips, while high demand for server hardware outpaces their supply."
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "beta": 2.437,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 81100.0,
-  "forward_pe": 31.113522,
+  "forward_pe": 30.951355,
   "high_52w": 142.35,
   "industry": "Semiconductors",
   "long_name": "Intel Corporation",
   "low_52w": 34.95,
-  "market_cap": 295726579712.0,
+  "market_cap": 294185238528.0,
   "profit_margin": -0.20089,
   "quote_type": "EQUITY",
   "revenue": 59891998720.0,

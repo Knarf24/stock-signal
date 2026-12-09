@@ -101,128 +101,128 @@
  },
  "news": [
   {
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-tests-value-menus-061346836.html",
+   "source": "Simply Wall St.",
+   "summary": "McDonald's (MCD) is leaning harder into digital ordering and value, with new budget menus, smart ordering technology, and an expanded delivery partnership arriving just as investors reassess the stock's recent rebound. Recent moves around value menus, ArchIQ, and the Deliverect rollout are hitting as McDonald's stock shows mixed momentum. The share price has gained 11.78% over the past 90 days but remains down 6.57% year to date, while the 5 year total shareholder return of 21.44% points to...",
+   "title": "McDonald's (MCD) Tests Value Menus And Digital Push On An Overvalued Narrative"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.barchart.com/story/news/9197257/my-ambition-is-to-be-our-generations-berkshire-hathaway-chamath-palihapitiyas-4-spac-companies-are-down-as-much-as-99-since-ipo",
+   "source": "Barchart",
+   "summary": "Chamath Palihapitya's SPAC track record has been anything but impressive, despite saying he wants his company to eventually become the next Berkshire Hathaway.",
+   "title": "\u2018My Ambition Is to Be Our Generation\u2019s Berkshire Hathaway\u2019: Chamath Palihapitiya\u2019s 4 SPAC Companies Are Down as Much as 99% Since IPO"
+  },
+  {
    "date": "2026-12-08",
-   "link": "https://www.tikr.com/blog/9-big-funds-bought-slb-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-xm46wmgg",
-   "source": "TIKR",
-   "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 9 bought SLB and 7 sold, and one buyer\u2019s $540 million addition was more than 3x all the selling combined.",
-   "title": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who\u2019s Right?"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bros-74-loyalty-penetration-translate-161500043.html",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-microsoft-mcdonalds-202400043.html",
    "source": "Zacks",
-   "summary": "Dutch Bros is sharpening its loyalty strategy through targeted incentives and beverage-based personalization to boost sales.",
-   "title": "Can BROS' 74% Loyalty Penetration Translate Into Higher Sales?"
+   "summary": "Microsoft's AI and cloud momentum, McDonald's franchise strength and Parker-Hannifin's rising orders headline today's top analyst research reports.",
+   "title": "Top Analyst Reports for Microsoft, McDonald's & Parker-Hannifin"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-archiq-smart-ordering-improve-140700562.html",
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wendys-breakfast-reset-unlock-200m-173200575.html",
    "source": "Zacks",
-   "summary": "MCD is expanding ArchIQ smart ordering tests across the United States and Australia to improve restaurant efficiency, order execution and the customer experience.",
-   "title": "Can McDonald's ArchIQ Smart Ordering Improve Restaurant Efficiency?"
+   "summary": "WEN is making breakfast optional across its U.S. network, eyeing up to $200 million in restaurant-level EBITDA by shifting focus to stronger dayparts.",
+   "title": "Can Wendy's Breakfast Reset Unlock $200M in Restaurant EBITDA?"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://uk.finance.yahoo.com/news/accenture-us-boss-sacked-over-134030664.html",
-   "source": "The Telegraph",
-   "summary": "Accenture has sacked its US chief executive after discovering he had a relationship with an employee.",
-   "title": "Accenture US boss sacked over relationship with employee"
+   "date": "2026-12-08",
+   "link": "https://www.trefis.com/stock/mcd/articles/632118/is-mcdonalds-stock-a-good-fit-for-your-portfolio-risk/2026-12-08",
+   "source": "Trefis",
+   "summary": "For questions about this article or underlying research, email help@trefis.com.",
+   "title": "Is McDonald's Stock a Good Fit For Your Portfolio Risk?"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://www.telegraph.co.uk/business/2026/12/07/accenture-us-boss-sacked-over-relationship-with-employee/",
-   "source": "The Telegraph",
-   "summary": "Accenture has sacked its US chief executive after discovering he had a relationship with an employee.",
-   "title": "Accenture US boss sacked over relationship with employee"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://www.packaging-gateway.com/news/eppa-president-antonio-amato/",
-   "source": "Packaging Gateway",
-   "summary": "Amato will support EPPA\u2019s work on contribution of paper-based packaging to Europe\u2019s circular economy.",
-   "title": "EPPA elects Antonio D\u2019Amato as new president"
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-rallies-12-3-months-132800717.html",
+   "source": "Zacks",
+   "summary": "MCD has gained 12.1% in three months, but its discounted valuation, earnings outlook and growth initiatives must be weighed against inflation and sales challenges.",
+   "title": "McDonald's Rallies 12% in 3 Months: Does Valuation Offer Upside?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "4b4a5ad5f3c5",
+  "digest": "249e81163266",
   "items": [
    {
-    "date": "2026-12-08",
-    "link": "https://www.tikr.com/blog/9-big-funds-bought-slb-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-xm46wmgg",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 9 bought SLB and 7 sold, and one buyer\u2019s $540 million addition was more than 3x all the selling combined.",
-    "tag": "neutral",
-    "title": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who\u2019s Right?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bros-74-loyalty-penetration-translate-161500043.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "Dutch Bros is sharpening its loyalty strategy through targeted incentives and beverage-based personalization to boost sales.",
-    "tag": "neutral",
-    "title": "Can BROS' 74% Loyalty Penetration Translate Into Higher Sales?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-archiq-smart-ordering-improve-140700562.html",
-    "plain": "McDonald's is testing a new smart ordering technology in the United States and Australia to make restaurants faster and improve orders.",
-    "source": "Zacks",
-    "summary": "MCD is expanding ArchIQ smart ordering tests across the United States and Australia to improve restaurant efficiency, order execution and the customer experience.",
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-tests-value-menus-061346836.html",
+    "plain": "McDonalds is testing new budget menus, smart ordering technology, and expanding delivery partnerships to attract customers.",
+    "source": "Simply Wall St.",
+    "summary": "McDonald's (MCD) is leaning harder into digital ordering and value, with new budget menus, smart ordering technology, and an expanded delivery partnership arriving just as investors reassess the stock's recent rebound. Recent moves around value menus, ArchIQ, and the Deliverect rollout are hitting as McDonald's stock shows mixed momentum. The share price has gained 11.78% over the past 90 days but remains down 6.57% year to date, while the 5 year total shareholder return of 21.44% points to...",
     "tag": "good",
-    "title": "Can McDonald's ArchIQ Smart Ordering Improve Restaurant Efficiency?",
-    "why": "It helps the restaurants run faster and keeps customers happy."
+    "title": "McDonald's (MCD) Tests Value Menus And Digital Push On An Overvalued Narrative",
+    "why": "New budget menus and better technology can attract more paying customers."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://uk.finance.yahoo.com/news/accenture-us-boss-sacked-over-134030664.html",
-    "plain": "",
-    "source": "The Telegraph",
-    "summary": "Accenture has sacked its US chief executive after discovering he had a relationship with an employee.",
+    "date": "2026-12-09",
+    "link": "https://www.barchart.com/story/news/9197257/my-ambition-is-to-be-our-generations-berkshire-hathaway-chamath-palihapitiyas-4-spac-companies-are-down-as-much-as-99-since-ipo",
+    "plain": "An investors company led by Chamath Palihapitya saw its stock values drop significantly since going public.",
+    "source": "Barchart",
+    "summary": "Chamath Palihapitya's SPAC track record has been anything but impressive, despite saying he wants his company to eventually become the next Berkshire Hathaway.",
     "tag": "neutral",
-    "title": "Accenture US boss sacked over relationship with employee",
-    "why": ""
+    "title": "\u2018My Ambition Is to Be Our Generation\u2019s Berkshire Hathaway\u2019: Chamath Palihapitiya\u2019s 4 SPAC Companies Are Down as Much as 99% Since IPO",
+    "why": "This is about a different person and company, not McDonalds."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://www.telegraph.co.uk/business/2026/12/07/accenture-us-boss-sacked-over-relationship-with-employee/",
-    "plain": "",
-    "source": "The Telegraph",
-    "summary": "Accenture has sacked its US chief executive after discovering he had a relationship with an employee.",
-    "tag": "neutral",
-    "title": "Accenture US boss sacked over relationship with employee",
-    "why": ""
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-microsoft-mcdonalds-202400043.html",
+    "plain": "Analysts highlighted the strength of McDonalds business run through independent owners.",
+    "source": "Zacks",
+    "summary": "Microsoft's AI and cloud momentum, McDonald's franchise strength and Parker-Hannifin's rising orders headline today's top analyst research reports.",
+    "tag": "good",
+    "title": "Top Analyst Reports for Microsoft, McDonald's & Parker-Hannifin",
+    "why": "Strong independent restaurant owners help keep the brand stable and successful."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://www.packaging-gateway.com/news/eppa-president-antonio-amato/",
-    "plain": "",
-    "source": "Packaging Gateway",
-    "summary": "Amato will support EPPA\u2019s work on contribution of paper-based packaging to Europe\u2019s circular economy.",
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/wendys-breakfast-reset-unlock-200m-173200575.html",
+    "plain": "A competing restaurant chain named Wendys is making breakfast optional to improve its earnings.",
+    "source": "Zacks",
+    "summary": "WEN is making breakfast optional across its U.S. network, eyeing up to $200 million in restaurant-level EBITDA by shifting focus to stronger dayparts.",
     "tag": "neutral",
-    "title": "EPPA elects Antonio D\u2019Amato as new president",
-    "why": ""
+    "title": "Can Wendy's Breakfast Reset Unlock $200M in Restaurant EBITDA?",
+    "why": "This is news about a competitor, not about McDonalds itself."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.trefis.com/stock/mcd/articles/632118/is-mcdonalds-stock-a-good-fit-for-your-portfolio-risk/2026-12-08",
+    "plain": "An article questioned whether McDonalds stock fits certain portfolio risk levels.",
+    "source": "Trefis",
+    "summary": "For questions about this article or underlying research, email help@trefis.com.",
+    "tag": "neutral",
+    "title": "Is McDonald's Stock a Good Fit For Your Portfolio Risk?",
+    "why": "It is just contact information for a website article with no business news."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-rallies-12-3-months-132800717.html",
+    "plain": "McDonalds stock price rose over three months, but the company still faces inflation and sales challenges.",
+    "source": "Zacks",
+    "summary": "MCD has gained 12.1% in three months, but its discounted valuation, earnings outlook and growth initiatives must be weighed against inflation and sales challenges.",
+    "tag": "mixed",
+    "title": "McDonald's Rallies 12% in 3 Months: Does Valuation Offer Upside?",
+    "why": "Growth initiatives help business, but inflation and sales challenges hurt it."
    }
   ],
-  "overview": "McDonald's is testing a new smart ordering system to make restaurants faster and improve the customer experience."
+  "overview": "McDonalds is trying out new budget menus, digital ordering tools, and delivery partnerships while analysts highlight its strong franchise business."
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "beta": 0.399,
   "city": "Chicago",
   "country": "United States",
   "employees": 150000.0,
-  "forward_pe": 20.82269,
+  "forward_pe": 20.769913,
   "high_52w": 341.75,
   "industry": "Restaurants",
   "long_name": "McDonald's Corporation",
   "low_52w": 229.2,
-  "market_cap": 200492285952.0,
-  "pe": 22.473892,
+  "market_cap": 199984119808.0,
+  "pe": 22.470263,
   "profit_margin": 0.32377,
   "quote_type": "EQUITY",
   "revenue": 27782000640.0,

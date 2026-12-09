@@ -103,127 +103,127 @@
  "news": [
   {
    "date": "2026-12-08",
-   "link": "https://www.thestreet.com/retail/total-wine-warns-customers-could-lose-access-to-popular-drinks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-reasonable-99-run-220858667.html",
+   "source": "Simply Wall St.",
+   "summary": "Target has just delivered a powerful share price run, which puts a spotlight on a simple question for anyone looking at the stock today. Are the cash flows the retailer is expected to produce strong enough and reliable enough to make the current price of US$178.70 look sensible? The share price has returned 98.7% over the past year, which puts a lot of weight on whether the underlying cash generation can keep backing that kind of move. Target has agreed to pay US$13.25m and cut plastic in...",
+   "title": "Is Target (TGT) Reasonable After Its 99% Run And $13M Settlement?"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://247wallst.com/investing/2026/12/08/retail-stock-rally-could-end-as-shoppers-pull-back-on-credit-cards-heading-into-the-holidays/",
+   "source": "24/7 Wall St.",
+   "summary": "Credit card balances shrank just as the holiday shopping season hit full swing, and one retail fund slipped on the news. Meanwhile, a few giant chains keep climbing, so what does the split reveal about who wins when shoppers borrow less?",
+   "title": "Retail Stock Rally Could End as Shoppers Pull Back on Credit Cards Heading Into the Holidays"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/economy/article/private-markets-are-open-to-401ks-what-it-means-for-your-retirement-savings-200116449.html",
+   "source": "Yahoo Finance",
+   "summary": "Last year, President Trump signed an executive order that opened the doors for 401(k) retirement investors to invest their savings in private assets.",
+   "title": "Private markets are open to 401(k)s: What it means for your retirement savings"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://www.thestreet.com/retail/justin-bieber-skylrk-earbuds-target-launch",
    "source": "TheStreet",
-   "summary": "The national liquor retailer is facing a Dec. 11 deadline that threatens its fastest-growing beverage category.",
-   "title": "Total Wine warns customers could lose access to popular drinks"
+   "summary": "Target shoppers are scrambling to get Justin Bieber\u2019s $25 SKYLRK earbuds as the highly anticipated launch sparks a frenzy and products sell out.",
+   "title": "Justin Bieber\u2019s $25 SKYLRK earbuds fuel chaos at Target"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://www.thestreet.com/retail/ulta-beauty-nfl-partnership-target-split",
-   "source": "TheStreet",
-   "summary": "Ulta Beauty\u2019s surprise move beyond traditional retail could introduce its brand to millions of new consumers.",
-   "title": "Ulta Beauty strikes major partnership after Target breakup"
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-could-14-overvalued-151200786.html",
+   "source": "Simply Wall St.",
+   "summary": "Target (TGT) just deepened its coffee and beverage assortment by adding Lavazza\u2019s Tabl\u00ec espresso system across Target.com and select Super Targets, while preparing for a nationwide Nixie zero sugar soda rollout in early 2027. Investors have been bidding Target higher on this steady drumbeat of coffee, soda and beauty partnerships. The share price has returned 12.81% over the past 30 days and 77.79% year to date, while the 1 year total shareholder return sits at 98.70%. This points to strong...",
+   "title": "Target (TGT) Could Be 14% Overvalued On Its Apparel Reset Narrative"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/best-buy-online-sales-gain-151600235.html",
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/technology/ai/articles/target-gain-early-ground-rise-151100216.html",
    "source": "Zacks",
-   "summary": "BBY's digital momentum builds as Marketplace expansion, international sellers and broader product selection support online sales growth.",
-   "title": "Best Buy Online Sales Gain Momentum as Marketplace Reach Expands"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-sustain-strong-e-commerce-134600205.html",
-   "source": "Zacks",
-   "summary": "Walmart's e-commerce growth gains momentum as faster deliveries, marketplace expansion and AI-powered shopping drive customer engagement ahead of fiscal 2028.",
-   "title": "Can Walmart Sustain Its Strong E-commerce Growth in Fiscal 2028?"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/costco-stock-faces-major-wall-112504791.html",
-   "source": "GuruFocus.com",
-   "summary": "Strong sales growth faces a valuation test ahead of quarterly earnings.",
-   "title": "Costco stock faces a major Wall Street test ahead of earnings"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://wwd.com/beauty-industry-news/color-cosmetics/jane-iredale-launch-target-beauty-studio-1239481438/",
-   "source": "WWD",
-   "summary": "The brand enters Target Beauty Studio with 100 stock keeping units, marking its first major retail partnership, while maintaining its professional channel roots.",
-   "title": "Jane Iredale to Launch at Target Beauty Studio"
+   "summary": "Target is tapping AI-powered platforms and its proprietary shopping assistant to gain an early foothold in agentic commerce as consumer shopping habits evolve.",
+   "title": "Can Target Gain Early Ground in the Rise of Agentic Commerce?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "930ca9e34c0e",
+  "digest": "6bc1484a3a52",
   "items": [
    {
     "date": "2026-12-08",
-    "link": "https://www.thestreet.com/retail/total-wine-warns-customers-could-lose-access-to-popular-drinks",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "The national liquor retailer is facing a Dec. 11 deadline that threatens its fastest-growing beverage category.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-reasonable-99-run-220858667.html",
+    "plain": "Target faced a thirteen million dollar legal settlement while its stock price went up.",
+    "source": "Simply Wall St.",
+    "summary": "Target has just delivered a powerful share price run, which puts a spotlight on a simple question for anyone looking at the stock today. Are the cash flows the retailer is expected to produce strong enough and reliable enough to make the current price of US$178.70 look sensible? The share price has returned 98.7% over the past year, which puts a lot of weight on whether the underlying cash generation can keep backing that kind of move. Target has agreed to pay US$13.25m and cut plastic in...",
     "tag": "bad",
-    "title": "Total Wine warns customers could lose access to popular drinks",
-    "why": ""
+    "title": "Is Target (TGT) Reasonable After Its 99% Run And $13M Settlement?",
+    "why": "Settlements cost money and hurt overall business profits."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://www.thestreet.com/retail/ulta-beauty-nfl-partnership-target-split",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "Ulta Beauty\u2019s surprise move beyond traditional retail could introduce its brand to millions of new consumers.",
-    "tag": "good",
-    "title": "Ulta Beauty strikes major partnership after Target breakup",
-    "why": ""
+    "date": "2026-12-08",
+    "link": "https://247wallst.com/investing/2026/12/08/retail-stock-rally-could-end-as-shoppers-pull-back-on-credit-cards-heading-into-the-holidays/",
+    "plain": "Shoppers are using credit cards less during the holiday shopping season.",
+    "source": "24/7 Wall St.",
+    "summary": "Credit card balances shrank just as the holiday shopping season hit full swing, and one retail fund slipped on the news. Meanwhile, a few giant chains keep climbing, so what does the split reveal about who wins when shoppers borrow less?",
+    "tag": "bad",
+    "title": "Retail Stock Rally Could End as Shoppers Pull Back on Credit Cards Heading Into the Holidays",
+    "why": "Lower credit card use can mean people are spending less money."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/best-buy-online-sales-gain-151600235.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "BBY's digital momentum builds as Marketplace expansion, international sellers and broader product selection support online sales growth.",
-    "tag": "good",
-    "title": "Best Buy Online Sales Gain Momentum as Marketplace Reach Expands",
-    "why": ""
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-sustain-strong-e-commerce-134600205.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "Walmart's e-commerce growth gains momentum as faster deliveries, marketplace expansion and AI-powered shopping drive customer engagement ahead of fiscal 2028.",
-    "tag": "good",
-    "title": "Can Walmart Sustain Its Strong E-commerce Growth in Fiscal 2028?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-stock-faces-major-wall-112504791.html",
-    "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "Strong sales growth faces a valuation test ahead of quarterly earnings.",
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/economy/article/private-markets-are-open-to-401ks-what-it-means-for-your-retirement-savings-200116449.html",
+    "plain": "Retirement savings accounts like four hundred one k plans can now invest in private markets.",
+    "source": "Yahoo Finance",
+    "summary": "Last year, President Trump signed an executive order that opened the doors for 401(k) retirement investors to invest their savings in private assets.",
     "tag": "neutral",
-    "title": "Costco stock faces a major Wall Street test ahead of earnings",
-    "why": ""
+    "title": "Private markets are open to 401(k)s: What it means for your retirement savings",
+    "why": "This is a general retirement rule change not specific to Target."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://wwd.com/beauty-industry-news/color-cosmetics/jane-iredale-launch-target-beauty-studio-1239481438/",
-    "plain": "Jane Iredale is launching products at Target Beauty Studio with one hundred items.",
-    "source": "WWD",
-    "summary": "The brand enters Target Beauty Studio with 100 stock keeping units, marking its first major retail partnership, while maintaining its professional channel roots.",
+    "date": "2026-12-08",
+    "link": "https://www.thestreet.com/retail/justin-bieber-skylrk-earbuds-target-launch",
+    "plain": "Justin Bieber's twenty five dollar earbuds caused chaos at Target as products quickly sold out.",
+    "source": "TheStreet",
+    "summary": "Target shoppers are scrambling to get Justin Bieber\u2019s $25 SKYLRK earbuds as the highly anticipated launch sparks a frenzy and products sell out.",
     "tag": "good",
-    "title": "Jane Iredale to Launch at Target Beauty Studio",
-    "why": "New beauty brands attract more shoppers to buy products."
+    "title": "Justin Bieber\u2019s $25 SKYLRK earbuds fuel chaos at Target",
+    "why": "High demand and fast sales bring in more customer traffic and money."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-could-14-overvalued-151200786.html",
+    "plain": "Target added new coffee systems and drinks while working on an apparel reset.",
+    "source": "Simply Wall St.",
+    "summary": "Target (TGT) just deepened its coffee and beverage assortment by adding Lavazza\u2019s Tabl\u00ec espresso system across Target.com and select Super Targets, while preparing for a nationwide Nixie zero sugar soda rollout in early 2027. Investors have been bidding Target higher on this steady drumbeat of coffee, soda and beauty partnerships. The share price has returned 12.81% over the past 30 days and 77.79% year to date, while the 1 year total shareholder return sits at 98.70%. This points to strong...",
+    "tag": "good",
+    "title": "Target (TGT) Could Be 14% Overvalued On Its Apparel Reset Narrative",
+    "why": "New food and clothing items attract more shoppers to buy things."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/technology/ai/articles/target-gain-early-ground-rise-151100216.html",
+    "plain": "Target is using artificial intelligence tools to help customers shop online.",
+    "source": "Zacks",
+    "summary": "Target is tapping AI-powered platforms and its proprietary shopping assistant to gain an early foothold in agentic commerce as consumer shopping habits evolve.",
+    "tag": "good",
+    "title": "Can Target Gain Early Ground in the Rise of Agentic Commerce?",
+    "why": "New technology makes shopping easier and helps attract digital buyers."
    }
   ],
-  "overview": "Recent news highlights store partnerships and expanding beauty selections at Target."
+  "overview": "Recent news shows Target dealing with legal settlements, a popular celebrity product launch, and new partnerships in drinks and clothing."
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "beta": 0.883,
   "city": "Minneapolis",
   "country": "United States",
   "employees": 400000.0,
-  "forward_pe": 18.291773,
+  "forward_pe": 17.777924,
   "high_52w": 180.86,
   "industry": "Discount Stores",
   "long_name": "Target Corporation",
-  "low_52w": 90.9,
-  "market_cap": 80905019392.0,
-  "pe": 16.607805,
+  "low_52w": 92.31,
+  "market_cap": 78632255488.0,
+  "pe": 16.141262,
   "profit_margin": 0.04488,
   "quote_type": "EQUITY",
   "revenue": 109501997056.0,

@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-08",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/08/moderna-vs-vertex-pharmaceuticals-which-pharmaceutical-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Vertex earns profits from a dominant cystic fibrosis franchise, while Moderna is still losing money as it chases cancer and rare disease programs.",
+   "title": "Moderna vs. Vertex Pharmaceuticals: Which Pharmaceutical Stock Is a Better Buy for 2027?"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://www.barrons.com/articles/jnj-stock-medtech-pharma-growth-9f42c901?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Johnson & Johnson targets $100 billion in pharmaceutical sales by 2032, while deal dilution and talc settlement costs weigh on its near-term profit outlook.",
+   "title": "Inside J&J\u2019s Investor Day: Growing Pains, Robots, and a $100 Billion Pharma Business"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/healthcare/articles/oncology-obesity-pipeline-key-pfizers-135200000.html",
+   "source": "Zacks",
+   "summary": "Pfizer's expanding oncology and obesity pipeline could unlock new blockbuster opportunities and help offset patent-related revenue erosion.",
+   "title": "Oncology and Obesity Pipeline Key to Pfizer's Growth Revival"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://247wallst.com/investing/2026/12/08/eli-lilly-stock-the-100-billion-question-every-investor-should-be-asking/",
+   "source": "24/7 Wall St.",
+   "summary": "Lilly's stock has surged all year on a breakthrough weight-loss trial, yet shrinking drug prices and one-time gains threaten the story. Can prescription volume keep outrunning the erosion, and will 2027 deliver the revenue milestone Wall Street is betting on?",
+   "title": "Eli Lilly Stock: The $100 Billion Question Every Investor Should Be Asking"
+  },
+  {
    "date": "2026-12-06",
    "link": "https://247wallst.com/investing/2026/12/06/4-healthcare-dividend-stocks-for-the-week-ahead/",
    "source": "24/7 Wall St.",
@@ -113,116 +141,88 @@
    "source": "TIKR",
    "summary": "Key TakeawaysThe FDA has launched a review of mRNA safety and quality standards, starting with COVID-19 vaccines, just weeks before Moderna and Merck plan to file their melanoma vaccine, intismeran. At 45x forward sales, the review is a real risk for Moderna, even if the cancer vaccine\u2019s path to approval holds up.",
    "title": "Warning for Moderna: Trump\u2019s FDA Launches a Review of mRNA Standards as It Prepares a Melanoma Vaccine Filing"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "https://www.tikr.com/blog/how-many-shares-of-gilead-sciences-merck-or-amgen-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261205-gj854698",
-   "source": "TIKR",
-   "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 3,659 shares of Gilead Sciences, 3,410 shares of Merck or 1,191 shares of Amgen. Merck costs the least, about $492,900, but its dividend took 66% of free cash flow over the twelve months to Sept.",
-   "title": "How Many Shares of Gilead Sciences, Merck or Amgen Pay $1,000 a Month in Dividends?"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "https://finance.yahoo.com/healthcare/articles/did-phase-3-melanoma-vaccine-141113135.html",
-   "source": "Simply Wall St.",
-   "summary": "Moderna reported positive Phase 3 results for intismeran, its individualized melanoma vaccine with Merck, raised its 2026 revenue growth outlook to 15% to 25%, and outlined progress across rare-disease and flu vaccine programs after these updates were discussed around early December 2026. In the same period, Deutsche Bank downgraded Moderna to Sell even as the company prepared a regulatory filing for intismeran and positioned its Marlborough facility as a planned global supply hub,...",
-   "title": "Did Phase 3 Melanoma Vaccine Data Just Shift Moderna's (MRNA) Investment Narrative?"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "https://247wallst.com/investing/2026/12/05/modernas-president-just-sold-220-million-of-stock-in-a-single-day/",
-   "source": "24/7 Wall St.",
-   "summary": "A nine-figure insider sale after a 759% rally looks like a flashing warning light. One footnote in the Form 4 changes how that sale should be read, and it points investors toward a different concern about Moderna.",
-   "title": "Moderna\u2019s President Just Sold $220 Million of Stock in a Single Day"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "https://finance.yahoo.com/healthcare/articles/5-most-popular-glp-1-125718684.html",
-   "source": "Insider Monkey",
-   "summary": "The U.S. weight-loss drug market gained two oral GLP-1 options in 2026. The first reached patients in January after its FDA approval in late December, and the FDA cleared the second in April. Pills give patients who would rather avoid injections another way to start treatment. For drugmakers, the question heading into 2027 is how [\u2026]",
-   "title": "5 Most Popular GLP-1 and Weight Loss Drug Stocks Among Hedge Funds Heading Into 2027"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "61eddef48a9c",
+  "digest": "d6107ad4cf9f",
   "items": [
+   {
+    "date": "2026-12-08",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/08/moderna-vs-vertex-pharmaceuticals-which-pharmaceutical-stock-is-a-better-buy-for-2027/",
+    "plain": "An article compares Moderna and Vertex Pharmaceuticals to see which business is stronger for the future.",
+    "source": "Motley Fool",
+    "summary": "Vertex earns profits from a dominant cystic fibrosis franchise, while Moderna is still losing money as it chases cancer and rare disease programs.",
+    "tag": "neutral",
+    "title": "Moderna vs. Vertex Pharmaceuticals: Which Pharmaceutical Stock Is a Better Buy for 2027?",
+    "why": "It is an opinion piece about other companies, not Merck."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.barrons.com/articles/jnj-stock-medtech-pharma-growth-9f42c901?siteid=yhoof2&yptr=yahoo",
+    "plain": "Johnson & Johnson aims for high sales goals while dealing with legal settlement costs.",
+    "source": "Barrons.com",
+    "summary": "Johnson & Johnson targets $100 billion in pharmaceutical sales by 2032, while deal dilution and talc settlement costs weigh on its near-term profit outlook.",
+    "tag": "neutral",
+    "title": "Inside J&J\u2019s Investor Day: Growing Pains, Robots, and a $100 Billion Pharma Business",
+    "why": "This news is about Johnson & Johnson, not Merck."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/healthcare/articles/oncology-obesity-pipeline-key-pfizers-135200000.html",
+    "plain": "Pfizer is working on new cancer and obesity treatments to replace money lost from older drugs.",
+    "source": "Zacks",
+    "summary": "Pfizer's expanding oncology and obesity pipeline could unlock new blockbuster opportunities and help offset patent-related revenue erosion.",
+    "tag": "neutral",
+    "title": "Oncology and Obesity Pipeline Key to Pfizer's Growth Revival",
+    "why": "This report discusses Pfizer's business plans."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://247wallst.com/investing/2026/12/08/eli-lilly-stock-the-100-billion-question-every-investor-should-be-asking/",
+    "plain": "Eli Lilly's weight loss drugs are growing popular, but falling prices pose a challenge.",
+    "source": "24/7 Wall St.",
+    "summary": "Lilly's stock has surged all year on a breakthrough weight-loss trial, yet shrinking drug prices and one-time gains threaten the story. Can prescription volume keep outrunning the erosion, and will 2027 deliver the revenue milestone Wall Street is betting on?",
+    "tag": "neutral",
+    "title": "Eli Lilly Stock: The $100 Billion Question Every Investor Should Be Asking",
+    "why": "The story is about Eli Lilly's products."
+   },
    {
     "date": "2026-12-06",
     "link": "https://247wallst.com/investing/2026/12/06/4-healthcare-dividend-stocks-for-the-week-ahead/",
-    "plain": "A drugmaker faces the slow fade of its biggest product.",
+    "plain": "A drugmaker faces a slow drop in sales for its biggest product.",
     "source": "24/7 Wall St.",
     "summary": "One insurer is sliding after a Wall Street downgrade, while a drugmaker faces the slow fade of its biggest franchise. Four healthcare payers each have a payout date circled on the calendar, and only some have the cash flow to back it up.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "4 Healthcare Dividend Stocks for the Week Ahead",
-    "why": "Losing sales from a top product hurts future revenue."
+    "why": "The headline does not name Merck directly."
    },
    {
     "date": "2026-12-06",
     "link": "https://www.tikr.com/blog/warning-for-moderna-trumps-fda-launches-a-review-of-mrna-standards-as-it-prepares-a-melanoma-vaccine-filing?ref=yahoofinance&tlnk=yf-261206-qwfcxx7p",
-    "plain": "The health agency is reviewing safety rules for mRNA products just as Merck and Moderna prepare to file for a skin cancer vaccine approval.",
+    "plain": "The health agency is reviewing safety rules for mRNA products just as Merck and Moderna prepare to file for a skin cancer vaccine.",
     "source": "TIKR",
     "summary": "Key TakeawaysThe FDA has launched a review of mRNA safety and quality standards, starting with COVID-19 vaccines, just weeks before Moderna and Merck plan to file their melanoma vaccine, intismeran. At 45x forward sales, the review is a real risk for Moderna, even if the cancer vaccine\u2019s path to approval holds up.",
     "tag": "mixed",
     "title": "Warning for Moderna: Trump\u2019s FDA Launches a Review of mRNA Standards as It Prepares a Melanoma Vaccine Filing",
-    "why": "Stricter rules could delay approval, but the vaccine path remains open."
-   },
-   {
-    "date": "2026-12-05",
-    "link": "https://www.tikr.com/blog/how-many-shares-of-gilead-sciences-merck-or-amgen-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261205-gj854698",
-    "plain": "Merck spent a large portion of its cash flow on regular shareholder cash payments.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 3,659 shares of Gilead Sciences, 3,410 shares of Merck or 1,191 shares of Amgen. Merck costs the least, about $492,900, but its dividend took 66% of free cash flow over the twelve months to Sept.",
-    "tag": "neutral",
-    "title": "How Many Shares of Gilead Sciences, Merck or Amgen Pay $1,000 a Month in Dividends?",
-    "why": "Using cash for payouts leaves less money for other business needs."
-   },
-   {
-    "date": "2026-12-05",
-    "link": "https://finance.yahoo.com/healthcare/articles/did-phase-3-melanoma-vaccine-141113135.html",
-    "plain": "Merck and its partner shared strong late-stage study results for their skin cancer vaccine.",
-    "source": "Simply Wall St.",
-    "summary": "Moderna reported positive Phase 3 results for intismeran, its individualized melanoma vaccine with Merck, raised its 2026 revenue growth outlook to 15% to 25%, and outlined progress across rare-disease and flu vaccine programs after these updates were discussed around early December 2026. In the same period, Deutsche Bank downgraded Moderna to Sell even as the company prepared a regulatory filing for intismeran and positioned its Marlborough facility as a planned global supply hub,...",
-    "tag": "good",
-    "title": "Did Phase 3 Melanoma Vaccine Data Just Shift Moderna's (MRNA) Investment Narrative?",
-    "why": "Successful study results bring a new medical product closer to market."
-   },
-   {
-    "date": "2026-12-05",
-    "link": "https://247wallst.com/investing/2026/12/05/modernas-president-just-sold-220-million-of-stock-in-a-single-day/",
-    "plain": "A company executive sold a large amount of company stock in one day.",
-    "source": "24/7 Wall St.",
-    "summary": "A nine-figure insider sale after a 759% rally looks like a flashing warning light. One footnote in the Form 4 changes how that sale should be read, and it points investors toward a different concern about Moderna.",
-    "tag": "neutral",
-    "title": "Moderna\u2019s President Just Sold $220 Million of Stock in a Single Day",
-    "why": "Insider stock sales happen for personal financial reasons without changing operations."
-   },
-   {
-    "date": "2026-12-05",
-    "link": "https://finance.yahoo.com/healthcare/articles/5-most-popular-glp-1-125718684.html",
-    "plain": "New pill options for weight loss reached patients after health agency approvals.",
-    "source": "Insider Monkey",
-    "summary": "The U.S. weight-loss drug market gained two oral GLP-1 options in 2026. The first reached patients in January after its FDA approval in late December, and the FDA cleared the second in April. Pills give patients who would rather avoid injections another way to start treatment. For drugmakers, the question heading into 2027 is how [\u2026]",
-    "tag": "neutral",
-    "title": "5 Most Popular GLP-1 and Weight Loss Drug Stocks Among Hedge Funds Heading Into 2027",
-    "why": "New competitor products enter the broader market for medical treatments."
+    "why": "New safety reviews could create hurdles for launching the skin cancer vaccine."
    }
   ],
-  "overview": "Recent news shows Merck working on a new skin cancer vaccine with partner Moderna, while facing questions about cash used to pay shareholder rewards."
+  "overview": "Recent news focuses on other drug companies and upcoming safety reviews that could impact new medical treatments."
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "beta": 0.14,
   "city": "Rahway",
   "country": "United States",
   "employees": 73000.0,
-  "forward_pe": 15.956552,
+  "forward_pe": 16.061966,
   "high_52w": 156.92,
   "industry": "Drug Manufacturers - General",
   "long_name": "Merck & Co., Inc.",
   "low_52w": 96.06,
-  "market_cap": 352653410304.0,
-  "pe": 144.49495,
+  "market_cap": 354625617920.0,
+  "pe": 143.85,
   "profit_margin": 0.03641,
   "quote_type": "EQUITY",
   "revenue": 67377999872.0,

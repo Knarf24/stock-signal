@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-07",
-   "link": "https://www.thestreet.com/travel/goldman-sachs-buy-rating-allegiant-airline-investors",
-   "source": "TheStreet",
-   "summary": "The investment bank reinstated a Buy rating for the airline and travel company.",
-   "title": "Goldman Sachs sends strong signal to Allegiant stock investors"
+   "date": "2026-12-09",
+   "link": "https://investorshub.advfn.com/market-news/article/41500/wall-street-defensive-stocks-fed-rate-hikes-2027",
+   "source": "InvestorsHub",
+   "summary": "Wall Street turns defensive as further Fed rate hikes loomKey highlights Goldman Sachs prime brokerage data suggests institutional investor positioning is approaching levels rarely seen over the past five years. Healthcare, utilities and consumer staples continue to demonstrate relative strength, while technology stocks show limited signs of recovery.",
+   "title": "Wall Street turns defensive as further Fed rate hikes loom"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/technology/articles/blue-origin-takes-10-billion-173142082.html",
-   "source": "GuruFocus.com",
-   "summary": "Bezos' rocket company raised more than $10 billion from outside backers for the first time",
-   "title": "Blue Origin Takes $10 Billion From Outsiders to Chase SpaceX"
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-investors-want-brian-moynihan-193007204.html",
+   "source": "Benzinga",
+   "summary": "Quick Read Bank of America shares have significantly underperformed major Wall Street rivals, falling 14.2% this year while JPMorgan, Goldman Sachs and Morgan Stanley have posted stronger gains. The gap has some shareholders questioning whether CEO Brian Moynihan should step...",
+   "title": "Why Some Investors Want Brian Moynihan Out as Bank of America Stock Lags Top Peers"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://247wallst.com/investing/2026/12/07/dow-jones-today-what-investors-should-watch-in-noontime-trading/",
+   "date": "2026-12-08",
+   "link": "https://www.marketbeat.com/instant-alerts/event-goldman-sachs-raises-alternatives-fundraising-target-to-150-billion-cites-strong-deal-backlog-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "source": "MarketBeat",
+   "summary": "The Goldman Sachs Group (NYSE:GS) is heading into 2027 with a constructive outlook, a strong investment banking backlog and a higher fundraising target for its alternatives business, Chief Financial Officer Denis Coleman said at the firm\u2019s annual Financial Services Conference. Coleman said Goldman",
+   "title": "Goldman Sachs Raises Alternatives Fundraising Target to $150 Billion, Cites Strong Deal Backlog"
+  },
+  {
+   "date": "2026-12-08",
+   "link": "https://247wallst.com/investing/2026/12/08/bezos-blue-origin-is-now-worth-over-140-billion-and-amazon-and-nvidia-just-bought-in/",
    "source": "24/7 Wall St.",
-   "summary": "An AI selloff is rattling Wall Street, yet the Dow is bending far less than the Nasdaq. A surprise jobs miss, a looming Fed decision, and one overlooked portfolio blind spot could change how safe your blue chips really are.",
-   "title": "Dow Jones Today: What Investors Should Watch in Noontime Trading"
+   "summary": "Amazon now owns a piece of the rocket company it relies on, and that company answers to Amazon's own founder. With its launch vehicle still grounded, the real question is what shareholders actually got for the bet.",
+   "title": "Bezos\u2019 Blue Origin Is Now Worth Over $140 Billion, and Amazon and Nvidia Just Bought In"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-flags-major-risk-142846190.html",
-   "source": "GuruFocus.com",
-   "summary": "Wall Street's most powerful growth engine could lose momentum.",
-   "title": "Goldman Sachs Flags Major Risk for Stock Market Investors"
+   "date": "2026-12-08",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/08/goldman-sachs-vs-jpmorgan-chase-which-financial-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Goldman's institutional focus and JPMorgan's sprawling consumer footprint pull in opposite directions, and their valuation gap may tip the scales.",
+   "title": "Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027?"
   },
   {
-   "date": "2026-12-07",
-   "link": "https://247wallst.com/investing/2026/12/07/eastman-and-ppg-have-72-combined-years-of-consecutive-dividend-growth/",
-   "source": "24/7 Wall St.",
-   "summary": "Goldman Sachs has raised its payout twice this year, yet the stock keeps sliding. Earnings aren't the real constraint on the next hike, and one regulatory number could decide whether the raises continue.",
-   "title": "Goldman Sachs Raised Its Dividend 25% This Year and Still Pays Out Less Than a Third of Its Earnings"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/technology/ai/articles/goldman-oppenheimer-sees-hyperscalers-defensive-123446614.html",
-   "source": "Bloomberg",
-   "summary": "The world\u2019s biggest AI infrastructure companies remain relatively defensive investments despite concerns over surging spending and stretched technology valuations, according to Peter Oppenheimer at Goldman Sachs Group Inc.",
-   "title": "Goldman\u2019s Oppenheimer Sees Hyperscalers as \u2018Defensive\u2019 AI Plays"
+   "date": "2026-12-08",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/gs-expand-secondaries-platform-drive-144900622.html",
+   "source": "Zacks",
+   "summary": "Goldman Sachs is upgrading its secondaries platform with Templum as wealth assets and fees grow, aiming to ease private-market liquidity for clients.",
+   "title": "GS Expand Secondaries Platform: Can it Drive Wealth Management Growth?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "e95a4aec5a31",
+  "digest": "c5ef53c7b4bc",
   "items": [
    {
-    "date": "2026-12-07",
-    "link": "https://www.thestreet.com/travel/goldman-sachs-buy-rating-allegiant-airline-investors",
-    "plain": "Goldman Sachs told people to buy shares in Allegiant, an airline and travel company.",
-    "source": "TheStreet",
-    "summary": "The investment bank reinstated a Buy rating for the airline and travel company.",
-    "tag": "good",
-    "title": "Goldman Sachs sends strong signal to Allegiant stock investors",
-    "why": "It shows confidence in the airline company's business."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/technology/articles/blue-origin-takes-10-billion-173142082.html",
-    "plain": "A rocket company started by Jeff Bezos raised ten billion dollars from outside money backers.",
-    "source": "GuruFocus.com",
-    "summary": "Bezos' rocket company raised more than $10 billion from outside backers for the first time",
+    "date": "2026-12-09",
+    "link": "https://investorshub.advfn.com/market-news/article/41500/wall-street-defensive-stocks-fed-rate-hikes-2027",
+    "plain": "Goldman Sachs data shows big investors are becoming very cautious and moving money into safer sectors like utilities as interest rates may rise.",
+    "source": "InvestorsHub",
+    "summary": "Wall Street turns defensive as further Fed rate hikes loomKey highlights Goldman Sachs prime brokerage data suggests institutional investor positioning is approaching levels rarely seen over the past five years. Healthcare, utilities and consumer staples continue to demonstrate relative strength, while technology stocks show limited signs of recovery.",
     "tag": "neutral",
-    "title": "Blue Origin Takes $10 Billion From Outsiders to Chase SpaceX",
-    "why": "This is general space industry news without direct business impact on Goldman Sachs."
+    "title": "Wall Street turns defensive as further Fed rate hikes loom",
+    "why": "Market caution changes how clients trade, but does not directly harm revenue."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://247wallst.com/investing/2026/12/07/dow-jones-today-what-investors-should-watch-in-noontime-trading/",
-    "plain": "The stock market is dealing with falling technology shares and questions about future jobs and interest rates.",
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-investors-want-brian-moynihan-193007204.html",
+    "plain": "Goldman Sachs stock has performed better this year than Bank of America, leading some to question the rival bank's leadership.",
+    "source": "Benzinga",
+    "summary": "Quick Read Bank of America shares have significantly underperformed major Wall Street rivals, falling 14.2% this year while JPMorgan, Goldman Sachs and Morgan Stanley have posted stronger gains. The gap has some shareholders questioning whether CEO Brian Moynihan should step...",
+    "tag": "good",
+    "title": "Why Some Investors Want Brian Moynihan Out as Bank of America Stock Lags Top Peers",
+    "why": "Stronger stock performance highlights competitive strength among peers."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://www.marketbeat.com/instant-alerts/event-goldman-sachs-raises-alternatives-fundraising-target-to-150-billion-cites-strong-deal-backlog-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
+    "plain": "Goldman Sachs increased its fundraising goal for private investments to $150 billion, pointing to a strong list of upcoming deals.",
+    "source": "MarketBeat",
+    "summary": "The Goldman Sachs Group (NYSE:GS) is heading into 2027 with a constructive outlook, a strong investment banking backlog and a higher fundraising target for its alternatives business, Chief Financial Officer Denis Coleman said at the firm\u2019s annual Financial Services Conference. Coleman said Goldman",
+    "tag": "good",
+    "title": "Goldman Sachs Raises Alternatives Fundraising Target to $150 Billion, Cites Strong Deal Backlog",
+    "why": "Higher fundraising targets can increase fee income from managing money."
+   },
+   {
+    "date": "2026-12-08",
+    "link": "https://247wallst.com/investing/2026/12/08/bezos-blue-origin-is-now-worth-over-140-billion-and-amazon-and-nvidia-just-bought-in/",
+    "plain": "Amazon and Nvidia bought stakes in rocket company Blue Origin, which is now valued at over $140 billion.",
     "source": "24/7 Wall St.",
-    "summary": "An AI selloff is rattling Wall Street, yet the Dow is bending far less than the Nasdaq. A surprise jobs miss, a looming Fed decision, and one overlooked portfolio blind spot could change how safe your blue chips really are.",
+    "summary": "Amazon now owns a piece of the rocket company it relies on, and that company answers to Amazon's own founder. With its launch vehicle still grounded, the real question is what shareholders actually got for the bet.",
     "tag": "neutral",
-    "title": "Dow Jones Today: What Investors Should Watch in Noontime Trading",
-    "why": "This is a broad market update rather than specific bank news."
+    "title": "Bezos\u2019 Blue Origin Is Now Worth Over $140 Billion, and Amazon and Nvidia Just Bought In",
+    "why": "This news is about Amazon and Nvidia, not Goldman Sachs."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-flags-major-risk-142846190.html",
-    "plain": "Goldman Sachs warned that a major growth engine driving the stock market might slow down.",
-    "source": "GuruFocus.com",
-    "summary": "Wall Street's most powerful growth engine could lose momentum.",
+    "date": "2026-12-08",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/08/goldman-sachs-vs-jpmorgan-chase-which-financial-stock-is-a-better-buy-for-2027/",
+    "plain": "An article compares Goldman Sachs and JPMorgan Chase based on their focus areas and business values for the coming year.",
+    "source": "Motley Fool",
+    "summary": "Goldman's institutional focus and JPMorgan's sprawling consumer footprint pull in opposite directions, and their valuation gap may tip the scales.",
     "tag": "neutral",
-    "title": "Goldman Sachs Flags Major Risk for Stock Market Investors",
-    "why": "It is a general market warning about future growth."
+    "title": "Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027?",
+    "why": "It is an opinion piece comparing two different banks."
    },
    {
-    "date": "2026-12-07",
-    "link": "https://247wallst.com/investing/2026/12/07/eastman-and-ppg-have-72-combined-years-of-consecutive-dividend-growth/",
-    "plain": "Goldman Sachs increased the regular cash payouts it gives to its shareholders twice this year.",
-    "source": "24/7 Wall St.",
-    "summary": "Goldman Sachs has raised its payout twice this year, yet the stock keeps sliding. Earnings aren't the real constraint on the next hike, and one regulatory number could decide whether the raises continue.",
+    "date": "2026-12-08",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/gs-expand-secondaries-platform-drive-144900622.html",
+    "plain": "Goldman Sachs is upgrading its trading platform with Templum to help clients buy and sell private investments more easily.",
+    "source": "Zacks",
+    "summary": "Goldman Sachs is upgrading its secondaries platform with Templum as wealth assets and fees grow, aiming to ease private-market liquidity for clients.",
     "tag": "good",
-    "title": "Goldman Sachs Raised Its Dividend 25% This Year and Still Pays Out Less Than a Third of Its Earnings",
-    "why": "Sharing more profits with owners shows the bank has strong earnings."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/technology/ai/articles/goldman-oppenheimer-sees-hyperscalers-defensive-123446614.html",
-    "plain": "A Goldman Sachs expert said the biggest technology companies building artificial intelligence are relatively safe choices.",
-    "source": "Bloomberg",
-    "summary": "The world\u2019s biggest AI infrastructure companies remain relatively defensive investments despite concerns over surging spending and stretched technology valuations, according to Peter Oppenheimer at Goldman Sachs Group Inc.",
-    "tag": "good",
-    "title": "Goldman\u2019s Oppenheimer Sees Hyperscalers as \u2018Defensive\u2019 AI Plays",
-    "why": "Positive expert views can attract clients to invest in those companies."
+    "title": "GS Expand Secondaries Platform: Can it Drive Wealth Management Growth?",
+    "why": "Better tools help grow wealth management fees and client assets."
    }
   ],
-  "overview": "Recent news shows Goldman Sachs sharing market warnings, giving positive ratings to other companies, and increasing payouts to its own shareholders."
+  "overview": "Goldman Sachs is raising money goals for private investments and upgrading client tools, while navigating broader market caution and outperforming competitors."
  },
- "news_fetched": "2026-12-08",
+ "news_fetched": "2026-12-09",
  "profile": {
   "beta": 1.285,
   "city": "New York",
   "country": "United States",
   "employees": 47500.0,
-  "forward_pe": 10.780209,
+  "forward_pe": 10.842767,
   "high_52w": 1153.99,
   "industry": "Capital Markets",
   "long_name": "The Goldman Sachs Group, Inc.",
   "low_52w": 772.74,
-  "market_cap": 231180320768.0,
-  "pe": 11.524083,
+  "market_cap": 232544616448.0,
+  "pe": 11.592092,
   "profit_margin": 0.31208,
   "quote_type": "EQUITY",
   "revenue": 71036002304.0,
