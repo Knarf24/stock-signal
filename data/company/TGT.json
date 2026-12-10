@@ -102,6 +102,34 @@
  },
  "news": [
   {
+   "date": "2026-12-09",
+   "link": "https://www.trefis.com/stock/tgt/articles/632374/what-just-happened-to-target-stock-this-year/2026-12-09",
+   "source": "Trefis",
+   "summary": "Counting dividends, Target shares returned 93% in the year to the close on Tuesday, December 8, while the S&P 500 returned about 7%. The climb ran across the whole year, and on November 18 Target reported a third straight quarter of higher sales and raised its full-year sales outlook. If you own the stock, you want to know how much of that jump is a better business and how much is a higher price on the same one.",
+   "title": "What Just Happened To Target Stock This Year?"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-play-costco-stock-ahead-151900308.html",
+   "source": "Zacks",
+   "summary": "COST heads into Q1 earnings with strong sales momentum, growing memberships and favorable earnings prospects, but its premium valuation warrants caution.",
+   "title": "How Investors Should Play Costco Stock Ahead of Q1 Earnings Report?"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-trees-consumables-strength-offset-151100566.html",
+   "source": "Zacks",
+   "summary": "DLTR's consumables strength, rising traffic and multi-price strategy drive sales growth, but discretionary weakness and margin pressures remain challenges.",
+   "title": "Can Dollar Tree's Consumables Strength Offset Discretionary Weakness?"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.cstoredive.com/news/applegreen-becomes-2nd-us-retailer-to-roll-out-mss-percy-pig-colin-candi/876747/",
+   "source": "C-Store Dive",
+   "summary": "The c-store operator has launched Marks & Spencer\u2019s gummy lines at 57 of its travel plazas across New York, New Jersey, Delaware, Ohio and Maine.",
+   "title": "Applegreen becomes 2nd US retailer to roll out popular UK candy brands"
+  },
+  {
    "date": "2026-12-08",
    "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-reasonable-99-run-220858667.html",
    "source": "Simply Wall St.",
@@ -114,116 +142,88 @@
    "source": "24/7 Wall St.",
    "summary": "Credit card balances shrank just as the holiday shopping season hit full swing, and one retail fund slipped on the news. Meanwhile, a few giant chains keep climbing, so what does the split reveal about who wins when shoppers borrow less?",
    "title": "Retail Stock Rally Could End as Shoppers Pull Back on Credit Cards Heading Into the Holidays"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/economy/article/private-markets-are-open-to-401ks-what-it-means-for-your-retirement-savings-200116449.html",
-   "source": "Yahoo Finance",
-   "summary": "Last year, President Trump signed an executive order that opened the doors for 401(k) retirement investors to invest their savings in private assets.",
-   "title": "Private markets are open to 401(k)s: What it means for your retirement savings"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://www.thestreet.com/retail/justin-bieber-skylrk-earbuds-target-launch",
-   "source": "TheStreet",
-   "summary": "Target shoppers are scrambling to get Justin Bieber\u2019s $25 SKYLRK earbuds as the highly anticipated launch sparks a frenzy and products sell out.",
-   "title": "Justin Bieber\u2019s $25 SKYLRK earbuds fuel chaos at Target"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-could-14-overvalued-151200786.html",
-   "source": "Simply Wall St.",
-   "summary": "Target (TGT) just deepened its coffee and beverage assortment by adding Lavazza\u2019s Tabl\u00ec espresso system across Target.com and select Super Targets, while preparing for a nationwide Nixie zero sugar soda rollout in early 2027. Investors have been bidding Target higher on this steady drumbeat of coffee, soda and beauty partnerships. The share price has returned 12.81% over the past 30 days and 77.79% year to date, while the 1 year total shareholder return sits at 98.70%. This points to strong...",
-   "title": "Target (TGT) Could Be 14% Overvalued On Its Apparel Reset Narrative"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/technology/ai/articles/target-gain-early-ground-rise-151100216.html",
-   "source": "Zacks",
-   "summary": "Target is tapping AI-powered platforms and its proprietary shopping assistant to gain an early foothold in agentic commerce as consumer shopping habits evolve.",
-   "title": "Can Target Gain Early Ground in the Rise of Agentic Commerce?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "6bc1484a3a52",
+  "digest": "6098ed56a969",
   "items": [
+   {
+    "date": "2026-12-09",
+    "link": "https://www.trefis.com/stock/tgt/articles/632374/what-just-happened-to-target-stock-this-year/2026-12-09",
+    "plain": "Target reported higher sales for three straight quarters in the year leading up to December, leading the company to raise its sales outlook.",
+    "source": "Trefis",
+    "summary": "Counting dividends, Target shares returned 93% in the year to the close on Tuesday, December 8, while the S&P 500 returned about 7%. The climb ran across the whole year, and on November 18 Target reported a third straight quarter of higher sales and raised its full-year sales outlook. If you own the stock, you want to know how much of that jump is a better business and how much is a higher price on the same one.",
+    "tag": "good",
+    "title": "What Just Happened To Target Stock This Year?",
+    "why": "Higher sales show more people are buying things at Target stores."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-play-costco-stock-ahead-151900308.html",
+    "plain": "Costco heads into its latest earnings report with strong sales momentum and growing memberships.",
+    "source": "Zacks",
+    "summary": "COST heads into Q1 earnings with strong sales momentum, growing memberships and favorable earnings prospects, but its premium valuation warrants caution.",
+    "tag": "good",
+    "title": "How Investors Should Play Costco Stock Ahead of Q1 Earnings Report?",
+    "why": "Growing memberships and strong sales help the business grow."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-trees-consumables-strength-offset-151100566.html",
+    "plain": "Dollar Tree is seeing sales growth driven by everyday items and rising traffic, but faces challenges with weaker discretionary spending.",
+    "source": "Zacks",
+    "summary": "DLTR's consumables strength, rising traffic and multi-price strategy drive sales growth, but discretionary weakness and margin pressures remain challenges.",
+    "tag": "mixed",
+    "title": "Can Dollar Tree's Consumables Strength Offset Discretionary Weakness?",
+    "why": "Strong everyday sales help, but weak optional spending hurts profits."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.cstoredive.com/news/applegreen-becomes-2nd-us-retailer-to-roll-out-mss-percy-pig-colin-candi/876747/",
+    "plain": "Applegreen rolled out popular UK candy brands from Marks and Spencer at 57 travel plazas across several states.",
+    "source": "C-Store Dive",
+    "summary": "The c-store operator has launched Marks & Spencer\u2019s gummy lines at 57 of its travel plazas across New York, New Jersey, Delaware, Ohio and Maine.",
+    "tag": "good",
+    "title": "Applegreen becomes 2nd US retailer to roll out popular UK candy brands",
+    "why": "New popular products can attract more shoppers."
+   },
    {
     "date": "2026-12-08",
     "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-reasonable-99-run-220858667.html",
-    "plain": "Target faced a thirteen million dollar legal settlement while its stock price went up.",
+    "plain": "Target reached a thirteen million dollar settlement while its share price and cash flows face questions about whether the price makes sense.",
     "source": "Simply Wall St.",
     "summary": "Target has just delivered a powerful share price run, which puts a spotlight on a simple question for anyone looking at the stock today. Are the cash flows the retailer is expected to produce strong enough and reliable enough to make the current price of US$178.70 look sensible? The share price has returned 98.7% over the past year, which puts a lot of weight on whether the underlying cash generation can keep backing that kind of move. Target has agreed to pay US$13.25m and cut plastic in...",
     "tag": "bad",
     "title": "Is Target (TGT) Reasonable After Its 99% Run And $13M Settlement?",
-    "why": "Settlements cost money and hurt overall business profits."
+    "why": "Paying out money for a settlement costs the company."
    },
    {
     "date": "2026-12-08",
     "link": "https://247wallst.com/investing/2026/12/08/retail-stock-rally-could-end-as-shoppers-pull-back-on-credit-cards-heading-into-the-holidays/",
-    "plain": "Shoppers are using credit cards less during the holiday shopping season.",
+    "plain": "Credit card balances shrank during the holiday shopping season as shoppers pulled back on borrowing.",
     "source": "24/7 Wall St.",
     "summary": "Credit card balances shrank just as the holiday shopping season hit full swing, and one retail fund slipped on the news. Meanwhile, a few giant chains keep climbing, so what does the split reveal about who wins when shoppers borrow less?",
     "tag": "bad",
     "title": "Retail Stock Rally Could End as Shoppers Pull Back on Credit Cards Heading Into the Holidays",
-    "why": "Lower credit card use can mean people are spending less money."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/economy/article/private-markets-are-open-to-401ks-what-it-means-for-your-retirement-savings-200116449.html",
-    "plain": "Retirement savings accounts like four hundred one k plans can now invest in private markets.",
-    "source": "Yahoo Finance",
-    "summary": "Last year, President Trump signed an executive order that opened the doors for 401(k) retirement investors to invest their savings in private assets.",
-    "tag": "neutral",
-    "title": "Private markets are open to 401(k)s: What it means for your retirement savings",
-    "why": "This is a general retirement rule change not specific to Target."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.thestreet.com/retail/justin-bieber-skylrk-earbuds-target-launch",
-    "plain": "Justin Bieber's twenty five dollar earbuds caused chaos at Target as products quickly sold out.",
-    "source": "TheStreet",
-    "summary": "Target shoppers are scrambling to get Justin Bieber\u2019s $25 SKYLRK earbuds as the highly anticipated launch sparks a frenzy and products sell out.",
-    "tag": "good",
-    "title": "Justin Bieber\u2019s $25 SKYLRK earbuds fuel chaos at Target",
-    "why": "High demand and fast sales bring in more customer traffic and money."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-could-14-overvalued-151200786.html",
-    "plain": "Target added new coffee systems and drinks while working on an apparel reset.",
-    "source": "Simply Wall St.",
-    "summary": "Target (TGT) just deepened its coffee and beverage assortment by adding Lavazza\u2019s Tabl\u00ec espresso system across Target.com and select Super Targets, while preparing for a nationwide Nixie zero sugar soda rollout in early 2027. Investors have been bidding Target higher on this steady drumbeat of coffee, soda and beauty partnerships. The share price has returned 12.81% over the past 30 days and 77.79% year to date, while the 1 year total shareholder return sits at 98.70%. This points to strong...",
-    "tag": "good",
-    "title": "Target (TGT) Could Be 14% Overvalued On Its Apparel Reset Narrative",
-    "why": "New food and clothing items attract more shoppers to buy things."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/technology/ai/articles/target-gain-early-ground-rise-151100216.html",
-    "plain": "Target is using artificial intelligence tools to help customers shop online.",
-    "source": "Zacks",
-    "summary": "Target is tapping AI-powered platforms and its proprietary shopping assistant to gain an early foothold in agentic commerce as consumer shopping habits evolve.",
-    "tag": "good",
-    "title": "Can Target Gain Early Ground in the Rise of Agentic Commerce?",
-    "why": "New technology makes shopping easier and helps attract digital buyers."
+    "why": "Less borrowing by shoppers can mean lower holiday spending."
    }
   ],
-  "overview": "Recent news shows Target dealing with legal settlements, a popular celebrity product launch, and new partnerships in drinks and clothing."
+  "overview": "Target is reporting higher sales and sharing profits with its owners through dividends, while dealing with a settlement and questions about shopper spending habits."
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 0.883,
   "city": "Minneapolis",
   "country": "United States",
   "employees": 400000.0,
-  "forward_pe": 17.777924,
+  "forward_pe": 17.569576,
   "high_52w": 180.86,
   "industry": "Discount Stores",
   "long_name": "Target Corporation",
-  "low_52w": 92.31,
-  "market_cap": 78632255488.0,
-  "pe": 16.141262,
+  "low_52w": 92.94,
+  "market_cap": 77767516160.0,
+  "pe": 16.421606,
   "profit_margin": 0.04488,
   "quote_type": "EQUITY",
   "revenue": 109501997056.0,

@@ -20,6 +20,20 @@
  },
  "news": [
   {
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/delta-united-airlines-face-troubling-204117044.html",
+   "source": "GuruFocus.com",
+   "summary": "Higher ticket prices may offer airlines surprisingly little relief.",
+   "title": "Delta, United Airlines Face Troubling 2027 Forecast"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153314832.html",
+   "source": "Associated Press",
+   "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  Faraday Future Intel.",
+   "title": "BC-Most Active Stocks"
+  },
+  {
    "date": "2026-12-08",
    "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-stock-sinks-221502902.html",
    "source": "Zacks",
@@ -46,101 +60,87 @@
    "source": "Trefis",
    "summary": "If you have waited for a better price on American Airlines, you have one. It closed Friday at about $12, roughly a third below its highest close of the past year, set on July 1. The harder question is whether you would be early, because fuel costs have eaten into the airline's strong sales growth, and the next clear read on that comes with its report expected in January 2027.",
    "title": "Is American Airlines Stock Cheap Enough Yet?"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-approach-ryaay-post-flat-165600019.html",
-   "source": "Zacks",
-   "summary": "RYAAY's flat November traffic, declining earnings estimates and premium valuation raise concerns, but its cost advantages support the case for staying invested.",
-   "title": "How Should Investors Approach RYAAY Post a Flat November 2026 Traffic?"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "https://www.trefis.com/stock/aal/articles/631382/can-american-airlines-stock-hit-18-again/2026-12-04",
-   "source": "Trefis",
-   "summary": "If you own American Airlines stock or are thinking about buying it, the question is what could lift it meaningfully from Thursday's close of $12.55, about 31% below its highest close of the past year. The airline's sales are growing fast, but almost none of that has reached profit. One change inside American's planes could help close that gap, and it is already under way. What is it, and how far could it carry the stock.",
-   "title": "Can American Airlines Stock Hit $18 Again?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "5b96c37b5cde",
+  "digest": "a1852deb5157",
   "items": [
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-united-airlines-face-troubling-204117044.html",
+    "plain": "Reports mention that higher ticket prices might give airlines little relief amid tough forecasts.",
+    "source": "GuruFocus.com",
+    "summary": "Higher ticket prices may offer airlines surprisingly little relief.",
+    "tag": "bad",
+    "title": "Delta, United Airlines Face Troubling 2027 Forecast",
+    "why": "Higher ticket prices might not bring enough relief to profits."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153314832.html",
+    "plain": "The Associated Press published lists of the most active stocks trading on the market.",
+    "source": "Associated Press",
+    "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  Faraday Future Intel.",
+    "tag": "neutral",
+    "title": "BC-Most Active Stocks",
+    "why": "This is a routine market report without company specific business news."
+   },
    {
     "date": "2026-12-08",
     "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-stock-sinks-221502902.html",
-    "plain": "The airline's share price dropped by a small amount in the latest trading session.",
+    "plain": "American Airlines shares closed lower at $11.54 during the latest trading session.",
     "source": "Zacks",
     "summary": "In the latest trading session, American Airlines (AAL) closed at $11.54, marking a -1.54% move from the previous day.",
     "tag": "neutral",
     "title": "American Airlines (AAL) Stock Sinks As Market Gains: What You Should Know",
-    "why": "Daily share price changes do not change daily business operations."
+    "why": "Daily stock price changes do not change daily airline operations."
    },
    {
     "date": "2026-12-08",
     "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153027017.html",
-    "plain": "",
+    "plain": "Another market report listed the most active stocks trading on the stock exchange.",
     "source": "Associated Press",
     "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  Farmmi Inc.",
     "tag": "neutral",
     "title": "BC-Most Active Stocks",
-    "why": ""
+    "why": "This is standard market data reporting without business details."
    },
    {
     "date": "2026-12-08",
     "link": "https://www.trefis.com/stock/aal/articles/632113/the-dates-that-matter-most-for-american-airlines-stock/2026-12-08",
-    "plain": "",
+    "plain": "An article mentioned important dates for the airline and provided an email address for questions.",
     "source": "Trefis",
     "summary": "For questions about this article or underlying research, email help@trefis.com.",
     "tag": "neutral",
     "title": "The Dates That Matter Most For American Airlines Stock",
-    "why": ""
+    "why": "Contact information and dates do not directly impact airline operations."
    },
    {
     "date": "2026-12-07",
     "link": "https://www.trefis.com/stock/aal/articles/631809/is-american-airlines-stock-cheap-enough-yet/2026-12-07",
-    "plain": "High fuel costs have eaten into the airline's strong sales growth.",
+    "plain": "The airline's stock price dropped, while fuel costs ate into its sales growth.",
     "source": "Trefis",
     "summary": "If you have waited for a better price on American Airlines, you have one. It closed Friday at about $12, roughly a third below its highest close of the past year, set on July 1. The harder question is whether you would be early, because fuel costs have eaten into the airline's strong sales growth, and the next clear read on that comes with its report expected in January 2027.",
     "tag": "bad",
     "title": "Is American Airlines Stock Cheap Enough Yet?",
-    "why": "Higher fuel expenses reduce the money the airline gets to keep as profit."
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-approach-ryaay-post-flat-165600019.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "RYAAY's flat November traffic, declining earnings estimates and premium valuation raise concerns, but its cost advantages support the case for staying invested.",
-    "tag": "neutral",
-    "title": "How Should Investors Approach RYAAY Post a Flat November 2026 Traffic?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-04",
-    "link": "https://www.trefis.com/stock/aal/articles/631382/can-american-airlines-stock-hit-18-again/2026-12-04",
-    "plain": "The airline's sales are growing fast, but almost none of that has reached profit.",
-    "source": "Trefis",
-    "summary": "If you own American Airlines stock or are thinking about buying it, the question is what could lift it meaningfully from Thursday's close of $12.55, about 31% below its highest close of the past year. The airline's sales are growing fast, but almost none of that has reached profit. One change inside American's planes could help close that gap, and it is already under way. What is it, and how far could it carry the stock.",
-    "tag": "mixed",
-    "title": "Can American Airlines Stock Hit $18 Again?",
-    "why": "Growing sales are positive, but failing to turn them into profit is concerning."
+    "why": "High fuel costs reduce the benefit of strong sales."
    }
   ],
-  "overview": "Recent news shows American Airlines is growing sales, but high fuel costs are hurting profits."
+  "overview": "Recent news focuses on fluctuating stock trading prices for American Airlines and broader airline industry forecasts mentioning high fuel costs."
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 1.422,
   "city": "Fort Worth",
   "country": "United States",
   "employees": 141100.0,
-  "forward_pe": 10.611787,
+  "forward_pe": 10.884427,
   "high_52w": 18.79,
   "industry": "Airlines",
   "long_name": "American Airlines Group Inc.",
   "low_52w": 10.09,
-  "market_cap": 7646616576.0,
+  "market_cap": 8017683456.0,
   "profit_margin": -0.00789,
   "quote_type": "EQUITY",
   "revenue": 60980998144.0,

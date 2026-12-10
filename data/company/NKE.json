@@ -101,128 +101,128 @@
  },
  "news": [
   {
+   "date": "2026-12-10",
+   "link": "https://www.fool.com/investing/2026/12/10/did-lululemon-just-hit-rock-bottom/",
+   "source": "Motley Fool",
+   "summary": "The stock has gotten destroyed, but new CEO Heidi O'Neill has a plan to turn things around.",
+   "title": "Did Lululemon Just Hit Rock Bottom?"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://www.barchart.com/story/news/9216004/this-dividend-stock-yielding-nearly-5-is-a-buy-after-crashing-12-in-a-month",
+   "source": "Barchart",
+   "summary": "Nike stock has lost 12% over the last month. With a dividend yield approaching 5%, the stock now looks like a good buy.",
+   "title": "This Dividend Stock Yielding Nearly 5% Is a \u2018Buy\u2019 After Crashing 12% in a Month"
+  },
+  {
    "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/did-topsports-internationals-63-drop-054113249.html",
-   "source": "Simply Wall St.",
-   "summary": "Investors who held Topsports International over the past year are down 62.6%, including dividends. If that had been your decision on 8 December 2025, you would probably now be asking where the optimistic logic fell short. The bullish case rested on faster margin recovery, stronger e-commerce traction and health driven demand growth, while the bearish view focused on Nike and Adidas going direct. Which of those specific assumptions failed to anticipate what actually unfolded? Topsports...",
-   "title": "Did Topsports International's 63% Drop Catch You Out? What Investors Missed"
+   "link": "https://www.tikr.com/blog/nike-vs-sonoco-products-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261209-rqgqxmqx",
+   "source": "TIKR",
+   "summary": "Key TakeawaysNike yields 4. 7% and Sonoco Products 4.",
+   "title": "Nike vs. Sonoco Products: Which Dividend Stock Pays You More in 10 Years?"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://www.wsj.com/business/earnings/lululemon-exits-footwear-cuts-outlook-amid-sluggish-holiday-sales-cec07f43?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "The sportwear company now expects revenue to be $10.26 billion to $10.36 billion for the full year after another quarter of declining performance.",
-   "title": "Lululemon Exits Footwear, Cuts Outlook Amid Sluggish Holiday Sales"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://wwd.com/business-news/financial/lululemon-q3-2026-ceo-heidi-oneill-1239485926/",
-   "source": "WWD",
-   "summary": "The newly minted CEO laid out her five priorities and got a quick start, cutting the brand\u2019s footwear division.",
-   "title": "Lululemon CEO Heidi O\u2019Neill Sets Course for the Future"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/lululemon-discloses-planned-footwear-exit-221435267.html",
-   "source": "MT Newswires",
-   "summary": "Lululemon Athletica's (LULU) shares declined after the closing bell Tuesday as the company announced",
-   "title": "Lululemon Discloses Planned Footwear Exit, Cuts Full-Year Revenue Outlook"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/barnes-noble-education-bned-q2-221002982.html",
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/culp-inc-culp-reports-break-211502767.html",
    "source": "Zacks",
-   "summary": "Barnes & Noble Education (BNED) delivered earnings and revenue surprises of -3.30% and -0.18%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
-   "title": "Barnes & Noble Education (BNED) Q2 Earnings and Revenues Lag Estimates"
+   "summary": "Culp (CULP) delivered earnings and revenue surprises of +100.00% and -2.76%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+   "title": "Culp, Inc. (CULP) Reports Break-Even Earnings for Q2"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-falls-amid-214503920.html",
-   "source": "Zacks",
-   "summary": "The latest trading day saw Nike (NKE) settling at $34.38, representing a -1.04% change from its previous close.",
-   "title": "Nike (NKE) Stock Falls Amid Market Uptick: What Investors Need to Know"
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nike-stock-why-bofa-says-205809089.html",
+   "source": "TipRanks",
+   "summary": "U.S. footwear and clothing giant Nike (NKE) is preparing to release its fiscal Q2 2027 earnings next Thursday, December 17, after the market closes. Ahead of the results, Bank of America analyst Lorraine Hutchinson has reaffirmed her Sell rating on Nike\u2019s shares. She also kept her price target at $24, suggesting about 30% downside risk ahead. Hutchinson sees \u201ca bright spot\u201d in Nike\u2019s running sneaker business. However, she also sees risks to Nike\u2019s fiscal 2028 earnings per share. She pointed out",
+   "title": "Nike Stock: Why BofA Says to Sell Ahead of Q2 Earnings"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://wwd.com/footwear-news/shoe-industry-news/lululemon-shoes-exit-consumer-wall-street-reactions-1239488236/",
+   "source": "Footwear News",
+   "summary": "The company will stop selling its shoes in the first half of 2027.",
+   "title": "Lululemon\u2019s Footwear Exit: What Drove the Decision and Why Some Consumers Aren\u2019t Happy"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "cd5a2533c4ac",
+  "digest": "5e46f73b0469",
   "items": [
    {
+    "date": "2026-12-10",
+    "link": "https://www.fool.com/investing/2026/12/10/did-lululemon-just-hit-rock-bottom/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "The stock has gotten destroyed, but new CEO Heidi O'Neill has a plan to turn things around.",
+    "tag": "neutral",
+    "title": "Did Lululemon Just Hit Rock Bottom?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://www.barchart.com/story/news/9216004/this-dividend-stock-yielding-nearly-5-is-a-buy-after-crashing-12-in-a-month",
+    "plain": "Nike stock dropped twelve percent in one month.",
+    "source": "Barchart",
+    "summary": "Nike stock has lost 12% over the last month. With a dividend yield approaching 5%, the stock now looks like a good buy.",
+    "tag": "neutral",
+    "title": "This Dividend Stock Yielding Nearly 5% Is a \u2018Buy\u2019 After Crashing 12% in a Month",
+    "why": "Stock price changes do not change core business operations."
+   },
+   {
     "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/did-topsports-internationals-63-drop-054113249.html",
-    "plain": "Topsports International shares fell sharply, with analysts noting that a negative view of the business focused on Nike selling direct to customers.",
-    "source": "Simply Wall St.",
-    "summary": "Investors who held Topsports International over the past year are down 62.6%, including dividends. If that had been your decision on 8 December 2025, you would probably now be asking where the optimistic logic fell short. The bullish case rested on faster margin recovery, stronger e-commerce traction and health driven demand growth, while the bearish view focused on Nike and Adidas going direct. Which of those specific assumptions failed to anticipate what actually unfolded? Topsports...",
+    "link": "https://www.tikr.com/blog/nike-vs-sonoco-products-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261209-rqgqxmqx",
+    "plain": "Nike pays a dividend yield of four and seven tenths percent.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysNike yields 4. 7% and Sonoco Products 4.",
     "tag": "neutral",
-    "title": "Did Topsports International's 63% Drop Catch You Out? What Investors Missed",
-    "why": "Direct sales shift how products reach shoppers."
+    "title": "Nike vs. Sonoco Products: Which Dividend Stock Pays You More in 10 Years?",
+    "why": "Payout rates are financial details, not operational business news."
    },
    {
-    "date": "2026-12-08",
-    "link": "https://www.wsj.com/business/earnings/lululemon-exits-footwear-cuts-outlook-amid-sluggish-holiday-sales-cec07f43?siteid=yhoof2&yptr=yahoo",
-    "plain": "Lululemon stopped making footwear and lowered its revenue expectations for the year following slow holiday sales.",
-    "source": "The Wall Street Journal",
-    "summary": "The sportwear company now expects revenue to be $10.26 billion to $10.36 billion for the full year after another quarter of declining performance.",
-    "tag": "good",
-    "title": "Lululemon Exits Footwear, Cuts Outlook Amid Sluggish Holiday Sales",
-    "why": "A rival exiting the footwear market removes a competitor."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://wwd.com/business-news/financial/lululemon-q3-2026-ceo-heidi-oneill-1239485926/",
-    "plain": "Lululemon's new CEO outlined her main priorities and quickly decided to shut down the brand's footwear division.",
-    "source": "WWD",
-    "summary": "The newly minted CEO laid out her five priorities and got a quick start, cutting the brand\u2019s footwear division.",
-    "tag": "good",
-    "title": "Lululemon CEO Heidi O\u2019Neill Sets Course for the Future",
-    "why": "Removes competition in the shoe category."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/lululemon-discloses-planned-footwear-exit-221435267.html",
-    "plain": "Lululemon announced it is exiting the footwear business and lowered its revenue forecast for the year.",
-    "source": "MT Newswires",
-    "summary": "Lululemon Athletica's (LULU) shares declined after the closing bell Tuesday as the company announced",
-    "tag": "good",
-    "title": "Lululemon Discloses Planned Footwear Exit, Cuts Full-Year Revenue Outlook",
-    "why": "Less competition in footwear for the market."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/barnes-noble-education-bned-q2-221002982.html",
-    "plain": "Barnes & Noble Education reported earnings and revenue results that fell slightly below what experts estimated.",
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/culp-inc-culp-reports-break-211502767.html",
+    "plain": "",
     "source": "Zacks",
-    "summary": "Barnes & Noble Education (BNED) delivered earnings and revenue surprises of -3.30% and -0.18%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+    "summary": "Culp (CULP) delivered earnings and revenue surprises of +100.00% and -2.76%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
     "tag": "neutral",
-    "title": "Barnes & Noble Education (BNED) Q2 Earnings and Revenues Lag Estimates",
-    "why": "This news is about another company, not Nike."
+    "title": "Culp, Inc. (CULP) Reports Break-Even Earnings for Q2",
+    "why": ""
    },
    {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-falls-amid-214503920.html",
-    "plain": "Nike's stock price settled slightly lower at $34.38 on the latest trading day.",
-    "source": "Zacks",
-    "summary": "The latest trading day saw Nike (NKE) settling at $34.38, representing a -1.04% change from its previous close.",
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nike-stock-why-bofa-says-205809089.html",
+    "plain": "Nike is getting ready to report its second quarter earnings results.",
+    "source": "TipRanks",
+    "summary": "U.S. footwear and clothing giant Nike (NKE) is preparing to release its fiscal Q2 2027 earnings next Thursday, December 17, after the market closes. Ahead of the results, Bank of America analyst Lorraine Hutchinson has reaffirmed her Sell rating on Nike\u2019s shares. She also kept her price target at $24, suggesting about 30% downside risk ahead. Hutchinson sees \u201ca bright spot\u201d in Nike\u2019s running sneaker business. However, she also sees risks to Nike\u2019s fiscal 2028 earnings per share. She pointed out",
     "tag": "neutral",
-    "title": "Nike (NKE) Stock Falls Amid Market Uptick: What Investors Need to Know",
-    "why": "Stock price changes do not change business operations."
+    "title": "Nike Stock: Why BofA Says to Sell Ahead of Q2 Earnings",
+    "why": "Reporting earnings is a routine scheduled business event."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://wwd.com/footwear-news/shoe-industry-news/lululemon-shoes-exit-consumer-wall-street-reactions-1239488236/",
+    "plain": "",
+    "source": "Footwear News",
+    "summary": "The company will stop selling its shoes in the first half of 2027.",
+    "tag": "neutral",
+    "title": "Lululemon\u2019s Footwear Exit: What Drove the Decision and Why Some Consumers Aren\u2019t Happy",
+    "why": ""
    }
   ],
-  "overview": "Recent news touches on retail partner struggles, competitor decisions to exit the footwear market, and daily stock price movements."
+  "overview": "Recent news covers Nike preparing for its upcoming quarterly earnings report while analysts discuss its stock performance and dividends."
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 1.031,
   "city": "Beaverton",
   "country": "United States",
   "employees": 73000.0,
-  "forward_pe": 25.092876,
+  "forward_pe": 25.727861,
   "high_52w": 69.14,
   "industry": "Footwear & Accessories",
   "long_name": "NIKE, Inc.",
   "low_52w": 31.97,
-  "market_cap": 51064918016.0,
-  "pe": 16.528847,
+  "market_cap": 52357136384.0,
+  "pe": 16.947117,
   "profit_margin": 0.0674,
   "quote_type": "EQUITY",
   "revenue": 45890998272.0,

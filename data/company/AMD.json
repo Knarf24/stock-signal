@@ -20,128 +20,128 @@
  },
  "news": [
   {
+   "date": "2026-12-10",
+   "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-doubles-down-on-xe-beam-crsp-ktos-stocks-offloads-amd-nvda-pltr-shop/cN5ZMh2R9Ds",
+   "source": "Stocktwits",
+   "summary": "Through its ARK Innovation ETF, the firm bought 206,421 XE shares worth roughly $1.6 million, marking a purchase in the nuclear firm for a second consecutive day.",
+   "title": "Cathie Wood\u2019s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks \u2014 Offloads AMD, NVDA, PLTR, SHOP"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-blunt-call-on-nvidia-stock-doubles-down-on-amd",
+   "source": "TheStreet",
+   "summary": "Cramer\u2019s latest comments mark a notable shift in his market outlook.",
+   "title": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD"
+  },
+  {
    "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-robotics-automation-002213988.html",
-   "source": "Insider Monkey",
-   "summary": "Leopold Aschenbrenner, founder of the artificial intelligence-focused investment firm Situational Awareness LP, believes robotics could be approaching a major technological breakthrough in 2027. In his firm\u2019s third-quarter investor letter, dated November 24, 2026, Aschenbrenner argued that the principal barrier to automating physical tasks has been the capabilities of AI models rather than limitations in robotic [\u2026]",
-   "title": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026/card/stocks-to-watch-nvidia-spacex-toll-brothers-Uiz6iFvXkGxuY8QCZwAy?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "\u2198\ufe0f Nvidia (NVDA): Market watchers poured over the transcript of General Counsel Tim Teter's testimony before Congress while awaiting a delayed quarterly filing.",
-   "title": "Stocks to Watch Recap: Nvidia, SpaceX, Toll Brothers, Microsoft"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://www.barrons.com/articles/nvidia-amd-bloom-spacex-gamestop-and-more-stocks-that-explain-todays-market-d7807206?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "Nvidia falls after the U.S. charges a Chinese executive in an alleged scheme to divert its technology to China.",
-   "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today\u2019s Market"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
-   "source": "Yahoo Finance",
-   "summary": "Nvidia stock was on pace to snap a four-day losing streak on Tuesday.",
-   "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/options/articles/billionaires-quietly-buying-10-ai-205940120.html",
-   "source": "Insider Monkey",
-   "summary": "A Bloomberg report published on December 6, 2026 said that stock market volatility has eased since the November selloff, yet some investors are preparing for a rougher ride in 2027 and beyond. According to the report, hedge funds and other large investors are buying longer-dated options, and the longer end of the options curve became [\u2026]",
-   "title": "Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/08/advanced-micro-devices-vs-arm-which-stock-is-the-better-buy-for-2027/",
+   "link": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/",
    "source": "Motley Fool",
-   "summary": "One of these chip companies sells the GPUs and racks driving AI data center growth, while the other collects royalties on nearly every smartphone.",
-   "title": "Advanced Micro Devices vs. Arm: Which Stock Is the Better Buy for 2027?"
+   "summary": "The AI infrastructure build-out will keep heating up in 2027.",
+   "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/technology/articles/cathie-wood-makes-surprising-shift-204239804.html",
+   "source": "GuruFocus.com",
+   "summary": "ARK Invest increases its exposure to AMD, Rocket Lab and Tesla while reducing holdings in Nvidia and other technology companies.",
+   "title": "Cathie Wood makes a surprising shift from Nvidia to AMD"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/technology/articles/lisa-su-makes-bold-move-204221706.html",
+   "source": "GuruFocus.com",
+   "summary": "AMD's ambitious growth strategy is taking an interesting turn.",
+   "title": "Lisa Su Makes Bold Move in AMD's Battle With Nvidia"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html",
+   "source": "TipRanks",
+   "summary": "Cathie Wood\u2019s ARK Invest bought shares of Advanced Micro Devices (AMD) and Rocket Lab (RKLB) on Tuesday, December 8. The investment firm also bought shares of Tesla (TSLA) and Robinhood (HOOD). According to ARK\u2019s daily disclosures, the firm sold shares of Nvidia (NVDA), Meta Platforms (META), and Shopify (SHOP). Wood Buys AMD, RKLB, and More Wood\u2019s ARK bought 25,860 shares of chip giant AMD through the ARK Innovation ETF (ARKK), ARK Autonomous Technology & Robotics ETF (ARKQ) and ARK Space & Def",
+   "title": "Cathie Wood\u2019s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "deec948fa0cf",
+  "by": "rules",
+  "digest": "59d9ac3cd560",
   "items": [
    {
+    "date": "2026-12-10",
+    "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-doubles-down-on-xe-beam-crsp-ktos-stocks-offloads-amd-nvda-pltr-shop/cN5ZMh2R9Ds",
+    "plain": "",
+    "source": "Stocktwits",
+    "summary": "Through its ARK Innovation ETF, the firm bought 206,421 XE shares worth roughly $1.6 million, marking a purchase in the nuclear firm for a second consecutive day.",
+    "tag": "neutral",
+    "title": "Cathie Wood\u2019s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks \u2014 Offloads AMD, NVDA, PLTR, SHOP",
+    "why": ""
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-blunt-call-on-nvidia-stock-doubles-down-on-amd",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "Cramer\u2019s latest comments mark a notable shift in his market outlook.",
+    "tag": "neutral",
+    "title": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
+    "why": ""
+   },
+   {
     "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-robotics-automation-002213988.html",
+    "link": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/",
     "plain": "",
-    "source": "Insider Monkey",
-    "summary": "Leopold Aschenbrenner, founder of the artificial intelligence-focused investment firm Situational Awareness LP, believes robotics could be approaching a major technological breakthrough in 2027. In his firm\u2019s third-quarter investor letter, dated November 24, 2026, Aschenbrenner argued that the principal barrier to automating physical tasks has been the capabilities of AI models rather than limitations in robotic [\u2026]",
-    "tag": "neutral",
-    "title": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
-    "why": ""
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026/card/stocks-to-watch-nvidia-spacex-toll-brothers-Uiz6iFvXkGxuY8QCZwAy?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "The Wall Street Journal",
-    "summary": "\u2198\ufe0f Nvidia (NVDA): Market watchers poured over the transcript of General Counsel Tim Teter's testimony before Congress while awaiting a delayed quarterly filing.",
-    "tag": "neutral",
-    "title": "Stocks to Watch Recap: Nvidia, SpaceX, Toll Brothers, Microsoft",
-    "why": ""
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.barrons.com/articles/nvidia-amd-bloom-spacex-gamestop-and-more-stocks-that-explain-todays-market-d7807206?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "Barrons.com",
-    "summary": "Nvidia falls after the U.S. charges a Chinese executive in an alleged scheme to divert its technology to China.",
-    "tag": "neutral",
-    "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today\u2019s Market",
-    "why": ""
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
-    "plain": "",
-    "source": "Yahoo Finance",
-    "summary": "Nvidia stock was on pace to snap a four-day losing streak on Tuesday.",
-    "tag": "bad",
-    "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
-    "why": ""
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/markets/options/articles/billionaires-quietly-buying-10-ai-205940120.html",
-    "plain": "",
-    "source": "Insider Monkey",
-    "summary": "A Bloomberg report published on December 6, 2026 said that stock market volatility has eased since the November selloff, yet some investors are preparing for a rougher ride in 2027 and beyond. According to the report, hedge funds and other large investors are buying longer-dated options, and the longer end of the options curve became [\u2026]",
-    "tag": "neutral",
-    "title": "Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick",
-    "why": ""
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/08/advanced-micro-devices-vs-arm-which-stock-is-the-better-buy-for-2027/",
-    "plain": "An article compares Advanced Micro Devices and Arm to see which chip company is better positioned for future growth.",
     "source": "Motley Fool",
-    "summary": "One of these chip companies sells the GPUs and racks driving AI data center growth, while the other collects royalties on nearly every smartphone.",
+    "summary": "The AI infrastructure build-out will keep heating up in 2027.",
     "tag": "neutral",
-    "title": "Advanced Micro Devices vs. Arm: Which Stock Is the Better Buy for 2027?",
-    "why": "It is an editorial comparison without specific new business results."
+    "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/technology/articles/cathie-wood-makes-surprising-shift-204239804.html",
+    "plain": "",
+    "source": "GuruFocus.com",
+    "summary": "ARK Invest increases its exposure to AMD, Rocket Lab and Tesla while reducing holdings in Nvidia and other technology companies.",
+    "tag": "neutral",
+    "title": "Cathie Wood makes a surprising shift from Nvidia to AMD",
+    "why": ""
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/technology/articles/lisa-su-makes-bold-move-204221706.html",
+    "plain": "",
+    "source": "GuruFocus.com",
+    "summary": "AMD's ambitious growth strategy is taking an interesting turn.",
+    "tag": "good",
+    "title": "Lisa Su Makes Bold Move in AMD's Battle With Nvidia",
+    "why": ""
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html",
+    "plain": "",
+    "source": "TipRanks",
+    "summary": "Cathie Wood\u2019s ARK Invest bought shares of Advanced Micro Devices (AMD) and Rocket Lab (RKLB) on Tuesday, December 8. The investment firm also bought shares of Tesla (TSLA) and Robinhood (HOOD). According to ARK\u2019s daily disclosures, the firm sold shares of Nvidia (NVDA), Meta Platforms (META), and Shopify (SHOP). Wood Buys AMD, RKLB, and More Wood\u2019s ARK bought 25,860 shares of chip giant AMD through the ARK Innovation ETF (ARKK), ARK Autonomous Technology & Robotics ETF (ARKQ) and ARK Space & Def",
+    "tag": "neutral",
+    "title": "Cathie Wood\u2019s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
+    "why": ""
    }
   ],
-  "overview": "Recent news discusses general market trends, artificial intelligence demand, and compares Advanced Micro Devices to another chip company."
+  "overview": null
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 2.573,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 31000.0,
-  "forward_pe": 23.79623,
+  "forward_pe": 24.869152,
   "high_52w": 658.52,
   "industry": "Semiconductors",
   "long_name": "Advanced Micro Devices, Inc.",
   "low_52w": 188.22,
-  "market_cap": 693406269440.0,
-  "pe": 89.52137,
+  "market_cap": 724670480384.0,
+  "pe": 93.55769,
   "profit_margin": 0.16769,
   "quote_type": "EQUITY",
   "revenue": 45435998208.0,

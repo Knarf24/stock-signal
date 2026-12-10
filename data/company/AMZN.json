@@ -21,128 +21,128 @@
  },
  "news": [
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-berkshire-045400578.html",
-   "source": "Zacks",
-   "summary": "Berkshire Hathaway, and Apple have been highlighted in this Value Investor article.",
-   "title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://247wallst.com/personal-finance/2026/12/08/a-four-legged-delivery-robot-knocks-him-down-on-his-own-sidewalk-and-he-settles-for-300000-medicare-paid-his-hospital-bills-and-takes-its-cut-before-he-sees-a-dollar/",
-   "source": "24/7 Wall St.",
-   "summary": "A robot knocks a retiree down, a $300,000 settlement lands, and Medicare steps in line first. Whether a lawyer helps or hurts his final take may surprise you, and the same rule can reach anyone on Medicare.",
-   "title": "A Four-Legged Delivery Robot Knocks Him Down on His Own Sidewalk, and He Settles for $300,000. Medicare Paid His Hospital Bills, and Takes Its Cut Before He Sees a Dollar"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://www.thestreet.com/investing/amazon-joins-a-10-billion-bet-on-elon-musks-biggest-rival",
-   "source": "TheStreet",
-   "summary": "Jeff Bezos\u2019 latest milestone could have far-reaching implications for America\u2019s internet market.",
-   "title": "Amazon joins a $10 billion bet on Elon Musk's biggest rival"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/video/stagwell-ceo-trust-companies-changed-015600586.html",
-   "source": "WSJ",
-   "summary": "In a Harvard CAPS/Harris Poll, 56% of respondents said they didn\u2019t trust CEOs to do the right thing. Stagwell CEO Mark Penn explains how companies earned goodwill during the pandemic and how inflation is shaping public sentiment now.",
-   "title": "Stagwell CEO on How Trust in Companies Has Changed Since the Pandemic"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://www.fool.com/investing/2026/12/08/amazon-tried-to-stop-spacexs-1-million-ai-satellites-the-fcc-said-yes-anyway/",
+   "date": "2026-12-10",
+   "link": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/",
    "source": "Motley Fool",
-   "summary": "SpaceX promised 1 million AI satellites. Amazon said it would take \"centuries.\" Elon Musk said he'll do it in 14 years.",
-   "title": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway."
+   "summary": "Amazon's custom chip business could become a fourth pillar, and that's what tips the scales for Amazon heading into 2027.",
+   "title": "Apple and Amazon Are by Far the Best-Performing \u201cMagnificent Seven\u201d Stocks This Year. Here\u2019s the Better Buy for 2027."
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-robotics-automation-002213988.html",
-   "source": "Insider Monkey",
-   "summary": "Leopold Aschenbrenner, founder of the artificial intelligence-focused investment firm Situational Awareness LP, believes robotics could be approaching a major technological breakthrough in 2027. In his firm\u2019s third-quarter investor letter, dated November 24, 2026, Aschenbrenner argued that the principal barrier to automating physical tasks has been the capabilities of AI models rather than limitations in robotic [\u2026]",
-   "title": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027"
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/economy/articles/november-us-container-imports-were-100302271.html",
+   "source": "Reuters",
+   "summary": "By Lisa Baertlein LOS ANGELES, Dec 10 (Reuters) - US container imports surged 10.3% in November from a year earlier, hitting the second-highest level for the month, supply chain technology provider \u200b",
+   "title": "November US container imports were second-highest on record, Descartes says"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://www.retail-insight-network.com/news/amazon-widens-same-day-grocery-delivery/",
+   "source": "Retail Insight Network",
+   "summary": "Prime members receive free same-day delivery on grocery orders above $25, and non-Prime customers can use the service for an additional fee.",
+   "title": "Amazon widens same-day grocery delivery to 3,000-plus US cities and towns"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://www.fool.com/investing/2026/12/10/is-buying-amazon-stock-now-a-brilliant-move-or-a-disaster-waiting-to-happen/",
+   "source": "Motley Fool",
+   "summary": "Investors should weigh Amazon's strength in e-commerce and the cloud against its massive capital expenditures.",
+   "title": "Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-cash-flow-stocks-48-081337251.html",
+   "source": "Simply Wall St.",
+   "summary": "With the Federal Reserve lifting interest rates again and signaling that borrowing costs may stay higher for longer, investors are suddenly paying much closer attention to cash. Companies that generate solid cash flows yet trade below fair value can offer a margin of safety when money is no longer cheap. This article highlights three stocks that screen as attractively priced on cash flow and explains why they might deserve a closer look now. The three ideas below are only a sample, and the...",
+   "title": "3 Cash Flow Stocks With Up To 48% Discount To Fair Value"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "The mayor said the legislation, which is headed for a final vote next week, \u201cwill send a message to the entire country.\u201d",
+   "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "0bd6cfea3c07",
+  "digest": "20551554c766",
   "items": [
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-berkshire-045400578.html",
-    "plain": "An investment article highlighted Apple and Berkshire Hathaway.",
-    "source": "Zacks",
-    "summary": "Berkshire Hathaway, and Apple have been highlighted in this Value Investor article.",
-    "tag": "neutral",
-    "title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple",
-    "why": "It mentions other companies without impacting Amazon."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://247wallst.com/personal-finance/2026/12/08/a-four-legged-delivery-robot-knocks-him-down-on-his-own-sidewalk-and-he-settles-for-300000-medicare-paid-his-hospital-bills-and-takes-its-cut-before-he-sees-a-dollar/",
-    "plain": "A delivery robot knocked down a person who then settled for $300,000.",
-    "source": "24/7 Wall St.",
-    "summary": "A robot knocks a retiree down, a $300,000 settlement lands, and Medicare steps in line first. Whether a lawyer helps or hurts his final take may surprise you, and the same rule can reach anyone on Medicare.",
-    "tag": "bad",
-    "title": "A Four-Legged Delivery Robot Knocks Him Down on His Own Sidewalk, and He Settles for $300,000. Medicare Paid His Hospital Bills, and Takes Its Cut Before He Sees a Dollar",
-    "why": "Delivery robots causing injuries creates legal trouble and bad publicity."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://www.thestreet.com/investing/amazon-joins-a-10-billion-bet-on-elon-musks-biggest-rival",
-    "plain": "Amazon joined a massive ten billion dollar investment in a rival to Elon Musk.",
-    "source": "TheStreet",
-    "summary": "Jeff Bezos\u2019 latest milestone could have far-reaching implications for America\u2019s internet market.",
-    "tag": "good",
-    "title": "Amazon joins a $10 billion bet on Elon Musk's biggest rival",
-    "why": "Investing in internet competitors helps expand their market reach."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/video/stagwell-ceo-trust-companies-changed-015600586.html",
-    "plain": "A poll showed most people do not trust chief executive officers.",
-    "source": "WSJ",
-    "summary": "In a Harvard CAPS/Harris Poll, 56% of respondents said they didn\u2019t trust CEOs to do the right thing. Stagwell CEO Mark Penn explains how companies earned goodwill during the pandemic and how inflation is shaping public sentiment now.",
-    "tag": "neutral",
-    "title": "Stagwell CEO on How Trust in Companies Has Changed Since the Pandemic",
-    "why": "It discusses general public trust rather than Amazon specifically."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://www.fool.com/investing/2026/12/08/amazon-tried-to-stop-spacexs-1-million-ai-satellites-the-fcc-said-yes-anyway/",
-    "plain": "The government allowed SpaceX to launch many satellites despite Amazon objecting.",
+    "date": "2026-12-10",
+    "link": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/",
+    "plain": "Amazon has a custom chip business that could grow to become a major new part of the company.",
     "source": "Motley Fool",
-    "summary": "SpaceX promised 1 million AI satellites. Amazon said it would take \"centuries.\" Elon Musk said he'll do it in 14 years.",
-    "tag": "bad",
-    "title": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
-    "why": "A competitor gained approval for a major space project over Amazon's objections."
+    "summary": "Amazon's custom chip business could become a fourth pillar, and that's what tips the scales for Amazon heading into 2027.",
+    "tag": "good",
+    "title": "Apple and Amazon Are by Far the Best-Performing \u201cMagnificent Seven\u201d Stocks This Year. Here\u2019s the Better Buy for 2027.",
+    "why": "New business areas help the company grow and earn more."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-robotics-automation-002213988.html",
-    "plain": "Reports noted that robotics and automation might see big breakthroughs soon.",
-    "source": "Insider Monkey",
-    "summary": "Leopold Aschenbrenner, founder of the artificial intelligence-focused investment firm Situational Awareness LP, believes robotics could be approaching a major technological breakthrough in 2027. In his firm\u2019s third-quarter investor letter, dated November 24, 2026, Aschenbrenner argued that the principal barrier to automating physical tasks has been the capabilities of AI models rather than limitations in robotic [\u2026]",
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/economy/articles/november-us-container-imports-were-100302271.html",
+    "plain": "US container imports rose sharply in November, hitting the second-highest level for that month on record.",
+    "source": "Reuters",
+    "summary": "By Lisa Baertlein LOS ANGELES, Dec 10 (Reuters) - US container imports surged 10.3% in November from a year earlier, hitting the second-highest level for the month, supply chain technology provider \u200b",
     "tag": "neutral",
-    "title": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
-    "why": "It discusses general industry trends rather than Amazon's specific business."
+    "title": "November US container imports were second-highest on record, Descartes says",
+    "why": "Reports general shipping trends without focusing directly on Amazon."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://www.retail-insight-network.com/news/amazon-widens-same-day-grocery-delivery/",
+    "plain": "Amazon expanded its fast grocery delivery service to over 3,000 cities and towns in the United States.",
+    "source": "Retail Insight Network",
+    "summary": "Prime members receive free same-day delivery on grocery orders above $25, and non-Prime customers can use the service for an additional fee.",
+    "tag": "good",
+    "title": "Amazon widens same-day grocery delivery to 3,000-plus US cities and towns",
+    "why": "Reaching more customers helps sell more goods and services."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://www.fool.com/investing/2026/12/10/is-buying-amazon-stock-now-a-brilliant-move-or-a-disaster-waiting-to-happen/",
+    "plain": "People look at Amazon for its strong online shopping and cloud business, alongside its large spending.",
+    "source": "Motley Fool",
+    "summary": "Investors should weigh Amazon's strength in e-commerce and the cloud against its massive capital expenditures.",
+    "tag": "mixed",
+    "title": "Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?",
+    "why": "Strong operations are balanced by very high spending costs."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/3-cash-flow-stocks-48-081337251.html",
+    "plain": "Higher interest rates mean borrowing money costs more, making companies that generate steady cash more appealing.",
+    "source": "Simply Wall St.",
+    "summary": "With the Federal Reserve lifting interest rates again and signaling that borrowing costs may stay higher for longer, investors are suddenly paying much closer attention to cash. Companies that generate solid cash flows yet trade below fair value can offer a margin of safety when money is no longer cheap. This article highlights three stocks that screen as attractively priced on cash flow and explains why they might deserve a closer look now. The three ideas below are only a sample, and the...",
+    "tag": "neutral",
+    "title": "3 Cash Flow Stocks With Up To 48% Discount To Fair Value",
+    "why": "Discusses general market interest rates instead of Amazon news."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?siteid=yhoof2&yptr=yahoo",
+    "plain": "New legislation agreed upon by the NYC Council and mayor is set to change Amazon's delivery business.",
+    "source": "The Wall Street Journal",
+    "summary": "The mayor said the legislation, which is headed for a final vote next week, \u201cwill send a message to the entire country.\u201d",
+    "tag": "bad",
+    "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
+    "why": "New rules can add costs or make operations harder."
    }
   ],
-  "overview": "Recent news about Amazon covers a massive internet investment, a satellite dispute with a rival, and general reports on robotics and leadership."
+  "overview": "Amazon is growing its grocery delivery service and chip business, but faces a new local bill that could change its delivery operations."
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 1.46,
   "city": "Seattle",
   "country": "United States",
   "employees": 1638000.0,
-  "forward_pe": 23.732658,
+  "forward_pe": 23.560677,
   "high_52w": 287.2,
   "industry": "Internet Retail",
   "long_name": "Amazon.com, Inc.",
   "low_52w": 196.0,
-  "market_cap": 2805252227072.0,
-  "pe": 20.972513,
+  "market_cap": 2784923484160.0,
+  "pe": 20.48926,
   "profit_margin": 0.16900998,
   "quote_type": "EQUITY",
   "revenue": 797455024128.0,

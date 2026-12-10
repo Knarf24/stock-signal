@@ -101,128 +101,128 @@
  },
  "news": [
   {
+   "date": "2026-12-09",
+   "link": "https://www.barrons.com/articles/bernie-sanders-medicare-for-all-health-insurer-stocks-d885a048?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Wyden is poised to lead the Senate Finance Committee and says he\u2019ll support the bill Bernie Sanders plans to introduce early next year.",
+   "title": "Ron Wyden Backs Medicare for All and Plans a Hearing on Health Insurers"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://247wallst.com/investing/2026/12/09/4-sleep-well-at-night-healthcare-dividend-stocks-for-worry-free-income/",
+   "source": "24/7 Wall St.",
+   "summary": "Drugs, devices and insurance all keep earning when the economy stalls, but each of these four healthcare blue chips hides a different threat to your paycheck. One faces lawsuits, one a fading blockbuster, and one a cost squeeze.",
+   "title": "4 \u201cSleep-Well-at-Night\u201d Healthcare Dividend Stocks for Worry-Free Income"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/humana-rallies-64-4-ytd-150000768.html",
+   "source": "Zacks",
+   "summary": "HUM stock surges 64.4% this year as its Medicare Advantage outlook improves. But can an earnings rebound justify its steep valuation?",
+   "title": "Humana Rallies 64.4% YTD: Is It Too Late to Buy the Stock Now?"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.trefis.com/stock/unh/articles/632483/is-unitedhealth-safer-or-riskier-than-a-year-ago/2026-12-09",
+   "source": "Trefis",
+   "summary": "If you own UnitedHealth Group stock, you most likely bought it for steady profits and a dividend that has grown every year since 2014. On October 13, the company raised its profit outlook for 2026, yet the shares have fallen about 8% over the past month. So is UnitedHealth safer or riskier to own than it was a year ago.",
+   "title": "Is UnitedHealth Safer Or Riskier Than A Year Ago?"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.tikr.com/blog/stanley-druckenmiller-george-soros-and-another-famous-investor-own-humana-heres-who-bought-recently?ref=yahoofinance&tlnk=yf-261209-v9jccv7j",
+   "source": "TIKR",
+   "summary": "Key TakeawaysStanley Druckenmiller\u2019s Duquesne Family Office opened a $25 million Humana position in the third quarter, George Soros\u2019 fund added 23% to its stake, and Ken Fisher\u2019s firm holds a small one. Analysts expect Humana\u2019s EPS to roughly quadruple from 2026 to 2028.",
+   "title": "Stanley Druckenmiller, George Soros and Another Famous Investor Own Humana. Here\u2019s Who Bought Recently"
+  },
+  {
    "date": "2026-12-08",
    "link": "https://finance.yahoo.com/healthcare/articles/unhs-valuation-shrinks-earnings-estimates-154800554.html",
    "source": "Zacks",
    "summary": "UnitedHealth trades below its five-year valuation median as earnings estimates climb. Can improving margins outweigh Medicare Advantage policy uncertainty?",
    "title": "UNH's Valuation Shrinks as Earnings Estimates Rise: Right Time to Buy?"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cvs-stock-hold-higher-eps-143000661.html",
-   "source": "Zacks",
-   "summary": "CVS Health raises its 2026 EPS and cash flow outlook as Aetna's margin recovery and pharmacy strength drive growth, but separation risks remain.",
-   "title": "Is CVS Stock a Hold on Its Higher EPS and Operating Cash Flow Targets?"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://www.healthcaredive.com/news/pcma-rebrand-pharmacy-benefits-alliance-pbm-lobby/876651/",
-   "source": "Healthcare Dive",
-   "summary": "The Pharmaceutical Care Management Association is taking \u201cnew year, new me\u201d literally, with a rebrand that goes into effect on Jan. 3.",
-   "title": "PCMA rebrands to Pharmacy Benefits Alliance at inflection point for PBMs"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/healthcare/articles/humanas-increased-reinsurance-improving-capital-125500876.html",
-   "source": "Zacks",
-   "summary": "HUM is increasing reinsurance use to reduce capital requirements, lower funding costs and preserve borrowing capacity while managing medical cost pressures.",
-   "title": "How Humana's Increased Reinsurance Use Is Improving Capital Efficiency"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://www.trefis.com/stock/unh/articles/632083/what-would-stubborn-medical-costs-do-to-unitedhealth-stock/2026-12-08",
-   "source": "Trefis",
-   "summary": "For questions about this article or underlying research, email help@trefis.com.",
-   "title": "What Would Stubborn Medical Costs Do To UnitedHealth Stock?"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://www.tikr.com/blog/6-big-funds-bought-cencora-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-4mx9f5pw",
-   "source": "TIKR",
-   "summary": "Key TakeawaysSix of 460 big funds bought Cencora in the quarter ended Sept. 30 and five sold, and the stock is up 20% since then.",
-   "title": "6 Big Funds Bought Cencora Last Quarter, While 5 Sold. Who\u2019s Right?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "890bdba05253",
+  "digest": "1b14e604a611",
   "items": [
+   {
+    "date": "2026-12-09",
+    "link": "https://www.barrons.com/articles/bernie-sanders-medicare-for-all-health-insurer-stocks-d885a048?siteid=yhoof2&yptr=yahoo",
+    "plain": "A senator plans to support a government-run healthcare bill and hold hearings on health insurance companies.",
+    "source": "Barrons.com",
+    "summary": "Wyden is poised to lead the Senate Finance Committee and says he\u2019ll support the bill Bernie Sanders plans to introduce early next year.",
+    "tag": "bad",
+    "title": "Ron Wyden Backs Medicare for All and Plans a Hearing on Health Insurers",
+    "why": "Government-run healthcare could reduce the customer base for private insurers."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://247wallst.com/investing/2026/12/09/4-sleep-well-at-night-healthcare-dividend-stocks-for-worry-free-income/",
+    "plain": "Articles note that healthcare companies keep earning during slow economies, but each faces specific threats like lawsuits or rising costs.",
+    "source": "24/7 Wall St.",
+    "summary": "Drugs, devices and insurance all keep earning when the economy stalls, but each of these four healthcare blue chips hides a different threat to your paycheck. One faces lawsuits, one a fading blockbuster, and one a cost squeeze.",
+    "tag": "mixed",
+    "title": "4 \u201cSleep-Well-at-Night\u201d Healthcare Dividend Stocks for Worry-Free Income",
+    "why": "Steady earnings are positive, but hidden threats pose risks to business."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/humana-rallies-64-4-ytd-150000768.html",
+    "plain": "A competitor saw its stock and Medicare Advantage outlook improve this year.",
+    "source": "Zacks",
+    "summary": "HUM stock surges 64.4% this year as its Medicare Advantage outlook improves. But can an earnings rebound justify its steep valuation?",
+    "tag": "neutral",
+    "title": "Humana Rallies 64.4% YTD: Is It Too Late to Buy the Stock Now?",
+    "why": "This describes a competitor's market activity rather than UnitedHealth directly."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.trefis.com/stock/unh/articles/632483/is-unitedhealth-safer-or-riskier-than-a-year-ago/2026-12-09",
+    "plain": "UnitedHealth raised its profit expectations for the year, though its shares recently fell in value.",
+    "source": "Trefis",
+    "summary": "If you own UnitedHealth Group stock, you most likely bought it for steady profits and a dividend that has grown every year since 2014. On October 13, the company raised its profit outlook for 2026, yet the shares have fallen about 8% over the past month. So is UnitedHealth safer or riskier to own than it was a year ago.",
+    "tag": "good",
+    "title": "Is UnitedHealth Safer Or Riskier Than A Year Ago?",
+    "why": "Raising profit expectations shows the underlying business is growing earnings."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.tikr.com/blog/stanley-druckenmiller-george-soros-and-another-famous-investor-own-humana-heres-who-bought-recently?ref=yahoofinance&tlnk=yf-261209-v9jccv7j",
+    "plain": "Several famous investors bought shares in a competing health insurance company.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysStanley Druckenmiller\u2019s Duquesne Family Office opened a $25 million Humana position in the third quarter, George Soros\u2019 fund added 23% to its stake, and Ken Fisher\u2019s firm holds a small one. Analysts expect Humana\u2019s EPS to roughly quadruple from 2026 to 2028.",
+    "tag": "neutral",
+    "title": "Stanley Druckenmiller, George Soros and Another Famous Investor Own Humana. Here\u2019s Who Bought Recently",
+    "why": "Investor share purchases involve a competitor rather than UnitedHealth's operations."
+   },
    {
     "date": "2026-12-08",
     "link": "https://finance.yahoo.com/healthcare/articles/unhs-valuation-shrinks-earnings-estimates-154800554.html",
-    "plain": "UnitedHealth shares trade below their typical five-year valuation while profit estimates rise, though questions remain about future government insurance policies.",
+    "plain": "UnitedHealth's expected earnings are climbing while policy uncertainties surround government insurance programs.",
     "source": "Zacks",
     "summary": "UnitedHealth trades below its five-year valuation median as earnings estimates climb. Can improving margins outweigh Medicare Advantage policy uncertainty?",
     "tag": "mixed",
     "title": "UNH's Valuation Shrinks as Earnings Estimates Rise: Right Time to Buy?",
-    "why": "Higher profit estimates help, but insurance policy uncertainty creates risk."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/cvs-stock-hold-higher-eps-143000661.html",
-    "plain": "Competitor CVS Health raised its profit and cash flow outlook due to better insurance margins, despite risks related to its business separation.",
-    "source": "Zacks",
-    "summary": "CVS Health raises its 2026 EPS and cash flow outlook as Aetna's margin recovery and pharmacy strength drive growth, but separation risks remain.",
-    "tag": "neutral",
-    "title": "Is CVS Stock a Hold on Its Higher EPS and Operating Cash Flow Targets?",
-    "why": "This news is about a rival company rather than UnitedHealth directly."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.healthcaredive.com/news/pcma-rebrand-pharmacy-benefits-alliance-pbm-lobby/876651/",
-    "plain": "An industry group representing pharmacy benefit managers is rebranding itself as the Pharmacy Benefits Alliance starting January 3.",
-    "source": "Healthcare Dive",
-    "summary": "The Pharmaceutical Care Management Association is taking \u201cnew year, new me\u201d literally, with a rebrand that goes into effect on Jan. 3.",
-    "tag": "neutral",
-    "title": "PCMA rebrands to Pharmacy Benefits Alliance at inflection point for PBMs",
-    "why": "A simple name change by an industry group does not directly impact business."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/healthcare/articles/humanas-increased-reinsurance-improving-capital-125500876.html",
-    "plain": "Competitor Humana is using more reinsurance to reduce capital needs, lower funding costs, and manage medical expenses.",
-    "source": "Zacks",
-    "summary": "HUM is increasing reinsurance use to reduce capital requirements, lower funding costs and preserve borrowing capacity while managing medical cost pressures.",
-    "tag": "neutral",
-    "title": "How Humana's Increased Reinsurance Use Is Improving Capital Efficiency",
-    "why": "This report focuses on Humana rather than UnitedHealth."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.trefis.com/stock/unh/articles/632083/what-would-stubborn-medical-costs-do-to-unitedhealth-stock/2026-12-08",
-    "plain": "An article asks about the potential effects of stubborn medical costs on UnitedHealth, but provides no specific details or research.",
-    "source": "Trefis",
-    "summary": "For questions about this article or underlying research, email help@trefis.com.",
-    "tag": "neutral",
-    "title": "What Would Stubborn Medical Costs Do To UnitedHealth Stock?",
-    "why": "The headline only offers contact information and contains no factual news."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://www.tikr.com/blog/6-big-funds-bought-cencora-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-4mx9f5pw",
-    "plain": "A small number of large investment funds bought shares of Cencora last quarter while others sold.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysSix of 460 big funds bought Cencora in the quarter ended Sept. 30 and five sold, and the stock is up 20% since then.",
-    "tag": "neutral",
-    "title": "6 Big Funds Bought Cencora Last Quarter, While 5 Sold. Who\u2019s Right?",
-    "why": "This article discusses Cencora, not UnitedHealth."
+    "why": "Rising earnings are positive, but policy uncertainty creates business risks."
    }
   ],
-  "overview": "Recent news discusses UnitedHealth's valuation and profit estimates, alongside broader updates about competitors and the healthcare industry."
+  "overview": "Recent news focuses on political scrutiny facing health insurers, changing profit expectations, and market performance in the healthcare sector."
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 0.557,
   "city": "Eden Prairie",
   "country": "United States",
   "employees": 390000.0,
-  "forward_pe": 15.4146805,
+  "forward_pe": 15.332387,
   "high_52w": 461.62,
   "industry": "Healthcare Plans",
   "long_name": "UnitedHealth Group Incorporated",
   "low_52w": 255.97,
-  "market_cap": 323983835136.0,
-  "pe": 20.46293,
+  "market_cap": 322281406464.0,
+  "pe": 20.635685,
   "profit_margin": 0.03529,
   "quote_type": "EQUITY",
   "revenue": 450059010048.0,

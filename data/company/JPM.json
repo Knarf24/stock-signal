@@ -103,128 +103,128 @@
  },
  "news": [
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-050600503.html",
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-morgan-060400403.html",
    "source": "Zacks",
-   "summary": "Palo Alto Networks and JPMorgan have been highlighted in this Investment Ideas article.",
-   "title": "Zacks Investment Ideas feature highlights: Palo Alto Networks and JPMorgan"
+   "summary": "Morgan Stanley, JPMorgan and Goldman Sachs are included in this Analyst Blog.",
+   "title": "The Zacks Analyst Blog Highlights Morgan Stanley, JPMorgan and Goldman Sachs"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://www.barrons.com/articles/citi-stock-price-internal-controls-0b6ad07f?siteid=yhoof2&yptr=yahoo",
+   "date": "2026-12-10",
+   "link": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "Daniel Pinto stepped out of the C-suite nearly two years ago after disagreements with Jamie Dimon, but he\u2019s leaving on good terms.",
+   "title": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.barrons.com/articles/bank-of-america-stock-price-ceo-brian-moynihan-c6c95508?siteid=yhoof2&yptr=yahoo",
    "source": "Barrons.com",
-   "summary": "The bank said that it has made \u201csignificant progress.\u201d",
-   "title": "Citi Is Still on the Hook for Sloppy Internal Controls After 6 Years"
+   "summary": "Investors are debating whether the stock is suffering because of the banking leader\u2019s increasingly cautious approach to business.",
+   "title": "How Bank of America\u2019s Message to Wall Street Fell Flat"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://247wallst.com/investing/2026/12/08/jamie-dimon-bet-half-his-money-on-one-bank-stock-in-2000-after-he-was-fired-at-42-the-57-million-stake-is-now-worth-more-than-800-million-and-at-67-he-began-to-sell/",
-   "source": "24/7 Wall St.",
-   "summary": "Jamie Dimon was fired from Citigroup at 42. Sixteen months later he put about $57 million, half his money, into Bank One stock. That block is now worth about $831 million in JPMorgan shares, and at 67 he started to sell.",
-   "title": "Jamie Dimon Bet Half His Money on One Bank Stock in 2000 After He Was Fired at 42. The $57 Million Stake Is Now Worth More Than $800 Million, and at 67 He Began to Sell"
+   "date": "2026-12-09",
+   "link": "https://nypost.com/2026/12/09/business/wild-market-swings-are-prompting-nervous-ceos-to-rush-mergers-jpmorgan-warns/",
+   "source": "NY Post",
+   "summary": "Fears of an artificial intelligence shakeup are prompting nervous CEOs to rush into mergers, JPMorgan Chase warned Wednesday.",
+   "title": "Wild market swings are prompting nervous CEOs to rush mergers, JPMorgan warns"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-nvda-tesla-tsla/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "Earnings movers include Ollie's Bargain Outlet, AutoZone, Toll Brothers and SailPoint.",
-   "title": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High"
+   "date": "2026-12-09",
+   "link": "https://www.tikr.com/blog/84-upside-for-broadcom-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-wpxj5pv3",
+   "source": "TIKR",
+   "summary": "Key TakeawaysBroadcom is 35% below its June closing high, and JPMorgan has kept its Overweight rating and $580 price target, 86% above the Dec. 8 close.",
+   "title": "84% Upside for Broadcom? JPMorgan Thinks So, and Here\u2019s How"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://www.barrons.com/articles/jpmorgan-stock-data-leak-claims-jamie-dimon-4fb0c1ed?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "The bank says it has found no evidence of a leak. CEO Jamie Dimon has warned that rushing to guard against AI-powered cyberattacks could lead to more disruptions.",
-   "title": "JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries."
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-investors-want-brian-moynihan-193007204.html",
-   "source": "Benzinga",
-   "summary": "Quick Read Bank of America shares have significantly underperformed major Wall Street rivals, falling 14.2% this year while JPMorgan, Goldman Sachs and Morgan Stanley have posted stronger gains. The gap has some shareholders questioning whether CEO Brian Moynihan should step...",
-   "title": "Why Some Investors Want Brian Moynihan Out as Bank of America Stock Lags Top Peers"
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/video/feds-inflation-expectation-pretty-nasty-192237687.html",
+   "source": "Bloomberg",
+   "summary": "Bob Michele, JPMorgan Asset Management's global head of fixed income, discusses his takeaways from the Federal Reserve's decision to raise interest rates by a quarter percentage point and pencil in an additional 50 basis points of increases in 2027.",
+   "title": "Fed's Inflation Expectation 'Pretty Nasty,' JPMorgan's Michele Says"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "7e55f1052a23",
+  "digest": "defe69971134",
   "items": [
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-050600503.html",
-    "plain": "Palo Alto Networks and JPMorgan were both featured together in a new investment ideas article.",
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-morgan-060400403.html",
+    "plain": "Analysts featured JPMorgan in a recent market blog post.",
     "source": "Zacks",
-    "summary": "Palo Alto Networks and JPMorgan have been highlighted in this Investment Ideas article.",
+    "summary": "Morgan Stanley, JPMorgan and Goldman Sachs are included in this Analyst Blog.",
     "tag": "neutral",
-    "title": "Zacks Investment Ideas feature highlights: Palo Alto Networks and JPMorgan",
-    "why": "It is just a media mention with no direct business impact."
+    "title": "The Zacks Analyst Blog Highlights Morgan Stanley, JPMorgan and Goldman Sachs",
+    "why": "It is just standard commentary without direct business impact."
    },
    {
-    "date": "2026-12-08",
-    "link": "https://www.barrons.com/articles/citi-stock-price-internal-controls-0b6ad07f?siteid=yhoof2&yptr=yahoo",
-    "plain": "Competitor bank Citi is still dealing with poor internal controls after six years.",
+    "date": "2026-12-10",
+    "link": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?siteid=yhoof2&yptr=yahoo",
+    "plain": "A long-time JPMorgan executive who disagreed with the CEO is leaving with a very large bonus.",
+    "source": "The Wall Street Journal",
+    "summary": "Daniel Pinto stepped out of the C-suite nearly two years ago after disagreements with Jamie Dimon, but he\u2019s leaving on good terms.",
+    "tag": "neutral",
+    "title": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
+    "why": "Payouts to departing staff are normal business operations."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.barrons.com/articles/bank-of-america-stock-price-ceo-brian-moynihan-c6c95508?siteid=yhoof2&yptr=yahoo",
+    "plain": "A competing bank struggled to deliver a message that pleased investors.",
     "source": "Barrons.com",
-    "summary": "The bank said that it has made \u201csignificant progress.\u201d",
+    "summary": "Investors are debating whether the stock is suffering because of the banking leader\u2019s increasingly cautious approach to business.",
     "tag": "neutral",
-    "title": "Citi Is Still on the Hook for Sloppy Internal Controls After 6 Years",
-    "why": "This news is about a rival bank, not JPMorgan directly."
+    "title": "How Bank of America\u2019s Message to Wall Street Fell Flat",
+    "why": "This is about a competitor, not JPMorgan directly."
    },
    {
-    "date": "2026-12-08",
-    "link": "https://247wallst.com/investing/2026/12/08/jamie-dimon-bet-half-his-money-on-one-bank-stock-in-2000-after-he-was-fired-at-42-the-57-million-stake-is-now-worth-more-than-800-million-and-at-67-he-began-to-sell/",
-    "plain": "JPMorgan CEO Jamie Dimon started selling a massive stake of bank shares he bought decades ago.",
-    "source": "24/7 Wall St.",
-    "summary": "Jamie Dimon was fired from Citigroup at 42. Sixteen months later he put about $57 million, half his money, into Bank One stock. That block is now worth about $831 million in JPMorgan shares, and at 67 he started to sell.",
-    "tag": "neutral",
-    "title": "Jamie Dimon Bet Half His Money on One Bank Stock in 2000 After He Was Fired at 42. The $57 Million Stake Is Now Worth More Than $800 Million, and at 67 He Began to Sell",
-    "why": "Personal stock sales by the leader do not change daily business operations."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-nvda-tesla-tsla/?src=A00220&yptr=yahoo",
-    "plain": "The stock market rose overall with big gains for the Dow and cybersecurity companies.",
-    "source": "Investor's Business Daily",
-    "summary": "Earnings movers include Ollie's Bargain Outlet, AutoZone, Toll Brothers and SailPoint.",
-    "tag": "neutral",
-    "title": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
-    "why": "It describes general market movement rather than specific company results."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.barrons.com/articles/jpmorgan-stock-data-leak-claims-jamie-dimon-4fb0c1ed?siteid=yhoof2&yptr=yahoo",
-    "plain": "JPMorgan investigated and found no proof of a data leak, though its leader warned against rushed cybersecurity.",
-    "source": "Barrons.com",
-    "summary": "The bank says it has found no evidence of a leak. CEO Jamie Dimon has warned that rushing to guard against AI-powered cyberattacks could lead to more disruptions.",
-    "tag": "neutral",
-    "title": "JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries.",
-    "why": "Finding no data leak prevents reputational harm to the bank."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-investors-want-brian-moynihan-193007204.html",
-    "plain": "Bank of America is lagging behind strong gains made by rivals like JPMorgan.",
-    "source": "Benzinga",
-    "summary": "Quick Read Bank of America shares have significantly underperformed major Wall Street rivals, falling 14.2% this year while JPMorgan, Goldman Sachs and Morgan Stanley have posted stronger gains. The gap has some shareholders questioning whether CEO Brian Moynihan should step...",
+    "date": "2026-12-09",
+    "link": "https://nypost.com/2026/12/09/business/wild-market-swings-are-prompting-nervous-ceos-to-rush-mergers-jpmorgan-warns/",
+    "plain": "JPMorgan warned that nervous company leaders are rushing into corporate mergers due to market fears.",
+    "source": "NY Post",
+    "summary": "Fears of an artificial intelligence shakeup are prompting nervous CEOs to rush into mergers, JPMorgan Chase warned Wednesday.",
     "tag": "good",
-    "title": "Why Some Investors Want Brian Moynihan Out as Bank of America Stock Lags Top Peers",
-    "why": "JPMorgan is performing better than its major competitors in the market."
+    "title": "Wild market swings are prompting nervous CEOs to rush mergers, JPMorgan warns",
+    "why": "Banks earn fees from helping companies merge."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.tikr.com/blog/84-upside-for-broadcom-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-wpxj5pv3",
+    "plain": "JPMorgan analysts shared a positive view on the future price of Broadcom shares.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysBroadcom is 35% below its June closing high, and JPMorgan has kept its Overweight rating and $580 price target, 86% above the Dec. 8 close.",
+    "tag": "neutral",
+    "title": "84% Upside for Broadcom? JPMorgan Thinks So, and Here\u2019s How",
+    "why": "Research reports are a standard service provided to clients."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/video/feds-inflation-expectation-pretty-nasty-192237687.html",
+    "plain": "A JPMorgan leader commented that the Federal Reserve's inflation expectations are tough.",
+    "source": "Bloomberg",
+    "summary": "Bob Michele, JPMorgan Asset Management's global head of fixed income, discusses his takeaways from the Federal Reserve's decision to raise interest rates by a quarter percentage point and pencil in an additional 50 basis points of increases in 2027.",
+    "tag": "neutral",
+    "title": "Fed's Inflation Expectation 'Pretty Nasty,' JPMorgan's Michele Says",
+    "why": "Sharing economic views does not directly change bank operations."
    }
   ],
-  "overview": "Recent news highlights JPMorgan being featured in investment ideas, investigating a data leak claim, and outperforming rivals in the stock market while its leader warns about rushed cybersecurity measures."
+  "overview": "Recent news covers analyst mentions, a major executive departure bonus, warnings about corporate mergers driven by market fears, and expert commentary on interest rates and tech companies."
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 1.026,
   "city": "New York",
   "country": "United States",
   "employees": 322964.0,
-  "forward_pe": 12.137261,
+  "forward_pe": 12.182455,
   "high_52w": 366.5,
   "industry": "Banks - Diversified",
   "long_name": "JPMorgan Chase & Co.",
   "low_52w": 279.1,
-  "market_cap": 827302084608.0,
-  "pe": 13.206019,
+  "market_cap": 830382604288.0,
+  "pe": 13.066861,
   "profit_margin": 0.34592,
   "quote_type": "EQUITY",
   "revenue": 190732992512.0,

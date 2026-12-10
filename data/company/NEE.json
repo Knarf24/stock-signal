@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/energy/articles/dominion-energy-d-reaches-deal-081754800.html",
+   "source": "Simply Wall St.",
+   "summary": "Dominion Energy (NYSE:D) and NextEra Energy reached a settlement tied to their proposed merger that ends the V.C. Summer surcharge earlier than previously scheduled. The agreement includes shareholder-funded benefits for South Carolina utility customers, with management stating there will be no additional customer charges. The SCE&G brand and locally based management are set to return in South Carolina as part of the settlement framework. This early end to the V.C. Summer surcharge and...",
+   "title": "Dominion Energy (D) Reaches Deal To End V.C. Summer Charge Early"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-dominion-vs-one-gas?ref=yahoofinancedividend&tlnk=yf-261209-v792247p",
+   "source": "TIKR",
+   "summary": "Key TakeawaysDominion Energy yields 4. 0% and ONE Gas yields 3.",
+   "title": "Better Dividend Stock for Retirees: Dominion vs. ONE Gas"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.trefis.com/stock/pcg/articles/632405/what-could-lift-pg-e-pcg-stock/2026-12-09",
+   "source": "Trefis",
+   "summary": "Shares of PG&E Corporation trade at about 10 times the company's earnings over the past twelve months, below their average of about 14 at the last 12 quarter ends. Management stopped giving guidance beyond 2027 during a review of how the company is organized and financed. So what could three years of owning PG&E return, and what has to go right.",
+   "title": "What Could Lift PG&E (PCG) Stock?"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.utilitydive.com/news/nextera-dominion-merger-agreement-south-carolina/876809/",
+   "source": "Utility Dive",
+   "summary": "The settlement agreement centers on ending a $494 million nuclear surcharge on customer bills. South Carolina regulators are slated to vote on the merger by the end of January.",
+   "title": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger"
+  },
+  {
    "date": "2026-12-09",
    "link": "https://finance.yahoo.com/energy/articles/nextera-dominion-strike-499-million-041000835.html",
    "source": "Oilprice.com",
@@ -113,116 +141,88 @@
    "source": "Zacks",
    "summary": "NextEra Energy (NEE) closed the most recent trading day at $85.39, moving 2.34% from the previous trading session.",
    "title": "NextEra Energy (NEE) Stock Slides as Market Rises: Facts to Know Before You Trade"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-210228926.html",
-   "source": "MT Newswires",
-   "summary": "Energy stocks rose late Tuesday afternoon with the NYSE Energy Sector Index gaining 0.5% and the Sta",
-   "title": "Sector Update: Energy Stocks Rise Late Afternoon"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://www.trefis.com/stock/nrg/articles/632223/what-s-holding-back-nrg-energy-stock/2026-12-08",
-   "source": "Trefis",
-   "summary": "NRG Energy grew its sales by about 17% in the twelve months to September 2026. Yet over the past year its stock lost about 41%, counting dividends, while the S&P 500 gained about 7%. The business is getting bigger. The trouble is how little of each sales dollar it keeps.",
-   "title": "What's Holding Back NRG Energy Stock?"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/energy/articles/nextera-energy-dominion-sign-deal-152909588.html",
-   "source": "MT Newswires",
-   "summary": "NextEra Energy (NEE) and Dominion Energy (D) said Tuesday they have signed an agreement that would e",
-   "title": "NextEra Energy, Dominion Sign Deal to End Nuclear Surcharge When Proposed Merger Closes"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/energy/articles/3-funds-electric-utilities-exposure-211225038.html",
-   "source": "Simply Wall St.",
-   "summary": "Electric utility funds can look interchangeable from the ticker list. Pick one without checking what sits inside and you might end up with a very different wager on the grid than you thought. That matters more now that data centers are being pushed to pay upfront for the power capacity they reserve, which directly affects how utilities recover the cost of new wires and generation. If you want to explore that angle, XLU, JXI and IGF each offer a different way to reach the same...",
-   "title": "3 Funds With Electric Utilities Exposure After Data Center Tariff Doubts"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "84e4912e99df",
+  "digest": "a1aed0c90fe5",
   "items": [
+   {
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/energy/articles/dominion-energy-d-reaches-deal-081754800.html",
+    "plain": "NextEra and Dominion reached a settlement tied to their merger that ends a customer charge early and keeps extra fees away.",
+    "source": "Simply Wall St.",
+    "summary": "Dominion Energy (NYSE:D) and NextEra Energy reached a settlement tied to their proposed merger that ends the V.C. Summer surcharge earlier than previously scheduled. The agreement includes shareholder-funded benefits for South Carolina utility customers, with management stating there will be no additional customer charges. The SCE&G brand and locally based management are set to return in South Carolina as part of the settlement framework. This early end to the V.C. Summer surcharge and...",
+    "tag": "good",
+    "title": "Dominion Energy (D) Reaches Deal To End V.C. Summer Charge Early",
+    "why": "It helps clear the path for their merger approval."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-dominion-vs-one-gas?ref=yahoofinancedividend&tlnk=yf-261209-v792247p",
+    "plain": "A financial article compared dividend payouts for retirees between Dominion and another company.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysDominion Energy yields 4. 0% and ONE Gas yields 3.",
+    "tag": "neutral",
+    "title": "Better Dividend Stock for Retirees: Dominion vs. ONE Gas",
+    "why": "This is general financial commentary, not company news."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.trefis.com/stock/pcg/articles/632405/what-could-lift-pg-e-pcg-stock/2026-12-09",
+    "plain": "An article discussed valuation and future earnings potential for a different company named PG&E.",
+    "source": "Trefis",
+    "summary": "Shares of PG&E Corporation trade at about 10 times the company's earnings over the past twelve months, below their average of about 14 at the last 12 quarter ends. Management stopped giving guidance beyond 2027 during a review of how the company is organized and financed. So what could three years of owning PG&E return, and what has to go right.",
+    "tag": "neutral",
+    "title": "What Could Lift PG&E (PCG) Stock?",
+    "why": "This news is about a completely different company."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.utilitydive.com/news/nextera-dominion-merger-agreement-south-carolina/876809/",
+    "plain": "NextEra and Dominion reached an agreement with local stakeholders on a large merger by removing a nuclear fee.",
+    "source": "Utility Dive",
+    "summary": "The settlement agreement centers on ending a $494 million nuclear surcharge on customer bills. South Carolina regulators are slated to vote on the merger by the end of January.",
+    "tag": "good",
+    "title": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
+    "why": "It resolves local concerns to help the merger move forward."
+   },
    {
     "date": "2026-12-09",
     "link": "https://finance.yahoo.com/energy/articles/nextera-dominion-strike-499-million-041000835.html",
-    "plain": "NextEra and Dominion reached a settlement in South Carolina involving customer relief and infrastructure investment.",
+    "plain": "NextEra and Dominion reached a settlement that gives customers relief, boosts infrastructure, and ends a nuclear fee early.",
     "source": "Oilprice.com",
     "summary": "NextEra Energy and Dominion Energy have reached a South Carolina settlement offering customer relief, infrastructure investment and an early end to a nuclear surcharge.",
     "tag": "good",
     "title": "NextEra, Dominion Strike $499 Million South Carolina Merger Settlement",
-    "why": "It helps resolve merger plans and benefits infrastructure."
+    "why": "It pleases local customers and supports the merger process."
    },
    {
     "date": "2026-12-08",
     "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-stock-slides-214503434.html",
-    "plain": "NextEra Energy shares closed at $85.39, dropping 2.34 percent from the prior session.",
+    "plain": "The company's share price moved down during the most recent trading day.",
     "source": "Zacks",
     "summary": "NextEra Energy (NEE) closed the most recent trading day at $85.39, moving 2.34% from the previous trading session.",
     "tag": "neutral",
     "title": "NextEra Energy (NEE) Stock Slides as Market Rises: Facts to Know Before You Trade",
-    "why": "Share price changes do not directly change business operations."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-210228926.html",
-    "plain": "Energy stocks went up late Tuesday afternoon as the NYSE Energy Sector Index gained 0.5 percent.",
-    "source": "MT Newswires",
-    "summary": "Energy stocks rose late Tuesday afternoon with the NYSE Energy Sector Index gaining 0.5% and the Sta",
-    "tag": "neutral",
-    "title": "Sector Update: Energy Stocks Rise Late Afternoon",
-    "why": "This describes overall market movement, not NextEra specifically."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.trefis.com/stock/nrg/articles/632223/what-s-holding-back-nrg-energy-stock/2026-12-08",
-    "plain": "NRG Energy grew sales by 17 percent, but kept very little profit from each sales dollar.",
-    "source": "Trefis",
-    "summary": "NRG Energy grew its sales by about 17% in the twelve months to September 2026. Yet over the past year its stock lost about 41%, counting dividends, while the S&P 500 gained about 7%. The business is getting bigger. The trouble is how little of each sales dollar it keeps.",
-    "tag": "neutral",
-    "title": "What's Holding Back NRG Energy Stock?",
-    "why": "This article is about a different company named NRG."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/energy/articles/nextera-energy-dominion-sign-deal-152909588.html",
-    "plain": "NextEra and Dominion signed a deal to end a nuclear surcharge when their proposed merger closes.",
-    "source": "MT Newswires",
-    "summary": "NextEra Energy (NEE) and Dominion Energy (D) said Tuesday they have signed an agreement that would e",
-    "tag": "good",
-    "title": "NextEra Energy, Dominion Sign Deal to End Nuclear Surcharge When Proposed Merger Closes",
-    "why": "It supports the merger process and helps customers."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/energy/articles/3-funds-electric-utilities-exposure-211225038.html",
-    "plain": "Data centers are being pushed to pay upfront for power, changing how utilities recover costs.",
-    "source": "Simply Wall St.",
-    "summary": "Electric utility funds can look interchangeable from the ticker list. Pick one without checking what sits inside and you might end up with a very different wager on the grid than you thought. That matters more now that data centers are being pushed to pay upfront for the power capacity they reserve, which directly affects how utilities recover the cost of new wires and generation. If you want to explore that angle, XLU, JXI and IGF each offer a different way to reach the same...",
-    "tag": "mixed",
-    "title": "3 Funds With Electric Utilities Exposure After Data Center Tariff Doubts",
-    "why": "Upfront payments change how utilities recover generation costs."
+    "why": "Daily stock price changes happen normally in the market."
    }
   ],
-  "overview": "NextEra Energy and Dominion Energy reached a settlement in South Carolina, and data center power rules are affecting electric utilities."
+  "overview": "NextEra Energy and Dominion Energy agreed to a settlement for their large merger, offering customer relief and ending a nuclear surcharge early."
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 0.588,
   "city": "Juno Beach",
   "country": "United States",
   "employees": 17400.0,
-  "forward_pe": 19.535933,
+  "forward_pe": 19.431898,
   "high_52w": 98.75,
   "industry": "Utilities - Regulated Electric",
   "long_name": "NextEra Energy, Inc.",
   "low_52w": 74.41,
-  "market_cap": 179088965632.0,
-  "pe": 15.385585,
+  "market_cap": 178082267136.0,
+  "pe": 15.299099,
   "profit_margin": 0.40370998,
   "quote_type": "EQUITY",
   "revenue": 28824999936.0,

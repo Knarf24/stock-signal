@@ -103,127 +103,127 @@
  "news": [
   {
    "date": "2026-12-09",
-   "link": "https://www.fool.com/investing/2026/12/09/jensen-huang-is-back-at-nvidia-these-stocks-could-be-surprise-winners/",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/oxford-industries-inc-oxm-q3-232024288.html",
+   "source": "GuruFocus.com",
+   "summary": "AI-generated: Oxford Industries Inc (OXM) posted a 10% comparable sales decline and slashed full-year adjusted EPS guidance to $0.80--$1.00, while launching a multi-year transformation initiative to restore growth",
+   "title": "Oxford Industries Inc (OXM) (Q3 2026) Earnings Call Highlights: Sales Miss, Guidance Cut, and ..."
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.fool.com/investing/2026/12/09/why-shares-in-mbx-biosciences-surged-more-than-60-on-weight-loss-drug-trial-results/",
    "source": "Motley Fool",
-   "summary": "While most people focus on what Jensen Huang's return means for chip stocks, the implications for the healthcare sector should not be overlooked.",
-   "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners."
+   "summary": "Another obesity drug could be set to enter the market in the future.",
+   "title": "Why Shares in MBX Biosciences Surged More Than 60% on Weight-Loss Drug Trial Results"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://www.thestreet.com/health/eli-lillys-77-pound-breakthrough-raises-a-big-question",
-   "source": "TheStreet",
-   "summary": "The drugmaker\u2019s latest clinical results could reshape the booming weight-loss market.",
-   "title": "Eli Lilly's 77-pound breakthrough raises big question"
+   "date": "2026-12-09",
+   "link": "https://www.trefis.com/stock/mrk/articles/632338/is-merck-stock-priced-right-against-its-rivals/2026-12-09",
+   "source": "Trefis",
+   "summary": "If you own Merck, the past year has paid you well. The stock returned about 49% with dividends over the year to December 8, more than any of the five rivals in its peer group. Yet over its latest four quarters, Merck kept less of each sales dollar as operating profit than any of them. So are you paying for what Merck earns today, or for what you hope it will earn later.",
+   "title": "Is Merck Stock Priced Right Against Its Rivals?"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-lower-afternoon-205839081.html",
-   "source": "MT Newswires",
-   "summary": "Healthcare stocks were softer late Tuesday afternoon, with the NYSE Healthcare Index and the State S",
-   "title": "Sector Update: Healthcare Stocks Lower Late Afternoon"
+   "date": "2026-12-09",
+   "link": "https://www.fool.com/investing/2026/12/09/eli-lilly-is-near-a-record-high-novo-nordisk-is-down-70-here-s-my-honest-take-on-both/",
+   "source": "Motley Fool",
+   "summary": "Don't forget that Eli Lilly and Novo Nordisk have timers ticking in the background.",
+   "title": "Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. Here's My Honest Take on Both"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-stocks-buy-hold-180533348.html",
-   "source": "Insider Monkey",
-   "summary": "The last few months of 2026 were a reminder that markets do not move in a straight line. Crowded AI infrastructure stocks pulled back sharply in October and November, the S&P 500 slipped from its early-October high, and expectations for interest rates kept shifting as inflation stayed above target. For investors who have leaned on [\u2026]",
-   "title": "5 Best Stocks to Buy and Hold For 2027"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://247wallst.com/investing/2026/12/08/lillys-next-weight-loss-drug-beat-zepbound-and-eli-lilly-is-buying-back-30-billion-of-stock/",
-   "source": "24/7 Wall St.",
-   "summary": "Lilly's newest obesity drug just outperformed its own blockbuster in a head-to-head trial, yet the stock barely moved. The fine print on side effects, missing data, and a $30 billion buyback explains why investors stayed calm.",
-   "title": "Lilly\u2019s Next Weight-Loss Drug Beat Zepbound, and Eli Lilly Is Buying Back $30 Billion of Stock"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://www.tikr.com/blog/amgen-stock-big-funds-bought-vs-sold-who-is-right?ref=yahoofinance&tlnk=yf-261208-hpr3g75c",
+   "date": "2026-12-09",
+   "link": "https://www.tikr.com/blog/mbx-biosciences-soars-59-on-obesity-trial-results-ceo-says-data-exceeded-the-ambitious-target-profile?ref=yahoofinance&tlnk=yf-261209-64hqfvmr",
    "source": "TIKR",
-   "summary": "Key TakeawaysOf the 460 big funds that filed 13Fs for the quarter ended Sept. 30, 7 bought Amgen (AMGN:NASDAQ) and 5 sold.",
-   "title": "7 Big Funds Bought Amgen Last Quarter, While 5 Sold. Who\u2019s Right?"
+   "summary": "Key TakeawaysMBX Biosciences jumped 59% after its once-monthly obesity shot drove up to 10. 6% weight loss in 12 weeks.",
+   "title": "MBX Biosciences Soars 59% on Obesity Trial Results: CEO Says Data \u201cExceeded the Ambitious Target Profile\u201d"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.barrons.com/articles/mbx-biosciences-stock-weight-loss-lilly-zepbound-fc50e1b5?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "MBX Bioscience\u2019s obesity treatment delivers double-digit weight loss after 12 weeks, requiring half as many injections as Zepbound.",
+   "title": "MBX Biosciences Stock Soars 59% as Its Weight-Loss Drug Rivals Zepbound"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "cf3bb8a28cdb",
+  "by": "rules",
+  "digest": "f916246e1cf5",
   "items": [
    {
     "date": "2026-12-09",
-    "link": "https://www.fool.com/investing/2026/12/09/jensen-huang-is-back-at-nvidia-these-stocks-could-be-surprise-winners/",
-    "plain": "A report suggests that changes at Nvidia could also impact companies in the healthcare sector.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/oxford-industries-inc-oxm-q3-232024288.html",
+    "plain": "",
+    "source": "GuruFocus.com",
+    "summary": "AI-generated: Oxford Industries Inc (OXM) posted a 10% comparable sales decline and slashed full-year adjusted EPS guidance to $0.80--$1.00, while launching a multi-year transformation initiative to restore growth",
+    "tag": "bad",
+    "title": "Oxford Industries Inc (OXM) (Q3 2026) Earnings Call Highlights: Sales Miss, Guidance Cut, and ...",
+    "why": ""
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.fool.com/investing/2026/12/09/why-shares-in-mbx-biosciences-surged-more-than-60-on-weight-loss-drug-trial-results/",
+    "plain": "",
     "source": "Motley Fool",
-    "summary": "While most people focus on what Jensen Huang's return means for chip stocks, the implications for the healthcare sector should not be overlooked.",
-    "tag": "neutral",
-    "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners.",
-    "why": "It mentions healthcare generally without affecting Lilly directly."
+    "summary": "Another obesity drug could be set to enter the market in the future.",
+    "tag": "bad",
+    "title": "Why Shares in MBX Biosciences Surged More Than 60% on Weight-Loss Drug Trial Results",
+    "why": ""
    },
    {
-    "date": "2026-12-08",
-    "link": "https://www.thestreet.com/health/eli-lillys-77-pound-breakthrough-raises-a-big-question",
-    "plain": "Eli Lilly shared new clinical trial results for a weight-loss treatment that could change the market.",
-    "source": "TheStreet",
-    "summary": "The drugmaker\u2019s latest clinical results could reshape the booming weight-loss market.",
+    "date": "2026-12-09",
+    "link": "https://www.trefis.com/stock/mrk/articles/632338/is-merck-stock-priced-right-against-its-rivals/2026-12-09",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "If you own Merck, the past year has paid you well. The stock returned about 49% with dividends over the year to December 8, more than any of the five rivals in its peer group. Yet over its latest four quarters, Merck kept less of each sales dollar as operating profit than any of them. So are you paying for what Merck earns today, or for what you hope it will earn later.",
+    "tag": "neutral",
+    "title": "Is Merck Stock Priced Right Against Its Rivals?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.fool.com/investing/2026/12/09/eli-lilly-is-near-a-record-high-novo-nordisk-is-down-70-here-s-my-honest-take-on-both/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Don't forget that Eli Lilly and Novo Nordisk have timers ticking in the background.",
     "tag": "good",
-    "title": "Eli Lilly's 77-pound breakthrough raises big question",
-    "why": "Successful drug tests help future product sales."
+    "title": "Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. Here's My Honest Take on Both",
+    "why": ""
    },
    {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-lower-afternoon-205839081.html",
-    "plain": "Healthcare company stocks fell during late afternoon trading.",
-    "source": "MT Newswires",
-    "summary": "Healthcare stocks were softer late Tuesday afternoon, with the NYSE Healthcare Index and the State S",
-    "tag": "neutral",
-    "title": "Sector Update: Healthcare Stocks Lower Late Afternoon",
-    "why": "General stock market drops do not change business operations."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-stocks-buy-hold-180533348.html",
-    "plain": "An article discusses market shifts and inflation while listing stocks to keep for the long term.",
-    "source": "Insider Monkey",
-    "summary": "The last few months of 2026 were a reminder that markets do not move in a straight line. Crowded AI infrastructure stocks pulled back sharply in October and November, the S&P 500 slipped from its early-October high, and expectations for interest rates kept shifting as inflation stayed above target. For investors who have leaned on [\u2026]",
-    "tag": "neutral",
-    "title": "5 Best Stocks to Buy and Hold For 2027",
-    "why": "It discusses general market trends rather than Lilly's business."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://247wallst.com/investing/2026/12/08/lillys-next-weight-loss-drug-beat-zepbound-and-eli-lilly-is-buying-back-30-billion-of-stock/",
-    "plain": "Eli Lilly's new weight-loss drug beat an older drug in a study, and the company is buying back $30 billion of its own shares.",
-    "source": "24/7 Wall St.",
-    "summary": "Lilly's newest obesity drug just outperformed its own blockbuster in a head-to-head trial, yet the stock barely moved. The fine print on side effects, missing data, and a $30 billion buyback explains why investors stayed calm.",
-    "tag": "good",
-    "title": "Lilly\u2019s Next Weight-Loss Drug Beat Zepbound, and Eli Lilly Is Buying Back $30 Billion of Stock",
-    "why": "Better drug test results strengthen the company's product lineup."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.tikr.com/blog/amgen-stock-big-funds-bought-vs-sold-who-is-right?ref=yahoofinance&tlnk=yf-261208-hpr3g75c",
-    "plain": "Financial funds bought and sold shares of a competing company named Amgen last quarter.",
+    "date": "2026-12-09",
+    "link": "https://www.tikr.com/blog/mbx-biosciences-soars-59-on-obesity-trial-results-ceo-says-data-exceeded-the-ambitious-target-profile?ref=yahoofinance&tlnk=yf-261209-64hqfvmr",
+    "plain": "",
     "source": "TIKR",
-    "summary": "Key TakeawaysOf the 460 big funds that filed 13Fs for the quarter ended Sept. 30, 7 bought Amgen (AMGN:NASDAQ) and 5 sold.",
-    "tag": "neutral",
-    "title": "7 Big Funds Bought Amgen Last Quarter, While 5 Sold. Who\u2019s Right?",
-    "why": "Trading activity of a rival company does not affect Eli Lilly's business."
+    "summary": "Key TakeawaysMBX Biosciences jumped 59% after its once-monthly obesity shot drove up to 10. 6% weight loss in 12 weeks.",
+    "tag": "mixed",
+    "title": "MBX Biosciences Soars 59% on Obesity Trial Results: CEO Says Data \u201cExceeded the Ambitious Target Profile\u201d",
+    "why": ""
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.barrons.com/articles/mbx-biosciences-stock-weight-loss-lilly-zepbound-fc50e1b5?siteid=yhoof2&yptr=yahoo",
+    "plain": "",
+    "source": "Barrons.com",
+    "summary": "MBX Bioscience\u2019s obesity treatment delivers double-digit weight loss after 12 weeks, requiring half as many injections as Zepbound.",
+    "tag": "mixed",
+    "title": "MBX Biosciences Stock Soars 59% as Its Weight-Loss Drug Rivals Zepbound",
+    "why": ""
    }
   ],
-  "overview": "Eli Lilly recently shared strong clinical results for a new weight-loss drug that outperformed Zepbound, alongside plans to buy back shares."
+  "overview": null
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 0.402,
   "city": "Indianapolis",
   "country": "United States",
   "employees": 50000.0,
-  "forward_pe": 27.95137,
+  "forward_pe": 27.629284,
   "high_52w": 1475.25,
   "industry": "Drug Manufacturers - General",
   "long_name": "Eli Lilly and Company",
   "low_52w": 850.51,
-  "market_cap": 1268509966336.0,
-  "pe": 46.372517,
+  "market_cap": 1253892816896.0,
+  "pe": 46.21438,
   "profit_margin": 0.31898,
   "quote_type": "EQUITY",
   "revenue": 86461997056.0,

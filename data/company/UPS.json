@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ups-ups-stock-could-45-011516051.html",
+   "source": "Simply Wall St.",
+   "summary": "United Parcel Service has been rebuilding investor interest, yet a longer look at its track record raises a clear question about whether the current share price lines up with the cash the business can generate. With the spotlight back on UPS after recent operational updates, the key issue is what those cash flows are really worth today. Over the past 5 years the stock has fallen 29.3%, which puts the focus squarely on whether the underlying cash flows justify staying invested through that...",
+   "title": "UPS (UPS) Stock Could Be 45% Undervalued On Higher Value Holiday Demand"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.trefis.com/stock/ups/articles/632322/why-is-everyone-ignoring-ups-stock-s-high-cash-yield/2026-12-09",
+   "source": "Trefis",
+   "summary": "United Parcel Service (UPS) produced free cash flow worth about 6.5% of its stock market value over the past year, while the median S&P 500 company managed about 4.2%. Counting UPS's debt too, the yield is still about 5.3%. A yield that high means one of two things: a business on sale or one the market expects to shrink. So why does the price pay so little for UPS's cash.",
+   "title": "Why Is Everyone Ignoring UPS Stock's High Cash Yield?"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.tikr.com/blog/ups-vs-dolby-laboratories-16-and-11-straight-years-of-raises-which-dividend-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261209-c9j494wc",
+   "source": "TIKR",
+   "summary": "Key TakeawaysDolby Laboratories raised its quarterly dividend 8% to $0. 39 a share in November, and UPS kept its quarterly dividend at $1.",
+   "title": "UPS vs. Dolby Laboratories: 16 and 11 Straight Years of Raises. Which Dividend Pays You More in 10 Years?"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.tikr.com/blog/ups-ceo-better-is-truly-better-than-bigger-stifels-122-target-says-the-amazon-exit-is-working?ref=yahoofinance&tlnk=yf-261209-2922jmr7",
+   "source": "TIKR",
+   "summary": "Key TakeawaysStifel raised its UPS price target to $122 from $116 on Dec. 8 and kept its Buy rating.",
+   "title": "UPS CEO: \u201cBetter Is Truly Better Than Bigger.\u201d Stifel\u2019s $122 Target Says the Amazon Exit Is Working"
+  },
+  {
    "date": "2026-12-08",
    "link": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-stock-drops-220002495.html",
    "source": "Zacks",
@@ -113,116 +141,88 @@
    "source": "Benzinga",
    "summary": "Quick Read U.S. consumers spent a record $48.6 billion online from Thanksgiving through Cyber Monday, with more than half of their holiday shopping still left to complete. UPS expects fourth-quarter domestic revenue to grow despite handling fewer packages as it...",
    "title": "UPS Is Handling About 70% More Packages Than Normal. CEO Says Holiday Orders Are Meeting Retailers\u2019 Forecasts"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://www.fool.com/investing/2026/12/08/nike-at-usd35-or-ups-at-usd119-which-beaten-down-dividend-stock-could-make-you-richer-by-2031/",
-   "source": "Motley Fool",
-   "summary": "Nike and UPS have fallen out of favor with investors, pushing their dividend yields to enticing levels. One of these turnaround stocks has the potential to grow a $1,000 investment into more money over the next five years.",
-   "title": "Nike at $35 or UPS at $119: Which Beaten-Down Dividend Stock Could Make You Richer by 2031?"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/freight-stocks-sector-analysis-fedex-213151415.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- Freight is a supply-led recovery, not a demand boom. Trucking executives keep making the same point.",
-   "title": "Freight stocks sector analysis: FedEx screens best on value"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-great-dividend-stocks-own-161010896.html",
-   "source": "Simply Wall St.",
-   "summary": "The Federal Reserve is expected to lift interest rates again in December, which keeps borrowing costs high and puts steady income front and center for many portfolios. Reliable dividend payers offering yields above 3% can help keep cash flow coming even when markets feel jumpy. This article highlights three high-yield stocks with dividends that screen as covered, growing, and relatively stable. The three stocks highlighted here offer a compelling starting point if you want exposure to...",
-   "title": "3 Great Dividend Stocks To Own In December 2026"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-ups-vs-pool?ref=yahoofinancedividend&tlnk=yf-261208-pjp2qx2g",
-   "source": "TIKR",
-   "summary": "Key TakeawaysUPS yields 5. 5% and Pool yields 2.",
-   "title": "Better Dividend Stock for Retirees: UPS vs. Pool"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "86ca81e0a33f",
+  "by": "rules",
+  "digest": "36485286edbc",
   "items": [
+   {
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ups-ups-stock-could-45-011516051.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "United Parcel Service has been rebuilding investor interest, yet a longer look at its track record raises a clear question about whether the current share price lines up with the cash the business can generate. With the spotlight back on UPS after recent operational updates, the key issue is what those cash flows are really worth today. Over the past 5 years the stock has fallen 29.3%, which puts the focus squarely on whether the underlying cash flows justify staying invested through that...",
+    "tag": "good",
+    "title": "UPS (UPS) Stock Could Be 45% Undervalued On Higher Value Holiday Demand",
+    "why": ""
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.trefis.com/stock/ups/articles/632322/why-is-everyone-ignoring-ups-stock-s-high-cash-yield/2026-12-09",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "United Parcel Service (UPS) produced free cash flow worth about 6.5% of its stock market value over the past year, while the median S&P 500 company managed about 4.2%. Counting UPS's debt too, the yield is still about 5.3%. A yield that high means one of two things: a business on sale or one the market expects to shrink. So why does the price pay so little for UPS's cash.",
+    "tag": "neutral",
+    "title": "Why Is Everyone Ignoring UPS Stock's High Cash Yield?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.tikr.com/blog/ups-vs-dolby-laboratories-16-and-11-straight-years-of-raises-which-dividend-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261209-c9j494wc",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysDolby Laboratories raised its quarterly dividend 8% to $0. 39 a share in November, and UPS kept its quarterly dividend at $1.",
+    "tag": "good",
+    "title": "UPS vs. Dolby Laboratories: 16 and 11 Straight Years of Raises. Which Dividend Pays You More in 10 Years?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.tikr.com/blog/ups-ceo-better-is-truly-better-than-bigger-stifels-122-target-says-the-amazon-exit-is-working?ref=yahoofinance&tlnk=yf-261209-2922jmr7",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysStifel raised its UPS price target to $122 from $116 on Dec. 8 and kept its Buy rating.",
+    "tag": "good",
+    "title": "UPS CEO: \u201cBetter Is Truly Better Than Bigger.\u201d Stifel\u2019s $122 Target Says the Amazon Exit Is Working",
+    "why": ""
+   },
    {
     "date": "2026-12-08",
     "link": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-stock-drops-220002495.html",
-    "plain": "The share price for United Parcel Service went down by nearly four percent in the latest trading session.",
+    "plain": "",
     "source": "Zacks",
     "summary": "In the most recent trading session, United Parcel Service (UPS) closed at $114.55, indicating a -3.82% shift from the previous trading day.",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "United Parcel Service (UPS) Stock Drops Despite Market Gains: Important Facts to Note",
-    "why": "Daily share price changes do not change daily business operations."
+    "why": ""
    },
    {
     "date": "2026-12-08",
     "link": "https://finance.yahoo.com/markets/stocks/articles/ups-handling-70-more-packages-164048389.html",
-    "plain": "During the holidays, UPS is handling seventy percent more packages than normal and meeting retailer forecasts.",
+    "plain": "",
     "source": "Benzinga",
     "summary": "Quick Read U.S. consumers spent a record $48.6 billion online from Thanksgiving through Cyber Monday, with more than half of their holiday shopping still left to complete. UPS expects fourth-quarter domestic revenue to grow despite handling fewer packages as it...",
     "tag": "good",
     "title": "UPS Is Handling About 70% More Packages Than Normal. CEO Says Holiday Orders Are Meeting Retailers\u2019 Forecasts",
-    "why": "High delivery volume means strong business activity during the peak season."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.fool.com/investing/2026/12/08/nike-at-usd35-or-ups-at-usd119-which-beaten-down-dividend-stock-could-make-you-richer-by-2031/",
-    "plain": "An article compared UPS and Nike as stocks that have fallen out of favor with investors.",
-    "source": "Motley Fool",
-    "summary": "Nike and UPS have fallen out of favor with investors, pushing their dividend yields to enticing levels. One of these turnaround stocks has the potential to grow a $1,000 investment into more money over the next five years.",
-    "tag": "neutral",
-    "title": "Nike at $35 or UPS at $119: Which Beaten-Down Dividend Stock Could Make You Richer by 2031?",
-    "why": "Investor sentiment shifts do not directly impact delivery operations."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/freight-stocks-sector-analysis-fedex-213151415.html",
-    "plain": "A sector analysis noted that freight is seeing a supply-led recovery rather than a demand boom.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- Freight is a supply-led recovery, not a demand boom. Trucking executives keep making the same point.",
-    "tag": "mixed",
-    "title": "Freight stocks sector analysis: FedEx screens best on value",
-    "why": "Recovery helps business, but lack of demand boom limits major growth."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/3-great-dividend-stocks-own-161010896.html",
-    "plain": "UPS was highlighted as a reliable company that pays dividends, which are regular cash payments to shareholders.",
-    "source": "Simply Wall St.",
-    "summary": "The Federal Reserve is expected to lift interest rates again in December, which keeps borrowing costs high and puts steady income front and center for many portfolios. Reliable dividend payers offering yields above 3% can help keep cash flow coming even when markets feel jumpy. This article highlights three high-yield stocks with dividends that screen as covered, growing, and relatively stable. The three stocks highlighted here offer a compelling starting point if you want exposure to...",
-    "tag": "neutral",
-    "title": "3 Great Dividend Stocks To Own In December 2026",
-    "why": "Paying dividends reflects cash flow stability but is not an operational change."
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-ups-vs-pool?ref=yahoofinancedividend&tlnk=yf-261208-pjp2qx2g",
-    "plain": "An article compared the dividend payouts of UPS and Pool to see which is better for retirees.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysUPS yields 5. 5% and Pool yields 2.",
-    "tag": "neutral",
-    "title": "Better Dividend Stock for Retirees: UPS vs. Pool",
-    "why": "Retiree comparisons focus on investor returns rather than company business performance."
+    "why": ""
    }
   ],
-  "overview": "Recent news about UPS covers its share price changes, heavy holiday package delivery volumes, and its status as a dividend-paying stock for income seekers."
+  "overview": null
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 0.917,
   "city": "Atlanta",
   "country": "United States",
   "employees": 460000.0,
-  "forward_pe": 14.162643,
+  "forward_pe": 14.069916,
   "high_52w": 122.41,
   "industry": "Integrated Freight & Logistics",
   "long_name": "United Parcel Service, Inc.",
   "low_52w": 91.56,
-  "market_cap": 97535819776.0,
-  "pe": 22.373049,
+  "market_cap": 96897220608.0,
+  "pe": 22.357563,
   "profit_margin": 0.0484,
   "quote_type": "EQUITY",
   "revenue": 91367997440.0,

@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/economy/policy/articles/eu-institutions-agree-legal-framework-031645523.html",
+   "source": "Reuters",
+   "summary": "Dec 10 (Reuters) - The Council of the European Union said on Thursday it had reached a deal with the European Parliament on legislation governing a digital \u200ceuro and cash safeguards, including caps on the amount of digital euros users can hold \u200cin their wallets at any one time. The agreement clears a hurdle for the European Central Bank to issue a digital form \u200bof cash as an alternative to the now dominant US-based Visa and Mastercard systems for online payments.",
+   "title": "EU institutions agree on legal framework for digital euro"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/coinbase-coin-winning-big-propelled-003119665.html",
+   "source": "Insider Monkey",
+   "summary": "Coinbase Global Inc. (NASDAQ:COIN) is one of the 10 Stocks Shining in a Lackluster Market. Coinbase Global extended its winning streak to a third consecutive day on Wednesday, jumping 8.84 percent to finish at $107.39 after teaming up with Solana and other financial technology firms to implement security upgrades against threats of post-quantum cryptography. The [\u2026]",
+   "title": "Coinbase (COIN) is Winning Big. Here\u2019s What Propelled the Rally"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-one-best-225051509.html",
+   "source": "Insider Monkey",
+   "summary": "Mastercard Incorporated (NYSE:MA) is placed eighth on our list of What Is Billionaire Richard Chilton Buying? His 10 Biggest Stock Holdings. Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value investing. Since launching his firm in 1992 with just $5 [\u2026]",
+   "title": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+   "source": "decrypt",
+   "summary": "The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.",
+   "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad"
+  },
+  {
    "date": "2026-12-09",
    "link": "https://www.barchart.com/story/news/9197129/mastercard-just-hiked-its-dividend-by-almost-15-if-you-can-be-patient-ma-stock-is-a-good-buy-here",
    "source": "Barchart",
@@ -113,116 +141,88 @@
    "source": "Investing.com",
    "summary": "Investing.com -- Fintech has split into two groups. Payment networks and incumbents with entrenched distribution are holding up. Anything that looks exposed to AI, crypto cycles or consumer credit has been sold hard. Among the large US fintechs in the screen, most are down 45\u201365% over one year. The exceptions are Chime Financial (CHYM) at +51% and Affirm Holdings (AFRM) at -7.5%. Screener values are snapshots and may lag live prices.",
    "title": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-pairs-trade-201027409.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- Neither stock is cheap, and the value edge is split. Visa Inc (V) is cheaper on forward earnings. Mastercard Inc (MA) scores better on quality and on the fair-value gap. Both trade near 52-week highs after rallies of roughly 25\u201334% over the past year.",
-   "title": "Visa vs. Mastercard pairs trade spread: valuation, quality, and momentum compared"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/td-cowen-names-best-financial-172000907.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- TD Cowen has named its best idea for 2027 in financial services, with analyst Bryan C. Bergin identifying Mastercard Inc (NYSE:MA) as the top pick in the sector. The note to clients outlines the firm's view that several headwinds facing the company in 2026 are set to ease, creating a stronger growth setup heading into 2027.",
-   "title": "TD Cowen names its best financial services idea for 2027"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://247wallst.com/investing/etf/2026/12/08/this-etf-keeps-about-100-of-the-sp-500s-highest-quality-companies-mastercard-and-visa-not-nvidia-are-its-biggest-holdings/",
-   "source": "24/7 Wall St.",
-   "summary": "Most S&P 500 index funds quietly stack your money behind a few tech giants. One lesser-known fund screens the same list for profitability and low debt, then builds a portfolio that looks nothing like the market. Here is what you trade away for it.",
-   "title": "This ETF Keeps About 100 of the S&P 500\u2019s Highest-Quality Companies. Mastercard and Visa, Not Nvidia, Are Its Biggest Holdings"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://247wallst.com/investing/2026/12/08/mastercard-stock-just-hit-a-record-while-the-market-fell-time-to-take-profits/",
-   "source": "24/7 Wall St.",
-   "summary": "While tech funds bled and the Nasdaq slid, one payments giant quietly set an all-time high. One cash flow warning sign and a hefty tax bill complicate the case for cashing out now.",
-   "title": "Mastercard Stock Just Hit a Record While the Market Fell. Time to Take Profits?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "be554aaa8740",
+  "digest": "c29cbd81c5d4",
   "items": [
+   {
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/economy/policy/articles/eu-institutions-agree-legal-framework-031645523.html",
+    "plain": "European leaders reached a deal on rules for a digital euro, which will let people use digital cash issued by the central bank.",
+    "source": "Reuters",
+    "summary": "Dec 10 (Reuters) - The Council of the European Union said on Thursday it had reached a deal with the European Parliament on legislation governing a digital \u200ceuro and cash safeguards, including caps on the amount of digital euros users can hold \u200cin their wallets at any one time. The agreement clears a hurdle for the European Central Bank to issue a digital form \u200bof cash as an alternative to the now dominant US-based Visa and Mastercard systems for online payments.",
+    "tag": "neutral",
+    "title": "EU institutions agree on legal framework for digital euro",
+    "why": "It sets legal rules for a new potential digital payment method."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/coinbase-coin-winning-big-propelled-003119665.html",
+    "plain": "Coinbase stock went up after the company partnered with Solana and other technology firms to improve security.",
+    "source": "Insider Monkey",
+    "summary": "Coinbase Global Inc. (NASDAQ:COIN) is one of the 10 Stocks Shining in a Lackluster Market. Coinbase Global extended its winning streak to a third consecutive day on Wednesday, jumping 8.84 percent to finish at $107.39 after teaming up with Solana and other financial technology firms to implement security upgrades against threats of post-quantum cryptography. The [\u2026]",
+    "tag": "neutral",
+    "title": "Coinbase (COIN) is Winning Big. Here\u2019s What Propelled the Rally",
+    "why": "This is news about a competitor company's stock price."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-one-best-225051509.html",
+    "plain": "An investment firm run by billionaire Richard Chilton includes Mastercard among its stock holdings.",
+    "source": "Insider Monkey",
+    "summary": "Mastercard Incorporated (NYSE:MA) is placed eighth on our list of What Is Billionaire Richard Chilton Buying? His 10 Biggest Stock Holdings. Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value investing. Since launching his firm in 1992 with just $5 [\u2026]",
+    "tag": "neutral",
+    "title": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?",
+    "why": "It only shows that an outside investor owns the company stock."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+    "plain": "Mastercard joined a group of sixty companies working with Solana to upgrade network security against future computer threats.",
+    "source": "decrypt",
+    "summary": "The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.",
+    "tag": "good",
+    "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+    "why": "Helps protect the payment network against future technology threats."
+   },
    {
     "date": "2026-12-09",
     "link": "https://www.barchart.com/story/news/9197129/mastercard-just-hiked-its-dividend-by-almost-15-if-you-can-be-patient-ma-stock-is-a-good-buy-here",
-    "plain": "Mastercard increased its regular cash payout to shareholders by nearly 15% and approved a plan to buy back shares.",
+    "plain": "Mastercard increased the cash it pays to shareholders each quarter by fifteen percent and approved a sixteen billion dollar share repurchase.",
     "source": "Barchart",
     "summary": "Mastercard raised its quarterly dividend by 15% to $1 per share on Dec. 1 and approved a new $16 billion share buyback.",
     "tag": "good",
     "title": "Mastercard Just Hiked Its Dividend by Almost 15%. If You Can Be Patient, MA Stock Is a Good Buy Here.",
-    "why": "Showing strong cash flow by rewarding shareholders directly."
+    "why": "Returns more money directly to the company share owners."
    },
    {
     "date": "2026-12-08",
     "link": "https://finance.yahoo.com/markets/stocks/articles/fintech-stock-picks-intuit-visa-201109346.html",
-    "plain": "Payment network companies like Mastercard are holding up better in the market than other financial technology businesses.",
+    "plain": "A financial report noted that established payment networks are holding up better than companies exposed to crypto and consumer credit.",
     "source": "Investing.com",
     "summary": "Investing.com -- Fintech has split into two groups. Payment networks and incumbents with entrenched distribution are holding up. Anything that looks exposed to AI, crypto cycles or consumer credit has been sold hard. Among the large US fintechs in the screen, most are down 45\u201365% over one year. The exceptions are Chime Financial (CHYM) at +51% and Affirm Holdings (AFRM) at -7.5%. Screener values are snapshots and may lag live prices.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
-    "why": "Highlights stable industry standing compared to weaker peers."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-pairs-trade-201027409.html",
-    "plain": "A market comparison shows Mastercard scores well on business quality and fair value while trading near its yearly high.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- Neither stock is cheap, and the value edge is split. Visa Inc (V) is cheaper on forward earnings. Mastercard Inc (MA) scores better on quality and on the fair-value gap. Both trade near 52-week highs after rallies of roughly 25\u201334% over the past year.",
-    "tag": "neutral",
-    "title": "Visa vs. Mastercard pairs trade spread: valuation, quality, and momentum compared",
-    "why": "Reflects strong company quality without direct business impact."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/td-cowen-names-best-financial-172000907.html",
-    "plain": "An analyst named Mastercard a top financial sector pick for the upcoming year as company headwinds are expected to ease.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- TD Cowen has named its best idea for 2027 in financial services, with analyst Bryan C. Bergin identifying Mastercard Inc (NYSE:MA) as the top pick in the sector. The note to clients outlines the firm's view that several headwinds facing the company in 2026 are set to ease, creating a stronger growth setup heading into 2027.",
-    "tag": "good",
-    "title": "TD Cowen names its best financial services idea for 2027",
-    "why": "Anticipates stronger business growth ahead."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://247wallst.com/investing/etf/2026/12/08/this-etf-keeps-about-100-of-the-sp-500s-highest-quality-companies-mastercard-and-visa-not-nvidia-are-its-biggest-holdings/",
-    "plain": "A specific investment fund highlights Mastercard as one of its largest holdings due to the company's profitability and low debt.",
-    "source": "24/7 Wall St.",
-    "summary": "Most S&P 500 index funds quietly stack your money behind a few tech giants. One lesser-known fund screens the same list for profitability and low debt, then builds a portfolio that looks nothing like the market. Here is what you trade away for it.",
-    "tag": "good",
-    "title": "This ETF Keeps About 100 of the S&P 500\u2019s Highest-Quality Companies. Mastercard and Visa, Not Nvidia, Are Its Biggest Holdings",
-    "why": "Demonstrates high financial strength and stability."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://247wallst.com/investing/2026/12/08/mastercard-stock-just-hit-a-record-while-the-market-fell-time-to-take-profits/",
-    "plain": "Mastercard stock reached a record high while the wider market dropped, though a cash flow warning and tax bill exist.",
-    "source": "24/7 Wall St.",
-    "summary": "While tech funds bled and the Nasdaq slid, one payments giant quietly set an all-time high. One cash flow warning sign and a hefty tax bill complicate the case for cashing out now.",
-    "tag": "mixed",
-    "title": "Mastercard Stock Just Hit a Record While the Market Fell. Time to Take Profits?",
-    "why": "Combines record business success with cash flow concerns."
+    "why": "Shows the core payment business is stable compared to riskier sectors."
    }
   ],
-  "overview": "Mastercard raised its dividend payment to shareholders and announced a share buyback program. Analysts note that future growth may improve as current challenges ease."
+  "overview": "Mastercard has joined a new quantum defense group and raised cash payouts to shareholders, while facing ongoing discussions around a new digital euro and comparisons within the financial technology sector."
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 0.752,
   "city": "Purchase",
   "country": "United States",
   "employees": 39800.0,
-  "forward_pe": 29.21284,
+  "forward_pe": 29.217283,
   "high_52w": 682.16,
   "industry": "Credit Services",
   "long_name": "Mastercard Incorporated",
   "low_52w": 464.52,
-  "market_cap": 590160855040.0,
-  "pe": 35.579304,
+  "market_cap": 589524893696.0,
+  "pe": 35.410778,
   "profit_margin": 0.46732,
   "quote_type": "EQUITY",
   "revenue": 36288000000.0,

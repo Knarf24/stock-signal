@@ -22,128 +22,128 @@
  },
  "news": [
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/media-advertising/articles/zacks-industry-outlook-highlights-netflix-054100324.html",
-   "source": "Zacks",
-   "summary": "Netflix, Fox, Sirius and Gray Media have been highlighted in this Industry Outlook article.",
-   "title": "Zacks Industry Outlook Highlights Netflix, Fox, Sirius and Gray Media"
+   "date": "2026-12-10",
+   "link": "https://www.fool.com/investing/2026/12/10/bill-ackman-recently-bought-netflix-nflx-stock-should-you/",
+   "source": "Motley Fool",
+   "summary": "Netflix stock has grown like gangbusters in the past, but the past few years have been very volatile.",
+   "title": "Bill Ackman Recently Bought Netflix (NFLX) Stock. Should You?"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://www.thestreet.com/travel/netflix-is-coming-to-the-las-vegas-strip",
+   "date": "2026-12-10",
+   "link": "https://www.thestreet.com/investing/stocks/nflx-netflix-ceo-sarandos-sees-long-runway-for-double-digit-growth-margin-expansion",
    "source": "TheStreet",
-   "summary": "The streaming giant is going after Walt Disney and Comcast in a unique way.",
-   "title": "Netflix brings something new to the Las Vegas Strip"
+   "summary": "The streaming giant expects continued subscriber and revenue growth, alongside expanding profitability.",
+   "title": "Netflix CEO sees massive opportunity for growth, profits"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://www.tikr.com/blog/musk-says-ai-will-be-very-good-at-succeeding-in-the-attention-economy-so-where-does-that-leave-netflix-and-meta?ref=yahoofinance&tlnk=yf-261208-mmv7xp46",
+   "date": "2026-12-09",
+   "link": "https://www.tikr.com/blog/netflix-trades-at-17x-forward-earnings-is-it-a-buy-before-2027?ref=yahoofinance&tlnk=yf-261209-c7c6v44j",
    "source": "TIKR",
-   "summary": "Key TakeawaysElon Musk said AI superintelligence will be \u201cvery good at succeeding in the attention economy,\u201d as SpaceX\u2019s Grok Imagine passed Alphabet\u2019s Veo 3. 1 on an AI video leaderboard.",
-   "title": "Musk Says AI Will Be \u201cVery Good at Succeeding in the Attention Economy.\u201d So Where Does That Leave Netflix and Meta?"
+   "summary": "Key TakeawaysNetflix trades at 17x forward earnings and 16x the $3. 77 a share analysts expect for 2027, just above its lowest quarter-end multiple since 2014.",
+   "title": "Netflix Trades at 17x Forward Earnings. Is It a Buy Before 2027?"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://247wallst.com/investing/2026/12/08/netflixs-ad-revenue-missed-its-own-forecast-sarandos-says-80-growth-is-not-too-bad/",
-   "source": "24/7 Wall St.",
-   "summary": "Netflix slashed its own ad forecast, yet the full-year revenue guidance never moved. Behind a stock sitting near its lows, one delayed product and one surprising revenue source explain why management still sounds unbothered.",
-   "title": "Netflix\u2019s Ad Revenue Missed Its Own Forecast. Sarandos Says 80% Growth Is \u201cNot Too Bad\u201d"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://www.tikr.com/blog/netflixs-forward-p-e-is-16x-48-below-its-5-year-average-of-32x-is-the-discount-earned?ref=yahoofinance&tlnk=yf-261208-wc562fg3",
-   "source": "TIKR",
-   "summary": "Key TakeawaysNetflix trades at 16x forward earnings, 48% below its five-year average of 32x. Most of that discount looks earned: revenue growth has slowed all year, the 2026 ad forecast was cut, and Alphabet\u2019s YouTube has twice Netflix\u2019s U.",
-   "title": "Netflix\u2019s Forward P/E Is 16x, 48% Below Its 5-Year Average of 32x. Is the Discount Earned?"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://www.trefis.com/stock/nflx/articles/632046/could-netflix-stock-lose-half-its-value-again/2026-12-08",
+   "date": "2026-12-09",
+   "link": "https://www.trefis.com/stock/nflx/articles/632378/is-netflix-stock-riskier-than-it-looks/2026-12-09",
    "source": "Trefis",
-   "summary": "If you own Netflix stock, the past year has already hurt. The shares closed at $58.98 on Monday, about 45% below their highest close of the past year. That drop is not one of the market-wide sell-offs below, so if the whole market turned, a fall like those would come on top of it.",
-   "title": "Could Netflix Stock Lose Half Its Value Again?"
+   "summary": "Netflix stock closed on Tuesday about 45% below its mid-April high. The business is still growing and still profitable, but on its October 20 call management said one of the main sources of its future growth is running behind plan. For an owner, the question is what that problem is and how much of the business it could touch.",
+   "title": "Is Netflix Stock Riskier Than It Looks?"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://247wallst.com/investing/2026/12/09/netflix-stock-has-a-new-growth-opportunity-could-shares-reach-100/",
+   "source": "24/7 Wall St.",
+   "summary": "Revenue is climbing and profits are expanding, yet Netflix shares keep sliding toward their 52-week low. A new ad push in 15 countries could change the story, but the math behind a rebound demands more than good news.",
+   "title": "Netflix Stock Has a New Growth Opportunity. Could Shares Reach $100?"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://247wallst.com/investing/2026/12/09/netflixs-37-2026-downturn-creates-an-opportunity-for-70-returns-predicts-one-wall-street-pro/",
+   "source": "24/7 Wall St.",
+   "summary": "Netflix has lost more than $135B in market value while Disney and Spotify climbed. Analysts cut their targets but kept their Buy ratings, and one January announcement could decide whether the selloff was an overreaction or a warning.",
+   "title": "Netflix\u2019s 37% 2026 Downturn Creates an Opportunity for 70% Returns Predicts One Wall Street Pro"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "b9c31275562f",
+  "digest": "5c7e6efc37a0",
   "items": [
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/media-advertising/articles/zacks-industry-outlook-highlights-netflix-054100324.html",
-    "plain": "Netflix was featured in an industry outlook report alongside other media companies.",
-    "source": "Zacks",
-    "summary": "Netflix, Fox, Sirius and Gray Media have been highlighted in this Industry Outlook article.",
+    "date": "2026-12-10",
+    "link": "https://www.fool.com/investing/2026/12/10/bill-ackman-recently-bought-netflix-nflx-stock-should-you/",
+    "plain": "A well-known investor recently bought shares of Netflix.",
+    "source": "Motley Fool",
+    "summary": "Netflix stock has grown like gangbusters in the past, but the past few years have been very volatile.",
     "tag": "neutral",
-    "title": "Zacks Industry Outlook Highlights Netflix, Fox, Sirius and Gray Media",
-    "why": "Being mentioned in a report does not change business operations."
+    "title": "Bill Ackman Recently Bought Netflix (NFLX) Stock. Should You?",
+    "why": "Stock purchases by investors do not change everyday business operations."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://www.thestreet.com/travel/netflix-is-coming-to-the-las-vegas-strip",
-    "plain": "Netflix is opening a new attraction on the Las Vegas Strip to compete with Disney and Comcast.",
+    "date": "2026-12-10",
+    "link": "https://www.thestreet.com/investing/stocks/nflx-netflix-ceo-sarandos-sees-long-runway-for-double-digit-growth-margin-expansion",
+    "plain": "The leader of Netflix says the company has a big chance to grow and make more money.",
     "source": "TheStreet",
-    "summary": "The streaming giant is going after Walt Disney and Comcast in a unique way.",
+    "summary": "The streaming giant expects continued subscriber and revenue growth, alongside expanding profitability.",
     "tag": "good",
-    "title": "Netflix brings something new to the Las Vegas Strip",
-    "why": "New attractions can bring in extra money and customer interest."
+    "title": "Netflix CEO sees massive opportunity for growth, profits",
+    "why": "Growth and higher profits mean a healthier business."
    },
    {
-    "date": "2026-12-08",
-    "link": "https://www.tikr.com/blog/musk-says-ai-will-be-very-good-at-succeeding-in-the-attention-economy-so-where-does-that-leave-netflix-and-meta?ref=yahoofinance&tlnk=yf-261208-mmv7xp46",
-    "plain": "Elon Musk stated that artificial intelligence will dominate the attention economy, raising questions about Netflix.",
+    "date": "2026-12-09",
+    "link": "https://www.tikr.com/blog/netflix-trades-at-17x-forward-earnings-is-it-a-buy-before-2027?ref=yahoofinance&tlnk=yf-261209-c7c6v44j",
+    "plain": "Analysts are looking at the price of Netflix shares compared to its expected future profits.",
     "source": "TIKR",
-    "summary": "Key TakeawaysElon Musk said AI superintelligence will be \u201cvery good at succeeding in the attention economy,\u201d as SpaceX\u2019s Grok Imagine passed Alphabet\u2019s Veo 3. 1 on an AI video leaderboard.",
+    "summary": "Key TakeawaysNetflix trades at 17x forward earnings and 16x the $3. 77 a share analysts expect for 2027, just above its lowest quarter-end multiple since 2014.",
     "tag": "neutral",
-    "title": "Musk Says AI Will Be \u201cVery Good at Succeeding in the Attention Economy.\u201d So Where Does That Leave Netflix and Meta?",
-    "why": "General comments about technology do not directly impact Netflix's current business."
+    "title": "Netflix Trades at 17x Forward Earnings. Is It a Buy Before 2027?",
+    "why": "Share valuation metrics reflect market pricing rather than business operations."
    },
    {
-    "date": "2026-12-08",
-    "link": "https://247wallst.com/investing/2026/12/08/netflixs-ad-revenue-missed-its-own-forecast-sarandos-says-80-growth-is-not-too-bad/",
-    "plain": "Netflix missed its own advertising sales target, though total revenue expectations remained steady.",
-    "source": "24/7 Wall St.",
-    "summary": "Netflix slashed its own ad forecast, yet the full-year revenue guidance never moved. Behind a stock sitting near its lows, one delayed product and one surprising revenue source explain why management still sounds unbothered.",
-    "tag": "mixed",
-    "title": "Netflix\u2019s Ad Revenue Missed Its Own Forecast. Sarandos Says 80% Growth Is \u201cNot Too Bad\u201d",
-    "why": "Missing ad targets is bad, but steady total revenue is good."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.tikr.com/blog/netflixs-forward-p-e-is-16x-48-below-its-5-year-average-of-32x-is-the-discount-earned?ref=yahoofinance&tlnk=yf-261208-wc562fg3",
-    "plain": "Netflix shares are trading at a lower valuation than usual because revenue growth has slowed down.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysNetflix trades at 16x forward earnings, 48% below its five-year average of 32x. Most of that discount looks earned: revenue growth has slowed all year, the 2026 ad forecast was cut, and Alphabet\u2019s YouTube has twice Netflix\u2019s U.",
-    "tag": "bad",
-    "title": "Netflix\u2019s Forward P/E Is 16x, 48% Below Its 5-Year Average of 32x. Is the Discount Earned?",
-    "why": "Slowing revenue growth means the core business is expanding less quickly."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.trefis.com/stock/nflx/articles/632046/could-netflix-stock-lose-half-its-value-again/2026-12-08",
-    "plain": "The company's share price has dropped significantly from its highest point over the past year.",
+    "date": "2026-12-09",
+    "link": "https://www.trefis.com/stock/nflx/articles/632378/is-netflix-stock-riskier-than-it-looks/2026-12-09",
+    "plain": "Netflix is still growing and making money, but one main plan for future growth is running behind schedule.",
     "source": "Trefis",
-    "summary": "If you own Netflix stock, the past year has already hurt. The shares closed at $58.98 on Monday, about 45% below their highest close of the past year. That drop is not one of the market-wide sell-offs below, so if the whole market turned, a fall like those would come on top of it.",
-    "tag": "neutral",
-    "title": "Could Netflix Stock Lose Half Its Value Again?",
-    "why": "Stock price changes reflect market sentiment rather than direct business operations."
+    "summary": "Netflix stock closed on Tuesday about 45% below its mid-April high. The business is still growing and still profitable, but on its October 20 call management said one of the main sources of its future growth is running behind plan. For an owner, the question is what that problem is and how much of the business it could touch.",
+    "tag": "bad",
+    "title": "Is Netflix Stock Riskier Than It Looks?",
+    "why": "Falling behind on growth plans slows down business progress."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://247wallst.com/investing/2026/12/09/netflix-stock-has-a-new-growth-opportunity-could-shares-reach-100/",
+    "plain": "Netflix is bringing ads to fifteen countries to help boost its money coming in.",
+    "source": "24/7 Wall St.",
+    "summary": "Revenue is climbing and profits are expanding, yet Netflix shares keep sliding toward their 52-week low. A new ad push in 15 countries could change the story, but the math behind a rebound demands more than good news.",
+    "tag": "good",
+    "title": "Netflix Stock Has a New Growth Opportunity. Could Shares Reach $100?",
+    "why": "New advertising efforts can bring in extra money."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://247wallst.com/investing/2026/12/09/netflixs-37-2026-downturn-creates-an-opportunity-for-70-returns-predicts-one-wall-street-pro/",
+    "plain": "Netflix lost a lot of financial value this year while some of its competitors grew.",
+    "source": "24/7 Wall St.",
+    "summary": "Netflix has lost more than $135B in market value while Disney and Spotify climbed. Analysts cut their targets but kept their Buy ratings, and one January announcement could decide whether the selloff was an overreaction or a warning.",
+    "tag": "mixed",
+    "title": "Netflix\u2019s 37% 2026 Downturn Creates an Opportunity for 70% Returns Predicts One Wall Street Pro",
+    "why": "Lower market value shows challenges while overall business continues."
    }
   ],
-  "overview": "Netflix is facing increased competition and slower growth in its advertising sales, while analysts debate its future valuation and market position."
+  "overview": "Netflix continues to grow its revenue and profits, though the company faces some growth delays and questions about its future plans."
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 1.59,
   "city": "Los Gatos",
   "country": "United States",
   "employees": 16000.0,
-  "forward_pe": 15.785408,
+  "forward_pe": 15.91774,
   "high_52w": 108.95,
   "industry": "Entertainment",
   "long_name": "Netflix, Inc.",
   "low_52w": 56.56,
-  "market_cap": 244162134016.0,
-  "pe": 17.037249,
+  "market_cap": 246133178368.0,
+  "pe": 17.174784,
   "profit_margin": 0.29691,
   "quote_type": "EQUITY",
   "revenue": 49734631424.0,

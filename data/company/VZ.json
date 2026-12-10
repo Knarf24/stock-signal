@@ -102,127 +102,127 @@
  "news": [
   {
    "date": "2026-12-09",
-   "link": "https://www.thestreet.com/investing/stocks/verizon-ceo-sends-strong-signal-to-spacex-stock-investors",
-   "source": "TheStreet",
-   "summary": "The satellite race is heating up, but the bigger opportunity may lie elsewhere.",
-   "title": "Verizon CEO sends strong signal to SpaceX stock investors"
+   "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-168191db?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "Find insight on Verizon, SpaceX, AI agents and more in the latest Market Talks covering Technology, Media and Telecom.",
+   "title": "Tech, Media & Telecom Roundup: Market Talk"
   },
   {
    "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/video/verizon-ceo-talked-employees-layoffs-034300820.html",
-   "source": "WSJ",
-   "summary": "When Dan Schulman took over Verizon in October 2025, he said he saw layoffs as inevitable. The company cut 13,000 jobs that November, and in January 2026 it outlined a $5 billion operating expense savings target for the year. Schulman explained why he spoke candidly with employees and how he gave them a sense of where the company was headed.",
-   "title": "How Verizon\u2019s CEO Talked to Employees About Layoffs"
+   "link": "https://247wallst.com/personal-finance/2026/12/09/shell-inherit-400000-from-her-mother-at-60-heres-the-monthly-dividend-paycheck-it-can-add-without-touching-the-principal/",
+   "source": "24/7 Wall St.",
+   "summary": "A $400,000 inheritance sounds like a retirement plan until you ask what it can pay each month without shrinking. Chasing the biggest yield can break that rule, and six blue chips each carry a catch.",
+   "title": "She\u2019ll Inherit $400,000 From Her Mother at 60. Here\u2019s the Monthly Dividend Paycheck It Can Add Without Touching the Principal"
   },
   {
    "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/video/dan-schulman-turning-around-verizon-033000966.html",
-   "source": "WSJ",
-   "summary": "At the WSJ Leadership Institute\u2019s Executive Edge Summit, Dan Schulman told Alan Murray why he came out of retirement to lead Verizon after five years of market share losses. He discussed how he talked to employees about layoffs and how he expects AI, quantum computing and humanoid robotics to reshape the way companies operate.",
-   "title": "Dan Schulman on Turning Around Verizon and Preparing for What\u2019s Next"
+   "link": "https://www.tikr.com/blog/fiber-overbuilders-take-20-market-share-in-year-one-then-10-6-4-per-craig-moffett-bad-news-for-comcast?ref=yahoofinance&tlnk=yf-261209-gwh9mffr",
+   "source": "TIKR",
+   "summary": "Key TakeawaysCraig Moffett said a fiber company that builds into a cable market takes 20% of it in year one, then another 10%, 6% and 4%. His forecast has cable\u2019s broadband losses shrinking as fiber building slows, but AT&T and Verizon plan to reach millions more homes with fiber through 2030.",
+   "title": "Fiber Overbuilders \u201cTake 20% Market Share\u201d in Year One, Then 10%, 6%, 4%, per Craig Moffett. Bad News for Comcast"
   },
   {
    "date": "2026-12-09",
-   "link": "https://stocktwits.com/news-articles/markets/equity/spacex-cfo-future-tesla-without-marriage-investor-premium-still-possible/cN5jLD4R9vP",
-   "source": "Stocktwits",
-   "summary": "SpaceX shareholder Doug Clinton puts the odds of a 2027 merger at 90%. He favors a 10% to 20% premium for Tesla but thinks 30% is still possible.",
-   "title": "SpaceX CFO Sees A Future With Tesla Even Without A \u2018Marriage\u2019 \u2014 One Investor Says 30% Premium Is Still Possible"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-att-holds-steady-after-raising-2026-adjusted-ebitda-growth-outlook/",
+   "link": "https://www.fool.com/investing/2026/12/09/broadcom-0-8-yield-vs-verizon-5-8-yield-which-dividend-stock-could-pay-you-more-over-the-long-haul/",
    "source": "Motley Fool",
-   "summary": "Today, Dec. 8, 2026, AT&T shares barely moved as investors weighed its raised EBITDA target against disappointing fiber guidance.",
-   "title": "Stock Market Today, Dec. 8: AT&T Holds Steady After Raising 2026 Adjusted EBITDA Growth Outlook"
+   "summary": "Verizon pays more income today, but Broadcom's rapid payout growth eventually flips the math.",
+   "title": "Broadcom (0.8% Yield) vs. Verizon (5.8% Yield): Which Dividend Stock Could Pay You More Over the Long Haul?"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/08/ast-spacemobile-vs-firefly-aerospace-which-space-infrastructure-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "AST SpaceMobile's satellites are built to reach standard smartphones, while Firefly's backlog leans on government clients and a $1.3 billion partnership.",
-   "title": "AST SpaceMobile vs. Firefly Aerospace: Which Space Infrastructure Stock Is a Better Buy for 2027?"
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-verizon-communications-130006326.html",
+   "source": "Zacks",
+   "summary": "Verizon (VZ) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+   "title": "Investors Heavily Search Verizon Communications Inc. (VZ): Here is What You Need to Know"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.mediapost.com/publications/article/419887/bundling-grows-led-by-disney-bundled-with-hulu.html",
+   "source": "MediaPost",
+   "summary": "The joint streaming bundle combining Disney+ and Hulu with Skydance's HBO Max is now the most popular streaming bundle, capturing an 18% share among survey respondents.",
+   "title": "Led By Disney+, Bundling Accelerates"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "faa214fe3386",
+  "digest": "95ea39c70c6d",
   "items": [
    {
     "date": "2026-12-09",
-    "link": "https://www.thestreet.com/investing/stocks/verizon-ceo-sends-strong-signal-to-spacex-stock-investors",
-    "plain": "Verizon's chief executive officer sent a strong signal to investors watching the satellite race.",
-    "source": "TheStreet",
-    "summary": "The satellite race is heating up, but the bigger opportunity may lie elsewhere.",
+    "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-168191db?siteid=yhoof2&yptr=yahoo",
+    "plain": "Market reports share new insights on technology, media, and telecom companies, including Verizon.",
+    "source": "The Wall Street Journal",
+    "summary": "Find insight on Verizon, SpaceX, AI agents and more in the latest Market Talks covering Technology, Media and Telecom.",
     "tag": "neutral",
-    "title": "Verizon CEO sends strong signal to SpaceX stock investors",
-    "why": "It mentions satellites without giving new business details."
+    "title": "Tech, Media & Telecom Roundup: Market Talk",
+    "why": "It is just general commentary with no direct impact on business."
    },
    {
     "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/video/verizon-ceo-talked-employees-layoffs-034300820.html",
-    "plain": "The new leader cut 13,000 jobs and aimed to save five billion dollars in operating expenses.",
-    "source": "WSJ",
-    "summary": "When Dan Schulman took over Verizon in October 2025, he said he saw layoffs as inevitable. The company cut 13,000 jobs that November, and in January 2026 it outlined a $5 billion operating expense savings target for the year. Schulman explained why he spoke candidly with employees and how he gave them a sense of where the company was headed.",
+    "link": "https://247wallst.com/personal-finance/2026/12/09/shell-inherit-400000-from-her-mother-at-60-heres-the-monthly-dividend-paycheck-it-can-add-without-touching-the-principal/",
+    "plain": "Financial articles discuss how inheriting money can provide regular cash payments from blue chip companies like Verizon.",
+    "source": "24/7 Wall St.",
+    "summary": "A $400,000 inheritance sounds like a retirement plan until you ask what it can pay each month without shrinking. Chasing the biggest yield can break that rule, and six blue chips each carry a catch.",
+    "tag": "neutral",
+    "title": "She\u2019ll Inherit $400,000 From Her Mother at 60. Here\u2019s the Monthly Dividend Paycheck It Can Add Without Touching the Principal",
+    "why": "It discusses general payouts rather than company business operations."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.tikr.com/blog/fiber-overbuilders-take-20-market-share-in-year-one-then-10-6-4-per-craig-moffett-bad-news-for-comcast?ref=yahoofinance&tlnk=yf-261209-gwh9mffr",
+    "plain": "New fiber internet builders take market share quickly, and Verizon plans to reach millions more homes with fiber by 2030.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysCraig Moffett said a fiber company that builds into a cable market takes 20% of it in year one, then another 10%, 6% and 4%. His forecast has cable\u2019s broadband losses shrinking as fiber building slows, but AT&T and Verizon plan to reach millions more homes with fiber through 2030.",
     "tag": "good",
-    "title": "How Verizon\u2019s CEO Talked to Employees About Layoffs",
-    "why": "Lower operating costs help the company save money."
+    "title": "Fiber Overbuilders \u201cTake 20% Market Share\u201d in Year One, Then 10%, 6%, 4%, per Craig Moffett. Bad News for Comcast",
+    "why": "Expanding fiber internet access helps reach more paying customers."
    },
    {
     "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/video/dan-schulman-turning-around-verizon-033000966.html",
-    "plain": "Verizon's leader came out of retirement to fix years of lost market share and prepare for new technologies.",
-    "source": "WSJ",
-    "summary": "At the WSJ Leadership Institute\u2019s Executive Edge Summit, Dan Schulman told Alan Murray why he came out of retirement to lead Verizon after five years of market share losses. He discussed how he talked to employees about layoffs and how he expects AI, quantum computing and humanoid robotics to reshape the way companies operate.",
-    "tag": "mixed",
-    "title": "Dan Schulman on Turning Around Verizon and Preparing for What\u2019s Next",
-    "why": "Fixing lost market share is good, but past losses are bad."
+    "link": "https://www.fool.com/investing/2026/12/09/broadcom-0-8-yield-vs-verizon-5-8-yield-which-dividend-stock-could-pay-you-more-over-the-long-haul/",
+    "plain": "Financial articles compare the cash dividends paid to shareholders by Verizon and Broadcom.",
+    "source": "Motley Fool",
+    "summary": "Verizon pays more income today, but Broadcom's rapid payout growth eventually flips the math.",
+    "tag": "neutral",
+    "title": "Broadcom (0.8% Yield) vs. Verizon (5.8% Yield): Which Dividend Stock Could Pay You More Over the Long Haul?",
+    "why": "It compares shareholder payouts rather than company business performance."
    },
    {
     "date": "2026-12-09",
-    "link": "https://stocktwits.com/news-articles/markets/equity/spacex-cfo-future-tesla-without-marriage-investor-premium-still-possible/cN5jLD4R9vP",
-    "plain": "A SpaceX shareholder discussed a potential future merger with Tesla and possible pricing premiums.",
-    "source": "Stocktwits",
-    "summary": "SpaceX shareholder Doug Clinton puts the odds of a 2027 merger at 90%. He favors a 10% to 20% premium for Tesla but thinks 30% is still possible.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-verizon-communications-130006326.html",
+    "plain": "People searching online have shown a lot of recent interest in Verizon stock.",
+    "source": "Zacks",
+    "summary": "Verizon (VZ) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
     "tag": "neutral",
-    "title": "SpaceX CFO Sees A Future With Tesla Even Without A \u2018Marriage\u2019 \u2014 One Investor Says 30% Premium Is Still Possible",
-    "why": "This is about SpaceX and Tesla, not Verizon."
+    "title": "Investors Heavily Search Verizon Communications Inc. (VZ): Here is What You Need to Know",
+    "why": "Public interest in stock does not change daily business operations."
    },
    {
-    "date": "2026-12-08",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-att-holds-steady-after-raising-2026-adjusted-ebitda-growth-outlook/",
-    "plain": "Competitor AT&T raised its profit outlook while dealing with disappointing fiber guidance.",
-    "source": "Motley Fool",
-    "summary": "Today, Dec. 8, 2026, AT&T shares barely moved as investors weighed its raised EBITDA target against disappointing fiber guidance.",
+    "date": "2026-12-09",
+    "link": "https://www.mediapost.com/publications/article/419887/bundling-grows-led-by-disney-bundled-with-hulu.html",
+    "plain": "Joint streaming packages combining multiple services continue to grow in popularity.",
+    "source": "MediaPost",
+    "summary": "The joint streaming bundle combining Disney+ and Hulu with Skydance's HBO Max is now the most popular streaming bundle, capturing an 18% share among survey respondents.",
     "tag": "neutral",
-    "title": "Stock Market Today, Dec. 8: AT&T Holds Steady After Raising 2026 Adjusted EBITDA Growth Outlook",
-    "why": "This news is about competitor AT&T, not Verizon."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/08/ast-spacemobile-vs-firefly-aerospace-which-space-infrastructure-stock-is-a-better-buy-for-2027/",
-    "plain": "A report compared space companies that build satellites for smartphones against those with government clients.",
-    "source": "Motley Fool",
-    "summary": "AST SpaceMobile's satellites are built to reach standard smartphones, while Firefly's backlog leans on government clients and a $1.3 billion partnership.",
-    "tag": "neutral",
-    "title": "AST SpaceMobile vs. Firefly Aerospace: Which Space Infrastructure Stock Is a Better Buy for 2027?",
-    "why": "It discusses other space and technology companies."
+    "title": "Led By Disney+, Bundling Accelerates",
+    "why": "The report focuses on Disney and other media providers."
    }
   ],
-  "overview": "Verizon is navigating changes under its new leader, focusing on cutting costs and planning for new technology like artificial intelligence."
+  "overview": "Verizon plans to reach millions more homes with fiber internet through the year 2030, while market reports discuss its dividend payouts and general industry trends."
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 0.238,
   "city": "New York",
   "country": "United States",
   "employees": 93300.0,
-  "forward_pe": 9.240187,
+  "forward_pe": 9.115496,
   "high_52w": 51.68,
   "industry": "Telecom Services",
   "long_name": "Verizon Communications Inc.",
   "low_52w": 38.68,
-  "market_cap": 203209654272.0,
-  "pe": 12.444162,
+  "market_cap": 200598568960.0,
+  "pe": 12.284265,
   "profit_margin": 0.1178,
   "quote_type": "EQUITY",
   "revenue": 139386994688.0,

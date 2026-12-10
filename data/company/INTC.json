@@ -65,127 +65,127 @@
  },
  "news": [
   {
-   "date": "2026-12-09",
-   "link": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO",
-   "source": "Stocktwits",
-   "summary": "The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips.",
-   "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share \u2014 But Bets AI Agents Could Double Its Opportunity"
+   "date": "2026-12-10",
+   "link": "https://www.fool.com/investing/2026/12/09/intel-stock-has-been-cut-in-half-from-a-record-high-for-the-5th-time-since-1980-history-says-how-long-the-other-4-comebacks-took/",
+   "source": "Motley Fool",
+   "summary": "The chipmaker made it back to a new high all four times, but one of those trips took almost 26 years.",
+   "title": "Intel Stock Has Been Cut in Half From a Record High for the 5th Time Since 1980. History Says How Long the Other 4 Comebacks Took."
   },
   {
-   "date": "2026-12-08",
-   "link": "https://www.marketbeat.com/instant-alerts/event-intel-sees-pc-weakness-into-2027-as-server-demand-outruns-supply-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "source": "MarketBeat",
-   "summary": "Intel (NASDAQ:INTC) expects its PC business to remain weak into 2027 while data center demand continues to outpace supply, an executive said during a discussion hosted by Wells Fargo. John Pitzer, Intel\u2019s corporate vice president of global treasury and investor relations, said the company\u2019s third-q",
-   "title": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/technology/ai/articles/intel-intc-bringing-sovereign-ai-211133195.html",
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html",
    "source": "Simply Wall St.",
-   "summary": "Intel (NasdaqGS: INTC) announced a collaboration with Duality Technologies and Red Hat to support customer-controlled sovereign AI deployments. The partners are combining Intel confidential computing and trust services with Duality\u2019s privacy solutions and Red Hat hybrid cloud software for regulated sectors. The architecture is designed so enterprises can keep sensitive AI data and models encrypted and controlled even on external infrastructure using environment verification and post-quantum...",
-   "title": "What Is Intel (INTC) Bringing To Sovereign AI For Regulated Cloud Use?"
+   "summary": "Core Scientific (NasdaqGS:CORZ) appointed Brittany Miller as Chief Operating Officer to lead its data center expansion and AI infrastructure push. Miller brings leadership experience from NTT, Microsoft, and Intel, with a background in large scale cloud and data center operations. The new COO role is tied to Core Scientific's shift toward colocation and high performance computing services away from Bitcoin mining. Brittany Miller's appointment to lead AI and high performance computing build...",
+   "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/video/the-feds-rate-hike-puts-ais-debt-fueled-boom-under-pressure-220545128.html",
+   "source": "Yahoo Finance Video",
+   "summary": "The AI boom is getting more expensive. The Federal Reserve's latest quarter-point rate hike adds pressure to an industry increasingly reliant on borrowed money to fund its massive data center build-out. As credit costs rise and lenders grow more cautious, pressure is mounting on neocloud companies like Nscale, with potential consequences for Nvidia (NVDA) and AI leaders such as Anthropic (ANT). Deirdre Bosa breaks down why the cost of money could become one of the biggest challenges facing the AI trade.",
+   "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.marketbeat.com/instant-alerts/event-intel-sees-ai-cpu-demand-surge-but-supply-constraints-threaten-2027-growth-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "source": "MarketBeat",
+   "summary": "Intel (NASDAQ:INTC) continues to see strong demand for data center CPUs tied to artificial intelligence, but depleted inventories and production constraints will limit its ability to meet orders in the first half of 2027, Chief Financial Officer David Zinsner said at the Barclays TMT Conference. Zi",
+   "title": "Intel Sees AI CPU Demand Surge, but Supply Constraints Threaten 2027 Growth"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html",
    "source": "Yahoo Finance",
-   "summary": "Nvidia stock was on pace to snap a four-day losing streak on Tuesday.",
-   "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades"
+   "summary": "Nvidia chips travel the world before they end up in data centers.",
+   "title": "How Nvidia's chips move across the world"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://www.cnn.com/2026/12/08/business/video/tom-brady-raiders-bid-vod-hrzn?cid=external-feeds_iluminar_yahoo",
-   "source": "CNN Business",
-   "summary": "When the government owns part of a company, can it still regulate it fairly? On the latest episode of \u201cCNN Breaks It Down,\u201d CNN Senior Reporter Matt Egan explains why the incentives get murky. Go to cnn.com/BreaksItDown to watch.",
-   "title": "\u2018It\u2019s like Tom Brady calling Raiders games\u2019: The conflict in government stock ownership"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-4-90-182215167.html",
-   "source": "GuruFocus.com",
-   "summary": "Intel has now fallen 11.8% across two sessions, extending a 44% three-month decline driven by PC weakness and manufacturing constraints.",
-   "title": "Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It"
+   "date": "2026-12-09",
+   "link": "https://247wallst.com/investing/2026/12/09/amd-has-more-than-doubled-in-2026-and-just-climbed-another-4-on-a-strong-day-for-chip-stocks-can-the-stock-reach-500-by-2027/",
+   "source": "24/7 Wall St.",
+   "summary": "AMD has left NVIDIA and Broadcom far behind this year, and its CEO just promised growth that doubles her own long-term model. Yet swelling inventory, sinking cash flow, and weak gaming sales give bears a case that could stall the climb.",
+   "title": "AMD Has More Than Doubled in 2026 and Just Climbed Another 4% on a Strong Day for Chip Stocks. Can the Stock Reach $500 by 2027?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "1771df473310",
+  "digest": "9ba558631634",
   "items": [
    {
-    "date": "2026-12-09",
-    "link": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO",
-    "plain": "Intel worries that Nvidia will take more market share for artificial intelligence server chips, but hopes new software agents will double its future opportunities.",
-    "source": "Stocktwits",
-    "summary": "The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips.",
-    "tag": "mixed",
-    "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share \u2014 But Bets AI Agents Could Double Its Opportunity",
-    "why": "Competition hurts sales, but new technology could bring more revenue."
+    "date": "2026-12-10",
+    "link": "https://www.fool.com/investing/2026/12/09/intel-stock-has-been-cut-in-half-from-a-record-high-for-the-5th-time-since-1980-history-says-how-long-the-other-4-comebacks-took/",
+    "plain": "Intel stock fell to half its record high, something that has happened four times before in history.",
+    "source": "Motley Fool",
+    "summary": "The chipmaker made it back to a new high all four times, but one of those trips took almost 26 years.",
+    "tag": "neutral",
+    "title": "Intel Stock Has Been Cut in Half From a Record High for the 5th Time Since 1980. History Says How Long the Other 4 Comebacks Took.",
+    "why": "Past market drops do not change daily business operations."
    },
    {
-    "date": "2026-12-08",
-    "link": "https://www.marketbeat.com/instant-alerts/event-intel-sees-pc-weakness-into-2027-as-server-demand-outruns-supply-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "An Intel executive stated that computer sales will stay weak until 2027, while high demand for data center servers is greater than what they can supply.",
-    "source": "MarketBeat",
-    "summary": "Intel (NASDAQ:INTC) expects its PC business to remain weak into 2027 while data center demand continues to outpace supply, an executive said during a discussion hosted by Wells Fargo. John Pitzer, Intel\u2019s corporate vice president of global treasury and investor relations, said the company\u2019s third-q",
-    "tag": "mixed",
-    "title": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
-    "why": "Weak computer sales hurt business, but high server demand brings income."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/technology/ai/articles/intel-intc-bringing-sovereign-ai-211133195.html",
-    "plain": "Intel teamed up with Duality Technologies and Red Hat to create secure artificial intelligence systems that keep sensitive data encrypted for regulated industries.",
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html",
+    "plain": "A company named Core Scientific hired a former Intel leader to help expand its artificial intelligence data centers.",
     "source": "Simply Wall St.",
-    "summary": "Intel (NasdaqGS: INTC) announced a collaboration with Duality Technologies and Red Hat to support customer-controlled sovereign AI deployments. The partners are combining Intel confidential computing and trust services with Duality\u2019s privacy solutions and Red Hat hybrid cloud software for regulated sectors. The architecture is designed so enterprises can keep sensitive AI data and models encrypted and controlled even on external infrastructure using environment verification and post-quantum...",
+    "summary": "Core Scientific (NasdaqGS:CORZ) appointed Brittany Miller as Chief Operating Officer to lead its data center expansion and AI infrastructure push. Miller brings leadership experience from NTT, Microsoft, and Intel, with a background in large scale cloud and data center operations. The new COO role is tied to Core Scientific's shift toward colocation and high performance computing services away from Bitcoin mining. Brittany Miller's appointment to lead AI and high performance computing build...",
     "tag": "good",
-    "title": "What Is Intel (INTC) Bringing To Sovereign AI For Regulated Cloud Use?",
-    "why": "New partnerships and secure products help attract business customers."
+    "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
+    "why": "It shows that industry leaders trust talent trained at Intel."
    },
    {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
-    "plain": "Nvidia stock experienced a series of losses as political comments were made and chip sector rebounds faded.",
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/video/the-feds-rate-hike-puts-ais-debt-fueled-boom-under-pressure-220545128.html",
+    "plain": "The Federal Reserve raised interest rates, making it more expensive to borrow money for building artificial intelligence centers.",
+    "source": "Yahoo Finance Video",
+    "summary": "The AI boom is getting more expensive. The Federal Reserve's latest quarter-point rate hike adds pressure to an industry increasingly reliant on borrowed money to fund its massive data center build-out. As credit costs rise and lenders grow more cautious, pressure is mounting on neocloud companies like Nscale, with potential consequences for Nvidia (NVDA) and AI leaders such as Anthropic (ANT). Deirdre Bosa breaks down why the cost of money could become one of the biggest challenges facing the AI trade.",
+    "tag": "neutral",
+    "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
+    "why": "Higher loan costs affect the whole technology industry equally."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.marketbeat.com/instant-alerts/event-intel-sees-ai-cpu-demand-surge-but-supply-constraints-threaten-2027-growth-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance",
+    "plain": "Intel has high demand for its artificial intelligence computer chips, but low supplies will limit sales next year.",
+    "source": "MarketBeat",
+    "summary": "Intel (NASDAQ:INTC) continues to see strong demand for data center CPUs tied to artificial intelligence, but depleted inventories and production constraints will limit its ability to meet orders in the first half of 2027, Chief Financial Officer David Zinsner said at the Barclays TMT Conference. Zi",
+    "tag": "mixed",
+    "title": "Intel Sees AI CPU Demand Surge, but Supply Constraints Threaten 2027 Growth",
+    "why": "High customer demand is good, but low inventory limits revenue."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html",
+    "plain": "Nvidia computer chips travel across the world before reaching data centers.",
     "source": "Yahoo Finance",
-    "summary": "Nvidia stock was on pace to snap a four-day losing streak on Tuesday.",
+    "summary": "Nvidia chips travel the world before they end up in data centers.",
     "tag": "neutral",
-    "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
-    "why": "This news is about another company, not Intel's direct business."
+    "title": "How Nvidia's chips move across the world",
+    "why": "This describes shipping logistics for a different company."
    },
    {
-    "date": "2026-12-08",
-    "link": "https://www.cnn.com/2026/12/08/business/video/tom-brady-raiders-bid-vod-hrzn?cid=external-feeds_iluminar_yahoo",
-    "plain": "A news report discussed the conflicts that arise when governments own parts of companies that they also regulate.",
-    "source": "CNN Business",
-    "summary": "When the government owns part of a company, can it still regulate it fairly? On the latest episode of \u201cCNN Breaks It Down,\u201d CNN Senior Reporter Matt Egan explains why the incentives get murky. Go to cnn.com/BreaksItDown to watch.",
+    "date": "2026-12-09",
+    "link": "https://247wallst.com/investing/2026/12/09/amd-has-more-than-doubled-in-2026-and-just-climbed-another-4-on-a-strong-day-for-chip-stocks-can-the-stock-reach-500-by-2027/",
+    "plain": "A rival chip company named AMD saw its stock price rise and promised future growth.",
+    "source": "24/7 Wall St.",
+    "summary": "AMD has left NVIDIA and Broadcom far behind this year, and its CEO just promised growth that doubles her own long-term model. Yet swelling inventory, sinking cash flow, and weak gaming sales give bears a case that could stall the climb.",
     "tag": "neutral",
-    "title": "\u2018It\u2019s like Tom Brady calling Raiders games\u2019: The conflict in government stock ownership",
-    "why": "It is a general news discussion about government ownership."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-4-90-182215167.html",
-    "plain": "Intel stock fell due to general market drops, adding to previous declines caused by weak computer sales and manufacturing limits.",
-    "source": "GuruFocus.com",
-    "summary": "Intel has now fallen 11.8% across two sessions, extending a 44% three-month decline driven by PC weakness and manufacturing constraints.",
-    "tag": "bad",
-    "title": "Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It",
-    "why": "Manufacturing limits and falling computer sales hurt operations."
+    "title": "AMD Has More Than Doubled in 2026 and Just Climbed Another 4% on a Strong Day for Chip Stocks. Can the Stock Reach $500 by 2027?",
+    "why": "Competitor stock price changes do not directly impact Intel operations."
    }
   ],
-  "overview": "Intel faces weak personal computer sales and tough competition in artificial intelligence chips, while high demand for server hardware outpaces their supply."
+  "overview": "Intel sees high demand for its artificial intelligence computer parts, but manufacturing limits might slow down sales."
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 2.437,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 81100.0,
-  "forward_pe": 30.951355,
+  "forward_pe": 32.18158,
   "high_52w": 142.35,
   "industry": "Semiconductors",
   "long_name": "Intel Corporation",
   "low_52w": 34.95,
-  "market_cap": 294185238528.0,
+  "market_cap": 305878237184.0,
   "profit_margin": -0.20089,
   "quote_type": "EQUITY",
   "revenue": 59891998720.0,

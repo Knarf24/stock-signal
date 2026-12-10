@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-09",
-   "link": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO",
-   "source": "Stocktwits",
-   "summary": "The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips.",
-   "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share \u2014 But Bets AI Agents Could Double Its Opportunity"
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bull-day-two-interactive-ttwo-080000264.html",
+   "source": "Zacks",
+   "summary": "Grand Theft Auto VI is set to be the biggest and most lucrative video game launch in history.",
+   "title": "Bull of the Day: Take-Two Interactive (TTWO)"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://www.fool.com/investing/2026/12/08/prediction-2-stocks-that-will-be-worth-more-than-apple-by-the-end-of-2027/",
-   "source": "Motley Fool",
-   "summary": "Apple's stock has gotten pricey thanks to it being viewed as an AI safe haven.",
-   "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027"
+   "date": "2026-12-10",
+   "link": "https://www.tikr.com/blog/brad-smith-daily-life-has-more-safety-requirements-than-the-most-powerful-ai-model-rules-are-coming?ref=yahoofinance&tlnk=yf-261210-5jh2m2cp",
+   "source": "TIKR",
+   "summary": "Key TakeawaysMicrosoft president Brad Smith said a carton of milk carries more safety requirements than the most powerful AI model, on the same day Microsoft asked Congress for an AI safety law in the first half of 2027. The rules Microsoft wants would cost the biggest players the least, and Microsoft and Alphabet have the margins to pay for them.",
+   "title": "Brad Smith: Daily Life Has \u201cMore Safety Requirements\u201d Than the Most Powerful AI Model. Rules Are Coming"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/morningstar-morn-could-4-undervalued-031438604.html",
+   "date": "2026-12-10",
+   "link": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt",
+   "source": "TheStreet",
+   "summary": "Marvell\u2019s CEO says the market is misreading its biggest deal ever.",
+   "title": "Investors are bailing on Marvell, but its CEO isn't"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html",
    "source": "Simply Wall St.",
-   "summary": "Morningstar (MORN) just pushed deeper into AI, allowing Direct Advisory Suite and Advisor Workstation users to tap Morningstar research through platforms like Claude, ChatGPT and Microsoft Copilot via new MCP connectors. Recent trading has reflected that story. Morningstar\u2019s share price is up 4.78% over the past week and 22.86% over 90 days, while the 1-year total shareholder return of 14.38% contrasts with a weaker 3-year and 5-year total shareholder record. This suggests that momentum has...",
-   "title": "Morningstar (MORN) Could Be 4% Undervalued Following Its AI Push"
+   "summary": "Core Scientific (NasdaqGS:CORZ) appointed Brittany Miller as Chief Operating Officer to lead its data center expansion and AI infrastructure push. Miller brings leadership experience from NTT, Microsoft, and Intel, with a background in large scale cloud and data center operations. The new COO role is tied to Core Scientific's shift toward colocation and high performance computing services away from Bitcoin mining. Brittany Miller's appointment to lead AI and high performance computing build...",
+   "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://www.marketbeat.com/instant-alerts/event-microsoft-security-chief-warns-ai-attacks-demand-ai-defenses-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-bringing-011706996.html",
+   "source": "Simply Wall St.",
+   "summary": "Take-Two Interactive Software (NasdaqGS:TTWO) is bringing Grand Theft Auto VI to Samsung Smart TVs via cloud gaming with no console required. The rollout uses Microsoft\u2019s Xbox cloud gaming on Samsung Gaming Hub, giving access through Xbox Game Pass or pay-as-you-go options. Samsung TV owners will be able to stream GTA VI using a compatible controller once the title becomes available on the Xbox cloud service. The Grand Theft Auto VI launch on Samsung Smart TVs through cloud streaming is only...",
+   "title": "Take Two Interactive Software (TTWO) Is Bringing Grand Theft Auto VI To Smart TVs"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://www.marketbeat.com/instant-alerts/event-microsoft-says-large-copilot-deployments-rose-eightfold-as-companies-embrace-ai-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance",
    "source": "MarketBeat",
-   "summary": "Microsoft (NASDAQ:MSFT) security chief Hayete Gallot said artificial intelligence is reshaping cybersecurity for both attackers and defenders, urging companies to use AI tools while addressing security gaps and preparing for breaches. Speaking at the 10th Annual Wells Fargo TMT Summit, Gallot, Micr",
-   "title": "Microsoft Security Chief Warns AI Attacks Demand AI Defenses"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/top-3-ai-stocks-revenue-014138525.html",
-   "source": "Simply Wall St.",
-   "summary": "Global debt has reached a record $372 trillion as governments and AI focused companies compete for funding, which is pushing investors to look harder for mispriced opportunities. Capital is scarce and selective. That creates an opening in AI related businesses that the market may have overlooked. This article walks through three undervalued AI stocks tied to chips, software and cloud tools that sit directly in the ChatGPT era build out. The three undervalued AI stocks highlighted below are...",
-   "title": "Top 3 AI Stocks With Revenue Growth Up To 21%"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/video/big-tech-needs-distribute-responsibility-223000193.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Microsoft (MSFT) vice chair and president Brad Smith sits down with Deirdre Bosa to discuss the importance of implementing proper AI guardrails and regulations to keep pace with China's own industry.",
-   "title": "Big Tech needs to distribute responsibility of AI safety: Microsoft president"
+   "summary": "Microsoft (NASDAQ:MSFT) has seen a sharp increase in large Copilot deployments as companies move beyond experimentation with artificial intelligence, according to Kirk Koenigsbauer, corporate vice president and chief operating officer of its Experiences and Devices Group. The number of deployments",
+   "title": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "e919d7a962b0",
+  "digest": "edd6f03fc2b7",
   "items": [
    {
-    "date": "2026-12-09",
-    "link": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO",
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bull-day-two-interactive-ttwo-080000264.html",
     "plain": "",
-    "source": "Stocktwits",
-    "summary": "The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips.",
+    "source": "Zacks",
+    "summary": "Grand Theft Auto VI is set to be the biggest and most lucrative video game launch in history.",
     "tag": "neutral",
-    "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share \u2014 But Bets AI Agents Could Double Its Opportunity",
+    "title": "Bull of the Day: Take-Two Interactive (TTWO)",
     "why": ""
    },
    {
-    "date": "2026-12-09",
-    "link": "https://www.fool.com/investing/2026/12/08/prediction-2-stocks-that-will-be-worth-more-than-apple-by-the-end-of-2027/",
+    "date": "2026-12-10",
+    "link": "https://www.tikr.com/blog/brad-smith-daily-life-has-more-safety-requirements-than-the-most-powerful-ai-model-rules-are-coming?ref=yahoofinance&tlnk=yf-261210-5jh2m2cp",
+    "plain": "Microsoft asked Congress to pass an artificial intelligence safety law in early 2027.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysMicrosoft president Brad Smith said a carton of milk carries more safety requirements than the most powerful AI model, on the same day Microsoft asked Congress for an AI safety law in the first half of 2027. The rules Microsoft wants would cost the biggest players the least, and Microsoft and Alphabet have the margins to pay for them.",
+    "tag": "mixed",
+    "title": "Brad Smith: Daily Life Has \u201cMore Safety Requirements\u201d Than the Most Powerful AI Model. Rules Are Coming",
+    "why": "New safety laws may help Microsoft while hurting smaller tech competitors."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt",
     "plain": "",
-    "source": "Motley Fool",
-    "summary": "Apple's stock has gotten pricey thanks to it being viewed as an AI safe haven.",
+    "source": "TheStreet",
+    "summary": "Marvell\u2019s CEO says the market is misreading its biggest deal ever.",
     "tag": "neutral",
-    "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
+    "title": "Investors are bailing on Marvell, but its CEO isn't",
     "why": ""
    },
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/morningstar-morn-could-4-undervalued-031438604.html",
-    "plain": "Morningstar added new connectors allowing its financial research to be accessed through Microsoft Copilot and other artificial intelligence platforms.",
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html",
+    "plain": "Core Scientific hired a former Microsoft leader to help run its expanding data center operations.",
     "source": "Simply Wall St.",
-    "summary": "Morningstar (MORN) just pushed deeper into AI, allowing Direct Advisory Suite and Advisor Workstation users to tap Morningstar research through platforms like Claude, ChatGPT and Microsoft Copilot via new MCP connectors. Recent trading has reflected that story. Morningstar\u2019s share price is up 4.78% over the past week and 22.86% over 90 days, while the 1-year total shareholder return of 14.38% contrasts with a weaker 3-year and 5-year total shareholder record. This suggests that momentum has...",
-    "tag": "good",
-    "title": "Morningstar (MORN) Could Be 4% Undervalued Following Its AI Push",
-    "why": "It brings more users and value to Microsoft software."
+    "summary": "Core Scientific (NasdaqGS:CORZ) appointed Brittany Miller as Chief Operating Officer to lead its data center expansion and AI infrastructure push. Miller brings leadership experience from NTT, Microsoft, and Intel, with a background in large scale cloud and data center operations. The new COO role is tied to Core Scientific's shift toward colocation and high performance computing services away from Bitcoin mining. Brittany Miller's appointment to lead AI and high performance computing build...",
+    "tag": "neutral",
+    "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
+    "why": "It shows industry demand for leaders with Microsoft cloud experience."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://www.marketbeat.com/instant-alerts/event-microsoft-security-chief-warns-ai-attacks-demand-ai-defenses-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "A Microsoft security leader warned that artificial intelligence creates new cyber threats, urging businesses to use automated artificial intelligence tools for defense.",
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-bringing-011706996.html",
+    "plain": "Grand Theft Auto VI will be streamable on Samsung smart TVs using Microsoft cloud gaming.",
+    "source": "Simply Wall St.",
+    "summary": "Take-Two Interactive Software (NasdaqGS:TTWO) is bringing Grand Theft Auto VI to Samsung Smart TVs via cloud gaming with no console required. The rollout uses Microsoft\u2019s Xbox cloud gaming on Samsung Gaming Hub, giving access through Xbox Game Pass or pay-as-you-go options. Samsung TV owners will be able to stream GTA VI using a compatible controller once the title becomes available on the Xbox cloud service. The Grand Theft Auto VI launch on Samsung Smart TVs through cloud streaming is only...",
+    "tag": "good",
+    "title": "Take Two Interactive Software (TTWO) Is Bringing Grand Theft Auto VI To Smart TVs",
+    "why": "It brings more users to Microsoft cloud gaming services."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://www.marketbeat.com/instant-alerts/event-microsoft-says-large-copilot-deployments-rose-eightfold-as-companies-embrace-ai-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance",
+    "plain": "Microsoft reported a huge jump in large companies using its Copilot artificial intelligence tools.",
     "source": "MarketBeat",
-    "summary": "Microsoft (NASDAQ:MSFT) security chief Hayete Gallot said artificial intelligence is reshaping cybersecurity for both attackers and defenders, urging companies to use AI tools while addressing security gaps and preparing for breaches. Speaking at the 10th Annual Wells Fargo TMT Summit, Gallot, Micr",
-    "tag": "neutral",
-    "title": "Microsoft Security Chief Warns AI Attacks Demand AI Defenses",
-    "why": "It highlights industry challenges and promotes security tools."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/top-3-ai-stocks-revenue-014138525.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Global debt has reached a record $372 trillion as governments and AI focused companies compete for funding, which is pushing investors to look harder for mispriced opportunities. Capital is scarce and selective. That creates an opening in AI related businesses that the market may have overlooked. This article walks through three undervalued AI stocks tied to chips, software and cloud tools that sit directly in the ChatGPT era build out. The three undervalued AI stocks highlighted below are...",
+    "summary": "Microsoft (NASDAQ:MSFT) has seen a sharp increase in large Copilot deployments as companies move beyond experimentation with artificial intelligence, according to Kirk Koenigsbauer, corporate vice president and chief operating officer of its Experiences and Devices Group. The number of deployments",
     "tag": "good",
-    "title": "Top 3 AI Stocks With Revenue Growth Up To 21%",
-    "why": ""
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/video/big-tech-needs-distribute-responsibility-223000193.html",
-    "plain": "The president of Microsoft stated that big technology companies must share the responsibility for safety rules and regulations regarding artificial intelligence.",
-    "source": "Yahoo Finance Video",
-    "summary": "Microsoft (MSFT) vice chair and president Brad Smith sits down with Deirdre Bosa to discuss the importance of implementing proper AI guardrails and regulations to keep pace with China's own industry.",
-    "tag": "neutral",
-    "title": "Big Tech needs to distribute responsibility of AI safety: Microsoft president",
-    "why": "It addresses industry rules rather than direct business earnings."
+    "title": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
+    "why": "Higher adoption of artificial intelligence tools increases Microsoft software revenue."
    }
   ],
-  "overview": "Recent news shows Microsoft working on artificial intelligence safety and security while its tools are adopted by financial research platforms."
+  "overview": "Recent news highlights Microsoft pushing for government safety rules for artificial intelligence and seeing a major increase in business use of its AI tools."
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 1.057,
   "city": "Redmond",
   "country": "United States",
   "employees": 223000.0,
-  "forward_pe": 19.702724,
+  "forward_pe": 18.899357,
   "high_52w": 559.15,
   "industry": "Software - Infrastructure",
   "long_name": "Microsoft Corporation",
   "low_52w": 349.2,
-  "market_cap": 3541403697152.0,
-  "pe": 24.889353,
+  "market_cap": 3400380186624.0,
+  "pe": 23.898226,
   "profit_margin": 0.41169998,
   "quote_type": "EQUITY",
   "revenue": 346444988416.0,

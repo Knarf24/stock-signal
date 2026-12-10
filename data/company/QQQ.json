@@ -103,123 +103,123 @@
  },
  "news": [
   {
-   "date": "2026-12-08",
-   "link": "https://www.fool.com/investing/2026/12/08/the-3-best-tech-etfs-for-new-investors/",
-   "source": "Motley Fool",
-   "summary": "The tech sector is filled with opportunities, and these tech ETFs ensure that you don't have to guess the next winner.",
-   "title": "The 3 Best Tech ETFs for New Investors"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/economy/policy/articles/fed-hike-ai-productivity-boom-182800143.html",
-   "source": "Zacks",
-   "summary": "Wednesday brings a rare collision of macro policy and single-stock catalysts that could set the market's tone in 2027.",
-   "title": "Fed Hike, AI Productivity Boom, and Nvidia 10-Q"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-181658646.html",
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-180918769.html",
    "source": "MT Newswires",
-   "summary": "Broad Market Indicators Broad-market exchange-traded fund IWM fell while IVV rose. Actively tr",
-   "title": "Exchange-Traded Funds Mixed as US Equities Rise After Midday"
+   "summary": "Broad Market Indicators Broad-market exchange-traded fund IWM rose while IVV fell. Actively tr",
+   "title": "Exchange-Traded Funds Mixed as US Equities Fall After Midday"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://247wallst.com/investing/2026/12/08/mastercard-stock-just-hit-a-record-while-the-market-fell-time-to-take-profits/",
+   "date": "2026-12-09",
+   "link": "https://247wallst.com/investing/2026/12/09/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell-2/",
    "source": "24/7 Wall St.",
-   "summary": "While tech funds bled and the Nasdaq slid, one payments giant quietly set an all-time high. One cash flow warning sign and a hefty tax bill complicate the case for cashing out now.",
-   "title": "Mastercard Stock Just Hit a Record While the Market Fell. Time to Take Profits?"
+   "summary": "Fear crept back into the market in just three sessions, and the blame doesn't fall on the Fed alone. One megacap stock with a delayed filing is quietly steering the volatility outlook for every index investor.",
+   "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://www.trefis.com/stock/qqq/articles/632132/qqq-at-644-back-in-weeks-or-14-years/2026-12-08",
-   "source": "Trefis",
-   "summary": "If you own Invesco QQQ, the fund that tracks the Nasdaq-100, the AI bubble question comes down to how long you would wait to get back to even if prices fall hard from here. The price record can't say whether AI is a bubble, but it does show that wait. Six times since 1999, QQQ sat about as far below its record as it does today, and in four of them an owner was back to even within a year. The worst case was the one that looked most like a bubble: in 2000, the wait was more than 14 years.",
-   "title": "QQQ At $644: Back In Weeks Or 14 Years?"
+   "date": "2026-12-09",
+   "link": "https://247wallst.com/investing/2026/12/09/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-7/",
+   "source": "24/7 Wall St.",
+   "summary": "NVIDIA is climbing while the rest of the market sags, and a filing deadline lands on the same day as a Fed decision. Which one will decide whether tech holds its ground by Thursday?",
+   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell"
   },
   {
-   "date": "2026-12-08",
-   "link": "https://www.trefis.com/stock/amzn/articles/632124/is-ai-a-bubble-for-qqq-follow-the-cash/2026-12-08",
-   "source": "Trefis",
-   "summary": "If you own QQQ and wonder whether AI is a bubble that will burst, the most useful thing to watch isn't stock prices. It's whether the companies paying for the AI build-out can still pay for it from their own cash. Microsoft, Amazon.com, Alphabet and Meta Platforms together put about 91% of the cash their businesses brought in over the past year back into data centers, servers and other equipment. A year earlier it was about 61%. We think a bust would start when the group spends more than its bus",
-   "title": "Is AI A Bubble For QQQ? Follow The Cash"
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/economy/policy/articles/fed-expected-hike-rates-25bps-142200963.html",
+   "source": "Zacks",
+   "summary": "The last time the Fed has made a move on the Fed funds rate was in September of this year, which was also a +25 bps hike.",
+   "title": "Fed Expected to Hike Rates +25bps Today"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-142048229.html",
+   "source": "MT Newswires",
+   "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.2% and the actively tr",
+   "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Wednesday Ahead of Fed Policy Decision"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.barrons.com/articles/stock-market-options-trades-784a6102?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "We favor an options approach that benefits from the market\u2019s fear.",
+   "title": "This Stock Market Is a Muddle. How to Profit Anyway."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "3a9d18e780ad",
+  "digest": "f69111fef415",
   "items": [
    {
-    "date": "2026-12-08",
-    "link": "https://www.fool.com/investing/2026/12/08/the-3-best-tech-etfs-for-new-investors/",
-    "plain": "An article lists top technology funds for new investors to buy without guessing individual winners.",
-    "source": "Motley Fool",
-    "summary": "The tech sector is filled with opportunities, and these tech ETFs ensure that you don't have to guess the next winner.",
-    "tag": "neutral",
-    "title": "The 3 Best Tech ETFs for New Investors",
-    "why": "It mentions general fund options without affecting business operations."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/economy/policy/articles/fed-hike-ai-productivity-boom-182800143.html",
-    "plain": "Economic policies and big company earnings reports are colliding to set the market tone.",
-    "source": "Zacks",
-    "summary": "Wednesday brings a rare collision of macro policy and single-stock catalysts that could set the market's tone in 2027.",
-    "tag": "neutral",
-    "title": "Fed Hike, AI Productivity Boom, and Nvidia 10-Q",
-    "why": "It describes broad market conditions rather than direct business changes."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-181658646.html",
-    "plain": "Exchange traded funds showed mixed results while overall United States stock markets rose midday.",
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-180918769.html",
+    "plain": "Stock funds showed mixed results as United States stock markets dropped after noon.",
     "source": "MT Newswires",
-    "summary": "Broad Market Indicators Broad-market exchange-traded fund IWM fell while IVV rose. Actively tr",
-    "tag": "neutral",
-    "title": "Exchange-Traded Funds Mixed as US Equities Rise After Midday",
-    "why": "Daily market movements do not change underlying company businesses."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://247wallst.com/investing/2026/12/08/mastercard-stock-just-hit-a-record-while-the-market-fell-time-to-take-profits/",
-    "plain": "A payments company hit a record high while technology funds and the Nasdaq dropped.",
-    "source": "24/7 Wall St.",
-    "summary": "While tech funds bled and the Nasdaq slid, one payments giant quietly set an all-time high. One cash flow warning sign and a hefty tax bill complicate the case for cashing out now.",
-    "tag": "neutral",
-    "title": "Mastercard Stock Just Hit a Record While the Market Fell. Time to Take Profits?",
-    "why": "It focuses on stock prices and a specific payment company, not the fund business."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.trefis.com/stock/qqq/articles/632132/qqq-at-644-back-in-weeks-or-14-years/2026-12-08",
-    "plain": "Past data shows that when the fund dropped from records, it usually recovered within a year.",
-    "source": "Trefis",
-    "summary": "If you own Invesco QQQ, the fund that tracks the Nasdaq-100, the AI bubble question comes down to how long you would wait to get back to even if prices fall hard from here. The price record can't say whether AI is a bubble, but it does show that wait. Six times since 1999, QQQ sat about as far below its record as it does today, and in four of them an owner was back to even within a year. The worst case was the one that looked most like a bubble: in 2000, the wait was more than 14 years.",
-    "tag": "neutral",
-    "title": "QQQ At $644: Back In Weeks Or 14 Years?",
-    "why": "It looks at past recovery times rather than business operations."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.trefis.com/stock/amzn/articles/632124/is-ai-a-bubble-for-qqq-follow-the-cash/2026-12-08",
-    "plain": "Major tech companies are spending most of their cash on artificial intelligence data centers and equipment.",
-    "source": "Trefis",
-    "summary": "If you own QQQ and wonder whether AI is a bubble that will burst, the most useful thing to watch isn't stock prices. It's whether the companies paying for the AI build-out can still pay for it from their own cash. Microsoft, Amazon.com, Alphabet and Meta Platforms together put about 91% of the cash their businesses brought in over the past year back into data centers, servers and other equipment. A year earlier it was about 61%. We think a bust would start when the group spends more than its bus",
+    "summary": "Broad Market Indicators Broad-market exchange-traded fund IWM rose while IVV fell. Actively tr",
     "tag": "mixed",
-    "title": "Is AI A Bubble For QQQ? Follow The Cash",
-    "why": "Heavy spending builds future technology but uses up current cash reserves."
+    "title": "Exchange-Traded Funds Mixed as US Equities Fall After Midday",
+    "why": "Different funds moved in opposite directions during the afternoon hours."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://247wallst.com/investing/2026/12/09/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell-2/",
+    "plain": "Fear returned to the stock market over three sessions, driven by market volatility and a delayed company filing.",
+    "source": "24/7 Wall St.",
+    "summary": "Fear crept back into the market in just three sessions, and the blame doesn't fall on the Fed alone. One megacap stock with a delayed filing is quietly steering the volatility outlook for every index investor.",
+    "tag": "neutral",
+    "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+    "why": "Higher market fear impacts overall investor sentiment across indexes."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://247wallst.com/investing/2026/12/09/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-7/",
+    "plain": "Nvidia stock rose while the rest of the market dropped, ahead of a central bank decision and filing deadline.",
+    "source": "24/7 Wall St.",
+    "summary": "NVIDIA is climbing while the rest of the market sags, and a filing deadline lands on the same day as a Fed decision. Which one will decide whether tech holds its ground by Thursday?",
+    "tag": "mixed",
+    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+    "why": "Individual tech stock gains contrasted with a sagging broader market."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/economy/policy/articles/fed-expected-hike-rates-25bps-142200963.html",
+    "plain": "The Federal Reserve is expected to raise interest rates by twenty-five basis points today.",
+    "source": "Zacks",
+    "summary": "The last time the Fed has made a move on the Fed funds rate was in September of this year, which was also a +25 bps hike.",
+    "tag": "neutral",
+    "title": "Fed Expected to Hike Rates +25bps Today",
+    "why": "Central bank rate changes influence general borrowing costs and economic conditions."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-142048229.html",
+    "plain": "Equity futures and broad market funds fell on Wednesday morning before a policy decision.",
+    "source": "MT Newswires",
+    "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.2% and the actively tr",
+    "tag": "bad",
+    "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Wednesday Ahead of Fed Policy Decision",
+    "why": "Lower pre-market values indicate a weaker start for equity funds."
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.barrons.com/articles/stock-market-options-trades-784a6102?siteid=yhoof2&yptr=yahoo",
+    "plain": "Financial analysts suggest using an options trading strategy to benefit from current market fear.",
+    "source": "Barrons.com",
+    "summary": "We favor an options approach that benefits from the market\u2019s fear.",
+    "tag": "neutral",
+    "title": "This Stock Market Is a Muddle. How to Profit Anyway.",
+    "why": "Trading strategies focus on market conditions rather than fundamental business operations."
    }
   ],
-  "overview": "Recent news discusses tech fund options, market trends, and whether the heavy spending on artificial intelligence by major tech companies is sustainable."
+  "overview": "Recent news covers market movements, rising fear among investors, and an expected interest rate decision by the Federal Reserve."
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "expense_ratio": 0.18,
   "fund_assets": 462439645184.0,
   "high_52w": 762.86,
   "long_name": "Invesco QQQ Trust",
   "low_52w": 555.6,
-  "pe": 24.403322,
+  "pe": 24.552057,
   "quote_type": "ETF",
   "summary": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index\u00ae, the adviser adjusts the securities from time to time to conform to periodic changes in the identity and/or relative weights of index securities. The composition and weighting of the securities portion of a portfolio deposit are also adjusted to conform to changes in the index."
  }

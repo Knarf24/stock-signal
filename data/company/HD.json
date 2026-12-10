@@ -102,6 +102,20 @@
  },
  "news": [
   {
+   "date": "2026-12-09",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/heres-investors-must-know-ahead-135700515.html",
+   "source": "Zacks",
+   "summary": "RH expects Q3 revenue growth, but lower earnings and margins are anticipated as costs rise and housing remains weak.",
+   "title": "Here's What Investors Must Know Ahead of RH's Q3 Earnings Release"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://www.trefis.com/stock/hd/articles/632453/home-depot-stock-looks-expensive-does-growth-cover-it/2026-12-09",
+   "source": "Trefis",
+   "summary": "Home Depot stock trades at about 23 times its adjusted earnings over the past twelve months, a profit measure that leaves out one-time items and adds back stock-based pay after tax. That is a full price for a retailer whose sales grew about 3% over the same period, but it can look different against the profit expected over the next two years. Here is what Home Depot's price looks like on the profit still to come.",
+   "title": "Home Depot Stock Looks Expensive: Does Growth Cover It?"
+  },
+  {
    "date": "2026-12-08",
    "link": "https://www.fool.com/coverage/better-buy/2026/12/08/home-depot-vs-walmart-which-stock-is-a-better-buy-for-2027/",
    "source": "Motley Fool",
@@ -128,26 +142,32 @@
    "source": "Zacks",
    "summary": "HD posts its strongest comps growth in four years as higher tickets, digital momentum and Pro demand help offset weak traffic. Can it sustain the momentum?",
    "title": "Can Home Depot Sustain Comps Growth Despite Weak Store Traffic?"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cautious-guidance-might-change-case-150840824.html",
-   "source": "Simply Wall St.",
-   "summary": "Home Depot recently outlined that full-year comparable sales are expected to grow about 1.4%, with operating margin guidance trimmed to roughly 12.4% as higher interest rates pressure customers and keep performance below the 3% comp threshold that supports stronger profitability. The retailer is tightening its return policies and openly linking softer comparable sales to margin compression, underscoring how a subdued housing market, elevated mortgage costs, and more cautious project spending...",
-   "title": "Cautious Guidance Might Change The Case For Investing In Home Depot Stock (HD)"
-  },
-  {
-   "date": "2026-12-07",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-home-depot-inc-130004042.html",
-   "source": "Zacks",
-   "summary": "Home Depot (HD) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-   "title": "Is Trending Stock The Home Depot, Inc. (HD) a Buy Now?"
   }
  ],
  "news_ai": {
   "by": "rules",
-  "digest": "85dce3b50db6",
+  "digest": "90d837b28628",
   "items": [
+   {
+    "date": "2026-12-09",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/heres-investors-must-know-ahead-135700515.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "RH expects Q3 revenue growth, but lower earnings and margins are anticipated as costs rise and housing remains weak.",
+    "tag": "mixed",
+    "title": "Here's What Investors Must Know Ahead of RH's Q3 Earnings Release",
+    "why": ""
+   },
+   {
+    "date": "2026-12-09",
+    "link": "https://www.trefis.com/stock/hd/articles/632453/home-depot-stock-looks-expensive-does-growth-cover-it/2026-12-09",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Home Depot stock trades at about 23 times its adjusted earnings over the past twelve months, a profit measure that leaves out one-time items and adds back stock-based pay after tax. That is a full price for a retailer whose sales grew about 3% over the same period, but it can look different against the profit expected over the next two years. Here is what Home Depot's price looks like on the profit still to come.",
+    "tag": "good",
+    "title": "Home Depot Stock Looks Expensive: Does Growth Cover It?",
+    "why": ""
+   },
    {
     "date": "2026-12-08",
     "link": "https://www.fool.com/coverage/better-buy/2026/12/08/home-depot-vs-walmart-which-stock-is-a-better-buy-for-2027/",
@@ -187,43 +207,23 @@
     "tag": "mixed",
     "title": "Can Home Depot Sustain Comps Growth Despite Weak Store Traffic?",
     "why": ""
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/cautious-guidance-might-change-case-150840824.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Home Depot recently outlined that full-year comparable sales are expected to grow about 1.4%, with operating margin guidance trimmed to roughly 12.4% as higher interest rates pressure customers and keep performance below the 3% comp threshold that supports stronger profitability. The retailer is tightening its return policies and openly linking softer comparable sales to margin compression, underscoring how a subdued housing market, elevated mortgage costs, and more cautious project spending...",
-    "tag": "neutral",
-    "title": "Cautious Guidance Might Change The Case For Investing In Home Depot Stock (HD)",
-    "why": ""
-   },
-   {
-    "date": "2026-12-07",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-home-depot-inc-130004042.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "Home Depot (HD) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-    "tag": "neutral",
-    "title": "Is Trending Stock The Home Depot, Inc. (HD) a Buy Now?",
-    "why": ""
    }
   ],
   "overview": null
  },
- "news_fetched": "2026-12-09",
+ "news_fetched": "2026-12-10",
  "profile": {
   "beta": 0.907,
   "city": "Atlanta",
   "country": "United States",
   "employees": 470000.0,
-  "forward_pe": 22.224659,
+  "forward_pe": 22.35471,
   "high_52w": 397.63,
   "industry": "Home Improvement Retail",
   "long_name": "The Home Depot, Inc.",
   "low_52w": 277.15,
-  "market_cap": 347681652736.0,
-  "pe": 24.196527,
+  "market_cap": 349866950656.0,
+  "pe": 24.604912,
   "profit_margin": 0.08375,
   "quote_type": "EQUITY",
   "revenue": 171222007808.0,
