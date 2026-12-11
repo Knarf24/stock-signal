@@ -103,123 +103,123 @@
  },
  "news": [
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-180918769.html",
-   "source": "MT Newswires",
-   "summary": "Broad Market Indicators Broad-market exchange-traded fund IWM rose while IVV fell. Actively tr",
-   "title": "Exchange-Traded Funds Mixed as US Equities Fall After Midday"
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-being-aggressive-043333181.html",
+   "source": "Benzinga",
+   "summary": "CNBC\u2019s Jim Cramer cautioned investors against aggressive bets as the Nasdaq 100 fell more than 3% on Thursday after the Federal Reserve raised interest rates for the second time this year. Margin Traders to Stay Cautious \u201cIf you are fooling around on margin, if you are buying stocks with no dividends and no earnings, you better have a real good reason to do so,\u201d the \u2018Mad Money\u2019 host said in a post on X. He said Fed Chair Kevin Warsh knows the wealthy have had \u201ca great run in the market,\u201d and it",
+   "title": "Jim Cramer Warns Being Aggressive \u2018Will Crush You\u2019 After Kevin Warsh Hikes Rates: \u2018Fooling Around on Margin\u2019 Need \u2018a Real Good Reason\u2019"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://247wallst.com/investing/2026/12/09/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell-2/",
+   "date": "2026-12-11",
+   "link": "https://www.fool.com/investing/2026/12/10/if-you-d-invested-10000-in-qqq-10-years-ago-heres-how-much-you-d-have-today/",
+   "source": "Motley Fool",
+   "summary": "A decade of tech-fueled gains crushed the broader market, but a repeat performance is unlikely.",
+   "title": "If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.fool.com/investing/2026/12/10/invesco-qqq-is-set-to-add-anthropic-on-dec-21-i-don-t-think-that-s-a-reason-to-buy-the-fund/",
+   "source": "Motley Fool",
+   "summary": "Billions of dollars of forced buying could still leave the Claude maker under 2% of the fund.",
+   "title": "Invesco QQQ Is Set to Add Anthropic on Dec. 21. I Don't Think That's a Reason to Buy the Fund."
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://247wallst.com/investing/2026/12/10/nvidia-falls-5-and-is-down-30-in-a-month-as-bloomberg-says-nscales-cash-crunch-is-hitting-market-sentiment/",
    "source": "24/7 Wall St.",
-   "summary": "Fear crept back into the market in just three sessions, and the blame doesn't fall on the Fed alone. One megacap stock with a delayed filing is quietly steering the volatility outlook for every index investor.",
-   "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
+   "summary": "A stalled West Virginia data center and a credit backstop that never closed have put a spotlight on NVIDIA's customers. Why are Micron and Applied Materials holding up better, and what hidden exposure sets the chip giant apart?",
+   "title": "NVIDIA Falls 5% and Is Down 30% in a Month as Bloomberg Says Nscale\u2019s Cash Crunch Is Hitting Market Sentiment"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://247wallst.com/investing/2026/12/09/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-7/",
-   "source": "24/7 Wall St.",
-   "summary": "NVIDIA is climbing while the rest of the market sags, and a filing deadline lands on the same day as a Fed decision. Which one will decide whether tech holds its ground by Thursday?",
-   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/economy/policy/articles/fed-expected-hike-rates-25bps-142200963.html",
-   "source": "Zacks",
-   "summary": "The last time the Fed has made a move on the Fed funds rate was in September of this year, which was also a +25 bps hike.",
-   "title": "Fed Expected to Hike Rates +25bps Today"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-142048229.html",
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181635010.html",
    "source": "MT Newswires",
-   "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.2% and the actively tr",
-   "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Wednesday Ahead of Fed Policy Decision"
+   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
+   "title": "Exchange-Traded Funds Lower as US Equities Decline After Midday"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://www.barrons.com/articles/stock-market-options-trades-784a6102?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "We favor an options approach that benefits from the market\u2019s fear.",
-   "title": "This Stock Market Is a Muddle. How to Profit Anyway."
+   "date": "2026-12-10",
+   "link": "https://247wallst.com/investing/etf/2026/12/10/own-the-ishares-telecom-etf-cienas-11-plunge-just-hit-about-2-6-of-your-fund/",
+   "source": "24/7 Wall St.",
+   "summary": "Ciena's earnings stumble rattled a telecom ETF, but the bigger story sits elsewhere in the fund. One networking giant quietly dominates the portfolio, and it may be doubling up in your other holdings too.",
+   "title": "Own the iShares Telecom ETF? Ciena\u2019s 11% Plunge Just Hit About 2.6% of Your Fund"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "f69111fef415",
+  "digest": "841e8ccf8d62",
   "items": [
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-180918769.html",
-    "plain": "Stock funds showed mixed results as United States stock markets dropped after noon.",
-    "source": "MT Newswires",
-    "summary": "Broad Market Indicators Broad-market exchange-traded fund IWM rose while IVV fell. Actively tr",
-    "tag": "mixed",
-    "title": "Exchange-Traded Funds Mixed as US Equities Fall After Midday",
-    "why": "Different funds moved in opposite directions during the afternoon hours."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://247wallst.com/investing/2026/12/09/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell-2/",
-    "plain": "Fear returned to the stock market over three sessions, driven by market volatility and a delayed company filing.",
-    "source": "24/7 Wall St.",
-    "summary": "Fear crept back into the market in just three sessions, and the blame doesn't fall on the Fed alone. One megacap stock with a delayed filing is quietly steering the volatility outlook for every index investor.",
-    "tag": "neutral",
-    "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
-    "why": "Higher market fear impacts overall investor sentiment across indexes."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://247wallst.com/investing/2026/12/09/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-7/",
-    "plain": "Nvidia stock rose while the rest of the market dropped, ahead of a central bank decision and filing deadline.",
-    "source": "24/7 Wall St.",
-    "summary": "NVIDIA is climbing while the rest of the market sags, and a filing deadline lands on the same day as a Fed decision. Which one will decide whether tech holds its ground by Thursday?",
-    "tag": "mixed",
-    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-    "why": "Individual tech stock gains contrasted with a sagging broader market."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/economy/policy/articles/fed-expected-hike-rates-25bps-142200963.html",
-    "plain": "The Federal Reserve is expected to raise interest rates by twenty-five basis points today.",
-    "source": "Zacks",
-    "summary": "The last time the Fed has made a move on the Fed funds rate was in September of this year, which was also a +25 bps hike.",
-    "tag": "neutral",
-    "title": "Fed Expected to Hike Rates +25bps Today",
-    "why": "Central bank rate changes influence general borrowing costs and economic conditions."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-142048229.html",
-    "plain": "Equity futures and broad market funds fell on Wednesday morning before a policy decision.",
-    "source": "MT Newswires",
-    "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.2% and the actively tr",
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-being-aggressive-043333181.html",
+    "plain": "A TV host warned people not to borrow money to buy stocks after interest rates went up and the index fell 3 percent.",
+    "source": "Benzinga",
+    "summary": "CNBC\u2019s Jim Cramer cautioned investors against aggressive bets as the Nasdaq 100 fell more than 3% on Thursday after the Federal Reserve raised interest rates for the second time this year. Margin Traders to Stay Cautious \u201cIf you are fooling around on margin, if you are buying stocks with no dividends and no earnings, you better have a real good reason to do so,\u201d the \u2018Mad Money\u2019 host said in a post on X. He said Fed Chair Kevin Warsh knows the wealthy have had \u201ca great run in the market,\u201d and it",
     "tag": "bad",
-    "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Wednesday Ahead of Fed Policy Decision",
-    "why": "Lower pre-market values indicate a weaker start for equity funds."
+    "title": "Jim Cramer Warns Being Aggressive \u2018Will Crush You\u2019 After Kevin Warsh Hikes Rates: \u2018Fooling Around on Margin\u2019 Need \u2018a Real Good Reason\u2019",
+    "why": "Higher borrowing costs and falling stock prices discourage trading activity."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://www.barrons.com/articles/stock-market-options-trades-784a6102?siteid=yhoof2&yptr=yahoo",
-    "plain": "Financial analysts suggest using an options trading strategy to benefit from current market fear.",
-    "source": "Barrons.com",
-    "summary": "We favor an options approach that benefits from the market\u2019s fear.",
+    "date": "2026-12-11",
+    "link": "https://www.fool.com/investing/2026/12/10/if-you-d-invested-10000-in-qqq-10-years-ago-heres-how-much-you-d-have-today/",
+    "plain": "A report showed that putting money into the fund ten years ago grew significantly due to technology gains.",
+    "source": "Motley Fool",
+    "summary": "A decade of tech-fueled gains crushed the broader market, but a repeat performance is unlikely.",
+    "tag": "good",
+    "title": "If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today",
+    "why": "Strong past growth attracts more people to use the fund."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.fool.com/investing/2026/12/10/invesco-qqq-is-set-to-add-anthropic-on-dec-21-i-don-t-think-that-s-a-reason-to-buy-the-fund/",
+    "plain": "The fund will add a new artificial intelligence maker named Anthropic to its holdings on December 21.",
+    "source": "Motley Fool",
+    "summary": "Billions of dollars of forced buying could still leave the Claude maker under 2% of the fund.",
+    "tag": "good",
+    "title": "Invesco QQQ Is Set to Add Anthropic on Dec. 21. I Don't Think That's a Reason to Buy the Fund.",
+    "why": "Adding popular new companies keeps the fund relevant and modern."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://247wallst.com/investing/2026/12/10/nvidia-falls-5-and-is-down-30-in-a-month-as-bloomberg-says-nscales-cash-crunch-is-hitting-market-sentiment/",
+    "plain": "Nvidia shares dropped significantly after a customer faced money troubles and a project stalled.",
+    "source": "24/7 Wall St.",
+    "summary": "A stalled West Virginia data center and a credit backstop that never closed have put a spotlight on NVIDIA's customers. Why are Micron and Applied Materials holding up better, and what hidden exposure sets the chip giant apart?",
+    "tag": "bad",
+    "title": "NVIDIA Falls 5% and Is Down 30% in a Month as Bloomberg Says Nscale\u2019s Cash Crunch Is Hitting Market Sentiment",
+    "why": "Troubles for top fund companies hurt overall market confidence."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181635010.html",
+    "plain": "Broad market funds went down in price as overall United States stocks declined during the middle of the day.",
+    "source": "MT Newswires",
+    "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
     "tag": "neutral",
-    "title": "This Stock Market Is a Muddle. How to Profit Anyway.",
-    "why": "Trading strategies focus on market conditions rather than fundamental business operations."
+    "title": "Exchange-Traded Funds Lower as US Equities Decline After Midday",
+    "why": "General market dips happen frequently and do not reflect the fund's operations."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://247wallst.com/investing/etf/2026/12/10/own-the-ishares-telecom-etf-cienas-11-plunge-just-hit-about-2-6-of-your-fund/",
+    "plain": "A telecom fund dropped because a major company in the portfolio suffered a bad earnings report.",
+    "source": "24/7 Wall St.",
+    "summary": "Ciena's earnings stumble rattled a telecom ETF, but the bigger story sits elsewhere in the fund. One networking giant quietly dominates the portfolio, and it may be doubling up in your other holdings too.",
+    "tag": "bad",
+    "title": "Own the iShares Telecom ETF? Ciena\u2019s 11% Plunge Just Hit About 2.6% of Your Fund",
+    "why": "Poor results from member companies drag down the fund value."
    }
   ],
-  "overview": "Recent news covers market movements, rising fear among investors, and an expected interest rate decision by the Federal Reserve."
+  "overview": "Recent news covers interest rate hikes causing market drops, long term returns of the fund, and upcoming additions of new companies like Anthropic."
  },
- "news_fetched": "2026-12-10",
+ "news_fetched": "2026-12-11",
  "profile": {
   "expense_ratio": 0.18,
   "fund_assets": 462439645184.0,
   "high_52w": 762.86,
   "long_name": "Invesco QQQ Trust",
   "low_52w": 555.6,
-  "pe": 24.552057,
+  "pe": 23.759933,
   "quote_type": "ETF",
   "summary": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index\u00ae, the adviser adjusts the securities from time to time to conform to periodic changes in the identity and/or relative weights of index securities. The composition and weighting of the securities portion of a portfolio deposit are also adjusted to conform to changes in the index."
  }

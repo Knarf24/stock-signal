@@ -101,128 +101,128 @@
  },
  "news": [
   {
+   "date": "2026-12-11",
+   "link": "https://www.fool.com/investing/2026/12/11/the-nasdaq-is-in-a-correction-these-2-stocks-to-buy-and-hold-through-2030-have-soared/",
+   "source": "Motley Fool",
+   "summary": "They are both up big since Oct. 6.",
+   "title": "The Nasdaq Is in a Correction. These 2 Stocks to Buy and Hold Through 2030 Have Soared."
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- Bank of America strategists say many investors are hiding in nine large-cap \"quality havens\" as stocks remain under pressure, and warn the crowded trade is the best short if allocators are forced to cut stocks for bonds.",
+   "title": "These 9 crowded \u2019quality havens\u2019 are exposed to a bond rotation: BofA\u2019s Hartnett"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/fintech-plaid-eyes-ipo-early-033545266.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- Plaid, the fintech company known for software that links bank accounts to personal finance apps, is working toward an initial public offering as soon as the first quarter of 2027, the Wall Street Journal reported on Thursday.",
+   "title": "Fintech Plaid eyes IPO in early 2027 at $15 bln valuation, WSJ reports"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "The company could seek a valuation of around $15 billion or more.",
+   "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year"
+  },
+  {
    "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/economy/policy/articles/eu-institutions-agree-legal-framework-031645523.html",
-   "source": "Reuters",
-   "summary": "Dec 10 (Reuters) - The Council of the European Union said on Thursday it had reached a deal with the European Parliament on legislation governing a digital \u200ceuro and cash safeguards, including caps on the amount of digital euros users can hold \u200cin their wallets at any one time. The agreement clears a hurdle for the European Central Bank to issue a digital form \u200bof cash as an alternative to the now dominant US-based Visa and Mastercard systems for online payments.",
-   "title": "EU institutions agree on legal framework for digital euro"
+   "link": "https://www.fool.com/investing/2026/12/10/2-payment-stocks-to-buy-that-are-up-in-2026-while-the-nasdaq-sits-in-a-correction/",
+   "source": "Motley Fool",
+   "summary": "Visa and Mastercard are still growing strongly, and a Nasdaq bear market won't change that.",
+   "title": "2 Payment Stocks to Buy That Are Up in 2026 While the Nasdaq Sits in a Correction"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-visa-among-stocks-billionaire-230123255.html",
-   "source": "Insider Monkey",
-   "summary": "We just published the list of the 77% Conviction: The 10 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio and Visa Inc. (NYSE:V) ranked 8th on this list. Seth Klarman has spent more than four decades looking for opportunities where other investors see little value. The billionaire co-founded Baupost Group in 1982 [\u2026]",
-   "title": "Here\u2019s Why Visa is Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-looks-near-171128552.html",
-   "source": "Simply Wall St.",
-   "summary": "Visa has ridden a strong five year share price run, and the question now is whether that market enthusiasm lines up with the returns the business earns on its capital. With the stock recently closing at US$437.47 and fresh deals in fraud prevention and digital payments in play, investors are asking if the underlying economics of Visa's network fully support that price. Over the past 5 years Visa has returned 116.4%, which puts real weight on whether its long term returns on capital can keep...",
-   "title": "Visa (V) Stock Looks Near Fair Value Today"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/technology/ai/articles/visa-v-powers-ai-agent-161007466.html",
-   "source": "Simply Wall St.",
-   "summary": "Visa (NYSE:V) is partnering with Lithic on Lithic Strata, a new agentic payments layer built on Visa Intelligent Commerce. Lithic Strata uses Visa tokenization to let AI agents initiate transactions without exposing underlying card numbers or true credentials. The product combines Visa fraud tools and programmable controls so platforms can set spending rules for autonomous agent-initiated payments. Lithic Strata\u2019s use of Visa Intelligent Commerce for AI agent payments is a fresh data point...",
-   "title": "Visa (V) Powers New AI Agent Payments Layer"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
-   "source": "Payments Dive",
-   "summary": "The company\u2019s chief executive,\u00a0Ryan McInerney, said that efforts to curb credit card interest rates would make for \u201cterrible\u201d policy.",
-   "title": "Visa CEO rips card rate cap idea"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://www.investors.com/news/dow-jones-stocks-turn-breakouts-into-stellar-gains/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "Disney is the clear profit leader in this group. Chevron is the recent champion.",
-   "title": "6 Dow Giants Quietly Turn October Breakouts Into Solid Gains"
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-reshape-corporate-cybersecurity-spending-183227511.html",
+   "source": "MT Newswires",
+   "summary": "Artificial intelligence has made cyberattacks and online fraud easier to execute, underscoring the n",
+   "title": "AI to Reshape Corporate Cybersecurity Spending as Automated Threats Surge"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9d2a571cdbb2",
+  "digest": "f7243a4226b8",
   "items": [
    {
+    "date": "2026-12-11",
+    "link": "https://www.fool.com/investing/2026/12/11/the-nasdaq-is-in-a-correction-these-2-stocks-to-buy-and-hold-through-2030-have-soared/",
+    "plain": "The stock market index called the Nasdaq is in a correction, which means stock prices have fallen notably.",
+    "source": "Motley Fool",
+    "summary": "They are both up big since Oct. 6.",
+    "tag": "neutral",
+    "title": "The Nasdaq Is in a Correction. These 2 Stocks to Buy and Hold Through 2030 Have Soared.",
+    "why": "This is general stock market news without direct business impact."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html",
+    "plain": "Bank of America warns that many investors are crowded into nine large quality companies and might sell them to buy bonds.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- Bank of America strategists say many investors are hiding in nine large-cap \"quality havens\" as stocks remain under pressure, and warn the crowded trade is the best short if allocators are forced to cut stocks for bonds.",
+    "tag": "neutral",
+    "title": "These 9 crowded \u2019quality havens\u2019 are exposed to a bond rotation: BofA\u2019s Hartnett",
+    "why": "It discusses general investor behavior rather than business operations."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/fintech-plaid-eyes-ipo-early-033545266.html",
+    "plain": "Financial technology company Plaid plans to sell shares to the public in early 2027.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- Plaid, the fintech company known for software that links bank accounts to personal finance apps, is working toward an initial public offering as soon as the first quarter of 2027, the Wall Street Journal reported on Thursday.",
+    "tag": "neutral",
+    "title": "Fintech Plaid eyes IPO in early 2027 at $15 bln valuation, WSJ reports",
+    "why": "A competitor offering shares does not change Visa's daily business."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?siteid=yhoof2&yptr=yahoo",
+    "plain": "Plaid might aim for a total business value of around fifteen billion dollars or more when selling shares.",
+    "source": "The Wall Street Journal",
+    "summary": "The company could seek a valuation of around $15 billion or more.",
+    "tag": "neutral",
+    "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
+    "why": "It shares valuation goals for another financial technology company."
+   },
+   {
     "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/economy/policy/articles/eu-institutions-agree-legal-framework-031645523.html",
-    "plain": "European Union leaders agreed on rules for a digital euro, which will act as a digital form of cash.",
-    "source": "Reuters",
-    "summary": "Dec 10 (Reuters) - The Council of the European Union said on Thursday it had reached a deal with the European Parliament on legislation governing a digital \u200ceuro and cash safeguards, including caps on the amount of digital euros users can hold \u200cin their wallets at any one time. The agreement clears a hurdle for the European Central Bank to issue a digital form \u200bof cash as an alternative to the now dominant US-based Visa and Mastercard systems for online payments.",
-    "tag": "mixed",
-    "title": "EU institutions agree on legal framework for digital euro",
-    "why": "It creates a new digital payment competitor in Europe."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-visa-among-stocks-billionaire-230123255.html",
-    "plain": "A well-known billionaire investor keeps a large amount of money invested in Visa shares.",
-    "source": "Insider Monkey",
-    "summary": "We just published the list of the 77% Conviction: The 10 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio and Visa Inc. (NYSE:V) ranked 8th on this list. Seth Klarman has spent more than four decades looking for opportunities where other investors see little value. The billionaire co-founded Baupost Group in 1982 [\u2026]",
-    "tag": "neutral",
-    "title": "Here\u2019s Why Visa is Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
-    "why": "This reflects an investor choice rather than a direct business operation change."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-looks-near-171128552.html",
-    "plain": "Market analysts are discussing whether Visa shares are priced fairly after five years of price growth.",
-    "source": "Simply Wall St.",
-    "summary": "Visa has ridden a strong five year share price run, and the question now is whether that market enthusiasm lines up with the returns the business earns on its capital. With the stock recently closing at US$437.47 and fresh deals in fraud prevention and digital payments in play, investors are asking if the underlying economics of Visa's network fully support that price. Over the past 5 years Visa has returned 116.4%, which puts real weight on whether its long term returns on capital can keep...",
-    "tag": "neutral",
-    "title": "Visa (V) Stock Looks Near Fair Value Today",
-    "why": "Stock market valuation opinions do not change everyday payment operations."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/technology/ai/articles/visa-v-powers-ai-agent-161007466.html",
-    "plain": "Visa teamed up with a partner to let artificial intelligence programs safely make purchases using special security codes.",
-    "source": "Simply Wall St.",
-    "summary": "Visa (NYSE:V) is partnering with Lithic on Lithic Strata, a new agentic payments layer built on Visa Intelligent Commerce. Lithic Strata uses Visa tokenization to let AI agents initiate transactions without exposing underlying card numbers or true credentials. The product combines Visa fraud tools and programmable controls so platforms can set spending rules for autonomous agent-initiated payments. Lithic Strata\u2019s use of Visa Intelligent Commerce for AI agent payments is a fresh data point...",
+    "link": "https://www.fool.com/investing/2026/12/10/2-payment-stocks-to-buy-that-are-up-in-2026-while-the-nasdaq-sits-in-a-correction/",
+    "plain": "Visa and Mastercard are growing strongly and their businesses keep expanding even during a stock market downturn.",
+    "source": "Motley Fool",
+    "summary": "Visa and Mastercard are still growing strongly, and a Nasdaq bear market won't change that.",
     "tag": "good",
-    "title": "Visa (V) Powers New AI Agent Payments Layer",
-    "why": "It opens new ways for automated technology to use Visa."
+    "title": "2 Payment Stocks to Buy That Are Up in 2026 While the Nasdaq Sits in a Correction",
+    "why": "Strong growth shows the core business remains healthy."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
-    "plain": "Visa's chief executive officer stated that trying to limit credit card interest rates is a very bad idea.",
-    "source": "Payments Dive",
-    "summary": "The company\u2019s chief executive,\u00a0Ryan McInerney, said that efforts to curb credit card interest rates would make for \u201cterrible\u201d policy.",
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/technology/ai/articles/ai-reshape-corporate-cybersecurity-spending-183227511.html",
+    "plain": "Artificial intelligence has made online fraud easier, which highlights the need for stronger corporate cybersecurity spending.",
+    "source": "MT Newswires",
+    "summary": "Artificial intelligence has made cyberattacks and online fraud easier to execute, underscoring the n",
     "tag": "neutral",
-    "title": "Visa CEO rips card rate cap idea",
-    "why": "Expressing an opinion on policy does not directly alter current business."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://www.investors.com/news/dow-jones-stocks-turn-breakouts-into-stellar-gains/?src=A00220&yptr=yahoo",
-    "plain": "Six large companies that make up part of the Dow stock index turned previous market gains into solid profits.",
-    "source": "Investor's Business Daily",
-    "summary": "Disney is the clear profit leader in this group. Chevron is the recent champion.",
-    "tag": "neutral",
-    "title": "6 Dow Giants Quietly Turn October Breakouts Into Solid Gains",
-    "why": "General stock market gains do not directly impact payment processing."
+    "title": "AI to Reshape Corporate Cybersecurity Spending as Automated Threats Surge",
+    "why": "It describes a general technology trend in cybersecurity."
    }
   ],
-  "overview": "Visa recently partnered to create a new way for artificial intelligence to make secure payments, while its top executive criticized proposed caps on credit card interest rates."
+  "overview": "Visa continues to grow strongly despite broader market drops, while competitor Plaid plans to offer shares to the public in early 2027."
  },
- "news_fetched": "2026-12-10",
+ "news_fetched": "2026-12-11",
  "profile": {
   "beta": 0.768,
   "city": "San Francisco",
   "country": "United States",
   "employees": 34800.0,
-  "forward_pe": 25.65401,
+  "forward_pe": 25.116684,
   "high_52w": 442.23,
   "industry": "Credit Services",
   "long_name": "Visa Inc.",
   "low_52w": 293.89,
-  "market_cap": 820429586432.0,
-  "pe": 35.69156,
+  "market_cap": 802599469056.0,
+  "pe": 34.943996,
   "profit_margin": 0.51203996,
   "quote_type": "EQUITY",
   "revenue": 45902999552.0,

@@ -103,128 +103,128 @@
  },
  "news": [
   {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-morgan-060400403.html",
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-emerging-markets-102002830.html",
    "source": "Zacks",
-   "summary": "Morgan Stanley, JPMorgan and Goldman Sachs are included in this Analyst Blog.",
-   "title": "The Zacks Analyst Blog Highlights Morgan Stanley, JPMorgan and Goldman Sachs"
+   "summary": "Smart Beta ETF report for JPEM",
+   "title": "Is JPMorgan Diversified Return Emerging Markets Equity ETF (JPEM) a Strong ETF Right Now?"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.tikr.com/blog/nubanks-return-on-assets-sits-around-5-five-times-what-banks-call-solid-jpmorgan-cant-match-it?ref=yahoofinance&tlnk=yf-261211-72m34mfw",
+   "source": "TIKR",
+   "summary": "Key TakeawaysNubank earns a return on assets of around 5%, Kyle Grieve said on We Study Billionaires. A typical bank considers 1% solid.",
+   "title": "Nubank\u2019s \u201cReturn on Assets Sits Around 5%,\u201d Five Times What Banks Call Solid. JPMorgan Can\u2019t Match It"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/genius-sports-geni-stock-sees-070721699.html",
+   "source": "Simply Wall St.",
+   "summary": "The fair value estimate for Genius Sports has shifted from US$10.83 to about US$10.06 per share, which marks a modest recalibration of what analysts see as intrinsic value. This change comes alongside mixed research commentary that balances upside from prediction markets and marketing technology with more cautious views on growth, profitability, and recent price target cuts. As you read on, you will see how these developments fit together and how to keep track of the evolving analyst...",
+   "title": "Genius Sports (GENI) Stock Sees Modest Fair Value Cut As Analysts Weigh Growth Risks"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-qj2j6j6h",
+   "source": "TIKR",
+   "summary": "Key TakeawaysJPMorgan Chase shares fell 11% over the past month after a Fed rate hike and a broad bank selloff. Bank of America fell about as much and Goldman Sachs fell more.",
+   "title": "JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It \u201cGood Volatile.\u201d Time to Load Up?"
   },
   {
    "date": "2026-12-10",
-   "link": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "Daniel Pinto stepped out of the C-suite nearly two years ago after disagreements with Jamie Dimon, but he\u2019s leaving on good terms.",
-   "title": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://www.barrons.com/articles/bank-of-america-stock-price-ceo-brian-moynihan-c6c95508?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "Investors are debating whether the stock is suffering because of the banking leader\u2019s increasingly cautious approach to business.",
-   "title": "How Bank of America\u2019s Message to Wall Street Fell Flat"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://nypost.com/2026/12/09/business/wild-market-swings-are-prompting-nervous-ceos-to-rush-mergers-jpmorgan-warns/",
-   "source": "NY Post",
-   "summary": "Fears of an artificial intelligence shakeup are prompting nervous CEOs to rush into mergers, JPMorgan Chase warned Wednesday.",
-   "title": "Wild market swings are prompting nervous CEOs to rush mergers, JPMorgan warns"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://www.tikr.com/blog/84-upside-for-broadcom-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-wpxj5pv3",
+   "link": "https://www.tikr.com/blog/ups-is-up-14-in-a-year-j-p-morgan-says-thats-enough?ref=yahoofinance&tlnk=yf-261210-qc3hrw2x",
    "source": "TIKR",
-   "summary": "Key TakeawaysBroadcom is 35% below its June closing high, and JPMorgan has kept its Overweight rating and $580 price target, 86% above the Dec. 8 close.",
-   "title": "84% Upside for Broadcom? JPMorgan Thinks So, and Here\u2019s How"
+   "summary": "Key TakeawaysJ. P. Morgan downgraded UPS to Underweight on Dec.",
+   "title": "UPS Is Up 14% in a Year. J.P. Morgan Says That\u2019s Enough"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/video/feds-inflation-expectation-pretty-nasty-192237687.html",
-   "source": "Bloomberg",
-   "summary": "Bob Michele, JPMorgan Asset Management's global head of fixed income, discusses his takeaways from the Federal Reserve's decision to raise interest rates by a quarter percentage point and pencil in an additional 50 basis points of increases in 2027.",
-   "title": "Fed's Inflation Expectation 'Pretty Nasty,' JPMorgan's Michele Says"
+   "date": "2026-12-10",
+   "link": "https://nypost.com/2026/12/10/business/jpmorgans-longtime-no-2-exits-with-115m-amid-hunt-for-dimon-successor/",
+   "source": "NY Post",
+   "summary": "Ex-JPM President Daniel Pinto rode out an 18-month vice chair stint to clear his vesting cliff with days to spare \u2014 while his final-year pay stays secret.",
+   "title": "JPMorgan\u2019s longtime No. 2 exec to exit with $115M \u2014 as bank still seeks successor to Jamie Dimon"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "defe69971134",
+  "digest": "774e1dfd5e07",
   "items": [
    {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-morgan-060400403.html",
-    "plain": "Analysts featured JPMorgan in a recent market blog post.",
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-emerging-markets-102002830.html",
+    "plain": "A report was published asking if one of JPMorgan's exchange-traded funds is strong right now.",
     "source": "Zacks",
-    "summary": "Morgan Stanley, JPMorgan and Goldman Sachs are included in this Analyst Blog.",
+    "summary": "Smart Beta ETF report for JPEM",
     "tag": "neutral",
-    "title": "The Zacks Analyst Blog Highlights Morgan Stanley, JPMorgan and Goldman Sachs",
-    "why": "It is just standard commentary without direct business impact."
+    "title": "Is JPMorgan Diversified Return Emerging Markets Equity ETF (JPEM) a Strong ETF Right Now?",
+    "why": "It is just a report without direct business impact."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.tikr.com/blog/nubanks-return-on-assets-sits-around-5-five-times-what-banks-call-solid-jpmorgan-cant-match-it?ref=yahoofinance&tlnk=yf-261211-72m34mfw",
+    "plain": "A digital bank called Nubank is earning much higher profit returns on its assets than traditional banks like JPMorgan.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysNubank earns a return on assets of around 5%, Kyle Grieve said on We Study Billionaires. A typical bank considers 1% solid.",
+    "tag": "bad",
+    "title": "Nubank\u2019s \u201cReturn on Assets Sits Around 5%,\u201d Five Times What Banks Call Solid. JPMorgan Can\u2019t Match It",
+    "why": "Competitors are showing much higher profit efficiency."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/genius-sports-geni-stock-sees-070721699.html",
+    "plain": "Analysts lowered their fair value estimate for Genius Sports due to growth risks.",
+    "source": "Simply Wall St.",
+    "summary": "The fair value estimate for Genius Sports has shifted from US$10.83 to about US$10.06 per share, which marks a modest recalibration of what analysts see as intrinsic value. This change comes alongside mixed research commentary that balances upside from prediction markets and marketing technology with more cautious views on growth, profitability, and recent price target cuts. As you read on, you will see how these developments fit together and how to keep track of the evolving analyst...",
+    "tag": "neutral",
+    "title": "Genius Sports (GENI) Stock Sees Modest Fair Value Cut As Analysts Weigh Growth Risks",
+    "why": "This is about another company, not JPMorgan."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-qj2j6j6h",
+    "plain": "JPMorgan's stock fell 11 percent in a month following a Federal Reserve rate hike.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysJPMorgan Chase shares fell 11% over the past month after a Fed rate hike and a broad bank selloff. Bank of America fell about as much and Goldman Sachs fell more.",
+    "tag": "neutral",
+    "title": "JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It \u201cGood Volatile.\u201d Time to Load Up?",
+    "why": "Stock price drops do not directly change everyday business operations."
    },
    {
     "date": "2026-12-10",
-    "link": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?siteid=yhoof2&yptr=yahoo",
-    "plain": "A long-time JPMorgan executive who disagreed with the CEO is leaving with a very large bonus.",
-    "source": "The Wall Street Journal",
-    "summary": "Daniel Pinto stepped out of the C-suite nearly two years ago after disagreements with Jamie Dimon, but he\u2019s leaving on good terms.",
-    "tag": "neutral",
-    "title": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
-    "why": "Payouts to departing staff are normal business operations."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://www.barrons.com/articles/bank-of-america-stock-price-ceo-brian-moynihan-c6c95508?siteid=yhoof2&yptr=yahoo",
-    "plain": "A competing bank struggled to deliver a message that pleased investors.",
-    "source": "Barrons.com",
-    "summary": "Investors are debating whether the stock is suffering because of the banking leader\u2019s increasingly cautious approach to business.",
-    "tag": "neutral",
-    "title": "How Bank of America\u2019s Message to Wall Street Fell Flat",
-    "why": "This is about a competitor, not JPMorgan directly."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://nypost.com/2026/12/09/business/wild-market-swings-are-prompting-nervous-ceos-to-rush-mergers-jpmorgan-warns/",
-    "plain": "JPMorgan warned that nervous company leaders are rushing into corporate mergers due to market fears.",
-    "source": "NY Post",
-    "summary": "Fears of an artificial intelligence shakeup are prompting nervous CEOs to rush into mergers, JPMorgan Chase warned Wednesday.",
-    "tag": "good",
-    "title": "Wild market swings are prompting nervous CEOs to rush mergers, JPMorgan warns",
-    "why": "Banks earn fees from helping companies merge."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://www.tikr.com/blog/84-upside-for-broadcom-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-wpxj5pv3",
-    "plain": "JPMorgan analysts shared a positive view on the future price of Broadcom shares.",
+    "link": "https://www.tikr.com/blog/ups-is-up-14-in-a-year-j-p-morgan-says-thats-enough?ref=yahoofinance&tlnk=yf-261210-qc3hrw2x",
+    "plain": "JPMorgan changed its rating on delivery company UPS to underweight.",
     "source": "TIKR",
-    "summary": "Key TakeawaysBroadcom is 35% below its June closing high, and JPMorgan has kept its Overweight rating and $580 price target, 86% above the Dec. 8 close.",
+    "summary": "Key TakeawaysJ. P. Morgan downgraded UPS to Underweight on Dec.",
     "tag": "neutral",
-    "title": "84% Upside for Broadcom? JPMorgan Thinks So, and Here\u2019s How",
-    "why": "Research reports are a standard service provided to clients."
+    "title": "UPS Is Up 14% in a Year. J.P. Morgan Says That\u2019s Enough",
+    "why": "It is an analyst opinion on an outside company."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/video/feds-inflation-expectation-pretty-nasty-192237687.html",
-    "plain": "A JPMorgan leader commented that the Federal Reserve's inflation expectations are tough.",
-    "source": "Bloomberg",
-    "summary": "Bob Michele, JPMorgan Asset Management's global head of fixed income, discusses his takeaways from the Federal Reserve's decision to raise interest rates by a quarter percentage point and pencil in an additional 50 basis points of increases in 2027.",
-    "tag": "neutral",
-    "title": "Fed's Inflation Expectation 'Pretty Nasty,' JPMorgan's Michele Says",
-    "why": "Sharing economic views does not directly change bank operations."
+    "date": "2026-12-10",
+    "link": "https://nypost.com/2026/12/10/business/jpmorgans-longtime-no-2-exits-with-115m-amid-hunt-for-dimon-successor/",
+    "plain": "JPMorgan's longtime second in command, Daniel Pinto, is leaving with a large payout while the bank searches for a successor.",
+    "source": "NY Post",
+    "summary": "Ex-JPM President Daniel Pinto rode out an 18-month vice chair stint to clear his vesting cliff with days to spare \u2014 while his final-year pay stays secret.",
+    "tag": "bad",
+    "title": "JPMorgan\u2019s longtime No. 2 exec to exit with $115M \u2014 as bank still seeks successor to Jamie Dimon",
+    "why": "Losing a top executive creates uncertainty in leadership."
    }
   ],
-  "overview": "Recent news covers analyst mentions, a major executive departure bonus, warnings about corporate mergers driven by market fears, and expert commentary on interest rates and tech companies."
+  "overview": "Recent news covers JPMorgan funds, leadership changes, and comments on market shifts and other companies."
  },
- "news_fetched": "2026-12-10",
+ "news_fetched": "2026-12-11",
  "profile": {
   "beta": 1.026,
   "city": "New York",
   "country": "United States",
   "employees": 322964.0,
-  "forward_pe": 12.182455,
+  "forward_pe": 11.811944,
   "high_52w": 366.5,
   "industry": "Banks - Diversified",
   "long_name": "JPMorgan Chase & Co.",
   "low_52w": 279.1,
-  "market_cap": 830382604288.0,
-  "pe": 13.066861,
+  "market_cap": 805127716864.0,
+  "pe": 12.717281,
   "profit_margin": 0.34592,
   "quote_type": "EQUITY",
   "revenue": 190732992512.0,

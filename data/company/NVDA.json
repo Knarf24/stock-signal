@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-10",
-   "link": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Amazon's custom chip business could become a fourth pillar, and that's what tips the scales for Amazon heading into 2027.",
-   "title": "Apple and Amazon Are by Far the Best-Performing \u201cMagnificent Seven\u201d Stocks This Year. Here\u2019s the Better Buy for 2027."
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://www.fool.com/investing/2026/12/10/prediction-spacex-stock-will-be-worth-this-much-end-of-2027/",
-   "source": "Motley Fool",
-   "summary": "Elon Musk's space transportation company is growing rapidly, but its valuation might become a problem in the new year.",
-   "title": "Prediction: SpaceX Stock Will Be Worth This Much at the End of 2027"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://www.fool.com/investing/2026/12/10/warren-buffett-died-at-age-96-here-are-his-5-greatest-lessons-for-everyday-investors/",
-   "source": "Motley Fool",
-   "summary": "The Oracle of Omaha's record may owe less to brilliance and more to a handful of simple habits.",
-   "title": "Warren Buffett Died at Age 96. Here Are His 5 Greatest Lessons for Everyday Investors."
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
    "source": "Yahoo Finance",
-   "summary": "Nvidia filed its delayed third quarter 10-Q report with the Securities and Exchange Commission on Wednesday, days after missing its Friday deadline.",
-   "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1"
+   "summary": "Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and worries about neocloud companies spooked markets.",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html",
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html",
    "source": "Yahoo Finance",
-   "summary": "Nvidia says losing Jensen Huang, investigations as new risk factors in its latest 10-Q.",
-   "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing"
+   "summary": "Investors were questioning the debt financing and circular relationships of the AI ecosystem prior to the Fed's more hawkish turn.",
+   "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/video/nvidia-board-cuts-ceo-jensen-huangs-salary-to-1-amid-investigations-221408494.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Replit (REPI.PVT) founder and CEO Amjad Masad joins Yahoo Finance's Deirdre Bosa to discuss Nvidia's (NVDA) board reportedly cutting CEO Jensen Huang's salary to $1 as he faces scrutiny from US lawmakers on Capitol Hill.",
-   "title": "Nvidia board cuts CEO Jensen Huang's salary to $1 amid investigations"
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
+   "source": "Yahoo Finance",
+   "summary": "A reality check on the AI trade is in full effect.",
+   "title": "AI stocks are getting hammered. Data center delays and power grid fears are why"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "The stock market dived, flashing bearish signals in a day two Fed reaction. Nvidia neared lows while recent buys faltered.",
+   "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.fool.com/investing/2026/12/11/if-i-could-only-buy-1-value-stock-with-250-before-the-end-of-the-year-this-would-be-it/",
+   "source": "Motley Fool",
+   "summary": "PepsiCo lagged in 2026, but it has an attractive combination of dividend growth and value.",
+   "title": "If I Could Only Buy 1 Value Stock With $250 Before the End of the Year, This Would Be It"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.fool.com/investing/2026/12/11/3-tech-stocks-to-buy-before-year-end/",
+   "source": "Motley Fool",
+   "summary": "Tech stocks are on sale as the year comes to a close. Don't miss out on these picks.",
+   "title": "3 Tech Stocks to Buy Before Year-End"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "4a5b3381976a",
+  "digest": "9e4386d5b2a2",
   "items": [
    {
-    "date": "2026-12-10",
-    "link": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Amazon's custom chip business could become a fourth pillar, and that's what tips the scales for Amazon heading into 2027.",
-    "tag": "neutral",
-    "title": "Apple and Amazon Are by Far the Best-Performing \u201cMagnificent Seven\u201d Stocks This Year. Here\u2019s the Better Buy for 2027.",
-    "why": ""
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://www.fool.com/investing/2026/12/10/prediction-spacex-stock-will-be-worth-this-much-end-of-2027/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Elon Musk's space transportation company is growing rapidly, but its valuation might become a problem in the new year.",
-    "tag": "neutral",
-    "title": "Prediction: SpaceX Stock Will Be Worth This Much at the End of 2027",
-    "why": ""
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://www.fool.com/investing/2026/12/10/warren-buffett-died-at-age-96-here-are-his-5-greatest-lessons-for-everyday-investors/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "The Oracle of Omaha's record may owe less to brilliance and more to a handful of simple habits.",
-    "tag": "neutral",
-    "title": "Warren Buffett Died at Age 96. Here Are His 5 Greatest Lessons for Everyday Investors.",
-    "why": ""
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
-    "plain": "Nvidia finally submitted a late financial report that revealed multiple lawsuits and a one dollar salary for the chief executive officer.",
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+    "plain": "Stock markets fell as investors worried about artificial intelligence setbacks and tighter monetary policy from the central bank.",
     "source": "Yahoo Finance",
-    "summary": "Nvidia filed its delayed third quarter 10-Q report with the Securities and Exchange Commission on Wednesday, days after missing its Friday deadline.",
-    "tag": "bad",
-    "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
-    "why": "Lawsuits and executive pay cuts create legal troubles and uncertainty."
+    "summary": "Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and worries about neocloud companies spooked markets.",
+    "tag": "mixed",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
+    "why": "Uncertainty creates caution around technology spending."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html",
-    "plain": "Nvidia added the potential loss of chief executive officer Jensen Huang and ongoing investigations to its list of official business risks.",
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html",
+    "plain": "A central bank rate hike happened while investors were already questioning debt financing and connections within the artificial intelligence industry.",
     "source": "Yahoo Finance",
-    "summary": "Nvidia says losing Jensen Huang, investigations as new risk factors in its latest 10-Q.",
+    "summary": "Investors were questioning the debt financing and circular relationships of the AI ecosystem prior to the Fed's more hawkish turn.",
     "tag": "bad",
-    "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
-    "why": "Losing key leaders and facing investigations threatens stable operations."
+    "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade",
+    "why": "Higher borrowing costs can slow down technology investments."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/video/nvidia-board-cuts-ceo-jensen-huangs-salary-to-1-amid-investigations-221408494.html",
-    "plain": "The Nvidia board reduced the chief executive officer's salary to one dollar while he faces scrutiny from lawmakers.",
-    "source": "Yahoo Finance Video",
-    "summary": "Replit (REPI.PVT) founder and CEO Amjad Masad joins Yahoo Finance's Deirdre Bosa to discuss Nvidia's (NVDA) board reportedly cutting CEO Jensen Huang's salary to $1 as he faces scrutiny from US lawmakers on Capitol Hill.",
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
+    "plain": "Artificial intelligence stocks dropped due to delays in building data centers and fears about the power grid.",
+    "source": "Yahoo Finance",
+    "summary": "A reality check on the AI trade is in full effect.",
     "tag": "bad",
-    "title": "Nvidia board cuts CEO Jensen Huang's salary to $1 amid investigations",
-    "why": "Government scrutiny and leadership pay changes indicate serious company pressure."
+    "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
+    "why": "Delays mean customers buy fewer chips right now."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
+    "plain": "Stock market futures rose and oil prices dropped after a market sell-off, with Nvidia trading near low points.",
+    "source": "Investor's Business Daily",
+    "summary": "The stock market dived, flashing bearish signals in a day two Fed reaction. Nvidia neared lows while recent buys faltered.",
+    "tag": "neutral",
+    "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
+    "why": "It reports general market movements without new business facts."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.fool.com/investing/2026/12/11/if-i-could-only-buy-1-value-stock-with-250-before-the-end-of-the-year-this-would-be-it/",
+    "plain": "An article suggested buying a different company called PepsiCo instead of tech stocks before the year ends.",
+    "source": "Motley Fool",
+    "summary": "PepsiCo lagged in 2026, but it has an attractive combination of dividend growth and value.",
+    "tag": "neutral",
+    "title": "If I Could Only Buy 1 Value Stock With $250 Before the End of the Year, This Would Be It",
+    "why": "This is about a different company."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.fool.com/investing/2026/12/11/3-tech-stocks-to-buy-before-year-end/",
+    "plain": "An article recommended buying three technology stocks before the end of the year while prices are lower.",
+    "source": "Motley Fool",
+    "summary": "Tech stocks are on sale as the year comes to a close. Don't miss out on these picks.",
+    "tag": "neutral",
+    "title": "3 Tech Stocks to Buy Before Year-End",
+    "why": "This offers general shopping advice rather than business news."
    }
   ],
-  "overview": "Nvidia filed a delayed financial report revealing new risks, including multiple lawsuits and the chief executive officer's salary dropping to one dollar."
+  "overview": "Recent news highlights broader market drops, worries about artificial intelligence spending, and concerns over data centers and power grids."
  },
- "news_fetched": "2026-12-10",
+ "news_fetched": "2026-12-11",
  "profile": {
   "beta": 2.318,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 42000.0,
-  "forward_pe": 7.9858108,
+  "forward_pe": 7.5403514,
   "high_52w": 243.37,
   "industry": "Semiconductors",
   "long_name": "NVIDIA Corporation",
   "low_52w": 124.5,
-  "market_cap": 3207204700160.0,
-  "pe": 13.951681,
+  "market_cap": 3032138645504.0,
+  "pe": 13.487647,
   "profit_margin": 0.62535,
   "quote_type": "EQUITY",
   "revenue": 361808003072.0,

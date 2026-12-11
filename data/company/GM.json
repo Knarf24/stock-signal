@@ -95,127 +95,127 @@
  "news": [
   {
    "date": "2026-12-10",
-   "link": "https://www.fool.com/investing/2026/12/10/are-tesla-rivian-and-lucid-chasing-an-opportunity-detroit-was-smart-to-abandon/",
-   "source": "Motley Fool",
-   "summary": "Investors might wonder \"what if\" GM hadn't walked away from robotaxis, but here's some evidence it was the right decision.",
-   "title": "Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?"
+   "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-gm-stock-moves-214503564.html",
+   "source": "Zacks",
+   "summary": "General Motors (GM) closed the most recent trading day at $81.7, moving 1.66% from the previous trading session.",
+   "title": "General Motors (GM) Stock Moves -1.66%: What You Should Know"
   },
   {
    "date": "2026-12-10",
-   "link": "https://www.tikr.com/blog/rivian-sinks-9-after-ai-day-unveils-uber-robotaxi-ceo-says-it-does-everything?ref=yahoofinance&tlnk=yf-261209-5fvv4w4v",
+   "link": "https://www.tikr.com/blog/tesla-turned-1000-into-33859-in-10-years-even-after-falling-16-since-last-december?ref=yahoofinance&tlnk=yf-261210-pchg3rmj",
    "source": "TIKR",
-   "summary": "Key TakeawaysRivian fell 9% after an AI Day that showed its D2 robotaxi for Uber and its hands-free Point to Point driving. Investors sold the news: the event set dates in 2027 and 2028 but gave no new financial figures.",
-   "title": "Rivian Sinks 9% After AI Day Unveils Uber Robotaxi: CEO Says \u201cIt Does Everything\u201d"
+   "summary": "Key Takeaways$1,000 put into Tesla 10 years ago is worth $28,738 now, against $3,324 for the same money in the S&P 500. A 16.",
+   "title": "Tesla Turned $1,000 Into $28,738 in 10 Years, Even After Falling 30% Since Last December"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/article/house-passes-a-bill-to-ban-chinese-cars-until-at-least-2042-223657436.html",
-   "source": "Yahoo Finance",
-   "summary": "Lawmakers announced the bipartisan deal last week, and the House is scheduled to vote on the Connected Vehicle Security Act of 2026 before Friday.",
-   "title": "House passes a bill to ban Chinese cars until at least 2042"
+   "date": "2026-12-10",
+   "link": "https://www.investors.com/news/electric-cars-2026-sales-ev-trends-new-models-2027-tesla-stock/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "Axed subsidies stole the wind from U.S. EV sales. But the EV price gap is closing fast and the U.S. is poised to rebound.",
+   "title": "'Rest Of World' Turns Powerfully To EVs In 2026"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://www.tikr.com/blog/tesla-promised-more-parking-improvements-coming-fsd-15-0-3-is-raising-the-bar?ref=yahoofinance&tlnk=yf-261209-m9h97j26",
+   "date": "2026-12-10",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/10/general-motors-vs-stellantis-which-automaker-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Stellantis looks cheaper on forward earnings, but General Motors' bigger free cash flow makes the choice far less clear-cut.",
+   "title": "General Motors vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://www.tikr.com/blog/software-and-subscriptions-are-already-at-3-billion-over-10-of-ebit-says-gms-cfo-a-software-multiple-next?ref=yahoofinance&tlnk=yf-261210-v957jc44",
    "source": "TIKR",
-   "summary": "Key TakeawaysElon Musk said on Dec. 1 that Tesla\u2019s next Full Self-Driving release would hopefully ship that weekend, and by Dec.",
-   "title": "Tesla Promised \u201cMore Parking Improvements Coming.\u201d FSD 15.0.3 Is Raising the Bar"
+   "summary": "Key TakeawaysGM CFO Paul Jacobson said software and subscriptions are already a $3 billion business, against an $11 billion goal for 2030, and that digital earnings are close to 20% of EBIT. His own math puts that profit at a bit over 10% of EBIT today, so 20% is still a couple of years of growth away.",
+   "title": "Software and Subscriptions Are \u201cAlready at $3 Billion,\u201d Over 10% of EBIT, Says GM\u2019s CFO. A Software Multiple Next?"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/gamestop-makes-stunning-328-million-204201257.html",
-   "source": "GuruFocus.com",
-   "summary": "The video game retailer exits its cryptocurrency holdings as shares decline nearly 6% in premarket trading.",
-   "title": "GameStop makes a stunning $328 million U-turn on Bitcoin"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://247wallst.com/investing/2026/12/09/tesla-is-down-14-in-a-week-and-now-flat-over-five-years-could-a-450-offer-revive-the-spacex-deal/",
+   "date": "2026-12-10",
+   "link": "https://247wallst.com/investing/2026/12/10/waymo-starts-to-fail-and-runs-low-on-time/",
    "source": "24/7 Wall St.",
-   "summary": "Merger talks with SpaceX collapsed over valuation, and Tesla shares promptly sank. Bulls and bears now see wildly different futures, and one rival trades at a multiple that may change how you judge the whole debate.",
-   "title": "Tesla Is Down 14% in a Week and Now Flat Over Five Years. Could a $450 Offer Revive the SpaceX Deal?"
+   "summary": "A Miami street full of idling robotaxis has neighbors fuming and The New York Times taking notice. While Tesla, Rivian, and Detroit circle, Waymo's early lead may depend on something far harder than winning city approvals.",
+   "title": "Waymo Starts To Fail And Runs Low On Time"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "c55508ea8083",
+  "by": "gemini",
+  "digest": "401bf9a49992",
   "items": [
    {
     "date": "2026-12-10",
-    "link": "https://www.fool.com/investing/2026/12/10/are-tesla-rivian-and-lucid-chasing-an-opportunity-detroit-was-smart-to-abandon/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Investors might wonder \"what if\" GM hadn't walked away from robotaxis, but here's some evidence it was the right decision.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-gm-stock-moves-214503564.html",
+    "plain": "The share price of General Motors changed by a small amount at the end of the latest trading day.",
+    "source": "Zacks",
+    "summary": "General Motors (GM) closed the most recent trading day at $81.7, moving 1.66% from the previous trading session.",
     "tag": "neutral",
-    "title": "Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?",
-    "why": ""
+    "title": "General Motors (GM) Stock Moves -1.66%: What You Should Know",
+    "why": "Daily stock price changes do not change core business operations."
    },
    {
     "date": "2026-12-10",
-    "link": "https://www.tikr.com/blog/rivian-sinks-9-after-ai-day-unveils-uber-robotaxi-ceo-says-it-does-everything?ref=yahoofinance&tlnk=yf-261209-5fvv4w4v",
-    "plain": "",
+    "link": "https://www.tikr.com/blog/tesla-turned-1000-into-33859-in-10-years-even-after-falling-16-since-last-december?ref=yahoofinance&tlnk=yf-261210-pchg3rmj",
+    "plain": "An investment in Tesla over the last ten years grew much more than the wider market.",
     "source": "TIKR",
-    "summary": "Key TakeawaysRivian fell 9% after an AI Day that showed its D2 robotaxi for Uber and its hands-free Point to Point driving. Investors sold the news: the event set dates in 2027 and 2028 but gave no new financial figures.",
-    "tag": "bad",
-    "title": "Rivian Sinks 9% After AI Day Unveils Uber Robotaxi: CEO Says \u201cIt Does Everything\u201d",
-    "why": ""
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/article/house-passes-a-bill-to-ban-chinese-cars-until-at-least-2042-223657436.html",
-    "plain": "",
-    "source": "Yahoo Finance",
-    "summary": "Lawmakers announced the bipartisan deal last week, and the House is scheduled to vote on the Connected Vehicle Security Act of 2026 before Friday.",
-    "tag": "bad",
-    "title": "House passes a bill to ban Chinese cars until at least 2042",
-    "why": ""
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://www.tikr.com/blog/tesla-promised-more-parking-improvements-coming-fsd-15-0-3-is-raising-the-bar?ref=yahoofinance&tlnk=yf-261209-m9h97j26",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysElon Musk said on Dec. 1 that Tesla\u2019s next Full Self-Driving release would hopefully ship that weekend, and by Dec.",
+    "summary": "Key Takeaways$1,000 put into Tesla 10 years ago is worth $28,738 now, against $3,324 for the same money in the S&P 500. A 16.",
     "tag": "neutral",
-    "title": "Tesla Promised \u201cMore Parking Improvements Coming.\u201d FSD 15.0.3 Is Raising the Bar",
-    "why": ""
+    "title": "Tesla Turned $1,000 Into $28,738 in 10 Years, Even After Falling 30% Since Last December",
+    "why": "This is about a competitor's historical stock returns, not General Motors."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/crypto/articles/gamestop-makes-stunning-328-million-204201257.html",
-    "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "The video game retailer exits its cryptocurrency holdings as shares decline nearly 6% in premarket trading.",
-    "tag": "bad",
-    "title": "GameStop makes a stunning $328 million U-turn on Bitcoin",
-    "why": ""
+    "date": "2026-12-10",
+    "link": "https://www.investors.com/news/electric-cars-2026-sales-ev-trends-new-models-2027-tesla-stock/?src=A00220&yptr=yahoo",
+    "plain": "Electric vehicle sales slowed in the United States after government help ended, but global demand grew.",
+    "source": "Investor's Business Daily",
+    "summary": "Axed subsidies stole the wind from U.S. EV sales. But the EV price gap is closing fast and the U.S. is poised to rebound.",
+    "tag": "mixed",
+    "title": "'Rest Of World' Turns Powerfully To EVs In 2026",
+    "why": "Lower local sales hurt demand, but closing price gaps help future sales."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://247wallst.com/investing/2026/12/09/tesla-is-down-14-in-a-week-and-now-flat-over-five-years-could-a-450-offer-revive-the-spacex-deal/",
-    "plain": "",
+    "date": "2026-12-10",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/10/general-motors-vs-stellantis-which-automaker-stock-is-a-better-buy-for-2027/",
+    "plain": "General Motors has more cash available from operations compared to another automaker, Stellantis.",
+    "source": "Motley Fool",
+    "summary": "Stellantis looks cheaper on forward earnings, but General Motors' bigger free cash flow makes the choice far less clear-cut.",
+    "tag": "good",
+    "title": "General Motors vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?",
+    "why": "Having more available cash gives the company financial flexibility."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://www.tikr.com/blog/software-and-subscriptions-are-already-at-3-billion-over-10-of-ebit-says-gms-cfo-a-software-multiple-next?ref=yahoofinance&tlnk=yf-261210-v957jc44",
+    "plain": "General Motors makes three billion dollars from software and subscriptions, which makes up a meaningful share of its profit.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysGM CFO Paul Jacobson said software and subscriptions are already a $3 billion business, against an $11 billion goal for 2030, and that digital earnings are close to 20% of EBIT. His own math puts that profit at a bit over 10% of EBIT today, so 20% is still a couple of years of growth away.",
+    "tag": "good",
+    "title": "Software and Subscriptions Are \u201cAlready at $3 Billion,\u201d Over 10% of EBIT, Says GM\u2019s CFO. A Software Multiple Next?",
+    "why": "Growing software and subscription sales create steady, reliable business revenue."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://247wallst.com/investing/2026/12/10/waymo-starts-to-fail-and-runs-low-on-time/",
+    "plain": "A rival self-driving car company is facing local complaints and trouble on public streets.",
     "source": "24/7 Wall St.",
-    "summary": "Merger talks with SpaceX collapsed over valuation, and Tesla shares promptly sank. Bulls and bears now see wildly different futures, and one rival trades at a multiple that may change how you judge the whole debate.",
+    "summary": "A Miami street full of idling robotaxis has neighbors fuming and The New York Times taking notice. While Tesla, Rivian, and Detroit circle, Waymo's early lead may depend on something far harder than winning city approvals.",
     "tag": "neutral",
-    "title": "Tesla Is Down 14% in a Week and Now Flat Over Five Years. Could a $450 Offer Revive the SpaceX Deal?",
-    "why": ""
+    "title": "Waymo Starts To Fail And Runs Low On Time",
+    "why": "The news describes a competitor's struggles rather than General Motors directly."
    }
   ],
-  "overview": null
+  "overview": "General Motors is seeing strong software and subscription revenue while navigating shifting electric vehicle markets and competitor updates."
  },
- "news_fetched": "2026-12-10",
+ "news_fetched": "2026-12-11",
  "profile": {
   "beta": 1.415,
   "city": "Detroit",
   "country": "United States",
   "employees": 156000.0,
-  "forward_pe": 5.6228065,
+  "forward_pe": 5.5314393,
   "high_52w": 93.7,
   "industry": "Auto Manufacturers",
   "long_name": "General Motors Company",
   "low_52w": 70.43,
-  "market_cap": 70082093056.0,
-  "pe": 18.29956,
+  "market_cap": 68943298560.0,
+  "pe": 18.002203,
   "profit_margin": 0.021170001,
   "quote_type": "EQUITY",
   "revenue": 186952007680.0,

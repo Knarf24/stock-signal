@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-brings-howard-101331254.html",
-   "source": "Simply Wall St.",
-   "summary": "Coca-Cola (NYSE:KO) said Howard G. Buffett has rejoined its board of directors, reconnecting the company with Berkshire Hathaway's leadership. Buffett currently serves as chairman and CEO of the Howard G. Buffett Foundation and has long experience in food and agriculture businesses. Berkshire Hathaway, Coca-Cola's largest shareholder, has maintained a long association with the beverage group through board service and equity ownership. Howard G. Buffett's return to Coca-Cola's board is a...",
-   "title": "Coca Cola (KO) Brings Howard G. Buffett Back To Its Board"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://www.fool.com/investing/2026/12/10/coca-cola-yield-22-percent-safest-dividend-stock-buy-2027-ko/",
+   "date": "2026-12-11",
+   "link": "https://www.fool.com/investing/2026/12/11/if-i-could-only-buy-1-value-stock-with-250-before-the-end-of-the-year-this-would-be-it/",
    "source": "Motley Fool",
-   "summary": "It depends on how you define \u201csafe.\u201d The dividend is protected, but the stock\u2019s price may not be.",
-   "title": "Coca-Cola Now Yields Just 2.2%. Is It the Safest Dividend Stock to Buy for 2027?"
+   "summary": "PepsiCo lagged in 2026, but it has an attractive combination of dividend growth and value.",
+   "title": "If I Could Only Buy 1 Value Stock With $250 Before the End of the Year, This Would Be It"
   },
   {
    "date": "2026-12-10",
-   "link": "https://www.fool.com/investing/2026/12/10/2-consumer-staples-stocks-to-buy-in-december/",
-   "source": "Motley Fool",
-   "summary": "Tech stocks are down about 20% since October, but these sellers of everyday brands still pay you income.",
-   "title": "2 Consumer Staples Stocks to Buy in December"
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-183958564.html",
+   "source": "MT Newswires",
+   "summary": "Consumer stocks fell Thursday afternoon with the State Street Consumer Staples Select Sector SPDR ET",
+   "title": "Sector Update: Consumer Stocks Lower in Afternoon Trading"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://247wallst.com/personal-finance/2026/12/09/shell-inherit-400000-from-her-mother-at-60-heres-the-monthly-dividend-paycheck-it-can-add-without-touching-the-principal/",
+   "date": "2026-12-10",
+   "link": "https://247wallst.com/investing/2026/12/10/berkshire-hathaways-chairman-howard-buffett-just-joined-coca-colas-board/",
    "source": "24/7 Wall St.",
-   "summary": "A $400,000 inheritance sounds like a retirement plan until you ask what it can pay each month without shrinking. Chasing the biggest yield can break that rule, and six blue chips each carry a catch.",
-   "title": "She\u2019ll Inherit $400,000 From Her Mother at 60. Here\u2019s the Monthly Dividend Paycheck It Can Add Without Touching the Principal"
+   "summary": "Berkshire's chairman is back in Coca-Cola's boardroom, but the release says nothing about strategy, pay, or shares. With the stock near its high, one upcoming filing could reveal whether this seat signals anything at all.",
+   "title": "Berkshire Hathaway\u2019s Chairman Howard Buffett Just Joined Coca-Cola\u2019s Board"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://www.fool.com/investing/2026/12/09/here-s-how-much-income-usd10-000-in-coca-cola-stock-pays-each-year/",
-   "source": "Motley Fool",
-   "summary": "The beverage giant has raised its payout 64 years in a row, but this year's rally changed what a new buyer gets.",
-   "title": "Here's How Much Income $10,000 in Coca-Cola Stock Pays Each Year"
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-sharply-lower-165906313.html",
+   "source": "MT Newswires",
+   "summary": "European stock markets closed sharply lower in Thursday trading as Wednesday's move by the US Federa",
+   "title": "European Stocks Close Sharply Lower Thursday Following US Rate Hike; German Inflation Slows Again"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://247wallst.com/investing/2026/12/09/coca-cola-has-quietly-outrun-ai-chip-stocks-buy-sell-or-hold-now/",
+   "date": "2026-12-10",
+   "link": "https://247wallst.com/personal-finance/2026/12/10/when-one-social-security-check-stops-the-350000-dividend-portfolio-that-can-replace-the-smaller-check-a-widow-loses/",
    "source": "24/7 Wall St.",
-   "summary": "While AI chip darlings slid hard, a 130-year-old soda maker kept climbing, and now it sits near a record high with a rich multiple. One February announcement could decide whether the rally has room left to run.",
-   "title": "Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now?"
+   "summary": "When a spouse dies, one Social Security deposit vanishes but the heating bill stays put. Six dividend stocks, each with a different job and a hidden catch, might close most of that gap, though one tax trap waits.",
+   "title": "When One Social Security Check Stops: The $350,000 Dividend Portfolio That Can Replace the Smaller Check a Widow Loses"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://247wallst.com/investing/2026/12/10/gifting-dividend-stocks-to-grandchildren-what-to-know-before-the-holidays/",
+   "source": "24/7 Wall St.",
+   "summary": "A stock gift can outlast every toy under the tree, but the tax code attaches strings most grandparents never see. Cost basis, the kiddie tax, and custodial control can all change what your grandchild actually keeps.",
+   "title": "Gifting Dividend Stocks to Grandchildren: What to Know Before the Holidays"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "5a30dc77233d",
+  "by": "gemini",
+  "digest": "775439093730",
   "items": [
    {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-brings-howard-101331254.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Coca-Cola (NYSE:KO) said Howard G. Buffett has rejoined its board of directors, reconnecting the company with Berkshire Hathaway's leadership. Buffett currently serves as chairman and CEO of the Howard G. Buffett Foundation and has long experience in food and agriculture businesses. Berkshire Hathaway, Coca-Cola's largest shareholder, has maintained a long association with the beverage group through board service and equity ownership. Howard G. Buffett's return to Coca-Cola's board is a...",
-    "tag": "neutral",
-    "title": "Coca Cola (KO) Brings Howard G. Buffett Back To Its Board",
-    "why": ""
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://www.fool.com/investing/2026/12/10/coca-cola-yield-22-percent-safest-dividend-stock-buy-2027-ko/",
-    "plain": "",
+    "date": "2026-12-11",
+    "link": "https://www.fool.com/investing/2026/12/11/if-i-could-only-buy-1-value-stock-with-250-before-the-end-of-the-year-this-would-be-it/",
+    "plain": "An article discusses PepsiCo stock and its dividend growth, but does not mention Coca-Cola.",
     "source": "Motley Fool",
-    "summary": "It depends on how you define \u201csafe.\u201d The dividend is protected, but the stock\u2019s price may not be.",
+    "summary": "PepsiCo lagged in 2026, but it has an attractive combination of dividend growth and value.",
     "tag": "neutral",
-    "title": "Coca-Cola Now Yields Just 2.2%. Is It the Safest Dividend Stock to Buy for 2027?",
-    "why": ""
+    "title": "If I Could Only Buy 1 Value Stock With $250 Before the End of the Year, This Would Be It",
+    "why": "It talks about a different company entirely."
    },
    {
     "date": "2026-12-10",
-    "link": "https://www.fool.com/investing/2026/12/10/2-consumer-staples-stocks-to-buy-in-december/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Tech stocks are down about 20% since October, but these sellers of everyday brands still pay you income.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-183958564.html",
+    "plain": "Consumer stocks dropped during afternoon trading on Thursday.",
+    "source": "MT Newswires",
+    "summary": "Consumer stocks fell Thursday afternoon with the State Street Consumer Staples Select Sector SPDR ET",
     "tag": "neutral",
-    "title": "2 Consumer Staples Stocks to Buy in December",
-    "why": ""
+    "title": "Sector Update: Consumer Stocks Lower in Afternoon Trading",
+    "why": "It describes general stock market movements, not specific business operations."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://247wallst.com/personal-finance/2026/12/09/shell-inherit-400000-from-her-mother-at-60-heres-the-monthly-dividend-paycheck-it-can-add-without-touching-the-principal/",
-    "plain": "",
+    "date": "2026-12-10",
+    "link": "https://247wallst.com/investing/2026/12/10/berkshire-hathaways-chairman-howard-buffett-just-joined-coca-colas-board/",
+    "plain": "Howard Buffett, chairman of Berkshire Hathaway, joined Coca-Cola's board of directors.",
     "source": "24/7 Wall St.",
-    "summary": "A $400,000 inheritance sounds like a retirement plan until you ask what it can pay each month without shrinking. Chasing the biggest yield can break that rule, and six blue chips each carry a catch.",
+    "summary": "Berkshire's chairman is back in Coca-Cola's boardroom, but the release says nothing about strategy, pay, or shares. With the stock near its high, one upcoming filing could reveal whether this seat signals anything at all.",
     "tag": "neutral",
-    "title": "She\u2019ll Inherit $400,000 From Her Mother at 60. Here\u2019s the Monthly Dividend Paycheck It Can Add Without Touching the Principal",
-    "why": ""
+    "title": "Berkshire Hathaway\u2019s Chairman Howard Buffett Just Joined Coca-Cola\u2019s Board",
+    "why": "No specific strategy or business changes were announced with the appointment."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://www.fool.com/investing/2026/12/09/here-s-how-much-income-usd10-000-in-coca-cola-stock-pays-each-year/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "The beverage giant has raised its payout 64 years in a row, but this year's rally changed what a new buyer gets.",
-    "tag": "good",
-    "title": "Here's How Much Income $10,000 in Coca-Cola Stock Pays Each Year",
-    "why": ""
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-sharply-lower-165906313.html",
+    "plain": "European stock markets closed significantly lower following a United States interest rate hike.",
+    "source": "MT Newswires",
+    "summary": "European stock markets closed sharply lower in Thursday trading as Wednesday's move by the US Federa",
+    "tag": "neutral",
+    "title": "European Stocks Close Sharply Lower Thursday Following US Rate Hike; German Inflation Slows Again",
+    "why": "This is a general economic update about European markets."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://247wallst.com/investing/2026/12/09/coca-cola-has-quietly-outrun-ai-chip-stocks-buy-sell-or-hold-now/",
-    "plain": "",
+    "date": "2026-12-10",
+    "link": "https://247wallst.com/personal-finance/2026/12/10/when-one-social-security-check-stops-the-350000-dividend-portfolio-that-can-replace-the-smaller-check-a-widow-loses/",
+    "plain": "An article suggests using a dividend stock portfolio to help replace lost Social Security money.",
     "source": "24/7 Wall St.",
-    "summary": "While AI chip darlings slid hard, a 130-year-old soda maker kept climbing, and now it sits near a record high with a rich multiple. One February announcement could decide whether the rally has room left to run.",
-    "tag": "good",
-    "title": "Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now?",
-    "why": ""
+    "summary": "When a spouse dies, one Social Security deposit vanishes but the heating bill stays put. Six dividend stocks, each with a different job and a hidden catch, might close most of that gap, though one tax trap waits.",
+    "tag": "neutral",
+    "title": "When One Social Security Check Stops: The $350,000 Dividend Portfolio That Can Replace the Smaller Check a Widow Loses",
+    "why": "It offers personal finance ideas for individuals rather than company news."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://247wallst.com/investing/2026/12/10/gifting-dividend-stocks-to-grandchildren-what-to-know-before-the-holidays/",
+    "plain": "An article explains tax rules and considerations for gifting stocks to grandchildren for the holidays.",
+    "source": "24/7 Wall St.",
+    "summary": "A stock gift can outlast every toy under the tree, but the tax code attaches strings most grandparents never see. Cost basis, the kiddie tax, and custodial control can all change what your grandchild actually keeps.",
+    "tag": "neutral",
+    "title": "Gifting Dividend Stocks to Grandchildren: What to Know Before the Holidays",
+    "why": "It provides general holiday gifting and tax advice for people."
    }
   ],
-  "overview": null
+  "overview": "Recent news about Coca-Cola features an executive joining its board of directors, alongside broader market updates and articles offering financial advice."
  },
- "news_fetched": "2026-12-10",
+ "news_fetched": "2026-12-11",
  "profile": {
   "beta": 0.262,
   "city": "Atlanta",
   "country": "United States",
   "employees": 65900.0,
-  "forward_pe": 27.190094,
+  "forward_pe": 26.935398,
   "high_52w": 100.56,
   "industry": "Beverages - Non-Alcoholic",
   "long_name": "The Coca-Cola Company",
   "low_52w": 67.27,
-  "market_cap": 413326770176.0,
-  "pe": 28.175953,
+  "market_cap": 409455067136.0,
+  "pe": 27.912024,
   "profit_margin": 0.28654,
   "quote_type": "EQUITY",
   "revenue": 51053998080.0,

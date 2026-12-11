@@ -20,128 +20,128 @@
  },
  "news": [
   {
-   "date": "2026-12-10",
-   "link": "https://www.fool.com/investing/2026/12/10/are-tesla-rivian-and-lucid-chasing-an-opportunity-detroit-was-smart-to-abandon/",
-   "source": "Motley Fool",
-   "summary": "Investors might wonder \"what if\" GM hadn't walked away from robotaxis, but here's some evidence it was the right decision.",
-   "title": "Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?"
+   "date": "2026-12-11",
+   "link": "https://www.barrons.com/articles/spacex-stock-haven-ai-selloff-d1e1c179?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Is Elon Musk's rocket and AI company now a haven? Not so fast.",
+   "title": "SpaceX Stock Is a Haven In This Brutal AI Selloff"
   },
   {
-   "date": "2026-12-10",
-   "link": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU",
-   "source": "Stocktwits",
-   "summary": "Jonas said rebuilding the lead could take years, though just over half the clients he spoke with saw a possible deal within 12 months.",
-   "title": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks \u2014 Gary Black Sees \u2018No Chance\u2019 Musk Gives Up Shares"
+   "date": "2026-12-11",
+   "link": "https://investorshub.advfn.com/market-news/article/41664/teslas-driver-assistance-technology-receives-52-support-in-european-survey-ahead-of-potential-eu-approval-vote",
+   "source": "InvestorsHub",
+   "summary": "Tesla (NASDAQ:TSLA) faces mixed public support for the European rollout of its advanced driver-assistance technology, according to a survey conducted ahead of a potential European Union approval vote on December 15. Market intelligence firm Caliber surveyed more than 5,000 adults across Germany, France, Italy, Spain, Belgium and the Netherlands between June and December.",
+   "title": "Tesla\u2019s Driver-Assistance Technology Receives 52% Support in European Survey Ahead of Potential EU Approval Vote"
   },
   {
-   "date": "2026-12-10",
-   "link": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal",
-   "source": "TheStreet",
-   "summary": "SpaceX and Tesla abandoned their historic merger plans. Deutsche Bank sees a short-term boost for SpaceX stock despite 800 million shares unlocking.",
-   "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal"
+   "date": "2026-12-11",
+   "link": "https://nypost.com/2026/12/11/business/wall-street-shocked-spacex-tesla-merger-implosion-but-securities-lawyers-werent/",
+   "source": "NY Post",
+   "summary": "The legal eagles who advise corporate titans on board machinations saw this one coming a mile away.",
+   "title": "Wall Street was shocked by the implosion of the SpaceX-Tesla merger \u2014 but securities lawyers weren\u2019t"
   },
   {
-   "date": "2026-12-10",
-   "link": "https://www.thestreet.com/investing/stocks/michael-dell-elon-musk-spacex-stock-giveaway",
-   "source": "TheStreet",
-   "summary": "One missed step leaves free shares behind.",
-   "title": "Michael Dell sends urgent message on Elon Musk\u2019s SpaceX stock giveaway"
+   "date": "2026-12-11",
+   "link": "https://www.barrons.com/articles/tesla-stock-price-buy-3882644c?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "One investors with a long history in Tesla stock now sees this as an attractive level to buy shares.",
+   "title": "Tesla Stock Is a Buy Again at This Price"
   },
   {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-undervalued-031236719.html",
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/energy/articles/week-electric-vehicles-hubber-powers-103926395.html",
    "source": "Simply Wall St.",
-   "summary": "Tesla\u2019s decision to halt merger talks with Space Exploration Technologies (SPCX) after both sides failed to agree on valuation has shifted attention back to SpaceX\u2019s standalone stock story and execution risk. Space Exploration Technologies shares have been choppy since the IPO, with the latest close at $137.98 and the year-to-date share price return down 14.27%. This suggests momentum has cooled despite a stream of contract wins, FCC approvals, and AI infrastructure announcements. Scan how...",
-   "title": "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?"
+   "summary": "Hubber, a company focused on developing powered land platforms, has secured a $20 million seed round to build infrastructure for electric vehicles in Europe's urban centers, with an initial focus on London. The project aims to address the growing demand for electric fleet charging by establishing \"PowerHub\" sites, equipped with ultra-rapid charging bays, set to open in early 2027. These charging hubs are designed to accommodate the increasing needs of electric fleets, autonomous vehicles, and...",
+   "title": "This Week In Electric Vehicles - Hubber Powers Up Urban Infrastructure With $20M Investment"
   },
   {
-   "date": "2026-12-10",
-   "link": "https://www.fool.com/investing/2026/12/09/spacex-is-buying-gas-turbines-building-its-own-pipeline-and-ordering-43-gigawatts-of-fuel-cells-is-spacex-becoming-a-power-company/",
+   "date": "2026-12-11",
+   "link": "https://www.fool.com/investing/2026/12/11/elon-musk-is-saving-teslas-best-chip-for-optimus-heres-the-supplier-that-wins/",
    "source": "Motley Fool",
-   "summary": "These seem to be the moves of a company itching to be in the utility business.",
-   "title": "SpaceX Is Buying Gas Turbines, Building Its Own Pipeline, and Ordering 4.3 Gigawatts of Fuel Cells. Is SpaceX Becoming a Power Company?"
+   "summary": "Taiwan Semiconductor will soon benefit from a burgeoning robotics chip industry.",
+   "title": "Elon Musk Is Saving Tesla's Best Chip for Optimus. Here's the Supplier That Wins."
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "e336ab8c032e",
+  "by": "gemini",
+  "digest": "a549d79d1975",
   "items": [
    {
-    "date": "2026-12-10",
-    "link": "https://www.fool.com/investing/2026/12/10/are-tesla-rivian-and-lucid-chasing-an-opportunity-detroit-was-smart-to-abandon/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Investors might wonder \"what if\" GM hadn't walked away from robotaxis, but here's some evidence it was the right decision.",
+    "date": "2026-12-11",
+    "link": "https://www.barrons.com/articles/spacex-stock-haven-ai-selloff-d1e1c179?siteid=yhoof2&yptr=yahoo",
+    "plain": "An article discusses if SpaceX stock is a safe place during a tech selloff.",
+    "source": "Barrons.com",
+    "summary": "Is Elon Musk's rocket and AI company now a haven? Not so fast.",
     "tag": "neutral",
-    "title": "Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?",
-    "why": ""
+    "title": "SpaceX Stock Is a Haven In This Brutal AI Selloff",
+    "why": "This news is about another company, not Tesla's business."
    },
    {
-    "date": "2026-12-10",
-    "link": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU",
-    "plain": "",
-    "source": "Stocktwits",
-    "summary": "Jonas said rebuilding the lead could take years, though just over half the clients he spoke with saw a possible deal within 12 months.",
+    "date": "2026-12-11",
+    "link": "https://investorshub.advfn.com/market-news/article/41664/teslas-driver-assistance-technology-receives-52-support-in-european-survey-ahead-of-potential-eu-approval-vote",
+    "plain": "A survey of over 5000 European adults shows mixed public support for Tesla driving technology before a vote.",
+    "source": "InvestorsHub",
+    "summary": "Tesla (NASDAQ:TSLA) faces mixed public support for the European rollout of its advanced driver-assistance technology, according to a survey conducted ahead of a potential European Union approval vote on December 15. Market intelligence firm Caliber surveyed more than 5,000 adults across Germany, France, Italy, Spain, Belgium and the Netherlands between June and December.",
+    "tag": "mixed",
+    "title": "Tesla\u2019s Driver-Assistance Technology Receives 52% Support in European Survey Ahead of Potential EU Approval Vote",
+    "why": "Public support is divided before a major government approval vote."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://nypost.com/2026/12/11/business/wall-street-shocked-spacex-tesla-merger-implosion-but-securities-lawyers-werent/",
+    "plain": "Legal experts were not surprised by the cancellation of a merger between SpaceX and Tesla.",
+    "source": "NY Post",
+    "summary": "The legal eagles who advise corporate titans on board machinations saw this one coming a mile away.",
     "tag": "neutral",
-    "title": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks \u2014 Gary Black Sees \u2018No Chance\u2019 Musk Gives Up Shares",
-    "why": ""
+    "title": "Wall Street was shocked by the implosion of the SpaceX-Tesla merger \u2014 but securities lawyers weren\u2019t",
+    "why": "The merger did not happen and lawyers expected it."
    },
    {
-    "date": "2026-12-10",
-    "link": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "SpaceX and Tesla abandoned their historic merger plans. Deutsche Bank sees a short-term boost for SpaceX stock despite 800 million shares unlocking.",
-    "tag": "good",
-    "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
-    "why": ""
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://www.thestreet.com/investing/stocks/michael-dell-elon-musk-spacex-stock-giveaway",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "One missed step leaves free shares behind.",
+    "date": "2026-12-11",
+    "link": "https://www.barrons.com/articles/tesla-stock-price-buy-3882644c?siteid=yhoof2&yptr=yahoo",
+    "plain": "An investor believes that the current price of Tesla shares makes them attractive to buy.",
+    "source": "Barrons.com",
+    "summary": "One investors with a long history in Tesla stock now sees this as an attractive level to buy shares.",
     "tag": "neutral",
-    "title": "Michael Dell sends urgent message on Elon Musk\u2019s SpaceX stock giveaway",
-    "why": ""
+    "title": "Tesla Stock Is a Buy Again at This Price",
+    "why": "This is an investor opinion on stock price rather than business operations."
    },
    {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-undervalued-031236719.html",
-    "plain": "",
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/energy/articles/week-electric-vehicles-hubber-powers-103926395.html",
+    "plain": "A company named Hubber raised money to build electric vehicle charging stations in Europe.",
     "source": "Simply Wall St.",
-    "summary": "Tesla\u2019s decision to halt merger talks with Space Exploration Technologies (SPCX) after both sides failed to agree on valuation has shifted attention back to SpaceX\u2019s standalone stock story and execution risk. Space Exploration Technologies shares have been choppy since the IPO, with the latest close at $137.98 and the year-to-date share price return down 14.27%. This suggests momentum has cooled despite a stream of contract wins, FCC approvals, and AI infrastructure announcements. Scan how...",
+    "summary": "Hubber, a company focused on developing powered land platforms, has secured a $20 million seed round to build infrastructure for electric vehicles in Europe's urban centers, with an initial focus on London. The project aims to address the growing demand for electric fleet charging by establishing \"PowerHub\" sites, equipped with ultra-rapid charging bays, set to open in early 2027. These charging hubs are designed to accommodate the increasing needs of electric fleets, autonomous vehicles, and...",
     "tag": "neutral",
-    "title": "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?",
-    "why": ""
+    "title": "This Week In Electric Vehicles - Hubber Powers Up Urban Infrastructure With $20M Investment",
+    "why": "This news is about a different company building chargers."
    },
    {
-    "date": "2026-12-10",
-    "link": "https://www.fool.com/investing/2026/12/09/spacex-is-buying-gas-turbines-building-its-own-pipeline-and-ordering-43-gigawatts-of-fuel-cells-is-spacex-becoming-a-power-company/",
-    "plain": "",
+    "date": "2026-12-11",
+    "link": "https://www.fool.com/investing/2026/12/11/elon-musk-is-saving-teslas-best-chip-for-optimus-heres-the-supplier-that-wins/",
+    "plain": "Tesla is using a special chip for its Optimus robot, which benefits a supplier named Taiwan Semiconductor.",
     "source": "Motley Fool",
-    "summary": "These seem to be the moves of a company itching to be in the utility business.",
-    "tag": "neutral",
-    "title": "SpaceX Is Buying Gas Turbines, Building Its Own Pipeline, and Ordering 4.3 Gigawatts of Fuel Cells. Is SpaceX Becoming a Power Company?",
-    "why": ""
+    "summary": "Taiwan Semiconductor will soon benefit from a burgeoning robotics chip industry.",
+    "tag": "good",
+    "title": "Elon Musk Is Saving Tesla's Best Chip for Optimus. Here's the Supplier That Wins.",
+    "why": "Developing advanced robot technology helps advance Tesla's new products."
    }
   ],
-  "overview": null
+  "overview": "Recent news covers Tesla topics including European surveys on driver assistance technology, a canceled merger with SpaceX, and chip supply plans for robotics."
  },
- "news_fetched": "2026-12-10",
+ "news_fetched": "2026-12-11",
  "profile": {
   "beta": 1.713,
   "city": "Austin",
   "country": "United States",
   "employees": 134785.0,
-  "forward_pe": 161.2109,
+  "forward_pe": 160.67973,
   "high_52w": 498.83,
   "industry": "Auto Manufacturers",
   "long_name": "Tesla, Inc.",
   "low_52w": 297.38,
-  "market_cap": 1379591520256.0,
-  "pe": 387.8,
+  "market_cap": 1375045943296.0,
+  "pe": 386.52222,
   "profit_margin": 0.031070001,
   "quote_type": "EQUITY",
   "revenue": 103569997824.0,

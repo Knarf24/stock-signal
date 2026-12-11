@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jane-street-buffett-neocloud-crisis-190615403.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- CoreWeave\u2019s (NASDAQ:CRWV) $3 billion deal with Jane Street could deliver something harder to raise than cash: confidence.",
-   "title": "Is Jane Street the new Buffett for the neocloud crisis?"
+   "date": "2026-12-11",
+   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "The stock market dived, flashing bearish signals in a day two Fed reaction. Nvidia neared lows while recent buys faltered.",
+   "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ge-aerospace-stocks-rise-2-185740479.html",
-   "source": "GuruFocus.com",
-   "summary": "The call rests on aftermarket duration, with LEAP engines heading into heavier shop visits and a 2028 profit estimate about 4% above consensus.",
-   "title": "GE Aerospace Stocks Rise 2.6% After Evercore ISI Starts at Outperform With $390 Target"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-initiation-apple-downgrade-among-133025602.html",
-   "source": "The Fly",
-   "summary": "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls",
-   "title": "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/strength-defense-propulsion-drives-ge-132200265.html",
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-ge-vernova-gev-220003130.html",
    "source": "Zacks",
-   "summary": "GE Aerospace's defense segment growth, rising orders and new contracts fuel a low-double-digit revenue outlook for 2026.",
-   "title": "Strength in Defense & Propulsion Drives GE: Can the Momentum Sustain?"
+   "summary": "GE Vernova (GEV) reached $691.76 at the closing of the latest trading day, reflecting a -6.71% change compared to its last close.",
+   "title": "Here's Why GE Vernova (GEV) Fell More Than Broader Market"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/general-electric-ge-reasonable-cash-131545996.html",
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ge-aerospace-ge-registers-bigger-215005702.html",
+   "source": "Zacks",
+   "summary": "In the closing of the recent trading day, GE Aerospace (GE) stood at $335.25, denoting a -3.14% move from the preceding trading day.",
+   "title": "GE Aerospace (GE) Registers a Bigger Fall Than the Market: Important Facts to Note"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/technology/articles/general-electric-ge-gets-board-180935638.html",
    "source": "Simply Wall St.",
-   "summary": "General Electric has delivered a very large share price gain over the past five years, so the key issue now is whether that move still lines up with the cash the business can generate over time. With the stock last closing at US$334.71, investors are asking if the current valuation is supported by the underlying cash flows or if expectations have run ahead of what the company can reasonably produce. Over the past five years the share price has climbed by roughly 7x, which puts a lot of...",
-   "title": "Is General Electric (GE) Reasonable On Cash Flow After Engine Wins?"
+   "summary": "General Electric (NYSE:GE) partner BETA Technologies has appointed a GE Aerospace executive to its Board of Directors. The new board role is linked to the existing collaboration between GE Aerospace and BETA on electric and hybrid-electric propulsion technologies. This appointment underscores GE Aerospace's involvement in next generation aircraft propulsion projects beyond its traditional jet engine portfolio. The BETA board seat tied to electric and hybrid-electric propulsion work is...",
+   "title": "General Electric (GE) Gets A Board Link To Next Generation Propulsion"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-ge-aerospace-130006177.html",
-   "source": "Zacks",
-   "summary": "GE (GE) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-   "title": "Here is What to Know Beyond Why GE Aerospace (GE) is a Trending Stock"
+   "date": "2026-12-10",
+   "link": "https://www.tikr.com/blog/boeing-keeps-sliding-why-barclays-sees-54-upside?ref=yahoofinance&tlnk=yf-261210-f7pgm7w3",
+   "source": "TIKR",
+   "summary": "Key TakeawaysOn Dec. 9, Barclays kept its Overweight rating and $250 target on Boeing.",
+   "title": "Boeing Keeps Sliding: Why Barclays Sees 57% Upside"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://www.tikr.com/blog/musk-says-digital-intelligence-will-be-quadrillions-more-than-human-nvidia-and-spacex-sell-the-compute?ref=yahoofinance&tlnk=yf-261210-fhvhw3vw",
+   "source": "TIKR",
+   "summary": "Key TakeawaysElon Musk said on Dec. 1 that digital intelligence could be \u201cquadrillions more than human\u201d if it runs on a meaningful share of the sun\u2019s power.",
+   "title": "Musk Says Digital Intelligence Will Be \u201cQuadrillions More Than Human.\u201d Nvidia and SpaceX Sell the Compute"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c13a905832e4",
+  "digest": "3c4925244e8c",
   "items": [
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jane-street-buffett-neocloud-crisis-190615403.html",
-    "plain": "",
-    "source": "Investing.com",
-    "summary": "Investing.com -- CoreWeave\u2019s (NASDAQ:CRWV) $3 billion deal with Jane Street could deliver something harder to raise than cash: confidence.",
+    "date": "2026-12-11",
+    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
+    "plain": "The overall stock market fell while oil prices went down and Nvidia neared lows.",
+    "source": "Investor's Business Daily",
+    "summary": "The stock market dived, flashing bearish signals in a day two Fed reaction. Nvidia neared lows while recent buys faltered.",
     "tag": "neutral",
-    "title": "Is Jane Street the new Buffett for the neocloud crisis?",
-    "why": ""
+    "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
+    "why": "General market trends do not directly reflect company operations."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ge-aerospace-stocks-rise-2-185740479.html",
-    "plain": "An analyst firm started coverage of GE Aerospace with a positive view, expecting strong future profits.",
-    "source": "GuruFocus.com",
-    "summary": "The call rests on aftermarket duration, with LEAP engines heading into heavier shop visits and a 2028 profit estimate about 4% above consensus.",
-    "tag": "good",
-    "title": "GE Aerospace Stocks Rise 2.6% After Evercore ISI Starts at Outperform With $390 Target",
-    "why": "Positive analyst outlook supports strong expected profits."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-initiation-apple-downgrade-among-133025602.html",
-    "plain": "",
-    "source": "The Fly",
-    "summary": "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls",
-    "tag": "bad",
-    "title": "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls",
-    "why": ""
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/strength-defense-propulsion-drives-ge-132200265.html",
-    "plain": "Growth in the defense segment, new contracts, and rising orders are helping drive revenue higher.",
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-ge-vernova-gev-220003130.html",
+    "plain": "GE Vernova stock dropped by over six percent in one day.",
     "source": "Zacks",
-    "summary": "GE Aerospace's defense segment growth, rising orders and new contracts fuel a low-double-digit revenue outlook for 2026.",
-    "tag": "good",
-    "title": "Strength in Defense & Propulsion Drives GE: Can the Momentum Sustain?",
-    "why": "More contracts and orders directly increase business revenue."
+    "summary": "GE Vernova (GEV) reached $691.76 at the closing of the latest trading day, reflecting a -6.71% change compared to its last close.",
+    "tag": "neutral",
+    "title": "Here's Why GE Vernova (GEV) Fell More Than Broader Market",
+    "why": "Stock price movements alone do not impact business operations."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/general-electric-ge-reasonable-cash-131545996.html",
-    "plain": "Following large share price gains, people are questioning if the cash the business generates supports its value.",
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ge-aerospace-ge-registers-bigger-215005702.html",
+    "plain": "GE Aerospace stock fell about three percent in the latest trading day.",
+    "source": "Zacks",
+    "summary": "In the closing of the recent trading day, GE Aerospace (GE) stood at $335.25, denoting a -3.14% move from the preceding trading day.",
+    "tag": "neutral",
+    "title": "GE Aerospace (GE) Registers a Bigger Fall Than the Market: Important Facts to Note",
+    "why": "Stock price drops do not directly change day to day business."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/technology/articles/general-electric-ge-gets-board-180935638.html",
+    "plain": "A GE Aerospace executive joined the board of partner company BETA Technologies to work on electric engines.",
     "source": "Simply Wall St.",
-    "summary": "General Electric has delivered a very large share price gain over the past five years, so the key issue now is whether that move still lines up with the cash the business can generate over time. With the stock last closing at US$334.71, investors are asking if the current valuation is supported by the underlying cash flows or if expectations have run ahead of what the company can reasonably produce. Over the past five years the share price has climbed by roughly 7x, which puts a lot of...",
-    "tag": "neutral",
-    "title": "Is General Electric (GE) Reasonable On Cash Flow After Engine Wins?",
-    "why": "Questions about valuation do not change business operations."
+    "summary": "General Electric (NYSE:GE) partner BETA Technologies has appointed a GE Aerospace executive to its Board of Directors. The new board role is linked to the existing collaboration between GE Aerospace and BETA on electric and hybrid-electric propulsion technologies. This appointment underscores GE Aerospace's involvement in next generation aircraft propulsion projects beyond its traditional jet engine portfolio. The BETA board seat tied to electric and hybrid-electric propulsion work is...",
+    "tag": "good",
+    "title": "General Electric (GE) Gets A Board Link To Next Generation Propulsion",
+    "why": "Strengthens collaboration on new electric aircraft propulsion technology."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-ge-aerospace-130006177.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "GE (GE) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+    "date": "2026-12-10",
+    "link": "https://www.tikr.com/blog/boeing-keeps-sliding-why-barclays-sees-54-upside?ref=yahoofinance&tlnk=yf-261210-f7pgm7w3",
+    "plain": "Barclays kept an overweight rating and a price target on Boeing.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysOn Dec. 9, Barclays kept its Overweight rating and $250 target on Boeing.",
     "tag": "neutral",
-    "title": "Here is What to Know Beyond Why GE Aerospace (GE) is a Trending Stock",
-    "why": ""
+    "title": "Boeing Keeps Sliding: Why Barclays Sees 57% Upside",
+    "why": "Analyst ratings about Boeing do not change GE Aerospace business."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://www.tikr.com/blog/musk-says-digital-intelligence-will-be-quadrillions-more-than-human-nvidia-and-spacex-sell-the-compute?ref=yahoofinance&tlnk=yf-261210-fhvhw3vw",
+    "plain": "Elon Musk shared views on digital intelligence and compute power.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysElon Musk said on Dec. 1 that digital intelligence could be \u201cquadrillions more than human\u201d if it runs on a meaningful share of the sun\u2019s power.",
+    "tag": "neutral",
+    "title": "Musk Says Digital Intelligence Will Be \u201cQuadrillions More Than Human.\u201d Nvidia and SpaceX Sell the Compute",
+    "why": "General tech commentary has no direct impact on GE Aerospace."
    }
   ],
-  "overview": "GE Aerospace is seeing growing revenue and strong orders for its defense and propulsion business."
+  "overview": "GE Aerospace shares dropped in value along with the broader stock market, while the company deepened a partnership for new electric airplane engines."
  },
- "news_fetched": "2026-12-10",
+ "news_fetched": "2026-12-11",
  "profile": {
   "beta": 1.365,
   "city": "Evendale",
   "country": "United States",
   "employees": 57000.0,
-  "forward_pe": 37.11285,
+  "forward_pe": 35.9205,
   "high_52w": 388.84,
   "industry": "Aerospace & Defense",
   "long_name": "GE Aerospace",
   "low_52w": 268.91,
-  "market_cap": 357663768576.0,
-  "pe": 37.993416,
+  "market_cap": 346172882944.0,
+  "pe": 38.24201,
   "profit_margin": 0.17313999,
   "quote_type": "EQUITY",
   "revenue": 52576002048.0,

@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/energy/articles/scott-bessents-iran-warning-puts-195919571.html",
-   "source": "GuruFocus.com",
-   "summary": "Global energy markets face another potentially consequential geopolitical development.",
-   "title": "Scott Bessent's Iran Warning Puts Oil Investors on Alert"
+   "date": "2026-12-11",
+   "link": "https://www.barrons.com/articles/chevron-stock-exxon-oil-prices-e29904c6?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Developments in the U.S. and Israel drag down oil prices\u2014and energy stocks.",
+   "title": "Oil Prices Sink, Sending Chevron and Exxon Stocks Lower. There Are 2 Reasons Why."
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/energy/articles/totalenergies-advances-papua-lng-15-144900893.html",
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/energy/articles/five-oil-stocks-watch-2027-230000872.html",
+   "source": "Oilprice.com",
+   "summary": "Exxon, Chevron, Diamondback, Valero and International Seaways are the oil stocks to watch as forecasters warn of a 2027 supply glut.",
+   "title": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-stock-214505303.html",
    "source": "Zacks",
-   "summary": "TTE moves Papua LNG closer to a final investment decision with a Marubeni supply deal that strengthens its position in Japan.",
-   "title": "TotalEnergies Advances Papua LNG With 15-Year Marubeni Supply Deal"
+   "summary": "Exxon Mobil Holdings (XOM) concluded the recent trading session at $160.87, signifying a -1.5% move from its prior day's close.",
+   "title": "Exxon Mobil Holdings (XOM) Stock Moves -1.50%: What You Should Know"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/energy/articles/energy-etfs-watch-qatar-loses-143400949.html",
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-wins-guyana-141142872.html",
+   "source": "Simply Wall St.",
+   "summary": "ExxonMobil Holdings (NYSE:XOM) is preparing new offshore drilling in Guyana as the country targets higher oil output by 2027. Guyana has cleared Exxon to explore the Roraima block near the Venezuela maritime border, an area previously under force majeure. The expanded acreage adds to Exxon's existing Guyana offshore portfolio, which the government views as central to future national production plans. ExxonMobil's push into the Roraima block and wider Guyana offshore build out sits against...",
+   "title": "ExxonMobil Holdings (XOM) Wins Guyana Approval For New Border Offshore Block"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/energy/articles/oil-prices-stay-high-boost-134000789.html",
    "source": "Zacks",
-   "summary": "Qatar's $20 billion energy loss could reshape US energy investment flows, putting ExxonMobil and Qatar-linked energy ETFs in focus.",
-   "title": "Energy ETFs to Watch as Qatar Loses $20B in Hormuz War"
+   "summary": "COP's oil exposure and decades of drilling inventory support its outlook, but a premium valuation and falling earnings estimates add context.",
+   "title": "Oil Prices Stay High: A Boost for ConocoPhillips' Operations?"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/energy/articles/exxonmobil-weighs-cepu-block-exit-141500670.html",
-   "source": "Zacks",
-   "summary": "XOM weighs selling its 45% stake in Indonesia's Cepu block amid declining oil production and Pertamina's interest in acquiring the asset.",
-   "title": "ExxonMobil Weighs Cepu Block Exit as Pertamina Eyes its Stake"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/conocophillips-stock-rallies-41-time-141400782.html",
-   "source": "Zacks",
-   "summary": "COP's lower breakeven target and long-term free cash flow growth support its outlook after a 41% annual stock gain.",
-   "title": "ConocoPhillips Stock Rallies 41% in a Year: Is It Time to Buy?"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://247wallst.com/personal-finance/2026/12/09/the-dividend-payers-that-kept-paying-through-2008-and-2020-what-500000-in-them-pays-a-month-today/",
+   "date": "2026-12-10",
+   "link": "https://247wallst.com/investing/2026/12/10/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-2/",
    "source": "24/7 Wall St.",
-   "summary": "Six household names never skipped a dividend through 2008 or 2020, yet their yields trail the flashy 10% payers many retirees chase. Why might the smaller check end up winning, and what trade-off are you accepting?",
-   "title": "The Dividend Payers That Kept Paying Through 2008 and 2020: What $500,000 in Them Pays a Month Today"
+   "summary": "Oil has slid from its October peak even as Middle East tensions keep simmering. Swelling inventories are fighting a geopolitical premium, and the winner will decide what happens next for producers, fuel prices, and your energy holdings.",
+   "title": "Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "78c1beabeeba",
+  "digest": "108060d61c2e",
   "items": [
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/energy/articles/scott-bessents-iran-warning-puts-195919571.html",
-    "plain": "A warning about Iran puts oil investors on alert as global energy markets face new political risks.",
-    "source": "GuruFocus.com",
-    "summary": "Global energy markets face another potentially consequential geopolitical development.",
-    "tag": "neutral",
-    "title": "Scott Bessent's Iran Warning Puts Oil Investors on Alert",
-    "why": "Political events create uncertainty without a direct business impact yet."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/energy/articles/totalenergies-advances-papua-lng-15-144900893.html",
-    "plain": "Another energy company signed a long-term supply deal to move a major gas project forward.",
-    "source": "Zacks",
-    "summary": "TTE moves Papua LNG closer to a final investment decision with a Marubeni supply deal that strengthens its position in Japan.",
-    "tag": "neutral",
-    "title": "TotalEnergies Advances Papua LNG With 15-Year Marubeni Supply Deal",
-    "why": "This involves a competitor and does not directly affect ExxonMobil."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/energy/articles/energy-etfs-watch-qatar-loses-143400949.html",
-    "plain": "A massive energy loss for Qatar puts ExxonMobil and related funds in focus for investors.",
-    "source": "Zacks",
-    "summary": "Qatar's $20 billion energy loss could reshape US energy investment flows, putting ExxonMobil and Qatar-linked energy ETFs in focus.",
-    "tag": "neutral",
-    "title": "Energy ETFs to Watch as Qatar Loses $20B in Hormuz War",
-    "why": "It draws attention to the company without changing operations."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/energy/articles/exxonmobil-weighs-cepu-block-exit-141500670.html",
-    "plain": "ExxonMobil is thinking about selling its stake in an oil block in Indonesia as production drops.",
-    "source": "Zacks",
-    "summary": "XOM weighs selling its 45% stake in Indonesia's Cepu block amid declining oil production and Pertamina's interest in acquiring the asset.",
+    "date": "2026-12-11",
+    "link": "https://www.barrons.com/articles/chevron-stock-exxon-oil-prices-e29904c6?siteid=yhoof2&yptr=yahoo",
+    "plain": "Developments in the United States and Israel caused oil prices to drop.",
+    "source": "Barrons.com",
+    "summary": "Developments in the U.S. and Israel drag down oil prices\u2014and energy stocks.",
     "tag": "bad",
-    "title": "ExxonMobil Weighs Cepu Block Exit as Pertamina Eyes its Stake",
-    "why": "Selling an asset with falling production reduces future output."
+    "title": "Oil Prices Sink, Sending Chevron and Exxon Stocks Lower. There Are 2 Reasons Why.",
+    "why": "Lower oil prices mean the company makes less money from selling oil."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/conocophillips-stock-rallies-41-time-141400782.html",
-    "plain": "A rival energy company saw its stock rise significantly supported by strong cash flow targets.",
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/energy/articles/five-oil-stocks-watch-2027-230000872.html",
+    "plain": "Experts warn of a potential supply glut in 2027, meaning too much oil might be produced.",
+    "source": "Oilprice.com",
+    "summary": "Exxon, Chevron, Diamondback, Valero and International Seaways are the oil stocks to watch as forecasters warn of a 2027 supply glut.",
+    "tag": "bad",
+    "title": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up",
+    "why": "Too much oil in the market usually causes prices and revenue to drop."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-stock-214505303.html",
+    "plain": "The company's stock price moved down by one and a half percent.",
     "source": "Zacks",
-    "summary": "COP's lower breakeven target and long-term free cash flow growth support its outlook after a 41% annual stock gain.",
+    "summary": "Exxon Mobil Holdings (XOM) concluded the recent trading session at $160.87, signifying a -1.5% move from its prior day's close.",
     "tag": "neutral",
-    "title": "ConocoPhillips Stock Rallies 41% in a Year: Is It Time to Buy?",
-    "why": "This is about a competitor rather than ExxonMobil."
+    "title": "Exxon Mobil Holdings (XOM) Stock Moves -1.50%: What You Should Know",
+    "why": "Daily stock price changes do not directly change everyday business operations."
    },
    {
-    "date": "2026-12-09",
-    "link": "https://247wallst.com/personal-finance/2026/12/09/the-dividend-payers-that-kept-paying-through-2008-and-2020-what-500000-in-them-pays-a-month-today/",
-    "plain": "Certain large companies continued sharing profits with owners through past financial crises.",
-    "source": "24/7 Wall St.",
-    "summary": "Six household names never skipped a dividend through 2008 or 2020, yet their yields trail the flashy 10% payers many retirees chase. Why might the smaller check end up winning, and what trade-off are you accepting?",
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-wins-guyana-141142872.html",
+    "plain": "Guyana approved ExxonMobil to explore a new offshore block for oil drilling.",
+    "source": "Simply Wall St.",
+    "summary": "ExxonMobil Holdings (NYSE:XOM) is preparing new offshore drilling in Guyana as the country targets higher oil output by 2027. Guyana has cleared Exxon to explore the Roraima block near the Venezuela maritime border, an area previously under force majeure. The expanded acreage adds to Exxon's existing Guyana offshore portfolio, which the government views as central to future national production plans. ExxonMobil's push into the Roraima block and wider Guyana offshore build out sits against...",
+    "tag": "good",
+    "title": "ExxonMobil Holdings (XOM) Wins Guyana Approval For New Border Offshore Block",
+    "why": "New drilling areas create opportunities to find more oil and increase future production."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/energy/articles/oil-prices-stay-high-boost-134000789.html",
+    "plain": "Oil prices remain high, which supports operations for another energy company named ConocoPhillips.",
+    "source": "Zacks",
+    "summary": "COP's oil exposure and decades of drilling inventory support its outlook, but a premium valuation and falling earnings estimates add context.",
     "tag": "neutral",
-    "title": "The Dividend Payers That Kept Paying Through 2008 and 2020: What $500,000 in Them Pays a Month Today",
-    "why": "This discusses general dividend history rather than specific company business news."
+    "title": "Oil Prices Stay High: A Boost for ConocoPhillips' Operations?",
+    "why": "This specific headline focuses on another company instead of ExxonMobil's business."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://247wallst.com/investing/2026/12/10/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-2/",
+    "plain": "Oil prices have slid from their peak despite ongoing tensions in the Middle East.",
+    "source": "24/7 Wall St.",
+    "summary": "Oil has slid from its October peak even as Middle East tensions keep simmering. Swelling inventories are fighting a geopolitical premium, and the winner will decide what happens next for producers, fuel prices, and your energy holdings.",
+    "tag": "bad",
+    "title": "Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next",
+    "why": "Falling oil prices reduce the money energy producers make from their sales."
    }
   ],
-  "overview": "Recent news covers geopolitical tensions affecting oil markets, potential asset sales, and comparisons with other energy companies."
+  "overview": "Recent news shows ExxonMobil gaining new drilling approval in Guyana, while dealing with falling oil prices and warnings of future oil oversupply."
  },
- "news_fetched": "2026-12-10",
+ "news_fetched": "2026-12-11",
  "profile": {
   "beta": 0.193,
   "city": "Spring",
   "country": "United States",
   "employees": 57900.0,
-  "forward_pe": 13.21087,
+  "forward_pe": 13.001516,
   "high_52w": 188.5,
   "industry": "Oil & Gas Integrated",
   "long_name": "ExxonMobil Holdings Corporation",
   "low_52w": 114.61,
-  "market_cap": 666177830912.0,
-  "pe": 16.681307,
+  "market_cap": 656795566080.0,
+  "pe": 16.513845,
   "profit_margin": 0.10463,
   "quote_type": "EQUITY",
   "revenue": 388231987200.0,

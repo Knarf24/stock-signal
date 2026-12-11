@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/merck-mrk-stock-slides-market-214505039.html",
-   "source": "Zacks",
-   "summary": "Merck (MRK) closed at $141.94 in the latest trading session, marking a -1.33% move from the prior day.",
-   "title": "Merck (MRK) Stock Slides as Market Rises: Facts to Know Before You Trade"
+   "date": "2026-12-10",
+   "link": "https://www.barrons.com/articles/moderna-stock-hoge-ed68470c?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Moderna President Stephen Hoge unloads 917,341 shares through a same-day exercise-and-sell of stock options under a prearranged trading plan.",
+   "title": "Moderna Has Soared This Year. Its President Just Sold $220 Million in Stock."
   },
   {
-   "date": "2026-12-09",
-   "link": "https://www.thestreet.com/investing/stocks/wall-street-veteran-thinks-mercks-best-days-are-ahead",
-   "source": "TheStreet",
-   "summary": "A former NYSE floor governor sees more room for the Keytruda maker\u2019s stock in 2027.",
-   "title": "Wall Street veteran thinks Merck's best days are ahead"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://www.trefis.com/stock/mrk/articles/632338/is-merck-stock-priced-right-against-its-rivals/2026-12-09",
-   "source": "Trefis",
-   "summary": "If you own Merck, the past year has paid you well. The stock returned about 49% with dividends over the year to December 8, more than any of the five rivals in its peer group. Yet over its latest four quarters, Merck kept less of each sales dollar as operating profit than any of them. So are you paying for what Merck earns today, or for what you hope it will earn later.",
-   "title": "Is Merck Stock Priced Right Against Its Rivals?"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/healthcare/articles/merck-mrk-completes-acquisition-deepen-171130366.html",
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/merck-mrk-reasonably-valued-11-181142899.html",
    "source": "Simply Wall St.",
-   "summary": "Merck (NYSE:MRK) has completed its acquisition of Rapid Micro Biosystems, adding automated microbiology tools to its Life Science division. The deal brings Rapid Micro Biosystems' Growth Direct automated microbial quality control platform into Merck's pharmaceutical manufacturing workflow. The transaction expands Merck's role in pharmaceutical quality control automation by targeting reduced manual testing and faster lab throughput. The Rapid Micro Biosystems acquisition and Growth Direct...",
-   "title": "Merck (MRK) Completes Acquisition To Deepen Drug Manufacturing Quality Control"
+   "summary": "Merck shares have climbed strongly over the past several years, which puts a sharper spotlight on a basic question for anyone looking at the stock today. Are the cash flows the business can generate enough to support the current valuation, or has sentiment moved ahead of the underlying numbers? Over the past 5 years the share price has returned 117.6%, so any holder today is effectively betting that Merck\u2019s future cash flows can justify a much higher equity value than in the recent past. The...",
+   "title": "Is Merck (MRK) Reasonably Valued After Its $11.3b Deal?"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/healthcare/articles/mercks-keytruda-drives-2026-revenue-141800615.html",
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/healthcare/articles/bmy-gains-9-6-six-163900430.html",
    "source": "Zacks",
-   "summary": "MRK expects Keytruda to reach $35 billion in peak sales by 2028, while its expected patent loss puts the next phase of growth in focus.",
-   "title": "Merck's Keytruda Drives its 2026 Revenue Surge: What's Ahead?"
+   "summary": "Bristol Myers gains 9.6% but trails its industry. Can newer drugs, pipeline progress and a 4.1% dividend yield outweigh looming Eliquis generic competition?",
+   "title": "BMY Gains 9.6% in Six Months: How to Play the Stock?"
   },
   {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/modernas-stock-surges-88-three-131200811.html",
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/healthcare/articles/cbio-stock-soars-52-2-135200602.html",
    "source": "Zacks",
-   "summary": "MRNA's cancer therapy results and recovering COVID sales fuel an 88% rally. Is the stock still worth buying?",
-   "title": "Moderna's Stock Surges 88% in Three Months: Time to Invest or Exit?"
+   "summary": "Crescent shares surge 52.2% in a month as positive rival drug data, upcoming CR-001 clinical readouts and a stronger cash position boost investor confidence.",
+   "title": "CBIO Stock Soars 52.2% in a Month: What's Next for the Biotech?"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://www.tikr.com/blog/pfizer-is-up-12-in-a-year-after-raising-its-guidance-is-it-a-buy-before-its-2027-outlook?ref=yahoofinance&tlnk=yf-261210-qrj9fxvx",
+   "source": "TIKR",
+   "summary": "Key TakeawaysPfizer stock is up 12% in the past year after the company raised its 2026 revenue guidance twice, to $62. 0-$64.",
+   "title": "Pfizer Is Up 12% in a Year After Raising Its Guidance. Is It a Buy Before Its 2027 Outlook?"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://finance.yahoo.com/healthcare/articles/merck-ai-cancer-drug-deal-120622643.html",
+   "source": "Insider Monkey",
+   "summary": "We just published the list of Jim Cramer\u2019s AI & Biotech Playbook: 10 Stocks He\u2019s Backing for the Next Wave (2027), and Merck & Co., Inc. (NYSE:MRK) ranked 6th on this list. Biotech stocks rallied in 2026, and AI drug discovery drew fresh capital even as much of the work remained years away from generating [\u2026]",
+   "title": "Merck\u2019s AI Cancer Drug Deal Adds a Pipeline Bet to Jim Cramer\u2019s Defensive Pick"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9e919ad873c7",
+  "digest": "0bbb905c8e40",
   "items": [
    {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/merck-mrk-stock-slides-market-214505039.html",
-    "plain": "Merck shares went down by about one percent in one day while the broader market rose.",
-    "source": "Zacks",
-    "summary": "Merck (MRK) closed at $141.94 in the latest trading session, marking a -1.33% move from the prior day.",
+    "date": "2026-12-10",
+    "link": "https://www.barrons.com/articles/moderna-stock-hoge-ed68470c?siteid=yhoof2&yptr=yahoo",
+    "plain": "",
+    "source": "Barrons.com",
+    "summary": "Moderna President Stephen Hoge unloads 917,341 shares through a same-day exercise-and-sell of stock options under a prearranged trading plan.",
     "tag": "neutral",
-    "title": "Merck (MRK) Stock Slides as Market Rises: Facts to Know Before You Trade",
-    "why": "Daily stock price changes do not affect underlying business operations."
+    "title": "Moderna Has Soared This Year. Its President Just Sold $220 Million in Stock.",
+    "why": ""
    },
    {
-    "date": "2026-12-09",
-    "link": "https://www.thestreet.com/investing/stocks/wall-street-veteran-thinks-mercks-best-days-are-ahead",
-    "plain": "An expert predicts that the company that makes Keytruda will see more growth next year.",
-    "source": "TheStreet",
-    "summary": "A former NYSE floor governor sees more room for the Keytruda maker\u2019s stock in 2027.",
-    "tag": "good",
-    "title": "Wall Street veteran thinks Merck's best days are ahead",
-    "why": "Positive industry outlook suggests strong future business performance."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://www.trefis.com/stock/mrk/articles/632338/is-merck-stock-priced-right-against-its-rivals/2026-12-09",
-    "plain": "Merck shares returned forty nine percent over the year, but the company kept less profit from sales than rivals.",
-    "source": "Trefis",
-    "summary": "If you own Merck, the past year has paid you well. The stock returned about 49% with dividends over the year to December 8, more than any of the five rivals in its peer group. Yet over its latest four quarters, Merck kept less of each sales dollar as operating profit than any of them. So are you paying for what Merck earns today, or for what you hope it will earn later.",
-    "tag": "mixed",
-    "title": "Is Merck Stock Priced Right Against Its Rivals?",
-    "why": "Strong share gains contrast with lower profit margins than competitors."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/healthcare/articles/merck-mrk-completes-acquisition-deepen-171130366.html",
-    "plain": "Merck bought Rapid Micro Biosystems to improve automated testing tools used in making medicines.",
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/merck-mrk-reasonably-valued-11-181142899.html",
+    "plain": "Merck shares have grown a lot over the past five years, making people ask if the business results match the high stock price.",
     "source": "Simply Wall St.",
-    "summary": "Merck (NYSE:MRK) has completed its acquisition of Rapid Micro Biosystems, adding automated microbiology tools to its Life Science division. The deal brings Rapid Micro Biosystems' Growth Direct automated microbial quality control platform into Merck's pharmaceutical manufacturing workflow. The transaction expands Merck's role in pharmaceutical quality control automation by targeting reduced manual testing and faster lab throughput. The Rapid Micro Biosystems acquisition and Growth Direct...",
-    "tag": "good",
-    "title": "Merck (MRK) Completes Acquisition To Deepen Drug Manufacturing Quality Control",
-    "why": "New manufacturing tools improve quality control and efficiency."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/healthcare/articles/mercks-keytruda-drives-2026-revenue-141800615.html",
-    "plain": "Merck expects Keytruda sales to reach thirty five billion dollars by two thousand twenty eight before a patent expires.",
-    "source": "Zacks",
-    "summary": "MRK expects Keytruda to reach $35 billion in peak sales by 2028, while its expected patent loss puts the next phase of growth in focus.",
-    "tag": "good",
-    "title": "Merck's Keytruda Drives its 2026 Revenue Surge: What's Ahead?",
-    "why": "High product sales drive revenue growth before patent loss."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/modernas-stock-surges-88-three-131200811.html",
-    "plain": "Moderna saw a stock price surge following cancer therapy results and recovering sales.",
-    "source": "Zacks",
-    "summary": "MRNA's cancer therapy results and recovering COVID sales fuel an 88% rally. Is the stock still worth buying?",
+    "summary": "Merck shares have climbed strongly over the past several years, which puts a sharper spotlight on a basic question for anyone looking at the stock today. Are the cash flows the business can generate enough to support the current valuation, or has sentiment moved ahead of the underlying numbers? Over the past 5 years the share price has returned 117.6%, so any holder today is effectively betting that Merck\u2019s future cash flows can justify a much higher equity value than in the recent past. The...",
     "tag": "neutral",
-    "title": "Moderna's Stock Surges 88% in Three Months: Time to Invest or Exit?",
-    "why": "This news is about a competitor, not Merck's business."
+    "title": "Is Merck (MRK) Reasonably Valued After Its $11.3b Deal?",
+    "why": "It is an analysis of stock value rather than business operations."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/healthcare/articles/bmy-gains-9-6-six-163900430.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Bristol Myers gains 9.6% but trails its industry. Can newer drugs, pipeline progress and a 4.1% dividend yield outweigh looming Eliquis generic competition?",
+    "tag": "good",
+    "title": "BMY Gains 9.6% in Six Months: How to Play the Stock?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/healthcare/articles/cbio-stock-soars-52-2-135200602.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Crescent shares surge 52.2% in a month as positive rival drug data, upcoming CR-001 clinical readouts and a stronger cash position boost investor confidence.",
+    "tag": "good",
+    "title": "CBIO Stock Soars 52.2% in a Month: What's Next for the Biotech?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://www.tikr.com/blog/pfizer-is-up-12-in-a-year-after-raising-its-guidance-is-it-a-buy-before-its-2027-outlook?ref=yahoofinance&tlnk=yf-261210-qrj9fxvx",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysPfizer stock is up 12% in the past year after the company raised its 2026 revenue guidance twice, to $62. 0-$64.",
+    "tag": "neutral",
+    "title": "Pfizer Is Up 12% in a Year After Raising Its Guidance. Is It a Buy Before Its 2027 Outlook?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://finance.yahoo.com/healthcare/articles/merck-ai-cancer-drug-deal-120622643.html",
+    "plain": "Merck made a deal involving artificial intelligence for a cancer drug, adding a new project to its future medicine pipeline.",
+    "source": "Insider Monkey",
+    "summary": "We just published the list of Jim Cramer\u2019s AI & Biotech Playbook: 10 Stocks He\u2019s Backing for the Next Wave (2027), and Merck & Co., Inc. (NYSE:MRK) ranked 6th on this list. Biotech stocks rallied in 2026, and AI drug discovery drew fresh capital even as much of the work remained years away from generating [\u2026]",
+    "tag": "good",
+    "title": "Merck\u2019s AI Cancer Drug Deal Adds a Pipeline Bet to Jim Cramer\u2019s Defensive Pick",
+    "why": "New drug deals can help grow the company's future medical treatments."
    }
   ],
-  "overview": "Recent news covers Merck stock price changes, expert predictions, comparisons with rivals, and the purchase of a company that makes manufacturing tools."
+  "overview": "Recent news focuses on Merck's past stock gains, questions about its valuation after a multi-billion dollar deal, and a new artificial intelligence cancer drug agreement."
  },
- "news_fetched": "2026-12-10",
+ "news_fetched": "2026-12-11",
  "profile": {
   "beta": 0.14,
   "city": "Rahway",
   "country": "United States",
   "employees": 73000.0,
-  "forward_pe": 15.829391,
+  "forward_pe": 15.558334,
   "high_52w": 156.92,
   "industry": "Drug Manufacturers - General",
   "long_name": "Merck & Co., Inc.",
-  "low_52w": 96.47,
-  "market_cap": 349843030016.0,
-  "pe": 141.91,
+  "low_52w": 96.79,
+  "market_cap": 343852449792.0,
+  "pe": 139.48,
   "profit_margin": 0.03641,
   "quote_type": "EQUITY",
   "revenue": 67377999872.0,

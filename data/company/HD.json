@@ -102,6 +102,20 @@
  },
  "news": [
   {
+   "date": "2026-12-10",
+   "link": "https://www.tikr.com/blog/how-many-shares-of-lowes-or-home-depot-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261210-ffhrphvv",
+   "source": "TIKR",
+   "summary": "Key TakeawaysIt takes 2,400 shares of Lowe\u2019s, about $548,100 at today\u2019s prices, or 1,288 shares of Home Depot, about $444,600, to collect $1,000 a month in dividends. Home Depot\u2019s higher yield saves about $103,600 up front, but its dividend took 61% of free cash flow over the last 12 months, against 34% at Lowe\u2019s.",
+   "title": "How Many Shares of Lowe\u2019s or Home Depot Pay $1,000 a Month in Dividends?"
+  },
+  {
+   "date": "2026-12-10",
+   "link": "https://www.fool.com/investing/2026/12/10/2-brilliant-stocks-to-buy-now-and-hold-forever/",
+   "source": "Motley Fool",
+   "summary": "When money gets tight, Americans fix the house and the car they already own, and I think the two retailers they trust most for those repairs belong in a forever portfolio.",
+   "title": "2 Brilliant Stocks to Buy Now and Hold Forever"
+  },
+  {
    "date": "2026-12-09",
    "link": "https://finance.yahoo.com/markets/stocks/articles/heres-investors-must-know-ahead-135700515.html",
    "source": "Zacks",
@@ -128,102 +142,88 @@
    "source": "Yahoo Finance Video",
    "summary": "\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley take a closer look at Bank of America's (BAC) fresh chart about homeowner versus renter spending on dining, merchandise, and more.",
    "title": "Renters are outspending homeowners?! What to make of BofA's new data"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://www.tikr.com/blog/amgen-stock-big-funds-bought-vs-sold-who-is-right?ref=yahoofinance&tlnk=yf-261208-hpr3g75c",
-   "source": "TIKR",
-   "summary": "Key TakeawaysOf the 460 big funds that filed 13Fs for the quarter ended Sept. 30, 7 bought Amgen (AMGN:NASDAQ) and 5 sold.",
-   "title": "7 Big Funds Bought Amgen Last Quarter, While 5 Sold. Who\u2019s Right?"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-sustain-comps-growth-143500130.html",
-   "source": "Zacks",
-   "summary": "HD posts its strongest comps growth in four years as higher tickets, digital momentum and Pro demand help offset weak traffic. Can it sustain the momentum?",
-   "title": "Can Home Depot Sustain Comps Growth Despite Weak Store Traffic?"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "90d837b28628",
+  "by": "gemini",
+  "digest": "22fd8f64b1cc",
   "items": [
+   {
+    "date": "2026-12-10",
+    "link": "https://www.tikr.com/blog/how-many-shares-of-lowes-or-home-depot-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261210-ffhrphvv",
+    "plain": "Home Depot offers regular cash payments to shareholders, called dividends, but these payments used up most of its extra cash last year.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysIt takes 2,400 shares of Lowe\u2019s, about $548,100 at today\u2019s prices, or 1,288 shares of Home Depot, about $444,600, to collect $1,000 a month in dividends. Home Depot\u2019s higher yield saves about $103,600 up front, but its dividend took 61% of free cash flow over the last 12 months, against 34% at Lowe\u2019s.",
+    "tag": "mixed",
+    "title": "How Many Shares of Lowe\u2019s or Home Depot Pay $1,000 a Month in Dividends?",
+    "why": "Higher payouts reward owners but use up a lot of cash."
+   },
+   {
+    "date": "2026-12-10",
+    "link": "https://www.fool.com/investing/2026/12/10/2-brilliant-stocks-to-buy-now-and-hold-forever/",
+    "plain": "When money gets tight, people shop at trusted stores like Home Depot to fix their homes instead of buying new ones.",
+    "source": "Motley Fool",
+    "summary": "When money gets tight, Americans fix the house and the car they already own, and I think the two retailers they trust most for those repairs belong in a forever portfolio.",
+    "tag": "good",
+    "title": "2 Brilliant Stocks to Buy Now and Hold Forever",
+    "why": "More home repair shoppers help store sales."
+   },
    {
     "date": "2026-12-09",
     "link": "https://finance.yahoo.com/markets/stocks/articles/heres-investors-must-know-ahead-135700515.html",
-    "plain": "",
+    "plain": "Competitor RH expects lower profits and margins as rising costs and a weak housing market create challenges.",
     "source": "Zacks",
     "summary": "RH expects Q3 revenue growth, but lower earnings and margins are anticipated as costs rise and housing remains weak.",
-    "tag": "mixed",
+    "tag": "neutral",
     "title": "Here's What Investors Must Know Ahead of RH's Q3 Earnings Release",
-    "why": ""
+    "why": "This news is about another company, not Home Depot."
    },
    {
     "date": "2026-12-09",
     "link": "https://www.trefis.com/stock/hd/articles/632453/home-depot-stock-looks-expensive-does-growth-cover-it/2026-12-09",
-    "plain": "",
+    "plain": "Home Depot stock trades at a high price compared to its recent slow sales growth of three percent.",
     "source": "Trefis",
     "summary": "Home Depot stock trades at about 23 times its adjusted earnings over the past twelve months, a profit measure that leaves out one-time items and adds back stock-based pay after tax. That is a full price for a retailer whose sales grew about 3% over the same period, but it can look different against the profit expected over the next two years. Here is what Home Depot's price looks like on the profit still to come.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Home Depot Stock Looks Expensive: Does Growth Cover It?",
-    "why": ""
+    "why": "It discusses share valuation rather than business operations."
    },
    {
     "date": "2026-12-08",
     "link": "https://www.fool.com/coverage/better-buy/2026/12/08/home-depot-vs-walmart-which-stock-is-a-better-buy-for-2027/",
-    "plain": "",
+    "plain": "Home Depot completed a deal called SRS that made its business selling to professional contractors much stronger.",
     "source": "Motley Fool",
     "summary": "Home Depot's SRS deal deepened its Pro business, while Walmart adds advertising and fintech to its store network.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Home Depot vs. Walmart: Which Stock Is a Better Buy for 2027?",
-    "why": ""
+    "why": "Strengthening the professional contractor business brings in more sales."
    },
    {
     "date": "2026-12-08",
     "link": "https://finance.yahoo.com/video/renters-are-outspending-homeowners-what-to-make-of-bofas-new-data-145503752.html",
-    "plain": "",
+    "plain": "New data from a major bank tracks how renters and homeowners spend their money on different things.",
     "source": "Yahoo Finance Video",
     "summary": "\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley take a closer look at Bank of America's (BAC) fresh chart about homeowner versus renter spending on dining, merchandise, and more.",
     "tag": "neutral",
     "title": "Renters are outspending homeowners?! What to make of BofA's new data",
-    "why": ""
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.tikr.com/blog/amgen-stock-big-funds-bought-vs-sold-who-is-right?ref=yahoofinance&tlnk=yf-261208-hpr3g75c",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysOf the 460 big funds that filed 13Fs for the quarter ended Sept. 30, 7 bought Amgen (AMGN:NASDAQ) and 5 sold.",
-    "tag": "neutral",
-    "title": "7 Big Funds Bought Amgen Last Quarter, While 5 Sold. Who\u2019s Right?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-sustain-comps-growth-143500130.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "HD posts its strongest comps growth in four years as higher tickets, digital momentum and Pro demand help offset weak traffic. Can it sustain the momentum?",
-    "tag": "mixed",
-    "title": "Can Home Depot Sustain Comps Growth Despite Weak Store Traffic?",
-    "why": ""
+    "why": "It is general economic data without specific news about the company."
    }
   ],
-  "overview": null
+  "overview": "Recent news discusses Home Depot dividend payouts, how shoppers rely on it for repairs when money is tight, and a major deal that strengthens its business for professionals."
  },
- "news_fetched": "2026-12-10",
+ "news_fetched": "2026-12-11",
  "profile": {
   "beta": 0.907,
   "city": "Atlanta",
   "country": "United States",
   "employees": 470000.0,
-  "forward_pe": 22.35471,
+  "forward_pe": 22.005957,
   "high_52w": 397.63,
   "industry": "Home Improvement Retail",
   "long_name": "The Home Depot, Inc.",
   "low_52w": 277.15,
-  "market_cap": 349866950656.0,
-  "pe": 24.604912,
+  "market_cap": 344408686592.0,
+  "pe": 24.221052,
   "profit_margin": 0.08375,
   "quote_type": "EQUITY",
   "revenue": 171222007808.0,
