@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-11",
-   "link": "https://stocktwits.com/news-articles/markets/equity/spcx-tesla-merger-fallout-outrun-rklb-vsat-asts-slide-earnings-shine-off-pl-rally/cN5Fx1nR9UF",
-   "source": "Stocktwits",
-   "summary": "SpaceX won a permit for a $50 billion AI campus, while Planet Labs announced its biggest contract yet and still gave back its lead after earnings.",
-   "title": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week \u2014 VSAT And ASTS Slide As Earnings Take The Shine Off PL\u2019s Rally"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.thestreet.com/retail/verizon-fidium-acquisition-array-spectrum-deal",
-   "source": "TheStreet",
-   "summary": "Verizon is looking to strengthen its position as competition for customers reaches a new level.",
-   "title": "Verizon confirms billion-dollar takeover of another competitor"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/technology/articles/t-ceo-says-elon-musk-003007704.html",
-   "source": "Benzinga",
-   "summary": "Quick Read AT&T CEO John Stankey expects Elon Musk\u2019s SpaceX to aggressively challenge traditional wireless carriers with Starlink, but believes AT&T\u2019s fiber network gives it an edge as AI drives demand for faster, more reliable connectivity. AT&T added 442,000 consumer...",
-   "title": "AT&T CEO Says Elon Musk Will Be \u2018Very Aggressive\u2019 in Taking on Telecom Giants, Bets on Fiber to Give His Company an Edge Over Starlink"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://stocktwits.com/news-articles/markets/equity/citi-trims-at-and-t-price-target-after-too-aggressive-pricing-ceo-stankey-calls-space-x-just-another-competitor/cN5FA20R9UO",
-   "source": "Stocktwits",
-   "summary": "Citi on Thursday lowered its price target on T stock to $27 from $28, while maintaining its \u2018Buy\u2019 rating on the shares.",
-   "title": "Citi Trims AT&T Price Target After \u2018Too Aggressive\u2019 Pricing; CEO Stankey Calls SpaceX Just Another Competitor"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/technology/articles/why-t-mobile-us-tmus-201010723.html",
-   "source": "Simply Wall St.",
-   "summary": "SpaceX CFO Bret Johnsen accused T-Mobile US (NasdaqGS:TMUS), AT&T, and Verizon of cartel-like behavior toward Starlink Mobile's wireless plans. Johnsen alleged the three carriers coordinated to obstruct Starlink Mobile's hybrid satellite and terrestrial wireless expansion in the United States. The remarks highlight friction between established operators and SpaceX, even as T-Mobile maintains a separate satellite partnership with Starlink. These cartel-style accusations against T-Mobile and...",
-   "title": "Why Is T-Mobile US (TMUS) Being Accused Of Blocking A Wireless Rival?"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://www.tikr.com/blog/att-or-constellation-brands-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261210-x7p692p2",
+   "date": "2026-12-12",
+   "link": "https://www.tikr.com/blog/ast-spacemobile-is-down-67-in-2026-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261212-mwrf39w5",
    "source": "TIKR",
-   "summary": "Key TakeawaysAT&T yields 5. 0% and plans to hold its dividend at $1.",
-   "title": "AT&T or Constellation Brands: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine"
+   "summary": "Key TakeawaysAST SpaceMobile stock is down 67% in 2026, and all of that loss came after June, as launches slipped and the company raised more money. SpaceX flies AST\u2019s satellites while building a rival phone service from space, and AT&T is still waiting on enough satellites to sell AST\u2019s coverage.",
+   "title": "AST SpaceMobile Is Down 67% in 2026. Is It Time to Sell, or Load Up?"
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://www.thestreet.com/retail/spacex-has-att-verizon-t-mobile-on-their-toes",
+   "source": "TheStreet",
+   "summary": "The battle for America\u2019s wireless future is entering a new phase.",
+   "title": "SpaceX has AT&T, Verizon and T-Mobile on their toes again"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/technology/articles/verizon-communications-vz-investors-worry-191725439.html",
+   "source": "Simply Wall St.",
+   "summary": "Verizon Communications (NYSE: VZ), AT&T and T-Mobile have been accused by SpaceX of colluding to obstruct the rollout of Starlink Mobile. SpaceX alleges the three established carriers are using their influence in U.S. wireless regulation to slow approvals for its hybrid satellite service. The public accusation raises fresh competitive and regulatory questions for Verizon as satellite based mobile offerings target traditional carrier territory. The SpaceX collusion claim against Verizon and...",
+   "title": "Should Verizon Communications (VZ) Investors Worry About A New Collusion Claim?"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.mediapost.com/publications/article/419989/orci-appoints-urbina-as-strategy-head.html",
+   "source": "MediaPost",
+   "summary": "The three-decade ad veteran previously served as Chief Strategy Officer at Dieste.",
+   "title": "Orci Appoints Urbina As Strategy Head"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.tikr.com/blog/a-satellite-220-miles-away-is-48000-times-less-powerful-per-craig-moffett-verizon-and-att-can-breathe?ref=yahoofinance&tlnk=yf-261211-47gvc6g6",
+   "source": "TIKR",
+   "summary": "Key TakeawaysMoffettNathanson\u2019s Craig Moffett said a phone signal from a satellite 220 miles away is \u201c48,000 times less powerful\u201d than one from a rural cell site a mile away. That limits how much of the job SpaceX\u2019s Starlink can take from Verizon\u2019s, AT&T\u2019s and T-Mobile\u2019s towers.",
+   "title": "A Satellite 220 Miles Away Is \u201c48,000 Times Less Powerful\u201d, per Craig Moffett. Verizon and AT&T Can Breathe"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.tikr.com/blog/verizon-is-up-20-in-a-year-carriers-are-freaked-out-says-spacexs-cfo-should-investors-be?ref=yahoofinance&tlnk=yf-261211-j6wc38gm",
+   "source": "TIKR",
+   "summary": "Key TakeawaysVerizon stock is up 20% over the past year as CEO Dan Schulman\u2019s turnaround delivered three straight guidance raises and its best third-quarter postpaid phone growth in five years. SpaceX\u2019s CFO says Verizon, AT&T and T-Mobile are \u201cfreaked out\u201d by its push to become a fourth US carrier, and two analyst firms have downgraded Verizon since Nov.",
+   "title": "Verizon Is Up 20% in a Year. Carriers Are \u201cFreaked Out,\u201d Says SpaceX\u2019s CFO. Should Investors Be?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "87adfd42ad94",
+  "digest": "d685c7f4bc3d",
   "items": [
    {
-    "date": "2026-12-11",
-    "link": "https://stocktwits.com/news-articles/markets/equity/spcx-tesla-merger-fallout-outrun-rklb-vsat-asts-slide-earnings-shine-off-pl-rally/cN5Fx1nR9UF",
-    "plain": "",
-    "source": "Stocktwits",
-    "summary": "SpaceX won a permit for a $50 billion AI campus, while Planet Labs announced its biggest contract yet and still gave back its lead after earnings.",
-    "tag": "good",
-    "title": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week \u2014 VSAT And ASTS Slide As Earnings Take The Shine Off PL\u2019s Rally",
-    "why": ""
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.thestreet.com/retail/verizon-fidium-acquisition-array-spectrum-deal",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "Verizon is looking to strengthen its position as competition for customers reaches a new level.",
-    "tag": "neutral",
-    "title": "Verizon confirms billion-dollar takeover of another competitor",
-    "why": ""
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/technology/articles/t-ceo-says-elon-musk-003007704.html",
-    "plain": "AT&T's leader expects heavy competition from SpaceX and plans to use high-speed fiber internet to stay ahead.",
-    "source": "Benzinga",
-    "summary": "Quick Read AT&T CEO John Stankey expects Elon Musk\u2019s SpaceX to aggressively challenge traditional wireless carriers with Starlink, but believes AT&T\u2019s fiber network gives it an edge as AI drives demand for faster, more reliable connectivity. AT&T added 442,000 consumer...",
-    "tag": "good",
-    "title": "AT&T CEO Says Elon Musk Will Be \u2018Very Aggressive\u2019 in Taking on Telecom Giants, Bets on Fiber to Give His Company an Edge Over Starlink",
-    "why": "Fiber internet gives them an advantage over satellite competitors."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://stocktwits.com/news-articles/markets/equity/citi-trims-at-and-t-price-target-after-too-aggressive-pricing-ceo-stankey-calls-space-x-just-another-competitor/cN5FA20R9UO",
-    "plain": "An investment firm lowered its price target for AT&T stock due to aggressive pricing.",
-    "source": "Stocktwits",
-    "summary": "Citi on Thursday lowered its price target on T stock to $27 from $28, while maintaining its \u2018Buy\u2019 rating on the shares.",
-    "tag": "neutral",
-    "title": "Citi Trims AT&T Price Target After \u2018Too Aggressive\u2019 Pricing; CEO Stankey Calls SpaceX Just Another Competitor",
-    "why": "Price targets do not change everyday business operations."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/technology/articles/why-t-mobile-us-tmus-201010723.html",
-    "plain": "A SpaceX leader accused AT&T, Verizon, and T-Mobile of blocking Starlink from expanding its wireless plans.",
-    "source": "Simply Wall St.",
-    "summary": "SpaceX CFO Bret Johnsen accused T-Mobile US (NasdaqGS:TMUS), AT&T, and Verizon of cartel-like behavior toward Starlink Mobile's wireless plans. Johnsen alleged the three carriers coordinated to obstruct Starlink Mobile's hybrid satellite and terrestrial wireless expansion in the United States. The remarks highlight friction between established operators and SpaceX, even as T-Mobile maintains a separate satellite partnership with Starlink. These cartel-style accusations against T-Mobile and...",
-    "tag": "bad",
-    "title": "Why Is T-Mobile US (TMUS) Being Accused Of Blocking A Wireless Rival?",
-    "why": "Accusations of blocking rivals can lead to legal troubles."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://www.tikr.com/blog/att-or-constellation-brands-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261210-x7p692p2",
-    "plain": "AT&T continues to pay regular cash payments to its shareholders.",
+    "date": "2026-12-12",
+    "link": "https://www.tikr.com/blog/ast-spacemobile-is-down-67-in-2026-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261212-mwrf39w5",
+    "plain": "AT&T is still waiting for partner AST SpaceMobile to launch enough satellites so AT&T can sell space phone coverage to customers.",
     "source": "TIKR",
-    "summary": "Key TakeawaysAT&T yields 5. 0% and plans to hold its dividend at $1.",
+    "summary": "Key TakeawaysAST SpaceMobile stock is down 67% in 2026, and all of that loss came after June, as launches slipped and the company raised more money. SpaceX flies AST\u2019s satellites while building a rival phone service from space, and AT&T is still waiting on enough satellites to sell AST\u2019s coverage.",
+    "tag": "neutral",
+    "title": "AST SpaceMobile Is Down 67% in 2026. Is It Time to Sell, or Load Up?",
+    "why": "Waiting on satellite launches delays new service."
+   },
+   {
+    "date": "2026-12-12",
+    "link": "https://www.thestreet.com/retail/spacex-has-att-verizon-t-mobile-on-their-toes",
+    "plain": "SpaceX continues to create fresh competition for major wireless companies like AT&T.",
+    "source": "TheStreet",
+    "summary": "The battle for America\u2019s wireless future is entering a new phase.",
+    "tag": "mixed",
+    "title": "SpaceX has AT&T, Verizon and T-Mobile on their toes again",
+    "why": "New competitors create pressure for traditional phone companies."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/technology/articles/verizon-communications-vz-investors-worry-191725439.html",
+    "plain": "SpaceX accused AT&T and other carriers of working together to slow down approvals for a rival satellite phone service.",
+    "source": "Simply Wall St.",
+    "summary": "Verizon Communications (NYSE: VZ), AT&T and T-Mobile have been accused by SpaceX of colluding to obstruct the rollout of Starlink Mobile. SpaceX alleges the three established carriers are using their influence in U.S. wireless regulation to slow approvals for its hybrid satellite service. The public accusation raises fresh competitive and regulatory questions for Verizon as satellite based mobile offerings target traditional carrier territory. The SpaceX collusion claim against Verizon and...",
+    "tag": "bad",
+    "title": "Should Verizon Communications (VZ) Investors Worry About A New Collusion Claim?",
+    "why": "Regulatory and legal accusations bring unwanted public attention."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.mediapost.com/publications/article/419989/orci-appoints-urbina-as-strategy-head.html",
+    "plain": "",
+    "source": "MediaPost",
+    "summary": "The three-decade ad veteran previously served as Chief Strategy Officer at Dieste.",
+    "tag": "neutral",
+    "title": "Orci Appoints Urbina As Strategy Head",
+    "why": ""
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.tikr.com/blog/a-satellite-220-miles-away-is-48000-times-less-powerful-per-craig-moffett-verizon-and-att-can-breathe?ref=yahoofinance&tlnk=yf-261211-47gvc6g6",
+    "plain": "An expert pointed out that satellite phone signals are much weaker than ground cell towers, limiting what satellites can replace.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysMoffettNathanson\u2019s Craig Moffett said a phone signal from a satellite 220 miles away is \u201c48,000 times less powerful\u201d than one from a rural cell site a mile away. That limits how much of the job SpaceX\u2019s Starlink can take from Verizon\u2019s, AT&T\u2019s and T-Mobile\u2019s towers.",
     "tag": "good",
-    "title": "AT&T or Constellation Brands: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
-    "why": "Steady payments attract people who want regular income."
+    "title": "A Satellite 220 Miles Away Is \u201c48,000 Times Less Powerful\u201d, per Craig Moffett. Verizon and AT&T Can Breathe",
+    "why": "Traditional towers remain much stronger than space rivals."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.tikr.com/blog/verizon-is-up-20-in-a-year-carriers-are-freaked-out-says-spacexs-cfo-should-investors-be?ref=yahoofinance&tlnk=yf-261211-j6wc38gm",
+    "plain": "A SpaceX executive claimed major carriers are worried about space competitors, while traditional carriers continue business growth.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysVerizon stock is up 20% over the past year as CEO Dan Schulman\u2019s turnaround delivered three straight guidance raises and its best third-quarter postpaid phone growth in five years. SpaceX\u2019s CFO says Verizon, AT&T and T-Mobile are \u201cfreaked out\u201d by its push to become a fourth US carrier, and two analyst firms have downgraded Verizon since Nov.",
+    "tag": "mixed",
+    "title": "Verizon Is Up 20% in a Year. Carriers Are \u201cFreaked Out,\u201d Says SpaceX\u2019s CFO. Should Investors Be?",
+    "why": "Growing competition creates business pressure."
    }
   ],
-  "overview": "AT&T faces growing competition from satellite internet companies and traditional rivals, while relying on its fiber network to stand out."
+  "overview": "Recent news focuses on competition from satellite companies like SpaceX and AST SpaceMobile, along with accusations of trying to block rivals."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 0.461,
   "city": "Dallas",
   "country": "United States",
   "employees": 133030.0,
-  "forward_pe": 8.675139,
+  "forward_pe": 8.699782,
   "high_52w": 29.44,
   "industry": "Telecom Services",
   "long_name": "AT&T Inc.",
   "low_52w": 19.89,
-  "market_cap": 151368564736.0,
-  "pe": 12.016043,
+  "market_cap": 151772758016.0,
+  "pe": 12.048129,
   "profit_margin": 0.101940006,
   "quote_type": "EQUITY",
   "revenue": 128852000768.0,

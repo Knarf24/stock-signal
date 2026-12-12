@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2026-12-11",
+   "link": "https://247wallst.com/personal-finance/2026/12/11/a-couple-will-sell-their-rental-house-at-66-and-net-500000-heres-the-monthly-dividend-paycheck-that-replaces-the-rent-without-the-repair-calls/",
+   "source": "24/7 Wall St.",
+   "summary": "A midnight water heater call is the last one this couple plans to answer. Their $500,000 sale could buy a quieter paycheck, but the bigger check isn't always the winner, and the tax bill hides a few surprises.",
+   "title": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here\u2019s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/vistra-stock-lags-industry-over-151400505.html",
+   "source": "Zacks",
+   "summary": "VST's shares have lagged the industry over the past month. Is rising power demand enough to make this a good entry point?",
+   "title": "Vistra Stock Lags Its Industry Over the Past Month: Buy Now or Wait?"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.trefis.com/stock/nee/articles/634162/a-memo-to-nextera-s-fpl-team-about-signing-data-centers/2026-12-11",
+   "source": "Trefis",
+   "summary": "Today's big story: Why Love The Yo-Yo Economy.",
+   "title": "A Memo To NextEra's FPL Team About Signing Data Centers"
+  },
+  {
    "date": "2026-12-10",
    "link": "https://www.tikr.com/blog/dominion-or-spire-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261210-xwm8mc7m",
    "source": "TIKR",
@@ -120,109 +141,88 @@
    "source": "Utility Dive",
    "summary": "Proven reactor designs, private capital and an emphasis on the role of developer-integrators can help ensure timely delivery and shield ratepayers from cost overruns, they say.",
    "title": "Nuclear developers vying to build in New York outline risk mitigation strategies"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-inc-nee-attracting-130004572.html",
-   "source": "Zacks",
-   "summary": "NextEra (NEE) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-   "title": "NextEra Energy, Inc. (NEE) is Attracting Investor Attention: Here is What You Should Know"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/energy/articles/dominion-energy-d-reaches-deal-081754800.html",
-   "source": "Simply Wall St.",
-   "summary": "Dominion Energy (NYSE:D) and NextEra Energy reached a settlement tied to their proposed merger that ends the V.C. Summer surcharge earlier than previously scheduled. The agreement includes shareholder-funded benefits for South Carolina utility customers, with management stating there will be no additional customer charges. The SCE&G brand and locally based management are set to return in South Carolina as part of the settlement framework. This early end to the V.C. Summer surcharge and...",
-   "title": "Dominion Energy (D) Reaches Deal To End V.C. Summer Charge Early"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-dominion-vs-one-gas?ref=yahoofinancedividend&tlnk=yf-261209-v792247p",
-   "source": "TIKR",
-   "summary": "Key TakeawaysDominion Energy yields 4. 0% and ONE Gas yields 3.",
-   "title": "Better Dividend Stock for Retirees: Dominion vs. ONE Gas"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c7511d881477",
+  "digest": "aa07833fd7d4",
   "items": [
+   {
+    "date": "2026-12-11",
+    "link": "https://247wallst.com/personal-finance/2026/12/11/a-couple-will-sell-their-rental-house-at-66-and-net-500000-heres-the-monthly-dividend-paycheck-that-replaces-the-rent-without-the-repair-calls/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A midnight water heater call is the last one this couple plans to answer. Their $500,000 sale could buy a quieter paycheck, but the bigger check isn't always the winner, and the tax bill hides a few surprises.",
+    "tag": "neutral",
+    "title": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here\u2019s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls",
+    "why": ""
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/vistra-stock-lags-industry-over-151400505.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "VST's shares have lagged the industry over the past month. Is rising power demand enough to make this a good entry point?",
+    "tag": "neutral",
+    "title": "Vistra Stock Lags Its Industry Over the Past Month: Buy Now or Wait?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.trefis.com/stock/nee/articles/634162/a-memo-to-nextera-s-fpl-team-about-signing-data-centers/2026-12-11",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: Why Love The Yo-Yo Economy.",
+    "tag": "neutral",
+    "title": "A Memo To NextEra's FPL Team About Signing Data Centers",
+    "why": ""
+   },
    {
     "date": "2026-12-10",
     "link": "https://www.tikr.com/blog/dominion-or-spire-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261210-xwm8mc7m",
-    "plain": "Dominion kept its regular cash payout steady as government regulators review its proposed merger with NextEra Energy.",
+    "plain": "Regulators are reviewing a merger between Dominion Energy and NextEra Energy.",
     "source": "TIKR",
     "summary": "Key TakeawaysSpire raised its dividend 5% in November, while Dominion Energy held its dividend flat at $2. 67 a share a year as regulators review its merger with NextEra Energy.",
     "tag": "neutral",
     "title": "Dominion or Spire: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
-    "why": "Mergers take time to review and do not change daily operations yet."
+    "why": "It shows a merger is currently being reviewed by regulators."
    },
    {
     "date": "2026-12-10",
     "link": "https://finance.yahoo.com/energy/articles/nextera-energy-nee-expects-dominion-160702692.html",
-    "plain": "NextEra Energy expects that its proposed transaction with Dominion Energy will help speed up its long-term growth.",
+    "plain": "NextEra Energy expects a transaction with Dominion Energy to speed up its long-term growth.",
     "source": "Insider Monkey",
     "summary": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. The Gabelli Utilities Fund seeks long-term growth of capital and income by investing in companies involved in the generation or distribution of electricity, gas, and water, as well as telecommunications and infrastructure services. The third [\u2026]",
     "tag": "good",
     "title": "NextEra Energy (NEE) Expects Dominion Energy Transaction to Accelerate Its Long-Term Growth Trajectory",
-    "why": "Faster growth helps the company expand its utility business faster."
+    "why": "It is expected to help the company grow faster over the long term."
    },
    {
     "date": "2026-12-10",
     "link": "https://www.utilitydive.com/news/nuclear-developers-vying-to-build-in-new-york-outline-risk-mitigation-strat/876946/",
-    "plain": "Nuclear power developers in New York shared plans to manage risks, use private money, and protect customers from extra costs.",
+    "plain": "",
     "source": "Utility Dive",
     "summary": "Proven reactor designs, private capital and an emphasis on the role of developer-integrators can help ensure timely delivery and shield ratepayers from cost overruns, they say.",
     "tag": "neutral",
     "title": "Nuclear developers vying to build in New York outline risk mitigation strategies",
-    "why": "This is a general industry report about risk management, not a direct business event for NextEra."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-inc-nee-attracting-130004572.html",
-    "plain": "NextEra Energy has been attracting a lot of attention from people watching its stock on a financial website.",
-    "source": "Zacks",
-    "summary": "NextEra (NEE) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-    "tag": "neutral",
-    "title": "NextEra Energy, Inc. (NEE) is Attracting Investor Attention: Here is What You Should Know",
-    "why": "Stock views do not change how the company runs its daily business."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/energy/articles/dominion-energy-d-reaches-deal-081754800.html",
-    "plain": "Dominion and NextEra reached a settlement about a merger detail that ends a customer fee early without extra charges.",
-    "source": "Simply Wall St.",
-    "summary": "Dominion Energy (NYSE:D) and NextEra Energy reached a settlement tied to their proposed merger that ends the V.C. Summer surcharge earlier than previously scheduled. The agreement includes shareholder-funded benefits for South Carolina utility customers, with management stating there will be no additional customer charges. The SCE&G brand and locally based management are set to return in South Carolina as part of the settlement framework. This early end to the V.C. Summer surcharge and...",
-    "tag": "good",
-    "title": "Dominion Energy (D) Reaches Deal To End V.C. Summer Charge Early",
-    "why": "Clearing merger hurdles with customer agreements helps the deal move forward."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-dominion-vs-one-gas?ref=yahoofinancedividend&tlnk=yf-261209-v792247p",
-    "plain": "An article compared the cash payouts to shareholders offered by Dominion Energy and another company called ONE Gas.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysDominion Energy yields 4. 0% and ONE Gas yields 3.",
-    "tag": "neutral",
-    "title": "Better Dividend Stock for Retirees: Dominion vs. ONE Gas",
-    "why": "This is a comparison of shareholder payments and does not affect NextEra directly."
+    "why": ""
    }
   ],
-  "overview": "NextEra Energy is working on a merger with Dominion Energy while handling regulatory reviews and customer agreements."
+  "overview": "NextEra Energy is working on a transaction with Dominion Energy that the company expects will boost its long-term growth."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 0.588,
   "city": "Juno Beach",
   "country": "United States",
   "employees": 17400.0,
-  "forward_pe": 18.864342,
+  "forward_pe": 18.317383,
   "high_52w": 98.75,
   "industry": "Utilities - Regulated Electric",
   "long_name": "NextEra Energy, Inc.",
   "low_52w": 74.41,
-  "market_cap": 172880936960.0,
-  "pe": 14.852252,
+  "market_cap": 167868383232.0,
+  "pe": 14.421621,
   "profit_margin": 0.40370998,
   "quote_type": "EQUITY",
   "revenue": 28824999936.0,

@@ -103,6 +103,27 @@
  "news": [
   {
    "date": "2026-12-11",
+   "link": "https://247wallst.com/personal-finance/2026/12/11/500000-in-schd-pays-about-1230-a-month-and-keeps-the-shares-an-annuity-pays-a-65-year-old-3555-and-leaves-nothing-here-is-what-each-looks-like-at-85/",
+   "source": "24/7 Wall St.",
+   "summary": "One retiree gets a check nearly three times larger but hands his $500,000 to an insurer for good. The other keeps his shares and a smaller income. Twenty years later, the gap between them looks very different than it does at 65.",
+   "title": "$500,000 in SCHD Pays About $1,230 a Month and Keeps the Shares. An Annuity Pays a 65-Year-Old $3,555 and Leaves Nothing. Here Is What Each Looks Like at 85"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.fool.com/investing/2026/12/11/coca-cola-costco-colgate-palmolive-and-procter-and-gamble-are-up-over-23-in-2026-here-s-my-top-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "These four household names have left the S&P 500 in the dust this year.",
+   "title": "Coca-Cola, Costco, Colgate-Palmolive, and Procter & Gamble Are Up Over 23% in 2026. Here's My Top Buy for 2027."
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://247wallst.com/investing/etf/2026/12/11/schd-vs-dgro-which-of-americas-favorite-dividend-etfs-is-the-better-buy-for-2027/",
+   "source": "24/7 Wall St.",
+   "summary": "Two dividend ETFs charge almost nothing, yet they hold wildly different portfolios and split sharply when rates spiked. Whether you're already retired or a few years away may decide which one deserves your money.",
+   "title": "SCHD vs. DGRO: Which of America\u2019s Favorite Dividend ETFs Is the Better Buy for 2027?"
+  },
+  {
+   "date": "2026-12-11",
    "link": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html",
    "source": "Investing.com",
    "summary": "Investing.com -- Bank of America strategists say many investors are hiding in nine large-cap \"quality havens\" as stocks remain under pressure, and warn the crowded trade is the best short if allocators are forced to cut stocks for bonds.",
@@ -121,109 +142,88 @@
    "source": "24/7 Wall St.",
    "summary": "He updated his life insurance every single year, yet one form he signed in 1987 quietly decided who got his retirement savings. His brothers fought it for years, and federal law refused to bend.",
    "title": "He Named His Girlfriend on His Procter & Gamble Retirement Plan in 1987 and Broke Up Two Years Later. When He Died at 59, Federal Courts Awarded Her Over $750,000 Instead of His Family"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://247wallst.com/personal-finance/2026/12/10/when-one-social-security-check-stops-the-350000-dividend-portfolio-that-can-replace-the-smaller-check-a-widow-loses/",
-   "source": "24/7 Wall St.",
-   "summary": "When a spouse dies, one Social Security deposit vanishes but the heating bill stays put. Six dividend stocks, each with a different job and a hidden catch, might close most of that gap, though one tax trap waits.",
-   "title": "When One Social Security Check Stops: The $350,000 Dividend Portfolio That Can Replace the Smaller Check a Widow Loses"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-stock-may-141217487.html",
-   "source": "Simply Wall St.",
-   "summary": "Procter & Gamble has delivered a solid share price climb over the past year, which naturally puts the spotlight on whether that move lines up with the cash the business can generate. With fresh headlines around acquisitions, AI driven operations and cost cuts, the key issue now is how the current price relates to the company\u2019s future cash flows. Over the past 12 months the stock has returned 29.9%, which puts real pressure on the question of whether today\u2019s valuation is still grounded in the...",
-   "title": "Procter & Gamble (PG) Stock May Trade At A Discount As It Gains 30%"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-pricing-power-130849659.html",
-   "source": "Insider Monkey",
-   "summary": "We recently published the list, 10 Best Wide Moat Stocks to Buy for 2027, and Procter & Gamble ranked 9th. Despite a late-month recovery, the S&P 500 and Nasdaq Composite had their worst November since the 2008 financial crisis. The S&P 500 climbed 0.65% to settle at 7,344.73 on November 30, while the Nasdaq rose [\u2026]",
-   "title": "Procter & Gamble (PG): Pricing Power Is Intact, but Margins Are Under Pressure"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "372297d80819",
+  "digest": "9eca15dae855",
   "items": [
    {
     "date": "2026-12-11",
+    "link": "https://247wallst.com/personal-finance/2026/12/11/500000-in-schd-pays-about-1230-a-month-and-keeps-the-shares-an-annuity-pays-a-65-year-old-3555-and-leaves-nothing-here-is-what-each-looks-like-at-85/",
+    "plain": "An article compares how a retirement fund pays income versus a lifetime insurance payout for a 65-year-old.",
+    "source": "24/7 Wall St.",
+    "summary": "One retiree gets a check nearly three times larger but hands his $500,000 to an insurer for good. The other keeps his shares and a smaller income. Twenty years later, the gap between them looks very different than it does at 65.",
+    "tag": "neutral",
+    "title": "$500,000 in SCHD Pays About $1,230 a Month and Keeps the Shares. An Annuity Pays a 65-Year-Old $3,555 and Leaves Nothing. Here Is What Each Looks Like at 85",
+    "why": "This is a personal finance comparison unrelated to the company's business operations."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.fool.com/investing/2026/12/11/coca-cola-costco-colgate-palmolive-and-procter-and-gamble-are-up-over-23-in-2026-here-s-my-top-buy-for-2027/",
+    "plain": "Procter and Gamble is mentioned alongside other large consumer brands whose shares rose over twenty percent this year.",
+    "source": "Motley Fool",
+    "summary": "These four household names have left the S&P 500 in the dust this year.",
+    "tag": "good",
+    "title": "Coca-Cola, Costco, Colgate-Palmolive, and Procter & Gamble Are Up Over 23% in 2026. Here's My Top Buy for 2027.",
+    "why": "Rising stock performance reflects strong market confidence in the company."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://247wallst.com/investing/etf/2026/12/11/schd-vs-dgro-which-of-americas-favorite-dividend-etfs-is-the-better-buy-for-2027/",
+    "plain": "An article compares two different funds that hold baskets of company shares to see which is better.",
+    "source": "24/7 Wall St.",
+    "summary": "Two dividend ETFs charge almost nothing, yet they hold wildly different portfolios and split sharply when rates spiked. Whether you're already retired or a few years away may decide which one deserves your money.",
+    "tag": "neutral",
+    "title": "SCHD vs. DGRO: Which of America\u2019s Favorite Dividend ETFs Is the Better Buy for 2027?",
+    "why": "It discusses funds and investor choices rather than the company itself."
+   },
+   {
+    "date": "2026-12-11",
     "link": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html",
-    "plain": "Bank of America says many investors are crowding into nine large companies, including Procter and Gamble, to stay safe while stocks struggle.",
+    "plain": "Bank of America warns that many investors are crowding into nine safe large companies, which could face risks.",
     "source": "Investing.com",
     "summary": "Investing.com -- Bank of America strategists say many investors are hiding in nine large-cap \"quality havens\" as stocks remain under pressure, and warn the crowded trade is the best short if allocators are forced to cut stocks for bonds.",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "These 9 crowded \u2019quality havens\u2019 are exposed to a bond rotation: BofA\u2019s Hartnett",
-    "why": "It shows investor habits rather than direct business changes."
+    "why": "High investor demand is positive, but warning of a crowded trade creates risk."
    },
    {
     "date": "2026-12-10",
     "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-stock-moves-215005006.html",
-    "plain": "Procter and Gamble stock closed at $173.73, dropping nearly two percent compared to the previous trading day.",
+    "plain": "The closing price of company shares dropped by nearly two percent on the latest trading day.",
     "source": "Zacks",
     "summary": "Procter & Gamble (PG) reached $173.73 at the closing of the latest trading day, reflecting a -1.59% change compared to its last close.",
     "tag": "neutral",
     "title": "Procter & Gamble (PG) Stock Moves -1.59%: What You Should Know",
-    "why": "Daily stock price changes do not change business operations."
+    "why": "Daily share price changes do not directly impact everyday business operations."
    },
    {
     "date": "2026-12-10",
     "link": "https://247wallst.com/personal-finance/2026/12/10/he-named-his-girlfriend-on-his-procter-gamble-retirement-plan-in-1987-and-broke-up-two-years-later-when-he-died-at-59-federal-courts-awarded-her-over-750000-instead-of-his-family/",
-    "plain": "A federal court awarded over $750,000 from a retirement plan to an ex-girlfriend because she was named on a form signed in 1987.",
+    "plain": "A legal dispute over a retirement plan from decades ago resulted in a court payout to an ex-girlfriend.",
     "source": "24/7 Wall St.",
     "summary": "He updated his life insurance every single year, yet one form he signed in 1987 quietly decided who got his retirement savings. His brothers fought it for years, and federal law refused to bend.",
     "tag": "neutral",
     "title": "He Named His Girlfriend on His Procter & Gamble Retirement Plan in 1987 and Broke Up Two Years Later. When He Died at 59, Federal Courts Awarded Her Over $750,000 Instead of His Family",
-    "why": "This is a personal legal estate dispute, not a business event."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://247wallst.com/personal-finance/2026/12/10/when-one-social-security-check-stops-the-350000-dividend-portfolio-that-can-replace-the-smaller-check-a-widow-loses/",
-    "plain": "An article discusses how dividend payments from certain stocks could help replace lost Social Security money when a spouse passes away.",
-    "source": "24/7 Wall St.",
-    "summary": "When a spouse dies, one Social Security deposit vanishes but the heating bill stays put. Six dividend stocks, each with a different job and a hidden catch, might close most of that gap, though one tax trap waits.",
-    "tag": "neutral",
-    "title": "When One Social Security Check Stops: The $350,000 Dividend Portfolio That Can Replace the Smaller Check a Widow Loses",
-    "why": "This is general financial planning advice for individuals."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-stock-may-141217487.html",
-    "plain": "Procter and Gamble grew its share price by about thirty percent over the year while using new technology and cutting costs.",
-    "source": "Simply Wall St.",
-    "summary": "Procter & Gamble has delivered a solid share price climb over the past year, which naturally puts the spotlight on whether that move lines up with the cash the business can generate. With fresh headlines around acquisitions, AI driven operations and cost cuts, the key issue now is how the current price relates to the company\u2019s future cash flows. Over the past 12 months the stock has returned 29.9%, which puts real pressure on the question of whether today\u2019s valuation is still grounded in the...",
-    "tag": "good",
-    "title": "Procter & Gamble (PG) Stock May Trade At A Discount As It Gains 30%",
-    "why": "Cost cuts and new technology can help improve business profits."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-pricing-power-130849659.html",
-    "plain": "Procter and Gamble ranked ninth on a list of strong businesses, keeping its ability to set prices even as profit margins face pressure.",
-    "source": "Insider Monkey",
-    "summary": "We recently published the list, 10 Best Wide Moat Stocks to Buy for 2027, and Procter & Gamble ranked 9th. Despite a late-month recovery, the S&P 500 and Nasdaq Composite had their worst November since the 2008 financial crisis. The S&P 500 climbed 0.65% to settle at 7,344.73 on November 30, while the Nasdaq rose [\u2026]",
-    "tag": "mixed",
-    "title": "Procter & Gamble (PG): Pricing Power Is Intact, but Margins Are Under Pressure",
-    "why": "Strong pricing power helps sales, but profit pressure hurts earnings."
+    "why": "This is an individual legal dispute regarding personal retirement forms, not company business."
    }
   ],
-  "overview": "Recent news covers stock market trends and technical financial updates for Procter & Gamble, alongside operational discussions about costs and pricing."
+  "overview": "Recent news covers general stock market comparisons, retirement plan rules, and daily share price changes for Procter & Gamble."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 0.334,
   "city": "Cincinnati",
   "country": "United States",
   "employees": 104000.0,
-  "forward_pe": 23.345629,
+  "forward_pe": 23.255594,
   "high_52w": 178.24,
   "industry": "Household & Personal Products",
   "long_name": "The Procter & Gamble Company",
   "low_52w": 137.62,
-  "market_cap": 402668453888.0,
-  "pe": 26.243202,
+  "market_cap": 401115512832.0,
+  "pe": 26.063253,
   "profit_margin": 0.18229,
   "quote_type": "EQUITY",
   "revenue": 87921999872.0,

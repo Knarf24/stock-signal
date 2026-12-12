@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2026-12-11",
+   "link": "https://www.tikr.com/blog/how-many-shares-of-wec-energy-public-service-enterprise-or-duke-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261211-98cqp5g7",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about $322,100 of Public Service Enterprise Group stock, about $338,500 of WEC Energy Group, or about $350,700 of Duke Energy. Public Service Enterprise Group\u2019s dividend check looks like the best of the three: it costs the least, has the most room under it, and comes from a company that says it can fund its growth without selling new stock.",
+   "title": "How Many Shares of WEC Energy, Public Service Enterprise or Duke Energy Pay $1,000 a Month in Dividends?"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://247wallst.com/personal-finance/2026/12/11/utility-stocks-have-paid-retirees-for-decades-what-400000-across-five-of-them-pays-a-month-now/",
+   "source": "24/7 Wall St.",
+   "summary": "Five regulated utilities, $80,000 each, and a paycheck that arrives in lumps instead of every month. Before you count on that income, see which holding carries the biggest catch and how a rival 10% yield compares.",
+   "title": "Utility Stocks Have Paid Retirees for Decades. What $400,000 Across Five of Them Pays a Month Now"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-outperforming-other-134004500.html",
+   "source": "Zacks",
+   "summary": "Here is how Duke Energy (DUK) and Xcel Energy (XEL) have performed compared to their sector so far this year.",
+   "title": "Is Duke Energy (DUK) Outperforming Other Utilities Stocks This Year?"
+  },
+  {
    "date": "2026-12-10",
    "link": "https://247wallst.com/investing/2026/12/10/2-utility-dividend-stocks-that-could-add-15000-a-year-to-your-social-security-income/",
    "source": "24/7 Wall St.",
@@ -120,109 +141,88 @@
    "source": "Trefis",
    "summary": "Shares of PG&E Corporation trade at about 10 times the company's earnings over the past twelve months, below their average of about 14 at the last 12 quarter ends. Management stopped giving guidance beyond 2027 during a review of how the company is organized and financed. So what could three years of owning PG&E return, and what has to go right.",
    "title": "What Could Lift PG&E (PCG) Stock?"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-stock-could-151512555.html",
-   "source": "Simply Wall St.",
-   "summary": "Duke Energy has delivered a steady run in recent years, which raises a practical question for income focused investors who care about what they are paying for its dividend stream. With the share price recently around US$130.67, the issue is whether the current yield and expected payout path line up with that sticker price. Over the past 5 years, Duke Energy has returned 54.0%, so anyone buying today is weighing a richer share price against what the future dividend checks may justify. The...",
-   "title": "Duke Energy (DUK) Stock Could Be Trading At A Premium On Its 54% Run"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-duke-132059854.html",
-   "source": "Simply Wall St.",
-   "summary": "Duke Energy secured approved rate settlements in North Carolina with a 9.8% allowed ROE and is pushing ahead with grid upgrades in Florida, including self healing technology, stronger transmission structures and undergrounding lines to improve reliability for millions of customers. The combination of firmer regulatory outcomes in the Carolinas and large scale Florida grid work directly supports Duke Energy's capital spending plans, cost recovery framework and long running record of raising...",
-   "title": "Learn Why The Bull Case For Duke Energy Stock Could Change Following Rate Increase Approval"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-corporation-duk-attracting-130005465.html",
-   "source": "Zacks",
-   "summary": "Zacks.com users have recently been watching Duke Energy (DUK) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
-   "title": "Duke Energy Corporation (DUK) is Attracting Investor Attention: Here is What You Should Know"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "2f53b0c6630c",
+  "digest": "44518e2d56c5",
   "items": [
+   {
+    "date": "2026-12-11",
+    "link": "https://www.tikr.com/blog/how-many-shares-of-wec-energy-public-service-enterprise-or-duke-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261211-98cqp5g7",
+    "plain": "An article calculated that buying about $350,700 of Duke Energy stock would generate $1,000 a month in cash payouts.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about $322,100 of Public Service Enterprise Group stock, about $338,500 of WEC Energy Group, or about $350,700 of Duke Energy. Public Service Enterprise Group\u2019s dividend check looks like the best of the three: it costs the least, has the most room under it, and comes from a company that says it can fund its growth without selling new stock.",
+    "tag": "neutral",
+    "title": "How Many Shares of WEC Energy, Public Service Enterprise or Duke Energy Pay $1,000 a Month in Dividends?",
+    "why": "This is a general calculation about stock ownership costs."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://247wallst.com/personal-finance/2026/12/11/utility-stocks-have-paid-retirees-for-decades-what-400000-across-five-of-them-pays-a-month-now/",
+    "plain": "A report looked at how five regulated utility companies pay regular cash income to retirees.",
+    "source": "24/7 Wall St.",
+    "summary": "Five regulated utilities, $80,000 each, and a paycheck that arrives in lumps instead of every month. Before you count on that income, see which holding carries the biggest catch and how a rival 10% yield compares.",
+    "tag": "neutral",
+    "title": "Utility Stocks Have Paid Retirees for Decades. What $400,000 Across Five of Them Pays a Month Now",
+    "why": "It is an overview of industry-wide payouts without new company actions."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-outperforming-other-134004500.html",
+    "plain": "A financial report compared the yearly performance of Duke Energy against another utility company, Xcel Energy.",
+    "source": "Zacks",
+    "summary": "Here is how Duke Energy (DUK) and Xcel Energy (XEL) have performed compared to their sector so far this year.",
+    "tag": "neutral",
+    "title": "Is Duke Energy (DUK) Outperforming Other Utilities Stocks This Year?",
+    "why": "It compares past stock market numbers rather than business operations."
+   },
    {
     "date": "2026-12-10",
     "link": "https://247wallst.com/investing/2026/12/10/2-utility-dividend-stocks-that-could-add-15000-a-year-to-your-social-security-income/",
-    "plain": "",
+    "plain": "An article discussed how two Northeast utility stocks offer growing cash payouts to supplement retirement income.",
     "source": "24/7 Wall St.",
     "summary": "Two Northeast utilities promise dividends that grow every year, but the capital bill to reach a $15,000 paycheck might surprise you. Higher-yield rivals ask for far less money, and they hide a trade-off that could cost retirees more later.",
     "tag": "neutral",
     "title": "2 Utility Dividend Stocks That Could Add $15,000 a Year to Your Social Security Income",
-    "why": ""
+    "why": "The news focuses on other companies, not Duke Energy."
    },
    {
     "date": "2026-12-10",
     "link": "https://finance.yahoo.com/energy/articles/3-utility-stocks-tied-grid-042611947.html",
-    "plain": "",
+    "plain": "Hawaii received a large government loan to upgrade its power grid, which relates to the broader theme of modernizing power grids across utility companies.",
     "source": "Simply Wall St.",
     "summary": "A huge federal lifeline just landed in Hawaii, with a conditional US$3b low interest loan aimed at rewiring the state\u2019s power grid and easing the cost burden on customers over decades. That kind of targeted funding can ripple across U.S. regulated utilities and companies linked to grid modernization. This piece explains how that story connects to three specific stocks exposed to the same theme and why their reaction deserves attention now. The stocks highlighted in the list below are just a...",
     "tag": "neutral",
     "title": "3 Utility Stocks Tied To Grid Upgrades After Hawaii\u2019s $3 Billion Power Loan",
-    "why": ""
+    "why": "It discusses general industry trends rather than a direct Duke Energy event."
    },
    {
     "date": "2026-12-09",
     "link": "https://www.trefis.com/stock/pcg/articles/632405/what-could-lift-pg-e-pcg-stock/2026-12-09",
-    "plain": "",
+    "plain": "A report examined the financial valuation and management updates of PG&E Corporation.",
     "source": "Trefis",
     "summary": "Shares of PG&E Corporation trade at about 10 times the company's earnings over the past twelve months, below their average of about 14 at the last 12 quarter ends. Management stopped giving guidance beyond 2027 during a review of how the company is organized and financed. So what could three years of owning PG&E return, and what has to go right.",
     "tag": "neutral",
     "title": "What Could Lift PG&E (PCG) Stock?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-stock-could-151512555.html",
-    "plain": "Duke Energy shares went up by 54 percent over the past five years, making people question its current price.",
-    "source": "Simply Wall St.",
-    "summary": "Duke Energy has delivered a steady run in recent years, which raises a practical question for income focused investors who care about what they are paying for its dividend stream. With the share price recently around US$130.67, the issue is whether the current yield and expected payout path line up with that sticker price. Over the past 5 years, Duke Energy has returned 54.0%, so anyone buying today is weighing a richer share price against what the future dividend checks may justify. The...",
-    "tag": "neutral",
-    "title": "Duke Energy (DUK) Stock Could Be Trading At A Premium On Its 54% Run",
-    "why": "Higher share prices do not directly change everyday business operations."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-duke-132059854.html",
-    "plain": "Duke Energy won approval for rate increases in North Carolina and is upgrading its power grid in Florida.",
-    "source": "Simply Wall St.",
-    "summary": "Duke Energy secured approved rate settlements in North Carolina with a 9.8% allowed ROE and is pushing ahead with grid upgrades in Florida, including self healing technology, stronger transmission structures and undergrounding lines to improve reliability for millions of customers. The combination of firmer regulatory outcomes in the Carolinas and large scale Florida grid work directly supports Duke Energy's capital spending plans, cost recovery framework and long running record of raising...",
-    "tag": "good",
-    "title": "Learn Why The Bull Case For Duke Energy Stock Could Change Following Rate Increase Approval",
-    "why": "Higher rates and better power lines increase reliable business revenue."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-corporation-duk-attracting-130005465.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "Zacks.com users have recently been watching Duke Energy (DUK) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
-    "tag": "neutral",
-    "title": "Duke Energy Corporation (DUK) is Attracting Investor Attention: Here is What You Should Know",
-    "why": ""
+    "why": "The news is entirely about a different company, PG&E."
    }
   ],
-  "overview": "Duke Energy secured approved rate settlements in North Carolina and is upgrading its power grid in Florida."
+  "overview": "Recent news focuses on how Duke Energy pays cash rewards to shareholders, how its stock performs compared to other utility companies, and how government grid funding affects the industry."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 0.296,
   "city": "Charlotte",
   "country": "United States",
   "employees": 26441.0,
-  "forward_pe": 17.988804,
+  "forward_pe": 17.676659,
   "high_52w": 134.49,
   "industry": "Utilities - Regulated Electric",
   "long_name": "Duke Energy Corporation",
   "low_52w": 112.4,
-  "market_cap": 100652539904.0,
-  "pe": 18.928152,
+  "market_cap": 98905997312.0,
+  "pe": 18.599707,
   "profit_margin": 0.16158001,
   "quote_type": "EQUITY",
   "revenue": 33365000192.0,

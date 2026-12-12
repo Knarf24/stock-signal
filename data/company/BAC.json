@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-11",
-   "link": "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-qj2j6j6h",
+   "date": "2026-12-12",
+   "link": "https://investorshub.advfn.com/market-news/article/41719/bank-of-america-expects-bank-of-england-to-raise-interest-rates-to-4-25-in-december",
+   "source": "InvestorsHub",
+   "summary": "Bank of America Securities expects the Bank of England (BoE) to increase its benchmark interest rate by 25 basis points at next week\u2019s monetary policy meeting, taking the Bank Rate from 4. 0% to 4.",
+   "title": "Bank of America Expects Bank of England to Raise Interest Rates to 4.25% in December"
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://www.tikr.com/blog/trump-the-fed-is-killing-the-market-eight-of-americas-biggest-banks-are-now-in-a-bear-market-time-to-buy?ref=yahoofinance&tlnk=yf-261212-7x9mgvq6",
    "source": "TIKR",
-   "summary": "Key TakeawaysJPMorgan Chase shares fell 11% over the past month after a Fed rate hike and a broad bank selloff. Bank of America fell about as much and Goldman Sachs fell more.",
-   "title": "JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It \u201cGood Volatile.\u201d Time to Load Up?"
+   "summary": "Key TakeawaysBank of America, Goldman Sachs, Citigroup and Wells Fargo are among eight of the 10 largest US banks in a bear market. Bank of America\u2019s plan already assumed the Fed\u2019s latest hike.",
+   "title": "Trump: \u201cThe Fed Is Killing the Market.\u201d Eight of America\u2019s Biggest Banks Are Now in a Bear Market. Time to Buy?"
   },
   {
    "date": "2026-12-11",
-   "link": "https://www.thestreet.com/investing/stocks/bank-of-america-warns-nike-stock-has-30-more-downside",
+   "link": "https://www.thestreet.com/investing/bofa-citi-q4-investment-banking-fees",
    "source": "TheStreet",
-   "summary": "Nike\u2019s running shoes are winning again. But Bank of America says that won\u2019t offset China, classics, and a Street that\u2019s still too optimistic.",
-   "title": "Bank of America warns Nike stock has 30% more downside"
+   "summary": "Two Wall Street giants expect a double-digit drop this quarter.",
+   "title": "Bank of America, Citi brace for 10% hit to their Q4"
   },
   {
    "date": "2026-12-11",
-   "link": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-on-track-to-post-2nd-week-of-decline-here-s-why-this-analyst-softened-its-bearish-stance/cN5FwptR9Un",
-   "source": "Stocktwits",
-   "summary": "Bank of America upgraded SoFi Technologies to \u2018Neutral\u2019 from \u2018Underperform,\u2019 citing valuation as a reason.",
-   "title": "SOFI Stock On Track To Post 2nd Week Of Decline \u2013 Here\u2019s Why This Analyst Softened Its Bearish Stance"
+   "link": "https://www.barrons.com/advisor/articles/weeks-best-robinhood-debuts-new-service-for-wealthy-investors-4747bfd4?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Here\u2019s our weekly roundup of the most-read articles at Barron\u2019s Advisor.",
+   "title": "Week\u2019s Best: Robinhood Debuts New Service for Wealthy Investors"
   },
   {
    "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-names-two-european-paper-025221393.html",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-could-gain-iran-war-203851372.html",
    "source": "Investing.com",
-   "summary": "Investing.com -- Bank of America remains selective on European paper and packaging stocks heading into 2027, warning that persistent industry oversupply could prolong the sector\u2019s earnings downgrade cycle, while identifying two companies offering attractive value.",
-   "title": "BofA names two European paper and packaging stocks to buy for 2027"
+   "summary": "Investing.com -- The war is not over.",
+   "title": "These stocks could gain if Iran war ends"
   },
   {
    "date": "2026-12-11",
-   "link": "https://www.thestreet.com/investing/stocks/bank-of-america-sp-500-buying-wave-warning",
+   "link": "https://www.thestreet.com/investing/stocks/bank-of-america-sends-strong-signal-to-ibm-stock-investors",
    "source": "TheStreet",
-   "summary": "Index investors face a tougher road next year.",
-   "title": "Bank of America warns a 5-year S&P 500 buying wave is running out of steam"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/karat-packaging-krt-stock-gets-011958151.html",
-   "source": "Simply Wall St.",
-   "summary": "Karat Packaging is back in focus after fresh valuation work lifted fair value from US$46.50 to US$52.50, a change of about 13% in the modelled price target range. This shift links closely to recent analyst commentary, where some firms have raised targets to US$45 and US$60 on the view that revenue opportunities and execution support a higher valuation range for the stock. Read on to see what is driving these moves, how the story has evolved through 2026, and what to watch next as the...",
-   "title": "Karat Packaging (KRT) Stock Gets Fair Value Boost After Analyst Target Increases"
+   "summary": "Bank of America\u2019s $300 target for IBM comes with a caveat.",
+   "title": "Bank of America sends strong signal to IBM stock investors"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "3c4c5551265c",
+  "digest": "d245059efc3a",
   "items": [
    {
-    "date": "2026-12-11",
-    "link": "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-qj2j6j6h",
-    "plain": "Bank of America saw its stock fall about eleven percent over the past month during a broader drop for banks.",
+    "date": "2026-12-12",
+    "link": "https://investorshub.advfn.com/market-news/article/41719/bank-of-america-expects-bank-of-england-to-raise-interest-rates-to-4-25-in-december",
+    "plain": "Bank of America expects the central bank in the UK to raise interest rates.",
+    "source": "InvestorsHub",
+    "summary": "Bank of America Securities expects the Bank of England (BoE) to increase its benchmark interest rate by 25 basis points at next week\u2019s monetary policy meeting, taking the Bank Rate from 4. 0% to 4.",
+    "tag": "neutral",
+    "title": "Bank of America Expects Bank of England to Raise Interest Rates to 4.25% in December",
+    "why": "It is a forecast of economic changes rather than direct company news."
+   },
+   {
+    "date": "2026-12-12",
+    "link": "https://www.tikr.com/blog/trump-the-fed-is-killing-the-market-eight-of-americas-biggest-banks-are-now-in-a-bear-market-time-to-buy?ref=yahoofinance&tlnk=yf-261212-7x9mgvq6",
+    "plain": "Bank of America is among the largest US banks whose shares are in a bear market, meaning prices have dropped significantly.",
     "source": "TIKR",
-    "summary": "Key TakeawaysJPMorgan Chase shares fell 11% over the past month after a Fed rate hike and a broad bank selloff. Bank of America fell about as much and Goldman Sachs fell more.",
-    "tag": "neutral",
-    "title": "JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It \u201cGood Volatile.\u201d Time to Load Up?",
-    "why": "Stock price drops do not directly change day to day banking business."
+    "summary": "Key TakeawaysBank of America, Goldman Sachs, Citigroup and Wells Fargo are among eight of the 10 largest US banks in a bear market. Bank of America\u2019s plan already assumed the Fed\u2019s latest hike.",
+    "tag": "bad",
+    "title": "Trump: \u201cThe Fed Is Killing the Market.\u201d Eight of America\u2019s Biggest Banks Are Now in a Bear Market. Time to Buy?",
+    "why": "A falling market reduces confidence and overall financial activity."
    },
    {
     "date": "2026-12-11",
-    "link": "https://www.thestreet.com/investing/stocks/bank-of-america-warns-nike-stock-has-30-more-downside",
-    "plain": "Bank of America warned that Nike stock could drop further because of troubles in China and too much optimism.",
+    "link": "https://www.thestreet.com/investing/bofa-citi-q4-investment-banking-fees",
+    "plain": "Bank of America expects up to a ten percent drop in money made this quarter.",
     "source": "TheStreet",
-    "summary": "Nike\u2019s running shoes are winning again. But Bank of America says that won\u2019t offset China, classics, and a Street that\u2019s still too optimistic.",
-    "tag": "neutral",
-    "title": "Bank of America warns Nike stock has 30% more downside",
-    "why": "Sharing market research does not directly impact the bank's core operations."
+    "summary": "Two Wall Street giants expect a double-digit drop this quarter.",
+    "tag": "bad",
+    "title": "Bank of America, Citi brace for 10% hit to their Q4",
+    "why": "Lower earnings directly reduce the company's incoming revenue."
    },
    {
     "date": "2026-12-11",
-    "link": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-on-track-to-post-2nd-week-of-decline-here-s-why-this-analyst-softened-its-bearish-stance/cN5FwptR9Un",
-    "plain": "Bank of America upgraded SoFi Technologies stock from underperform to neutral based on its valuation.",
-    "source": "Stocktwits",
-    "summary": "Bank of America upgraded SoFi Technologies to \u2018Neutral\u2019 from \u2018Underperform,\u2019 citing valuation as a reason.",
+    "link": "https://www.barrons.com/advisor/articles/weeks-best-robinhood-debuts-new-service-for-wealthy-investors-4747bfd4?siteid=yhoof2&yptr=yahoo",
+    "plain": "A competitor named Robinhood started a new service aimed at wealthy clients.",
+    "source": "Barrons.com",
+    "summary": "Here\u2019s our weekly roundup of the most-read articles at Barron\u2019s Advisor.",
     "tag": "neutral",
-    "title": "SOFI Stock On Track To Post 2nd Week Of Decline \u2013 Here\u2019s Why This Analyst Softened Its Bearish Stance",
-    "why": "Analyst rating changes on other companies do not change the bank's business."
+    "title": "Week\u2019s Best: Robinhood Debuts New Service for Wealthy Investors",
+    "why": "This news is about another company, not Bank of America."
    },
    {
     "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-names-two-european-paper-025221393.html",
-    "plain": "Bank of America warned that too much supply might hurt European paper and packaging companies, while picking two to buy.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-could-gain-iran-war-203851372.html",
+    "plain": "Certain stocks might gain if a war involving Iran ends.",
     "source": "Investing.com",
-    "summary": "Investing.com -- Bank of America remains selective on European paper and packaging stocks heading into 2027, warning that persistent industry oversupply could prolong the sector\u2019s earnings downgrade cycle, while identifying two companies offering attractive value.",
+    "summary": "Investing.com -- The war is not over.",
     "tag": "neutral",
-    "title": "BofA names two European paper and packaging stocks to buy for 2027",
-    "why": "Industry warnings for other sectors do not change bank earnings."
+    "title": "These stocks could gain if Iran war ends",
+    "why": "The headline does not mention Bank of America."
    },
    {
     "date": "2026-12-11",
-    "link": "https://www.thestreet.com/investing/stocks/bank-of-america-sp-500-buying-wave-warning",
-    "plain": "Bank of America warned that a five year buying wave for the stock market index is losing momentum.",
+    "link": "https://www.thestreet.com/investing/stocks/bank-of-america-sends-strong-signal-to-ibm-stock-investors",
+    "plain": "Bank of America shared a specific financial outlook for IBM stock with some warnings.",
     "source": "TheStreet",
-    "summary": "Index investors face a tougher road next year.",
+    "summary": "Bank of America\u2019s $300 target for IBM comes with a caveat.",
     "tag": "neutral",
-    "title": "Bank of America warns a 5-year S&P 500 buying wave is running out of steam",
-    "why": "Market trend warnings do not directly alter the bank's operations."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/karat-packaging-krt-stock-gets-011958151.html",
-    "plain": "Karat Packaging stock received a fair value boost after fresh valuation work and updated analyst commentary.",
-    "source": "Simply Wall St.",
-    "summary": "Karat Packaging is back in focus after fresh valuation work lifted fair value from US$46.50 to US$52.50, a change of about 13% in the modelled price target range. This shift links closely to recent analyst commentary, where some firms have raised targets to US$45 and US$60 on the view that revenue opportunities and execution support a higher valuation range for the stock. Read on to see what is driving these moves, how the story has evolved through 2026, and what to watch next as the...",
-    "tag": "neutral",
-    "title": "Karat Packaging (KRT) Stock Gets Fair Value Boost After Analyst Target Increases",
-    "why": "Valuation updates for an outside packaging company have no effect on the bank."
+    "title": "Bank of America sends strong signal to IBM stock investors",
+    "why": "This involves analysis of another company's stock, not Bank of America's own business results."
    }
   ],
-  "overview": "Bank of America's stock fell alongside other banks, while its analysts shared warnings and updates about other companies and markets."
+  "overview": "Recent news shows Bank of America facing a potential drop in quarterly earnings while dealing with broader market drops and interest rate changes."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 1.187,
   "city": "Charlotte",
   "country": "United States",
   "employees": 210000.0,
-  "forward_pe": 8.76255,
+  "forward_pe": 8.764484,
   "high_52w": 65.23,
   "industry": "Banks - Diversified",
   "long_name": "Bank of America Corporation",
-  "low_52w": 45.25,
-  "market_cap": 312717475840.0,
-  "pe": 10.842106,
+  "low_52w": 45.0279,
+  "market_cap": 312786485248.0,
+  "pe": 10.844499,
   "profit_margin": 0.28064,
   "quote_type": "EQUITY",
   "revenue": 114874998784.0,

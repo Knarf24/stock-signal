@@ -102,127 +102,127 @@
  "news": [
   {
    "date": "2026-12-11",
+   "link": "https://www.barrons.com/articles/stock-movers-861279ef?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Dell drops after Nvidia plans a change to its chip supply model.",
+   "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today\u2019s Market"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-xom-stock-could-trade-201937258.html",
+   "source": "Simply Wall St.",
+   "summary": "ExxonMobil Holdings has delivered a powerful run over the past few years, which puts a sharp spotlight on whether today's share price lines up with the cash the business can generate. With the stock now near recent highs after a long stretch of gains, the central issue for you is how those cash flows stack up against the current market tag. Over the past 5 years the stock has returned about 210.4%, which raises the question of how much of that strength is already baking in future cash...",
+   "title": "ExxonMobil (XOM) Stock Could Trade At A Discount To Fair Value"
+  },
+  {
+   "date": "2026-12-11",
    "link": "https://www.barrons.com/articles/chevron-stock-exxon-oil-prices-e29904c6?siteid=yhoof2&yptr=yahoo",
    "source": "Barrons.com",
    "summary": "Developments in the U.S. and Israel drag down oil prices\u2014and energy stocks.",
-   "title": "Oil Prices Sink, Sending Chevron and Exxon Stocks Lower. There Are 2 Reasons Why."
+   "title": "Netanyahu\u2019s Ouster Sends Oil Prices Tumbling\u2014and a Warning for Energy Stocks"
   },
   {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/energy/articles/five-oil-stocks-watch-2027-230000872.html",
-   "source": "Oilprice.com",
-   "summary": "Exxon, Chevron, Diamondback, Valero and International Seaways are the oil stocks to watch as forecasters warn of a 2027 supply glut.",
-   "title": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-stock-214505303.html",
-   "source": "Zacks",
-   "summary": "Exxon Mobil Holdings (XOM) concluded the recent trading session at $160.87, signifying a -1.5% move from its prior day's close.",
-   "title": "Exxon Mobil Holdings (XOM) Stock Moves -1.50%: What You Should Know"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-wins-guyana-141142872.html",
-   "source": "Simply Wall St.",
-   "summary": "ExxonMobil Holdings (NYSE:XOM) is preparing new offshore drilling in Guyana as the country targets higher oil output by 2027. Guyana has cleared Exxon to explore the Roraima block near the Venezuela maritime border, an area previously under force majeure. The expanded acreage adds to Exxon's existing Guyana offshore portfolio, which the government views as central to future national production plans. ExxonMobil's push into the Roraima block and wider Guyana offshore build out sits against...",
-   "title": "ExxonMobil Holdings (XOM) Wins Guyana Approval For New Border Offshore Block"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/energy/articles/oil-prices-stay-high-boost-134000789.html",
-   "source": "Zacks",
-   "summary": "COP's oil exposure and decades of drilling inventory support its outlook, but a premium valuation and falling earnings estimates add context.",
-   "title": "Oil Prices Stay High: A Boost for ConocoPhillips' Operations?"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://247wallst.com/investing/2026/12/10/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-2/",
+   "date": "2026-12-11",
+   "link": "https://247wallst.com/investing/2026/12/11/stock-market-today-dow-sp-500-and-nasdaq-in-focus-heading-into-noon-trading/",
    "source": "24/7 Wall St.",
-   "summary": "Oil has slid from its October peak even as Middle East tensions keep simmering. Swelling inventories are fighting a geopolitical premium, and the winner will decide what happens next for producers, fuel prices, and your energy holdings.",
-   "title": "Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next"
+   "summary": "Stocks are clawing back after a brutal 3% selloff, but a stalled data center project and a looming Fed announcement keep the mood fragile. One mega-cap name is sliding with no explanation, and lenders are getting nervous about the AI boom.",
+   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus Heading Into Noon Trading"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/energy/articles/bps-exploration-strategy-support-long-154300420.html",
+   "source": "Zacks",
+   "summary": "BP pairs discoveries near existing infrastructure with larger exploration opportunities and new partners to pursue growth while sharing costs and risks.",
+   "title": "Can BP's Exploration Strategy Support Long-Term Production Growth?"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.investors.com/news/oil-prices-fall-august-low-israel-netanyahu-iran-war-powers-oil-inventories-energy-stocks/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "Oil prices fall to August lows on Israel's Prime Minister switch, Congress' Iran war powers moves. U.S. oil stockpile rebounds.",
+   "title": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "108060d61c2e",
+  "digest": "29ea830d6829",
   "items": [
    {
     "date": "2026-12-11",
+    "link": "https://www.barrons.com/articles/stock-movers-861279ef?siteid=yhoof2&yptr=yahoo",
+    "plain": "Dell drops in value after Nvidia plans a change to how it supplies chips.",
+    "source": "Barrons.com",
+    "summary": "Dell drops after Nvidia plans a change to its chip supply model.",
+    "tag": "neutral",
+    "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today\u2019s Market",
+    "why": "This news is about computer and tech companies, not ExxonMobil."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-xom-stock-could-trade-201937258.html",
+    "plain": "ExxonMobil stock grew a lot over five years, raising questions about whether the price matches its cash flow.",
+    "source": "Simply Wall St.",
+    "summary": "ExxonMobil Holdings has delivered a powerful run over the past few years, which puts a sharp spotlight on whether today's share price lines up with the cash the business can generate. With the stock now near recent highs after a long stretch of gains, the central issue for you is how those cash flows stack up against the current market tag. Over the past 5 years the stock has returned about 210.4%, which raises the question of how much of that strength is already baking in future cash...",
+    "tag": "good",
+    "title": "ExxonMobil (XOM) Stock Could Trade At A Discount To Fair Value",
+    "why": "Strong cash flow means the business makes a lot of money."
+   },
+   {
+    "date": "2026-12-11",
     "link": "https://www.barrons.com/articles/chevron-stock-exxon-oil-prices-e29904c6?siteid=yhoof2&yptr=yahoo",
-    "plain": "Developments in the United States and Israel caused oil prices to drop.",
+    "plain": "Political changes in the U.S. and Israel caused oil prices and energy stocks to drop.",
     "source": "Barrons.com",
     "summary": "Developments in the U.S. and Israel drag down oil prices\u2014and energy stocks.",
     "tag": "bad",
-    "title": "Oil Prices Sink, Sending Chevron and Exxon Stocks Lower. There Are 2 Reasons Why.",
-    "why": "Lower oil prices mean the company makes less money from selling oil."
+    "title": "Netanyahu\u2019s Ouster Sends Oil Prices Tumbling\u2014and a Warning for Energy Stocks",
+    "why": "Lower oil prices mean the company earns less money from selling oil."
    },
    {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/energy/articles/five-oil-stocks-watch-2027-230000872.html",
-    "plain": "Experts warn of a potential supply glut in 2027, meaning too much oil might be produced.",
-    "source": "Oilprice.com",
-    "summary": "Exxon, Chevron, Diamondback, Valero and International Seaways are the oil stocks to watch as forecasters warn of a 2027 supply glut.",
-    "tag": "bad",
-    "title": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up",
-    "why": "Too much oil in the market usually causes prices and revenue to drop."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-stock-214505303.html",
-    "plain": "The company's stock price moved down by one and a half percent.",
-    "source": "Zacks",
-    "summary": "Exxon Mobil Holdings (XOM) concluded the recent trading session at $160.87, signifying a -1.5% move from its prior day's close.",
-    "tag": "neutral",
-    "title": "Exxon Mobil Holdings (XOM) Stock Moves -1.50%: What You Should Know",
-    "why": "Daily stock price changes do not directly change everyday business operations."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-wins-guyana-141142872.html",
-    "plain": "Guyana approved ExxonMobil to explore a new offshore block for oil drilling.",
-    "source": "Simply Wall St.",
-    "summary": "ExxonMobil Holdings (NYSE:XOM) is preparing new offshore drilling in Guyana as the country targets higher oil output by 2027. Guyana has cleared Exxon to explore the Roraima block near the Venezuela maritime border, an area previously under force majeure. The expanded acreage adds to Exxon's existing Guyana offshore portfolio, which the government views as central to future national production plans. ExxonMobil's push into the Roraima block and wider Guyana offshore build out sits against...",
-    "tag": "good",
-    "title": "ExxonMobil Holdings (XOM) Wins Guyana Approval For New Border Offshore Block",
-    "why": "New drilling areas create opportunities to find more oil and increase future production."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/energy/articles/oil-prices-stay-high-boost-134000789.html",
-    "plain": "Oil prices remain high, which supports operations for another energy company named ConocoPhillips.",
-    "source": "Zacks",
-    "summary": "COP's oil exposure and decades of drilling inventory support its outlook, but a premium valuation and falling earnings estimates add context.",
-    "tag": "neutral",
-    "title": "Oil Prices Stay High: A Boost for ConocoPhillips' Operations?",
-    "why": "This specific headline focuses on another company instead of ExxonMobil's business."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://247wallst.com/investing/2026/12/10/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-2/",
-    "plain": "Oil prices have slid from their peak despite ongoing tensions in the Middle East.",
+    "date": "2026-12-11",
+    "link": "https://247wallst.com/investing/2026/12/11/stock-market-today-dow-sp-500-and-nasdaq-in-focus-heading-into-noon-trading/",
+    "plain": "The stock market is recovering after a big drop, while lenders grow nervous about artificial intelligence.",
     "source": "24/7 Wall St.",
-    "summary": "Oil has slid from its October peak even as Middle East tensions keep simmering. Swelling inventories are fighting a geopolitical premium, and the winner will decide what happens next for producers, fuel prices, and your energy holdings.",
+    "summary": "Stocks are clawing back after a brutal 3% selloff, but a stalled data center project and a looming Fed announcement keep the mood fragile. One mega-cap name is sliding with no explanation, and lenders are getting nervous about the AI boom.",
+    "tag": "neutral",
+    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus Heading Into Noon Trading",
+    "why": "This is a general market update without direct impact on ExxonMobil."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/energy/articles/bps-exploration-strategy-support-long-154300420.html",
+    "plain": "BP is exploring for oil near existing facilities and partnering with others to share costs.",
+    "source": "Zacks",
+    "summary": "BP pairs discoveries near existing infrastructure with larger exploration opportunities and new partners to pursue growth while sharing costs and risks.",
+    "tag": "neutral",
+    "title": "Can BP's Exploration Strategy Support Long-Term Production Growth?",
+    "why": "This news is about a different energy company, BP."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.investors.com/news/oil-prices-fall-august-low-israel-netanyahu-iran-war-powers-oil-inventories-energy-stocks/?src=A00220&yptr=yahoo",
+    "plain": "Oil prices fell to four month lows due to news from Israel and Iran plus rising oil supplies.",
+    "source": "Investor's Business Daily",
+    "summary": "Oil prices fall to August lows on Israel's Prime Minister switch, Congress' Iran war powers moves. U.S. oil stockpile rebounds.",
     "tag": "bad",
-    "title": "Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next",
-    "why": "Falling oil prices reduce the money energy producers make from their sales."
+    "title": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound",
+    "why": "Lower oil prices reduce the revenue the company gets from oil."
    }
   ],
-  "overview": "Recent news shows ExxonMobil gaining new drilling approval in Guyana, while dealing with falling oil prices and warnings of future oil oversupply."
+  "overview": "Recent news focuses on how falling oil prices and political events impact energy markets and company shares."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 0.193,
   "city": "Spring",
   "country": "United States",
   "employees": 57900.0,
-  "forward_pe": 13.001516,
+  "forward_pe": 12.403602,
   "high_52w": 188.5,
   "industry": "Oil & Gas Integrated",
   "long_name": "ExxonMobil Holdings Corporation",
   "low_52w": 114.61,
-  "market_cap": 656795566080.0,
-  "pe": 16.513845,
+  "market_cap": 622244593664.0,
+  "pe": 15.693415,
   "profit_margin": 0.10463,
   "quote_type": "EQUITY",
   "revenue": 388231987200.0,

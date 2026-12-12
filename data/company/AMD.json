@@ -21,127 +21,127 @@
  "news": [
   {
    "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
-   "source": "Yahoo Finance",
-   "summary": "A reality check on the AI trade is in full effect.",
-   "title": "AI stocks are getting hammered. Data center delays and power grid fears are why"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-   "source": "Benzinga Private Markets",
-   "summary": "Nvidia Corp. (NASDAQ:NVDA) and Microsoft Corp. (NASDAQ:MSFT) are reportedly coordinating a private lobbying campaign against potential restrictions on open-weight AI models. Nvidia chief lobbyist Bruce Andrews and Microsoft government affairs lead Fred Humphries convened dozens of technology lobbyists during a...",
-   "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington\u2019s Potential Open-Weight AI Crackdown: \u2018Too Much Money on the Line\u2019"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/technology/ai/articles/schneider-electric-enxtpa-su-deepens-032254487.html",
+   "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-lands-202019537.html",
    "source": "Simply Wall St.",
-   "summary": "Schneider Electric (ENXTPA:SU) is partnering with AMD to co-develop rack-scale AI data center reference designs tailored for high-performance workloads. The business has also agreed a collaboration with SK Telecom in Korea that focuses on national AI data center power and cooling infrastructure. Together, the AMD rack-scale project and SK Telecom AI data center tie-up raise new questions that deserve space in a wider Schneider Electric view. Take a look at 1 warning sign we have identified...",
-   "title": "Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships"
+   "summary": "Advanced Micro Devices (NasdaqGS:AMD) agreed to acquire Fei-Fei Li's AI startup World Labs for US$8.2b. The transaction brings World Labs' research team and AI platform under AMD, aligning with the chipmaker's push into artificial intelligence technology. Fei-Fei Li is expected to take a central role in integrating World Labs' work into AMD's future AI hardware and research efforts. AMD's US$8.2b purchase of World Labs is a key piece to weigh alongside the rest of our assessment of the...",
+   "title": "Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup"
   },
   {
-   "date": "2026-12-10",
-   "link": "https://www.tikr.com/blog/amd-lost-17-in-a-week-on-ai-spending-fears-citi-still-sees-720?ref=yahoofinance&tlnk=yf-261210-cp6c7v9j",
+   "date": "2026-12-11",
+   "link": "https://247wallst.com/investing/2026/12/11/amd-is-down-19-in-a-month-as-nvidias-turmoil-hits-ai-chip-stocks-what-will-it-take-to-get-amd-stock-back-to-500/",
+   "source": "24/7 Wall St.",
+   "summary": "NVIDIA's political and legal troubles are dragging AI chip stocks down, and AMD is caught in the downdraft. Bulls see a supply-constrained winner in waiting, but bears have their own list of warnings, and one insider sale raises questions.",
+   "title": "AMD Is Down 19% in a Month as NVIDIA\u2019s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.tikr.com/blog/chip-earnings-estimates-are-just-too-high-for-2027-per-a-closing-bell-guest-nvidia-and-amd-have-more-downside?ref=yahoofinance&tlnk=yf-261211-43qg7f24",
    "source": "TIKR",
-   "summary": "Key TakeawaysAMD shares fell 17% in a week, along with Nvidia, after a report on OpenAI\u2019s slowing revenue, Nvidia\u2019s delayed filing and worries about how AI build-outs get financed. AMD put out no bad news of its own and still expects 2027 revenue to grow more than 80%, but much of that growth depends on OpenAI and one other customer, the two investors are most worried about.",
-   "title": "AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720"
+   "summary": "Key TakeawaysNewEdge Wealth\u2019s Cameron Dawson said on CNBC\u2019s Closing Bell that semiconductor earnings estimates are too high for 2027 and 2028. Analysts expect Nvidia\u2019s normalized EPS to more than double by the year ending January 2029, and AMD\u2019s to more than triple by 2028.",
+   "title": "Chip Earnings Estimates Are \u201cJust Too High for 2027,\u201d per a Closing Bell Guest. Nvidia and AMD Have More Downside"
   },
   {
-   "date": "2026-12-10",
-   "link": "https://www.tikr.com/blog/citis-90-target-says-intels-63-plunge-went-too-far-it-all-comes-down-to-2028?ref=yahoofinance&tlnk=yf-261210-6hcv3x42",
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html",
+   "source": "Yahoo Finance",
+   "summary": "Chip stocks attempted to rebound on Friday as Nvidia shares showed signs of stabilization.",
+   "title": "Nvidia stock pops as chip sector attempts to rebound"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://247wallst.com/investing/2026/12/11/jim-cramer-calls-intel-his-biggest-investing-mistake-of-2026/",
+   "source": "24/7 Wall St.",
+   "summary": "Cramer sold a stock he once trusted and moved the money to its fiercest rival, citing promises that kept slipping. Intel's data center business is booming, so why did a veteran picker still decide the turnaround story had run out of road?",
+   "title": "Jim Cramer Calls Intel His \u201cBiggest Investing Mistake of 2026\u201d"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.tikr.com/blog/nvidia-missed-its-quarterly-report-deadline-prof-g-markets-calls-its-late-filing-a-red-flag?ref=yahoofinance&tlnk=yf-261211-6whhmwv8",
    "source": "TIKR",
-   "summary": "Key TakeawaysCiti cut its Intel price target to $90 from $100 on Dec. 10 and kept its Buy rating, 69% above the latest close.",
-   "title": "Citi\u2019s $90 Target Says Intel\u2019s 63% Plunge Went Too Far. It All Comes Down to 2028"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-nvidia-slides-on-possible-fines-and-export-control-risks-in-late-10-q/",
-   "source": "Motley Fool",
-   "summary": "Today, Dec. 10, 2026, the chipmaker's delayed quarterly filing flagged possible fines and kept investors watching its compliance exposure.",
-   "title": "Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q"
+   "summary": "Key TakeawaysNvidia filed its late quarterly report on Wednesday, Dec. 9, with no restatement, but its internal controls still have material weaknesses.",
+   "title": "Nvidia Missed Its Quarterly Report Deadline. Prof G Markets Calls Its Late Filing a Red Flag"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "634adf8042e2",
+  "digest": "c16b16d73ff4",
   "items": [
    {
     "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
-    "plain": "Artificial intelligence stocks are dropping because of data center delays and worries about the power grid.",
-    "source": "Yahoo Finance",
-    "summary": "A reality check on the AI trade is in full effect.",
-    "tag": "bad",
-    "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
-    "why": "Delays and power limits slow down sales of chips."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-    "plain": "Nvidia and Microsoft are leading a private lobbying group to fight potential government rules on open-weight artificial intelligence models.",
-    "source": "Benzinga Private Markets",
-    "summary": "Nvidia Corp. (NASDAQ:NVDA) and Microsoft Corp. (NASDAQ:MSFT) are reportedly coordinating a private lobbying campaign against potential restrictions on open-weight AI models. Nvidia chief lobbyist Bruce Andrews and Microsoft government affairs lead Fred Humphries convened dozens of technology lobbyists during a...",
-    "tag": "neutral",
-    "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington\u2019s Potential Open-Weight AI Crackdown: \u2018Too Much Money on the Line\u2019",
-    "why": "This is political lobbying rather than direct company business."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/technology/ai/articles/schneider-electric-enxtpa-su-deepens-032254487.html",
-    "plain": "Schneider Electric partnered with AMD to create reference designs for artificial intelligence data center racks.",
+    "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-lands-202019537.html",
+    "plain": "AMD agreed to buy an artificial intelligence startup named World Labs for 8.2 billion dollars to strengthen its artificial intelligence technology.",
     "source": "Simply Wall St.",
-    "summary": "Schneider Electric (ENXTPA:SU) is partnering with AMD to co-develop rack-scale AI data center reference designs tailored for high-performance workloads. The business has also agreed a collaboration with SK Telecom in Korea that focuses on national AI data center power and cooling infrastructure. Together, the AMD rack-scale project and SK Telecom AI data center tie-up raise new questions that deserve space in a wider Schneider Electric view. Take a look at 1 warning sign we have identified...",
+    "summary": "Advanced Micro Devices (NasdaqGS:AMD) agreed to acquire Fei-Fei Li's AI startup World Labs for US$8.2b. The transaction brings World Labs' research team and AI platform under AMD, aligning with the chipmaker's push into artificial intelligence technology. Fei-Fei Li is expected to take a central role in integrating World Labs' work into AMD's future AI hardware and research efforts. AMD's US$8.2b purchase of World Labs is a key piece to weigh alongside the rest of our assessment of the...",
     "tag": "good",
-    "title": "Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships",
-    "why": "New partnerships help sell more server infrastructure."
+    "title": "Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup",
+    "why": "It brings new research teams and products into the company."
    },
    {
-    "date": "2026-12-10",
-    "link": "https://www.tikr.com/blog/amd-lost-17-in-a-week-on-ai-spending-fears-citi-still-sees-720?ref=yahoofinance&tlnk=yf-261210-cp6c7v9j",
-    "plain": "AMD shares fell due to worries about artificial intelligence spending and slowing revenue at OpenAI.",
+    "date": "2026-12-11",
+    "link": "https://247wallst.com/investing/2026/12/11/amd-is-down-19-in-a-month-as-nvidias-turmoil-hits-ai-chip-stocks-what-will-it-take-to-get-amd-stock-back-to-500/",
+    "plain": "AMD shares dropped nineteen percent in a month because troubles at its rival Nvidia dragged down all artificial intelligence chip companies.",
+    "source": "24/7 Wall St.",
+    "summary": "NVIDIA's political and legal troubles are dragging AI chip stocks down, and AMD is caught in the downdraft. Bulls see a supply-constrained winner in waiting, but bears have their own list of warnings, and one insider sale raises questions.",
+    "tag": "neutral",
+    "title": "AMD Is Down 19% in a Month as NVIDIA\u2019s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
+    "why": "It reflects general market pressure rather than company actions."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.tikr.com/blog/chip-earnings-estimates-are-just-too-high-for-2027-per-a-closing-bell-guest-nvidia-and-amd-have-more-downside?ref=yahoofinance&tlnk=yf-261211-43qg7f24",
+    "plain": "Financial experts warn that profit predictions for chip companies like AMD and Nvidia are too high for the years 2027 and 2028.",
     "source": "TIKR",
-    "summary": "Key TakeawaysAMD shares fell 17% in a week, along with Nvidia, after a report on OpenAI\u2019s slowing revenue, Nvidia\u2019s delayed filing and worries about how AI build-outs get financed. AMD put out no bad news of its own and still expects 2027 revenue to grow more than 80%, but much of that growth depends on OpenAI and one other customer, the two investors are most worried about.",
+    "summary": "Key TakeawaysNewEdge Wealth\u2019s Cameron Dawson said on CNBC\u2019s Closing Bell that semiconductor earnings estimates are too high for 2027 and 2028. Analysts expect Nvidia\u2019s normalized EPS to more than double by the year ending January 2029, and AMD\u2019s to more than triple by 2028.",
     "tag": "bad",
-    "title": "AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720",
-    "why": "Future growth relies heavily on a few big customers."
+    "title": "Chip Earnings Estimates Are \u201cJust Too High for 2027,\u201d per a Closing Bell Guest. Nvidia and AMD Have More Downside",
+    "why": "Expectations may be unrealistic, which can hurt business confidence."
    },
    {
-    "date": "2026-12-10",
-    "link": "https://www.tikr.com/blog/citis-90-target-says-intels-63-plunge-went-too-far-it-all-comes-down-to-2028?ref=yahoofinance&tlnk=yf-261210-6hcv3x42",
-    "plain": "An analyst lowered Intel's price target after a large drop in its stock price.",
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html",
+    "plain": "Companies that make computer chips tried to recover after a period of falling values while Nvidia shares showed signs of stabilization.",
+    "source": "Yahoo Finance",
+    "summary": "Chip stocks attempted to rebound on Friday as Nvidia shares showed signs of stabilization.",
+    "tag": "neutral",
+    "title": "Nvidia stock pops as chip sector attempts to rebound",
+    "why": "It describes a brief market recovery without direct company business impact."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://247wallst.com/investing/2026/12/11/jim-cramer-calls-intel-his-biggest-investing-mistake-of-2026/",
+    "plain": "A television commentator called Intel his biggest mistake and moved his money to Intel's fiercest rival because promises kept slipping.",
+    "source": "24/7 Wall St.",
+    "summary": "Cramer sold a stock he once trusted and moved the money to its fiercest rival, citing promises that kept slipping. Intel's data center business is booming, so why did a veteran picker still decide the turnaround story had run out of road?",
+    "tag": "good",
+    "title": "Jim Cramer Calls Intel His \u201cBiggest Investing Mistake of 2026\u201d",
+    "why": "Money moving from a rival can benefit the competitor."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.tikr.com/blog/nvidia-missed-its-quarterly-report-deadline-prof-g-markets-calls-its-late-filing-a-red-flag?ref=yahoofinance&tlnk=yf-261211-6whhmwv8",
+    "plain": "Nvidia filed a late financial report and showed internal weaknesses, which analysts called a warning sign.",
     "source": "TIKR",
-    "summary": "Key TakeawaysCiti cut its Intel price target to $90 from $100 on Dec. 10 and kept its Buy rating, 69% above the latest close.",
+    "summary": "Key TakeawaysNvidia filed its late quarterly report on Wednesday, Dec. 9, with no restatement, but its internal controls still have material weaknesses.",
     "tag": "neutral",
-    "title": "Citi\u2019s $90 Target Says Intel\u2019s 63% Plunge Went Too Far. It All Comes Down to 2028",
-    "why": "This news is about Intel rather than AMD."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-nvidia-slides-on-possible-fines-and-export-control-risks-in-late-10-q/",
-    "plain": "Nvidia delayed its quarterly financial filing and flagged possible fines and export control risks.",
-    "source": "Motley Fool",
-    "summary": "Today, Dec. 10, 2026, the chipmaker's delayed quarterly filing flagged possible fines and kept investors watching its compliance exposure.",
-    "tag": "neutral",
-    "title": "Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q",
-    "why": "This news is about Nvidia rather than AMD."
+    "title": "Nvidia Missed Its Quarterly Report Deadline. Prof G Markets Calls Its Late Filing a Red Flag",
+    "why": "It is about a rival company rather than AMD directly."
    }
   ],
-  "overview": "AMD is facing worries about high spending and delays in the artificial intelligence industry, but it has formed a new partnership to build data center designs."
+  "overview": "Recent news covers AMD buying an artificial intelligence startup, worries about high profit expectations, and market drops shared with competitor Nvidia."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 2.573,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 31000.0,
-  "forward_pe": 23.142483,
+  "forward_pe": 23.871204,
   "high_52w": 658.52,
   "industry": "Semiconductors",
   "long_name": "Advanced Micro Devices, Inc.",
   "low_52w": 188.22,
-  "market_cap": 674356527104.0,
-  "pe": 87.06197,
+  "market_cap": 695590977536.0,
+  "pe": 89.80342,
   "profit_margin": 0.16769,
   "quote_type": "EQUITY",
   "revenue": 45435998208.0,

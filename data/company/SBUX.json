@@ -102,6 +102,20 @@
  "news": [
   {
    "date": "2026-12-11",
+   "link": "https://www.tikr.com/blog/johnson-johnson-or-starbucks-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261211-hq9p8qm3",
+   "source": "TIKR",
+   "summary": "Key TakeawaysStarbucks yields 2. 4% after raising its quarterly dividend to $0.",
+   "title": "Johnson & Johnson or Starbucks: I Can Only Pick One Dividend Stock for the Next 20 Years. Here\u2019s Mine"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://247wallst.com/investing/2026/12/11/starbucks-has-3-assets-that-could-power-a-future-acquisition/",
+   "source": "24/7 Wall St.",
+   "summary": "Starbucks' CFO says an M&A deal is \"nothing we need to do today,\" yet she took care to list the assets that could fund one. Two possible targets fit her description, but the balance sheet may have the final word.",
+   "title": "Starbucks Has 3 Assets That Could Power a Future Acquisition"
+  },
+  {
+   "date": "2026-12-11",
    "link": "https://finance.yahoo.com/markets/stocks/articles/bear-day-dutch-bros-bros-080000839.html",
    "source": "Zacks",
    "summary": "Despite being one of the fastest-growing coffee chains in the U.S., Dutch Bros has fallen out of favor with investors.",
@@ -127,102 +141,88 @@
    "source": "Moneywise",
    "summary": "One survey found that 43% of respondents said they had unused gift cards, and the average value was $244.",
    "title": "\u2018Merry Christmas, Starbucks\u2019: Your unused gift cards are part of a $28B windfall for restaurant and retail chains"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://www.trefis.com/stock/cmg/articles/633695/why-is-chipotle-stock-going-up/2026-12-10",
-   "source": "Trefis",
-   "summary": "Chipotle Mexican Grill stock rose 6.9% on Wednesday, December 9, while the S&P 500 ended the day unchanged. The company had no earnings report on the calendar and no S&P index change from December 6 to December 9, and most other big restaurant stocks slipped that day. The gain left the shares just below their highest close of the past year.",
-   "title": "Why Is Chipotle Stock Going Up?"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://247wallst.com/investing/2026/12/10/elliott-took-big-stakes-in-these-5-stocks-heres-what-1000-in-each-has-become/",
-   "source": "24/7 Wall St.",
-   "summary": "When an activist like Elliott shows up, headlines promise a payday. Five of its biggest public targets tell a more uneven story, with one refiner soaring and a telecom giant and a software leader falling far behind the market.",
-   "title": "Elliott Took Big Stakes in These 5 Stocks. Here\u2019s What $1,000 in Each Has Become."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "4689a0c6a78b",
+  "digest": "106eeff8ef8f",
   "items": [
    {
     "date": "2026-12-11",
+    "link": "https://www.tikr.com/blog/johnson-johnson-or-starbucks-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261211-hq9p8qm3",
+    "plain": "Starbucks increased its regular cash payment to shareholders, yielding a 2.4 percent return.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysStarbucks yields 2. 4% after raising its quarterly dividend to $0.",
+    "tag": "neutral",
+    "title": "Johnson & Johnson or Starbucks: I Can Only Pick One Dividend Stock for the Next 20 Years. Here\u2019s Mine",
+    "why": "It shares profits with owners but changes no core operations."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://247wallst.com/investing/2026/12/11/starbucks-has-3-assets-that-could-power-a-future-acquisition/",
+    "plain": "The chief financial officer noted the company has strong assets that could fund future business purchases if needed.",
+    "source": "24/7 Wall St.",
+    "summary": "Starbucks' CFO says an M&A deal is \"nothing we need to do today,\" yet she took care to list the assets that could fund one. Two possible targets fit her description, but the balance sheet may have the final word.",
+    "tag": "neutral",
+    "title": "Starbucks Has 3 Assets That Could Power a Future Acquisition",
+    "why": "Planning future deals shows readiness without changing current business."
+   },
+   {
+    "date": "2026-12-11",
     "link": "https://finance.yahoo.com/markets/stocks/articles/bear-day-dutch-bros-bros-080000839.html",
-    "plain": "Another coffee chain, Dutch Bros, is growing fast in the United States but is currently less popular with investors.",
+    "plain": "A rival coffee chain called Dutch Bros is growing fast in the United States despite losing investor favor.",
     "source": "Zacks",
     "summary": "Despite being one of the fastest-growing coffee chains in the U.S., Dutch Bros has fallen out of favor with investors.",
     "tag": "neutral",
     "title": "Bear of the Day: Dutch Bros (BROS)",
-    "why": "This news is about a different company and does not affect Starbucks directly."
+    "why": "It talks about a competitor rather than Starbucks itself."
    },
    {
     "date": "2026-12-10",
     "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-sees-more-significant-214504301.html",
-    "plain": "Starbucks stock price dropped by three and a half percent to reach $104.19 at the end of the trading day.",
+    "plain": "The company stock price fell by 3.6 percent to reach $104.19 at the end of the day.",
     "source": "Zacks",
     "summary": "Starbucks (SBUX) reached $104.19 at the closing of the latest trading day, reflecting a -3.6% change compared to its last close.",
     "tag": "neutral",
     "title": "Starbucks (SBUX) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-    "why": "Stock price movements reflect market trading rather than direct business operations."
+    "why": "Stock price changes do not change day-to-day business operations."
    },
    {
     "date": "2026-12-10",
     "link": "https://www.nrn.com/casual-dining/investor-humanco-wins-bid-to-acquire-true-food-kitchen",
-    "plain": "An investor group is buying a restaurant chain called True Food Kitchen out of bankruptcy after no other buyers appeared.",
+    "plain": "An investor group is buying a restaurant chain named True Food Kitchen after it filed for bankruptcy.",
     "source": "Nation's Restaurant News",
     "summary": "No other bidders stepped up to buy the casual-dining chain following its Chapter 11 filing in October.",
     "tag": "neutral",
     "title": "Investor HumanCo to acquire True Food Kitchen out of bankruptcy",
-    "why": "This is about a completely different restaurant chain facing bankruptcy."
+    "why": "This involves a different restaurant company, not Starbucks."
    },
    {
     "date": "2026-12-10",
     "link": "https://finance.yahoo.com/markets/articles/merry-christmas-starbucks-unused-gift-163000332.html",
-    "plain": "A survey found that many people have unused gift cards, contributing to billions of dollars in unspent balances for retailers.",
+    "plain": "Many customers hold unused gift cards across retail and restaurant chains, adding billions in unspent funds.",
     "source": "Moneywise",
     "summary": "One survey found that 43% of respondents said they had unused gift cards, and the average value was $244.",
     "tag": "good",
     "title": "\u2018Merry Christmas, Starbucks\u2019: Your unused gift cards are part of a $28B windfall for restaurant and retail chains",
-    "why": "Unused gift card money can turn into pure profit for stores."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://www.trefis.com/stock/cmg/articles/633695/why-is-chipotle-stock-going-up/2026-12-10",
-    "plain": "Chipotle stock rose while most other big restaurant stocks dropped, even though Chipotle had no major news.",
-    "source": "Trefis",
-    "summary": "Chipotle Mexican Grill stock rose 6.9% on Wednesday, December 9, while the S&P 500 ended the day unchanged. The company had no earnings report on the calendar and no S&P index change from December 6 to December 9, and most other big restaurant stocks slipped that day. The gain left the shares just below their highest close of the past year.",
-    "tag": "neutral",
-    "title": "Why Is Chipotle Stock Going Up?",
-    "why": "This headline discusses the stock movement of a different restaurant company."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://247wallst.com/investing/2026/12/10/elliott-took-big-stakes-in-these-5-stocks-heres-what-1000-in-each-has-become/",
-    "plain": "An investment firm bought large stakes in five companies, leading to mixed results for each business over time.",
-    "source": "24/7 Wall St.",
-    "summary": "When an activist like Elliott shows up, headlines promise a payday. Five of its biggest public targets tell a more uneven story, with one refiner soaring and a telecom giant and a software leader falling far behind the market.",
-    "tag": "neutral",
-    "title": "Elliott Took Big Stakes in These 5 Stocks. Here\u2019s What $1,000 in Each Has Become.",
-    "why": "Starbucks was not named as one of the companies involved."
+    "why": "Unused gift cards mean customers paid money for items not yet claimed."
    }
   ],
-  "overview": "Recent news covers Starbucks stock price changes alongside updates on other restaurant chains and gift card trends."
+  "overview": "Recent news discusses Starbucks paying a cash reward to shareholders, exploring potential company deals, and benefiting from unused customer gift cards."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 0.981,
   "city": "Seattle",
   "country": "United States",
   "employees": 306000.0,
-  "forward_pe": 27.955462,
+  "forward_pe": 27.571774,
   "high_52w": 112.12,
   "industry": "Restaurants",
   "long_name": "Starbucks Corporation",
   "low_52w": 83.02,
-  "market_cap": 118787014656.0,
-  "pe": 47.359093,
+  "market_cap": 117156675584.0,
+  "pe": 46.70909,
   "profit_margin": 0.06665,
   "quote_type": "EQUITY",
   "revenue": 37910601728.0,

@@ -103,128 +103,128 @@
  },
  "news": [
   {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-emerging-markets-102002830.html",
-   "source": "Zacks",
-   "summary": "Smart Beta ETF report for JPEM",
-   "title": "Is JPMorgan Diversified Return Emerging Markets Equity ETF (JPEM) a Strong ETF Right Now?"
+   "date": "2026-12-12",
+   "link": "https://www.wsj.com/articles/corrections-amplifications-ce5ea943?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "Correcties en aanvullingen voor de editie van 12 december 2026.",
+   "title": "Correcties en aanvullingen"
   },
   {
-   "date": "2026-12-11",
-   "link": "https://www.tikr.com/blog/nubanks-return-on-assets-sits-around-5-five-times-what-banks-call-solid-jpmorgan-cant-match-it?ref=yahoofinance&tlnk=yf-261211-72m34mfw",
+   "date": "2026-12-12",
+   "link": "https://www.wsj.com/articles/corrections-amplifications-ce5ea943?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "Corrections et amplifications pour l'\u00e9dition du 12 d\u00e9cembre 2026.",
+   "title": "Corrections et amplifications"
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://www.tikr.com/blog/20-upside-for-applovin-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261211-53rm9f9p",
    "source": "TIKR",
-   "summary": "Key TakeawaysNubank earns a return on assets of around 5%, Kyle Grieve said on We Study Billionaires. A typical bank considers 1% solid.",
-   "title": "Nubank\u2019s \u201cReturn on Assets Sits Around 5%,\u201d Five Times What Banks Call Solid. JPMorgan Can\u2019t Match It"
+   "summary": "Key TakeawaysJPMorgan upgraded AppLovin to Overweight from Neutral and raised its price target to $525 from $400, 20% above the Dec. 10 close.",
+   "title": "17% Upside for AppLovin? JPMorgan Thinks So, and Here\u2019s How"
   },
   {
    "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/genius-sports-geni-stock-sees-070721699.html",
-   "source": "Simply Wall St.",
-   "summary": "The fair value estimate for Genius Sports has shifted from US$10.83 to about US$10.06 per share, which marks a modest recalibration of what analysts see as intrinsic value. This change comes alongside mixed research commentary that balances upside from prediction markets and marketing technology with more cautious views on growth, profitability, and recent price target cuts. As you read on, you will see how these developments fit together and how to keep track of the evolving analyst...",
-   "title": "Genius Sports (GENI) Stock Sees Modest Fair Value Cut As Analysts Weigh Growth Risks"
+   "link": "https://www.tikr.com/blog/caterpillar-has-lost-half-its-value-since-june-jpmorgan-cut-its-target-but-still-sees-880?ref=yahoofinance&tlnk=yf-261211-2qc45hwx",
+   "source": "TIKR",
+   "summary": "Key TakeawaysJPMorgan cut its Caterpillar price target to $880 from $1,000 on Dec. 11 and kept its Overweight rating.",
+   "title": "Caterpillar Has Lost Half Its Value Since June. JPMorgan Cut Its Target, but Still Sees $880"
   },
   {
    "date": "2026-12-11",
-   "link": "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-qj2j6j6h",
+   "link": "https://www.tikr.com/blog/jpmorgan-just-cut-its-oklo-target-from-83-to-34-time-to-buy?ref=yahoofinance&tlnk=yf-261211-2fr8mm7r",
    "source": "TIKR",
-   "summary": "Key TakeawaysJPMorgan Chase shares fell 11% over the past month after a Fed rate hike and a broad bank selloff. Bank of America fell about as much and Goldman Sachs fell more.",
-   "title": "JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It \u201cGood Volatile.\u201d Time to Load Up?"
+   "summary": "Key TakeawaysJPMorgan cut its Oklo price target to $34 from $83 on Dec. 11 and kept its Neutral rating, after the stock fell 84% from its January high.",
+   "title": "JPMorgan Just Cut Its Oklo Target From $83 to $34. Time to Buy?"
   },
   {
-   "date": "2026-12-10",
-   "link": "https://www.tikr.com/blog/ups-is-up-14-in-a-year-j-p-morgan-says-thats-enough?ref=yahoofinance&tlnk=yf-261210-qc3hrw2x",
-   "source": "TIKR",
-   "summary": "Key TakeawaysJ. P. Morgan downgraded UPS to Underweight on Dec.",
-   "title": "UPS Is Up 14% in a Year. J.P. Morgan Says That\u2019s Enough"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://nypost.com/2026/12/10/business/jpmorgans-longtime-no-2-exits-with-115m-amid-hunt-for-dimon-successor/",
-   "source": "NY Post",
-   "summary": "Ex-JPM President Daniel Pinto rode out an 18-month vice chair stint to clear his vesting cliff with days to spare \u2014 while his final-year pay stays secret.",
-   "title": "JPMorgan\u2019s longtime No. 2 exec to exit with $115M \u2014 as bank still seeks successor to Jamie Dimon"
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/broad-market-vs-sector-etf-204542464.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- Broad-market ETFs buy the whole market and accept its average return. Sector ETFs bet on a slice and accept the dispersion that comes with it. The screener snapshot and recent coverage show that gap clearly right now.",
+   "title": "Broad market vs. sector ETF trade-offs: diversification, cost, and timing risk"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "774e1dfd5e07",
+  "digest": "33c5f3ed7a86",
   "items": [
    {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-emerging-markets-102002830.html",
-    "plain": "A report was published asking if one of JPMorgan's exchange-traded funds is strong right now.",
-    "source": "Zacks",
-    "summary": "Smart Beta ETF report for JPEM",
+    "date": "2026-12-12",
+    "link": "https://www.wsj.com/articles/corrections-amplifications-ce5ea943?siteid=yhoof2&yptr=yahoo",
+    "plain": "The newspaper published routine corrections for its edition.",
+    "source": "The Wall Street Journal",
+    "summary": "Correcties en aanvullingen voor de editie van 12 december 2026.",
     "tag": "neutral",
-    "title": "Is JPMorgan Diversified Return Emerging Markets Equity ETF (JPEM) a Strong ETF Right Now?",
-    "why": "It is just a report without direct business impact."
+    "title": "Correcties en aanvullingen",
+    "why": "It is just a standard paper correction with no business impact."
    },
    {
-    "date": "2026-12-11",
-    "link": "https://www.tikr.com/blog/nubanks-return-on-assets-sits-around-5-five-times-what-banks-call-solid-jpmorgan-cant-match-it?ref=yahoofinance&tlnk=yf-261211-72m34mfw",
-    "plain": "A digital bank called Nubank is earning much higher profit returns on its assets than traditional banks like JPMorgan.",
+    "date": "2026-12-12",
+    "link": "https://www.wsj.com/articles/corrections-amplifications-ce5ea943?siteid=yhoof2&yptr=yahoo",
+    "plain": "The newspaper published routine corrections in French.",
+    "source": "The Wall Street Journal",
+    "summary": "Corrections et amplifications pour l'\u00e9dition du 12 d\u00e9cembre 2026.",
+    "tag": "neutral",
+    "title": "Corrections et amplifications",
+    "why": "It is a standard paper correction with no business impact."
+   },
+   {
+    "date": "2026-12-12",
+    "link": "https://www.tikr.com/blog/20-upside-for-applovin-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261211-53rm9f9p",
+    "plain": "The bank raised its outlook and future price expectation for a company named AppLovin.",
     "source": "TIKR",
-    "summary": "Key TakeawaysNubank earns a return on assets of around 5%, Kyle Grieve said on We Study Billionaires. A typical bank considers 1% solid.",
-    "tag": "bad",
-    "title": "Nubank\u2019s \u201cReturn on Assets Sits Around 5%,\u201d Five Times What Banks Call Solid. JPMorgan Can\u2019t Match It",
-    "why": "Competitors are showing much higher profit efficiency."
+    "summary": "Key TakeawaysJPMorgan upgraded AppLovin to Overweight from Neutral and raised its price target to $525 from $400, 20% above the Dec. 10 close.",
+    "tag": "good",
+    "title": "17% Upside for AppLovin? JPMorgan Thinks So, and Here\u2019s How",
+    "why": "Better research views can help build stronger client trust."
    },
    {
     "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/genius-sports-geni-stock-sees-070721699.html",
-    "plain": "Analysts lowered their fair value estimate for Genius Sports due to growth risks.",
-    "source": "Simply Wall St.",
-    "summary": "The fair value estimate for Genius Sports has shifted from US$10.83 to about US$10.06 per share, which marks a modest recalibration of what analysts see as intrinsic value. This change comes alongside mixed research commentary that balances upside from prediction markets and marketing technology with more cautious views on growth, profitability, and recent price target cuts. As you read on, you will see how these developments fit together and how to keep track of the evolving analyst...",
+    "link": "https://www.tikr.com/blog/caterpillar-has-lost-half-its-value-since-june-jpmorgan-cut-its-target-but-still-sees-880?ref=yahoofinance&tlnk=yf-261211-2qc45hwx",
+    "plain": "The bank lowered its future price expectation for Caterpillar while keeping a positive rating.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysJPMorgan cut its Caterpillar price target to $880 from $1,000 on Dec. 11 and kept its Overweight rating.",
     "tag": "neutral",
-    "title": "Genius Sports (GENI) Stock Sees Modest Fair Value Cut As Analysts Weigh Growth Risks",
-    "why": "This is about another company, not JPMorgan."
+    "title": "Caterpillar Has Lost Half Its Value Since June. JPMorgan Cut Its Target, but Still Sees $880",
+    "why": "Adjusting targets is part of normal analysis work."
    },
    {
     "date": "2026-12-11",
-    "link": "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-qj2j6j6h",
-    "plain": "JPMorgan's stock fell 11 percent in a month following a Federal Reserve rate hike.",
+    "link": "https://www.tikr.com/blog/jpmorgan-just-cut-its-oklo-target-from-83-to-34-time-to-buy?ref=yahoofinance&tlnk=yf-261211-2fr8mm7r",
+    "plain": "The bank lowered its future price expectation for Oklo after that company's value dropped.",
     "source": "TIKR",
-    "summary": "Key TakeawaysJPMorgan Chase shares fell 11% over the past month after a Fed rate hike and a broad bank selloff. Bank of America fell about as much and Goldman Sachs fell more.",
+    "summary": "Key TakeawaysJPMorgan cut its Oklo price target to $34 from $83 on Dec. 11 and kept its Neutral rating, after the stock fell 84% from its January high.",
     "tag": "neutral",
-    "title": "JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It \u201cGood Volatile.\u201d Time to Load Up?",
-    "why": "Stock price drops do not directly change everyday business operations."
+    "title": "JPMorgan Just Cut Its Oklo Target From $83 to $34. Time to Buy?",
+    "why": "Updating targets follows market changes without changing business operations."
    },
    {
-    "date": "2026-12-10",
-    "link": "https://www.tikr.com/blog/ups-is-up-14-in-a-year-j-p-morgan-says-thats-enough?ref=yahoofinance&tlnk=yf-261210-qc3hrw2x",
-    "plain": "JPMorgan changed its rating on delivery company UPS to underweight.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysJ. P. Morgan downgraded UPS to Underweight on Dec.",
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/broad-market-vs-sector-etf-204542464.html",
+    "plain": "An article explained the difference between buying funds that track the whole market versus specific sectors.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- Broad-market ETFs buy the whole market and accept its average return. Sector ETFs bet on a slice and accept the dispersion that comes with it. The screener snapshot and recent coverage show that gap clearly right now.",
     "tag": "neutral",
-    "title": "UPS Is Up 14% in a Year. J.P. Morgan Says That\u2019s Enough",
-    "why": "It is an analyst opinion on an outside company."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://nypost.com/2026/12/10/business/jpmorgans-longtime-no-2-exits-with-115m-amid-hunt-for-dimon-successor/",
-    "plain": "JPMorgan's longtime second in command, Daniel Pinto, is leaving with a large payout while the bank searches for a successor.",
-    "source": "NY Post",
-    "summary": "Ex-JPM President Daniel Pinto rode out an 18-month vice chair stint to clear his vesting cliff with days to spare \u2014 while his final-year pay stays secret.",
-    "tag": "bad",
-    "title": "JPMorgan\u2019s longtime No. 2 exec to exit with $115M \u2014 as bank still seeks successor to Jamie Dimon",
-    "why": "Losing a top executive creates uncertainty in leadership."
+    "title": "Broad market vs. sector ETF trade-offs: diversification, cost, and timing risk",
+    "why": "It is general market education with no direct company news."
    }
   ],
-  "overview": "Recent news covers JPMorgan funds, leadership changes, and comments on market shifts and other companies."
+  "overview": "Recent news covers routine corrections, stock price targets set by the bank for other companies, and basic fund types."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 1.026,
   "city": "New York",
   "country": "United States",
   "employees": 322964.0,
-  "forward_pe": 11.811944,
+  "forward_pe": 11.7985115,
   "high_52w": 366.5,
   "industry": "Banks - Diversified",
   "long_name": "JPMorgan Chase & Co.",
   "low_52w": 279.1,
-  "market_cap": 805127716864.0,
-  "pe": 12.717281,
+  "market_cap": 804384145408.0,
+  "pe": 12.705537,
   "profit_margin": 0.34592,
   "quote_type": "EQUITY",
   "revenue": 190732992512.0,

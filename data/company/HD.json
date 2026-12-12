@@ -102,128 +102,128 @@
  },
  "news": [
   {
+   "date": "2026-12-12",
+   "link": "https://www.tikr.com/blog/opinion-home-prices-could-fall-30-to-50-in-places-per-a-housing-analyst-bad-news-for-home-depot?ref=yahoofinance&tlnk=yf-261212-mx63gq69",
+   "source": "TIKR",
+   "summary": "Key TakeawaysMelody Wright, founder and CEO of Huringa, said home prices could fall 30% to 50% in some markets as they return to their historical ratio to median household income. That\u2019s bad news for Home Depot, whose store sales have been flat since fiscal 2023 while analysts still expect earnings growth to pick up.",
+   "title": "Opinion: Home Prices Could Fall \u201c30 to 50%\u201d in Places, per a Housing Analyst. Bad News for Home Depot"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.barrons.com/articles/a-diy-boom-ahead-0695ef57?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "As interest rates rise, drivers keep their cars longer, prompting more purchases of replacement parts.",
+   "title": "A DIY Boom Ahead?"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://247wallst.com/personal-finance/2026/12/11/500000-in-schd-pays-about-1230-a-month-and-keeps-the-shares-an-annuity-pays-a-65-year-old-3555-and-leaves-nothing-here-is-what-each-looks-like-at-85/",
+   "source": "24/7 Wall St.",
+   "summary": "One retiree gets a check nearly three times larger but hands his $500,000 to an insurer for good. The other keeps his shares and a smaller income. Twenty years later, the gap between them looks very different than it does at 65.",
+   "title": "$500,000 in SCHD Pays About $1,230 a Month and Keeps the Shares. An Annuity Pays a 65-Year-Old $3,555 and Leaves Nothing. Here Is What Each Looks Like at 85"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/11/booking-holdings-vs-home-depot-which-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Booking's 25.5% net margin stands out, while Home Depot's $171.2 billion in revenue dwarfs its online travel rival on sheer scale.",
+   "title": "Booking Holdings vs. Home Depot: Which Stock Is a Better Buy for 2027?"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-valuation-looks-expensive-150400394.html",
+   "source": "Zacks",
+   "summary": "HD's market share gains, strengthening Pro demand and digital investments support growth, but premium valuation and margin pressures warrant caution.",
+   "title": "Home Depot Valuation Looks Expensive: Opportunity or Warning Sign?"
+  },
+  {
    "date": "2026-12-10",
    "link": "https://www.tikr.com/blog/how-many-shares-of-lowes-or-home-depot-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261210-ffhrphvv",
    "source": "TIKR",
    "summary": "Key TakeawaysIt takes 2,400 shares of Lowe\u2019s, about $548,100 at today\u2019s prices, or 1,288 shares of Home Depot, about $444,600, to collect $1,000 a month in dividends. Home Depot\u2019s higher yield saves about $103,600 up front, but its dividend took 61% of free cash flow over the last 12 months, against 34% at Lowe\u2019s.",
    "title": "How Many Shares of Lowe\u2019s or Home Depot Pay $1,000 a Month in Dividends?"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://www.fool.com/investing/2026/12/10/2-brilliant-stocks-to-buy-now-and-hold-forever/",
-   "source": "Motley Fool",
-   "summary": "When money gets tight, Americans fix the house and the car they already own, and I think the two retailers they trust most for those repairs belong in a forever portfolio.",
-   "title": "2 Brilliant Stocks to Buy Now and Hold Forever"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/heres-investors-must-know-ahead-135700515.html",
-   "source": "Zacks",
-   "summary": "RH expects Q3 revenue growth, but lower earnings and margins are anticipated as costs rise and housing remains weak.",
-   "title": "Here's What Investors Must Know Ahead of RH's Q3 Earnings Release"
-  },
-  {
-   "date": "2026-12-09",
-   "link": "https://www.trefis.com/stock/hd/articles/632453/home-depot-stock-looks-expensive-does-growth-cover-it/2026-12-09",
-   "source": "Trefis",
-   "summary": "Home Depot stock trades at about 23 times its adjusted earnings over the past twelve months, a profit measure that leaves out one-time items and adds back stock-based pay after tax. That is a full price for a retailer whose sales grew about 3% over the same period, but it can look different against the profit expected over the next two years. Here is what Home Depot's price looks like on the profit still to come.",
-   "title": "Home Depot Stock Looks Expensive: Does Growth Cover It?"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/08/home-depot-vs-walmart-which-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Home Depot's SRS deal deepened its Pro business, while Walmart adds advertising and fintech to its store network.",
-   "title": "Home Depot vs. Walmart: Which Stock Is a Better Buy for 2027?"
-  },
-  {
-   "date": "2026-12-08",
-   "link": "https://finance.yahoo.com/video/renters-are-outspending-homeowners-what-to-make-of-bofas-new-data-145503752.html",
-   "source": "Yahoo Finance Video",
-   "summary": "\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley take a closer look at Bank of America's (BAC) fresh chart about homeowner versus renter spending on dining, merchandise, and more.",
-   "title": "Renters are outspending homeowners?! What to make of BofA's new data"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "22fd8f64b1cc",
+  "digest": "2286264e15a8",
   "items": [
+   {
+    "date": "2026-12-12",
+    "link": "https://www.tikr.com/blog/opinion-home-prices-could-fall-30-to-50-in-places-per-a-housing-analyst-bad-news-for-home-depot?ref=yahoofinance&tlnk=yf-261212-mx63gq69",
+    "plain": "An analyst says home prices might fall up to 50 percent in some areas, which could hurt Home Depot sales.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysMelody Wright, founder and CEO of Huringa, said home prices could fall 30% to 50% in some markets as they return to their historical ratio to median household income. That\u2019s bad news for Home Depot, whose store sales have been flat since fiscal 2023 while analysts still expect earnings growth to pick up.",
+    "tag": "bad",
+    "title": "Opinion: Home Prices Could Fall \u201c30 to 50%\u201d in Places, per a Housing Analyst. Bad News for Home Depot",
+    "why": "Lower home prices can lead to fewer home repair and upgrade projects."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.barrons.com/articles/a-diy-boom-ahead-0695ef57?siteid=yhoof2&yptr=yahoo",
+    "plain": "Rising interest rates might cause a do it yourself boom, though this headline mentions cars instead of homes.",
+    "source": "Barrons.com",
+    "summary": "As interest rates rise, drivers keep their cars longer, prompting more purchases of replacement parts.",
+    "tag": "neutral",
+    "title": "A DIY Boom Ahead?",
+    "why": "The text focuses on car parts rather than home improvement products."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://247wallst.com/personal-finance/2026/12/11/500000-in-schd-pays-about-1230-a-month-and-keeps-the-shares-an-annuity-pays-a-65-year-old-3555-and-leaves-nothing-here-is-what-each-looks-like-at-85/",
+    "plain": "An article compares how much money a retiree can make from owning shares versus buying an annuity.",
+    "source": "24/7 Wall St.",
+    "summary": "One retiree gets a check nearly three times larger but hands his $500,000 to an insurer for good. The other keeps his shares and a smaller income. Twenty years later, the gap between them looks very different than it does at 65.",
+    "tag": "neutral",
+    "title": "$500,000 in SCHD Pays About $1,230 a Month and Keeps the Shares. An Annuity Pays a 65-Year-Old $3,555 and Leaves Nothing. Here Is What Each Looks Like at 85",
+    "why": "This is general retirement advice and does not affect Home Depot business operations."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/11/booking-holdings-vs-home-depot-which-stock-is-a-better-buy-for-2027/",
+    "plain": "An article compares Home Depot to a travel company, noting Home Depot has much larger total sales.",
+    "source": "Motley Fool",
+    "summary": "Booking's 25.5% net margin stands out, while Home Depot's $171.2 billion in revenue dwarfs its online travel rival on sheer scale.",
+    "tag": "neutral",
+    "title": "Booking Holdings vs. Home Depot: Which Stock Is a Better Buy for 2027?",
+    "why": "Comparing revenue size to another company does not change day to day business."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-valuation-looks-expensive-150400394.html",
+    "plain": "Home Depot is gaining market share and strong demand from professionals, but its high share price brings caution.",
+    "source": "Zacks",
+    "summary": "HD's market share gains, strengthening Pro demand and digital investments support growth, but premium valuation and margin pressures warrant caution.",
+    "tag": "mixed",
+    "title": "Home Depot Valuation Looks Expensive: Opportunity or Warning Sign?",
+    "why": "Growing professional sales help business, but high valuation worries analysts."
+   },
    {
     "date": "2026-12-10",
     "link": "https://www.tikr.com/blog/how-many-shares-of-lowes-or-home-depot-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261210-ffhrphvv",
-    "plain": "Home Depot offers regular cash payments to shareholders, called dividends, but these payments used up most of its extra cash last year.",
+    "plain": "It takes about four hundred forty four thousand dollars in Home Depot shares to earn one thousand dollars a month in cash payments.",
     "source": "TIKR",
     "summary": "Key TakeawaysIt takes 2,400 shares of Lowe\u2019s, about $548,100 at today\u2019s prices, or 1,288 shares of Home Depot, about $444,600, to collect $1,000 a month in dividends. Home Depot\u2019s higher yield saves about $103,600 up front, but its dividend took 61% of free cash flow over the last 12 months, against 34% at Lowe\u2019s.",
-    "tag": "mixed",
+    "tag": "neutral",
     "title": "How Many Shares of Lowe\u2019s or Home Depot Pay $1,000 a Month in Dividends?",
-    "why": "Higher payouts reward owners but use up a lot of cash."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://www.fool.com/investing/2026/12/10/2-brilliant-stocks-to-buy-now-and-hold-forever/",
-    "plain": "When money gets tight, people shop at trusted stores like Home Depot to fix their homes instead of buying new ones.",
-    "source": "Motley Fool",
-    "summary": "When money gets tight, Americans fix the house and the car they already own, and I think the two retailers they trust most for those repairs belong in a forever portfolio.",
-    "tag": "good",
-    "title": "2 Brilliant Stocks to Buy Now and Hold Forever",
-    "why": "More home repair shoppers help store sales."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/heres-investors-must-know-ahead-135700515.html",
-    "plain": "Competitor RH expects lower profits and margins as rising costs and a weak housing market create challenges.",
-    "source": "Zacks",
-    "summary": "RH expects Q3 revenue growth, but lower earnings and margins are anticipated as costs rise and housing remains weak.",
-    "tag": "neutral",
-    "title": "Here's What Investors Must Know Ahead of RH's Q3 Earnings Release",
-    "why": "This news is about another company, not Home Depot."
-   },
-   {
-    "date": "2026-12-09",
-    "link": "https://www.trefis.com/stock/hd/articles/632453/home-depot-stock-looks-expensive-does-growth-cover-it/2026-12-09",
-    "plain": "Home Depot stock trades at a high price compared to its recent slow sales growth of three percent.",
-    "source": "Trefis",
-    "summary": "Home Depot stock trades at about 23 times its adjusted earnings over the past twelve months, a profit measure that leaves out one-time items and adds back stock-based pay after tax. That is a full price for a retailer whose sales grew about 3% over the same period, but it can look different against the profit expected over the next two years. Here is what Home Depot's price looks like on the profit still to come.",
-    "tag": "neutral",
-    "title": "Home Depot Stock Looks Expensive: Does Growth Cover It?",
-    "why": "It discusses share valuation rather than business operations."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/08/home-depot-vs-walmart-which-stock-is-a-better-buy-for-2027/",
-    "plain": "Home Depot completed a deal called SRS that made its business selling to professional contractors much stronger.",
-    "source": "Motley Fool",
-    "summary": "Home Depot's SRS deal deepened its Pro business, while Walmart adds advertising and fintech to its store network.",
-    "tag": "good",
-    "title": "Home Depot vs. Walmart: Which Stock Is a Better Buy for 2027?",
-    "why": "Strengthening the professional contractor business brings in more sales."
-   },
-   {
-    "date": "2026-12-08",
-    "link": "https://finance.yahoo.com/video/renters-are-outspending-homeowners-what-to-make-of-bofas-new-data-145503752.html",
-    "plain": "New data from a major bank tracks how renters and homeowners spend their money on different things.",
-    "source": "Yahoo Finance Video",
-    "summary": "\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley take a closer look at Bank of America's (BAC) fresh chart about homeowner versus renter spending on dining, merchandise, and more.",
-    "tag": "neutral",
-    "title": "Renters are outspending homeowners?! What to make of BofA's new data",
-    "why": "It is general economic data without specific news about the company."
+    "why": "Share counts and dividend payouts relate to stock investing, not retail store operations."
    }
   ],
-  "overview": "Recent news discusses Home Depot dividend payouts, how shoppers rely on it for repairs when money is tight, and a major deal that strengthens its business for professionals."
+  "overview": "Recent news discusses potential drops in home prices, comparisons with competitors, and dividend payouts. Experts also debate whether Home Depot stock is valued too high."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 0.907,
   "city": "Atlanta",
   "country": "United States",
   "employees": 470000.0,
-  "forward_pe": 22.005957,
+  "forward_pe": 22.061424,
   "high_52w": 397.63,
   "industry": "Home Improvement Retail",
   "long_name": "The Home Depot, Inc.",
   "low_52w": 277.15,
-  "market_cap": 344408686592.0,
-  "pe": 24.221052,
+  "market_cap": 345276809216.0,
+  "pe": 24.282104,
   "profit_margin": 0.08375,
   "quote_type": "EQUITY",
   "revenue": 171222007808.0,

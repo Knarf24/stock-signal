@@ -103,6 +103,34 @@
  "news": [
   {
    "date": "2026-12-11",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-just-gave-investors-221025965.html",
+   "source": "Simply Wall St.",
+   "summary": "Walmart (WMT) just secured another exclusive with PepsiCo\u2019s Doritos Protein Spicy Sweet Chili, with pre orders on Walmart.com now live ahead of a broader retail rollout in early 2027. Walmart\u2019s recent flurry of announcements, from exclusive product launches to new energy storage and real-time payments partnerships, comes as the share price trades at US$124.62 with a 90 day share price return of 16.3% and a 5 year total shareholder return of 177.08%. This suggests momentum has picked up again...",
+   "title": "Walmart (WMT) Just Gave Investors Something To Think About"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.tikr.com/blog/better-high-yield-dividend-stock-pepsico-vs-energy-transfer?ref=yahoofinancedividend&tlnk=yf-261211-4wpm6vfx",
+   "source": "TIKR",
+   "summary": "Key TakeawaysEnergy Transfer yields 7. 3% after raising its distribution for the 20th straight quarter in October, while PepsiCo yields 4.",
+   "title": "Better High-Yield Dividend Stock: PepsiCo vs. Energy Transfer"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://247wallst.com/personal-finance/2026/12/11/a-couple-will-sell-their-rental-house-at-66-and-net-500000-heres-the-monthly-dividend-paycheck-that-replaces-the-rent-without-the-repair-calls/",
+   "source": "24/7 Wall St.",
+   "summary": "A midnight water heater call is the last one this couple plans to answer. Their $500,000 sale could buy a quieter paycheck, but the bigger check isn't always the winner, and the tax bill hides a few surprises.",
+   "title": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here\u2019s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://247wallst.com/investing/2026/12/11/a-retiree-who-bought-1000-coca-cola-shares-in-2000-now-owns-2000-and-collects-4240-a-year-without-selling-one/",
+   "source": "24/7 Wall St.",
+   "summary": "Margaret never sold a single Coca-Cola share, and a quiet decision about her heirs may matter more than the stock's big run this year. Before you cash out an old holding, see what selling would really cost her.",
+   "title": "A Retiree Who Bought 1,000 Coca-Cola Shares in 2000 Now Owns 2,000 and Collects $4,240 a Year Without Selling"
+  },
+  {
+   "date": "2026-12-11",
    "link": "https://www.fool.com/investing/2026/12/11/if-i-could-only-buy-1-value-stock-with-250-before-the-end-of-the-year-this-would-be-it/",
    "source": "Motley Fool",
    "summary": "PepsiCo lagged in 2026, but it has an attractive combination of dividend growth and value.",
@@ -114,116 +142,88 @@
    "source": "Motley Fool",
    "summary": "Two iconic high-yield stocks with impressive dividend streaks, but one is facing a fundamental weakness that shouldn't be ignored.",
    "title": "Better Dividend Stock to Buy With $5,000 Before the End of 2026: Altria or PepsiCo?"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-stock-moves-1-215005334.html",
-   "source": "Zacks",
-   "summary": "PepsiCo (PEP) reached $134.12 at the closing of the latest trading day, reflecting a -1.71% change compared to its last close.",
-   "title": "PepsiCo (PEP) Stock Moves -1.71%: What You Should Know"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
-   "source": "Supply Chain Dive",
-   "summary": "North America\u00a0CEO Ram Krishnan said the complexity and resource strain of a unified distribution model pilot across the two units in Texas outweighed the benefits.",
-   "title": "PepsiCo puts food, beverage supply chain combination on ice"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/news/costco-takes-aim-pepsico-bold-182256923.html",
-   "source": "GuruFocus.com",
-   "summary": "Costco Takes Aim at PepsiCo With Bold New Product",
-   "title": "Costco Takes Aim at PepsiCo With Bold New Product(edit1)"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-pepsico-pep-replacing-u-181216640.html",
-   "source": "Simply Wall St.",
-   "summary": "PepsiCo (NasdaqGS:PEP) is reshaping its U.S. operations, replacing several divisional leaders as consumer habits and demand patterns evolve. The group has paused a major U.S. supply chain integration pilot and is reassessing how tightly to link production and distribution activities. Management is refocusing the domestic portfolio toward healthier choices and value offerings as shoppers moderate spending on drinks and snacks. The leadership reshuffle and halted supply chain pilot are only...",
-   "title": "Why Is PepsiCo (PEP) Replacing U.S. Leaders And Halting A Supply Chain Pilot?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "1ee9ebaad293",
+  "digest": "58e5ecfecc73",
   "items": [
    {
     "date": "2026-12-11",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-just-gave-investors-221025965.html",
+    "plain": "Walmart is selling a new Doritos flavor exclusively before anyone else, with pre-orders live now and stores getting it in early 2027.",
+    "source": "Simply Wall St.",
+    "summary": "Walmart (WMT) just secured another exclusive with PepsiCo\u2019s Doritos Protein Spicy Sweet Chili, with pre orders on Walmart.com now live ahead of a broader retail rollout in early 2027. Walmart\u2019s recent flurry of announcements, from exclusive product launches to new energy storage and real-time payments partnerships, comes as the share price trades at US$124.62 with a 90 day share price return of 16.3% and a 5 year total shareholder return of 177.08%. This suggests momentum has picked up again...",
+    "tag": "good",
+    "title": "Walmart (WMT) Just Gave Investors Something To Think About",
+    "why": "Early sales at a major retailer boost product visibility and revenue."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.tikr.com/blog/better-high-yield-dividend-stock-pepsico-vs-energy-transfer?ref=yahoofinancedividend&tlnk=yf-261211-4wpm6vfx",
+    "plain": "An article compared the cash rewards PepsiCo gives shareholders to payments made by an energy company.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysEnergy Transfer yields 7. 3% after raising its distribution for the 20th straight quarter in October, while PepsiCo yields 4.",
+    "tag": "neutral",
+    "title": "Better High-Yield Dividend Stock: PepsiCo vs. Energy Transfer",
+    "why": "It is just a comparison article with no direct business impact."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://247wallst.com/personal-finance/2026/12/11/a-couple-will-sell-their-rental-house-at-66-and-net-500000-heres-the-monthly-dividend-paycheck-that-replaces-the-rent-without-the-repair-calls/",
+    "plain": "A couple is selling a rental house to live off steady cash payments instead of dealing with repairs.",
+    "source": "24/7 Wall St.",
+    "summary": "A midnight water heater call is the last one this couple plans to answer. Their $500,000 sale could buy a quieter paycheck, but the bigger check isn't always the winner, and the tax bill hides a few surprises.",
+    "tag": "neutral",
+    "title": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here\u2019s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls",
+    "why": "This is a personal real estate story unrelated to PepsiCo."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://247wallst.com/investing/2026/12/11/a-retiree-who-bought-1000-coca-cola-shares-in-2000-now-owns-2000-and-collects-4240-a-year-without-selling-one/",
+    "plain": "A story describes how a long-term investor built up shares and cash payments in Coca-Cola over many years.",
+    "source": "24/7 Wall St.",
+    "summary": "Margaret never sold a single Coca-Cola share, and a quiet decision about her heirs may matter more than the stock's big run this year. Before you cash out an old holding, see what selling would really cost her.",
+    "tag": "neutral",
+    "title": "A Retiree Who Bought 1,000 Coca-Cola Shares in 2000 Now Owns 2,000 and Collects $4,240 a Year Without Selling",
+    "why": "The story is about a competitor and a private investor."
+   },
+   {
+    "date": "2026-12-11",
     "link": "https://www.fool.com/investing/2026/12/11/if-i-could-only-buy-1-value-stock-with-250-before-the-end-of-the-year-this-would-be-it/",
-    "plain": "An article suggests buying the company's shares because of steady payouts to investors, even though growth lagged.",
+    "plain": "An article noted that PepsiCo fell behind in 2026 while offering steady cash payments and reasonable pricing.",
     "source": "Motley Fool",
     "summary": "PepsiCo lagged in 2026, but it has an attractive combination of dividend growth and value.",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "If I Could Only Buy 1 Value Stock With $250 Before the End of the Year, This Would Be It",
-    "why": "Opinion piece about stock buying without direct business changes."
+    "why": "Slowing growth is a negative, but steady cash payments are a positive."
    },
    {
     "date": "2026-12-11",
     "link": "https://www.fool.com/investing/2026/12/10/better-dividend-stock-to-buy-with-usd5-000-before-the-end-of-2026-altria-or-pepsico/",
-    "plain": "An article compares the company to another business based on long streaks of paying cash rewards to investors.",
+    "plain": "Financial writers compared PepsiCo and Altria to see which one offers better cash payments for buyers.",
     "source": "Motley Fool",
     "summary": "Two iconic high-yield stocks with impressive dividend streaks, but one is facing a fundamental weakness that shouldn't be ignored.",
     "tag": "neutral",
     "title": "Better Dividend Stock to Buy With $5,000 Before the End of 2026: Altria or PepsiCo?",
-    "why": "Opinion comparison regarding investor payouts."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-stock-moves-1-215005334.html",
-    "plain": "The share price dropped by a small amount to reach $134.12 at the end of the trading day.",
-    "source": "Zacks",
-    "summary": "PepsiCo (PEP) reached $134.12 at the closing of the latest trading day, reflecting a -1.71% change compared to its last close.",
-    "tag": "neutral",
-    "title": "PepsiCo (PEP) Stock Moves -1.71%: What You Should Know",
-    "why": "Daily stock market price movement."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
-    "plain": "The company stopped a test project in Texas that aimed to combine food and drink supply chains.",
-    "source": "Supply Chain Dive",
-    "summary": "North America\u00a0CEO Ram Krishnan said the complexity and resource strain of a unified distribution model pilot across the two units in Texas outweighed the benefits.",
-    "tag": "mixed",
-    "title": "PepsiCo puts food, beverage supply chain combination on ice",
-    "why": "Stopping the test saves resources but halts a delivery upgrade."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/news/costco-takes-aim-pepsico-bold-182256923.html",
-    "plain": "Costco created a new product to compete with the company.",
-    "source": "GuruFocus.com",
-    "summary": "Costco Takes Aim at PepsiCo With Bold New Product",
-    "tag": "bad",
-    "title": "Costco Takes Aim at PepsiCo With Bold New Product(edit1)",
-    "why": "New competition can take away customer sales."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-pepsico-pep-replacing-u-181216640.html",
-    "plain": "The company replaced several leaders, stopped a delivery test, and shifted focus toward healthier choices and value.",
-    "source": "Simply Wall St.",
-    "summary": "PepsiCo (NasdaqGS:PEP) is reshaping its U.S. operations, replacing several divisional leaders as consumer habits and demand patterns evolve. The group has paused a major U.S. supply chain integration pilot and is reassessing how tightly to link production and distribution activities. Management is refocusing the domestic portfolio toward healthier choices and value offerings as shoppers moderate spending on drinks and snacks. The leadership reshuffle and halted supply chain pilot are only...",
-    "tag": "mixed",
-    "title": "Why Is PepsiCo (PEP) Replacing U.S. Leaders And Halting A Supply Chain Pilot?",
-    "why": "Leadership changes and pausing projects create uncertainty while adapting to shoppers."
+    "why": "This is an opinion piece comparing investment options."
    }
   ],
-  "overview": "Recent news shows PepsiCo pausing a supply chain project in Texas, replacing leaders, and facing new competition."
+  "overview": "PepsiCo is launching a new Doritos flavor early at Walmart and continues to be compared to other companies for its steady cash payouts to shareholders."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 0.305,
   "city": "Purchase",
   "country": "United States",
   "employees": 306000.0,
-  "forward_pe": 15.6169615,
+  "forward_pe": 15.59399,
   "high_52w": 171.48,
   "industry": "Beverages - Non-Alcoholic",
   "long_name": "PepsiCo, Inc.",
   "low_52w": 123.47,
-  "market_cap": 182838968320.0,
-  "pe": 16.87673,
+  "market_cap": 182566436864.0,
+  "pe": 16.851572,
   "profit_margin": 0.11091,
   "quote_type": "EQUITY",
   "revenue": 98241003520.0,

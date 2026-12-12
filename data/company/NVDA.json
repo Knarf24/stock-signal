@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
-   "source": "Yahoo Finance",
-   "summary": "Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and worries about neocloud companies spooked markets.",
-   "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html",
-   "source": "Yahoo Finance",
-   "summary": "Investors were questioning the debt financing and circular relationships of the AI ecosystem prior to the Fed's more hawkish turn.",
-   "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
-   "source": "Yahoo Finance",
-   "summary": "A reality check on the AI trade is in full effect.",
-   "title": "AI stocks are getting hammered. Data center delays and power grid fears are why"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "The stock market dived, flashing bearish signals in a day two Fed reaction. Nvidia neared lows while recent buys faltered.",
-   "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.fool.com/investing/2026/12/11/if-i-could-only-buy-1-value-stock-with-250-before-the-end-of-the-year-this-would-be-it/",
+   "date": "2026-12-12",
+   "link": "https://www.fool.com/investing/2026/12/12/history-says-2027-could-be-a-bumpy-ride-for-stocks-here-are-3-moves-i-d-make-before-january/",
    "source": "Motley Fool",
-   "summary": "PepsiCo lagged in 2026, but it has an attractive combination of dividend growth and value.",
-   "title": "If I Could Only Buy 1 Value Stock With $250 Before the End of the Year, This Would Be It"
+   "summary": "You can prepare your portfolio without fleeing to cash.",
+   "title": "History Says 2027 Could Be a Bumpy Ride for Stocks. Here Are 3 Moves I'd Make Before January."
   },
   {
-   "date": "2026-12-11",
-   "link": "https://www.fool.com/investing/2026/12/11/3-tech-stocks-to-buy-before-year-end/",
+   "date": "2026-12-12",
+   "link": "https://www.fool.com/investing/2026/12/12/2-vanguard-index-funds-to-buy-now-to-beat-the-sp-500-in-2027/",
    "source": "Motley Fool",
-   "summary": "Tech stocks are on sale as the year comes to a close. Don't miss out on these picks.",
-   "title": "3 Tech Stocks to Buy Before Year-End"
+   "summary": "These corners of the market look undervalued amid the current sell-off.",
+   "title": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027"
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://www.fool.com/investing/2026/12/12/not-bitcoin-not-ethereum-this-will-be-the-top-cryptocurrency-of-2027/",
+   "source": "Motley Fool",
+   "summary": "This high-flying cryptocurrency is at the forefront of two key trends: AI agents and post-quantum cryptography.",
+   "title": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027."
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://www.fool.com/investing/2026/12/12/should-you-buy-mastercard-stock-with-usd10-000-in-december/",
+   "source": "Motley Fool",
+   "summary": "Wall Street feared AI and stablecoins would bypass card networks, but this payments giant appears to be building those rails.",
+   "title": "Should You Buy Mastercard Stock With $10,000 in December?"
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://www.fool.com/investing/2026/12/12/why-netflix-could-be-a-big-winner-in-2027/",
+   "source": "Motley Fool",
+   "summary": "Continued revenue growth and upcoming catalysts could send Netflix stock higher in the new year.",
+   "title": "Why Netflix Could Be a Big Winner in 2027"
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/alice-huang-remained-involved-megaspeed-105411298.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- Alice Huang remained deeply involved in Megaspeed\u2019s operations for months after leaving her executive position at the cloud computing company in August 2025, Reuters reported Saturday.",
+   "title": "Alice Huang remained involved in Megaspeed after stepping down - Reuters"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9e4386d5b2a2",
+  "digest": "413198d622e5",
   "items": [
    {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
-    "plain": "Stock markets fell as investors worried about artificial intelligence setbacks and tighter monetary policy from the central bank.",
-    "source": "Yahoo Finance",
-    "summary": "Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and worries about neocloud companies spooked markets.",
-    "tag": "mixed",
-    "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
-    "why": "Uncertainty creates caution around technology spending."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html",
-    "plain": "A central bank rate hike happened while investors were already questioning debt financing and connections within the artificial intelligence industry.",
-    "source": "Yahoo Finance",
-    "summary": "Investors were questioning the debt financing and circular relationships of the AI ecosystem prior to the Fed's more hawkish turn.",
-    "tag": "bad",
-    "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade",
-    "why": "Higher borrowing costs can slow down technology investments."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
-    "plain": "Artificial intelligence stocks dropped due to delays in building data centers and fears about the power grid.",
-    "source": "Yahoo Finance",
-    "summary": "A reality check on the AI trade is in full effect.",
-    "tag": "bad",
-    "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
-    "why": "Delays mean customers buy fewer chips right now."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
-    "plain": "Stock market futures rose and oil prices dropped after a market sell-off, with Nvidia trading near low points.",
-    "source": "Investor's Business Daily",
-    "summary": "The stock market dived, flashing bearish signals in a day two Fed reaction. Nvidia neared lows while recent buys faltered.",
-    "tag": "neutral",
-    "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
-    "why": "It reports general market movements without new business facts."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.fool.com/investing/2026/12/11/if-i-could-only-buy-1-value-stock-with-250-before-the-end-of-the-year-this-would-be-it/",
-    "plain": "An article suggested buying a different company called PepsiCo instead of tech stocks before the year ends.",
+    "date": "2026-12-12",
+    "link": "https://www.fool.com/investing/2026/12/12/history-says-2027-could-be-a-bumpy-ride-for-stocks-here-are-3-moves-i-d-make-before-january/",
+    "plain": "An article suggests ways to prepare your investment portfolio for possible rough times in the stock market by January 2027.",
     "source": "Motley Fool",
-    "summary": "PepsiCo lagged in 2026, but it has an attractive combination of dividend growth and value.",
+    "summary": "You can prepare your portfolio without fleeing to cash.",
     "tag": "neutral",
-    "title": "If I Could Only Buy 1 Value Stock With $250 Before the End of the Year, This Would Be It",
-    "why": "This is about a different company."
+    "title": "History Says 2027 Could Be a Bumpy Ride for Stocks. Here Are 3 Moves I'd Make Before January.",
+    "why": "This is general advice, not specific business news about Nvidia."
    },
    {
-    "date": "2026-12-11",
-    "link": "https://www.fool.com/investing/2026/12/11/3-tech-stocks-to-buy-before-year-end/",
-    "plain": "An article recommended buying three technology stocks before the end of the year while prices are lower.",
+    "date": "2026-12-12",
+    "link": "https://www.fool.com/investing/2026/12/12/2-vanguard-index-funds-to-buy-now-to-beat-the-sp-500-in-2027/",
+    "plain": "An article recommends buying two specific index funds to try to beat the broader market in the year 2027.",
     "source": "Motley Fool",
-    "summary": "Tech stocks are on sale as the year comes to a close. Don't miss out on these picks.",
+    "summary": "These corners of the market look undervalued amid the current sell-off.",
     "tag": "neutral",
-    "title": "3 Tech Stocks to Buy Before Year-End",
-    "why": "This offers general shopping advice rather than business news."
+    "title": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027",
+    "why": "It talks about funds, not about Nvidia's business operations."
+   },
+   {
+    "date": "2026-12-12",
+    "link": "https://www.fool.com/investing/2026/12/12/not-bitcoin-not-ethereum-this-will-be-the-top-cryptocurrency-of-2027/",
+    "plain": "An article claims a certain cryptocurrency will perform very well in 2027 due to artificial intelligence and other tech trends.",
+    "source": "Motley Fool",
+    "summary": "This high-flying cryptocurrency is at the forefront of two key trends: AI agents and post-quantum cryptography.",
+    "tag": "neutral",
+    "title": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.",
+    "why": "This is about cryptocurrency, not about Nvidia."
+   },
+   {
+    "date": "2026-12-12",
+    "link": "https://www.fool.com/investing/2026/12/12/should-you-buy-mastercard-stock-with-usd10-000-in-december/",
+    "plain": "An article discusses whether to buy Mastercard stock because the payments company is adapting to new financial technologies.",
+    "source": "Motley Fool",
+    "summary": "Wall Street feared AI and stablecoins would bypass card networks, but this payments giant appears to be building those rails.",
+    "tag": "neutral",
+    "title": "Should You Buy Mastercard Stock With $10,000 in December?",
+    "why": "This is about Mastercard, not Nvidia."
+   },
+   {
+    "date": "2026-12-12",
+    "link": "https://www.fool.com/investing/2026/12/12/why-netflix-could-be-a-big-winner-in-2027/",
+    "plain": "An article states that Netflix could see revenue growth and events that push its stock higher in the year 2027.",
+    "source": "Motley Fool",
+    "summary": "Continued revenue growth and upcoming catalysts could send Netflix stock higher in the new year.",
+    "tag": "neutral",
+    "title": "Why Netflix Could Be a Big Winner in 2027",
+    "why": "This is about Netflix, not Nvidia."
+   },
+   {
+    "date": "2026-12-12",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/alice-huang-remained-involved-megaspeed-105411298.html",
+    "plain": "A news report states that Alice Huang stayed involved in a cloud computing company named Megaspeed after stepping down.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- Alice Huang remained deeply involved in Megaspeed\u2019s operations for months after leaving her executive position at the cloud computing company in August 2025, Reuters reported Saturday.",
+    "tag": "neutral",
+    "title": "Alice Huang remained involved in Megaspeed after stepping down - Reuters",
+    "why": "This report is about a different company called Megaspeed."
    }
   ],
-  "overview": "Recent news highlights broader market drops, worries about artificial intelligence spending, and concerns over data centers and power grids."
+  "overview": "Recent news articles discuss general stock market advice, other companies like Mastercard and Netflix, and a leadership report about a different cloud computing firm called Megaspeed."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 2.318,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 42000.0,
-  "forward_pe": 7.5403514,
+  "forward_pe": 7.658668,
   "high_52w": 243.37,
   "industry": "Semiconductors",
   "long_name": "NVIDIA Corporation",
-  "low_52w": 124.5,
-  "market_cap": 3032138645504.0,
-  "pe": 13.487647,
+  "low_52w": 123.88,
+  "market_cap": 3060719943680.0,
+  "pe": 13.6981735,
   "profit_margin": 0.62535,
   "quote_type": "EQUITY",
   "revenue": 361808003072.0,

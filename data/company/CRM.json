@@ -65,128 +65,128 @@
  },
  "news": [
   {
-   "date": "2026-12-11",
-   "link": "https://www.trefis.com/stock/crm/articles/634027/down-a-third-what-could-still-derail-salesforce-stock/2026-12-11",
-   "source": "Trefis",
-   "summary": "Today's big story: Why Love The Yo-Yo Economy.",
-   "title": "Down A Third, What Could Still Derail Salesforce Stock?"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-ai-partnerships-mean-062030615.html",
-   "source": "Simply Wall St.",
-   "summary": "In early December 2026, Google Cloud and Salesforce announced Geminiforce, and Salesforce also unveiled ChatGPTforce with OpenAI, tying Salesforce, Slack, Tableau and leading AI agents directly into enterprise workflows under existing governance and security controls. The twin integrations position Salesforce as a workflow and data hub for AI agents, giving enterprises a way to run governed, multistep automation across Google Workspace, ChatGPT, Slack and Tableau without rebuilding systems...",
-   "title": "What Salesforce (CRM) AI Partnerships Mean For Shareholders"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-vs-servicenow-valuation-stock-205527195.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- On today\u2019s numbers, Salesforce Inc (CRM) is the cheaper stock on earnings and cash flow. ServiceNow Inc (NOW) is the faster grower and has the bigger rebound upside in analyst targets. Prices are from Dec 10, 2026, 3:07 PM EST. News on what drove the selloff has not been pulled, so the reason for the drops is not addressed here.",
-   "title": "Salesforce vs ServiceNow valuation: which stock offers better value now"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://www.marketbeat.com/instant-alerts/event-salesforce-bets-on-hybrid-ai-pricing-as-it-targets-63-billion-in-revenue-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "source": "MarketBeat",
-   "summary": "Salesforce (NYSE:CRM) expects a combination of traditional software subscriptions and consumption-based artificial intelligence products to support growth, Chief Operating and Financial Officer Robin Washington said at an investor conference. Washington said customers still value the predictability",
-   "title": "Salesforce Bets on Hybrid AI Pricing as It Targets $63 Billion in Revenue"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://www.tikr.com/blog/ibm-post-quantum-encryption-tech-spending-software-stocks?ref=yahoofinance&tlnk=yf-261210-j5p7hrg4",
+   "date": "2026-12-12",
+   "link": "https://www.tikr.com/blog/coupled-to-the-megatrend-software-grows-40-decoupled-10-per-a-top-vc-snowflake-is-in-salesforce-isnt?ref=yahoofinance&tlnk=yf-261212-hq5pw5mm",
    "source": "TIKR",
-   "summary": "Key TakeawaysIBM (IBM:NYSE) CEO Arvind Krishna said fixing encryption for the quantum era could take about 2% of enterprise tech spending over two years. Baird\u2019s Ted Mortonson says IT budgets grow about 4% a year, so that money will most likely come out of other software.",
-   "title": "IBM CEO: Post-Quantum Fixes Could Take \u201c2% of the Entire Enterprise Tech Spending.\u201d That\u2019s Budget Taken From Software"
+   "summary": "Key TakeawaysScale Venture Partners\u2019 Rory O\u2019Driscoll says software tied to AI grows about 40% and software that isn\u2019t grows about 10%, with Snowflake on the first side and Salesforce on the second. ServiceNow grew subscription revenue 21% and raised its AI contract target to $1.",
+   "title": "\u201cCoupled to the Megatrend,\u201d Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn\u2019t"
   },
   {
-   "date": "2026-12-10",
-   "link": "https://247wallst.com/investing/2026/12/10/salesforce-co-founder-parker-harris-just-cashed-out-25-million-of-stock/",
+   "date": "2026-12-12",
+   "link": "https://www.barchart.com/story/news/9251575/salesforce-is-now-the-cheapest-stock-in-its-peer-group-after-a-21-sell-off",
+   "source": "Barchart",
+   "summary": "Salesforce grew Q3 revenue 13% but sank on softer Q4 guidance. Here's how its multiples and growing dividend stack up against its peers, plus what analysts expect.",
+   "title": "Salesforce Is Now the Cheapest Stock in Its Peer Group After a 21% Sell-Off"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/11/arista-networks-vs-salesforce-which-tech-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Arista's data center networking and Salesforce's AI-driven CRM platform are two very different bets on the same technology boom, and the choice depends on what you want to own.",
+   "title": "Arista Networks vs. Salesforce: Which Tech Stock Is a Better Buy for 2027?"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/11/docusign-vs-sentinelone-which-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Docusign's eSignature core is branching into agreement management, while SentinelOne's AI-driven Singularity platform is taking share in cybersecurity.",
+   "title": "Docusign vs. SentinelOne: Which Stock Is a Better Buy for 2027?"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://247wallst.com/investing/2026/12/11/servicenow-dropped-nearly-40-over-3-months-this-analyst-predicts-130-gains-following-post-earnings-adjustments/",
    "source": "24/7 Wall St.",
-   "summary": "A Salesforce co-founder unloaded a huge block of shares on the same day the stock hit a five-month low. The filing's fine print on timing, and what he still owns, tells a very different story than the headline.",
-   "title": "Salesforce Co-Founder Parker Harris Just Cashed Out $25 Million of Stock"
+   "summary": "One missed earnings estimate ended a six-quarter beat streak and erased a huge chunk of ServiceNow's value. Analysts still cling to their Buy ratings, but the numbers underneath are shifting, and one upcoming report could decide who is right.",
+   "title": "ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.tikr.com/blog/servicenow-has-lost-54-in-a-year-wells-fargo-still-sees-175?ref=yahoofinance&tlnk=yf-261211-xvfv6j9r",
+   "source": "TIKR",
+   "summary": "Key TakeawaysServiceNow has lost 53% in a year, but Wells Fargo kept its Overweight rating and $175 target on Dec. 9.",
+   "title": "ServiceNow Has Lost 53% in a Year. Wells Fargo Still Sees $175"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "1abb5da159d1",
+  "digest": "6b8fa5837254",
   "items": [
    {
-    "date": "2026-12-11",
-    "link": "https://www.trefis.com/stock/crm/articles/634027/down-a-third-what-could-still-derail-salesforce-stock/2026-12-11",
-    "plain": "An article discussed what might still cause problems for Salesforce stock.",
-    "source": "Trefis",
-    "summary": "Today's big story: Why Love The Yo-Yo Economy.",
-    "tag": "neutral",
-    "title": "Down A Third, What Could Still Derail Salesforce Stock?",
-    "why": "It is an opinion piece about stock market risks."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-ai-partnerships-mean-062030615.html",
-    "plain": "Salesforce teamed up with Google Cloud and OpenAI to build artificial intelligence tools directly into its workplace software.",
-    "source": "Simply Wall St.",
-    "summary": "In early December 2026, Google Cloud and Salesforce announced Geminiforce, and Salesforce also unveiled ChatGPTforce with OpenAI, tying Salesforce, Slack, Tableau and leading AI agents directly into enterprise workflows under existing governance and security controls. The twin integrations position Salesforce as a workflow and data hub for AI agents, giving enterprises a way to run governed, multistep automation across Google Workspace, ChatGPT, Slack and Tableau without rebuilding systems...",
-    "tag": "good",
-    "title": "What Salesforce (CRM) AI Partnerships Mean For Shareholders",
-    "why": "New artificial intelligence tools make company software more useful to clients."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-vs-servicenow-valuation-stock-205527195.html",
-    "plain": "A financial comparison showed Salesforce is cheaper based on earnings compared to another company named ServiceNow.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- On today\u2019s numbers, Salesforce Inc (CRM) is the cheaper stock on earnings and cash flow. ServiceNow Inc (NOW) is the faster grower and has the bigger rebound upside in analyst targets. Prices are from Dec 10, 2026, 3:07 PM EST. News on what drove the selloff has not been pulled, so the reason for the drops is not addressed here.",
-    "tag": "neutral",
-    "title": "Salesforce vs ServiceNow valuation: which stock offers better value now",
-    "why": "Comparing stock prices does not change daily business operations."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://www.marketbeat.com/instant-alerts/event-salesforce-bets-on-hybrid-ai-pricing-as-it-targets-63-billion-in-revenue-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "Salesforce leaders told investors they plan to reach sixty three billion dollars in revenue using software subscriptions and artificial intelligence.",
-    "source": "MarketBeat",
-    "summary": "Salesforce (NYSE:CRM) expects a combination of traditional software subscriptions and consumption-based artificial intelligence products to support growth, Chief Operating and Financial Officer Robin Washington said at an investor conference. Washington said customers still value the predictability",
-    "tag": "good",
-    "title": "Salesforce Bets on Hybrid AI Pricing as It Targets $63 Billion in Revenue",
-    "why": "Setting clear revenue targets shows confidence in future sales growth."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://www.tikr.com/blog/ibm-post-quantum-encryption-tech-spending-software-stocks?ref=yahoofinance&tlnk=yf-261210-j5p7hrg4",
-    "plain": "An industry report suggested that future technology security updates might take money away from existing software budgets.",
+    "date": "2026-12-12",
+    "link": "https://www.tikr.com/blog/coupled-to-the-megatrend-software-grows-40-decoupled-10-per-a-top-vc-snowflake-is-in-salesforce-isnt?ref=yahoofinance&tlnk=yf-261212-hq5pw5mm",
+    "plain": "An expert says software connected to artificial intelligence grows fast at 40 percent, while other software grows slowly, placing Salesforce in the slower group.",
     "source": "TIKR",
-    "summary": "Key TakeawaysIBM (IBM:NYSE) CEO Arvind Krishna said fixing encryption for the quantum era could take about 2% of enterprise tech spending over two years. Baird\u2019s Ted Mortonson says IT budgets grow about 4% a year, so that money will most likely come out of other software.",
+    "summary": "Key TakeawaysScale Venture Partners\u2019 Rory O\u2019Driscoll says software tied to AI grows about 40% and software that isn\u2019t grows about 10%, with Snowflake on the first side and Salesforce on the second. ServiceNow grew subscription revenue 21% and raised its AI contract target to $1.",
     "tag": "bad",
-    "title": "IBM CEO: Post-Quantum Fixes Could Take \u201c2% of the Entire Enterprise Tech Spending.\u201d That\u2019s Budget Taken From Software",
-    "why": "Reduced spending on software could lower customer purchases."
+    "title": "\u201cCoupled to the Megatrend,\u201d Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn\u2019t",
+    "why": "It shows Salesforce is falling behind on the artificial intelligence trend."
    },
    {
-    "date": "2026-12-10",
-    "link": "https://247wallst.com/investing/2026/12/10/salesforce-co-founder-parker-harris-just-cashed-out-25-million-of-stock/",
-    "plain": "A Salesforce co founder sold twenty five million dollars worth of his company shares.",
-    "source": "24/7 Wall St.",
-    "summary": "A Salesforce co-founder unloaded a huge block of shares on the same day the stock hit a five-month low. The filing's fine print on timing, and what he still owns, tells a very different story than the headline.",
+    "date": "2026-12-12",
+    "link": "https://www.barchart.com/story/news/9251575/salesforce-is-now-the-cheapest-stock-in-its-peer-group-after-a-21-sell-off",
+    "plain": "Salesforce grew its total money taken in by 13 percent, but its shares fell after it gave lower expectations for the upcoming quarter.",
+    "source": "Barchart",
+    "summary": "Salesforce grew Q3 revenue 13% but sank on softer Q4 guidance. Here's how its multiples and growing dividend stack up against its peers, plus what analysts expect.",
+    "tag": "mixed",
+    "title": "Salesforce Is Now the Cheapest Stock in Its Peer Group After a 21% Sell-Off",
+    "why": "Growing business is good, but lowering future expectations worries people."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/11/arista-networks-vs-salesforce-which-tech-stock-is-a-better-buy-for-2027/",
+    "plain": "Articles compare Salesforce and other tech companies as different ways to bet on the technology boom.",
+    "source": "Motley Fool",
+    "summary": "Arista's data center networking and Salesforce's AI-driven CRM platform are two very different bets on the same technology boom, and the choice depends on what you want to own.",
     "tag": "neutral",
-    "title": "Salesforce Co-Founder Parker Harris Just Cashed Out $25 Million of Stock",
-    "why": "Personal stock sales do not directly impact daily business operations."
+    "title": "Arista Networks vs. Salesforce: Which Tech Stock Is a Better Buy for 2027?",
+    "why": "It is just a comparison article with no new business facts."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/11/docusign-vs-sentinelone-which-stock-is-a-better-buy-for-2027/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Docusign's eSignature core is branching into agreement management, while SentinelOne's AI-driven Singularity platform is taking share in cybersecurity.",
+    "tag": "neutral",
+    "title": "Docusign vs. SentinelOne: Which Stock Is a Better Buy for 2027?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://247wallst.com/investing/2026/12/11/servicenow-dropped-nearly-40-over-3-months-this-analyst-predicts-130-gains-following-post-earnings-adjustments/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "One missed earnings estimate ended a six-quarter beat streak and erased a huge chunk of ServiceNow's value. Analysts still cling to their Buy ratings, but the numbers underneath are shifting, and one upcoming report could decide who is right.",
+    "tag": "good",
+    "title": "ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments",
+    "why": ""
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.tikr.com/blog/servicenow-has-lost-54-in-a-year-wells-fargo-still-sees-175?ref=yahoofinance&tlnk=yf-261211-xvfv6j9r",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysServiceNow has lost 53% in a year, but Wells Fargo kept its Overweight rating and $175 target on Dec. 9.",
+    "tag": "neutral",
+    "title": "ServiceNow Has Lost 53% in a Year. Wells Fargo Still Sees $175",
+    "why": ""
    }
   ],
-  "overview": "Salesforce launched new artificial intelligence partnerships and shared long term revenue goals, while executives sold shares."
+  "overview": "Salesforce is facing questions about whether its products are tied enough to the artificial intelligence boom compared to other software makers."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 1.271,
   "city": "San Francisco",
   "country": "United States",
   "employees": 83334.0,
-  "forward_pe": 10.567278,
+  "forward_pe": 10.26352,
   "high_52w": 269.11,
   "industry": "Software - Application",
   "long_name": "Salesforce, Inc.",
   "low_52w": 146.32,
-  "market_cap": 134858317824.0,
-  "pe": 14.835377,
+  "market_cap": 130981806080.0,
+  "pe": 14.408932,
   "profit_margin": 0.21209998,
   "quote_type": "EQUITY",
   "revenue": 45309001728.0,

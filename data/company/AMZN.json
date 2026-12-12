@@ -21,128 +21,128 @@
  },
  "news": [
   {
-   "date": "2026-12-11",
-   "link": "https://www.trefis.com/stock/spy/articles/633812/why-love-the-yo-yo-economy/2026-12-11",
-   "source": "Trefis",
-   "summary": "The market's yo-yo is the deal. Nvidia halved seven times since 1999 and still turned $1,000 into about $3.3 million, and Amazon fell 94% and turned $1,000 into $2.9 million. In our view, what matters is how low a fall goes, and for how long.",
-   "title": "Why Love The Yo-Yo Economy?"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11",
-   "source": "Trefis",
-   "summary": "For questions about this article or underlying research, email help@trefis.com.",
-   "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.fool.com/investing/2026/12/11/amazon-wants-to-challenge-nvidia-with-its-ai-chip-is-this-a-winning-strategy/",
-   "source": "Motley Fool",
-   "summary": "Amazon's rapidly growing chip business is encouraging, but what ultimately matters to shareholders is the financial value it creates.",
-   "title": "Amazon Wants to Challenge Nvidia With Its AI Chip. Is This a Winning Strategy?"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-   "source": "Benzinga Private Markets",
-   "summary": "Nvidia Corp. (NASDAQ:NVDA) and Microsoft Corp. (NASDAQ:MSFT) are reportedly coordinating a private lobbying campaign against potential restrictions on open-weight AI models. Nvidia chief lobbyist Bruce Andrews and Microsoft government affairs lead Fred Humphries convened dozens of technology lobbyists during a...",
-   "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington\u2019s Potential Open-Weight AI Crackdown: \u2018Too Much Money on the Line\u2019"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.tikr.com/blog/amazons-anthropic-stake-sat-at-238-7-billion-on-sept-30-303-million-shares-hitting-the-market-will-test-it?ref=yahoofinance&tlnk=yf-261211-3mqqcqcg",
+   "date": "2026-12-12",
+   "link": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
    "source": "TIKR",
-   "summary": "Key TakeawaysAbout 303 million Anthropic shares become eligible for sale on Dec. 15, the first of several insider unlocks through February.",
-   "title": "Amazon\u2019s Anthropic Stake Sat at $238.7 Billion on Sept. 30. 303 Million Shares Hitting the Market Will Test It"
+   "summary": "Key TakeawaysThe Verge\u2019s Nilay Patel said OpenAI, Anthropic and Google have a data network effect, where their products improve as usage grows. Alphabet has the usage, the cash and a stake in Anthropic, but open-weight models on Bedrock make switching easy.",
+   "title": "Opinion: OpenAI, Anthropic and Google Have \u201ca Data Network Effect,\u201d per Nilay Patel. Alphabet\u2019s Lead Gets Harder to Catch"
   },
   {
-   "date": "2026-12-11",
-   "link": "https://www.tikr.com/blog/nvidias-edge-wont-be-software-anymore-says-awss-ceo-cudas-moat-is-fading?ref=yahoofinance&tlnk=yf-261211-wc3374gq",
+   "date": "2026-12-12",
+   "link": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g",
    "source": "TIKR",
-   "summary": "Key TakeawaysAWS\u2019s CEO said Nvidia\u2019s edge will have to be \u201cexecution and great chips,\u201d not software. If AI code moves between chips in weeks, Nvidia\u2019s 75% gross margin is most at risk.",
-   "title": "Nvidia\u2019s Edge \u201cWon\u2019t Be Software Anymore,\u201d Says AWS\u2019s CEO. CUDA\u2019s Moat Is Fading"
+   "summary": "Key TakeawaysNvidia is down about 47% from its high, and Piper Sandler\u2019s Michael Kantrowitz was introduced on CNBC as saying the AI trade\u2019s best days are behind it. Much of that pessimism is already in the price, since Nvidia trades at 8.",
+   "title": "Opinion: \u201cThe Best Days of the AI Trade Are Now in the Rearview Mirror.\u201d Nvidia Holders, Brace Yourselves"
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://finance.yahoo.com/energy/articles/amazon-backed-x-energy-eager-080700712.html",
+   "source": "Fortune",
+   "summary": "X-energy aims to build the next wave of nuclear from Texas to Washington and even in England.",
+   "title": "Amazon-backed X-energy is eager to build its first next-gen nuclear plant\u2014and it would go next to a Texas petrochemical complex"
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI",
+   "source": "Stocktwits",
+   "summary": "During an interview with CNBC, Ives said concerns around Nvidia, financing challenges and the pullback in data center projects have created a volatile environment for AI stocks.",
+   "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks"
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://247wallst.com/investing/2026/12/11/mackenzie-scott-vowed-to-give-until-the-safe-is-empty-as-she-divorced-jeff-bezos-26-billion-later-she-still-has-27-billion-heres-what-her-pace-would-have-done-to-a-67-ye/",
+   "source": "24/7 Wall St.",
+   "summary": "MacKenzie Scott has given $26 billion since her 2019 divorce and Forbes still puts her fortune near $27 billion. Her pace, tried on a retiree\u2019s $1 million from 2019 and from 2000.",
+   "title": "MacKenzie Scott Vowed to Give \u2018Until the Safe Is Empty\u2019 as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here\u2019s What Her Pace Would Have Done to a 67-Year-Old\u2019s $1 Million"
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html",
+   "source": "Insider Monkey",
+   "summary": "Shopify Inc. (NASDAQ:SHOP) is one of the 10 Stocks Showing Resilience in a Weak Market. Shopify grew its share price by 10.31 percent on Friday to close at $161.28 apiece after being named as one of JPMorgan\u2019s top picks for 2027, supported by Meta\u2019s ongoing global rollout of its AI agent Muse. JPMorgan on Friday [\u2026]",
+   "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "77add419fd33",
+  "digest": "bd2f799884b6",
   "items": [
    {
-    "date": "2026-12-11",
-    "link": "https://www.trefis.com/stock/spy/articles/633812/why-love-the-yo-yo-economy/2026-12-11",
-    "plain": "Amazon stock fell sharply in the past, but grew much larger over the long term.",
-    "source": "Trefis",
-    "summary": "The market's yo-yo is the deal. Nvidia halved seven times since 1999 and still turned $1,000 into about $3.3 million, and Amazon fell 94% and turned $1,000 into $2.9 million. In our view, what matters is how low a fall goes, and for how long.",
-    "tag": "neutral",
-    "title": "Why Love The Yo-Yo Economy?",
-    "why": "It is a historical observation about stock price changes."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11",
-    "plain": "A cloud builder paused its work, causing another company's stock to fall.",
-    "source": "Trefis",
-    "summary": "For questions about this article or underlying research, email help@trefis.com.",
-    "tag": "neutral",
-    "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?",
-    "why": "The text only mentions an email contact address for questions."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.fool.com/investing/2026/12/11/amazon-wants-to-challenge-nvidia-with-its-ai-chip-is-this-a-winning-strategy/",
-    "plain": "Amazon is growing its own chip business to compete with Nvidia.",
-    "source": "Motley Fool",
-    "summary": "Amazon's rapidly growing chip business is encouraging, but what ultimately matters to shareholders is the financial value it creates.",
-    "tag": "good",
-    "title": "Amazon Wants to Challenge Nvidia With Its AI Chip. Is This a Winning Strategy?",
-    "why": "Expanding into making custom chips creates a new product line."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-    "plain": "Big technology companies are lobbying against potential rules on artificial intelligence models.",
-    "source": "Benzinga Private Markets",
-    "summary": "Nvidia Corp. (NASDAQ:NVDA) and Microsoft Corp. (NASDAQ:MSFT) are reportedly coordinating a private lobbying campaign against potential restrictions on open-weight AI models. Nvidia chief lobbyist Bruce Andrews and Microsoft government affairs lead Fred Humphries convened dozens of technology lobbyists during a...",
-    "tag": "neutral",
-    "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington\u2019s Potential Open-Weight AI Crackdown: \u2018Too Much Money on the Line\u2019",
-    "why": "It describes political lobbying efforts rather than direct business operations."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.tikr.com/blog/amazons-anthropic-stake-sat-at-238-7-billion-on-sept-30-303-million-shares-hitting-the-market-will-test-it?ref=yahoofinance&tlnk=yf-261211-3mqqcqcg",
-    "plain": "Millions of shares in artificial intelligence startup Anthropic are becoming eligible to be sold.",
+    "date": "2026-12-12",
+    "link": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
+    "plain": "Experts say Google, OpenAI, and Anthropic get better with more users, but open models on Amazon Bedrock make switching easy for customers.",
     "source": "TIKR",
-    "summary": "Key TakeawaysAbout 303 million Anthropic shares become eligible for sale on Dec. 15, the first of several insider unlocks through February.",
-    "tag": "neutral",
-    "title": "Amazon\u2019s Anthropic Stake Sat at $238.7 Billion on Sept. 30. 303 Million Shares Hitting the Market Will Test It",
-    "why": "It discusses share availability rather than operational business changes."
+    "summary": "Key TakeawaysThe Verge\u2019s Nilay Patel said OpenAI, Anthropic and Google have a data network effect, where their products improve as usage grows. Alphabet has the usage, the cash and a stake in Anthropic, but open-weight models on Bedrock make switching easy.",
+    "tag": "mixed",
+    "title": "Opinion: OpenAI, Anthropic and Google Have \u201ca Data Network Effect,\u201d per Nilay Patel. Alphabet\u2019s Lead Gets Harder to Catch",
+    "why": "More usage helps rivals, but Amazon offers easy switching on its cloud."
    },
    {
-    "date": "2026-12-11",
-    "link": "https://www.tikr.com/blog/nvidias-edge-wont-be-software-anymore-says-awss-ceo-cudas-moat-is-fading?ref=yahoofinance&tlnk=yf-261211-wc3374gq",
-    "plain": "Amazon cloud computing leadership says rival Nvidia will rely more on chips and less on software.",
+    "date": "2026-12-12",
+    "link": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g",
+    "plain": "An expert stated that the best days of the artificial intelligence stock trade are now behind us, with Nvidia dropping from its high.",
     "source": "TIKR",
-    "summary": "Key TakeawaysAWS\u2019s CEO said Nvidia\u2019s edge will have to be \u201cexecution and great chips,\u201d not software. If AI code moves between chips in weeks, Nvidia\u2019s 75% gross margin is most at risk.",
+    "summary": "Key TakeawaysNvidia is down about 47% from its high, and Piper Sandler\u2019s Michael Kantrowitz was introduced on CNBC as saying the AI trade\u2019s best days are behind it. Much of that pessimism is already in the price, since Nvidia trades at 8.",
+    "tag": "neutral",
+    "title": "Opinion: \u201cThe Best Days of the AI Trade Are Now in the Rearview Mirror.\u201d Nvidia Holders, Brace Yourselves",
+    "why": "It is an opinion about broader market trends rather than Amazon specifically."
+   },
+   {
+    "date": "2026-12-12",
+    "link": "https://finance.yahoo.com/energy/articles/amazon-backed-x-energy-eager-080700712.html",
+    "plain": "Amazon-backed X-energy wants to build its first next-generation nuclear power plant next to a petrochemical complex in Texas.",
+    "source": "Fortune",
+    "summary": "X-energy aims to build the next wave of nuclear from Texas to Washington and even in England.",
     "tag": "good",
-    "title": "Nvidia\u2019s Edge \u201cWon\u2019t Be Software Anymore,\u201d Says AWS\u2019s CEO. CUDA\u2019s Moat Is Fading",
-    "why": "Weaken rival software advantage helps Amazon promote its own chips."
+    "title": "Amazon-backed X-energy is eager to build its first next-gen nuclear plant\u2014and it would go next to a Texas petrochemical complex",
+    "why": "It supports clean energy development for the company's projects."
+   },
+   {
+    "date": "2026-12-12",
+    "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI",
+    "plain": "An analyst named Amazon as an artificial intelligence winner for 2027, noting that worries about Nvidia create a volatile market.",
+    "source": "Stocktwits",
+    "summary": "During an interview with CNBC, Ives said concerns around Nvidia, financing challenges and the pullback in data center projects have created a volatile environment for AI stocks.",
+    "tag": "good",
+    "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+    "why": "An analyst picked the company as a top artificial intelligence winner."
+   },
+   {
+    "date": "2026-12-12",
+    "link": "https://247wallst.com/investing/2026/12/11/mackenzie-scott-vowed-to-give-until-the-safe-is-empty-as-she-divorced-jeff-bezos-26-billion-later-she-still-has-27-billion-heres-what-her-pace-would-have-done-to-a-67-ye/",
+    "plain": "MacKenzie Scott has given away twenty-six billion dollars since her divorce from Amazon founder Jeff Bezos and still has twenty-seven billion left.",
+    "source": "24/7 Wall St.",
+    "summary": "MacKenzie Scott has given $26 billion since her 2019 divorce and Forbes still puts her fortune near $27 billion. Her pace, tried on a retiree\u2019s $1 million from 2019 and from 2000.",
+    "tag": "neutral",
+    "title": "MacKenzie Scott Vowed to Give \u2018Until the Safe Is Empty\u2019 as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here\u2019s What Her Pace Would Have Done to a 67-Year-Old\u2019s $1 Million",
+    "why": "This is personal wealth news that does not impact business operations."
+   },
+   {
+    "date": "2026-12-12",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html",
+    "plain": "Shopify grew its share price after being named a top pick for 2027 and benefiting from a new artificial intelligence agent rollout.",
+    "source": "Insider Monkey",
+    "summary": "Shopify Inc. (NASDAQ:SHOP) is one of the 10 Stocks Showing Resilience in a Weak Market. Shopify grew its share price by 10.31 percent on Friday to close at $161.28 apiece after being named as one of JPMorgan\u2019s top picks for 2027, supported by Meta\u2019s ongoing global rollout of its AI agent Muse. JPMorgan on Friday [\u2026]",
+    "tag": "neutral",
+    "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
+    "why": "This news is about Shopify and does not directly involve Amazon."
    }
   ],
-  "overview": "Amazon is building its own computer chips for artificial intelligence, and its cloud computing leader thinks rival Nvidia is losing its software advantage."
+  "overview": "Amazon is connected to nuclear power plant plans and faces discussion on artificial intelligence competition. Meanwhile, experts share opinions on tech stocks and past wealth."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 1.46,
   "city": "Seattle",
   "country": "United States",
   "employees": 1638000.0,
-  "forward_pe": 22.85994,
+  "forward_pe": 23.08864,
   "high_52w": 287.2,
   "industry": "Internet Retail",
   "long_name": "Amazon.com, Inc.",
   "low_52w": 196.0,
-  "market_cap": 2702095155200.0,
-  "pe": 19.879873,
+  "market_cap": 2729127968768.0,
+  "pe": 20.07876,
   "profit_margin": 0.16900998,
   "quote_type": "EQUITY",
   "revenue": 797455024128.0,

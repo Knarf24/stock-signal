@@ -22,126 +22,126 @@
  "news": [
   {
    "date": "2026-12-11",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-10-q-filing-with-no-retrospective-change-strong-broadcom-report-soothed-ai-investors-this-week/cN5858CR9yb",
-   "source": "Stocktwits",
-   "summary": "Nvidia kept its previously reported figures intact, according to the 10-Q filed after a delay on Wednesday, providing some relief to investors.",
-   "title": "Nvidia\u2019s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week"
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-week-194120724.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- The Federal Reserve\u2019s final meeting of 2026 delivered a rate hike and a hawkish signal for next year, weighing on bank stocks and impacting the AI trade.",
+   "title": "Investing.com\u2019s stocks of the week"
   },
   {
    "date": "2026-12-11",
-   "link": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-roblox-and-ulta-win-analysts-while-birkenstock-adobe-and-uber-face-doubts/cN582AvR9yG",
-   "source": "Stocktwits",
-   "summary": "Analysts highlighted AI opportunities, slowing growth, weak outlooks and competitive threats.",
-   "title": "Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-stock-faces-q4-231941343.html",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-stock-may-bargain-191433415.html",
    "source": "Simply Wall St.",
-   "summary": "Adobe just reported Q4 2026 results with earnings per share of US$4.82 on revenue of US$6.87b, and the first swing in judgment came fast. The stock slipped about 2% on Thursday, extending a three month slide. Yet the real story sits in the firm\u2019s earnings power, with trailing 12 month EPS at US$18.28 and net profit margins recently described at 27.4%. What you are seeing today is a sentiment reckoning. Short term traders are reacting to slowing growth and guidance noise, while the underlying...",
-   "title": "Adobe (ADBE) Stock Faces Q4 Results Reckoning On Slower ARR Growth"
+   "summary": "Adobe has seen its share price fall hard over the past few years, and the drop has pushed investors to focus more squarely on what the business actually earns. With the stock now resetting after a long slide and fresh questions around artificial intelligence and future growth, the open issue is whether today\u2019s valuation still lines up with Adobe\u2019s earnings power. Over the past 3 years the stock is down 65.1%, which puts the entire move under the spotlight and raises the question of whether...",
+   "title": "Adobe (ADBE) Stock May Be A Bargain After Slower 2027 Growth Outlook"
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.barrons.com/articles/adobe-ai-boring-value-stock-99237a7e?siteid=yhoof2&yptr=yahoo",
    "source": "Barrons.com",
    "summary": "It\u2019s time the software maker thought of itself less as high-growth tech company and more like a railroad.",
-   "title": "Adobe\u2019s AI-Survival Strategy: Become a Boring Value Stock"
+   "title": "Adobe Is Down 70% From Its Peak. How It Can Defeat AI."
   },
   {
-   "date": "2026-12-10",
-   "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/stocks-to-watch-broadcom-adobe-nvidia-qLPXzXI4lavU0HHzo32E?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "\u2197\ufe0f Broadcom (AVGO): In a falling market today, Broadcom is one exception.",
-   "title": "Stocks to Watch Recap: Broadcom, Adobe, Nvidia"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://www.fool.com/investing/2026/12/10/adobes-beat-hides-a-much-bigger-problem/",
+   "date": "2026-12-11",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/11/adobe-vs-ibm-which-tech-stock-is-a-better-buy-for-2027/",
    "source": "Motley Fool",
-   "summary": "AI is helping Adobe build a larger, stickier enterprise platform, but the incoming AI competition is also flattening growth in the flagship Creative Cloud franchise.",
-   "title": "Adobe's Beat Hides a Much Bigger Problem"
+   "summary": "Adobe's revenue rose about 12% with a 27% net margin, while International Business Machines brings in $69.9 billion across 175 countries, so which one fits your 2027 plan?",
+   "title": "Adobe vs. IBM: Which Tech Stock Is a Better Buy for 2027?"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/11/dick-s-sporting-goods-vs-shopify-one-stock-stands-out-as-the-better-buy/",
+   "source": "Motley Fool",
+   "summary": "Dick's Sporting Goods leans on its brick-and-mortar stores and loyalty program, while Shopify's software serves merchants in 175 countries.",
+   "title": "Dick's Sporting Goods vs. Shopify: One Stock Stands Out as the Better Buy"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://www.tikr.com/blog/adobe-is-the-poster-child-of-ai-disruption-as-software-sinks-per-cnbcs-oliver-renick-salesforce-wears-the-same-label?ref=yahoofinance&tlnk=yf-261211-hqq77xgh",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAdobe expects roughly flat Creativity subscription revenue and about 3% ARR growth in fiscal 2027, and its stock fell 2% today. The guidance is the first hard sign that AI-disruption fears are showing up in Adobe\u2019s sales.",
+   "title": "Adobe Is \u201cthe Poster Child of AI Disruption\u201d as Software Sinks, per CNBC\u2019s Oliver Renick. Salesforce Wears the Same Label"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9e9e35508beb",
+  "digest": "6bfebb9a18be",
   "items": [
    {
     "date": "2026-12-11",
-    "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-10-q-filing-with-no-retrospective-change-strong-broadcom-report-soothed-ai-investors-this-week/cN5858CR9yb",
-    "plain": "Nvidia filed its official financial report without changing past numbers, which helped calm investors worried about artificial intelligence markets.",
-    "source": "Stocktwits",
-    "summary": "Nvidia kept its previously reported figures intact, according to the 10-Q filed after a delay on Wednesday, providing some relief to investors.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-week-194120724.html",
+    "plain": "The central bank raised interest rates and signaled more hikes, which impacted the artificial intelligence market.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- The Federal Reserve\u2019s final meeting of 2026 delivered a rate hike and a hawkish signal for next year, weighing on bank stocks and impacting the AI trade.",
     "tag": "neutral",
-    "title": "Nvidia\u2019s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week",
-    "why": "It is about market calm rather than Adobe directly."
+    "title": "Investing.com\u2019s stocks of the week",
+    "why": "Interest rate changes affect the broader market."
    },
    {
     "date": "2026-12-11",
-    "link": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-roblox-and-ulta-win-analysts-while-birkenstock-adobe-and-uber-face-doubts/cN582AvR9yG",
-    "plain": "Financial analysts raised doubts about Adobe due to slowing growth, weak outlooks, and competition.",
-    "source": "Stocktwits",
-    "summary": "Analysts highlighted AI opportunities, slowing growth, weak outlooks and competitive threats.",
-    "tag": "bad",
-    "title": "Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts",
-    "why": "Doubts from experts can hurt the company's reputation."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-stock-faces-q4-231941343.html",
-    "plain": "Adobe reported fourth quarter financial results with billions in revenue and steady profit margins, though experts focused on slower growth.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-stock-may-bargain-191433415.html",
+    "plain": "Adobe shares fell over the past few years, raising questions about whether its earnings match its price.",
     "source": "Simply Wall St.",
-    "summary": "Adobe just reported Q4 2026 results with earnings per share of US$4.82 on revenue of US$6.87b, and the first swing in judgment came fast. The stock slipped about 2% on Thursday, extending a three month slide. Yet the real story sits in the firm\u2019s earnings power, with trailing 12 month EPS at US$18.28 and net profit margins recently described at 27.4%. What you are seeing today is a sentiment reckoning. Short term traders are reacting to slowing growth and guidance noise, while the underlying...",
+    "summary": "Adobe has seen its share price fall hard over the past few years, and the drop has pushed investors to focus more squarely on what the business actually earns. With the stock now resetting after a long slide and fresh questions around artificial intelligence and future growth, the open issue is whether today\u2019s valuation still lines up with Adobe\u2019s earnings power. Over the past 3 years the stock is down 65.1%, which puts the entire move under the spotlight and raises the question of whether...",
     "tag": "mixed",
-    "title": "Adobe (ADBE) Stock Faces Q4 Results Reckoning On Slower ARR Growth",
-    "why": "High revenue is good, but slower growth is concerning."
+    "title": "Adobe (ADBE) Stock May Be A Bargain After Slower 2027 Growth Outlook",
+    "why": "Lower share prices reflect growth questions."
    },
    {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "link": "https://www.barrons.com/articles/adobe-ai-boring-value-stock-99237a7e?siteid=yhoof2&yptr=yahoo",
-    "plain": "A report suggested that Adobe should act less like a fast-growing technology company and more like a steady, stable business.",
+    "plain": "Adobe stock dropped 70 percent from its highest point, and reports suggest it should act more like a utility.",
     "source": "Barrons.com",
     "summary": "It\u2019s time the software maker thought of itself less as high-growth tech company and more like a railroad.",
-    "tag": "neutral",
-    "title": "Adobe\u2019s AI-Survival Strategy: Become a Boring Value Stock",
-    "why": "It is an opinion piece about corporate strategy."
+    "tag": "bad",
+    "title": "Adobe Is Down 70% From Its Peak. How It Can Defeat AI.",
+    "why": "A steep price drop shows investor concern."
    },
    {
-    "date": "2026-12-10",
-    "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/stocks-to-watch-broadcom-adobe-nvidia-qLPXzXI4lavU0HHzo32E?siteid=yhoof2&yptr=yahoo",
-    "plain": "Broadcom was highlighted as an exception in a falling stock market.",
-    "source": "The Wall Street Journal",
-    "summary": "\u2197\ufe0f Broadcom (AVGO): In a falling market today, Broadcom is one exception.",
-    "tag": "neutral",
-    "title": "Stocks to Watch Recap: Broadcom, Adobe, Nvidia",
-    "why": "This is about Broadcom, not Adobe's business."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://www.fool.com/investing/2026/12/10/adobes-beat-hides-a-much-bigger-problem/",
-    "plain": "Artificial intelligence tools are helping Adobe improve some platforms, but new competition is slowing growth in its main creative software.",
+    "date": "2026-12-11",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/11/adobe-vs-ibm-which-tech-stock-is-a-better-buy-for-2027/",
+    "plain": "Adobe reported revenue grew about 12 percent with a 27 percent net profit margin.",
     "source": "Motley Fool",
-    "summary": "AI is helping Adobe build a larger, stickier enterprise platform, but the incoming AI competition is also flattening growth in the flagship Creative Cloud franchise.",
-    "tag": "mixed",
-    "title": "Adobe's Beat Hides a Much Bigger Problem",
-    "why": "New tools help, but slower core growth hurts business."
+    "summary": "Adobe's revenue rose about 12% with a 27% net margin, while International Business Machines brings in $69.9 billion across 175 countries, so which one fits your 2027 plan?",
+    "tag": "good",
+    "title": "Adobe vs. IBM: Which Tech Stock Is a Better Buy for 2027?",
+    "why": "Growing revenue and profit margins show strong business results."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/11/dick-s-sporting-goods-vs-shopify-one-stock-stands-out-as-the-better-buy/",
+    "plain": "A comparison article looked at Shopify and Dick's Sporting Goods, focusing on stores and software.",
+    "source": "Motley Fool",
+    "summary": "Dick's Sporting Goods leans on its brick-and-mortar stores and loyalty program, while Shopify's software serves merchants in 175 countries.",
+    "tag": "neutral",
+    "title": "Dick's Sporting Goods vs. Shopify: One Stock Stands Out as the Better Buy",
+    "why": "This article does not focus on Adobe."
+   },
+   {
+    "date": "2026-12-11",
+    "link": "https://www.tikr.com/blog/adobe-is-the-poster-child-of-ai-disruption-as-software-sinks-per-cnbcs-oliver-renick-salesforce-wears-the-same-label?ref=yahoofinance&tlnk=yf-261211-hqq77xgh",
+    "plain": "Adobe expects flat creativity subscription revenue for 2027, confirming fears that artificial intelligence is hurting sales.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAdobe expects roughly flat Creativity subscription revenue and about 3% ARR growth in fiscal 2027, and its stock fell 2% today. The guidance is the first hard sign that AI-disruption fears are showing up in Adobe\u2019s sales.",
+    "tag": "bad",
+    "title": "Adobe Is \u201cthe Poster Child of AI Disruption\u201d as Software Sinks, per CNBC\u2019s Oliver Renick. Salesforce Wears the Same Label",
+    "why": "Flat sales show that artificial intelligence is slowing growth."
    }
   ],
-  "overview": "Adobe recently reported fourth quarter earnings and revenue, but is facing questions from experts about slowing growth and increased competition in artificial intelligence."
+  "overview": "Adobe is facing slow future growth forecasts and fears that artificial intelligence could disrupt its core software business."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 1.394,
   "city": "San Jose",
   "country": "United States",
-  "forward_pe": 6.60918,
-  "high_52w": 362.71,
+  "forward_pe": 6.732117,
+  "high_52w": 359.67,
   "industry": "Software - Application",
   "long_name": "Adobe Inc.",
   "low_52w": 190.12,
-  "market_cap": 79402639360.0,
-  "pe": 11.166666,
+  "market_cap": 80910786560.0,
+  "pe": 11.378762,
   "profit_margin": 0.27374,
   "quote_type": "EQUITY",
   "revenue": 26641999872.0,

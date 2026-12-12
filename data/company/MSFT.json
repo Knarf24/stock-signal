@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-11",
-   "link": "https://www.tikr.com/blog/ai-could-see-a-lot-of-failure-in-the-sector-probably-up-to-coreweave-without-systemic-damage-per-cnbcs-peterson?ref=yahoofinance&tlnk=yf-261211-w84w26cp",
+   "date": "2026-12-12",
+   "link": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
    "source": "TIKR",
-   "summary": "Key TakeawaysCNBC\u2019s Matt Peterson said AI could see failures as big as CoreWeave without broad damage to the economy. If he\u2019s right, a failed neocloud\u2019s shareholders take the loss.",
-   "title": "AI Could See \u201ca Lot of Failure in the Sector, Probably Up to CoreWeave,\u201d Without Systemic Damage, per CNBC\u2019s Peterson"
+   "summary": "Key TakeawaysThe Verge\u2019s Nilay Patel said OpenAI, Anthropic and Google have a data network effect, where their products improve as usage grows. Alphabet has the usage, the cash and a stake in Anthropic, but open-weight models on Bedrock make switching easy.",
+   "title": "Opinion: OpenAI, Anthropic and Google Have \u201ca Data Network Effect,\u201d per Nilay Patel. Alphabet\u2019s Lead Gets Harder to Catch"
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/?utm_source=yahoo&utm_medium=syndication",
+   "source": "BeInCrypto",
+   "summary": "Brian Armstrong says AI will pick crypto as money. Coinbase's AI agents pay in USDC, a dollar token that earns Coinbase millions.",
+   "title": "Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data"
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI",
+   "source": "Stocktwits",
+   "summary": "During an interview with CNBC, Ives said concerns around Nvidia, financing challenges and the pullback in data center projects have created a volatile environment for AI stocks.",
+   "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks"
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/11/c3-ai-vs-uipath-which-artificial-intelligence-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Both pitch AI to large enterprises, but one has swung to profitability while the other still burns cash.",
+   "title": "C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027?"
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://www.thestreet.com/investing/nvidia-backed-nscale-anthropic-site-stalls",
+   "source": "TheStreet",
+   "summary": "Nscale\u2019s two retreats landed on the same day. The customer watching most closely can walk away if the timing slips.",
+   "title": "A Nvidia-backed firm's stalled $1.65B deal to save a data center site"
   },
   {
    "date": "2026-12-11",
-   "link": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11",
-   "source": "Trefis",
-   "summary": "For questions about this article or underlying research, email help@trefis.com.",
-   "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-alert-microsoft-scrambles-105411692.html",
-   "source": "GuruFocus.com",
-   "summary": "Microsoft Warns Businesses to Patch Internet-Facing Servers Immediately",
-   "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-   "source": "Benzinga Private Markets",
-   "summary": "Nvidia Corp. (NASDAQ:NVDA) and Microsoft Corp. (NASDAQ:MSFT) are reportedly coordinating a private lobbying campaign against potential restrictions on open-weight AI models. Nvidia chief lobbyist Bruce Andrews and Microsoft government affairs lead Fred Humphries convened dozens of technology lobbyists during a...",
-   "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington\u2019s Potential Open-Weight AI Crackdown: \u2018Too Much Money on the Line\u2019"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html",
-   "source": "AFP",
-   "summary": "Technology led sharp losses across Asian markets on Friday as investors once again questioned the outlook for the AI buildout, while contemplating more US interest rate hikes in the new year.Investors were also contemplating the prospect of more rate hikes after key data showed consumer price inflation remained well above the Fed's two percent target.",
-   "title": "Tech leads fresh rout across Asian markets as AI fears grow"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/google-workspace-backup-altering-investment-062343291.html",
-   "source": "Simply Wall St.",
-   "summary": "N-able, Inc. has made Cove Data Protection for Google Workspace generally available, allowing managed service providers and IT teams to protect Gmail, Drive, Calendar, and Contacts from a single cloud-native backup dashboard alongside Microsoft 365, servers, and workstations. The launch gives N-able a broader data protection footprint across major productivity suites and endpoints. This can matter for shifting more recurring revenue toward security operations and backup services that...",
-   "title": "Is Google Workspace Backup Altering The Investment Case For N-able (NABL)?"
+   "link": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html",
+   "source": "Yahoo Finance",
+   "summary": "Gadgets prices are higher this holiday shopping season thanks to AI.",
+   "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "4bac852dc380",
+  "digest": "06ff67daaf05",
   "items": [
    {
-    "date": "2026-12-11",
-    "link": "https://www.tikr.com/blog/ai-could-see-a-lot-of-failure-in-the-sector-probably-up-to-coreweave-without-systemic-damage-per-cnbcs-peterson?ref=yahoofinance&tlnk=yf-261211-w84w26cp",
-    "plain": "A finance expert stated that artificial intelligence could face major failures by companies like CoreWeave without causing wider economic damage.",
+    "date": "2026-12-12",
+    "link": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
+    "plain": "Experts say big tech companies improve their products as more people use them, making it harder for competitors to catch up.",
     "source": "TIKR",
-    "summary": "Key TakeawaysCNBC\u2019s Matt Peterson said AI could see failures as big as CoreWeave without broad damage to the economy. If he\u2019s right, a failed neocloud\u2019s shareholders take the loss.",
+    "summary": "Key TakeawaysThe Verge\u2019s Nilay Patel said OpenAI, Anthropic and Google have a data network effect, where their products improve as usage grows. Alphabet has the usage, the cash and a stake in Anthropic, but open-weight models on Bedrock make switching easy.",
+    "tag": "mixed",
+    "title": "Opinion: OpenAI, Anthropic and Google Have \u201ca Data Network Effect,\u201d per Nilay Patel. Alphabet\u2019s Lead Gets Harder to Catch",
+    "why": "It shows strong competition among tech giants in artificial intelligence."
+   },
+   {
+    "date": "2026-12-12",
+    "link": "https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/?utm_source=yahoo&utm_medium=syndication",
+    "plain": "Coinbase says artificial intelligence will use cryptocurrency, and its own artificial intelligence agents already use a digital dollar token to make money.",
+    "source": "BeInCrypto",
+    "summary": "Brian Armstrong says AI will pick crypto as money. Coinbase's AI agents pay in USDC, a dollar token that earns Coinbase millions.",
     "tag": "neutral",
-    "title": "AI Could See \u201ca Lot of Failure in the Sector, Probably Up to CoreWeave,\u201d Without Systemic Damage, per CNBC\u2019s Peterson",
-    "why": "It discusses industry risks without directly hurting Microsoft's operations."
+    "title": "Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
+    "why": "This news focuses on cryptocurrency and Coinbase rather than Microsoft's core business."
    },
    {
-    "date": "2026-12-11",
-    "link": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11",
-    "plain": "CoreWeave stock dropped six percent after a builder paused its work.",
-    "source": "Trefis",
-    "summary": "For questions about this article or underlying research, email help@trefis.com.",
-    "tag": "neutral",
-    "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?",
-    "why": "This is about another company, not Microsoft's direct business."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-alert-microsoft-scrambles-105411692.html",
-    "plain": "Microsoft rushed to fix a security flaw in its servers and warned businesses to update their systems right away.",
-    "source": "GuruFocus.com",
-    "summary": "Microsoft Warns Businesses to Patch Internet-Facing Servers Immediately",
-    "tag": "bad",
-    "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability",
-    "why": "Security flaws create risks for customers and can harm trust."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-    "plain": "Microsoft and Nvidia are leading a private lobbying effort to fight potential government restrictions on open artificial intelligence models.",
-    "source": "Benzinga Private Markets",
-    "summary": "Nvidia Corp. (NASDAQ:NVDA) and Microsoft Corp. (NASDAQ:MSFT) are reportedly coordinating a private lobbying campaign against potential restrictions on open-weight AI models. Nvidia chief lobbyist Bruce Andrews and Microsoft government affairs lead Fred Humphries convened dozens of technology lobbyists during a...",
+    "date": "2026-12-12",
+    "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI",
+    "plain": "A tech analyst named Microsoft as a top artificial intelligence winner for the coming year, despite recent market worries.",
+    "source": "Stocktwits",
+    "summary": "During an interview with CNBC, Ives said concerns around Nvidia, financing challenges and the pullback in data center projects have created a volatile environment for AI stocks.",
     "tag": "good",
-    "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington\u2019s Potential Open-Weight AI Crackdown: \u2018Too Much Money on the Line\u2019",
-    "why": "Stopping strict rules helps protect their artificial intelligence products and future sales."
+    "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+    "why": "It highlights Microsoft as a leading player in artificial intelligence growth."
+   },
+   {
+    "date": "2026-12-12",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/11/c3-ai-vs-uipath-which-artificial-intelligence-stock-is-a-better-buy-for-2027/",
+    "plain": "Two artificial intelligence software companies compete for large businesses, with one making a profit and the other still spending cash.",
+    "source": "Motley Fool",
+    "summary": "Both pitch AI to large enterprises, but one has swung to profitability while the other still burns cash.",
+    "tag": "neutral",
+    "title": "C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+    "why": "The news is about other specific companies, not Microsoft."
+   },
+   {
+    "date": "2026-12-12",
+    "link": "https://www.thestreet.com/investing/nvidia-backed-nscale-anthropic-site-stalls",
+    "plain": "A large data center deal backed by Nvidia has stalled, and a waiting customer has the option to walk away.",
+    "source": "TheStreet",
+    "summary": "Nscale\u2019s two retreats landed on the same day. The customer watching most closely can walk away if the timing slips.",
+    "tag": "neutral",
+    "title": "A Nvidia-backed firm's stalled $1.65B deal to save a data center site",
+    "why": "The delay involves other firms and does not mention Microsoft directly."
    },
    {
     "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html",
-    "plain": "Technology shares fell across Asian markets as people worried about the artificial intelligence boom and future interest rate hikes.",
-    "source": "AFP",
-    "summary": "Technology led sharp losses across Asian markets on Friday as investors once again questioned the outlook for the AI buildout, while contemplating more US interest rate hikes in the new year.Investors were also contemplating the prospect of more rate hikes after key data showed consumer price inflation remained well above the Fed's two percent target.",
+    "link": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html",
+    "plain": "Holiday shoppers are paying higher prices for phones, laptops, and game consoles because of new artificial intelligence features.",
+    "source": "Yahoo Finance",
+    "summary": "Gadgets prices are higher this holiday shopping season thanks to AI.",
     "tag": "neutral",
-    "title": "Tech leads fresh rout across Asian markets as AI fears grow",
-    "why": "This describes general market mood rather than Microsoft's specific results."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/google-workspace-backup-altering-investment-062343291.html",
-    "plain": "N-able launched backup tools for Google Workspace that work alongside Microsoft 365 protections.",
-    "source": "Simply Wall St.",
-    "summary": "N-able, Inc. has made Cove Data Protection for Google Workspace generally available, allowing managed service providers and IT teams to protect Gmail, Drive, Calendar, and Contacts from a single cloud-native backup dashboard alongside Microsoft 365, servers, and workstations. The launch gives N-able a broader data protection footprint across major productivity suites and endpoints. This can matter for shifting more recurring revenue toward security operations and backup services that...",
-    "tag": "neutral",
-    "title": "Is Google Workspace Backup Altering The Investment Case For N-able (NABL)?",
-    "why": "It mentions Microsoft software while focusing on a competitor's new product launch."
+    "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
+    "why": "It describes general holiday shopping trends rather than Microsoft's specific performance."
    }
   ],
-  "overview": "Microsoft is working to fix a server security problem, lobbying against potential government rules on artificial intelligence, and facing wider tech market worries about artificial intelligence."
+  "overview": "Microsoft is seen as an artificial intelligence winner for the future, while facing broader tech industry debates about data advantages and data center funding challenges."
  },
- "news_fetched": "2026-12-11",
+ "news_fetched": "2026-12-12",
  "profile": {
   "beta": 1.057,
   "city": "Redmond",
   "country": "United States",
   "employees": 223000.0,
-  "forward_pe": 18.226988,
+  "forward_pe": 18.157234,
   "high_52w": 559.15,
   "industry": "Software - Infrastructure",
   "long_name": "Microsoft Corporation",
   "low_52w": 349.2,
-  "market_cap": 3279407546368.0,
-  "pe": 23.048018,
+  "market_cap": 3266857140224.0,
+  "pe": 22.959812,
   "profit_margin": 0.41169998,
   "quote_type": "EQUITY",
   "revenue": 346444988416.0,
