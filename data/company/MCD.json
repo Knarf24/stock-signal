@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-11",
-   "link": "https://www.restaurantdive.com/news/mcdonalds-sues-springfield-missouri-franchisee/877064/",
-   "source": "Restaurant Dive",
-   "summary": "The fast food chain claims a three-unit franchisee owes nearly $700,000 and has not vacated its restaurants after the franchise agreements were terminated.",
-   "title": "McDonald\u2019s sues operator over failed rent payments"
+   "date": "2026-12-15",
+   "link": "https://www.trefis.com/stock/cmg/articles/635020/what-moved-chipotle-stock-on-monday/2026-12-15",
+   "source": "Trefis",
+   "summary": "Chipotle Mexican Grill (CMG) stock fell 5.8% on Monday, December 14, 2026. The S&P 500 fell 1.2% that day. If you own the shares, the fall matters less than whether more people are eating at Chipotle.",
+   "title": "What Moved Chipotle Stock On Monday?"
   },
   {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-stock-looks-28-151656256.html",
-   "source": "Simply Wall St.",
-   "summary": "McDonald's has produced positive share price returns over several years, yet the recent soft patch leaves a clear question for you as an investor. Is the current US$283.32 price properly anchored in the cash the business is expected to generate over time, or has the stock marched ahead of its underlying cash flows? Over the past 5 years, McDonald's has returned 20.0%, which puts a fair amount of long term optimism into the price that now needs to be tested against its cash generation. The...",
-   "title": "McDonald's (MCD) Stock Looks 28% Overvalued On Its Cash Flow Outlook"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/small-business/articles/rich-parents-spend-1m-tutors-020006754.html",
-   "source": "Benzinga",
-   "summary": "Quick Read Some wealthy families spend seven figures on educational support, with teams of tutors and counselors working with children from seventh grade onward. Ramit Sethi questions why parents prioritize fast food and online shopping while rarely mentioning their children\u2019s...",
-   "title": "Rich Parents Spend $1M on Tutors While Others Spend More at McDonald's and Amazon, Ramit Sethi Says"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.thestreet.com/restaurants/mcdonalds-customers-share-what-they-want-the-chain-to-change",
-   "source": "TheStreet",
-   "summary": "The last time it did that, it led to the company bringing back Snack Wraps. See what people want most from the chain",
-   "title": "McDonald's wants your opinion on menu and store changes"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://www.kiplinger.com/investing/stocks/dow-drops-1-586-points-as-rate-hike-ai-questions-abound-stock-market-today",
-   "source": "Kiplinger",
-   "summary": "There were few winners on Wall Street today, as uncertainty about borrowing costs and the health of the AI economy took hold.",
-   "title": "Dow Drops 1,586 Points as Rate Hike, AI Questions Abound: Stock Market Today"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/it-s-not-just-a-tech-selloff-4TxNjkhYdG08C7b96WoK?siteid=yhoof2&yptr=yahoo",
+   "date": "2026-12-15",
+   "link": "https://www.wsj.com/cmo-today/business-wire-seeks-a-new-ceo-as-ai-reshapes-corporate-pr-94b00026?siteid=yhoof2&yptr=yahoo",
    "source": "The Wall Street Journal",
-   "summary": "Today's market pullback is broad-based, dragging down shares of retailers, banks and major tech firms alike.",
-   "title": "It\u2019s Not Just a Tech Selloff"
+   "summary": "Plus, McDonald\u2019s franchisees warn that expensive store upgrades could undercut their ability to offer low-priced value meals.",
+   "title": "Business Wire Seeks a New CEO as AI Reshapes Corporate PR"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.marketbeat.com/articles/5-stocks-where-analyst-downgrades-may-have-created-buying-opportunities/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "source": "MarketBeat",
+   "summary": "NVIDIA, Marvell, McDonald's, Dutch Bros, and First Solar shares have been rerated lower, yet analysts maintain bullish consensus ratings and price targets implying significant upside.",
+   "title": "5 Stocks Where Analyst Downgrades May Have Created Buying Opportunities"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.fool.com/investing/2026/12/15/heres-how-much-5000-in-mcdonalds-stock-could-pay-you-in-dividends-over-the-next-10-years/",
+   "source": "Motley Fool",
+   "summary": "You can project dividend income based on an assumed growth rate.",
+   "title": "Here's How Much $5,000 in McDonald's Stock Could Pay You in Dividends Over the Next 10 Years"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/14/coca-cola-vs-mcdonald-s-which-is-the-better-dividend-stock-to-own-in-2027/",
+   "source": "Motley Fool",
+   "summary": "Coca-Cola and McDonald's both rely on partners to reach customers, yet their profiles differ in ways that matter for a 2027 portfolio.",
+   "title": "Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027?"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.wsj.com/articles/mcdonalds-franchise-investments-meals-11948581?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "Company executives are pushing six-figure investments for meal and beverage upgrades, leaving little breathing room for local operators.",
+   "title": "The New Fast-Food War: McDonald\u2019s vs. Its Own Franchisees"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "53e59ae29b96",
+  "by": "rules",
+  "digest": "5f1c6d468e6d",
   "items": [
    {
-    "date": "2026-12-11",
-    "link": "https://www.restaurantdive.com/news/mcdonalds-sues-springfield-missouri-franchisee/877064/",
-    "plain": "McDonalds is suing a restaurant owner who owes nearly $700,000 in rent and refuses to leave the closed locations.",
-    "source": "Restaurant Dive",
-    "summary": "The fast food chain claims a three-unit franchisee owes nearly $700,000 and has not vacated its restaurants after the franchise agreements were terminated.",
+    "date": "2026-12-15",
+    "link": "https://www.trefis.com/stock/cmg/articles/635020/what-moved-chipotle-stock-on-monday/2026-12-15",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Chipotle Mexican Grill (CMG) stock fell 5.8% on Monday, December 14, 2026. The S&P 500 fell 1.2% that day. If you own the shares, the fall matters less than whether more people are eating at Chipotle.",
     "tag": "bad",
-    "title": "McDonald\u2019s sues operator over failed rent payments",
-    "why": "Unpaid rent and legal disputes hurt revenue and restaurant operations."
+    "title": "What Moved Chipotle Stock On Monday?",
+    "why": ""
    },
    {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-stock-looks-28-151656256.html",
-    "plain": "A financial report claims McDonalds stock may be priced higher than the cash the business actually brings in.",
-    "source": "Simply Wall St.",
-    "summary": "McDonald's has produced positive share price returns over several years, yet the recent soft patch leaves a clear question for you as an investor. Is the current US$283.32 price properly anchored in the cash the business is expected to generate over time, or has the stock marched ahead of its underlying cash flows? Over the past 5 years, McDonald's has returned 20.0%, which puts a fair amount of long term optimism into the price that now needs to be tested against its cash generation. The...",
-    "tag": "neutral",
-    "title": "McDonald's (MCD) Stock Looks 28% Overvalued On Its Cash Flow Outlook",
-    "why": "This is about stock market value rather than restaurant business operations."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/small-business/articles/rich-parents-spend-1m-tutors-020006754.html",
-    "plain": "A financial commentator noted that many families spend money on fast food while some wealthy families spend money on tutors.",
-    "source": "Benzinga",
-    "summary": "Quick Read Some wealthy families spend seven figures on educational support, with teams of tutors and counselors working with children from seventh grade onward. Ramit Sethi questions why parents prioritize fast food and online shopping while rarely mentioning their children\u2019s...",
-    "tag": "neutral",
-    "title": "Rich Parents Spend $1M on Tutors While Others Spend More at McDonald's and Amazon, Ramit Sethi Says",
-    "why": "It is a general spending observation without direct business impact."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.thestreet.com/restaurants/mcdonalds-customers-share-what-they-want-the-chain-to-change",
-    "plain": "McDonalds is asking customers for their opinions on possible changes to the menu and stores.",
-    "source": "TheStreet",
-    "summary": "The last time it did that, it led to the company bringing back Snack Wraps. See what people want most from the chain",
-    "tag": "good",
-    "title": "McDonald's wants your opinion on menu and store changes",
-    "why": "Customer feedback helps improve future sales and popular menu items."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://www.kiplinger.com/investing/stocks/dow-drops-1-586-points-as-rate-hike-ai-questions-abound-stock-market-today",
-    "plain": "The stock market dropped broadly due to concerns about borrowing costs and the economy.",
-    "source": "Kiplinger",
-    "summary": "There were few winners on Wall Street today, as uncertainty about borrowing costs and the health of the AI economy took hold.",
-    "tag": "neutral",
-    "title": "Dow Drops 1,586 Points as Rate Hike, AI Questions Abound: Stock Market Today",
-    "why": "This is a general stock market event affecting many companies."
-   },
-   {
-    "date": "2026-12-10",
-    "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/it-s-not-just-a-tech-selloff-4TxNjkhYdG08C7b96WoK?siteid=yhoof2&yptr=yahoo",
-    "plain": "A broad market decline caused share prices to fall across retailers, banks, and technology firms.",
+    "date": "2026-12-15",
+    "link": "https://www.wsj.com/cmo-today/business-wire-seeks-a-new-ceo-as-ai-reshapes-corporate-pr-94b00026?siteid=yhoof2&yptr=yahoo",
+    "plain": "",
     "source": "The Wall Street Journal",
-    "summary": "Today's market pullback is broad-based, dragging down shares of retailers, banks and major tech firms alike.",
+    "summary": "Plus, McDonald\u2019s franchisees warn that expensive store upgrades could undercut their ability to offer low-priced value meals.",
     "tag": "neutral",
-    "title": "It\u2019s Not Just a Tech Selloff",
-    "why": "This describes stock market trading rather than business operations."
+    "title": "Business Wire Seeks a New CEO as AI Reshapes Corporate PR",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.marketbeat.com/articles/5-stocks-where-analyst-downgrades-may-have-created-buying-opportunities/?utm_source=yahoofinance&utm_medium=yahoofinance",
+    "plain": "",
+    "source": "MarketBeat",
+    "summary": "NVIDIA, Marvell, McDonald's, Dutch Bros, and First Solar shares have been rerated lower, yet analysts maintain bullish consensus ratings and price targets implying significant upside.",
+    "tag": "neutral",
+    "title": "5 Stocks Where Analyst Downgrades May Have Created Buying Opportunities",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.fool.com/investing/2026/12/15/heres-how-much-5000-in-mcdonalds-stock-could-pay-you-in-dividends-over-the-next-10-years/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "You can project dividend income based on an assumed growth rate.",
+    "tag": "good",
+    "title": "Here's How Much $5,000 in McDonald's Stock Could Pay You in Dividends Over the Next 10 Years",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/14/coca-cola-vs-mcdonald-s-which-is-the-better-dividend-stock-to-own-in-2027/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Coca-Cola and McDonald's both rely on partners to reach customers, yet their profiles differ in ways that matter for a 2027 portfolio.",
+    "tag": "neutral",
+    "title": "Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.wsj.com/articles/mcdonalds-franchise-investments-meals-11948581?siteid=yhoof2&yptr=yahoo",
+    "plain": "",
+    "source": "The Wall Street Journal",
+    "summary": "Company executives are pushing six-figure investments for meal and beverage upgrades, leaving little breathing room for local operators.",
+    "tag": "neutral",
+    "title": "The New Fast-Food War: McDonald\u2019s vs. Its Own Franchisees",
+    "why": ""
    }
   ],
-  "overview": "McDonalds recently sued a restaurant operator over unpaid rent and is asking customers for feedback on potential menu updates."
+  "overview": null
  },
- "news_fetched": "2026-12-12",
+ "news_fetched": "2026-12-15",
  "profile": {
   "beta": 0.399,
   "city": "Chicago",
   "country": "United States",
   "employees": 150000.0,
-  "forward_pe": 20.801432,
+  "forward_pe": 20.89113,
   "high_52w": 341.75,
   "industry": "Restaurants",
   "long_name": "McDonald's Corporation",
   "low_52w": 229.2,
-  "market_cap": 200287600640.0,
-  "pe": 22.450949,
+  "market_cap": 201219244032.0,
+  "pe": 22.55538,
   "profit_margin": 0.32377,
   "quote_type": "EQUITY",
   "revenue": 27782000640.0,

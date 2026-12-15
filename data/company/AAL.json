@@ -20,6 +20,34 @@
  },
  "news": [
   {
+   "date": "2026-12-14",
+   "link": "https://www.barrons.com/articles/boeing-stock-american-airlines-airbus-d9cb8bb8?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Boeing shares fall following a report that American Airlines is considering splitting a major aircraft order between Boeing and Airbus.",
+   "title": "Boeing\u2019s Key Customer Is Eyeing Airbus\u2014and Its Stock Is Dropping"
+  },
+  {
+   "date": "2026-12-14",
+   "link": "https://www.trefis.com/stock/aal/articles/634614/what-just-happened-to-american-airlines-stock/2026-12-14",
+   "source": "Trefis",
+   "summary": "American Airlines stock rose 9.3% on Friday, December 11. The S&P 500 gained 0.3% over the same session. The company had no earnings report on the calendar and no S&P index change from December 8 to December 11. The shares climbed as a sharp fall in oil prices offered relief on one of the airline industry's largest costs. Every other passenger airline with a market value of $2 billion or more rose too. For holders, the question is how much cheaper oil matters to an airline whose fuel bill has be",
+   "title": "What Just Happened To American Airlines Stock?"
+  },
+  {
+   "date": "2026-12-14",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/airlines-stocks-etf-fly-high-121600089.html",
+   "source": "Zacks",
+   "summary": "Airline stocks and JETS soared as oil prices tumbled. Can lower fuel costs and resilient travel demand sustain the rally in 2027?",
+   "title": "Airlines Stocks & ETF Fly High on Friday: What's Ahead in 2027?"
+  },
+  {
+   "date": "2026-12-12",
+   "link": "https://247wallst.com/investing/2026/12/12/2-airline-stocks-are-taking-off-as-oil-keeps-falling/",
+   "source": "24/7 Wall St.",
+   "summary": "Crude just posted a brutal one-day drop, and airline shares exploded higher. Yet fuel savings do not land evenly, and one carrier's heavy debt could turn the same windfall into a far riskier bet.",
+   "title": "2 Airline Stocks Are Taking Off As Oil Keeps Falling"
+  },
+  {
    "date": "2026-12-12",
    "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-shares-major-022751302.html",
    "source": "Insider Monkey",
@@ -32,122 +60,94 @@
    "source": "Simply Wall St.",
    "summary": "Oil prices have slid sharply, with Brent near $82 and WTI around $76, as fears around the US Iran conflict ease and tankers move more freely through the Strait of Hormuz. Cheaper fuel can reshape the economics of moving people, from airlines to buses, while softer gasoline prices can influence inflation and consumer budgets. This piece walks through three stocks exposed to this news so you can judge whether they deserve a closer look now. The three stocks below are just a sample from this...",
    "title": "Delta Stock And Other Airlines to Watch as Oil Prices Ease"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-american-airlines-soars-nearly-10-as-oil-hits-a-four-month-low/",
-   "source": "Motley Fool",
-   "summary": "American Airlines shares surged Friday as a sharp decline in oil prices offered potential relief from one of the airline industry's largest operating expenses.",
-   "title": "Stock Market Today, Dec. 11: American Airlines Soars Nearly 10% as Oil Hits a Four-Month Low"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/stocks-to-watch-nvidia-gamestop-stellantis-31rr3GrY9pCcvDCyU7oQ?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "\u2197\ufe0f Nvidia (NVDA): Investors continue to parse reports from Jensen Huang's closed-door appearance before the House Intelligence Committee yesterday.",
-   "title": "Stocks to Watch Recap: Nvidia, GameStop, RH, Stellantis"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/stocks/article/airline-stocks-surge-as-oil-prices-fall-to-lowest-point-since-august-183231062.html",
-   "source": "Yahoo Finance",
-   "summary": "Optimism over the global oil supply in 2027 and a potential end to the Iran war led oil prices to fall, boosting airline stocks.",
-   "title": "Airline stocks surge as oil prices fall to lowest point since August"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.barrons.com/articles/airlines-stocks-oil-prices-holiday-surprise-6a75c73d?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "They need it after a rough year.",
-   "title": "Airlines Stocks Get a Holiday Surprise"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "9cd16cfec280",
+  "by": "rules",
+  "digest": "36cef19588c4",
   "items": [
+   {
+    "date": "2026-12-14",
+    "link": "https://www.barrons.com/articles/boeing-stock-american-airlines-airbus-d9cb8bb8?siteid=yhoof2&yptr=yahoo",
+    "plain": "",
+    "source": "Barrons.com",
+    "summary": "Boeing shares fall following a report that American Airlines is considering splitting a major aircraft order between Boeing and Airbus.",
+    "tag": "bad",
+    "title": "Boeing\u2019s Key Customer Is Eyeing Airbus\u2014and Its Stock Is Dropping",
+    "why": ""
+   },
+   {
+    "date": "2026-12-14",
+    "link": "https://www.trefis.com/stock/aal/articles/634614/what-just-happened-to-american-airlines-stock/2026-12-14",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "American Airlines stock rose 9.3% on Friday, December 11. The S&P 500 gained 0.3% over the same session. The company had no earnings report on the calendar and no S&P index change from December 8 to December 11. The shares climbed as a sharp fall in oil prices offered relief on one of the airline industry's largest costs. Every other passenger airline with a market value of $2 billion or more rose too. For holders, the question is how much cheaper oil matters to an airline whose fuel bill has be",
+    "tag": "neutral",
+    "title": "What Just Happened To American Airlines Stock?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-14",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/airlines-stocks-etf-fly-high-121600089.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Airline stocks and JETS soared as oil prices tumbled. Can lower fuel costs and resilient travel demand sustain the rally in 2027?",
+    "tag": "good",
+    "title": "Airlines Stocks & ETF Fly High on Friday: What's Ahead in 2027?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-12",
+    "link": "https://247wallst.com/investing/2026/12/12/2-airline-stocks-are-taking-off-as-oil-keeps-falling/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Crude just posted a brutal one-day drop, and airline shares exploded higher. Yet fuel savings do not land evenly, and one carrier's heavy debt could turn the same windfall into a far riskier bet.",
+    "tag": "bad",
+    "title": "2 Airline Stocks Are Taking Off As Oil Keeps Falling",
+    "why": ""
+   },
    {
     "date": "2026-12-12",
     "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-shares-major-022751302.html",
-    "plain": "American Airlines shares rose after a drop in oil prices.",
+    "plain": "",
     "source": "Insider Monkey",
     "summary": "American Airlines Group (NASDAQ:AAL)is one of the 10 Stocks Showing Resilience in a Weak Market. American Airlines bounced back by 9.31 percent on Friday to end at $12.92 apiece as investors cheered the sharp decline in crude oil prices following leadership changes in Israel that sparked hopes of easing tensions in the Middle East. The [\u2026]",
-    "tag": "good",
+    "tag": "bad",
     "title": "American Airlines (AAL) Shares Get a Major Lift. Here\u2019s Why",
-    "why": "Lower fuel costs reduce the airline's main operating expenses."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-stock-other-airlines-watch-231105687.html",
-    "plain": "Oil prices dropped sharply as Middle East tensions eased, which changes the costs for moving people.",
-    "source": "Simply Wall St.",
-    "summary": "Oil prices have slid sharply, with Brent near $82 and WTI around $76, as fears around the US Iran conflict ease and tankers move more freely through the Strait of Hormuz. Cheaper fuel can reshape the economics of moving people, from airlines to buses, while softer gasoline prices can influence inflation and consumer budgets. This piece walks through three stocks exposed to this news so you can judge whether they deserve a closer look now. The three stocks below are just a sample from this...",
-    "tag": "good",
-    "title": "Delta Stock And Other Airlines to Watch as Oil Prices Ease",
-    "why": "Cheaper fuel makes running flights less expensive."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-american-airlines-soars-nearly-10-as-oil-hits-a-four-month-low/",
-    "plain": "American Airlines shares jumped nearly ten percent as oil hit a four-month low.",
-    "source": "Motley Fool",
-    "summary": "American Airlines shares surged Friday as a sharp decline in oil prices offered potential relief from one of the airline industry's largest operating expenses.",
-    "tag": "good",
-    "title": "Stock Market Today, Dec. 11: American Airlines Soars Nearly 10% as Oil Hits a Four-Month Low",
-    "why": "Falling oil prices offer relief from huge operating expenses."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/stocks-to-watch-nvidia-gamestop-stellantis-31rr3GrY9pCcvDCyU7oQ?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "The Wall Street Journal",
-    "summary": "\u2197\ufe0f Nvidia (NVDA): Investors continue to parse reports from Jensen Huang's closed-door appearance before the House Intelligence Committee yesterday.",
-    "tag": "neutral",
-    "title": "Stocks to Watch Recap: Nvidia, GameStop, RH, Stellantis",
     "why": ""
    },
    {
     "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/stocks/article/airline-stocks-surge-as-oil-prices-fall-to-lowest-point-since-august-183231062.html",
-    "plain": "Airline stocks climbed as oil prices dropped to their lowest point since August.",
-    "source": "Yahoo Finance",
-    "summary": "Optimism over the global oil supply in 2027 and a potential end to the Iran war led oil prices to fall, boosting airline stocks.",
-    "tag": "good",
-    "title": "Airline stocks surge as oil prices fall to lowest point since August",
-    "why": "Cheaper oil helps airline operating budgets."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.barrons.com/articles/airlines-stocks-oil-prices-holiday-surprise-6a75c73d?siteid=yhoof2&yptr=yahoo",
-    "plain": "Airline stocks received a surprise boost following a rough year.",
-    "source": "Barrons.com",
-    "summary": "They need it after a rough year.",
-    "tag": "good",
-    "title": "Airlines Stocks Get a Holiday Surprise",
-    "why": "Positive market movement helps after a difficult period."
+    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-stock-other-airlines-watch-231105687.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "Oil prices have slid sharply, with Brent near $82 and WTI around $76, as fears around the US Iran conflict ease and tankers move more freely through the Strait of Hormuz. Cheaper fuel can reshape the economics of moving people, from airlines to buses, while softer gasoline prices can influence inflation and consumer budgets. This piece walks through three stocks exposed to this news so you can judge whether they deserve a closer look now. The three stocks below are just a sample from this...",
+    "tag": "neutral",
+    "title": "Delta Stock And Other Airlines to Watch as Oil Prices Ease",
+    "why": ""
    }
   ],
-  "overview": "Recent news focuses on falling oil prices, which lower operating costs for American Airlines and bring relief after a difficult year."
+  "overview": null
  },
- "news_fetched": "2026-12-12",
+ "news_fetched": "2026-12-15",
  "profile": {
   "beta": 1.422,
   "city": "Fort Worth",
   "country": "United States",
   "employees": 141100.0,
-  "forward_pe": 11.622049,
+  "forward_pe": 11.3296995,
   "high_52w": 18.79,
   "industry": "Airlines",
   "long_name": "American Airlines Group Inc.",
   "low_52w": 10.09,
-  "market_cap": 8561030144.0,
+  "market_cap": 8345679360.0,
   "profit_margin": -0.00789,
   "quote_type": "EQUITY",
   "revenue": 60980998144.0,
   "revenue_growth": 0.193,
   "state": "TX",
   "summary": "American Airlines Group Inc., through its subsidiaries, operates as a network air carrier in the United States, Latin America, Atlantic, and Pacific. The company provides scheduled air transportation services for passengers and cargo through its hubs in Charlotte, Chicago, Dallas/Fort Worth, Los Angeles, Miami, New York, Philadelphia, Phoenix, and Washington, D.C., as well as through partner gateways in London, Doha, Madrid, Seattle/Tacoma, Sydney, and Tokyo. It also operates a mainline fleet of 1,013 aircraft. The company was formerly known as AMR Corporation and changed its name to American Airlines Group Inc. in December 2013. American Airlines Group Inc. was founded in 1926 and is headquartered in Fort Worth, Texas.",
-  "website": "https://www.aa.com",
+  "website": "https://www.americanairlines.in",
   "yahoo_sector": "Industrials"
  }
 }

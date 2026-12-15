@@ -109,128 +109,128 @@
  },
  "news": [
   {
-   "date": "2026-12-12",
-   "link": "https://finance.yahoo.com/general/articles/10-strange-things-costco-membership-153205066.html",
-   "source": "The Penny Hoarder",
-   "summary": "It\u2019s a pretty big store, so it\u2019s no surprise there are some strange products on the shelves. Check out these seven odd discounts you can get with your Costco membership. This was originally published on The Penny Hoarder, a personal finance website that empowers millions of readers nationwide to make smart decisions with their money through actionable and inspirational advice, and resources about how to make, save and manage money.",
-   "title": "Costco Isn\u2019t Just Bulk Toilet Paper: 10 Weirdly Useful Things You Can Score"
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/technology/article/agentic-shopping-gets-another-early-victory-at-costco-110000143.html",
+   "source": "Yahoo Finance",
+   "summary": "This holiday season saw agentic shopping actually yield meaningful growth for retailers. Costco's quarterly report added fuel to the disruptive trend.",
+   "title": "Agentic shopping gets another early victory at Costco"
   },
   {
-   "date": "2026-12-12",
-   "link": "https://www.tikr.com/blog/costco-will-give-the-majority-of-tariff-refunds-back-to-members-dont-count-on-a-profit-windfall?ref=yahoofinance&tlnk=yf-261212-g894xx8c",
-   "source": "TIKR",
-   "summary": "Key TakeawaysCostco\u2019s fiscal first-quarter EPS rose 26% to $5. 66, but about half that gain came from tariff refunds and tax benefits that won\u2019t repeat.",
-   "title": "Costco Will Give \u201cthe Majority of Tariff Refunds Back to Members.\u201d Don\u2019t Count on a Profit Windfall"
-  },
-  {
-   "date": "2026-12-12",
-   "link": "https://www.thestreet.com/investing/stocks/jim-cramer-gives-costco-investors-blunt-advice-after-30-payout",
+   "date": "2026-12-15",
+   "link": "https://www.thestreet.com/retail/costco-promises-new-benefits-to-answer-walmart-120-membership",
    "source": "TheStreet",
-   "summary": "Pocketing the holiday bonus might be a mistake.",
-   "title": "Jim Cramer gives Costco investors blunt advice after $30 payout"
+   "summary": "Walmart+ offers members benefits that Costco doesn\u2019t offer.",
+   "title": "Costco promises new benefits to answer Walmart\u2019s $120 membership"
   },
   {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/video/ai-models-keep-getting-smarter-but-customers-dont-really-care-220025081.html",
-   "source": "Yahoo Finance Video",
-   "summary": "BOND General Partner Daegwon Chae joins Yahoo Finance's Deirdre Bosa to discuss  how AI customers aren't paying for accelerating frontier AI and the gap between model capability and customer need.",
-   "title": "AI models keep getting smarter, but 'customers don't really care'"
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/jim-cramer-wall-street-simply-doesnt-trust-nvidia-anymore/",
+   "source": "24/7 Wall St.",
+   "summary": "Revenue more than doubled, yet the stock trades like a business in decline. Cramer's fairy-tale theory of Goldilocks investors explains why Nvidia keeps landing in the wrong bowl, and what could win back the people who set prices.",
+   "title": "Jim Cramer: Wall Street \u201cSimply Doesn\u2019t Trust Nvidia Anymore\u201d"
   },
   {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-cools-q1-231022861.html",
-   "source": "Simply Wall St.",
-   "summary": "Costco stock slipped 1.6% on Friday to about US$1,048, cooling after a powerful multi-month run just as fresh Q1 2027 results hit the tape. That reaction underplays what actually landed. The warehouse giant put up US$75.8b in revenue and US$5.66 in earnings per share, while comparable sales excluding gas and foreign exchange rose 7.7% and traffic continued to build. Short-term traders are fixating on a small pullback in a rich P/E of 47.8x. Long-term holders are more likely staring at a still...",
-   "title": "Costco (COST) Stock Cools As Q1 Results Meet Tariff And Valuation Risks"
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/albertsons-shares-fall-wells-fargo-140356804.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- Albertsons (NYSE: ACI) shares fell 4% pre-market on Tuesday after Wells Fargo Securities downgraded the grocery store operator to Underweight from Equal-Weight, citing persistent market-share losses, pricing disadvantages and continued pressure on earnings.",
+   "title": "Albertsons shares fall as Wells Fargo downgrades grocery retailer"
   },
   {
-   "date": "2026-12-11",
-   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-market-sell-off-oil-prices-anthropic-stock-ant/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "The tech-heavy Nasdaq composite turns higher Friday. Oil prices plunge. Anthropic stock rises.",
-   "title": "Stock Market Today: Nasdaq Posts Weekly Loss; United Airlines Soars As Price Of Oil Plummets"
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wmt-stock-15-5-3-132600466.html",
+   "source": "Zacks",
+   "summary": "Walmart's 15.5% stock rally reflects strong digital growth and improving profitability, but its premium valuation raises questions about further upside.",
+   "title": "WMT Stock Up 15.5% in 3 Months: How to Play It Ahead of 2027?"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.tikr.com/blog/costco-is-up-17-in-a-year-jefferies-says-thats-enough?ref=yahoofinance&tlnk=yf-261215-gw8hghwx",
+   "source": "TIKR",
+   "summary": "Key TakeawaysJefferies downgraded Costco to Hold from Buy on Dec. 14 and kept its $1,100 price target, saying the stock\u2019s valuation already reflects much of its growth.",
+   "title": "Costco Is Up 17% in a Year. Jefferies Says That\u2019s Enough"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "dc07ff7a8c21",
+  "by": "rules",
+  "digest": "470b6a5e81b8",
   "items": [
    {
-    "date": "2026-12-12",
-    "link": "https://finance.yahoo.com/general/articles/10-strange-things-costco-membership-153205066.html",
-    "plain": "Articles highlight unusual products and discounts available for people who buy a membership at Costco stores.",
-    "source": "The Penny Hoarder",
-    "summary": "It\u2019s a pretty big store, so it\u2019s no surprise there are some strange products on the shelves. Check out these seven odd discounts you can get with your Costco membership. This was originally published on The Penny Hoarder, a personal finance website that empowers millions of readers nationwide to make smart decisions with their money through actionable and inspirational advice, and resources about how to make, save and manage money.",
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/technology/article/agentic-shopping-gets-another-early-victory-at-costco-110000143.html",
+    "plain": "",
+    "source": "Yahoo Finance",
+    "summary": "This holiday season saw agentic shopping actually yield meaningful growth for retailers. Costco's quarterly report added fuel to the disruptive trend.",
     "tag": "good",
-    "title": "Costco Isn\u2019t Just Bulk Toilet Paper: 10 Weirdly Useful Things You Can Score",
-    "why": "Unique items and discounts attract more shoppers to buy memberships."
+    "title": "Agentic shopping gets another early victory at Costco",
+    "why": ""
    },
    {
-    "date": "2026-12-12",
-    "link": "https://www.tikr.com/blog/costco-will-give-the-majority-of-tariff-refunds-back-to-members-dont-count-on-a-profit-windfall?ref=yahoofinance&tlnk=yf-261212-g894xx8c",
-    "plain": "Costco plans to return most of its tariff refunds back to its members rather than keeping the money as profit.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysCostco\u2019s fiscal first-quarter EPS rose 26% to $5. 66, but about half that gain came from tariff refunds and tax benefits that won\u2019t repeat.",
-    "tag": "good",
-    "title": "Costco Will Give \u201cthe Majority of Tariff Refunds Back to Members.\u201d Don\u2019t Count on a Profit Windfall",
-    "why": "Giving money back makes members happy and builds loyalty."
-   },
-   {
-    "date": "2026-12-12",
-    "link": "https://www.thestreet.com/investing/stocks/jim-cramer-gives-costco-investors-blunt-advice-after-30-payout",
-    "plain": "A commentator offered advice to people who received a cash payout from Costco.",
+    "date": "2026-12-15",
+    "link": "https://www.thestreet.com/retail/costco-promises-new-benefits-to-answer-walmart-120-membership",
+    "plain": "",
     "source": "TheStreet",
-    "summary": "Pocketing the holiday bonus might be a mistake.",
+    "summary": "Walmart+ offers members benefits that Costco doesn\u2019t offer.",
     "tag": "neutral",
-    "title": "Jim Cramer gives Costco investors blunt advice after $30 payout",
-    "why": "Personal financial commentary does not directly change store operations."
+    "title": "Costco promises new benefits to answer Walmart\u2019s $120 membership",
+    "why": ""
    },
    {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/video/ai-models-keep-getting-smarter-but-customers-dont-really-care-220025081.html",
-    "plain": "Experts discussed how customers do not care much about how smart artificial intelligence models are getting.",
-    "source": "Yahoo Finance Video",
-    "summary": "BOND General Partner Daegwon Chae joins Yahoo Finance's Deirdre Bosa to discuss  how AI customers aren't paying for accelerating frontier AI and the gap between model capability and customer need.",
-    "tag": "neutral",
-    "title": "AI models keep getting smarter, but 'customers don't really care'",
-    "why": "This is a general technology trend not tied to Costco."
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/2026/12/15/jim-cramer-wall-street-simply-doesnt-trust-nvidia-anymore/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Revenue more than doubled, yet the stock trades like a business in decline. Cramer's fairy-tale theory of Goldilocks investors explains why Nvidia keeps landing in the wrong bowl, and what could win back the people who set prices.",
+    "tag": "mixed",
+    "title": "Jim Cramer: Wall Street \u201cSimply Doesn\u2019t Trust Nvidia Anymore\u201d",
+    "why": ""
    },
    {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-cools-q1-231022861.html",
-    "plain": "Costco reported 75.8 billion dollars in revenue and higher sales, though some profits came from temporary tax benefits.",
-    "source": "Simply Wall St.",
-    "summary": "Costco stock slipped 1.6% on Friday to about US$1,048, cooling after a powerful multi-month run just as fresh Q1 2027 results hit the tape. That reaction underplays what actually landed. The warehouse giant put up US$75.8b in revenue and US$5.66 in earnings per share, while comparable sales excluding gas and foreign exchange rose 7.7% and traffic continued to build. Short-term traders are fixating on a small pullback in a rich P/E of 47.8x. Long-term holders are more likely staring at a still...",
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/albertsons-shares-fall-wells-fargo-140356804.html",
+    "plain": "",
+    "source": "Investing.com",
+    "summary": "Investing.com -- Albertsons (NYSE: ACI) shares fell 4% pre-market on Tuesday after Wells Fargo Securities downgraded the grocery store operator to Underweight from Equal-Weight, citing persistent market-share losses, pricing disadvantages and continued pressure on earnings.",
+    "tag": "bad",
+    "title": "Albertsons shares fall as Wells Fargo downgrades grocery retailer",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/wmt-stock-15-5-3-132600466.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Walmart's 15.5% stock rally reflects strong digital growth and improving profitability, but its premium valuation raises questions about further upside.",
     "tag": "good",
-    "title": "Costco (COST) Stock Cools As Q1 Results Meet Tariff And Valuation Risks",
-    "why": "Higher sales and revenue show strong customer shopping activity."
+    "title": "WMT Stock Up 15.5% in 3 Months: How to Play It Ahead of 2027?",
+    "why": ""
    },
    {
-    "date": "2026-12-11",
-    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-market-sell-off-oil-prices-anthropic-stock-ant/?src=A00220&yptr=yahoo",
-    "plain": "The stock market saw shifts with the Nasdaq index posting a weekly loss and oil prices dropping.",
-    "source": "Investor's Business Daily",
-    "summary": "The tech-heavy Nasdaq composite turns higher Friday. Oil prices plunge. Anthropic stock rises.",
-    "tag": "neutral",
-    "title": "Stock Market Today: Nasdaq Posts Weekly Loss; United Airlines Soars As Price Of Oil Plummets",
-    "why": "General stock market movements do not change store business."
+    "date": "2026-12-15",
+    "link": "https://www.tikr.com/blog/costco-is-up-17-in-a-year-jefferies-says-thats-enough?ref=yahoofinance&tlnk=yf-261215-gw8hghwx",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysJefferies downgraded Costco to Hold from Buy on Dec. 14 and kept its $1,100 price target, saying the stock\u2019s valuation already reflects much of its growth.",
+    "tag": "mixed",
+    "title": "Costco Is Up 17% in a Year. Jefferies Says That\u2019s Enough",
+    "why": ""
    }
   ],
-  "overview": "Costco reported higher earnings and sales revenue for the quarter, while also sharing tax and tariff refunds with members."
+  "overview": null
  },
- "news_fetched": "2026-12-12",
+ "news_fetched": "2026-12-15",
  "profile": {
   "beta": 0.823,
   "city": "Issaquah",
   "country": "United States",
   "employees": 355000.0,
-  "forward_pe": 41.858757,
+  "forward_pe": 40.789623,
   "high_52w": 1123.67,
   "industry": "Discount Stores",
   "long_name": "Costco Wholesale Corporation",
   "low_52w": 844.06,
-  "market_cap": 465493983232.0,
-  "pe": 50.524086,
+  "market_cap": 453604573184.0,
+  "pe": 49.233624,
   "profit_margin": 0.03125,
   "quote_type": "EQUITY",
   "revenue": 311614013440.0,

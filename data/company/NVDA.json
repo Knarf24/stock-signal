@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-12",
-   "link": "https://www.fool.com/investing/2026/12/12/history-says-2027-could-be-a-bumpy-ride-for-stocks-here-are-3-moves-i-d-make-before-january/",
-   "source": "Motley Fool",
-   "summary": "You can prepare your portfolio without fleeing to cash.",
-   "title": "History Says 2027 Could Be a Bumpy Ride for Stocks. Here Are 3 Moves I'd Make Before January."
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html",
+   "source": "Yahoo Finance",
+   "summary": "Nvidia stops shipments of approved chips to China.",
+   "title": "Nvidia stopping shipments of approved AI chips to China: Report"
   },
   {
-   "date": "2026-12-12",
-   "link": "https://www.fool.com/investing/2026/12/12/2-vanguard-index-funds-to-buy-now-to-beat-the-sp-500-in-2027/",
-   "source": "Motley Fool",
-   "summary": "These corners of the market look undervalued amid the current sell-off.",
-   "title": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027"
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
+   "source": "Yahoo Finance",
+   "summary": "Chip stocks attempted to rebound on Tuesday as Oracle's strong quarterly results provided a jolt of optimism to the battered AI trade.",
+   "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade"
   },
   {
-   "date": "2026-12-12",
-   "link": "https://www.fool.com/investing/2026/12/12/not-bitcoin-not-ethereum-this-will-be-the-top-cryptocurrency-of-2027/",
-   "source": "Motley Fool",
-   "summary": "This high-flying cryptocurrency is at the forefront of two key trends: AI agents and post-quantum cryptography.",
-   "title": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027."
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/article/nvidias-valuation-has-collapsed-and-this-chart-reveals-just-how-brutal-it-has-gotten-102704594.html",
+   "source": "Yahoo Finance",
+   "summary": "Nvidia's downfall, in one fascinating chart.",
+   "title": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten"
   },
   {
-   "date": "2026-12-12",
-   "link": "https://www.fool.com/investing/2026/12/12/should-you-buy-mastercard-stock-with-usd10-000-in-december/",
-   "source": "Motley Fool",
-   "summary": "Wall Street feared AI and stablecoins would bypass card networks, but this payments giant appears to be building those rails.",
-   "title": "Should You Buy Mastercard Stock With $10,000 in December?"
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-155021689.html",
+   "source": "GuruFocus.com",
+   "summary": "Cathie Wood Dumps Another $5.26 Million in Nvidia Stock",
+   "title": "Cathie Wood Keeps Selling Nvidia Stock -- The AI Chip Giant Is Near 52-Week Low"
   },
   {
-   "date": "2026-12-12",
-   "link": "https://www.fool.com/investing/2026/12/12/why-netflix-could-be-a-big-winner-in-2027/",
-   "source": "Motley Fool",
-   "summary": "Continued revenue growth and upcoming catalysts could send Netflix stock higher in the new year.",
-   "title": "Why Netflix Could Be a Big Winner in 2027"
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/anthropic-has-got-stock-thats-for-sale-out-the-wazoo-says-jim-cramer-anthropic-just-rose-5-as-303-million-shares-unlock/",
+   "source": "24/7 Wall St.",
+   "summary": "Anthropic shares are climbing even as hundreds of millions of locked-up shares hit the market, and billions more wait in the wings. Wall Street's bulls and one famous TV skeptic disagree on whether buyers can keep up.",
+   "title": "\u2018Anthropic Has Got Stock That\u2019s for Sale Out the Wazoo,\u2019 Says Jim Cramer. Anthropic Just Rose 5% as 303 Million Shares Unlock"
   },
   {
-   "date": "2026-12-12",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/alice-huang-remained-involved-megaspeed-105411298.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- Alice Huang remained deeply involved in Megaspeed\u2019s operations for months after leaving her executive position at the cloud computing company in August 2025, Reuters reported Saturday.",
-   "title": "Alice Huang remained involved in Megaspeed after stepping down - Reuters"
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/synopsys-is-sideways-over-the-last-month-this-bank-predicts-55-gains-over-the-next-12-months/",
+   "source": "24/7 Wall St.",
+   "summary": "Synopsys shares slid for months, drawing downgrades and an Elliott exit, yet nearly every analyst still says buy. One bank sits far above the pack, and a record backlog may explain why.",
+   "title": "Synopsys is Sideways Over the Last Month: This Bank Predicts 55% Gains Over The Next 12 Months"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "413198d622e5",
+  "by": "rules",
+  "digest": "25fbfc52fa68",
   "items": [
    {
-    "date": "2026-12-12",
-    "link": "https://www.fool.com/investing/2026/12/12/history-says-2027-could-be-a-bumpy-ride-for-stocks-here-are-3-moves-i-d-make-before-january/",
-    "plain": "An article suggests ways to prepare your investment portfolio for possible rough times in the stock market by January 2027.",
-    "source": "Motley Fool",
-    "summary": "You can prepare your portfolio without fleeing to cash.",
-    "tag": "neutral",
-    "title": "History Says 2027 Could Be a Bumpy Ride for Stocks. Here Are 3 Moves I'd Make Before January.",
-    "why": "This is general advice, not specific business news about Nvidia."
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html",
+    "plain": "",
+    "source": "Yahoo Finance",
+    "summary": "Nvidia stops shipments of approved chips to China.",
+    "tag": "good",
+    "title": "Nvidia stopping shipments of approved AI chips to China: Report",
+    "why": ""
    },
    {
-    "date": "2026-12-12",
-    "link": "https://www.fool.com/investing/2026/12/12/2-vanguard-index-funds-to-buy-now-to-beat-the-sp-500-in-2027/",
-    "plain": "An article recommends buying two specific index funds to try to beat the broader market in the year 2027.",
-    "source": "Motley Fool",
-    "summary": "These corners of the market look undervalued amid the current sell-off.",
-    "tag": "neutral",
-    "title": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027",
-    "why": "It talks about funds, not about Nvidia's business operations."
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
+    "plain": "",
+    "source": "Yahoo Finance",
+    "summary": "Chip stocks attempted to rebound on Tuesday as Oracle's strong quarterly results provided a jolt of optimism to the battered AI trade.",
+    "tag": "good",
+    "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
+    "why": ""
    },
    {
-    "date": "2026-12-12",
-    "link": "https://www.fool.com/investing/2026/12/12/not-bitcoin-not-ethereum-this-will-be-the-top-cryptocurrency-of-2027/",
-    "plain": "An article claims a certain cryptocurrency will perform very well in 2027 due to artificial intelligence and other tech trends.",
-    "source": "Motley Fool",
-    "summary": "This high-flying cryptocurrency is at the forefront of two key trends: AI agents and post-quantum cryptography.",
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/article/nvidias-valuation-has-collapsed-and-this-chart-reveals-just-how-brutal-it-has-gotten-102704594.html",
+    "plain": "",
+    "source": "Yahoo Finance",
+    "summary": "Nvidia's downfall, in one fascinating chart.",
     "tag": "neutral",
-    "title": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.",
-    "why": "This is about cryptocurrency, not about Nvidia."
+    "title": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
+    "why": ""
    },
    {
-    "date": "2026-12-12",
-    "link": "https://www.fool.com/investing/2026/12/12/should-you-buy-mastercard-stock-with-usd10-000-in-december/",
-    "plain": "An article discusses whether to buy Mastercard stock because the payments company is adapting to new financial technologies.",
-    "source": "Motley Fool",
-    "summary": "Wall Street feared AI and stablecoins would bypass card networks, but this payments giant appears to be building those rails.",
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-155021689.html",
+    "plain": "",
+    "source": "GuruFocus.com",
+    "summary": "Cathie Wood Dumps Another $5.26 Million in Nvidia Stock",
     "tag": "neutral",
-    "title": "Should You Buy Mastercard Stock With $10,000 in December?",
-    "why": "This is about Mastercard, not Nvidia."
+    "title": "Cathie Wood Keeps Selling Nvidia Stock -- The AI Chip Giant Is Near 52-Week Low",
+    "why": ""
    },
    {
-    "date": "2026-12-12",
-    "link": "https://www.fool.com/investing/2026/12/12/why-netflix-could-be-a-big-winner-in-2027/",
-    "plain": "An article states that Netflix could see revenue growth and events that push its stock higher in the year 2027.",
-    "source": "Motley Fool",
-    "summary": "Continued revenue growth and upcoming catalysts could send Netflix stock higher in the new year.",
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/2026/12/15/anthropic-has-got-stock-thats-for-sale-out-the-wazoo-says-jim-cramer-anthropic-just-rose-5-as-303-million-shares-unlock/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Anthropic shares are climbing even as hundreds of millions of locked-up shares hit the market, and billions more wait in the wings. Wall Street's bulls and one famous TV skeptic disagree on whether buyers can keep up.",
     "tag": "neutral",
-    "title": "Why Netflix Could Be a Big Winner in 2027",
-    "why": "This is about Netflix, not Nvidia."
+    "title": "\u2018Anthropic Has Got Stock That\u2019s for Sale Out the Wazoo,\u2019 Says Jim Cramer. Anthropic Just Rose 5% as 303 Million Shares Unlock",
+    "why": ""
    },
    {
-    "date": "2026-12-12",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/alice-huang-remained-involved-megaspeed-105411298.html",
-    "plain": "A news report states that Alice Huang stayed involved in a cloud computing company named Megaspeed after stepping down.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- Alice Huang remained deeply involved in Megaspeed\u2019s operations for months after leaving her executive position at the cloud computing company in August 2025, Reuters reported Saturday.",
-    "tag": "neutral",
-    "title": "Alice Huang remained involved in Megaspeed after stepping down - Reuters",
-    "why": "This report is about a different company called Megaspeed."
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/2026/12/15/synopsys-is-sideways-over-the-last-month-this-bank-predicts-55-gains-over-the-next-12-months/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Synopsys shares slid for months, drawing downgrades and an Elliott exit, yet nearly every analyst still says buy. One bank sits far above the pack, and a record backlog may explain why.",
+    "tag": "good",
+    "title": "Synopsys is Sideways Over the Last Month: This Bank Predicts 55% Gains Over The Next 12 Months",
+    "why": ""
    }
   ],
-  "overview": "Recent news articles discuss general stock market advice, other companies like Mastercard and Netflix, and a leadership report about a different cloud computing firm called Megaspeed."
+  "overview": null
  },
- "news_fetched": "2026-12-12",
+ "news_fetched": "2026-12-15",
  "profile": {
   "beta": 2.318,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 42000.0,
-  "forward_pe": 7.658668,
+  "forward_pe": 7.3430953,
   "high_52w": 243.37,
   "industry": "Semiconductors",
   "long_name": "NVIDIA Corporation",
-  "low_52w": 123.88,
-  "market_cap": 3060719943680.0,
-  "pe": 13.6981735,
+  "low_52w": 119.78,
+  "market_cap": 2929442422784.0,
+  "pe": 13.110643,
   "profit_margin": 0.62535,
   "quote_type": "EQUITY",
   "revenue": 361808003072.0,

@@ -103,123 +103,123 @@
  },
  "news": [
   {
-   "date": "2026-12-11",
-   "link": "https://www.barrons.com/articles/anthropic-nasdaq-100-stock-additions-7a4e0f00?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "Changes will be announced Friday night and take effect on Dec. 21.",
-   "title": "Anthropic Is Joining the Nasdaq 100. Who Else Will Make the Cut?"
+   "date": "2026-12-15",
+   "link": "https://www.marketbeat.com/articles/cybersecurity-is-defying-the-tech-sell-off-3-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "source": "MarketBeat",
+   "summary": "Cybersecurity stocks like BUG, SentinelOne, and Netskope are surging in late 2026 amid post-quantum encryption warnings, major breaches, and strong earnings, though valuations now exceed analyst price targets.",
+   "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027"
   },
   {
-   "date": "2026-12-11",
-   "link": "https://www.fool.com/investing/2026/12/11/where-wall-street-analysts-think-qqq-is-headed-next-year/",
-   "source": "Motley Fool",
-   "summary": "Prices fell while earnings estimates kept climbing. That supports the upside Wall Street analysts see for QQQ.",
-   "title": "Here's Where Wall Street Analysts Think QQQ Is Headed Next Year"
+   "date": "2026-12-15",
+   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "The Dow Jones index wavers Tuesday after a surprise PPI inflation report. Oracle stock and Tesla rally in morning trade.",
+   "title": "Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage)"
   },
   {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181454732.html",
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/vix-today-what-wall-streets-fear-gauge-is-telling-investors-at-the-opening-bell/",
+   "source": "24/7 Wall St.",
+   "summary": "The market swung from calm to fear and back again in just a few weeks, and traders are still paying up for protection. Find out what spooked the options market and which names carry the most risk this week.",
+   "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/economy/articles/ppi-advances-slower-empire-state-142400786.html",
+   "source": "Zacks",
+   "summary": "Year over year PPI at +5.7% came way down from an unrevised +6.5% for October.",
+   "title": "PPI Advances Slower, Empire State Stronger"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/stock-market-today-oracle-dampens-stocks-inflation-fears-before-the-opening-bell/",
+   "source": "24/7 Wall St.",
+   "summary": "A blowout cloud report has AI stocks bouncing back after Monday's rout, but a hotter-than-expected inflation print landed the same morning. Which force wins the tug-of-war, and what does a looming share unlock add to the pressure?",
+   "title": "Stock Market Today: Oracle Dampens Stocks\u2019 Inflation Fears Before the Opening Bell"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-131910577.html",
    "source": "MT Newswires",
-   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
-   "title": "Exchange-Traded Funds Higher as US Equities Advance After Midday"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/economy/policy/articles/vanguard-drops-surprising-fed-rate-172800481.html",
-   "source": "GuruFocus.com",
-   "summary": "Two economic developments could change the Fed's next move.",
-   "title": "Vanguard Drops Surprising Take on Fed Rate Hikes in 2027"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://247wallst.com/investing/2026/12/11/the-nasdaqs-2026-gain-is-almost-gone-after-a-3-plunge/",
-   "source": "24/7 Wall St.",
-   "summary": "A stalled West Virginia data center, hot inflation, and a surprise Fed hike have rattled the AI trade. Two specific price levels could show whether this selloff is contained or about to spread.",
-   "title": "The Nasdaq\u2019s 2026 Gain Is Almost Gone After a 3% Plunge"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://247wallst.com/investing/2026/12/11/vix-today-what-wall-streets-fear-gauge-is-telling-investors-this-morning/",
-   "source": "24/7 Wall St.",
-   "summary": "A sudden jolt in Wall Street's fear gauge has rattled tech, small caps, and blue chips alike, and a 2:00 p.m. Fed announcement could decide whether the panic fades or deepens. Four forces are pulling the strings.",
-   "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors This Morning"
+   "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.8% and the actively trad",
+   "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday Ahead of Producer Price Inflation Data Release"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "d9a6ee66b005",
+  "by": "rules",
+  "digest": "fe3de470c32b",
   "items": [
    {
-    "date": "2026-12-11",
-    "link": "https://www.barrons.com/articles/anthropic-nasdaq-100-stock-additions-7a4e0f00?siteid=yhoof2&yptr=yahoo",
-    "plain": "Anthropic is joining the Nasdaq-100 index, with index updates taking effect on December 21.",
-    "source": "Barrons.com",
-    "summary": "Changes will be announced Friday night and take effect on Dec. 21.",
-    "tag": "neutral",
-    "title": "Anthropic Is Joining the Nasdaq 100. Who Else Will Make the Cut?",
-    "why": "Routine updates maintain the planned composition of the fund."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.fool.com/investing/2026/12/11/where-wall-street-analysts-think-qqq-is-headed-next-year/",
-    "plain": "Company profit estimates kept rising even though share prices dropped across the market.",
-    "source": "Motley Fool",
-    "summary": "Prices fell while earnings estimates kept climbing. That supports the upside Wall Street analysts see for QQQ.",
+    "date": "2026-12-15",
+    "link": "https://www.marketbeat.com/articles/cybersecurity-is-defying-the-tech-sell-off-3-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance",
+    "plain": "",
+    "source": "MarketBeat",
+    "summary": "Cybersecurity stocks like BUG, SentinelOne, and Netskope are surging in late 2026 amid post-quantum encryption warnings, major breaches, and strong earnings, though valuations now exceed analyst price targets.",
     "tag": "good",
-    "title": "Here's Where Wall Street Analysts Think QQQ Is Headed Next Year",
-    "why": "Higher expected company profits indicate solid underlying business health."
+    "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027",
+    "why": ""
    },
    {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181454732.html",
-    "plain": "Broad market exchange-traded funds moved higher as stock prices climbed after midday.",
+    "date": "2026-12-15",
+    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
+    "plain": "",
+    "source": "Investor's Business Daily",
+    "summary": "The Dow Jones index wavers Tuesday after a surprise PPI inflation report. Oracle stock and Tesla rally in morning trade.",
+    "tag": "good",
+    "title": "Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage)",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/2026/12/15/vix-today-what-wall-streets-fear-gauge-is-telling-investors-at-the-opening-bell/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "The market swung from calm to fear and back again in just a few weeks, and traders are still paying up for protection. Find out what spooked the options market and which names carry the most risk this week.",
+    "tag": "neutral",
+    "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/economy/articles/ppi-advances-slower-empire-state-142400786.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Year over year PPI at +5.7% came way down from an unrevised +6.5% for October.",
+    "tag": "neutral",
+    "title": "PPI Advances Slower, Empire State Stronger",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/2026/12/15/stock-market-today-oracle-dampens-stocks-inflation-fears-before-the-opening-bell/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A blowout cloud report has AI stocks bouncing back after Monday's rout, but a hotter-than-expected inflation print landed the same morning. Which force wins the tug-of-war, and what does a looming share unlock add to the pressure?",
+    "tag": "good",
+    "title": "Stock Market Today: Oracle Dampens Stocks\u2019 Inflation Fears Before the Opening Bell",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-131910577.html",
+    "plain": "",
     "source": "MT Newswires",
-    "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
+    "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.8% and the actively trad",
     "tag": "neutral",
-    "title": "Exchange-Traded Funds Higher as US Equities Advance After Midday",
-    "why": "Day-to-day market price changes do not alter fund operations."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/economy/policy/articles/vanguard-drops-surprising-fed-rate-172800481.html",
-    "plain": "Vanguard shared an unexpected prediction that central bank interest rate hikes might happen in 2027.",
-    "source": "GuruFocus.com",
-    "summary": "Two economic developments could change the Fed's next move.",
-    "tag": "neutral",
-    "title": "Vanguard Drops Surprising Take on Fed Rate Hikes in 2027",
-    "why": "Outside opinions on future interest rates do not change fund operations."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://247wallst.com/investing/2026/12/11/the-nasdaqs-2026-gain-is-almost-gone-after-a-3-plunge/",
-    "plain": "High inflation, interest rate hikes, and a stalled data center triggered a sharp market drop.",
-    "source": "24/7 Wall St.",
-    "summary": "A stalled West Virginia data center, hot inflation, and a surprise Fed hike have rattled the AI trade. Two specific price levels could show whether this selloff is contained or about to spread.",
-    "tag": "bad",
-    "title": "The Nasdaq\u2019s 2026 Gain Is Almost Gone After a 3% Plunge",
-    "why": "Project stalls and rising costs hurt member business growth."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://247wallst.com/investing/2026/12/11/vix-today-what-wall-streets-fear-gauge-is-telling-investors-this-morning/",
-    "plain": "A sudden rise in market panic shook technology companies ahead of a central bank announcement.",
-    "source": "24/7 Wall St.",
-    "summary": "A sudden jolt in Wall Street's fear gauge has rattled tech, small caps, and blue chips alike, and a 2:00 p.m. Fed announcement could decide whether the panic fades or deepens. Four forces are pulling the strings.",
-    "tag": "bad",
-    "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors This Morning",
-    "why": "Heightened panic creates business uncertainty and disrupts operational stability."
+    "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday Ahead of Producer Price Inflation Data Release",
+    "why": ""
    }
   ],
-  "overview": "Recent reports highlight index membership changes and rising profit forecasts alongside market volatility. At the same time, high inflation, interest rate hikes, and sudden market fear have caused business disruptions."
+  "overview": null
  },
- "news_fetched": "2026-12-12",
+ "news_fetched": "2026-12-15",
  "profile": {
   "expense_ratio": 0.18,
   "fund_assets": 462439645184.0,
   "high_52w": 762.86,
   "long_name": "Invesco QQQ Trust",
   "low_52w": 555.6,
-  "pe": 24.05928,
+  "pe": 23.834679,
   "quote_type": "ETF",
   "summary": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index\u00ae, the adviser adjusts the securities from time to time to conform to periodic changes in the identity and/or relative weights of index securities. The composition and weighting of the securities portion of a portfolio deposit are also adjusted to conform to changes in the index."
  }

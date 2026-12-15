@@ -102,127 +102,127 @@
  },
  "news": [
   {
-   "date": "2026-12-12",
-   "link": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/a-ceo-who-brings-his-wife-to-work/",
+   "source": "24/7 Wall St.",
+   "summary": "PepsiCo's CEO has a new regular at executive meetings, and her questions are making staffers squirm. With the board eyeing his job and Coca-Cola pulling ahead, the question is who really gets a seat at the table.",
+   "title": "A CEO Who Brings His Wife To Work"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-ford-automaker-better-140400689.html",
+   "source": "Zacks",
+   "summary": "GM's higher ROIC, earnings outlook and buybacks give it an edge over Ford heading into 2027, despite cost pressures at both automakers.",
+   "title": "General Motors or Ford: Which Automaker is the Better Buy for 2027?"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.tikr.com/blog/lucid-just-gained-17-in-a-week-is-its-affordable-midsize-platform-really-that-good?ref=yahoofinance&tlnk=yf-261215-3vc8rxj6",
    "source": "TIKR",
-   "summary": "Key TakeawaysThe Verge\u2019s Nilay Patel said OpenAI, Anthropic and Google have a data network effect, where their products improve as usage grows. Alphabet has the usage, the cash and a stake in Anthropic, but open-weight models on Bedrock make switching easy.",
-   "title": "Opinion: OpenAI, Anthropic and Google Have \u201ca Data Network Effect,\u201d per Nilay Patel. Alphabet\u2019s Lead Gets Harder to Catch"
+   "summary": "Key TakeawaysLucid shares gained 17% in a week after it revealed its Midsize platform for EVs starting under $50,000. Midsize production starts in the second half of 2027, while Rivian\u2019s cheaper R2 is already on the road and Ford has the cash to wait.",
+   "title": "Lucid Just Gained 17% in a Week. Is Its Affordable Midsize Platform Really That Good?"
   },
   {
-   "date": "2026-12-12",
-   "link": "https://www.tikr.com/blog/tesla-has-relatively-flat-revenues-declining-free-cash-flow-per-a-top-vc-optimus-and-cybercab-have-to-fix-that?ref=yahoofinance&tlnk=yf-261212-478f8pg2",
+   "date": "2026-12-15",
+   "link": "https://www.tikr.com/blog/tesla-hikes-model-y-l-price-while-rivals-cut-theirs-is-its-pricing-power-back?ref=yahoofinance&tlnk=yf-261215-vf6qpxmv",
    "source": "TIKR",
-   "summary": "Key TakeawaysTesla ended its merger talks with SpaceX on Dec. 7, so the stock now stands on Tesla\u2019s own numbers.",
-   "title": "Tesla Has \u201cRelatively Flat Revenues, Declining Free Cash Flow,\u201d per a Top VC. Optimus and Cybercab Have to Fix That"
+   "summary": "Key TakeawaysTesla raised the price of its six-seat Model Y L by $2,000 to $63,990, while Ford is offering $4,500 off its 2026 Mustang Mach-E this month. The higher price shows real demand for that one trim, but not yet pricing power across Tesla\u2019s lineup.",
+   "title": "Tesla Hikes Model Y L Price While Rivals Cut Theirs. Is Its Pricing Power Back?"
   },
   {
-   "date": "2026-12-11",
-   "link": "https://app.moby.co/home/news/news-washington-is-learning-from-brussels-mistake-regarding-chinese-evs?utm_source=yahoo_finance&utm_medium=rss",
-   "source": "Moby",
-   "summary": "The House passed a bipartisan bill to restrict Chinese EVs and software starting next year.",
-   "title": "Washington Is Learning From Brussels\u2019 Mistake on Chinese EVs"
+   "date": "2026-12-15",
+   "link": "https://www.fool.com/investing/2026/12/15/ford-newest-business-worth-usd8-billion-just-getting-started/",
+   "source": "Motley Fool",
+   "summary": "Ford's newest business is already moving the needle for the automaker, and it might need to expand sooner than anticipated.",
+   "title": "Ford's Newest Business Could Be Worth $8 Billion -- and It's Just Getting Started"
   },
   {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/stocks/article/nissans-14-billion-bet-on-us-plants-will-fuel-our-momentum-americas-chief-says-182336322.html",
-   "source": "Yahoo Finance",
-   "summary": "Nissan is expanding in the US with a $1.4 billion investment across two plants to build hybrids and new SUVs and trucks.",
-   "title": "Nissan's $1.4 billion bet on US plants will 'fuel our momentum,' Americas chief says"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.investors.com/news/elon-musk-couldnt-stop-the-blue-wave-tesla-and-spacex-now-face-the-consequences/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "Elon Musk spent huge sums on GOP campaigns that failed. Now Tesla and SpaceX face a potentially hostile political climate.",
-   "title": "Elon Musk Couldn't Stop The Blue Wave. Tesla And SpaceX Now Face The Consequences."
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/article/nvidia-stock-tests-a-13-year-floor-at-a-valuation-not-seen-since-2008-151522826.html",
-   "source": "Yahoo Finance",
-   "summary": "History offers both hope and a warning for Nvidia investors with the stock down nearly half from its record.",
-   "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008"
+   "date": "2026-12-14",
+   "link": "https://www.kiplinger.com/investing/stocks/top-stocks-under-20-dollars-to-buy-and-hold",
+   "source": "Kiplinger",
+   "summary": "Our top picks for stocks priced under $20 offer strong fundamentals and reliable dividends, so they represent good value, too.",
+   "title": "Top Stocks Under $20 to Buy and Hold"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c9481662b74a",
+  "digest": "cdcbcca908b8",
   "items": [
    {
-    "date": "2026-12-12",
-    "link": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/2026/12/15/a-ceo-who-brings-his-wife-to-work/",
     "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysThe Verge\u2019s Nilay Patel said OpenAI, Anthropic and Google have a data network effect, where their products improve as usage grows. Alphabet has the usage, the cash and a stake in Anthropic, but open-weight models on Bedrock make switching easy.",
+    "source": "24/7 Wall St.",
+    "summary": "PepsiCo's CEO has a new regular at executive meetings, and her questions are making staffers squirm. With the board eyeing his job and Coca-Cola pulling ahead, the question is who really gets a seat at the table.",
     "tag": "neutral",
-    "title": "Opinion: OpenAI, Anthropic and Google Have \u201ca Data Network Effect,\u201d per Nilay Patel. Alphabet\u2019s Lead Gets Harder to Catch",
+    "title": "A CEO Who Brings His Wife To Work",
     "why": ""
    },
    {
-    "date": "2026-12-12",
-    "link": "https://www.tikr.com/blog/tesla-has-relatively-flat-revenues-declining-free-cash-flow-per-a-top-vc-optimus-and-cybercab-have-to-fix-that?ref=yahoofinance&tlnk=yf-261212-478f8pg2",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysTesla ended its merger talks with SpaceX on Dec. 7, so the stock now stands on Tesla\u2019s own numbers.",
-    "tag": "neutral",
-    "title": "Tesla Has \u201cRelatively Flat Revenues, Declining Free Cash Flow,\u201d per a Top VC. Optimus and Cybercab Have to Fix That",
-    "why": ""
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://app.moby.co/home/news/news-washington-is-learning-from-brussels-mistake-regarding-chinese-evs?utm_source=yahoo_finance&utm_medium=rss",
-    "plain": "The US House passed a bill to limit Chinese electric cars and software starting next year.",
-    "source": "Moby",
-    "summary": "The House passed a bipartisan bill to restrict Chinese EVs and software starting next year.",
-    "tag": "good",
-    "title": "Washington Is Learning From Brussels\u2019 Mistake on Chinese EVs",
-    "why": "It reduces competition from Chinese electric vehicle makers in the US market."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/stocks/article/nissans-14-billion-bet-on-us-plants-will-fuel-our-momentum-americas-chief-says-182336322.html",
-    "plain": "Nissan is spending 1.4 billion dollars to upgrade two US factories for hybrids, SUVs, and trucks.",
-    "source": "Yahoo Finance",
-    "summary": "Nissan is expanding in the US with a $1.4 billion investment across two plants to build hybrids and new SUVs and trucks.",
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-ford-automaker-better-140400689.html",
+    "plain": "General Motors holds an advantage over Ford going into next year due to stronger returns on money invested and earnings outlooks.",
+    "source": "Zacks",
+    "summary": "GM's higher ROIC, earnings outlook and buybacks give it an edge over Ford heading into 2027, despite cost pressures at both automakers.",
     "tag": "bad",
-    "title": "Nissan's $1.4 billion bet on US plants will 'fuel our momentum,' Americas chief says",
-    "why": "A rival car company is increasing its US production capacity."
+    "title": "General Motors or Ford: Which Automaker is the Better Buy for 2027?",
+    "why": "A rival automaker is currently outperforming Ford financially."
    },
    {
-    "date": "2026-12-11",
-    "link": "https://www.investors.com/news/elon-musk-couldnt-stop-the-blue-wave-tesla-and-spacex-now-face-the-consequences/?src=A00220&yptr=yahoo",
-    "plain": "",
-    "source": "Investor's Business Daily",
-    "summary": "Elon Musk spent huge sums on GOP campaigns that failed. Now Tesla and SpaceX face a potentially hostile political climate.",
+    "date": "2026-12-15",
+    "link": "https://www.tikr.com/blog/lucid-just-gained-17-in-a-week-is-its-affordable-midsize-platform-really-that-good?ref=yahoofinance&tlnk=yf-261215-3vc8rxj6",
+    "plain": "Rivals are launching affordable electric vehicles, but Ford has enough cash to wait before making its next move.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysLucid shares gained 17% in a week after it revealed its Midsize platform for EVs starting under $50,000. Midsize production starts in the second half of 2027, while Rivian\u2019s cheaper R2 is already on the road and Ford has the cash to wait.",
     "tag": "neutral",
-    "title": "Elon Musk Couldn't Stop The Blue Wave. Tesla And SpaceX Now Face The Consequences.",
-    "why": ""
+    "title": "Lucid Just Gained 17% in a Week. Is Its Affordable Midsize Platform Really That Good?",
+    "why": "Having cash provides safety, but waiting means delaying new products."
    },
    {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/article/nvidia-stock-tests-a-13-year-floor-at-a-valuation-not-seen-since-2008-151522826.html",
+    "date": "2026-12-15",
+    "link": "https://www.tikr.com/blog/tesla-hikes-model-y-l-price-while-rivals-cut-theirs-is-its-pricing-power-back?ref=yahoofinance&tlnk=yf-261215-vf6qpxmv",
+    "plain": "Ford is offering a four thousand five hundred dollar discount on the Mustang Mach-E this month to attract buyers.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysTesla raised the price of its six-seat Model Y L by $2,000 to $63,990, while Ford is offering $4,500 off its 2026 Mustang Mach-E this month. The higher price shows real demand for that one trim, but not yet pricing power across Tesla\u2019s lineup.",
+    "tag": "mixed",
+    "title": "Tesla Hikes Model Y L Price While Rivals Cut Theirs. Is Its Pricing Power Back?",
+    "why": "Discounts help sell vehicles quickly but lower profit per vehicle."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.fool.com/investing/2026/12/15/ford-newest-business-worth-usd8-billion-just-getting-started/",
+    "plain": "Ford started a new business that is already helping the company and might need to grow faster than expected.",
+    "source": "Motley Fool",
+    "summary": "Ford's newest business is already moving the needle for the automaker, and it might need to expand sooner than anticipated.",
+    "tag": "good",
+    "title": "Ford's Newest Business Could Be Worth $8 Billion -- and It's Just Getting Started",
+    "why": "A new successful business brings in extra revenue."
+   },
+   {
+    "date": "2026-12-14",
+    "link": "https://www.kiplinger.com/investing/stocks/top-stocks-under-20-dollars-to-buy-and-hold",
     "plain": "",
-    "source": "Yahoo Finance",
-    "summary": "History offers both hope and a warning for Nvidia investors with the stock down nearly half from its record.",
+    "source": "Kiplinger",
+    "summary": "Our top picks for stocks priced under $20 offer strong fundamentals and reliable dividends, so they represent good value, too.",
     "tag": "neutral",
-    "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
+    "title": "Top Stocks Under $20 to Buy and Hold",
     "why": ""
    }
   ],
-  "overview": "Recent news focuses on broader tech and automotive industry events, including new US rules targeting Chinese electric vehicles."
+  "overview": "Recent news covers general industry comparisons and a growing new business for Ford, along with pricing discounts on some of its electric vehicles."
  },
- "news_fetched": "2026-12-12",
+ "news_fetched": "2026-12-15",
  "profile": {
   "beta": 1.883,
   "city": "Dearborn",
   "country": "United States",
   "employees": 169000.0,
-  "forward_pe": 6.2549243,
+  "forward_pe": 6.150408,
   "high_52w": 17.78,
   "industry": "Auto Manufacturers",
   "long_name": "Ford Motor Company",
   "low_52w": 11.05,
-  "market_cap": 46600847360.0,
+  "market_cap": 45822173184.0,
   "profit_margin": -0.041690003,
   "quote_type": "EQUITY",
   "revenue": 186965000192.0,

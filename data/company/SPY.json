@@ -99,123 +99,123 @@
  },
  "news": [
   {
-   "date": "2026-12-11",
-   "link": "https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/",
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/this-mortgage-bond-etf-yields-over-4-and-pays-monthly-but-income-isnt-the-whole-story/",
    "source": "24/7 Wall St.",
-   "summary": "A Goldman Sachs fund costs nearly the same as SPY yet reshuffles the S&P 500 using four investing traits. Before retirees switch, they should see what the plain index has done to it over five and ten years.",
-   "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500"
+   "summary": "A monthly check from government-backed mortgages sounds safe, yet the payout swings, the share price slides when rates climb, and the IRS may tax it harder than stock dividends. Before you chase the yield, check where you plan to hold it.",
+   "title": "This Mortgage Bond ETF Yields Over 4% and Pays Monthly but Income Isn\u2019t the Whole Story"
   },
   {
-   "date": "2026-12-11",
-   "link": "https://247wallst.com/investing/2026/12/11/skydance-stock-was-the-sp-500s-best-on-a-brutal-day-and-an-insider-is-buying/",
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/warren-buffett-first-bought-bank-of-america-stock-in-2007-5000-invested-then-is-now-worth-this/",
    "source": "24/7 Wall St.",
-   "summary": "Skydance surged while nearly the entire S&P 500 bled, and a director with a giant stake keeps buying near the lows. One quieter options move may say more about his conviction than any of the share purchases.",
-   "title": "Skydance Stock Was the S&P 500\u2019s Best on a Brutal Day, and an Insider Is Buying"
+   "summary": "Buffett's name has been attached to Bank of America for years, but loyalty before the financial crisis came with brutal swings and a market-beating index always in view. One regulatory question now decides whether today's steep discount becomes an opportunity or a trap.",
+   "title": "Warren Buffett First Bought Bank of America Stock in 2007. $5,000 Invested Then Is Now Worth This Much."
   },
   {
-   "date": "2026-12-11",
-   "link": "https://www.trefis.com/stock/spy/articles/633813/how-long-did-27-market-sell-offs-last/2026-12-11",
-   "source": "Trefis",
-   "summary": "For questions about this article or underlying research, email help@trefis.com.",
-   "title": "How Long Did 27 Market Sell-Offs Last?"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.trefis.com/stock/spy/articles/634085/what-s-happening-under-the-s-p-500-s-nearly-10-drop/2026-12-11",
-   "source": "Trefis",
-   "summary": "Today's big story: Why Love The Yo-Yo Economy.",
-   "title": "What's Happening Under The S&P 500's Nearly 10% Drop"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.trefis.com/stock/spy/articles/633669/prices-fell-0-1-in-november-gasoline-did-all-of-it-here-s-what-stocks-did-the-last-6-times/2026-12-11",
-   "source": "Trefis",
-   "summary": "For questions about this article or underlying research, email help@trefis.com.",
-   "title": "Prices Fell 0.1% In November. Gasoline Did All Of It. Here's What Stocks Did The Last 6 Times"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://247wallst.com/investing/2026/12/11/vix-today-what-wall-streets-fear-gauge-is-telling-investors-this-morning/",
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/sp-500-today-what-investors-need-to-know-as-the-stock-market-opens/",
    "source": "24/7 Wall St.",
-   "summary": "A sudden jolt in Wall Street's fear gauge has rattled tech, small caps, and blue chips alike, and a 2:00 p.m. Fed announcement could decide whether the panic fades or deepens. Four forces are pulling the strings.",
-   "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors This Morning"
+   "summary": "Oracle beat revenue estimates and futures jumped, yet one number buried in its report has analysts worried about the AI trade. Before you trust the rally, find out what the market is really watching.",
+   "title": "S&P 500 Today: What Investors Need to Know as the Stock Market Opens"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/vix-today-what-wall-streets-fear-gauge-is-telling-investors-at-the-opening-bell/",
+   "source": "24/7 Wall St.",
+   "summary": "The market swung from calm to fear and back again in just a few weeks, and traders are still paying up for protection. Find out what spooked the options market and which names carry the most risk this week.",
+   "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/economy/articles/ppi-advances-slower-empire-state-142400786.html",
+   "source": "Zacks",
+   "summary": "Year over year PPI at +5.7% came way down from an unrevised +6.5% for October.",
+   "title": "PPI Advances Slower, Empire State Stronger"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/todays-63-year-olds-hold-more-stock-than-pre-retirees-did-before-the-2008-crash/",
+   "source": "24/7 Wall St.",
+   "summary": "Americans nearing retirement have quietly loaded up on stocks, and the market they own looks more top-heavy than ever. Run the numbers on a 2008-style crash, and you may find a gap worth tens of thousands of dollars.",
+   "title": "Today\u2019s 63-Year-Olds Hold More Stock Than Pre-Retirees Did Before the 2008 Crash"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "36179fa4555e",
+  "digest": "6ff1dc9d21f7",
   "items": [
    {
-    "date": "2026-12-11",
-    "link": "https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/",
-    "plain": "Goldman Sachs launched an investment fund with a low fee that is close to what SPY charges.",
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/2026/12/15/this-mortgage-bond-etf-yields-over-4-and-pays-monthly-but-income-isnt-the-whole-story/",
+    "plain": "A mortgage bond fund pays monthly cash, but the payout changes and share prices drop when interest rates rise.",
     "source": "24/7 Wall St.",
-    "summary": "A Goldman Sachs fund costs nearly the same as SPY yet reshuffles the S&P 500 using four investing traits. Before retirees switch, they should see what the plain index has done to it over five and ten years.",
-    "tag": "bad",
-    "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
-    "why": "Cheaper rival funds create direct competition for customer money."
+    "summary": "A monthly check from government-backed mortgages sounds safe, yet the payout swings, the share price slides when rates climb, and the IRS may tax it harder than stock dividends. Before you chase the yield, check where you plan to hold it.",
+    "tag": "neutral",
+    "title": "This Mortgage Bond ETF Yields Over 4% and Pays Monthly but Income Isn\u2019t the Whole Story",
+    "why": "Income changes and price drops balance out the regular payouts."
    },
    {
-    "date": "2026-12-11",
-    "link": "https://247wallst.com/investing/2026/12/11/skydance-stock-was-the-sp-500s-best-on-a-brutal-day-and-an-insider-is-buying/",
-    "plain": "One company in the index rose while most other stocks fell, and a leader bought shares.",
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/2026/12/15/warren-buffett-first-bought-bank-of-america-stock-in-2007-5000-invested-then-is-now-worth-this/",
+    "plain": "Warren Buffett has held Bank of America stock for many years through major market swings.",
     "source": "24/7 Wall St.",
-    "summary": "Skydance surged while nearly the entire S&P 500 bled, and a director with a giant stake keeps buying near the lows. One quieter options move may say more about his conviction than any of the share purchases.",
+    "summary": "Buffett's name has been attached to Bank of America for years, but loyalty before the financial crisis came with brutal swings and a market-beating index always in view. One regulatory question now decides whether today's steep discount becomes an opportunity or a trap.",
     "tag": "neutral",
-    "title": "Skydance Stock Was the S&P 500\u2019s Best on a Brutal Day, and an Insider Is Buying",
-    "why": "Single company changes have little effect on the overall fund business."
+    "title": "Warren Buffett First Bought Bank of America Stock in 2007. $5,000 Invested Then Is Now Worth This Much.",
+    "why": "Long term holding history does not change current operations."
    },
    {
-    "date": "2026-12-11",
-    "link": "https://www.trefis.com/stock/spy/articles/633813/how-long-did-27-market-sell-offs-last/2026-12-11",
-    "plain": "A research report examines how long past market drops lasted across twenty-seven different times.",
-    "source": "Trefis",
-    "summary": "For questions about this article or underlying research, email help@trefis.com.",
-    "tag": "neutral",
-    "title": "How Long Did 27 Market Sell-Offs Last?",
-    "why": "Historical research reports do not change how the fund operates."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.trefis.com/stock/spy/articles/634085/what-s-happening-under-the-s-p-500-s-nearly-10-drop/2026-12-11",
-    "plain": "The broader market index followed by the fund dropped by nearly ten percent.",
-    "source": "Trefis",
-    "summary": "Today's big story: Why Love The Yo-Yo Economy.",
-    "tag": "bad",
-    "title": "What's Happening Under The S&P 500's Nearly 10% Drop",
-    "why": "A smaller total value lowers the fees the fund can collect."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.trefis.com/stock/spy/articles/633669/prices-fell-0-1-in-november-gasoline-did-all-of-it-here-s-what-stocks-did-the-last-6-times/2026-12-11",
-    "plain": "Overall prices dropped slightly in November due to cheaper gasoline, prompting studies of past stock reactions.",
-    "source": "Trefis",
-    "summary": "For questions about this article or underlying research, email help@trefis.com.",
-    "tag": "neutral",
-    "title": "Prices Fell 0.1% In November. Gasoline Did All Of It. Here's What Stocks Did The Last 6 Times",
-    "why": "General price shifts do not directly impact the fund's business."
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://247wallst.com/investing/2026/12/11/vix-today-what-wall-streets-fear-gauge-is-telling-investors-this-morning/",
-    "plain": "A measure of market fear surged, causing stock prices to shake before a central bank update.",
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/2026/12/15/sp-500-today-what-investors-need-to-know-as-the-stock-market-opens/",
+    "plain": "Oracle reported higher revenue, but a specific detail in the report worries analysts about artificial intelligence.",
     "source": "24/7 Wall St.",
-    "summary": "A sudden jolt in Wall Street's fear gauge has rattled tech, small caps, and blue chips alike, and a 2:00 p.m. Fed announcement could decide whether the panic fades or deepens. Four forces are pulling the strings.",
+    "summary": "Oracle beat revenue estimates and futures jumped, yet one number buried in its report has analysts worried about the AI trade. Before you trust the rally, find out what the market is really watching.",
+    "tag": "mixed",
+    "title": "S&P 500 Today: What Investors Need to Know as the Stock Market Opens",
+    "why": "Good sales are balanced by hidden worries about future tech trends."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/2026/12/15/vix-today-what-wall-streets-fear-gauge-is-telling-investors-at-the-opening-bell/",
+    "plain": "The stock market fear gauge showed wild swings as traders paid more money to protect their portfolios.",
+    "source": "24/7 Wall St.",
+    "summary": "The market swung from calm to fear and back again in just a few weeks, and traders are still paying up for protection. Find out what spooked the options market and which names carry the most risk this week.",
     "tag": "neutral",
-    "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors This Morning",
-    "why": "Market-wide panic does not change how the fund does business."
+    "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+    "why": "Market fear reflects trader emotions rather than business operations."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/economy/articles/ppi-advances-slower-empire-state-142400786.html",
+    "plain": "The producer price index, which measures inflation for businesses, slowed down to 5.7 percent compared to the prior month.",
+    "source": "Zacks",
+    "summary": "Year over year PPI at +5.7% came way down from an unrevised +6.5% for October.",
+    "tag": "good",
+    "title": "PPI Advances Slower, Empire State Stronger",
+    "why": "Slower business inflation is a positive sign for the economy."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/2026/12/15/todays-63-year-olds-hold-more-stock-than-pre-retirees-did-before-the-2008-crash/",
+    "plain": "Older Americans nearing retirement currently own more stocks than people did before the 2008 financial crash.",
+    "source": "24/7 Wall St.",
+    "summary": "Americans nearing retirement have quietly loaded up on stocks, and the market they own looks more top-heavy than ever. Run the numbers on a 2008-style crash, and you may find a gap worth tens of thousands of dollars.",
+    "tag": "neutral",
+    "title": "Today\u2019s 63-Year-Olds Hold More Stock Than Pre-Retirees Did Before the 2008 Crash",
+    "why": "Retirement savings levels describe public behavior rather than corporate health."
    }
   ],
-  "overview": "Recent news highlights competition from a low-fee rival fund and an overall market drop of nearly ten percent. Other stories discuss past market declines and general investor worry."
+  "overview": "Recent news covers various market trends including mortgage bonds, tech earnings, inflation data, and retirement savings."
  },
- "news_fetched": "2026-12-12",
+ "news_fetched": "2026-12-15",
  "profile": {
   "expense_ratio": 0.0945,
   "fund_assets": 783604776960.0,
   "high_52w": 781.62,
   "long_name": "State Street SPDR S&P 500 ETF Trust",
   "low_52w": 629.28,
-  "pe": 21.395536,
+  "pe": 21.106438,
   "quote_type": "ETF",
   "summary": "The trust seeks to achieve its investment objective by holding a portfolio of the common stocks that are included in the index (the \u201cPortfolio\u201d), with the weight of each stock in the Portfolio substantially corresponding to the weight of such stock in the index."
  }

@@ -94,128 +94,128 @@
  },
  "news": [
   {
-   "date": "2026-12-12",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html",
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/video/gm-promotes-sterling-anderson-to-president-amid-ongoing-succession-talks-152804780.html",
+   "source": "Yahoo Finance Video",
+   "summary": "General Motors (GM) names Sterling Anderson as its new president while current president Mark Reuss moves into a vice chair role.\n\nThe 8:30 Hosts Pras Subramanian, Jake Conley, and Julie Hyman discuss what this news could mean for ongoing succession speculation for GM CEO Mary Barra.",
+   "title": "GM promotes Sterling Anderson to president amid ongoing succession talks"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.freep.com/story/money/business/2026/12/15/renaissance-center-final-approval-incentives/93232049007/",
+   "source": "Detroit Free Press",
+   "summary": "The Michigan Strategic Fund in Lansing voted to approve $300M state-level tax capture and a 'Renaissance Zone' designation for the project.",
+   "title": "$2.2B Renaissance Center project gains Lansing's OK for incentives"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/gm-promotes-sterling-anderson-president-153953904.html",
    "source": "Investing.com",
-   "summary": "Investing.com -- Anthropic and four other companies are set to join the Nasdaq 100 index as part of its annual reconstitution, Nasdaq announced Friday.",
-   "title": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle"
+   "summary": "Investing.com -- General Motors Company (NASDAQ:GM) announced Tuesday that Chief Product Officer Sterling Anderson will assume the role of president effective Jan. 11, 2027, while current President Mark Reuss will transition to vice chair. Both executives will continue reporting directly to Chair and Chief Executive Officer Mary Barra, cementing a major structural shift as the automaker accelerates its pivot toward software-defined vehicles and autonomy.",
+   "title": "GM promotes Sterling Anderson to president, Mark Reuss to vice chair"
   },
   {
-   "date": "2026-12-11",
-   "link": "https://www.investors.com/news/elon-musk-couldnt-stop-the-blue-wave-tesla-and-spacex-now-face-the-consequences/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "Elon Musk spent huge sums on GOP campaigns that failed. Now Tesla and SpaceX face a potentially hostile political climate.",
-   "title": "Elon Musk Couldn't Stop The Blue Wave. Tesla And SpaceX Now Face The Consequences."
+   "date": "2026-12-15",
+   "link": "https://ca.finance.yahoo.com/news/gm-reshuffles-top-brass-names-152939960.html",
+   "source": "Reuters",
+   "summary": "Dec 15 (Reuters) - General Motors on Tuesday named Mark Reuss vice chair and Sterling Anderson president, elevating two senior executives as the automaker weighs its next phase amid growing pressure",
+   "title": "GM reshuffles top brass, names Reuss vice chair and Anderson president"
   },
   {
-   "date": "2026-12-11",
-   "link": "https://www.tikr.com/blog/by-2031-2032-carmakers-without-autonomy-fall-behind-says-rivians-ceo-ford-and-gm-have-a-deadline?ref=yahoofinance&tlnk=yf-261211-r7jhhvj9",
-   "source": "TIKR",
-   "summary": "Key TakeawaysRivian CEO RJ Scaringe said carmakers without a high level of autonomy will start to lose market share fast by around 2031 or 2032. Ford and GM have both promised eyes-off highway driving in 2028, well ahead of his deadline.",
-   "title": "By \u201c2031, 2032,\u201d Carmakers Without Autonomy Fall Behind, Says Rivian\u2019s CEO. Ford and GM Have a Deadline"
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/jim-cramer-says-hed-much-rather-own-spacex-than-tesla-today-tesla-is-rising-4-after-eu-states-voted-to-approve-its-assisted-driving-system/",
+   "source": "24/7 Wall St.",
+   "summary": "Jim Cramer picked a side in the Musk rivalry on TV, and within hours Europe handed Tesla a win he never saw coming. Can a regulatory breakthrough outweigh a valuation that worries Wall Street's loudest bull?",
+   "title": "Jim Cramer Says He\u2019d \u2018Much Rather Own SpaceX\u2019 Than Tesla. Today Tesla Is Rising 4% After EU States Voted to Approve Its Assisted Driving System"
   },
   {
-   "date": "2026-12-11",
-   "link": "https://www.tikr.com/blog/mp-materials-keeps-sliding-why-morgan-stanley-still-sees-60-upside?ref=yahoofinance&tlnk=yf-261211-wpjxvv6q",
-   "source": "TIKR",
-   "summary": "Key TakeawaysMorgan Stanley kept its Overweight rating on MP Materials on Dec. 10 but cut its price target to $58 from $66, still about 60% above the stock\u2019s $36.",
-   "title": "MP Materials Keeps Sliding: Why Morgan Stanley Still Sees 60% Upside"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://www.trefis.com/stock/gm/articles/634070/should-gm-stock-investors-worry-about-its-next-bill/2026-12-11",
-   "source": "Trefis",
-   "summary": "Today's big story: Why Love The Yo-Yo Economy.",
-   "title": "Should GM Stock Investors Worry About Its Next Bill?"
-  },
-  {
-   "date": "2026-12-10",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-gm-stock-moves-214503564.html",
-   "source": "Zacks",
-   "summary": "General Motors (GM) closed the most recent trading day at $81.7, moving 1.66% from the previous trading session.",
-   "title": "General Motors (GM) Stock Moves -1.66%: What You Should Know"
+   "date": "2026-12-15",
+   "link": "https://www.wsj.com/business/c-suite/gm-names-mark-reuss-as-vice-chair-sterling-anderson-as-president-89233ceb?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "The automaker named Mark Reuss as vice chair and Sterling Anderson as president, spotlighting the race to find a successor to Chair and Chief Executive Mary Barra.",
+   "title": "GM Reshuffles Leadership as CEO Succession Comes Into Focus"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "8ecabc1a1325",
+  "digest": "5844a060b8ff",
   "items": [
    {
-    "date": "2026-12-12",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html",
-    "plain": "",
-    "source": "Investing.com",
-    "summary": "Investing.com -- Anthropic and four other companies are set to join the Nasdaq 100 index as part of its annual reconstitution, Nasdaq announced Friday.",
-    "tag": "bad",
-    "title": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
-    "why": ""
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://www.investors.com/news/elon-musk-couldnt-stop-the-blue-wave-tesla-and-spacex-now-face-the-consequences/?src=A00220&yptr=yahoo",
-    "plain": "",
-    "source": "Investor's Business Daily",
-    "summary": "Elon Musk spent huge sums on GOP campaigns that failed. Now Tesla and SpaceX face a potentially hostile political climate.",
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/video/gm-promotes-sterling-anderson-to-president-amid-ongoing-succession-talks-152804780.html",
+    "plain": "General Motors named Sterling Anderson as its new president and moved Mark Reuss to a vice chair role.",
+    "source": "Yahoo Finance Video",
+    "summary": "General Motors (GM) names Sterling Anderson as its new president while current president Mark Reuss moves into a vice chair role.\n\nThe 8:30 Hosts Pras Subramanian, Jake Conley, and Julie Hyman discuss what this news could mean for ongoing succession speculation for GM CEO Mary Barra.",
     "tag": "neutral",
-    "title": "Elon Musk Couldn't Stop The Blue Wave. Tesla And SpaceX Now Face The Consequences.",
-    "why": ""
+    "title": "GM promotes Sterling Anderson to president amid ongoing succession talks",
+    "why": "Leadership changes do not directly change business operations."
    },
    {
-    "date": "2026-12-11",
-    "link": "https://www.tikr.com/blog/by-2031-2032-carmakers-without-autonomy-fall-behind-says-rivians-ceo-ford-and-gm-have-a-deadline?ref=yahoofinance&tlnk=yf-261211-r7jhhvj9",
-    "plain": "A rival car boss says companies need self-driving tech by 2031 to avoid losing sales, but GM plans to have it by 2028.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysRivian CEO RJ Scaringe said carmakers without a high level of autonomy will start to lose market share fast by around 2031 or 2032. Ford and GM have both promised eyes-off highway driving in 2028, well ahead of his deadline.",
+    "date": "2026-12-15",
+    "link": "https://www.freep.com/story/money/business/2026/12/15/renaissance-center-final-approval-incentives/93232049007/",
+    "plain": "State officials approved tax breaks and a special zone designation for a major project.",
+    "source": "Detroit Free Press",
+    "summary": "The Michigan Strategic Fund in Lansing voted to approve $300M state-level tax capture and a 'Renaissance Zone' designation for the project.",
     "tag": "good",
-    "title": "By \u201c2031, 2032,\u201d Carmakers Without Autonomy Fall Behind, Says Rivian\u2019s CEO. Ford and GM Have a Deadline",
-    "why": "GM meets the future tech deadline ahead of schedule."
+    "title": "$2.2B Renaissance Center project gains Lansing's OK for incentives",
+    "why": "Tax breaks save money on building projects."
    },
    {
-    "date": "2026-12-11",
-    "link": "https://www.tikr.com/blog/mp-materials-keeps-sliding-why-morgan-stanley-still-sees-60-upside?ref=yahoofinance&tlnk=yf-261211-wpjxvv6q",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysMorgan Stanley kept its Overweight rating on MP Materials on Dec. 10 but cut its price target to $58 from $66, still about 60% above the stock\u2019s $36.",
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/gm-promotes-sterling-anderson-president-153953904.html",
+    "plain": "General Motors announced that Sterling Anderson will become president and Mark Reuss will become vice chair.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- General Motors Company (NASDAQ:GM) announced Tuesday that Chief Product Officer Sterling Anderson will assume the role of president effective Jan. 11, 2027, while current President Mark Reuss will transition to vice chair. Both executives will continue reporting directly to Chair and Chief Executive Officer Mary Barra, cementing a major structural shift as the automaker accelerates its pivot toward software-defined vehicles and autonomy.",
     "tag": "neutral",
-    "title": "MP Materials Keeps Sliding: Why Morgan Stanley Still Sees 60% Upside",
-    "why": ""
+    "title": "GM promotes Sterling Anderson to president, Mark Reuss to vice chair",
+    "why": "Executive reassignments happen routinely and have no direct financial impact."
    },
    {
-    "date": "2026-12-11",
-    "link": "https://www.trefis.com/stock/gm/articles/634070/should-gm-stock-investors-worry-about-its-next-bill/2026-12-11",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "Today's big story: Why Love The Yo-Yo Economy.",
+    "date": "2026-12-15",
+    "link": "https://ca.finance.yahoo.com/news/gm-reshuffles-top-brass-names-152939960.html",
+    "plain": "General Motors promoted two top executives as the company plans its next steps.",
+    "source": "Reuters",
+    "summary": "Dec 15 (Reuters) - General Motors on Tuesday named Mark Reuss vice chair and Sterling Anderson president, elevating two senior executives as the automaker weighs its next phase amid growing pressure",
     "tag": "neutral",
-    "title": "Should GM Stock Investors Worry About Its Next Bill?",
-    "why": ""
+    "title": "GM reshuffles top brass, names Reuss vice chair and Anderson president",
+    "why": "Shuffling leaders is internal organization rather than direct business growth."
    },
    {
-    "date": "2026-12-10",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-gm-stock-moves-214503564.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "General Motors (GM) closed the most recent trading day at $81.7, moving 1.66% from the previous trading session.",
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/2026/12/15/jim-cramer-says-hed-much-rather-own-spacex-than-tesla-today-tesla-is-rising-4-after-eu-states-voted-to-approve-its-assisted-driving-system/",
+    "plain": "A television commentator discussed stock preferences while Europe approved a rival company system.",
+    "source": "24/7 Wall St.",
+    "summary": "Jim Cramer picked a side in the Musk rivalry on TV, and within hours Europe handed Tesla a win he never saw coming. Can a regulatory breakthrough outweigh a valuation that worries Wall Street's loudest bull?",
     "tag": "neutral",
-    "title": "General Motors (GM) Stock Moves -1.66%: What You Should Know",
-    "why": ""
+    "title": "Jim Cramer Says He\u2019d \u2018Much Rather Own SpaceX\u2019 Than Tesla. Today Tesla Is Rising 4% After EU States Voted to Approve Its Assisted Driving System",
+    "why": "This news is about a competitor and commentators, not General Motors."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.wsj.com/business/c-suite/gm-names-mark-reuss-as-vice-chair-sterling-anderson-as-president-89233ceb?siteid=yhoof2&yptr=yahoo",
+    "plain": "General Motors changed top leaders to highlight the process of finding a future chief executive.",
+    "source": "The Wall Street Journal",
+    "summary": "The automaker named Mark Reuss as vice chair and Sterling Anderson as president, spotlighting the race to find a successor to Chair and Chief Executive Mary Barra.",
+    "tag": "neutral",
+    "title": "GM Reshuffles Leadership as CEO Succession Comes Into Focus",
+    "why": "Planning a future leader is an internal corporate step."
    }
   ],
-  "overview": "Recent news discusses General Motors facing pressure to develop self-driving technology on time to stay competitive."
+  "overview": "General Motors is shifting its leadership by naming Sterling Anderson as president and Mark Reuss as vice chair, while also securing tax support for a large project."
  },
- "news_fetched": "2026-12-12",
+ "news_fetched": "2026-12-15",
  "profile": {
   "beta": 1.415,
   "city": "Detroit",
   "country": "United States",
   "employees": 156000.0,
-  "forward_pe": 5.6938696,
+  "forward_pe": 5.560541,
   "high_52w": 93.7,
   "industry": "Auto Manufacturers",
   "long_name": "General Motors Company",
   "low_52w": 70.43,
-  "market_cap": 70967812096.0,
-  "pe": 18.40919,
+  "market_cap": 69306023936.0,
+  "pe": 17.978119,
   "profit_margin": 0.021170001,
   "quote_type": "EQUITY",
   "revenue": 186952007680.0,
