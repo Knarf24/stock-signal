@@ -101,6 +101,20 @@
  },
  "news": [
   {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exelon-corporation-exc-vs-aep-232024294.html",
+   "source": "Insider Monkey",
+   "summary": "Is EXC a good stock to buy? We came across a bullish thesis on Exelon Corporation on Astute Optics \u2013 US\u2019s Substack. In this article, we will summarize the bulls\u2019 thesis on EXC. Exelon Corporation\u2019s share was trading at $42.77 when that thesis was published. The stock is unchanged in 3 months. EXC\u2019s trailing and forward P/E [\u2026]",
+   "title": "Exelon Corporation (EXC) vs. AEP and DUK: Can a $41.7 Billion Grid Investment Turn Into Sustainable Earnings Growth?"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/if-a-bear-market-comes-these-utility-dividend-stocks-are-the-safe-place-to-be/",
+   "source": "24/7 Wall St.",
+   "summary": "The S&P 500 just shed 7.55% in a month, and income portfolios are usually the first to feel the pain. Five power companies say they can keep the checks coming, but one of them once slashed its dividend nearly 42%.",
+   "title": "If a Bear Market Comes, These Utility Dividend Stocks Are the Safe Place to Be"
+  },
+  {
    "date": "2026-12-14",
    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-lists-top-u-151045675.html",
    "source": "Investing.com",
@@ -127,26 +141,32 @@
    "source": "24/7 Wall St.",
    "summary": "Four household-name dividend payers can look identical in any brokerage account, yet where you hold them quietly decides how much the IRS takes each year. One of them carries a far heavier tax drag than the rest, and the gap compounds.",
    "title": "4 High-Yield Dividend Stocks Roth IRA Investors Should Own for Tax-Free Income"
-  },
-  {
-   "date": "2026-12-12",
-   "link": "https://247wallst.com/personal-finance/2026/12/12/a-couple-wants-6000-a-month-from-1-2-million-heres-the-yield-it-takes-and-the-portfolio-that-gets-there-without-reaching-for-junk/",
-   "source": "24/7 Wall St.",
-   "summary": "One circled number on a kitchen table, $6,000 a month, pushes a retired couple toward the riskiest corner of the income market. A six-stock blue-chip mix suggests another path, but it leaves a gap they must plan around.",
-   "title": "A Couple Wants $6,000 a Month From $1.2 Million. Here\u2019s the Yield It Takes, and the Portfolio That Gets There Without Reaching for Junk"
-  },
-  {
-   "date": "2026-12-12",
-   "link": "https://www.tikr.com/blog/how-many-shares-of-duke-energy-aep-or-xcel-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261212-rv8w4r72",
-   "source": "TIKR",
-   "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 2,765 shares of Duke Energy (about $350,700), 3,093 shares of American Electric Power (about $374,800) or 5,064 shares of Xcel Energy (about $382,400). Duke\u2019s higher yield saves about $31,600 against Xcel, though its dividend takes the biggest share of earnings, 67% of normalized EPS in fiscal 2025.",
-   "title": "How Many Shares of Duke Energy, AEP or Xcel Energy Pay $1,000 a Month in Dividends?"
   }
  ],
  "news_ai": {
   "by": "rules",
-  "digest": "e5ab59462969",
+  "digest": "06e930e88dfb",
   "items": [
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/exelon-corporation-exc-vs-aep-232024294.html",
+    "plain": "",
+    "source": "Insider Monkey",
+    "summary": "Is EXC a good stock to buy? We came across a bullish thesis on Exelon Corporation on Astute Optics \u2013 US\u2019s Substack. In this article, we will summarize the bulls\u2019 thesis on EXC. Exelon Corporation\u2019s share was trading at $42.77 when that thesis was published. The stock is unchanged in 3 months. EXC\u2019s trailing and forward P/E [\u2026]",
+    "tag": "good",
+    "title": "Exelon Corporation (EXC) vs. AEP and DUK: Can a $41.7 Billion Grid Investment Turn Into Sustainable Earnings Growth?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/2026/12/15/if-a-bear-market-comes-these-utility-dividend-stocks-are-the-safe-place-to-be/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "The S&P 500 just shed 7.55% in a month, and income portfolios are usually the first to feel the pain. Five power companies say they can keep the checks coming, but one of them once slashed its dividend nearly 42%.",
+    "tag": "neutral",
+    "title": "If a Bear Market Comes, These Utility Dividend Stocks Are the Safe Place to Be",
+    "why": ""
+   },
    {
     "date": "2026-12-14",
     "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-lists-top-u-151045675.html",
@@ -186,43 +206,23 @@
     "tag": "neutral",
     "title": "4 High-Yield Dividend Stocks Roth IRA Investors Should Own for Tax-Free Income",
     "why": ""
-   },
-   {
-    "date": "2026-12-12",
-    "link": "https://247wallst.com/personal-finance/2026/12/12/a-couple-wants-6000-a-month-from-1-2-million-heres-the-yield-it-takes-and-the-portfolio-that-gets-there-without-reaching-for-junk/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "One circled number on a kitchen table, $6,000 a month, pushes a retired couple toward the riskiest corner of the income market. A six-stock blue-chip mix suggests another path, but it leaves a gap they must plan around.",
-    "tag": "neutral",
-    "title": "A Couple Wants $6,000 a Month From $1.2 Million. Here\u2019s the Yield It Takes, and the Portfolio That Gets There Without Reaching for Junk",
-    "why": ""
-   },
-   {
-    "date": "2026-12-12",
-    "link": "https://www.tikr.com/blog/how-many-shares-of-duke-energy-aep-or-xcel-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261212-rv8w4r72",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 2,765 shares of Duke Energy (about $350,700), 3,093 shares of American Electric Power (about $374,800) or 5,064 shares of Xcel Energy (about $382,400). Duke\u2019s higher yield saves about $31,600 against Xcel, though its dividend takes the biggest share of earnings, 67% of normalized EPS in fiscal 2025.",
-    "tag": "neutral",
-    "title": "How Many Shares of Duke Energy, AEP or Xcel Energy Pay $1,000 a Month in Dividends?",
-    "why": ""
    }
   ],
   "overview": null
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 0.296,
   "city": "Charlotte",
   "country": "United States",
   "employees": 26441.0,
-  "forward_pe": 17.577175,
+  "forward_pe": 17.469894,
   "high_52w": 134.49,
   "industry": "Utilities - Regulated Electric",
   "long_name": "Duke Energy Corporation",
   "low_52w": 112.4,
-  "market_cap": 98368004096.0,
-  "pe": 18.498533,
+  "market_cap": 97767620608.0,
+  "pe": 18.38563,
   "profit_margin": 0.16158001,
   "quote_type": "EQUITY",
   "revenue": 33365000192.0,

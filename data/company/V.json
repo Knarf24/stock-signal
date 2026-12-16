@@ -102,6 +102,34 @@
  "news": [
   {
    "date": "2026-12-15",
+   "link": "https://www.tikr.com/blog/6-big-funds-bought-cme-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261215-cpcxx6p6",
+   "source": "TIKR",
+   "summary": "Key TakeawaysSix big funds bought CME Group in the third quarter and six sold, led by Skye Global\u2019s new $24 million stake and Viking Global\u2019s $34 million exit. Viking also sold out of Intercontinental Exchange, and funds on both sides cut their Visa stakes.",
+   "title": "6 Big Funds Bought CME Last Quarter, While 6 Sold. Who\u2019s Right?"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-registers-bigger-fall-214504275.html",
+   "source": "Zacks",
+   "summary": "In the most recent trading session, Visa (V) closed at $417.06, indicating a -2.71% shift from the previous trading day.",
+   "title": "Visa (V) Registers a Bigger Fall Than the Market: Important Facts to Note"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.kiplinger.com/investing/stocks/dow-dives-786-points-as-american-express-visa-slide-stock-market-today",
+   "source": "Kiplinger",
+   "summary": "Financial stocks kept pressure on the broader market today, while Oracle gave the tech sector something to cheer about.",
+   "title": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-visa-stock-v-new-buy-point/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "Dow Jones payments leader Visa stock, along with GE Aerospace, Unity Software and Marriott, are in or near buy zones.",
+   "title": "Dow Jones Credit Card Giant Visa, GE Aerospace In Or Near Buy Zones"
+  },
+  {
+   "date": "2026-12-15",
    "link": "https://finance.yahoo.com/news/visa-v-plans-500-million-031222056.html",
    "source": "Simply Wall St.",
    "summary": "Visa (NYSE:V) plans a \u20ac500m investment to build a new data centre in France for processing EU transactions. The French facility is set to complement Visa's existing UK data centre, creating dual hubs for European payment processing. Visa says the new site will focus on data sovereignty and payment security for European clients in a changing regulatory context. This new \u20ac500m French data centre plan is worth weighing against the rest of our Visa findings. Ask Charlie whether the 3 other big...",
@@ -113,116 +141,88 @@
    "source": "IntelliNews",
    "summary": "Cambodians can now pay by phone in five ASEAN neighbours, and visitors from those countries can do the same in Cambodia, as it plugs its national QR code into regional networks. Links with Thailand, Vietnam, Laos, Malaysia and Singapore are live, putting Cambodia second only to Thailand in ASEAN for bilateral QR connections, the Vietnam News Agency reported in August.",
    "title": "Cambodia's national QR code goes regional as ASEAN payment links multiply"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://247wallst.com/videos/cloudflare-will-continue-to-win-for-investors/",
-   "source": "24/7 Wall St.",
-   "summary": "AI-driven cybersecurity threats and existential market risks take center stage in this discussion from a recent episode of The AI Investor Podcast. 24/7 Wall St. Analysts Eric Bleeker and Austin Smith spoke about what appears to have become weekly AI-enabled cyberattacks, and highlight major breach headlines that have involved Woolworths, JPMorgan, Visa, Mastercard, and Binance. Eric breaks down what this has all meant for Cloudflare, CrowdStrike, Palo Alto Networks, Lattice Semiconductor, and F5 Networks, as well as what it could mean as we head into 2027. As he concludes, it appears that eve",
-   "title": "Cloudflare Will Continue To Win For Investors"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://www.dividendstocks.com/articles/3-mega-cap-powerhouses-boosting-dividends/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "source": "MarketBeat",
-   "summary": "Broadcom, Eli Lilly, and Mastercard each raised dividends by 10% or more amid strong earnings growth, with low payout ratios and Moderate Buy ratings suggesting room for further increases.",
-   "title": "3 Mega-Cap Powerhouses Boosting Dividends Alongside Strong Sales and Earnings Growth"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://247wallst.com/investing/2026/12/14/american-express-stock-is-down-nearly-18-but-its-dividend-keeps-growing/",
-   "source": "24/7 Wall St.",
-   "summary": "A stock that has shed nearly a fifth of its value just handed shareholders another big raise, yet the yield looks tiny. Why a small check today could beat a bigger one, and what could still derail it.",
-   "title": "American Express Stock Is Down Nearly 18% but Its Dividend Keeps Growing"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://www.paymentsdive.com/news/visa-fiserv-react-to-cyberthreats/877233/",
-   "source": "Payments Dive",
-   "summary": "The card network and processor are each investing in AI threat-resistant and quantum-safe technology to fend off mushrooming cyberattacks.",
-   "title": "Visa, Fiserv react to cyberthreats"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "389f823648aa",
+  "digest": "316b9bfb99b1",
   "items": [
    {
     "date": "2026-12-15",
+    "link": "https://www.tikr.com/blog/6-big-funds-bought-cme-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261215-cpcxx6p6",
+    "plain": "Some big investment funds bought shares of Visa while others sold their shares.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysSix big funds bought CME Group in the third quarter and six sold, led by Skye Global\u2019s new $24 million stake and Viking Global\u2019s $34 million exit. Viking also sold out of Intercontinental Exchange, and funds on both sides cut their Visa stakes.",
+    "tag": "mixed",
+    "title": "6 Big Funds Bought CME Last Quarter, While 6 Sold. Who\u2019s Right?",
+    "why": "Investors are split on the company's future."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-registers-bigger-fall-214504275.html",
+    "plain": "Visa stock went down in price by a little over two percent.",
+    "source": "Zacks",
+    "summary": "In the most recent trading session, Visa (V) closed at $417.06, indicating a -2.71% shift from the previous trading day.",
+    "tag": "neutral",
+    "title": "Visa (V) Registers a Bigger Fall Than the Market: Important Facts to Note",
+    "why": "Stock prices change daily without changing the underlying business."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.kiplinger.com/investing/stocks/dow-dives-786-points-as-american-express-visa-slide-stock-market-today",
+    "plain": "Visa stock went down along with the wider stock market.",
+    "source": "Kiplinger",
+    "summary": "Financial stocks kept pressure on the broader market today, while Oracle gave the tech sector something to cheer about.",
+    "tag": "neutral",
+    "title": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today",
+    "why": "General market drops affect many companies at once."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-visa-stock-v-new-buy-point/?src=A00220&yptr=yahoo",
+    "plain": "Financial news reports say Visa stock is near a good purchasing range.",
+    "source": "Investor's Business Daily",
+    "summary": "Dow Jones payments leader Visa stock, along with GE Aerospace, Unity Software and Marriott, are in or near buy zones.",
+    "tag": "neutral",
+    "title": "Dow Jones Credit Card Giant Visa, GE Aerospace In Or Near Buy Zones",
+    "why": "This is a market observation, not a business change."
+   },
+   {
+    "date": "2026-12-15",
     "link": "https://finance.yahoo.com/news/visa-v-plans-500-million-031222056.html",
-    "plain": "Visa is planning to spend 500 million euros to build a new data center in France to handle European payments.",
+    "plain": "Visa plans to spend half a billion euros to build a new payment data center in France.",
     "source": "Simply Wall St.",
     "summary": "Visa (NYSE:V) plans a \u20ac500m investment to build a new data centre in France for processing EU transactions. The French facility is set to complement Visa's existing UK data centre, creating dual hubs for European payment processing. Visa says the new site will focus on data sovereignty and payment security for European clients in a changing regulatory context. This new \u20ac500m French data centre plan is worth weighing against the rest of our Visa findings. Ask Charlie whether the 3 other big...",
     "tag": "good",
     "title": "Visa (V) Plans \u20ac500 Million France Data Centre For EU Payments",
-    "why": "It improves security and helps follow local rules in Europe."
+    "why": "Improves security and helps meet European rules."
    },
    {
     "date": "2026-12-15",
     "link": "http://www.intellinews.com/cambodias-national-qr-code-goes-regional-as-asean-payment-links-multiply/",
-    "plain": "Cambodia connected its phone QR code payment system with several neighboring countries.",
+    "plain": "Cambodia connected its phone payment system with neighboring countries.",
     "source": "IntelliNews",
     "summary": "Cambodians can now pay by phone in five ASEAN neighbours, and visitors from those countries can do the same in Cambodia, as it plugs its national QR code into regional networks. Links with Thailand, Vietnam, Laos, Malaysia and Singapore are live, putting Cambodia second only to Thailand in ASEAN for bilateral QR connections, the Vietnam News Agency reported in August.",
     "tag": "neutral",
     "title": "Cambodia's national QR code goes regional as ASEAN payment links multiply",
-    "why": "It shows changing payment habits in other countries without mentioning Visa."
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://247wallst.com/videos/cloudflare-will-continue-to-win-for-investors/",
-    "plain": "Analysts discussed rising cybersecurity threats and mentioned Visa among companies involved in major breaches.",
-    "source": "24/7 Wall St.",
-    "summary": "AI-driven cybersecurity threats and existential market risks take center stage in this discussion from a recent episode of The AI Investor Podcast. 24/7 Wall St. Analysts Eric Bleeker and Austin Smith spoke about what appears to have become weekly AI-enabled cyberattacks, and highlight major breach headlines that have involved Woolworths, JPMorgan, Visa, Mastercard, and Binance. Eric breaks down what this has all meant for Cloudflare, CrowdStrike, Palo Alto Networks, Lattice Semiconductor, and F5 Networks, as well as what it could mean as we head into 2027. As he concludes, it appears that eve",
-    "tag": "bad",
-    "title": "Cloudflare Will Continue To Win For Investors",
-    "why": "Cyber attacks can harm company operations and customer trust."
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://www.dividendstocks.com/articles/3-mega-cap-powerhouses-boosting-dividends/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "Other companies like Broadcom, Eli Lilly, and Mastercard increased the cash rewards paid to their shareholders.",
-    "source": "MarketBeat",
-    "summary": "Broadcom, Eli Lilly, and Mastercard each raised dividends by 10% or more amid strong earnings growth, with low payout ratios and Moderate Buy ratings suggesting room for further increases.",
-    "tag": "neutral",
-    "title": "3 Mega-Cap Powerhouses Boosting Dividends Alongside Strong Sales and Earnings Growth",
-    "why": "This news is about other companies, not Visa."
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://247wallst.com/investing/2026/12/14/american-express-stock-is-down-nearly-18-but-its-dividend-keeps-growing/",
-    "plain": "American Express shares dropped in price, but the company still increased the cash payments given to its owners.",
-    "source": "24/7 Wall St.",
-    "summary": "A stock that has shed nearly a fifth of its value just handed shareholders another big raise, yet the yield looks tiny. Why a small check today could beat a bigger one, and what could still derail it.",
-    "tag": "neutral",
-    "title": "American Express Stock Is Down Nearly 18% but Its Dividend Keeps Growing",
-    "why": "This is about a different company, American Express."
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://www.paymentsdive.com/news/visa-fiserv-react-to-cyberthreats/877233/",
-    "plain": "Visa is investing in advanced technology using artificial intelligence to protect against growing cyber attacks.",
-    "source": "Payments Dive",
-    "summary": "The card network and processor are each investing in AI threat-resistant and quantum-safe technology to fend off mushrooming cyberattacks.",
-    "tag": "good",
-    "title": "Visa, Fiserv react to cyberthreats",
-    "why": "Better security protects the network from future digital threats."
+    "why": "This is about local QR systems rather than Visa."
    }
   ],
-  "overview": "Visa is investing in a new data center in France and upgrading its technology to fight cyber threats, though it was recently mentioned in discussions about cyber attacks."
+  "overview": "Visa faced some stock price drops and fund sales while investing in a major new data center in France."
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 0.768,
   "city": "San Francisco",
   "country": "United States",
   "employees": 34800.0,
-  "forward_pe": 24.673286,
+  "forward_pe": 24.331987,
   "high_52w": 442.23,
   "industry": "Credit Services",
   "long_name": "Visa Inc.",
   "low_52w": 293.89,
-  "market_cap": 788430782464.0,
-  "pe": 34.32711,
+  "market_cap": 777524609024.0,
+  "pe": 33.852272,
   "profit_margin": 0.51203996,
   "quote_type": "EQUITY",
   "revenue": 45902999552.0,

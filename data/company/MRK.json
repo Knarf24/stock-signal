@@ -102,59 +102,99 @@
  "news": [
   {
    "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/healthcare/articles/gilead-merck-gain-fda-ema-150800805.html",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-pfizer-falls-after-issuing-2027-guidance-below-wall-street-estimates/",
+   "source": "Motley Fool",
+   "summary": "Pfizer shares slid as the company's 2027 forecast came in short, and investors are now looking to the analyst call for detail. Today, Dec. 15, 2026, the stock is weighing a patent-driven hit.",
+   "title": "Stock Market Today, Dec. 15: Pfizer Falls After Issuing 2027 Guidance Below Wall Street Estimates"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-merck-mrk-fell-215005915.html",
    "source": "Zacks",
-   "summary": "GILD and MRK advance their once-weekly HIV pill, ISL/LEN, toward potential U.S. and EU approvals, as an alternative to daily pills and long-acting injections.",
-   "title": "Gilead, Merck Gain FDA, EMA Review for Once-Weekly HIV Pill"
+   "summary": "Merck (MRK) closed at $135.94 in the latest trading session, marking a -2.19% move from the prior day.",
+   "title": "Here's Why Merck (MRK) Fell More Than Broader Market"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/article/pfizer-stock-drops-nearly-5-on-2027-warning-dragging-healthcare-sector-down-212122335.html",
+   "source": "Yahoo Finance",
+   "summary": "Patent expirations on several bestselling drugs will cost Pfizer and rivals billions.",
+   "title": "Pfizer stock drops nearly 5% on 2027 warning, dragging healthcare sector down"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/healthcare/articles/zacks-analyst-blog-highlights-abivax-171600366.html",
+   "source": "Zacks",
+   "summary": "ABVX, RLMD and GOSS could stage a turnaround in 2027, driven by upcoming clinical trial results, regulatory milestones and improving earnings estimates.",
+   "title": "The Zacks Analyst Blog Highlights Abivax, Relmada Therapeutics and Gossamer Bio"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
+   "source": "BioPharma Dive",
+   "summary": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug\u2019s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease.",
+   "title": "Merck\u2019s next-gen immune drug \u2018underwhelms\u2019 in ulcerative colitis study"
   },
   {
    "date": "2026-12-15",
    "link": "https://www.barrons.com/articles/merck-blood-cancer-drug-embibatinib-trial-deaths-3870bdde?siteid=yhoof2&yptr=yahoo",
    "source": "Barrons.com",
    "summary": "Researchers reported three deaths among 128 patients in a trial of embibatinib, the centerpiece of Merck\u2019s $6.7 billion acquisition of Terns Pharmaceuticals.",
-   "title": "3 Patients Die in Trial of Merck Blood Cancer Drug From $6.7 Billion Deal"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/healthcare/articles/merck-mrk-clears-phase-3-130920146.html",
-   "source": "Simply Wall St.",
-   "summary": "Merck (NYSE:MRK) reported positive Phase 3 results for tulisokibart in moderately to severely active ulcerative colitis. The company plans to file regulatory submissions for tulisokibart in ulcerative colitis following the favorable late stage data. Management also outlined intentions to advance tulisokibart into a Phase 3 program for hidradenitis suppurativa as a second indication. The tulisokibart Phase 3 success in ulcerative colitis and the planned hidradenitis suppurativa expansion...",
-   "title": "Merck (MRK) Clears A Phase 3 Hurdle In Ulcerative Colitis With Tulisokibart"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://247wallst.com/investing/2026/12/15/bristol-myers-squibb-fell-13-this-month-this-wall-street-team-says-40-gains-to-follow-in-2027/",
-   "source": "24/7 Wall St.",
-   "summary": "A failed stroke trial erased the blood thinner meant to replace Eliquis, and the stock suffered its worst day in nearly eight years. Yet one analyst still sees a rebound, and the next readouts could decide whether the selloff was an overreaction.",
-   "title": "Bristol-Myers Squibb Fell 13% This Month: This Wall Street Team Says 40% Gains to Follow in 2027"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.trefis.com/stock/mrk/articles/634901/what-could-derail-merck-stock-s-big-run/2026-12-15",
-   "source": "Trefis",
-   "summary": "Merck has had a very good year in the market. The stock returned more than 44% with dividends over the past year, while the S&P 500 returned about 2%. If you own it, more of your money now depends on one family of cancer medicines. Merck itself expects its sales to dip once those medicines lose their protection from copies. So how much of the company would that touch.",
-   "title": "What Could Derail Merck Stock's Big Run?"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-5-stocks-sell-213315192.html",
-   "source": "Insider Monkey",
-   "summary": "Nearly 95% of the stocks in the S&P 500 fell on Thursday, December 10, after a fresh inflation report and renewed concerns about financing for AI infrastructure projects. The Dow Jones Industrial Average lost 1,586 points, and the S&P 500 fell 2.9%. The sell-off came one day after the Federal Reserve raised its benchmark rate [\u2026]",
-   "title": "Jim Cramer on 5 Stocks After the Sell-Off and the Dips He\u2019d Buy"
+   "title": "3 Patients Die in Merck Blood Cancer Drug Trial"
   }
  ],
  "news_ai": {
   "by": "rules",
-  "digest": "4532b2595a58",
+  "digest": "cba2cd567494",
   "items": [
    {
     "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/healthcare/articles/gilead-merck-gain-fda-ema-150800805.html",
+    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-pfizer-falls-after-issuing-2027-guidance-below-wall-street-estimates/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Pfizer shares slid as the company's 2027 forecast came in short, and investors are now looking to the analyst call for detail. Today, Dec. 15, 2026, the stock is weighing a patent-driven hit.",
+    "tag": "bad",
+    "title": "Stock Market Today, Dec. 15: Pfizer Falls After Issuing 2027 Guidance Below Wall Street Estimates",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-merck-mrk-fell-215005915.html",
     "plain": "",
     "source": "Zacks",
-    "summary": "GILD and MRK advance their once-weekly HIV pill, ISL/LEN, toward potential U.S. and EU approvals, as an alternative to daily pills and long-acting injections.",
-    "tag": "good",
-    "title": "Gilead, Merck Gain FDA, EMA Review for Once-Weekly HIV Pill",
+    "summary": "Merck (MRK) closed at $135.94 in the latest trading session, marking a -2.19% move from the prior day.",
+    "tag": "neutral",
+    "title": "Here's Why Merck (MRK) Fell More Than Broader Market",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/article/pfizer-stock-drops-nearly-5-on-2027-warning-dragging-healthcare-sector-down-212122335.html",
+    "plain": "",
+    "source": "Yahoo Finance",
+    "summary": "Patent expirations on several bestselling drugs will cost Pfizer and rivals billions.",
+    "tag": "bad",
+    "title": "Pfizer stock drops nearly 5% on 2027 warning, dragging healthcare sector down",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/healthcare/articles/zacks-analyst-blog-highlights-abivax-171600366.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "ABVX, RLMD and GOSS could stage a turnaround in 2027, driven by upcoming clinical trial results, regulatory milestones and improving earnings estimates.",
+    "tag": "neutral",
+    "title": "The Zacks Analyst Blog Highlights Abivax, Relmada Therapeutics and Gossamer Bio",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
+    "plain": "",
+    "source": "BioPharma Dive",
+    "summary": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug\u2019s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease.",
+    "tag": "neutral",
+    "title": "Merck\u2019s next-gen immune drug \u2018underwhelms\u2019 in ulcerative colitis study",
     "why": ""
    },
    {
@@ -164,65 +204,25 @@
     "source": "Barrons.com",
     "summary": "Researchers reported three deaths among 128 patients in a trial of embibatinib, the centerpiece of Merck\u2019s $6.7 billion acquisition of Terns Pharmaceuticals.",
     "tag": "neutral",
-    "title": "3 Patients Die in Trial of Merck Blood Cancer Drug From $6.7 Billion Deal",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/healthcare/articles/merck-mrk-clears-phase-3-130920146.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Merck (NYSE:MRK) reported positive Phase 3 results for tulisokibart in moderately to severely active ulcerative colitis. The company plans to file regulatory submissions for tulisokibart in ulcerative colitis following the favorable late stage data. Management also outlined intentions to advance tulisokibart into a Phase 3 program for hidradenitis suppurativa as a second indication. The tulisokibart Phase 3 success in ulcerative colitis and the planned hidradenitis suppurativa expansion...",
-    "tag": "neutral",
-    "title": "Merck (MRK) Clears A Phase 3 Hurdle In Ulcerative Colitis With Tulisokibart",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://247wallst.com/investing/2026/12/15/bristol-myers-squibb-fell-13-this-month-this-wall-street-team-says-40-gains-to-follow-in-2027/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "A failed stroke trial erased the blood thinner meant to replace Eliquis, and the stock suffered its worst day in nearly eight years. Yet one analyst still sees a rebound, and the next readouts could decide whether the selloff was an overreaction.",
-    "tag": "good",
-    "title": "Bristol-Myers Squibb Fell 13% This Month: This Wall Street Team Says 40% Gains to Follow in 2027",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.trefis.com/stock/mrk/articles/634901/what-could-derail-merck-stock-s-big-run/2026-12-15",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "Merck has had a very good year in the market. The stock returned more than 44% with dividends over the past year, while the S&P 500 returned about 2%. If you own it, more of your money now depends on one family of cancer medicines. Merck itself expects its sales to dip once those medicines lose their protection from copies. So how much of the company would that touch.",
-    "tag": "neutral",
-    "title": "What Could Derail Merck Stock's Big Run?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-5-stocks-sell-213315192.html",
-    "plain": "",
-    "source": "Insider Monkey",
-    "summary": "Nearly 95% of the stocks in the S&P 500 fell on Thursday, December 10, after a fresh inflation report and renewed concerns about financing for AI infrastructure projects. The Dow Jones Industrial Average lost 1,586 points, and the S&P 500 fell 2.9%. The sell-off came one day after the Federal Reserve raised its benchmark rate [\u2026]",
-    "tag": "neutral",
-    "title": "Jim Cramer on 5 Stocks After the Sell-Off and the Dips He\u2019d Buy",
+    "title": "3 Patients Die in Merck Blood Cancer Drug Trial",
     "why": ""
    }
   ],
   "overview": null
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 0.14,
   "city": "Rahway",
   "country": "United States",
   "employees": 73000.0,
-  "forward_pe": 15.138925,
+  "forward_pe": 15.163465,
   "high_52w": 156.92,
   "industry": "Drug Manufacturers - General",
   "long_name": "Merck & Co., Inc.",
   "low_52w": 96.79,
-  "market_cap": 334583136256.0,
-  "pe": 135.72,
+  "market_cap": 335125512192.0,
+  "pe": 135.94,
   "profit_margin": 0.03641,
   "quote_type": "EQUITY",
   "revenue": 67377999872.0,

@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-16",
+   "link": "https://stocktwits.com/news-articles/markets/equity/msft-googl-cat-mdlz-bac-schw-6-discounted-blue-chip-giants-for-2027/cN56CTQRaRi",
+   "source": "Stocktwits",
+   "summary": "Morningstar cites wide competitive advantages, attractive valuations and earnings potential.",
+   "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.tikr.com/blog/ge-vernova-lost-20-in-3-months-as-jpmorgan-calls-a-peak-its-backlog-is-still-growing?ref=yahoofinance&tlnk=yf-261215-cvg8cwr9",
+   "source": "TIKR",
+   "summary": "Key TakeawaysGE Vernova has lost 19. 6% in three months, less than Caterpillar and Vertiv, after JPMorgan downgraded it on \u201cpeaking Power orders and FCF.",
+   "title": "GE Vernova Lost 20% in 3 Months as JPMorgan Calls a Peak. Its Backlog Is Still Growing"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-caterpillar-172300885.html",
+   "source": "Zacks",
+   "summary": "CAT, ASTE, HY and KMTUY are positioned to benefit from infrastructure spending, data center expansion and mining demand despite rising industry costs.",
+   "title": "Zacks Industry Outlook Highlights Caterpillar, Astec Industries, Hyster-Yale and Komatsu"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-vs-komatsu-heavy-equipment-163900225.html",
+   "source": "Zacks",
+   "summary": "CAT's stronger earnings outlook and record backlog give it an edge, while KMTUY trades at a lower valuation.",
+   "title": "Caterpillar vs. Komatsu: Which Heavy Equipment Stock is the Better Buy?"
+  },
+  {
    "date": "2026-12-15",
    "link": "https://www.pjstar.com/story/business/manufacturing/2026/12/15/caterpillar-wins-illinois-manufacturing-award/93235505007/",
    "source": "Journal Star",
@@ -113,40 +141,52 @@
    "source": "Trefis",
    "summary": "If you own Caterpillar or are thinking about buying it, you have a stock and a business going in opposite directions. The shares have lost about half their value since the end of June, while sales over the past year grew about 20%. Could the stock gain 50% over the next three years, to about $800, and what would have to go right.",
    "title": "Can Caterpillar Stock Jump 50%?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.tikr.com/blog/truist-cut-its-caterpillar-target-to-781-from-1027-it-still-sees-47-upside?ref=yahoofinance&tlnk=yf-261215-4423jxr7",
-   "source": "TIKR",
-   "summary": "Key TakeawaysTruist cut its Caterpillar price target to $781 from $1,027 on Dec. 14 and kept its Buy rating.",
-   "title": "Truist Cut Its Caterpillar Target to $781 From $1,027. It Still Sees 47% Upside"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://247wallst.com/investing/2026/12/14/caterpillars-35-drop-over-3-months-why-one-wall-street-pro-predicts-67-gains-from-here/",
-   "source": "24/7 Wall St.",
-   "summary": "Caterpillar keeps posting record results, yet its stock keeps sliding after one paused data center project spooked investors. Is the AI trade cracking, or has the market misjudged a backlog stretching into 2030?",
-   "title": "Caterpillar\u2019s 35% Drop Over 3 Months: Why One Wall Street Pro Predicts 67% Gains From Here"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://www.tikr.com/blog/ge-vernova-has-slid-since-june-why-citi-just-upgraded-it-and-sees-44-upside?ref=yahoofinance&tlnk=yf-261214-4rpc2r63",
-   "source": "TIKR",
-   "summary": "Key TakeawaysCiti upgraded GE Vernova to Buy on Dec. 14 and trimmed its price target to $988, 44% above the last close.",
-   "title": "GE Vernova Has Slid Since June: Why Citi Just Upgraded It and Sees 44% Upside"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-stock-sees-modest-161238145.html",
-   "source": "Simply Wall St.",
-   "summary": "Caterpillar\u2019s analyst fair value estimate has shifted slightly, moving from US$815.26 to US$798.22 as models are refreshed. The adjustment lines up with recent research that highlights a split view, with bullish analysts trimming targets as discount rates rise and bearish analysts questioning how data center financing and higher rates could influence the longer term story. In the sections that follow, you will see how these changes feed into the evolving narrative around Caterpillar and what...",
-   "title": "Caterpillar (CAT) Stock Sees Modest Fair Value Cut As Analyst Views Split"
   }
  ],
  "news_ai": {
   "by": "rules",
-  "digest": "99de8b03f8ce",
+  "digest": "d48f9cc535f3",
   "items": [
+   {
+    "date": "2026-12-16",
+    "link": "https://stocktwits.com/news-articles/markets/equity/msft-googl-cat-mdlz-bac-schw-6-discounted-blue-chip-giants-for-2027/cN56CTQRaRi",
+    "plain": "",
+    "source": "Stocktwits",
+    "summary": "Morningstar cites wide competitive advantages, attractive valuations and earnings potential.",
+    "tag": "neutral",
+    "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.tikr.com/blog/ge-vernova-lost-20-in-3-months-as-jpmorgan-calls-a-peak-its-backlog-is-still-growing?ref=yahoofinance&tlnk=yf-261215-cvg8cwr9",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysGE Vernova has lost 19. 6% in three months, less than Caterpillar and Vertiv, after JPMorgan downgraded it on \u201cpeaking Power orders and FCF.",
+    "tag": "bad",
+    "title": "GE Vernova Lost 20% in 3 Months as JPMorgan Calls a Peak. Its Backlog Is Still Growing",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-caterpillar-172300885.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "CAT, ASTE, HY and KMTUY are positioned to benefit from infrastructure spending, data center expansion and mining demand despite rising industry costs.",
+    "tag": "neutral",
+    "title": "Zacks Industry Outlook Highlights Caterpillar, Astec Industries, Hyster-Yale and Komatsu",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-vs-komatsu-heavy-equipment-163900225.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "CAT's stronger earnings outlook and record backlog give it an edge, while KMTUY trades at a lower valuation.",
+    "tag": "good",
+    "title": "Caterpillar vs. Komatsu: Which Heavy Equipment Stock is the Better Buy?",
+    "why": ""
+   },
    {
     "date": "2026-12-15",
     "link": "https://www.pjstar.com/story/business/manufacturing/2026/12/15/caterpillar-wins-illinois-manufacturing-award/93235505007/",
@@ -166,63 +206,23 @@
     "tag": "good",
     "title": "Can Caterpillar Stock Jump 50%?",
     "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.tikr.com/blog/truist-cut-its-caterpillar-target-to-781-from-1027-it-still-sees-47-upside?ref=yahoofinance&tlnk=yf-261215-4423jxr7",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysTruist cut its Caterpillar price target to $781 from $1,027 on Dec. 14 and kept its Buy rating.",
-    "tag": "bad",
-    "title": "Truist Cut Its Caterpillar Target to $781 From $1,027. It Still Sees 47% Upside",
-    "why": ""
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://247wallst.com/investing/2026/12/14/caterpillars-35-drop-over-3-months-why-one-wall-street-pro-predicts-67-gains-from-here/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Caterpillar keeps posting record results, yet its stock keeps sliding after one paused data center project spooked investors. Is the AI trade cracking, or has the market misjudged a backlog stretching into 2030?",
-    "tag": "mixed",
-    "title": "Caterpillar\u2019s 35% Drop Over 3 Months: Why One Wall Street Pro Predicts 67% Gains From Here",
-    "why": ""
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://www.tikr.com/blog/ge-vernova-has-slid-since-june-why-citi-just-upgraded-it-and-sees-44-upside?ref=yahoofinance&tlnk=yf-261214-4rpc2r63",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysCiti upgraded GE Vernova to Buy on Dec. 14 and trimmed its price target to $988, 44% above the last close.",
-    "tag": "good",
-    "title": "GE Vernova Has Slid Since June: Why Citi Just Upgraded It and Sees 44% Upside",
-    "why": ""
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-stock-sees-modest-161238145.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Caterpillar\u2019s analyst fair value estimate has shifted slightly, moving from US$815.26 to US$798.22 as models are refreshed. The adjustment lines up with recent research that highlights a split view, with bullish analysts trimming targets as discount rates rise and bearish analysts questioning how data center financing and higher rates could influence the longer term story. In the sections that follow, you will see how these changes feed into the evolving narrative around Caterpillar and what...",
-    "tag": "bad",
-    "title": "Caterpillar (CAT) Stock Sees Modest Fair Value Cut As Analyst Views Split",
-    "why": ""
    }
   ],
   "overview": null
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 1.654,
   "city": "Irving",
   "country": "United States",
   "employees": 118000.0,
-  "forward_pe": 16.696875,
+  "forward_pe": 16.443567,
   "high_52w": 1073.46,
   "industry": "Farm & Heavy Construction Machinery",
   "long_name": "Caterpillar Inc.",
   "low_52w": 508.11,
-  "market_cap": 245295644672.0,
-  "pe": 21.038265,
+  "market_cap": 241838522368.0,
+  "pe": 20.741758,
   "profit_margin": 0.15212,
   "quote_type": "EQUITY",
   "revenue": 77772996608.0,

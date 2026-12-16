@@ -104,122 +104,122 @@
  "news": [
   {
    "date": "2026-12-15",
-   "link": "https://www.marketbeat.com/articles/cybersecurity-is-defying-the-tech-sell-off-3-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "source": "MarketBeat",
-   "summary": "Cybersecurity stocks like BUG, SentinelOne, and Netskope are surging in late 2026 amid post-quantum encryption warnings, major breaches, and strong earnings, though valuations now exceed analyst price targets.",
-   "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027"
+   "link": "https://247wallst.com/investing/2026/12/15/the-wsj-found-a-55-year-old-with-80-in-stocks-at-55-you-can-ride-out-an-ai-crash-at-63-you-cant/",
+   "source": "24/7 Wall St.",
+   "summary": "Americans nearing retirement hold more stock than they did before the last big crash, and the AI trade is already cracking. The same portfolio hits two investors very differently depending on one number, and the gap could decide whether your money lasts.",
+   "title": "The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can\u2019t"
   },
   {
    "date": "2026-12-15",
-   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
+   "link": "https://www.investors.com/news/nasdaq-100-death-cross/?src=A00220&yptr=yahoo",
    "source": "Investor's Business Daily",
-   "summary": "The Dow Jones index wavers Tuesday after a surprise PPI inflation report. Oracle stock and Tesla rally in morning trade.",
-   "title": "Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage)"
+   "summary": "The Nasdaq 100 index made a \"death cross\" Tuesday, an ominous chart signal.",
+   "title": "Nasdaq-100 Flashes 'Death Cross' Signal. Is It Time To Flee The Stock Market?"
   },
   {
    "date": "2026-12-15",
-   "link": "https://247wallst.com/investing/2026/12/15/vix-today-what-wall-streets-fear-gauge-is-telling-investors-at-the-opening-bell/",
-   "source": "24/7 Wall St.",
-   "summary": "The market swung from calm to fear and back again in just a few weeks, and traders are still paying up for protection. Find out what spooked the options market and which names carry the most risk this week.",
-   "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/economy/articles/ppi-advances-slower-empire-state-142400786.html",
-   "source": "Zacks",
-   "summary": "Year over year PPI at +5.7% came way down from an unrevised +6.5% for October.",
-   "title": "PPI Advances Slower, Empire State Stronger"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://247wallst.com/investing/2026/12/15/stock-market-today-oracle-dampens-stocks-inflation-fears-before-the-opening-bell/",
-   "source": "24/7 Wall St.",
-   "summary": "A blowout cloud report has AI stocks bouncing back after Monday's rout, but a hotter-than-expected inflation print landed the same morning. Which force wins the tug-of-war, and what does a looming share unlock add to the pressure?",
-   "title": "Stock Market Today: Oracle Dampens Stocks\u2019 Inflation Fears Before the Opening Bell"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-131910577.html",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-fall-us-181653315.html",
    "source": "MT Newswires",
-   "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.8% and the actively trad",
-   "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday Ahead of Producer Price Inflation Data Release"
+   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
+   "title": "Exchange-Traded Funds Fall as US Equities Decline After Midday"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/etf/2026/12/15/the-sp-500-fell-1-1-monday-heres-what-that-cost-a-retiree-with-500000-in-an-index-fund/",
+   "source": "24/7 Wall St.",
+   "summary": "Your index fund looks diversified across 505 stocks, but one chipmaker's bad day can drag the whole thing down. Check how many times you may own the same company across your IRA, 401(k), and brokerage account.",
+   "title": "The S&P 500 Fell 1.1% Monday. Here\u2019s What That Cost a Retiree With $500,000 in an Index Fund"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/nvidia-just-introduced-buy-now-pay-later-to-the-ai-boom-thats-not-a-good-sign-for-wall-street/",
+   "source": "24/7 Wall St.",
+   "summary": "Nvidia is quietly letting its biggest customers pay a year late for the chips driving the AI boom. The fine print on receivables, guarantees, and cash flow reveals what that generosity is really hiding.",
+   "title": "Nvidia Just Introduced Buy Now, Pay Later to the AI Boom. That\u2019s Not a Good Sign for Wall Street."
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.cryptoprowl.com/releases/coinbase-launches-us-stock-perps-taking-on-traditional-exchange-operators-8400",
+   "source": "CryptoProwl",
+   "summary": "Coinbase (NASDAQ: $COIN) on Tuesday began listing perpetual futures on 57 of the largest U.S.-listed stocks and exc...",
+   "title": "Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators"
   }
  ],
  "news_ai": {
   "by": "rules",
-  "digest": "fe3de470c32b",
+  "digest": "234be050b0d4",
   "items": [
    {
     "date": "2026-12-15",
-    "link": "https://www.marketbeat.com/articles/cybersecurity-is-defying-the-tech-sell-off-3-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance",
+    "link": "https://247wallst.com/investing/2026/12/15/the-wsj-found-a-55-year-old-with-80-in-stocks-at-55-you-can-ride-out-an-ai-crash-at-63-you-cant/",
     "plain": "",
-    "source": "MarketBeat",
-    "summary": "Cybersecurity stocks like BUG, SentinelOne, and Netskope are surging in late 2026 amid post-quantum encryption warnings, major breaches, and strong earnings, though valuations now exceed analyst price targets.",
-    "tag": "good",
-    "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027",
+    "source": "24/7 Wall St.",
+    "summary": "Americans nearing retirement hold more stock than they did before the last big crash, and the AI trade is already cracking. The same portfolio hits two investors very differently depending on one number, and the gap could decide whether your money lasts.",
+    "tag": "neutral",
+    "title": "The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can\u2019t",
     "why": ""
    },
    {
     "date": "2026-12-15",
-    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
+    "link": "https://www.investors.com/news/nasdaq-100-death-cross/?src=A00220&yptr=yahoo",
     "plain": "",
     "source": "Investor's Business Daily",
-    "summary": "The Dow Jones index wavers Tuesday after a surprise PPI inflation report. Oracle stock and Tesla rally in morning trade.",
-    "tag": "good",
-    "title": "Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage)",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://247wallst.com/investing/2026/12/15/vix-today-what-wall-streets-fear-gauge-is-telling-investors-at-the-opening-bell/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "The market swung from calm to fear and back again in just a few weeks, and traders are still paying up for protection. Find out what spooked the options market and which names carry the most risk this week.",
+    "summary": "The Nasdaq 100 index made a \"death cross\" Tuesday, an ominous chart signal.",
     "tag": "neutral",
-    "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+    "title": "Nasdaq-100 Flashes 'Death Cross' Signal. Is It Time To Flee The Stock Market?",
     "why": ""
    },
    {
     "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/economy/articles/ppi-advances-slower-empire-state-142400786.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "Year over year PPI at +5.7% came way down from an unrevised +6.5% for October.",
-    "tag": "neutral",
-    "title": "PPI Advances Slower, Empire State Stronger",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://247wallst.com/investing/2026/12/15/stock-market-today-oracle-dampens-stocks-inflation-fears-before-the-opening-bell/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "A blowout cloud report has AI stocks bouncing back after Monday's rout, but a hotter-than-expected inflation print landed the same morning. Which force wins the tug-of-war, and what does a looming share unlock add to the pressure?",
-    "tag": "good",
-    "title": "Stock Market Today: Oracle Dampens Stocks\u2019 Inflation Fears Before the Opening Bell",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-131910577.html",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-fall-us-181653315.html",
     "plain": "",
     "source": "MT Newswires",
-    "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.8% and the actively trad",
+    "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
+    "tag": "bad",
+    "title": "Exchange-Traded Funds Fall as US Equities Decline After Midday",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/etf/2026/12/15/the-sp-500-fell-1-1-monday-heres-what-that-cost-a-retiree-with-500000-in-an-index-fund/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Your index fund looks diversified across 505 stocks, but one chipmaker's bad day can drag the whole thing down. Check how many times you may own the same company across your IRA, 401(k), and brokerage account.",
     "tag": "neutral",
-    "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday Ahead of Producer Price Inflation Data Release",
+    "title": "The S&P 500 Fell 1.1% Monday. Here\u2019s What That Cost a Retiree With $500,000 in an Index Fund",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/2026/12/15/nvidia-just-introduced-buy-now-pay-later-to-the-ai-boom-thats-not-a-good-sign-for-wall-street/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Nvidia is quietly letting its biggest customers pay a year late for the chips driving the AI boom. The fine print on receivables, guarantees, and cash flow reveals what that generosity is really hiding.",
+    "tag": "neutral",
+    "title": "Nvidia Just Introduced Buy Now, Pay Later to the AI Boom. That\u2019s Not a Good Sign for Wall Street.",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.cryptoprowl.com/releases/coinbase-launches-us-stock-perps-taking-on-traditional-exchange-operators-8400",
+    "plain": "",
+    "source": "CryptoProwl",
+    "summary": "Coinbase (NASDAQ: $COIN) on Tuesday began listing perpetual futures on 57 of the largest U.S.-listed stocks and exc...",
+    "tag": "good",
+    "title": "Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators",
     "why": ""
    }
   ],
   "overview": null
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "expense_ratio": 0.18,
   "fund_assets": 462439645184.0,
   "high_52w": 762.86,
   "long_name": "Invesco QQQ Trust",
   "low_52w": 555.6,
-  "pe": 23.834679,
+  "pe": 23.531952,
   "quote_type": "ETF",
   "summary": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index\u00ae, the adviser adjusts the securities from time to time to conform to periodic changes in the identity and/or relative weights of index securities. The composition and weighting of the securities portion of a portfolio deposit are also adjusted to conform to changes in the index."
  }

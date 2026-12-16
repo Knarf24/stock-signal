@@ -102,6 +102,20 @@
  "news": [
   {
    "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/if-a-bear-market-comes-these-utility-dividend-stocks-are-the-safe-place-to-be/",
+   "source": "24/7 Wall St.",
+   "summary": "The S&P 500 just shed 7.55% in a month, and income portfolios are usually the first to feel the pain. Five power companies say they can keep the checks coming, but one of them once slashed its dividend nearly 42%.",
+   "title": "If a Bear Market Comes, These Utility Dividend Stocks Are the Safe Place to Be"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-declines-more-214505228.html",
+   "source": "Zacks",
+   "summary": "The latest trading day saw NextEra Energy (NEE) settling at $79.2, representing a -1.35% change from its previous close.",
+   "title": "NextEra Energy (NEE) Declines More Than Market: Some Information for Investors"
+  },
+  {
+   "date": "2026-12-15",
    "link": "https://www.tikr.com/blog/dominion-or-watermark-utilities-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261215-4g3jwpff",
    "source": "TIKR",
    "summary": "Key TakeawaysDominion Energy and NextEra Energy reached a settlement with South Carolina regulators\u2019 staff on Dec. 8 over their $66.",
@@ -127,102 +141,88 @@
    "source": "Motley Fool",
    "summary": "Constellation's nuclear fleet and NextEra's Florida utility and renewables business take very different routes, and the trade-off between them matters for investors.",
    "title": "Constellation Energy vs. NextEra Energy: Which Stock Has the Stronger Investment Case?"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-stock-looks-051125127.html",
-   "source": "Simply Wall St.",
-   "summary": "NextEra Energy has given shareholders a mixed ride lately, with the stock slipping in recent weeks even as its longer term record remains positive. That sets up a simple question for anyone watching the utility giant today, which is whether the current share price makes sense when you look closely at the dividend stream supporting it. Over the past 3 years the stock has delivered a total return of 42.2%, which puts real weight on the issue of whether the existing and expected dividends can...",
-   "title": "NextEra Energy (NEE) Stock Looks Fully Priced On Its Dividend Outlook"
-  },
-  {
-   "date": "2026-12-13",
-   "link": "https://www.fool.com/investing/2026/12/13/want-to-make-a-fortune-in-artificial-intelligence-start-with-these-3-stocks/",
-   "source": "Motley Fool",
-   "summary": "Artificial intelligence can't exist without what these three companies produce, and demand is only expected to increase from here.",
-   "title": "Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks."
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "081c142da5a8",
+  "by": "gemini",
+  "digest": "4e89b3eef877",
   "items": [
    {
     "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/2026/12/15/if-a-bear-market-comes-these-utility-dividend-stocks-are-the-safe-place-to-be/",
+    "plain": "Writers point out that NextEra is one of the power companies people look to for steady cash payouts when the broader stock market drops.",
+    "source": "24/7 Wall St.",
+    "summary": "The S&P 500 just shed 7.55% in a month, and income portfolios are usually the first to feel the pain. Five power companies say they can keep the checks coming, but one of them once slashed its dividend nearly 42%.",
+    "tag": "good",
+    "title": "If a Bear Market Comes, These Utility Dividend Stocks Are the Safe Place to Be",
+    "why": "Steady cash payouts attract people looking for reliable income."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-declines-more-214505228.html",
+    "plain": "The company's stock price dropped by 1.35 percent on the latest trading day, ending at $79.20.",
+    "source": "Zacks",
+    "summary": "The latest trading day saw NextEra Energy (NEE) settling at $79.2, representing a -1.35% change from its previous close.",
+    "tag": "neutral",
+    "title": "NextEra Energy (NEE) Declines More Than Market: Some Information for Investors",
+    "why": "Daily stock price changes do not change underlying business operations."
+   },
+   {
+    "date": "2026-12-15",
     "link": "https://www.tikr.com/blog/dominion-or-watermark-utilities-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261215-4g3jwpff",
-    "plain": "",
+    "plain": "NextEra and Dominion Energy reached a settlement with regulators in South Carolina regarding money matters.",
     "source": "TIKR",
     "summary": "Key TakeawaysDominion Energy and NextEra Energy reached a settlement with South Carolina regulators\u2019 staff on Dec. 8 over their $66.",
     "tag": "neutral",
     "title": "Dominion or Watermark Utilities: Only One Gets My Dividend Dollars for the Next 20 Years",
-    "why": ""
+    "why": "Settling regulatory matters brings resolution to legal discussions."
    },
    {
     "date": "2026-12-14",
     "link": "https://247wallst.com/investing/2026/12/14/the-wind-farms-solar-fields-and-dams-behind-the-grid-90000-across-these-3-clean-power-stocks-pays-more-than-4100-a-year/",
-    "plain": "",
+    "plain": "NextEra is highlighted as a clean power company that sells electricity using long-term contracts.",
     "source": "24/7 Wall St.",
     "summary": "Behind every light switch sits a ridge of turbines, a field of panels or a river held back by a dam. Three owners of those assets sell power on decades-long contracts, and one of them carries a risk that already bit shareholders this year.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "The Wind Farms, Solar Fields and Dams Behind the Grid: $90,000 Across These 3 Clean Power Stocks Pays More Than $4,100 a Year",
-    "why": ""
+    "why": "Long-term contracts secure predictable revenue for the business."
    },
    {
     "date": "2026-12-14",
     "link": "https://www.tikr.com/blog/dominion-or-avista-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261214-2fpx6jcm",
-    "plain": "",
+    "plain": "An article discusses dividend choices among utility companies, mentioning past payments made by Dominion Energy.",
     "source": "TIKR",
     "summary": "Key TakeawaysDominion Energy yields 4. 2% and has paid $2.",
     "tag": "neutral",
     "title": "Dominion or Avista: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
-    "why": ""
+    "why": "General commentary on utility dividends does not alter company operations."
    },
    {
     "date": "2026-12-14",
     "link": "https://www.fool.com/coverage/better-buy/2026/12/14/constellation-energy-vs-nextera-energy-which-stock-is-a-better-buy-for-2027/",
-    "plain": "",
+    "plain": "Analysts compare NextEra and Constellation Energy, noting their different business models in Florida utilities, nuclear power, and renewable energy.",
     "source": "Motley Fool",
     "summary": "Constellation's nuclear fleet and NextEra's Florida utility and renewables business take very different routes, and the trade-off between them matters for investors.",
     "tag": "neutral",
     "title": "Constellation Energy vs. NextEra Energy: Which Stock Has the Stronger Investment Case?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-stock-looks-051125127.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "NextEra Energy has given shareholders a mixed ride lately, with the stock slipping in recent weeks even as its longer term record remains positive. That sets up a simple question for anyone watching the utility giant today, which is whether the current share price makes sense when you look closely at the dividend stream supporting it. Over the past 3 years the stock has delivered a total return of 42.2%, which puts real weight on the issue of whether the existing and expected dividends can...",
-    "tag": "good",
-    "title": "NextEra Energy (NEE) Stock Looks Fully Priced On Its Dividend Outlook",
-    "why": ""
-   },
-   {
-    "date": "2026-12-13",
-    "link": "https://www.fool.com/investing/2026/12/13/want-to-make-a-fortune-in-artificial-intelligence-start-with-these-3-stocks/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Artificial intelligence can't exist without what these three companies produce, and demand is only expected to increase from here.",
-    "tag": "neutral",
-    "title": "Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks.",
-    "why": ""
+    "why": "Comparing different business models provides information without changing operations."
    }
   ],
-  "overview": null
+  "overview": "NextEra Energy remains a key focus for income and clean energy, while working through regulatory settlements and market comparisons."
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 0.588,
   "city": "Juno Beach",
   "country": "United States",
   "employees": 17400.0,
-  "forward_pe": 18.283054,
+  "forward_pe": 18.125145,
   "high_52w": 98.75,
   "industry": "Utilities - Regulated Electric",
   "long_name": "NextEra Energy, Inc.",
   "low_52w": 74.41,
-  "market_cap": 167553777664.0,
-  "pe": 14.394594,
+  "market_cap": 166106644480.0,
+  "pe": 14.270269,
   "profit_margin": 0.40370998,
   "quote_type": "EQUITY",
   "revenue": 28824999936.0,

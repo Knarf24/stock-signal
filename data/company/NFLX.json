@@ -22,128 +22,128 @@
  },
  "news": [
   {
+   "date": "2026-12-16",
+   "link": "https://www.thestreet.com/investing/netflix-live-sports-bet-subscribers-pay",
+   "source": "TheStreet",
+   "summary": "Netflix\u2019s co-CEO pointed to a telling detail days before the World Cup reports. It says a lot about where your monthly payment goes.",
+   "title": "Netflix is betting big on something subscribers barely watch"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.fool.com/investing/2026/12/15/why-netflix-s-massive-world-cup-deal-could-be-a-game-changer-for-shareholders/",
+   "source": "Motley Fool",
+   "summary": "Netflix is pushing all in on sports after a huge World Cup deal.",
+   "title": "Why Netflix's Massive World Cup Deal Could Be a Game-Changer for Shareholders"
+  },
+  {
    "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-key-reasons-hold-netflix-135300794.html",
+   "link": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9",
+   "source": "TIKR",
+   "summary": "Key TakeawaysEvercore ISI\u2019s Mark Mahaney named Amazon, Meta and Netflix his top three large-cap picks for 2027, calling the setup the most attractive he\u2019s seen since 2023. Alphabet didn\u2019t make his list, even though the stock trades at 19x forward earnings.",
+   "title": "Amazon, Meta and Netflix Are Mark Mahaney\u2019s \u201cTop Three Picks in Large Cap.\u201d Time to Buy?"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-dips-more-broader-214503959.html",
    "source": "Zacks",
-   "summary": "NFLX shares fall 21% in six months, but pricing power, an expanding content pipeline and robust cash generation strengthen the case for holding.",
-   "title": "3 Key Reasons to Hold Netflix Stock Despite a 24.5% Decline in 6 Months"
+   "summary": "Netflix (NFLX) closed the most recent trading day at $58.57, moving 1.41% from the previous trading session.",
+   "title": "Netflix (NFLX) Dips More Than Broader Market: What You Should Know"
   },
   {
    "date": "2026-12-15",
-   "link": "https://www.tikr.com/blog/the-market-will-always-pay-less-for-growth-from-pricing-netflixs-reported-world-cup-deal-wont-change-that-before-2030?ref=yahoofinance&tlnk=yf-261215-7w6crq8h",
-   "source": "TIKR",
-   "summary": "Key TakeawaysNetflix trades at 17x forward earnings, about half its five-year average of 32x. Craig Moffett argues the market pays less for growth from raising prices than from adding customers, and with view hours up just 2% in the first half of 2026, Netflix\u2019s growth leans on price.",
-   "title": "The Market \u201cWill Always Pay Less\u201d for Growth From Pricing. Netflix\u2019s Reported World Cup Deal Won\u2019t Change That Before 2030"
+   "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-stocks-fall-1-59-195152210.html",
+   "source": "GuruFocus.com",
+   "summary": "Jefferies kept its Buy rating but flagged a changing internet landscape; shares lost 4% on Monday.",
+   "title": "Netflix Stocks Fall 1.59% as Selling Continues After Jefferies Trims Target to $80"
   },
   {
    "date": "2026-12-15",
-   "link": "https://www.trefis.com/stock/nflx/articles/634917/can-netflix-stock-jump-50/2026-12-15",
-   "source": "Trefis",
-   "summary": "Netflix (NFLX) stock would have to rise about 50% to reach $89. It has made moves that large before, but we think another one would need the whole company to grow faster again. The best candidate to do that is advertising, which is growing quickly but running behind plan. So is the ad business really working.",
-   "title": "Can Netflix Stock Jump 50%?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://stocktwits.com/news-articles/markets/equity/evercore--top-picks-2027-amazon-meta-netflix-stocks-ai-spending-cash-flow/cN5UvaBRaG8",
-   "source": "Stocktwits",
-   "summary": "Evercore\u2019s Mark Mahaney lists improving cash flow, easing AI spending concerns and fresh product launches as catalysts for stock gains.",
-   "title": "Evercore Picks AMZN, META, NFLX Stocks As Favorites Going Into 2027 \u2014  \u2018It\u2019s The Most Attractive Setup I\u2019ve Seen Since 2023\u2019"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.tikr.com/blog/jefferies-80-target-says-netflixs-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261215-38p6vv52",
-   "source": "TIKR",
-   "summary": "Key TakeawaysJefferies cut its Netflix price target to $80 from $85 on Dec. 14 and kept its Buy rating, which still implies about 35% upside from that day\u2019s close.",
-   "title": "Jefferies\u2019 $80 Target Says Netflix\u2019s Selloff Went Too Far"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nflx-vs-dis-vs-cmcsa-which-streaming-service-is-poised-to-win-in-2026/cN5UAVDRaG0",
-   "source": "Stocktwits",
-   "summary": "Disney stock has gained more than 17% year-to-date, while Comcast is down nearly 2% and Netflix has declined more than 36% over the same period.",
-   "title": "NFLX Vs DIS Vs CMCSA: Which Streaming Service Is Poised To Win In 2026?"
+   "link": "https://www.thestreet.com/entertainment/netflix-subscribers-reveal-what-theyll-do-if-prices-rise-3",
+   "source": "TheStreet",
+   "summary": "A Wall Street survey just tested your next Netflix bill, and the answer hints at when it could arrive.",
+   "title": "Netflix subscribers reveal what they\u2019ll do if prices rise $3"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "f894bb1edbf7",
+  "by": "gemini",
+  "digest": "fdcc861a184c",
   "items": [
    {
+    "date": "2026-12-16",
+    "link": "https://www.thestreet.com/investing/netflix-live-sports-bet-subscribers-pay",
+    "plain": "Netflix is spending money on content that viewers barely watch.",
+    "source": "TheStreet",
+    "summary": "Netflix\u2019s co-CEO pointed to a telling detail days before the World Cup reports. It says a lot about where your monthly payment goes.",
+    "tag": "bad",
+    "title": "Netflix is betting big on something subscribers barely watch",
+    "why": "Money is spent on things customers do not watch."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.fool.com/investing/2026/12/15/why-netflix-s-massive-world-cup-deal-could-be-a-game-changer-for-shareholders/",
+    "plain": "Netflix is making a major push into live sports after signing a big World Cup deal.",
+    "source": "Motley Fool",
+    "summary": "Netflix is pushing all in on sports after a huge World Cup deal.",
+    "tag": "good",
+    "title": "Why Netflix's Massive World Cup Deal Could Be a Game-Changer for Shareholders",
+    "why": "New sports content can attract more paying customers."
+   },
+   {
     "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/3-key-reasons-hold-netflix-135300794.html",
-    "plain": "",
+    "link": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9",
+    "plain": "An analyst named Netflix as one of his top three large company choices for the future.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysEvercore ISI\u2019s Mark Mahaney named Amazon, Meta and Netflix his top three large-cap picks for 2027, calling the setup the most attractive he\u2019s seen since 2023. Alphabet didn\u2019t make his list, even though the stock trades at 19x forward earnings.",
+    "tag": "good",
+    "title": "Amazon, Meta and Netflix Are Mark Mahaney\u2019s \u201cTop Three Picks in Large Cap.\u201d Time to Buy?",
+    "why": "Positive expert attention helps business confidence."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-dips-more-broader-214503959.html",
+    "plain": "The company share price dropped by a small amount during the latest trading day.",
     "source": "Zacks",
-    "summary": "NFLX shares fall 21% in six months, but pricing power, an expanding content pipeline and robust cash generation strengthen the case for holding.",
-    "tag": "bad",
-    "title": "3 Key Reasons to Hold Netflix Stock Despite a 24.5% Decline in 6 Months",
-    "why": ""
+    "summary": "Netflix (NFLX) closed the most recent trading day at $58.57, moving 1.41% from the previous trading session.",
+    "tag": "neutral",
+    "title": "Netflix (NFLX) Dips More Than Broader Market: What You Should Know",
+    "why": "Daily stock price changes do not affect core business operations."
    },
    {
     "date": "2026-12-15",
-    "link": "https://www.tikr.com/blog/the-market-will-always-pay-less-for-growth-from-pricing-netflixs-reported-world-cup-deal-wont-change-that-before-2030?ref=yahoofinance&tlnk=yf-261215-7w6crq8h",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysNetflix trades at 17x forward earnings, about half its five-year average of 32x. Craig Moffett argues the market pays less for growth from raising prices than from adding customers, and with view hours up just 2% in the first half of 2026, Netflix\u2019s growth leans on price.",
-    "tag": "good",
-    "title": "The Market \u201cWill Always Pay Less\u201d for Growth From Pricing. Netflix\u2019s Reported World Cup Deal Won\u2019t Change That Before 2030",
-    "why": ""
+    "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-stocks-fall-1-59-195152210.html",
+    "plain": "An expert lowered their price target for Netflix shares while pointing out a changing internet landscape.",
+    "source": "GuruFocus.com",
+    "summary": "Jefferies kept its Buy rating but flagged a changing internet landscape; shares lost 4% on Monday.",
+    "tag": "mixed",
+    "title": "Netflix Stocks Fall 1.59% as Selling Continues After Jefferies Trims Target to $80",
+    "why": "Lower expectations and market shifts create business challenges."
    },
    {
     "date": "2026-12-15",
-    "link": "https://www.trefis.com/stock/nflx/articles/634917/can-netflix-stock-jump-50/2026-12-15",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "Netflix (NFLX) stock would have to rise about 50% to reach $89. It has made moves that large before, but we think another one would need the whole company to grow faster again. The best candidate to do that is advertising, which is growing quickly but running behind plan. So is the ad business really working.",
-    "tag": "good",
-    "title": "Can Netflix Stock Jump 50%?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://stocktwits.com/news-articles/markets/equity/evercore--top-picks-2027-amazon-meta-netflix-stocks-ai-spending-cash-flow/cN5UvaBRaG8",
-    "plain": "",
-    "source": "Stocktwits",
-    "summary": "Evercore\u2019s Mark Mahaney lists improving cash flow, easing AI spending concerns and fresh product launches as catalysts for stock gains.",
-    "tag": "good",
-    "title": "Evercore Picks AMZN, META, NFLX Stocks As Favorites Going Into 2027 \u2014  \u2018It\u2019s The Most Attractive Setup I\u2019ve Seen Since 2023\u2019",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.tikr.com/blog/jefferies-80-target-says-netflixs-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261215-38p6vv52",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysJefferies cut its Netflix price target to $80 from $85 on Dec. 14 and kept its Buy rating, which still implies about 35% upside from that day\u2019s close.",
-    "tag": "bad",
-    "title": "Jefferies\u2019 $80 Target Says Netflix\u2019s Selloff Went Too Far",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://stocktwits.com/news-articles/markets/equity/nflx-vs-dis-vs-cmcsa-which-streaming-service-is-poised-to-win-in-2026/cN5UAVDRaG0",
-    "plain": "",
-    "source": "Stocktwits",
-    "summary": "Disney stock has gained more than 17% year-to-date, while Comcast is down nearly 2% and Netflix has declined more than 36% over the same period.",
-    "tag": "good",
-    "title": "NFLX Vs DIS Vs CMCSA: Which Streaming Service Is Poised To Win In 2026?",
-    "why": ""
+    "link": "https://www.thestreet.com/entertainment/netflix-subscribers-reveal-what-theyll-do-if-prices-rise-3",
+    "plain": "A survey asked subscribers how they would react if their monthly bill goes up by three dollars.",
+    "source": "TheStreet",
+    "summary": "A Wall Street survey just tested your next Netflix bill, and the answer hints at when it could arrive.",
+    "tag": "neutral",
+    "title": "Netflix subscribers reveal what they\u2019ll do if prices rise $3",
+    "why": "Testing price reactions does not change current business revenue."
    }
   ],
-  "overview": null
+  "overview": "Netflix is focusing heavily on sports and large events like the World Cup, while facing discussions about potential price increases and shifting stock prices."
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 1.59,
   "city": "Los Gatos",
   "country": "United States",
   "employees": 16000.0,
-  "forward_pe": 15.53572,
+  "forward_pe": 15.587617,
   "high_52w": 108.95,
   "industry": "Entertainment",
   "long_name": "Netflix, Inc.",
   "low_52w": 56.56,
-  "market_cap": 239706783744.0,
-  "pe": 16.871387,
+  "market_cap": 240507518976.0,
+  "pe": 17.175953,
   "profit_margin": 0.29691,
   "quote_type": "EQUITY",
   "revenue": 49734631424.0,

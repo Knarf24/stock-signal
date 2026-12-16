@@ -22,13 +22,6 @@
  "news": [
   {
    "date": "2026-12-15",
-   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "The Dow Jones index wavers Tuesday after a surprise PPI inflation report. Oracle stock and Tesla rally in morning trade.",
-   "title": "Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage)"
-  },
-  {
-   "date": "2026-12-15",
    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-downgraded-block-upgraded-wall-134911563.html",
    "source": "The Fly",
    "summary": "Comcast upgraded, McCormick downgraded: Wall Street's top analyst calls",
@@ -61,87 +54,94 @@
    "source": "TIKR",
    "summary": "Key TakeawaysCanaccord Genuity cut its ServiceNow price target to $105 from $145 on Dec. 14 and kept its Buy rating, which still leaves 39% upside.",
    "title": "39% Upside for ServiceNow? Canaccord Thinks So, and Here\u2019s How"
+  },
+  {
+   "date": "2026-12-14",
+   "link": "https://247wallst.com/investing/2026/12/14/salesforce-is-now-the-cheapest-stock-in-its-peer-group-is-it-time-to-buy/",
+   "source": "24/7 Wall St.",
+   "summary": "A strong quarter still sent Salesforce shares to five-year lows, leaving the software giant priced below Oracle and ServiceNow. Our model sees a gap between fear and fundamentals, but one slowing metric could prove the skeptics right.",
+   "title": "Salesforce Is Now the Cheapest Stock in Its Peer Group. Is It Time to Buy?"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "20367e2e168c",
+  "by": "rules",
+  "digest": "d2ca55966747",
   "items": [
    {
     "date": "2026-12-15",
-    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
-    "plain": "A report about rising inflation is putting pressure on the stock market while other tech stocks move.",
-    "source": "Investor's Business Daily",
-    "summary": "The Dow Jones index wavers Tuesday after a surprise PPI inflation report. Oracle stock and Tesla rally in morning trade.",
-    "tag": "neutral",
-    "title": "Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage)",
-    "why": "General economic news does not directly change Adobe's business operations."
-   },
-   {
-    "date": "2026-12-15",
     "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-downgraded-block-upgraded-wall-134911563.html",
-    "plain": "Financial analysts updated their opinions on other companies, including Comcast and McCormick.",
+    "plain": "",
     "source": "The Fly",
     "summary": "Comcast upgraded, McCormick downgraded: Wall Street's top analyst calls",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "Comcast upgraded, McCormick downgraded: Wall Street's top analyst calls",
-    "why": "This news is about other companies, not Adobe."
+    "why": ""
    },
    {
     "date": "2026-12-15",
     "link": "https://finance.yahoo.com/markets/stocks/articles/u-software-stocks-shake-off-130253751.html",
-    "plain": "Software companies face an uncertain future as people debate how artificial intelligence will change the industry.",
+    "plain": "",
     "source": "Investing.com",
     "summary": "Investing.com -- The data points to more volatility, not less, heading into 2027. Software has moved from \"growth darling\" to \"AI-disruption debate\", and that debate is still open.",
-    "tag": "mixed",
+    "tag": "good",
     "title": "Can U.S. software stocks shake off AI volatility for a steadier 2027?",
-    "why": "Uncertainty makes it harder to predict future software sales."
+    "why": ""
    },
    {
     "date": "2026-12-14",
     "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-stock-adbe-looks-value-204800867.html",
-    "plain": "Adobe reported fourth-quarter earnings that beat expectations, but its future revenue forecast disappointed investors, causing the stock price to drop.",
+    "plain": "",
     "source": "TipRanks",
     "summary": "Adobe (ADBE) stock appears to be a value buy after its post-earnings sell-off, in my view. The creative software giant reported its fourth-quarter earnings on December 9, beating Q4 estimates but disappointing investors with its FY27 revenue outlook of $27.9 billion\u2013$28.1 billion. Yet its cash generation remains formidable, with FY26 operating cash flow at $10.45 billion and Senior VP and Interim CFO Steve Day targeting \u201capproximately $11 billion\u201d for FY27. According to the stock\u2019s historical pr",
-    "tag": "mixed",
+    "tag": "neutral",
     "title": "Adobe Stock (ADBE) Looks Like a Value Buy After Its Latest Earnings",
-    "why": "Good past earnings are balanced by lower future expectations."
+    "why": ""
    },
    {
     "date": "2026-12-14",
     "link": "https://www.marketbeat.com/articles/2-cybersecurity-stocks-to-buy-and-1-ai-software-stock-to-avoid-as-chip-stocks-slide/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "Some market analysts warn that new artificial intelligence tools could make Adobe's software less unique.",
+    "plain": "",
     "source": "MarketBeat",
     "summary": "Cybersecurity is drawing growth money as chip stocks stall. Cloudflare and Rubrik look like AI-era defenders, while Adobe faces commoditization from AI tools.",
-    "tag": "bad",
+    "tag": "good",
     "title": "2 Cybersecurity Stocks to Buy and 1 AI Software Stock to Avoid as Chip Stocks Slide",
-    "why": "Competitors using artificial intelligence could hurt sales."
+    "why": ""
    },
    {
     "date": "2026-12-14",
     "link": "https://www.tikr.com/blog/39-upside-for-servicenow-canaccord-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261214-398gcwcx",
-    "plain": "An analyst updated price targets and ratings for a different software company named ServiceNow.",
+    "plain": "",
     "source": "TIKR",
     "summary": "Key TakeawaysCanaccord Genuity cut its ServiceNow price target to $105 from $145 on Dec. 14 and kept its Buy rating, which still leaves 39% upside.",
-    "tag": "neutral",
+    "tag": "bad",
     "title": "39% Upside for ServiceNow? Canaccord Thinks So, and Here\u2019s How",
-    "why": "This report focuses entirely on a different company."
+    "why": ""
+   },
+   {
+    "date": "2026-12-14",
+    "link": "https://247wallst.com/investing/2026/12/14/salesforce-is-now-the-cheapest-stock-in-its-peer-group-is-it-time-to-buy/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A strong quarter still sent Salesforce shares to five-year lows, leaving the software giant priced below Oracle and ServiceNow. Our model sees a gap between fear and fundamentals, but one slowing metric could prove the skeptics right.",
+    "tag": "good",
+    "title": "Salesforce Is Now the Cheapest Stock in Its Peer Group. Is It Time to Buy?",
+    "why": ""
    }
   ],
-  "overview": "Adobe recently shared its financial results and future revenue predictions. At the same time, experts are debating how artificial intelligence might affect its software business."
+  "overview": null
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 1.394,
   "city": "San Jose",
   "country": "United States",
-  "forward_pe": 6.454964,
+  "forward_pe": 6.431267,
   "high_52w": 359.67,
   "industry": "Software - Application",
   "long_name": "Adobe Inc.",
   "low_52w": 190.12,
-  "market_cap": 77392420864.0,
-  "pe": 10.883963,
+  "market_cap": 77108305920.0,
+  "pe": 10.844006,
   "profit_margin": 0.27374,
   "quote_type": "EQUITY",
   "revenue": 26641999872.0,

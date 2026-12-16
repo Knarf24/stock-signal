@@ -102,6 +102,27 @@
  "news": [
   {
    "date": "2026-12-15",
+   "link": "https://247wallst.com/personal-finance/2026/12/15/a-retired-couple-wants-income-that-keeps-up-with-prices-heres-what-500000-split-between-tips-and-dividend-stocks-pays-a-month/",
+   "source": "24/7 Wall St.",
+   "summary": "Inflation-protected bonds sound like the perfect shield for retirement income, but their monthly checks can swing and shrink when prices cool. Pair them with four dividend payers, and each piece comes with its own catch.",
+   "title": "A Retired Couple Wants Income That Keeps Up With Prices. Here\u2019s What $500,000 Split Between TIPS and Dividend Stocks Pays a Month"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.trefis.com/stock/bmy/articles/635111/why-did-bristol-myers-squibb-stock-fall/2026-12-15",
+   "source": "Trefis",
+   "summary": "Bristol Myers Squibb (BMY) stock fell 8.4% on Monday, December 14, 2026, after an experimental blood thinner it is developing with Johnson & Johnson failed a late-stage trial. The S&P 500 fell 1.2% the same day. The drug is still being tested, so the failure takes nothing away from what the company sells today. It does make it harder to replace older medicines that are losing their patent protection, and that is why it matters if you own the stock.",
+   "title": "Why Did Bristol-Myers Squibb Stock Fall?"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
+   "source": "BioPharma Dive",
+   "summary": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug\u2019s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease.",
+   "title": "Merck\u2019s next-gen immune drug \u2018underwhelms\u2019 in ulcerative colitis study"
+  },
+  {
+   "date": "2026-12-15",
    "link": "https://247wallst.com/investing/2026/12/15/why-eli-lilly-shows-no-sign-of-a-stock-split-in-2027/",
    "source": "24/7 Wall St.",
    "summary": "A four-figure share price, a 400% five-year run, and no split since the Clinton era. Lilly's board has been quietly signaling where its attention and cash really go, and it may tell investors more than any ratio could.",
@@ -120,33 +141,42 @@
    "source": "24/7 Wall St.",
    "summary": "Bristol Myers just lost its best hope to replace Eliquis, while partner Johnson & Johnson barely flinched. The stock now looks cheap on paper, but a bigger rival for income investors may be hiding in plain sight.",
    "title": "Down 8% on a Failed Trial, Is It Time to Buy the Bristol Myers Stock Dip?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.tikr.com/blog/guggenheim-raises-its-johnson-johnson-target-to-295-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261215-jqj7p3m3",
-   "source": "TIKR",
-   "summary": "Key TakeawaysGuggenheim raised its Johnson & Johnson price target to $295 from $281 today after a weekend of strong myeloma data. The new target sits 14% above the current price.",
-   "title": "Guggenheim Raises Its Johnson & Johnson Target to $295. Is It Still Too Low?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://247wallst.com/investing/2026/12/15/sp-500-today-what-investors-need-to-know-as-the-stock-market-opens/",
-   "source": "24/7 Wall St.",
-   "summary": "Oracle beat revenue estimates and futures jumped, yet one number buried in its report has analysts worried about the AI trade. Before you trust the rally, find out what the market is really watching.",
-   "title": "S&P 500 Today: What Investors Need to Know as the Stock Market Opens"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/j-j-stock-falls-3-140200416.html",
-   "source": "Zacks",
-   "summary": "JNJ falls 3% in a week as 2027 earnings guidance missed expectations. What could drive faster sales growth later in the decade?",
-   "title": "J&J Stock Falls 3% in a Week: Buy the Dip or Stay Cautious?"
   }
  ],
  "news_ai": {
   "by": "rules",
-  "digest": "478888fe5642",
+  "digest": "6121178a4449",
   "items": [
+   {
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/personal-finance/2026/12/15/a-retired-couple-wants-income-that-keeps-up-with-prices-heres-what-500000-split-between-tips-and-dividend-stocks-pays-a-month/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Inflation-protected bonds sound like the perfect shield for retirement income, but their monthly checks can swing and shrink when prices cool. Pair them with four dividend payers, and each piece comes with its own catch.",
+    "tag": "neutral",
+    "title": "A Retired Couple Wants Income That Keeps Up With Prices. Here\u2019s What $500,000 Split Between TIPS and Dividend Stocks Pays a Month",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.trefis.com/stock/bmy/articles/635111/why-did-bristol-myers-squibb-stock-fall/2026-12-15",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Bristol Myers Squibb (BMY) stock fell 8.4% on Monday, December 14, 2026, after an experimental blood thinner it is developing with Johnson & Johnson failed a late-stage trial. The S&P 500 fell 1.2% the same day. The drug is still being tested, so the failure takes nothing away from what the company sells today. It does make it harder to replace older medicines that are losing their patent protection, and that is why it matters if you own the stock.",
+    "tag": "bad",
+    "title": "Why Did Bristol-Myers Squibb Stock Fall?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
+    "plain": "",
+    "source": "BioPharma Dive",
+    "summary": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug\u2019s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease.",
+    "tag": "neutral",
+    "title": "Merck\u2019s next-gen immune drug \u2018underwhelms\u2019 in ulcerative colitis study",
+    "why": ""
+   },
    {
     "date": "2026-12-15",
     "link": "https://247wallst.com/investing/2026/12/15/why-eli-lilly-shows-no-sign-of-a-stock-split-in-2027/",
@@ -176,53 +206,23 @@
     "tag": "neutral",
     "title": "Down 8% on a Failed Trial, Is It Time to Buy the Bristol Myers Stock Dip?",
     "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.tikr.com/blog/guggenheim-raises-its-johnson-johnson-target-to-295-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261215-jqj7p3m3",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysGuggenheim raised its Johnson & Johnson price target to $295 from $281 today after a weekend of strong myeloma data. The new target sits 14% above the current price.",
-    "tag": "good",
-    "title": "Guggenheim Raises Its Johnson & Johnson Target to $295. Is It Still Too Low?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://247wallst.com/investing/2026/12/15/sp-500-today-what-investors-need-to-know-as-the-stock-market-opens/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Oracle beat revenue estimates and futures jumped, yet one number buried in its report has analysts worried about the AI trade. Before you trust the rally, find out what the market is really watching.",
-    "tag": "good",
-    "title": "S&P 500 Today: What Investors Need to Know as the Stock Market Opens",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/j-j-stock-falls-3-140200416.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "JNJ falls 3% in a week as 2027 earnings guidance missed expectations. What could drive faster sales growth later in the decade?",
-    "tag": "mixed",
-    "title": "J&J Stock Falls 3% in a Week: Buy the Dip or Stay Cautious?",
-    "why": ""
    }
   ],
   "overview": null
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 0.204,
   "city": "New Brunswick",
   "country": "United States",
   "employees": 138200.0,
-  "forward_pe": 22.573898,
+  "forward_pe": 22.655537,
   "high_52w": 290.25,
   "industry": "Drug Manufacturers - General",
   "long_name": "Johnson & Johnson",
   "low_52w": 200.91,
-  "market_cap": 613259214848.0,
-  "pe": 38.656857,
+  "market_cap": 615477018624.0,
+  "pe": 39.394455,
   "profit_margin": 0.16203,
   "quote_type": "EQUITY",
   "revenue": 99334995968.0,

@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-15",
-   "link": "https://www.thestreet.com/retail/costco-promises-new-benefits-to-answer-walmart-120-membership",
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walmarts-myntra-wins-court-relief-090101385.html",
+   "source": "GuruFocus.com",
+   "summary": "An Indian court temporarily halts proceedings over alleged violations of foreign investment rules.",
+   "title": "Walmart's Myntra Wins Court Relief in $535 Million India Case"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.fool.com/investing/2026/12/15/wealthy-shoppers-are-trading-down-these-3-discount-retailers-are-cashing-in/",
+   "source": "Motley Fool",
+   "summary": "Walmart, TJX, and BJ's are each turning a one-time bargain hunt into a habit, and I think one of them has the best shot at keeping those shoppers through 2027.",
+   "title": "Wealthy Shoppers Are Trading Down. These 3 Discount Retailers Are Cashing In."
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.thestreet.com/retail/walmart-plus-is-it-worth-it-heres-what-i-think",
    "source": "TheStreet",
-   "summary": "Walmart+ offers members benefits that Costco doesn\u2019t offer.",
-   "title": "Costco promises new benefits to answer Walmart\u2019s $120 membership"
+   "summary": "Walmart\u2019s membership program has some key benefits, but some areas need to be improved.",
+   "title": "I finally tried Walmart+, and here\u2019s what I think"
   },
   {
    "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/symbotic-stock-down-47-date-145700901.html",
-   "source": "Zacks",
-   "summary": "SYM has fallen 47% year to date, but its $22.3 billion backlog raises a key question: is the dip worth buying?",
-   "title": "Symbotic Stock Down 47% Year to Date: Should You Buy the Dip?"
+   "link": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-premium-price-tag-225320310.html",
+   "source": "Insider Monkey",
+   "summary": "Costco Wholesale Corporation (NASDAQ:COST) closed at $1011 on December 15, 2026. The stock is up 17.3% this year. The S&P 500 ETF (SPY) is up 1% over the same stretch. Costco\u2019s strong performance and premium multiple is probably why Michael Burry is shorting it (and these other 9 stocks). Bull Case The retail king carried [\u2026]",
+   "title": "Is Costco (COST)\u2019s Premium Price Tag Still Worth Paying?"
   },
   {
    "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/technology/article/agentic-shopping-gets-another-early-victory-at-costco-110000143.html",
-   "source": "Yahoo Finance",
-   "summary": "This holiday season saw agentic shopping actually yield meaningful growth for retailers. Costco's quarterly report added fuel to the disruptive trend.",
-   "title": "Agentic shopping gets another early victory at Costco"
+   "link": "https://www.barrons.com/articles/albertsons-stock-grocery-prices-problem-93d20acb?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "The grocery chain plans to unveil a more comprehensive turnaround strategy and updated financial targets when it reports fourth-quarter earnings in the spring.",
+   "title": "How Higher Grocery Prices Sent Albertson\u2019s Stock to Fresh Lows"
   },
   {
    "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/albertsons-shares-fall-wells-fargo-140356804.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- Albertsons (NYSE: ACI) shares fell 4% pre-market on Tuesday after Wells Fargo Securities downgraded the grocery store operator to Underweight from Equal-Weight, citing persistent market-share losses, pricing disadvantages and continued pressure on earnings.",
-   "title": "Albertsons shares fall as Wells Fargo downgrades grocery retailer"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.tikr.com/blog/wells-fargo-raises-its-amazon-target-to-360-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261215-m3vm9248",
-   "source": "TIKR",
-   "summary": "Key TakeawaysWells Fargo raised its Amazon price target to $360 from $326 on Dec. 14 and kept its Overweight rating.",
-   "title": "Wells Fargo Raises Its Amazon Target to $360. Is It Still Too Low?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.tikr.com/blog/running-into-consumer-staples-over-ai-fears-its-insane-says-raoul-pal-walmarts-47x-multiple-shows-why?ref=yahoofinance&tlnk=yf-261215-9v7pw65q",
-   "source": "TIKR",
-   "summary": "Key TakeawaysInvestors fleeing the AI selloff have pushed Walmart to 40x forward earnings and Coca-Cola to 27x, both well above their five-year averages. Nvidia, meanwhile, trades at 8.",
-   "title": "Running Into Consumer Staples Over AI Fears? \u201cIt\u2019s Insane,\u201d Says Raoul Pal. Walmart\u2019s 47x Multiple Shows Why"
+   "link": "https://www.investors.com/news/5-dow-jones-stocks-flash-warning-as-nvidia-hits-new-low/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "Even the resilient Dow stocks are starting to slip. The Dow Jones Industrial Average has reentered a correction, hitting an eight-month low. Take note.",
+   "title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "4ff8d6554927",
+  "by": "gemini",
+  "digest": "6481b8ede03c",
   "items": [
    {
-    "date": "2026-12-15",
-    "link": "https://www.thestreet.com/retail/costco-promises-new-benefits-to-answer-walmart-120-membership",
-    "plain": "",
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walmarts-myntra-wins-court-relief-090101385.html",
+    "plain": "An Indian court has temporarily stopped a case against Walmart's Myntra involving money rules.",
+    "source": "GuruFocus.com",
+    "summary": "An Indian court temporarily halts proceedings over alleged violations of foreign investment rules.",
+    "tag": "good",
+    "title": "Walmart's Myntra Wins Court Relief in $535 Million India Case",
+    "why": "It prevents a major legal penalty or business disruption in India."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.fool.com/investing/2026/12/15/wealthy-shoppers-are-trading-down-these-3-discount-retailers-are-cashing-in/",
+    "plain": "Rich shoppers are shopping at Walmart to save money and turning it into a regular habit.",
+    "source": "Motley Fool",
+    "summary": "Walmart, TJX, and BJ's are each turning a one-time bargain hunt into a habit, and I think one of them has the best shot at keeping those shoppers through 2027.",
+    "tag": "good",
+    "title": "Wealthy Shoppers Are Trading Down. These 3 Discount Retailers Are Cashing In.",
+    "why": "It brings in more customers and increases store sales."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.thestreet.com/retail/walmart-plus-is-it-worth-it-heres-what-i-think",
+    "plain": "A reviewer tested Walmart's paid membership program and found good benefits along with areas needing work.",
     "source": "TheStreet",
-    "summary": "Walmart+ offers members benefits that Costco doesn\u2019t offer.",
+    "summary": "Walmart\u2019s membership program has some key benefits, but some areas need to be improved.",
     "tag": "neutral",
-    "title": "Costco promises new benefits to answer Walmart\u2019s $120 membership",
+    "title": "I finally tried Walmart+, and here\u2019s what I think",
+    "why": "It highlights mixed customer feedback on the subscription service."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-premium-price-tag-225320310.html",
+    "plain": "",
+    "source": "Insider Monkey",
+    "summary": "Costco Wholesale Corporation (NASDAQ:COST) closed at $1011 on December 15, 2026. The stock is up 17.3% this year. The S&P 500 ETF (SPY) is up 1% over the same stretch. Costco\u2019s strong performance and premium multiple is probably why Michael Burry is shorting it (and these other 9 stocks). Bull Case The retail king carried [\u2026]",
+    "tag": "neutral",
+    "title": "Is Costco (COST)\u2019s Premium Price Tag Still Worth Paying?",
     "why": ""
    },
    {
     "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/symbotic-stock-down-47-date-145700901.html",
+    "link": "https://www.barrons.com/articles/albertsons-stock-grocery-prices-problem-93d20acb?siteid=yhoof2&yptr=yahoo",
     "plain": "",
-    "source": "Zacks",
-    "summary": "SYM has fallen 47% year to date, but its $22.3 billion backlog raises a key question: is the dip worth buying?",
-    "tag": "good",
-    "title": "Symbotic Stock Down 47% Year to Date: Should You Buy the Dip?",
+    "source": "Barrons.com",
+    "summary": "The grocery chain plans to unveil a more comprehensive turnaround strategy and updated financial targets when it reports fourth-quarter earnings in the spring.",
+    "tag": "neutral",
+    "title": "How Higher Grocery Prices Sent Albertson\u2019s Stock to Fresh Lows",
     "why": ""
    },
    {
     "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/technology/article/agentic-shopping-gets-another-early-victory-at-costco-110000143.html",
+    "link": "https://www.investors.com/news/5-dow-jones-stocks-flash-warning-as-nvidia-hits-new-low/?src=A00220&yptr=yahoo",
     "plain": "",
-    "source": "Yahoo Finance",
-    "summary": "This holiday season saw agentic shopping actually yield meaningful growth for retailers. Costco's quarterly report added fuel to the disruptive trend.",
-    "tag": "good",
-    "title": "Agentic shopping gets another early victory at Costco",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/albertsons-shares-fall-wells-fargo-140356804.html",
-    "plain": "",
-    "source": "Investing.com",
-    "summary": "Investing.com -- Albertsons (NYSE: ACI) shares fell 4% pre-market on Tuesday after Wells Fargo Securities downgraded the grocery store operator to Underweight from Equal-Weight, citing persistent market-share losses, pricing disadvantages and continued pressure on earnings.",
+    "source": "Investor's Business Daily",
+    "summary": "Even the resilient Dow stocks are starting to slip. The Dow Jones Industrial Average has reentered a correction, hitting an eight-month low. Take note.",
     "tag": "bad",
-    "title": "Albertsons shares fall as Wells Fargo downgrades grocery retailer",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.tikr.com/blog/wells-fargo-raises-its-amazon-target-to-360-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261215-m3vm9248",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysWells Fargo raised its Amazon price target to $360 from $326 on Dec. 14 and kept its Overweight rating.",
-    "tag": "good",
-    "title": "Wells Fargo Raises Its Amazon Target to $360. Is It Still Too Low?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.tikr.com/blog/running-into-consumer-staples-over-ai-fears-its-insane-says-raoul-pal-walmarts-47x-multiple-shows-why?ref=yahoofinance&tlnk=yf-261215-9v7pw65q",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysInvestors fleeing the AI selloff have pushed Walmart to 40x forward earnings and Coca-Cola to 27x, both well above their five-year averages. Nvidia, meanwhile, trades at 8.",
-    "tag": "neutral",
-    "title": "Running Into Consumer Staples Over AI Fears? \u201cIt\u2019s Insane,\u201d Says Raoul Pal. Walmart\u2019s 47x Multiple Shows Why",
+    "title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
     "why": ""
    }
   ],
-  "overview": null
+  "overview": "Recent news shows Walmart winning legal relief in India, attracting wealthier shoppers looking for bargains, and working on improving its membership program."
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 0.508,
   "city": "Bentonville",
   "country": "United States",
   "employees": 2100000.0,
-  "forward_pe": 37.676174,
+  "forward_pe": 37.28278,
   "high_52w": 135.16,
   "industry": "Discount Stores",
   "long_name": "Walmart Inc.",
   "low_52w": 102.15,
-  "market_cap": 963123478528.0,
-  "pe": 44.06884,
+  "market_cap": 953067044864.0,
+  "pe": 43.608696,
   "profit_margin": 0.02802,
   "quote_type": "EQUITY",
   "revenue": 745178988544.0,

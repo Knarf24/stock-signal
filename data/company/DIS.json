@@ -46,127 +46,127 @@
  "news": [
   {
    "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-falls-more-214505600.html",
+   "source": "Zacks",
+   "summary": "The latest trading day saw Walt Disney (DIS) settling at $129.72, representing a -1.88% change from its previous close.",
+   "title": "Walt Disney (DIS) Falls More Steeply Than Broader Market: What Investors Need to Know"
+  },
+  {
+   "date": "2026-12-15",
    "link": "https://www.investors.com/news/disney-stock-breakout-sp-500/?src=A00220&yptr=yahoo",
    "source": "Investor's Business Daily",
-   "summary": "Disney stock is up about 17% in 2026.",
+   "summary": "Disney stock is up about 14% in 2026.",
    "title": "Disney Stock In Profit-Taking Zone After Two Bull Calls On Wall Street"
   },
   {
    "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-key-reasons-hold-netflix-135300794.html",
-   "source": "Zacks",
-   "summary": "NFLX shares fall 21% in six months, but pricing power, an expanding content pipeline and robust cash generation strengthen the case for holding.",
-   "title": "3 Key Reasons to Hold Netflix Stock Despite a 24.5% Decline in 6 Months"
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-says-comcast-investors-miss-194413823.html",
+   "source": "GuruFocus.com",
+   "summary": "Wall Street may be overlooking a lucrative entertainment business.",
+   "title": "JPMorgan Says Comcast Investors Miss the Bigger Story"
   },
   {
    "date": "2026-12-15",
-   "link": "https://www.tikr.com/blog/jefferies-raises-its-disney-target-to-155-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261215-jw7586x4",
-   "source": "TIKR",
-   "summary": "Key TakeawaysJefferies raised its Disney price target to $155 from $140 on Dec. 14 and kept its Buy rating, 17% above the share price.",
-   "title": "Jefferies Raises Its Disney Target to $155. Is It Still Too Low?"
+   "link": "https://finance.yahoo.com/markets/stocks/articles/disney-stocks-edge-lower-bank-185102599.html",
+   "source": "GuruFocus.com",
+   "summary": "The bank added Disney to its US 1 best-ideas list, yet shares slipped after touching a 52-week high.",
+   "title": "Disney Stocks Edge Lower After Bank of America Lifts Target to $195"
   },
   {
    "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-high-growth-stocks-012842058.html",
-   "source": "Insider Monkey",
-   "summary": "For years, owning a growth portfolio implied investing in some mega-cap names within the broader technology space. 2026 has surely tested that assumption to a great extent. Investors have been keen to explore whether leadership across markets is expanding, and the underlying data suggests a more varied picture than the headlines. Do check out Insider [\u2026]",
-   "title": "5 Best High Growth Stocks to Buy as Investors Look Beyond Big Tech"
+   "link": "https://www.proactiveinvestors.com/companies/news/1103614/disney-trades-in-line-with-the-s-p-500-but-bofa-sees-room-for-more-1103614.html",
+   "source": "Proactive",
+   "summary": "Walt Disney Co (NYSE:DIS, XETRA:WDP)'s growing reliance on parks, cruises, and subscription streaming gives investors reason to value the company more like a premium consumer brand, Bank of America said. The bank added Disney to its US 1 List and raised its price target to $195 from $135,...",
+   "title": "Disney trades in line with the S&P 500, but BofA sees room for more"
   },
   {
-   "date": "2026-12-14",
-   "link": "https://www.barrons.com/articles/amc-skydance-dunesday-movie-box-office-23663fa4?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "The movie industry is stoking hopes for record-setting box office sales.",
-   "title": "\u2018DunesDay\u2019 Hype Builds as AMC and Skydance Brace for Double Debut"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://www.fool.com/investing/2026/12/14/disney-s-new-ceo-is-outrunning-eisner-and-iger-is-it-real/",
-   "source": "Motley Fool",
-   "summary": "Disney's stock has climbed since its parks chief took the top job. Here is how that stacks up against every CEO since Michael Eisner, and what is behind the rally.",
-   "title": "Disney's New CEO Is Outrunning Eisner and Iger. Is It Real?"
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-cheap-partnerships-180834891.html",
+   "source": "Simply Wall St.",
+   "summary": "Walt Disney (DIS) is back in focus after appointing Jennifer Prince as its first Head of Commercial Partnerships, a new role aimed at coordinating brand relationships across its media, streaming and Experiences operations. Recent trading has reflected a mix of profit taking and renewed interest in Walt Disney, with the share price at US$132.21 after an 11.13% 1 month share price return and a 24.23% 3 month share price return. The 1 year total shareholder return of 20.57% and 3 year total...",
+   "title": "Is Walt Disney (DIS) Cheap On Its New Partnerships Push?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "00019e711f68",
+  "digest": "7c1462de2a67",
   "items": [
    {
     "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-falls-more-214505600.html",
+    "plain": "Disney share prices dropped by nearly two percent on the latest trading day.",
+    "source": "Zacks",
+    "summary": "The latest trading day saw Walt Disney (DIS) settling at $129.72, representing a -1.88% change from its previous close.",
+    "tag": "neutral",
+    "title": "Walt Disney (DIS) Falls More Steeply Than Broader Market: What Investors Need to Know",
+    "why": "Daily market price drops do not directly change day-to-day business operations."
+   },
+   {
+    "date": "2026-12-15",
     "link": "https://www.investors.com/news/disney-stock-breakout-sp-500/?src=A00220&yptr=yahoo",
-    "plain": "Disney's stock price went up about seventeen percent this year after financial experts shared positive views.",
+    "plain": "Disney stock prices have risen about fourteen percent overall during the year.",
     "source": "Investor's Business Daily",
-    "summary": "Disney stock is up about 17% in 2026.",
+    "summary": "Disney stock is up about 14% in 2026.",
     "tag": "neutral",
     "title": "Disney Stock In Profit-Taking Zone After Two Bull Calls On Wall Street",
-    "why": "Stock price changes do not change daily business operations."
+    "why": "Stock price movements reflect market trading rather than business operations."
    },
    {
     "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/3-key-reasons-hold-netflix-135300794.html",
-    "plain": "Competitor Netflix saw its shares fall despite strong cash generation and content plans.",
-    "source": "Zacks",
-    "summary": "NFLX shares fall 21% in six months, but pricing power, an expanding content pipeline and robust cash generation strengthen the case for holding.",
-    "tag": "neutral",
-    "title": "3 Key Reasons to Hold Netflix Stock Despite a 24.5% Decline in 6 Months",
-    "why": "This news is about a rival company, not Disney."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.tikr.com/blog/jefferies-raises-its-disney-target-to-155-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261215-jw7586x4",
-    "plain": "Financial firm Jefferies raised its target price for Disney shares to one hundred fifty-five dollars.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysJefferies raised its Disney price target to $155 from $140 on Dec. 14 and kept its Buy rating, 17% above the share price.",
-    "tag": "neutral",
-    "title": "Jefferies Raises Its Disney Target to $155. Is It Still Too Low?",
-    "why": "Analyst price targets reflect market opinions rather than business operations."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-high-growth-stocks-012842058.html",
-    "plain": "Investors are exploring high-growth stocks outside of big technology companies in 2026.",
-    "source": "Insider Monkey",
-    "summary": "For years, owning a growth portfolio implied investing in some mega-cap names within the broader technology space. 2026 has surely tested that assumption to a great extent. Investors have been keen to explore whether leadership across markets is expanding, and the underlying data suggests a more varied picture than the headlines. Do check out Insider [\u2026]",
-    "tag": "neutral",
-    "title": "5 Best High Growth Stocks to Buy as Investors Look Beyond Big Tech",
-    "why": "This discusses broad market trends rather than Disney directly."
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://www.barrons.com/articles/amc-skydance-dunesday-movie-box-office-23663fa4?siteid=yhoof2&yptr=yahoo",
-    "plain": "The movie industry hopes for record-setting box office sales from upcoming film releases.",
-    "source": "Barrons.com",
-    "summary": "The movie industry is stoking hopes for record-setting box office sales.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-says-comcast-investors-miss-194413823.html",
+    "plain": "Analysts note that Wall Street might be ignoring a profitable entertainment business.",
+    "source": "GuruFocus.com",
+    "summary": "Wall Street may be overlooking a lucrative entertainment business.",
     "tag": "good",
-    "title": "\u2018DunesDay\u2019 Hype Builds as AMC and Skydance Brace for Double Debut",
-    "why": "Higher ticket sales mean more revenue for movie studios."
+    "title": "JPMorgan Says Comcast Investors Miss the Bigger Story",
+    "why": "Highlighting a profitable business can draw more attention to the company."
    },
    {
-    "date": "2026-12-14",
-    "link": "https://www.fool.com/investing/2026/12/14/disney-s-new-ceo-is-outrunning-eisner-and-iger-is-it-real/",
-    "plain": "Disney's stock climbed after the former parks chief stepped into the top executive job.",
-    "source": "Motley Fool",
-    "summary": "Disney's stock has climbed since its parks chief took the top job. Here is how that stacks up against every CEO since Michael Eisner, and what is behind the rally.",
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/disney-stocks-edge-lower-bank-185102599.html",
+    "plain": "A major bank raised its expected price for Disney shares and added the company to its top ideas list, while shares dipped slightly.",
+    "source": "GuruFocus.com",
+    "summary": "The bank added Disney to its US 1 best-ideas list, yet shares slipped after touching a 52-week high.",
+    "tag": "neutral",
+    "title": "Disney Stocks Edge Lower After Bank of America Lifts Target to $195",
+    "why": "Bank share price targets are market opinions and do not alter business operations."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.proactiveinvestors.com/companies/news/1103614/disney-trades-in-line-with-the-s-p-500-but-bofa-sees-room-for-more-1103614.html",
+    "plain": "Bank of America says Disney relies more on theme parks, cruises, and streaming, making it look like a top consumer brand.",
+    "source": "Proactive",
+    "summary": "Walt Disney Co (NYSE:DIS, XETRA:WDP)'s growing reliance on parks, cruises, and subscription streaming gives investors reason to value the company more like a premium consumer brand, Bank of America said. The bank added Disney to its US 1 List and raised its price target to $195 from $135,...",
     "tag": "good",
-    "title": "Disney's New CEO Is Outrunning Eisner and Iger. Is It Real?",
-    "why": "Strong leadership can improve company direction and business results."
+    "title": "Disney trades in line with the S&P 500, but BofA sees room for more",
+    "why": "Strong performance in parks, cruises, and streaming brings steady revenue."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-cheap-partnerships-180834891.html",
+    "plain": "Disney named Jennifer Prince as its first Head of Commercial Partnerships to connect brand relationships across media and streaming.",
+    "source": "Simply Wall St.",
+    "summary": "Walt Disney (DIS) is back in focus after appointing Jennifer Prince as its first Head of Commercial Partnerships, a new role aimed at coordinating brand relationships across its media, streaming and Experiences operations. Recent trading has reflected a mix of profit taking and renewed interest in Walt Disney, with the share price at US$132.21 after an 11.13% 1 month share price return and a 24.23% 3 month share price return. The 1 year total shareholder return of 20.57% and 3 year total...",
+    "tag": "good",
+    "title": "Is Walt Disney (DIS) Cheap On Its New Partnerships Push?",
+    "why": "New leadership helps coordinate brand relationships and business growth."
    }
   ],
-  "overview": "Recent news focuses on Disney's rising stock value, positive analyst ratings, and its new leader taking over the top job."
+  "overview": "Recent news covers Disney's daily share price changes, new partnerships, and strong support from major banks highlighting its theme parks, cruises, and streaming services."
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 1.353,
   "city": "Burbank",
   "country": "United States",
   "employees": 180180.0,
-  "forward_pe": 15.251334,
+  "forward_pe": 15.1150055,
   "high_52w": 134.33,
   "industry": "Entertainment",
   "long_name": "The Walt Disney Company",
   "low_52w": 92.19,
-  "market_cap": 223564005376.0,
-  "pe": 23.248667,
+  "market_cap": 221565616128.0,
+  "pe": 23.040852,
   "profit_margin": 0.09672,
   "quote_type": "EQUITY",
   "revenue": 102343999488.0,

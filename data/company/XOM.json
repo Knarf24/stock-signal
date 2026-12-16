@@ -102,6 +102,13 @@
  "news": [
   {
    "date": "2026-12-15",
+   "link": "https://www.barrons.com/articles/bp-stock-dividend-7e13b2eb?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "BP wants to be known for its growing dividend and regular share buybacks, rather than underperformance, corporate upheaval and lingering environmental liabilities.",
+   "title": "BP\u2019s Strategy Centers on Dividends. Investors Want More Proof."
+  },
+  {
+   "date": "2026-12-15",
    "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-xom-2030-plan-reason-012000669.html",
    "source": "Insider Monkey",
    "summary": "ExxonMobil Holdings Corporation (NYSE:XOM) earned the seventh spot on our list of the 10 Best Blue Chip Stocks to Buy for Next 5 Years. Five years is long enough for a good business to grow through a full economic cycle, and short enough that the price you pay still matters. Over that stretch, the stock [\u2026]",
@@ -134,95 +141,88 @@
    "source": "Oilprice.com",
    "summary": "Exxon takes over Guyana's Roraima block, but Venezuela calls any unilateral exploration \"not enforceable\" as the Essequibo dispute flares again.",
    "title": "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo"
-  },
-  {
-   "date": "2026-12-13",
-   "link": "https://247wallst.com/investing/2026/12/12/oil-sinks-and-exxon-mobil-falls-5-a-68-year-old-who-bought-2000-shares-the-day-the-dow-replaced-it-with-salesforce-lost-17000-and-is-still-up-225000/",
-   "source": "24/7 Wall St.",
-   "summary": "The Dow removed Exxon Mobil for Salesforce in 2020 after 92 years. A retiree who bought 2,000 shares that day lost about $17,000 in Friday\u2019s oil plunge and is still up about $225,000. Salesforce is down 40%.",
-   "title": "Oil Sinks and Exxon Mobil Falls 5%. A 68-Year-Old Who Bought 2,000 Shares the Day the Dow Replaced It With Salesforce Lost $17,000 and Is Still Up $225,000"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "f73646abbb8a",
+  "by": "gemini",
+  "digest": "a682428c57aa",
   "items": [
    {
     "date": "2026-12-15",
+    "link": "https://www.barrons.com/articles/bp-stock-dividend-7e13b2eb?siteid=yhoof2&yptr=yahoo",
+    "plain": "BP is focusing its strategy on paying regular cash dividends and buying back its own shares to win over investors.",
+    "source": "Barrons.com",
+    "summary": "BP wants to be known for its growing dividend and regular share buybacks, rather than underperformance, corporate upheaval and lingering environmental liabilities.",
+    "tag": "neutral",
+    "title": "BP\u2019s Strategy Centers on Dividends. Investors Want More Proof.",
+    "why": "This is about a competitor's strategy rather than ExxonMobil."
+   },
+   {
+    "date": "2026-12-15",
     "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-xom-2030-plan-reason-012000669.html",
-    "plain": "",
+    "plain": "A financial publication ranked ExxonMobil among top blue chip stocks to buy for a five-year period.",
     "source": "Insider Monkey",
     "summary": "ExxonMobil Holdings Corporation (NYSE:XOM) earned the seventh spot on our list of the 10 Best Blue Chip Stocks to Buy for Next 5 Years. Five years is long enough for a good business to grow through a full economic cycle, and short enough that the price you pay still matters. Over that stretch, the stock [\u2026]",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Is ExxonMobil\u2019s (XOM) 2030 Plan Reason Enough to Hold It for 5 Years?",
-    "why": ""
+    "why": "Recognition highlights stability over a business cycle."
    },
    {
     "date": "2026-12-14",
     "link": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-hold-exxonmobil-very-181251274.html",
-    "plain": "",
+    "plain": "Reports show ExxonMobil earnings are forecast to drop by an average of 2.5 percent yearly over the next three years.",
     "source": "Simply Wall St.",
     "summary": "You might like ExxonMobil Holdings for its global reach and income potential, but owning the stock directly means living with its specific business risks alone. Simply Wall St reports that earnings are forecast to decline by an average of 2.5% per year over the next 3 years. Holding the company inside a wider fund can spread how much that risk affects your portfolio, while also limiting how much ExxonMobil can contribute when conditions are favorable. Recent news matters here. ExxonMobil...",
-    "tag": "neutral",
+    "tag": "bad",
     "title": "3 ETFs That Hold ExxonMobil In Very Different Ways",
-    "why": ""
+    "why": "Falling earnings mean less money coming into the business."
    },
    {
     "date": "2026-12-14",
     "link": "https://www.trefis.com/stock/cvx/articles/634619/what-just-happened-to-chevron-stock-on-friday/2026-12-14",
-    "plain": "",
+    "plain": "Chevron stock fell after oil prices dropped, pulling down other major oil companies in the same industry.",
     "source": "Trefis",
     "summary": "Chevron stock fell 5.5% on Friday, December 11. The S&P 500 rose 0.3% the same day. Oil prices dropped that day and took the big oil companies down with them. All five other companies in Chevron's sub-industry, integrated oil and gas, with a market value of $2 billion or more, fell too. The question for holders is how closely Chevron's business is tied to crude.",
     "tag": "neutral",
     "title": "What Just Happened To Chevron Stock On Friday?",
-    "why": ""
+    "why": "This headline discusses Chevron, not ExxonMobil directly."
    },
    {
     "date": "2026-12-14",
     "link": "https://www.trefis.com/stock/xom/articles/634557/is-exxonmobil-stock-s-dividend-safe-after-oil-s-drop/2026-12-14",
-    "plain": "",
+    "plain": "ExxonMobil shares fell after oil prices dropped, but the company still makes enough cash to cover its dividend.",
     "source": "Trefis",
     "summary": "Exxon Mobil stock fell about 5% on Friday, Dec 11, to $152.54. On the same day, a fund that tracks oil futures dropped about 5.5%. Exxon's shares follow oil because its cash does, so if you own the stock for the dividend, the question is whether that cash still pays the bills at lower oil prices. It still covers the dividend with room to spare. The part that sits right at the edge is the company's $20 billion yearly buyback.",
-    "tag": "bad",
+    "tag": "good",
     "title": "Is ExxonMobil Stock's Dividend Safe After Oil's Drop?",
-    "why": ""
+    "why": "Sufficient cash allows the company to keep paying dividends."
    },
    {
     "date": "2026-12-13",
     "link": "https://finance.yahoo.com/energy/articles/exxon-hits-1-1-million-220000393.html",
-    "plain": "",
+    "plain": "Exxon reached high oil production in Guyana, but a new exploration block faces a regional dispute from Venezuela.",
     "source": "Oilprice.com",
     "summary": "Exxon takes over Guyana's Roraima block, but Venezuela calls any unilateral exploration \"not enforceable\" as the Essequibo dispute flares again.",
-    "tag": "neutral",
-    "title": "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo",
-    "why": ""
-   },
-   {
-    "date": "2026-12-13",
-    "link": "https://247wallst.com/investing/2026/12/12/oil-sinks-and-exxon-mobil-falls-5-a-68-year-old-who-bought-2000-shares-the-day-the-dow-replaced-it-with-salesforce-lost-17000-and-is-still-up-225000/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "The Dow removed Exxon Mobil for Salesforce in 2020 after 92 years. A retiree who bought 2,000 shares that day lost about $17,000 in Friday\u2019s oil plunge and is still up about $225,000. Salesforce is down 40%.",
     "tag": "bad",
-    "title": "Oil Sinks and Exxon Mobil Falls 5%. A 68-Year-Old Who Bought 2,000 Shares the Day the Dow Replaced It With Salesforce Lost $17,000 and Is Still Up $225,000",
-    "why": ""
+    "title": "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo",
+    "why": "Political disputes create uncertainty for new oil projects."
    }
   ],
-  "overview": null
+  "overview": "Recent news covers ExxonMobil alongside industry peers facing oil price drops and production milestones, while analysts debate long-term earnings forecasts and regional disputes."
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 0.193,
   "city": "Spring",
   "country": "United States",
   "employees": 57900.0,
-  "forward_pe": 12.092039,
+  "forward_pe": 11.924512,
   "high_52w": 188.5,
   "industry": "Oil & Gas Integrated",
   "long_name": "ExxonMobil Holdings Corporation",
   "low_52w": 114.61,
-  "market_cap": 606539612160.0,
-  "pe": 15.297325,
+  "market_cap": 598136389632.0,
+  "pe": 15.085391,
   "profit_margin": 0.10463,
   "quote_type": "EQUITY",
   "revenue": 388231987200.0,

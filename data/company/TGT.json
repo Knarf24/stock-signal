@@ -103,6 +103,20 @@
  "news": [
   {
    "date": "2026-12-15",
+   "link": "https://www.thestreet.com/retail/dollar-general-cuts-1600-products-with-more-to-come",
+   "source": "TheStreet",
+   "summary": "The chain is betting that shoppers want low prices more than anything else.",
+   "title": "Dollar General quietly made a major in-store change"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-strategies-drive-sales-growth-155100255.html",
+   "source": "Zacks",
+   "summary": "Target, Best Buy and Five Below step up holiday efforts with exclusive gifts, tech promotions and value deals as retailers chase record seasonal sales.",
+   "title": "Can Holiday Strategies Drive Sales Growth for TGT, BBY and FIVE?"
+  },
+  {
+   "date": "2026-12-15",
    "link": "https://finance.yahoo.com/markets/stocks/articles/wmt-stock-15-5-3-132600466.html",
    "source": "Zacks",
    "summary": "Walmart's 15.5% stock rally reflects strong digital growth and improving profitability, but its premium valuation raises questions about further upside.",
@@ -128,102 +142,88 @@
    "source": "Simply Wall St.",
    "summary": "Isaac Mizrahi returning to Target as creative director at large, together with a fresh Hollister partnership to chase back to school budgets, gave the retailer a very different feel by mid 2026 than the cautious research notes pinned to it a year earlier. Holding Target over the past year would have returned 72.7%, including dividends. If you were deciding on 14 December 2025, what had to sound credible about margins, leadership and demand before any of this news hit the tape? If the move has...",
    "title": "What Target Shareholders Got Right"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://www.fool.com/investing/2026/12/14/the-smartest-consumer-stocks-to-buy-while-tech-stocks-stumble/",
-   "source": "Motley Fool",
-   "summary": "Target and Altria are still reliable stocks to hold in this turbulent market.",
-   "title": "The Smartest Consumer Stocks to Buy While Tech Stocks Stumble"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/",
-   "source": "Payments Dive",
-   "summary": "Google\u2019s direct checkout from YouTube ads removes sales friction, but also may raise questions about where the consumer is sending payments.",
-   "title": "Will payments flow on YouTube?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "5dc520345fb6",
+  "digest": "5d6ac6028866",
   "items": [
    {
     "date": "2026-12-15",
+    "link": "https://www.thestreet.com/retail/dollar-general-cuts-1600-products-with-more-to-come",
+    "plain": "Dollar General changed its stores to focus heavily on low prices.",
+    "source": "TheStreet",
+    "summary": "The chain is betting that shoppers want low prices more than anything else.",
+    "tag": "neutral",
+    "title": "Dollar General quietly made a major in-store change",
+    "why": "This is about a competitor, not Target."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-strategies-drive-sales-growth-155100255.html",
+    "plain": "Target is pushing holiday sales with exclusive gifts, tech promotions, and value deals to chase record seasonal sales.",
+    "source": "Zacks",
+    "summary": "Target, Best Buy and Five Below step up holiday efforts with exclusive gifts, tech promotions and value deals as retailers chase record seasonal sales.",
+    "tag": "good",
+    "title": "Can Holiday Strategies Drive Sales Growth for TGT, BBY and FIVE?",
+    "why": "More sales help grow the business."
+   },
+   {
+    "date": "2026-12-15",
     "link": "https://finance.yahoo.com/markets/stocks/articles/wmt-stock-15-5-3-132600466.html",
-    "plain": "",
+    "plain": "Walmart saw strong digital growth and improving profit.",
     "source": "Zacks",
     "summary": "Walmart's 15.5% stock rally reflects strong digital growth and improving profitability, but its premium valuation raises questions about further upside.",
     "tag": "neutral",
     "title": "WMT Stock Up 15.5% in 3 Months: How to Play It Ahead of 2027?",
-    "why": ""
+    "why": "This is about Walmart, a different company."
    },
    {
     "date": "2026-12-15",
     "link": "https://www.trefis.com/stock/tgt/articles/634938/what-did-you-miss-before-target-stock-s-run/2026-12-15",
-    "plain": "Target sales started growing again after more than a year of falling sales.",
+    "plain": "Target's sales started growing again after more than a year of falling numbers.",
     "source": "Trefis",
     "summary": "If you watched Target stock climb over the past year without owning it, you may wonder whether you missed something obvious. From December 11, 2025 to December 14, 2026 it returned about 74% with dividends, while the S&P 500 returned about 2%. Over that time the retailer's sales started growing again after more than a year of declines. Very little of that could be read in Target's reports beforehand, but you can read it in them now.",
     "tag": "good",
     "title": "What Did You Miss Before Target Stock's Run?",
-    "why": "Sales growth means more money coming in from customers."
+    "why": "Growing sales mean healthier business operations."
    },
    {
     "date": "2026-12-15",
     "link": "https://www.fool.com/investing/2026/12/15/how-much-income-10-000-in-target-stock-pays-each-year/",
-    "plain": "",
+    "plain": "Target pays a dependable cash reward to its shareholders each year.",
     "source": "Motley Fool",
     "summary": "This retailer's dependable payout might matter more to income investors than its stunning 2026 rally.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Here's How Much Income $10,000 in Target Stock Pays Each Year",
-    "why": ""
+    "why": "Shows steady financial health and cash flow."
    },
    {
     "date": "2026-12-15",
     "link": "https://finance.yahoo.com/markets/stocks/articles/target-shareholders-got-051046423.html",
-    "plain": "Isaac Mizrahi returned as creative director and a new partnership with Hollister was started.",
+    "plain": "Target brought back Isaac Mizrahi as creative director and partnered with Hollister to attract back-to-school shoppers.",
     "source": "Simply Wall St.",
     "summary": "Isaac Mizrahi returning to Target as creative director at large, together with a fresh Hollister partnership to chase back to school budgets, gave the retailer a very different feel by mid 2026 than the cautious research notes pinned to it a year earlier. Holding Target over the past year would have returned 72.7%, including dividends. If you were deciding on 14 December 2025, what had to sound credible about margins, leadership and demand before any of this news hit the tape? If the move has...",
     "tag": "good",
     "title": "What Target Shareholders Got Right",
-    "why": "Fresh partnerships and designs attract more shoppers."
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://www.fool.com/investing/2026/12/14/the-smartest-consumer-stocks-to-buy-while-tech-stocks-stumble/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Target and Altria are still reliable stocks to hold in this turbulent market.",
-    "tag": "neutral",
-    "title": "The Smartest Consumer Stocks to Buy While Tech Stocks Stumble",
-    "why": ""
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/",
-    "plain": "",
-    "source": "Payments Dive",
-    "summary": "Google\u2019s direct checkout from YouTube ads removes sales friction, but also may raise questions about where the consumer is sending payments.",
-    "tag": "neutral",
-    "title": "Will payments flow on YouTube?",
-    "why": ""
+    "why": "New partnerships and designers attract more shoppers."
    }
   ],
-  "overview": "Target sales started growing again after a period of declines, and the retailer brought in new partnerships."
+  "overview": "Recent news highlights Target's holiday sales efforts, returning growth after past declines, and new creative partnerships to attract shoppers."
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 0.883,
   "city": "Minneapolis",
   "country": "United States",
   "employees": 400000.0,
-  "forward_pe": 16.54362,
+  "forward_pe": 16.239029,
   "high_52w": 180.86,
   "industry": "Discount Stores",
   "long_name": "Target Corporation",
   "low_52w": 93.77,
-  "market_cap": 73156345856.0,
-  "pe": 15.017194,
+  "market_cap": 71809433600.0,
+  "pe": 14.740706,
   "profit_margin": 0.04488,
   "quote_type": "EQUITY",
   "revenue": 109501997056.0,

@@ -102,6 +102,27 @@
  "news": [
   {
    "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-general-electric-investors-could-171105626.html",
+   "source": "Simply Wall St.",
+   "summary": "Owning General Electric directly means you feel every bump tied to that single business. Simply Wall St flags issues such as significant insider selling over the past 3 months and a high level of debt. An exchange traded fund that holds General Electric alongside many other companies can dilute how much those firm specific issues sway your portfolio, and smooth out how much the upside from any one winner counts. The fresh twist is new. General Electric plans to put US$350 million into a new...",
+   "title": "Why General Electric Investors Could Look At ETFs Now"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-visa-stock-v-new-buy-point/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "Dow Jones payments leader Visa stock, along with GE Aerospace, Unity Software and Marriott, are in or near buy zones.",
+   "title": "Dow Jones Credit Card Giant Visa, GE Aerospace In Or Near Buy Zones"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ges-growth-investments-drive-long-151500144.html",
+   "source": "Zacks",
+   "summary": "GE Aerospace is ramping up investments in manufacturing, engine repair and advanced technologies as rising engine deliveries and aftermarket demand fuel growth.",
+   "title": "Can GE's Growth Investments Drive Long-Term Value for Investors?"
+  },
+  {
+   "date": "2026-12-15",
    "link": "https://247wallst.com/investing/2026/12/15/jim-cramer-says-wall-street-remains-too-positive-on-boeing-as-shares-slide/",
    "source": "24/7 Wall St.",
    "summary": "Jim Cramer still backs Boeing's CEO, yet he calls the stock a bad one after a engine seal problem hit the 777X. Why does he think analysts are still too optimistic about the turnaround?",
@@ -120,109 +141,88 @@
    "source": "TIKR",
    "summary": "Key TakeawaysBoeing stock fell 12% in the past month to a 52-week low after GE Aerospace\u2019s fix for a 777X engine seal failed testing. The 777-9\u2019s final test phase is on hold until the FAA approves the improved engine, and Boeing\u2019s cash targets assume certification by midyear 2027.",
    "title": "Boeing Sinks 12% in a Month as GE\u2019s 777X Engine Fix \u201cFailed to Validate.\u201d Time to Buy?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.wsj.com/logistics-report/hapag-lloyds-revised-offer-for-zim-aims-to-ease-israeli-concerns-b0113d9f?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "Plus, Boeing\u2019s delayed 777X program is dealt a fresh blow, and Stellantis plans to pause production at nine North American factories.",
-   "title": "Hapag-Lloyd\u2019s Revised Offer for Zim Aims to Ease Israeli Concerns"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.trefis.com/stock/ba/articles/634893/can-boeing-stock-recover-without-more-jet-deliveries/2026-12-15",
-   "source": "Trefis",
-   "summary": "If you own Boeing stock and are waiting for it to recover, the thing to watch is how many finished jets it hands over, because that's when airlines pay the last of what they owe. The shares fell 5.4% on Monday, Dec 14, after a fix for the engine on its 777X jet failed a test, and they now sit 40% below their January high. We think a lasting recovery is hard without more deliveries, because the customer deposits that have helped carry Boeing are expected to ease in 2027.",
-   "title": "Can Boeing Stock Recover Without More Jet Deliveries?"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/dow-extends-pullback-fourth-session-213802586.html",
-   "source": "MT Newswires",
-   "summary": "(Updates with market moves at the end of the day, and other changes, if any.) The Dow Jones Indus",
-   "title": "Update: Dow Extends Pullback to Fourth Session Amid Boeing, Nvidia Sell-Off"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "098377c8080f",
+  "digest": "84c76d397db3",
   "items": [
    {
     "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-general-electric-investors-could-171105626.html",
+    "plain": "Financial writers suggest buying funds holding multiple companies instead of GE alone, noting recent insider selling and high debt.",
+    "source": "Simply Wall St.",
+    "summary": "Owning General Electric directly means you feel every bump tied to that single business. Simply Wall St flags issues such as significant insider selling over the past 3 months and a high level of debt. An exchange traded fund that holds General Electric alongside many other companies can dilute how much those firm specific issues sway your portfolio, and smooth out how much the upside from any one winner counts. The fresh twist is new. General Electric plans to put US$350 million into a new...",
+    "tag": "neutral",
+    "title": "Why General Electric Investors Could Look At ETFs Now",
+    "why": "This is general investing advice, not about the company's daily operations."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-visa-stock-v-new-buy-point/?src=A00220&yptr=yahoo",
+    "plain": "A financial report mentions that GE Aerospace stock is near a buying point for investors.",
+    "source": "Investor's Business Daily",
+    "summary": "Dow Jones payments leader Visa stock, along with GE Aerospace, Unity Software and Marriott, are in or near buy zones.",
+    "tag": "neutral",
+    "title": "Dow Jones Credit Card Giant Visa, GE Aerospace In Or Near Buy Zones",
+    "why": "It talks about stock trading zones rather than business operations."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ges-growth-investments-drive-long-151500144.html",
+    "plain": "GE Aerospace is spending more money on factories, engine repairs, and new technology because of high demand.",
+    "source": "Zacks",
+    "summary": "GE Aerospace is ramping up investments in manufacturing, engine repair and advanced technologies as rising engine deliveries and aftermarket demand fuel growth.",
+    "tag": "good",
+    "title": "Can GE's Growth Investments Drive Long-Term Value for Investors?",
+    "why": "Higher demand and more investment help grow the core business."
+   },
+   {
+    "date": "2026-12-15",
     "link": "https://247wallst.com/investing/2026/12/15/jim-cramer-says-wall-street-remains-too-positive-on-boeing-as-shares-slide/",
-    "plain": "",
+    "plain": "A commentator says Boeing is a bad stock choice after an engine seal problem affected the 777X.",
     "source": "24/7 Wall St.",
     "summary": "Jim Cramer still backs Boeing's CEO, yet he calls the stock a bad one after a engine seal problem hit the 777X. Why does he think analysts are still too optimistic about the turnaround?",
     "tag": "neutral",
     "title": "Jim Cramer Says Wall Street \u2018Remains Too Positive on Boeing\u2019 as Shares Slide",
-    "why": ""
+    "why": "It focuses on stock share opinions and a partner company."
    },
    {
     "date": "2026-12-15",
     "link": "https://247wallst.com/investing/2026/12/15/boeing-offers-65-upside-following-its-latest-reset-according-to-these-two-wall-street-institutional-research-providers/",
-    "plain": "",
+    "plain": "A faulty GE engine seal threatens the schedule of the Boeing 777X airplane.",
     "source": "24/7 Wall St.",
     "summary": "Boeing sits a hair above its 52-week low, yet not one analyst on Wall Street says sell. A faulty GE engine seal now threatens the 777X timeline, and the whole recovery story hangs on what happens next.",
-    "tag": "neutral",
+    "tag": "bad",
     "title": "Boeing Offers 65% Upside Following Its Latest Reset According to These Two Wall Street Institutional Research Providers",
-    "why": ""
+    "why": "Engine seal problems can delay product timelines and harm customer trust."
    },
    {
     "date": "2026-12-15",
     "link": "https://www.tikr.com/blog/boeing-sinks-12-in-a-month-as-ges-777x-engine-fix-failed-to-validate-time-to-buy?ref=yahoofinance&tlnk=yf-261215-f8qr8q23",
-    "plain": "GE Aerospace failed a test on a new fix for an engine seal on the 777X jet.",
+    "plain": "An engine fix by GE Aerospace failed testing, putting final tests on hold until regulators approve a new design.",
     "source": "TIKR",
     "summary": "Key TakeawaysBoeing stock fell 12% in the past month to a 52-week low after GE Aerospace\u2019s fix for a 777X engine seal failed testing. The 777-9\u2019s final test phase is on hold until the FAA approves the improved engine, and Boeing\u2019s cash targets assume certification by midyear 2027.",
     "tag": "bad",
     "title": "Boeing Sinks 12% in a Month as GE\u2019s 777X Engine Fix \u201cFailed to Validate.\u201d Time to Buy?",
-    "why": "It creates delays for the engine program and hurts sales."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.wsj.com/logistics-report/hapag-lloyds-revised-offer-for-zim-aims-to-ease-israeli-concerns-b0113d9f?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "The Wall Street Journal",
-    "summary": "Plus, Boeing\u2019s delayed 777X program is dealt a fresh blow, and Stellantis plans to pause production at nine North American factories.",
-    "tag": "neutral",
-    "title": "Hapag-Lloyd\u2019s Revised Offer for Zim Aims to Ease Israeli Concerns",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.trefis.com/stock/ba/articles/634893/can-boeing-stock-recover-without-more-jet-deliveries/2026-12-15",
-    "plain": "A fix for the engine on the 777X jet failed a test.",
-    "source": "Trefis",
-    "summary": "If you own Boeing stock and are waiting for it to recover, the thing to watch is how many finished jets it hands over, because that's when airlines pay the last of what they owe. The shares fell 5.4% on Monday, Dec 14, after a fix for the engine on its 777X jet failed a test, and they now sit 40% below their January high. We think a lasting recovery is hard without more deliveries, because the customer deposits that have helped carry Boeing are expected to ease in 2027.",
-    "tag": "bad",
-    "title": "Can Boeing Stock Recover Without More Jet Deliveries?",
-    "why": "It stops the testing phase and delays getting the engine approved."
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/dow-extends-pullback-fourth-session-213802586.html",
-    "plain": "",
-    "source": "MT Newswires",
-    "summary": "(Updates with market moves at the end of the day, and other changes, if any.) The Dow Jones Indus",
-    "tag": "neutral",
-    "title": "Update: Dow Extends Pullback to Fourth Session Amid Boeing, Nvidia Sell-Off",
-    "why": ""
+    "why": "Failed tests delay product delivery and stall regulatory approvals."
    }
   ],
-  "overview": "Recent news centers on Boeing facing major delays with its 777X jet because a fix for a GE engine seal failed safety testing."
+  "overview": "Recent news focuses on GE Aerospace boosting its manufacturing and engine investments, while facing a setback with a failed engine seal test for the Boeing 777X."
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 1.365,
   "city": "Evendale",
   "country": "United States",
   "employees": 57000.0,
-  "forward_pe": 35.840084,
+  "forward_pe": 35.293236,
   "high_52w": 388.84,
   "industry": "Aerospace & Defense",
   "long_name": "GE Aerospace",
   "low_52w": 268.91,
-  "market_cap": 345397886976.0,
-  "pe": 38.2,
+  "market_cap": 340127776768.0,
+  "pe": 37.61714,
   "profit_margin": 0.17313999,
   "quote_type": "EQUITY",
   "revenue": 52576002048.0,

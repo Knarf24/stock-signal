@@ -103,6 +103,34 @@
  "news": [
   {
    "date": "2026-12-15",
+   "link": "https://www.tikr.com/blog/kimberly-clark-is-down-10-from-its-high-is-its-dividend-yield-a-bargain-now?ref=yahoofinancedividend&tlnk=yf-261215-jq468cr2",
+   "source": "TIKR",
+   "summary": "Key TakeawaysKimberly-Clark is down 10% from its July high after a China setback and a soft third quarter, while Procter & Gamble grew organic sales 4% in its latest quarter. With a yield near 5% and a forward P/E well below its five-year average, the stock looks like a buy for patient income investors.",
+   "title": "Kimberly-Clark Is Down 10% From Its High. Is Its Dividend Yield a Bargain Now?"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/personal-finance/2026/12/15/a-retired-couple-wants-income-that-keeps-up-with-prices-heres-what-500000-split-between-tips-and-dividend-stocks-pays-a-month/",
+   "source": "24/7 Wall St.",
+   "summary": "Inflation-protected bonds sound like the perfect shield for retirement income, but their monthly checks can swing and shrink when prices cool. Pair them with four dividend payers, and each piece comes with its own catch.",
+   "title": "A Retired Couple Wants Income That Keeps Up With Prices. Here\u2019s What $500,000 Split Between TIPS and Dividend Stocks Pays a Month"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/personal-finance/2026/12/15/a-69-year-old-will-put-400000-into-the-companies-behind-toothpaste-cereal-and-paper-towels-heres-the-monthly-paycheck-they-pay/",
+   "source": "24/7 Wall St.",
+   "summary": "One retiree noticed her pantry was full of dividend payers, so she wants to put $400,000 behind five of them. One stock writes the biggest check, but its payout looks stretched, and another is carrying fresh debt from a blockbuster deal.",
+   "title": "A 69-Year-Old Will Put $400,000 Into the Companies Behind Toothpaste, Cereal and Paper Towels. Here\u2019s the Monthly Paycheck They Pay"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://247wallst.com/investing/etf/2026/12/15/this-etf-is-crushing-the-sp-500-by-nearly-5x-in-2026-dividend-investors-have-wall-streets-ai-obsession-to-thank/",
+   "source": "24/7 Wall St.",
+   "summary": "A dividend fund with no growth stocks just embarrassed the market while Wall Street chased AI. Before you pile in, check what the payout, the decade-long record, and a quiet yearly shake-up say about how long this run can last.",
+   "title": "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street\u2019s AI Obsession to Thank."
+  },
+  {
+   "date": "2026-12-15",
    "link": "https://finance.yahoo.com/markets/stocks/articles/5-boring-stocks-buy-steady-141147901.html",
    "source": "Insider Monkey",
    "summary": "The Dow Jones Industrial Average dropped by more than 1,500 points, or about 3.1%, on December 10, as sticky inflation, a hawkish Federal Reserve outlook and renewed worries about the artificial intelligence boom weighed on stocks. The S&P 500 lost 2.9% that day and the Nasdaq Composite fell about 3%. It came one day after [\u2026]",
@@ -114,116 +142,88 @@
    "source": "Moneywise",
    "summary": "Ballooning AI spending, debt and rate hikes have investors spooked, but some stocks are still enjoying steady growth.",
    "title": "Procter & Gamble's 11% annualized return since 1972 now outpaces Nvidia as the AI trade struggles"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/kimberly-clark-targets-1-4b-135700139.html",
-   "source": "Zacks",
-   "summary": "Kimberly-Clark targets $1.4B in revenue synergies from its Kenvue acquisition. Can geographic expansion, deeper household reach and innovation deliver?",
-   "title": "Kimberly-Clark Targets $1.4B in Revenue Synergies: Is This Achievable?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-company-pg-attracting-130009034.html",
-   "source": "Zacks",
-   "summary": "Zacks.com users have recently been watching P&G (PG) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
-   "title": "Procter & Gamble Company (The) (PG) is Attracting Investor Attention: Here is What You Should Know"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://247wallst.com/investing/2026/12/15/4-consumer-staples-dividend-stocks-retirees-can-count-on-forever/",
-   "source": "24/7 Wall St.",
-   "summary": "Four household-name dividend payers promise retirement income through any recession, but only two have the cash to back it up. We checked each payout against cash flow, debt, and history to see which yields hide real risk.",
-   "title": "4 Consumer Staples Dividend Stocks Retirees Can Count On Forever"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.fool.com/investing/2026/12/15/procter-gamble-hit-a-52-week-high-in-november-is-it-still-a-buy/",
-   "source": "Motley Fool",
-   "summary": "Procter & Gamble is scorching hot and may have more upside in store.",
-   "title": "Procter & Gamble Hit a 52-Week High in November. Is It Still a Buy?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "fe58ff7e6b7b",
+  "digest": "0339bef69fa1",
   "items": [
    {
     "date": "2026-12-15",
+    "link": "https://www.tikr.com/blog/kimberly-clark-is-down-10-from-its-high-is-its-dividend-yield-a-bargain-now?ref=yahoofinancedividend&tlnk=yf-261215-jq468cr2",
+    "plain": "Procter & Gamble grew organic sales by 4% in its latest quarter, while a competitor faced a setback in China.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysKimberly-Clark is down 10% from its July high after a China setback and a soft third quarter, while Procter & Gamble grew organic sales 4% in its latest quarter. With a yield near 5% and a forward P/E well below its five-year average, the stock looks like a buy for patient income investors.",
+    "tag": "good",
+    "title": "Kimberly-Clark Is Down 10% From Its High. Is Its Dividend Yield a Bargain Now?",
+    "why": "Growing sales helps the business expand and make more money."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/personal-finance/2026/12/15/a-retired-couple-wants-income-that-keeps-up-with-prices-heres-what-500000-split-between-tips-and-dividend-stocks-pays-a-month/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Inflation-protected bonds sound like the perfect shield for retirement income, but their monthly checks can swing and shrink when prices cool. Pair them with four dividend payers, and each piece comes with its own catch.",
+    "tag": "neutral",
+    "title": "A Retired Couple Wants Income That Keeps Up With Prices. Here\u2019s What $500,000 Split Between TIPS and Dividend Stocks Pays a Month",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/personal-finance/2026/12/15/a-69-year-old-will-put-400000-into-the-companies-behind-toothpaste-cereal-and-paper-towels-heres-the-monthly-paycheck-they-pay/",
+    "plain": "A retiree is considering investing money into companies that make everyday pantry products like paper towels and toothpaste.",
+    "source": "24/7 Wall St.",
+    "summary": "One retiree noticed her pantry was full of dividend payers, so she wants to put $400,000 behind five of them. One stock writes the biggest check, but its payout looks stretched, and another is carrying fresh debt from a blockbuster deal.",
+    "tag": "neutral",
+    "title": "A 69-Year-Old Will Put $400,000 Into the Companies Behind Toothpaste, Cereal and Paper Towels. Here\u2019s the Monthly Paycheck They Pay",
+    "why": "This is just a hypothetical retirement plan by an individual."
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://247wallst.com/investing/etf/2026/12/15/this-etf-is-crushing-the-sp-500-by-nearly-5x-in-2026-dividend-investors-have-wall-streets-ai-obsession-to-thank/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A dividend fund with no growth stocks just embarrassed the market while Wall Street chased AI. Before you pile in, check what the payout, the decade-long record, and a quiet yearly shake-up say about how long this run can last.",
+    "tag": "neutral",
+    "title": "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street\u2019s AI Obsession to Thank.",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
     "link": "https://finance.yahoo.com/markets/stocks/articles/5-boring-stocks-buy-steady-141147901.html",
-    "plain": "The overall stock market dropped sharply following worries about inflation and interest rates.",
+    "plain": "",
     "source": "Insider Monkey",
     "summary": "The Dow Jones Industrial Average dropped by more than 1,500 points, or about 3.1%, on December 10, as sticky inflation, a hawkish Federal Reserve outlook and renewed worries about the artificial intelligence boom weighed on stocks. The S&P 500 lost 2.9% that day and the Nasdaq Composite fell about 3%. It came one day after [\u2026]",
     "tag": "neutral",
     "title": "5 Boring Stocks to Buy for a Steady Income",
-    "why": "This is general stock market news, not specific to the company."
+    "why": ""
    },
    {
     "date": "2026-12-15",
     "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gambles-11-annualized-return-140000921.html",
-    "plain": "Procter and Gamble delivered strong long-term returns since 1972, outperforming companies focused on artificial intelligence.",
+    "plain": "Procter & Gamble has achieved an 11% annualized return since 1972, outpacing some technology stocks during market struggles.",
     "source": "Moneywise",
     "summary": "Ballooning AI spending, debt and rate hikes have investors spooked, but some stocks are still enjoying steady growth.",
     "tag": "good",
     "title": "Procter & Gamble's 11% annualized return since 1972 now outpaces Nvidia as the AI trade struggles",
-    "why": "Shows the company has a strong and lasting growth history."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/kimberly-clark-targets-1-4b-135700139.html",
-    "plain": "A competitor named Kimberly-Clark is targeting large revenue gains from a business purchase.",
-    "source": "Zacks",
-    "summary": "Kimberly-Clark targets $1.4B in revenue synergies from its Kenvue acquisition. Can geographic expansion, deeper household reach and innovation deliver?",
-    "tag": "neutral",
-    "title": "Kimberly-Clark Targets $1.4B in Revenue Synergies: Is This Achievable?",
-    "why": "This news is about a rival company, not Procter and Gamble."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-company-pg-attracting-130009034.html",
-    "plain": "More online users are recently viewing Procter and Gamble pages on a financial website.",
-    "source": "Zacks",
-    "summary": "Zacks.com users have recently been watching P&G (PG) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
-    "tag": "neutral",
-    "title": "Procter & Gamble Company (The) (PG) is Attracting Investor Attention: Here is What You Should Know",
-    "why": "Shows increased public interest, which does not directly change business operations."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://247wallst.com/investing/2026/12/15/4-consumer-staples-dividend-stocks-retirees-can-count-on-forever/",
-    "plain": "Financial analysts reviewed household companies that pay regular cash payouts to retirees during recessions.",
-    "source": "24/7 Wall St.",
-    "summary": "Four household-name dividend payers promise retirement income through any recession, but only two have the cash to back it up. We checked each payout against cash flow, debt, and history to see which yields hide real risk.",
-    "tag": "good",
-    "title": "4 Consumer Staples Dividend Stocks Retirees Can Count On Forever",
-    "why": "Highlights the company's ability to share profits with people who own its shares."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.fool.com/investing/2026/12/15/procter-gamble-hit-a-52-week-high-in-november-is-it-still-a-buy/",
-    "plain": "Procter and Gamble reached a high price point in November after performing very well.",
-    "source": "Motley Fool",
-    "summary": "Procter & Gamble is scorching hot and may have more upside in store.",
-    "tag": "good",
-    "title": "Procter & Gamble Hit a 52-Week High in November. Is It Still a Buy?",
-    "why": "Reflects strong positive attention and performance for the company."
+    "why": "Long-term steady growth shows the business model is very durable."
    }
   ],
-  "overview": "Recent news highlights Procter and Gamble as a steady business with long-term growth that attracts investors looking for reliable income."
+  "overview": "Procter & Gamble has been growing its sales recently, while articles note its long-term track record of steady growth compared to other tech investments."
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 0.334,
   "city": "Cincinnati",
   "country": "United States",
   "employees": 104000.0,
-  "forward_pe": 23.211899,
+  "forward_pe": 23.09631,
   "high_52w": 178.24,
   "industry": "Household & Personal Products",
   "long_name": "The Procter & Gamble Company",
   "low_52w": 137.62,
-  "market_cap": 400281108480.0,
-  "pe": 26.009037,
+  "market_cap": 398287831040.0,
+  "pe": 25.879519,
   "profit_margin": 0.18229,
   "quote_type": "EQUITY",
   "revenue": 87921999872.0,

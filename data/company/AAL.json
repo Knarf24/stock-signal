@@ -20,6 +20,13 @@
  },
  "news": [
   {
+   "date": "2026-12-15",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-declines-more-221502356.html",
+   "source": "Zacks",
+   "summary": "In the latest trading session, American Airlines (AAL) closed at $12.48, marking a -1.89% move from the previous day.",
+   "title": "American Airlines (AAL) Declines More Than Market: Some Information for Investors"
+  },
+  {
    "date": "2026-12-14",
    "link": "https://www.barrons.com/articles/boeing-stock-american-airlines-airbus-d9cb8bb8?siteid=yhoof2&yptr=yahoo",
    "source": "Barrons.com",
@@ -53,94 +60,87 @@
    "source": "Insider Monkey",
    "summary": "American Airlines Group (NASDAQ:AAL)is one of the 10 Stocks Showing Resilience in a Weak Market. American Airlines bounced back by 9.31 percent on Friday to end at $12.92 apiece as investors cheered the sharp decline in crude oil prices following leadership changes in Israel that sparked hopes of easing tensions in the Middle East. The [\u2026]",
    "title": "American Airlines (AAL) Shares Get a Major Lift. Here\u2019s Why"
-  },
-  {
-   "date": "2026-12-11",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/delta-stock-other-airlines-watch-231105687.html",
-   "source": "Simply Wall St.",
-   "summary": "Oil prices have slid sharply, with Brent near $82 and WTI around $76, as fears around the US Iran conflict ease and tankers move more freely through the Strait of Hormuz. Cheaper fuel can reshape the economics of moving people, from airlines to buses, while softer gasoline prices can influence inflation and consumer budgets. This piece walks through three stocks exposed to this news so you can judge whether they deserve a closer look now. The three stocks below are just a sample from this...",
-   "title": "Delta Stock And Other Airlines to Watch as Oil Prices Ease"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "36cef19588c4",
+  "by": "gemini",
+  "digest": "77dc010ef746",
   "items": [
+   {
+    "date": "2026-12-15",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-declines-more-221502356.html",
+    "plain": "The airline's stock price dropped by nearly two percent in a single day.",
+    "source": "Zacks",
+    "summary": "In the latest trading session, American Airlines (AAL) closed at $12.48, marking a -1.89% move from the previous day.",
+    "tag": "neutral",
+    "title": "American Airlines (AAL) Declines More Than Market: Some Information for Investors",
+    "why": "Daily stock price changes do not change business operations."
+   },
    {
     "date": "2026-12-14",
     "link": "https://www.barrons.com/articles/boeing-stock-american-airlines-airbus-d9cb8bb8?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
+    "plain": "American Airlines is thinking about buying new airplanes from Airbus instead of just buying from Boeing.",
     "source": "Barrons.com",
     "summary": "Boeing shares fall following a report that American Airlines is considering splitting a major aircraft order between Boeing and Airbus.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "Boeing\u2019s Key Customer Is Eyeing Airbus\u2014and Its Stock Is Dropping",
-    "why": ""
+    "why": "Splitting aircraft orders between two makers might change future fleet costs."
    },
    {
     "date": "2026-12-14",
     "link": "https://www.trefis.com/stock/aal/articles/634614/what-just-happened-to-american-airlines-stock/2026-12-14",
-    "plain": "",
+    "plain": "The airline's stock rose significantly because the price of oil fell sharply.",
     "source": "Trefis",
     "summary": "American Airlines stock rose 9.3% on Friday, December 11. The S&P 500 gained 0.3% over the same session. The company had no earnings report on the calendar and no S&P index change from December 8 to December 11. The shares climbed as a sharp fall in oil prices offered relief on one of the airline industry's largest costs. Every other passenger airline with a market value of $2 billion or more rose too. For holders, the question is how much cheaper oil matters to an airline whose fuel bill has be",
-    "tag": "neutral",
+    "tag": "good",
     "title": "What Just Happened To American Airlines Stock?",
-    "why": ""
+    "why": "Lower oil prices reduce one of the airline's biggest daily operating expenses."
    },
    {
     "date": "2026-12-14",
     "link": "https://finance.yahoo.com/markets/stocks/articles/airlines-stocks-etf-fly-high-121600089.html",
-    "plain": "",
+    "plain": "Airline stocks went up because oil prices dropped and people kept wanting to travel.",
     "source": "Zacks",
     "summary": "Airline stocks and JETS soared as oil prices tumbled. Can lower fuel costs and resilient travel demand sustain the rally in 2027?",
     "tag": "good",
     "title": "Airlines Stocks & ETF Fly High on Friday: What's Ahead in 2027?",
-    "why": ""
+    "why": "Cheaper fuel and strong customer demand help airline business revenue."
    },
    {
     "date": "2026-12-12",
     "link": "https://247wallst.com/investing/2026/12/12/2-airline-stocks-are-taking-off-as-oil-keeps-falling/",
-    "plain": "",
+    "plain": "A big drop in oil prices brought fuel savings, though high debt affects airlines differently.",
     "source": "24/7 Wall St.",
     "summary": "Crude just posted a brutal one-day drop, and airline shares exploded higher. Yet fuel savings do not land evenly, and one carrier's heavy debt could turn the same windfall into a far riskier bet.",
-    "tag": "bad",
+    "tag": "good",
     "title": "2 Airline Stocks Are Taking Off As Oil Keeps Falling",
-    "why": ""
+    "why": "Cheaper fuel lowers major costs, though heavy debt remains a business factor."
    },
    {
     "date": "2026-12-12",
     "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-shares-major-022751302.html",
-    "plain": "",
+    "plain": "Stock prices rose after oil prices fell following leadership changes in Israel.",
     "source": "Insider Monkey",
     "summary": "American Airlines Group (NASDAQ:AAL)is one of the 10 Stocks Showing Resilience in a Weak Market. American Airlines bounced back by 9.31 percent on Friday to end at $12.92 apiece as investors cheered the sharp decline in crude oil prices following leadership changes in Israel that sparked hopes of easing tensions in the Middle East. The [\u2026]",
-    "tag": "bad",
+    "tag": "good",
     "title": "American Airlines (AAL) Shares Get a Major Lift. Here\u2019s Why",
-    "why": ""
-   },
-   {
-    "date": "2026-12-11",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-stock-other-airlines-watch-231105687.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Oil prices have slid sharply, with Brent near $82 and WTI around $76, as fears around the US Iran conflict ease and tankers move more freely through the Strait of Hormuz. Cheaper fuel can reshape the economics of moving people, from airlines to buses, while softer gasoline prices can influence inflation and consumer budgets. This piece walks through three stocks exposed to this news so you can judge whether they deserve a closer look now. The three stocks below are just a sample from this...",
-    "tag": "neutral",
-    "title": "Delta Stock And Other Airlines to Watch as Oil Prices Ease",
-    "why": ""
+    "why": "Lower oil prices reduce operating costs for running airplane fleets."
    }
   ],
-  "overview": null
+  "overview": "Recent news shows American Airlines experiencing daily stock price shifts alongside the rest of the market. The biggest business relief came from falling oil prices, which lower fuel costs, while the airline also considered buying planes from both Boeing and Airbus."
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 1.422,
   "city": "Fort Worth",
   "country": "United States",
   "employees": 141100.0,
-  "forward_pe": 11.3296995,
+  "forward_pe": 11.226252,
   "high_52w": 18.79,
   "industry": "Airlines",
   "long_name": "American Airlines Group Inc.",
   "low_52w": 10.09,
-  "market_cap": 8345679360.0,
+  "market_cap": 8269477888.0,
   "profit_margin": -0.00789,
   "quote_type": "EQUITY",
   "revenue": 60980998144.0,

@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html",
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
    "source": "Yahoo Finance",
-   "summary": "Nvidia stops shipments of approved chips to China.",
-   "title": "Nvidia stopping shipments of approved AI chips to China: Report"
+   "summary": "A sell-off halted, Nvidia stock rose, and Wall Street sent mixed signals on the direction for stocks in 2027.",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
-   "source": "Yahoo Finance",
-   "summary": "Chip stocks attempted to rebound on Tuesday as Oracle's strong quarterly results provided a jolt of optimism to the battered AI trade.",
-   "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade"
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/articles/futures-climb-amid-ai-stock-093829905.html",
+   "source": "Investing.com",
+   "summary": "Investing.com - U.S. stock futures climb on Wednesday, pointing to a reversal from a slide in the prior session, thanks largely to a jump in artificial intelligence-linked shares. Media reports point to another twist in the scandal engulfing Nvidia CEO Jensen Huang, while Bitcoin falls.",
+   "title": "Futures climb amid AI stock bounce; Bitcoin drops - what\u2019s moving markets"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/article/nvidias-valuation-has-collapsed-and-this-chart-reveals-just-how-brutal-it-has-gotten-102704594.html",
-   "source": "Yahoo Finance",
-   "summary": "Nvidia's downfall, in one fascinating chart.",
-   "title": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten"
+   "date": "2026-12-16",
+   "link": "https://www.fool.com/investing/2026/12/16/should-you-buy-ai-stocks-for-2027-1-reason-for-and-1-reason-against/",
+   "source": "Motley Fool",
+   "summary": "AI stocks have weighed on the S&P 500 recently.",
+   "title": "Should You Buy AI Stocks for 2027? 1 Reason For and 1 Reason Against"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-155021689.html",
-   "source": "GuruFocus.com",
-   "summary": "Cathie Wood Dumps Another $5.26 Million in Nvidia Stock",
-   "title": "Cathie Wood Keeps Selling Nvidia Stock -- The AI Chip Giant Is Near 52-Week Low"
+   "date": "2026-12-16",
+   "link": "https://stocktwits.com/news-articles/markets/equity/tom-lee-wall-street-over-correcting-fed-rate-hike-fears-still-buying-ai-dip/cNdG2zBRaRu",
+   "source": "Stocktwits",
+   "summary": "Lee believes oil holding around $75 a barrel and fading tariff effects could help bring inflation closer to 2% in 2027.",
+   "title": "Tom Lee Says Wall Street Is \u2018Over-Correcting\u2019 On Fed Rate Hike Fears \u2014 He Is Still \u2018Buying The AI Dip\u2019"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://247wallst.com/investing/2026/12/15/anthropic-has-got-stock-thats-for-sale-out-the-wazoo-says-jim-cramer-anthropic-just-rose-5-as-303-million-shares-unlock/",
-   "source": "24/7 Wall St.",
-   "summary": "Anthropic shares are climbing even as hundreds of millions of locked-up shares hit the market, and billions more wait in the wings. Wall Street's bulls and one famous TV skeptic disagree on whether buyers can keep up.",
-   "title": "\u2018Anthropic Has Got Stock That\u2019s for Sale Out the Wazoo,\u2019 Says Jim Cramer. Anthropic Just Rose 5% as 303 Million Shares Unlock"
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-5th-session-084149385.html",
+   "source": "Investing.com",
+   "summary": "Investing.com - European equities slid for a fifth consecutive session on Wednesday, sinking to a two-week low as deepening doubts over the durability of the artificial intelligence boom collided with sticky U.S. inflation data pointing to higher-for-longer interest rates.",
+   "title": "European shares slide for 5th session to 2-week lows amid AI woes"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://247wallst.com/investing/2026/12/15/synopsys-is-sideways-over-the-last-month-this-bank-predicts-55-gains-over-the-next-12-months/",
-   "source": "24/7 Wall St.",
-   "summary": "Synopsys shares slid for months, drawing downgrades and an Elliott exit, yet nearly every analyst still says buy. One bank sits far above the pack, and a record backlog may explain why.",
-   "title": "Synopsys is Sideways Over the Last Month: This Bank Predicts 55% Gains Over The Next 12 Months"
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-extend-selling-traders-023757545.html",
+   "source": "AFP",
+   "summary": "Asian stocks suffered another painful day of selling Wednesday as investors contemplated more interest rate hikes that could complicate already shaky confidence in the artificial intelligence boom.The Bank of Japan, Bank of England and European Central Bank are all forecast to lift rates this week, with Indonesia's central bank announcing a lift Wednesday to shore up the struggling rupiah.",
+   "title": "Asian stocks extend selling as traders eye more rate hikes"
   }
  ],
  "news_ai": {
   "by": "rules",
-  "digest": "25fbfc52fa68",
+  "digest": "89041957b46e",
   "items": [
    {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html",
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
     "plain": "",
     "source": "Yahoo Finance",
-    "summary": "Nvidia stops shipments of approved chips to China.",
+    "summary": "A sell-off halted, Nvidia stock rose, and Wall Street sent mixed signals on the direction for stocks in 2027.",
     "tag": "good",
-    "title": "Nvidia stopping shipments of approved AI chips to China: Report",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises",
     "why": ""
    },
    {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/articles/futures-climb-amid-ai-stock-093829905.html",
     "plain": "",
-    "source": "Yahoo Finance",
-    "summary": "Chip stocks attempted to rebound on Tuesday as Oracle's strong quarterly results provided a jolt of optimism to the battered AI trade.",
-    "tag": "good",
-    "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
+    "source": "Investing.com",
+    "summary": "Investing.com - U.S. stock futures climb on Wednesday, pointing to a reversal from a slide in the prior session, thanks largely to a jump in artificial intelligence-linked shares. Media reports point to another twist in the scandal engulfing Nvidia CEO Jensen Huang, while Bitcoin falls.",
+    "tag": "mixed",
+    "title": "Futures climb amid AI stock bounce; Bitcoin drops - what\u2019s moving markets",
     "why": ""
    },
    {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/article/nvidias-valuation-has-collapsed-and-this-chart-reveals-just-how-brutal-it-has-gotten-102704594.html",
+    "date": "2026-12-16",
+    "link": "https://www.fool.com/investing/2026/12/16/should-you-buy-ai-stocks-for-2027-1-reason-for-and-1-reason-against/",
     "plain": "",
-    "source": "Yahoo Finance",
-    "summary": "Nvidia's downfall, in one fascinating chart.",
+    "source": "Motley Fool",
+    "summary": "AI stocks have weighed on the S&P 500 recently.",
     "tag": "neutral",
-    "title": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
+    "title": "Should You Buy AI Stocks for 2027? 1 Reason For and 1 Reason Against",
     "why": ""
    },
    {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-155021689.html",
+    "date": "2026-12-16",
+    "link": "https://stocktwits.com/news-articles/markets/equity/tom-lee-wall-street-over-correcting-fed-rate-hike-fears-still-buying-ai-dip/cNdG2zBRaRu",
     "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "Cathie Wood Dumps Another $5.26 Million in Nvidia Stock",
+    "source": "Stocktwits",
+    "summary": "Lee believes oil holding around $75 a barrel and fading tariff effects could help bring inflation closer to 2% in 2027.",
+    "tag": "bad",
+    "title": "Tom Lee Says Wall Street Is \u2018Over-Correcting\u2019 On Fed Rate Hike Fears \u2014 He Is Still \u2018Buying The AI Dip\u2019",
+    "why": ""
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-5th-session-084149385.html",
+    "plain": "",
+    "source": "Investing.com",
+    "summary": "Investing.com - European equities slid for a fifth consecutive session on Wednesday, sinking to a two-week low as deepening doubts over the durability of the artificial intelligence boom collided with sticky U.S. inflation data pointing to higher-for-longer interest rates.",
     "tag": "neutral",
-    "title": "Cathie Wood Keeps Selling Nvidia Stock -- The AI Chip Giant Is Near 52-Week Low",
+    "title": "European shares slide for 5th session to 2-week lows amid AI woes",
     "why": ""
    },
    {
-    "date": "2026-12-15",
-    "link": "https://247wallst.com/investing/2026/12/15/anthropic-has-got-stock-thats-for-sale-out-the-wazoo-says-jim-cramer-anthropic-just-rose-5-as-303-million-shares-unlock/",
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-extend-selling-traders-023757545.html",
     "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Anthropic shares are climbing even as hundreds of millions of locked-up shares hit the market, and billions more wait in the wings. Wall Street's bulls and one famous TV skeptic disagree on whether buyers can keep up.",
+    "source": "AFP",
+    "summary": "Asian stocks suffered another painful day of selling Wednesday as investors contemplated more interest rate hikes that could complicate already shaky confidence in the artificial intelligence boom.The Bank of Japan, Bank of England and European Central Bank are all forecast to lift rates this week, with Indonesia's central bank announcing a lift Wednesday to shore up the struggling rupiah.",
     "tag": "neutral",
-    "title": "\u2018Anthropic Has Got Stock That\u2019s for Sale Out the Wazoo,\u2019 Says Jim Cramer. Anthropic Just Rose 5% as 303 Million Shares Unlock",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://247wallst.com/investing/2026/12/15/synopsys-is-sideways-over-the-last-month-this-bank-predicts-55-gains-over-the-next-12-months/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Synopsys shares slid for months, drawing downgrades and an Elliott exit, yet nearly every analyst still says buy. One bank sits far above the pack, and a record backlog may explain why.",
-    "tag": "good",
-    "title": "Synopsys is Sideways Over the Last Month: This Bank Predicts 55% Gains Over The Next 12 Months",
+    "title": "Asian stocks extend selling as traders eye more rate hikes",
     "why": ""
    }
   ],
   "overview": null
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 2.318,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 42000.0,
-  "forward_pe": 7.3430953,
+  "forward_pe": 7.1722364,
   "high_52w": 243.37,
   "industry": "Semiconductors",
   "long_name": "NVIDIA Corporation",
-  "low_52w": 119.78,
-  "market_cap": 2929442422784.0,
-  "pe": 13.110643,
+  "low_52w": 119.11,
+  "market_cap": 2861280002048.0,
+  "pe": 13.27617,
   "profit_margin": 0.62535,
   "quote_type": "EQUITY",
   "revenue": 361808003072.0,

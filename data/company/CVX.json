@@ -102,6 +102,20 @@
  },
  "news": [
   {
+   "date": "2026-12-16",
+   "link": "https://stocktwits.com/news-articles/markets/equity/midweek-oil-wrap-brent-tumbles-below-85-on-supply-concerns-us-strategic-petroleum-reserve-hits-44-year-low-analyst-price-targets-on-top-companies/cN56yuKRaRh",
+   "source": "Stocktwits",
+   "summary": "Brent crude, the global oil benchmark, settled down 1.9% to $83.17 a barrel on Tuesday, marking its lowest close in four months amid growing supply concerns.",
+   "title": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies"
+  },
+  {
+   "date": "2026-12-15",
+   "link": "https://www.fool.com/investing/2026/12/15/why-ai-data-centers-are-building-their-own-power-plants-next-to-the-gas-wells/",
+   "source": "Motley Fool",
+   "summary": "Nobody seems to like AI data centers right now because they use so much electricity, but the energy sector has a solution.",
+   "title": "Why AI Data Centers Are Building Their Own Power Plants Next to the Gas Wells"
+  },
+  {
    "date": "2026-12-15",
    "link": "https://www.proactiveinvestors.com/companies/news/1103590/sintana-energy-sees-full-2027-catalyst-slate-with-almost-no-capital-required-1103590.html",
    "source": "Proactive",
@@ -128,26 +142,32 @@
    "source": "Simply Wall St.",
    "summary": "Chevron has delivered a 111.0% share price gain over the past five years, and after a recent pullback, many investors are asking whether the current valuation is still grounded in what the business earns. That 111.0% return over five years puts real weight on the question of whether Chevron's earnings record and outlook can justify where the shares trade today. With management committing to a large multi year capital program that shifts more spending toward international oil and gas projects...",
    "title": "Where Does Chevron (CVX) Value Sit After Its 2027 Spending Shift?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.tikr.com/blog/trump-wants-to-send-us-oil-to-china-beijings-20-crude-tariff-is-the-catch-for-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261215-c5xpj62j",
-   "source": "TIKR",
-   "summary": "Key TakeawaysTrump said on Monday he hopes to strike a deal with Xi Jinping to send US oil to China for refining. China still charges a 20% tariff on US crude, so a deal would most likely mean dropping it, a plus for ExxonMobil, Chevron, ConocoPhillips and Occidental Petroleum.",
-   "title": "Trump Wants to Send US Oil to China. Beijing\u2019s 20% Crude Tariff Is the Catch for Exxon and Chevron"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.tikr.com/blog/chevron-or-dorian-lpg-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261215-rh6mvp9r",
-   "source": "TIKR",
-   "summary": "Key TakeawaysDorian LPG yields 6. 6% on a dividend its board calls irregular, while Chevron yields 3.",
-   "title": "Chevron or Dorian LPG: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine"
   }
  ],
  "news_ai": {
   "by": "rules",
-  "digest": "644316d012a4",
+  "digest": "4fc4779256ed",
   "items": [
+   {
+    "date": "2026-12-16",
+    "link": "https://stocktwits.com/news-articles/markets/equity/midweek-oil-wrap-brent-tumbles-below-85-on-supply-concerns-us-strategic-petroleum-reserve-hits-44-year-low-analyst-price-targets-on-top-companies/cN56yuKRaRh",
+    "plain": "",
+    "source": "Stocktwits",
+    "summary": "Brent crude, the global oil benchmark, settled down 1.9% to $83.17 a barrel on Tuesday, marking its lowest close in four months amid growing supply concerns.",
+    "tag": "bad",
+    "title": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies",
+    "why": ""
+   },
+   {
+    "date": "2026-12-15",
+    "link": "https://www.fool.com/investing/2026/12/15/why-ai-data-centers-are-building-their-own-power-plants-next-to-the-gas-wells/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Nobody seems to like AI data centers right now because they use so much electricity, but the energy sector has a solution.",
+    "tag": "neutral",
+    "title": "Why AI Data Centers Are Building Their Own Power Plants Next to the Gas Wells",
+    "why": ""
+   },
    {
     "date": "2026-12-15",
     "link": "https://www.proactiveinvestors.com/companies/news/1103590/sintana-energy-sees-full-2027-catalyst-slate-with-almost-no-capital-required-1103590.html",
@@ -187,43 +207,23 @@
     "tag": "good",
     "title": "Where Does Chevron (CVX) Value Sit After Its 2027 Spending Shift?",
     "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.tikr.com/blog/trump-wants-to-send-us-oil-to-china-beijings-20-crude-tariff-is-the-catch-for-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261215-c5xpj62j",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysTrump said on Monday he hopes to strike a deal with Xi Jinping to send US oil to China for refining. China still charges a 20% tariff on US crude, so a deal would most likely mean dropping it, a plus for ExxonMobil, Chevron, ConocoPhillips and Occidental Petroleum.",
-    "tag": "bad",
-    "title": "Trump Wants to Send US Oil to China. Beijing\u2019s 20% Crude Tariff Is the Catch for Exxon and Chevron",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.tikr.com/blog/chevron-or-dorian-lpg-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261215-rh6mvp9r",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysDorian LPG yields 6. 6% on a dividend its board calls irregular, while Chevron yields 3.",
-    "tag": "neutral",
-    "title": "Chevron or Dorian LPG: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
-    "why": ""
    }
   ],
   "overview": null
  },
- "news_fetched": "2026-12-15",
+ "news_fetched": "2026-12-16",
  "profile": {
   "beta": 0.486,
   "city": "Houston",
   "country": "United States",
   "employees": 43039.0,
-  "forward_pe": 11.749987,
+  "forward_pe": 11.603293,
   "high_52w": 236.48,
   "industry": "Oil & Gas Integrated",
   "long_name": "Chevron Corporation",
   "low_52w": 146.49,
-  "market_cap": 378230996992.0,
-  "pe": 14.232012,
+  "market_cap": 373508964352.0,
+  "pe": 14.054332,
   "profit_margin": 0.11873999,
   "quote_type": "EQUITY",
   "revenue": 227179003904.0,
