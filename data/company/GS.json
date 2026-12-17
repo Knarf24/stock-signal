@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-16",
-   "link": "https://stocktwits.com/news-articles/markets/equity/tsmc-a-stronger-buy-after-ai-selloff-goldman-sachs-says-as-chip-stocks-rally-on-us-china-cooperation-hopes/cNdGTNaRaRq",
+   "date": "2026-12-17",
+   "link": "https://stocktwits.com/news-articles/markets/equity/jbl-stock-jabil-goldman-sachs-bullish-q1-earnings-price-target/cNdT6rWRac7",
    "source": "Stocktwits",
-   "summary": "The investment research firm expects TSM stock to gain 120% over the next 12 months.",
-   "title": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes"
+   "summary": "Goldman Sachs sees multiple streams of revenue opportunities for Jabil.",
+   "title": "JBL Stock Heads For Best Week Since March 2020: What\u2019s Driving Goldman Sachs\u2019s Bullish Call Despite Price Target Cut?"
   },
   {
    "date": "2026-12-16",
-   "link": "https://www.thestreet.com/investing/stocks/goldman-sachs-sees-900-billion-catch-anthropic-stock",
-   "source": "TheStreet",
-   "summary": "Wall Street loves this stock with one caveat.",
-   "title": "Goldman Sachs sees $900 billion catch in Anthropic stock"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.fool.com/investing/2026/12/15/why-amphenol-stock-tripped-on-tuesday/",
-   "source": "Motley Fool",
-   "summary": "An analyst at a high-profile investment bank cut his price target on the shares.",
-   "title": "Why Amphenol Stock Tripped on Tuesday"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.kiplinger.com/investing/stocks/dow-dives-786-points-as-american-express-visa-slide-stock-market-today",
-   "source": "Kiplinger",
-   "summary": "Financial stocks kept pressure on the broader market today, while Oracle gave the tech sector something to cheer about.",
-   "title": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.tikr.com/blog/trumps-labor-department-opens-401ks-to-private-markets-thats-great-news-for-goldman-sachs?ref=yahoofinance&tlnk=yf-261215-hg4r897v",
+   "link": "https://www.tikr.com/blog/anthropic-is-in-talks-to-borrow-17-billion-for-nvidia-chips-thats-good-news-for-nvidias-cash-flow?ref=yahoofinance&tlnk=yf-261216-qhrw8vc6",
    "source": "TIKR",
-   "summary": "Key TakeawaysA Dec. 8 Labor Department rule gives employers a legal safe harbor for adding private-market investments to their 401(k) plans.",
-   "title": "Trump\u2019s Labor Department Opens 401(k)s to Private Markets. That\u2019s Great News for Goldman Sachs"
+   "summary": "Key TakeawaysAnthropic is reportedly in early talks to borrow about $17 billion to buy Nvidia chips, with Goldman Sachs, Apollo and Blackstone arranging the debt. That\u2019s good news for Nvidia\u2019s cash flow, since outside lenders would carry most of the risk on the order.",
+   "title": "Anthropic Is in Talks to Borrow $17 Billion for Nvidia Chips. That\u2019s Good News for Nvidia\u2019s Cash Flow"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://cdn.jwplayer.com/previews/yfBCSeRR",
-   "source": " TheStreet",
-   "summary": "Mark Gibbens, CIO of Gibbens Capital Management, sees opportunity in beaten-down AI stocks, though his choices carry different risks.",
-   "title": "Goldman Sachs Is Gibbons' Bank Pick For AI Financing"
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/video/goldman-top-us-equity-sale-195154956.html",
+   "source": "Bloomberg",
+   "summary": "Goldman Sachs is on track to lead its peers in working on US equity capital markets offerings in 2026, as deals got bigger to fund the artificial intelligence boom. Bloomberg's Scarlet Fu reports.",
+   "title": "Goldman to Top US Equity Sale Ranks"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://247wallst.com/investing/2026/12/16/the-dow-and-nasdaq-have-now-wiped-out-all-of-their-2026-gains/",
+   "source": "24/7 Wall St.",
+   "summary": "Five straight losing days have erased a year of progress, and the damage is not spread evenly. A few pricey stocks, a hot inflation reading, and one China report are driving the slide, but small caps tell a different story.",
+   "title": "The Dow and Nasdaq Have Now Wiped Out All of Their 2026 Gains"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-eyes-fewer-junior-162900391.html",
+   "source": "Zacks",
+   "summary": "GS may cut junior banker hiring by at least 10% as AI takes on routine work, while productivity gains could support efficiency.",
+   "title": "Goldman Sachs Eyes Fewer Junior Bankers: Can AI Fill the Gap?"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.barrons.com/articles/cleveland-cliffs-goldman-buy-steel-037876e5?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "When things start to get better in a commodity market, it can be the more challenged stocks that do the best.",
+   "title": "Why Goldman Is Betting on Unloved Steel Stock Cleveland-Cliffs"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "541ab0a686bd",
+  "by": "gemini",
+  "digest": "63e0f61bb05e",
   "items": [
    {
-    "date": "2026-12-16",
-    "link": "https://stocktwits.com/news-articles/markets/equity/tsmc-a-stronger-buy-after-ai-selloff-goldman-sachs-says-as-chip-stocks-rally-on-us-china-cooperation-hopes/cNdGTNaRaRq",
-    "plain": "",
+    "date": "2026-12-17",
+    "link": "https://stocktwits.com/news-articles/markets/equity/jbl-stock-jabil-goldman-sachs-bullish-q1-earnings-price-target/cNdT6rWRac7",
+    "plain": "Goldman Sachs sees multiple ways for Jabil to make money and remains positive on the company.",
     "source": "Stocktwits",
-    "summary": "The investment research firm expects TSM stock to gain 120% over the next 12 months.",
+    "summary": "Goldman Sachs sees multiple streams of revenue opportunities for Jabil.",
     "tag": "good",
-    "title": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
-    "why": ""
+    "title": "JBL Stock Heads For Best Week Since March 2020: What\u2019s Driving Goldman Sachs\u2019s Bullish Call Despite Price Target Cut?",
+    "why": "New money-making opportunities can help the client grow."
    },
    {
     "date": "2026-12-16",
-    "link": "https://www.thestreet.com/investing/stocks/goldman-sachs-sees-900-billion-catch-anthropic-stock",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "Wall Street loves this stock with one caveat.",
-    "tag": "neutral",
-    "title": "Goldman Sachs sees $900 billion catch in Anthropic stock",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.fool.com/investing/2026/12/15/why-amphenol-stock-tripped-on-tuesday/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "An analyst at a high-profile investment bank cut his price target on the shares.",
-    "tag": "bad",
-    "title": "Why Amphenol Stock Tripped on Tuesday",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.kiplinger.com/investing/stocks/dow-dives-786-points-as-american-express-visa-slide-stock-market-today",
-    "plain": "",
-    "source": "Kiplinger",
-    "summary": "Financial stocks kept pressure on the broader market today, while Oracle gave the tech sector something to cheer about.",
-    "tag": "neutral",
-    "title": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.tikr.com/blog/trumps-labor-department-opens-401ks-to-private-markets-thats-great-news-for-goldman-sachs?ref=yahoofinance&tlnk=yf-261215-hg4r897v",
-    "plain": "",
+    "link": "https://www.tikr.com/blog/anthropic-is-in-talks-to-borrow-17-billion-for-nvidia-chips-thats-good-news-for-nvidias-cash-flow?ref=yahoofinance&tlnk=yf-261216-qhrw8vc6",
+    "plain": "Goldman Sachs is helping arrange a seventeen billion dollar loan for Anthropic to buy computer chips.",
     "source": "TIKR",
-    "summary": "Key TakeawaysA Dec. 8 Labor Department rule gives employers a legal safe harbor for adding private-market investments to their 401(k) plans.",
-    "tag": "neutral",
-    "title": "Trump\u2019s Labor Department Opens 401(k)s to Private Markets. That\u2019s Great News for Goldman Sachs",
-    "why": ""
+    "summary": "Key TakeawaysAnthropic is reportedly in early talks to borrow about $17 billion to buy Nvidia chips, with Goldman Sachs, Apollo and Blackstone arranging the debt. That\u2019s good news for Nvidia\u2019s cash flow, since outside lenders would carry most of the risk on the order.",
+    "tag": "good",
+    "title": "Anthropic Is in Talks to Borrow $17 Billion for Nvidia Chips. That\u2019s Good News for Nvidia\u2019s Cash Flow",
+    "why": "Arranging large loans brings in fees for the bank."
    },
    {
-    "date": "2026-12-15",
-    "link": "https://cdn.jwplayer.com/previews/yfBCSeRR",
-    "plain": "",
-    "source": " TheStreet",
-    "summary": "Mark Gibbens, CIO of Gibbens Capital Management, sees opportunity in beaten-down AI stocks, though his choices carry different risks.",
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/video/goldman-top-us-equity-sale-195154956.html",
+    "plain": "Goldman Sachs is leading the way in helping companies sell shares to the public in the United States.",
+    "source": "Bloomberg",
+    "summary": "Goldman Sachs is on track to lead its peers in working on US equity capital markets offerings in 2026, as deals got bigger to fund the artificial intelligence boom. Bloomberg's Scarlet Fu reports.",
+    "tag": "good",
+    "title": "Goldman to Top US Equity Sale Ranks",
+    "why": "Leading major deals brings in high status and fees."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://247wallst.com/investing/2026/12/16/the-dow-and-nasdaq-have-now-wiped-out-all-of-their-2026-gains/",
+    "plain": "The stock market lost all of its gains for the year after five straight days of falling prices.",
+    "source": "24/7 Wall St.",
+    "summary": "Five straight losing days have erased a year of progress, and the damage is not spread evenly. A few pricey stocks, a hot inflation reading, and one China report are driving the slide, but small caps tell a different story.",
     "tag": "neutral",
-    "title": "Goldman Sachs Is Gibbons' Bank Pick For AI Financing",
-    "why": ""
+    "title": "The Dow and Nasdaq Have Now Wiped Out All of Their 2026 Gains",
+    "why": "This is a general market event without direct action mentioned for the bank."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-eyes-fewer-junior-162900391.html",
+    "plain": "Goldman Sachs might hire ten percent fewer entry-level bankers because artificial intelligence can do routine tasks.",
+    "source": "Zacks",
+    "summary": "GS may cut junior banker hiring by at least 10% as AI takes on routine work, while productivity gains could support efficiency.",
+    "tag": "good",
+    "title": "Goldman Sachs Eyes Fewer Junior Bankers: Can AI Fill the Gap?",
+    "why": "Lower hiring costs can make the business more efficient."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.barrons.com/articles/cleveland-cliffs-goldman-buy-steel-037876e5?siteid=yhoof2&yptr=yahoo",
+    "plain": "Goldman Sachs is placing a positive bet on Cleveland-Cliffs, a struggling steel company.",
+    "source": "Barrons.com",
+    "summary": "When things start to get better in a commodity market, it can be the more challenged stocks that do the best.",
+    "tag": "neutral",
+    "title": "Why Goldman Is Betting on Unloved Steel Stock Cleveland-Cliffs",
+    "why": "It shows a sector bet but lacks specific business impact details."
    }
   ],
-  "overview": null
+  "overview": "Goldman Sachs is arranging major loans, leading stock sales, and exploring artificial intelligence to handle routine banking tasks."
  },
- "news_fetched": "2026-12-16",
+ "news_fetched": "2026-12-17",
  "profile": {
   "beta": 1.285,
   "city": "New York",
   "country": "United States",
   "employees": 47500.0,
-  "forward_pe": 10.406087,
+  "forward_pe": 10.664033,
   "high_52w": 1153.99,
   "industry": "Capital Markets",
   "long_name": "The Goldman Sachs Group, Inc.",
   "low_52w": 770.09,
-  "market_cap": 223179145216.0,
-  "pe": 11.125234,
+  "market_cap": 228711333888.0,
+  "pe": 11.401006,
   "profit_margin": 0.31208,
   "quote_type": "EQUITY",
   "revenue": 71036002304.0,

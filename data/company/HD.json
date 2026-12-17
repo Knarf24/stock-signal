@@ -102,6 +102,34 @@
  },
  "news": [
   {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-rotation-alert-10-reliable-203624420.html",
+   "source": "Insider Monkey",
+   "summary": "AI stocks have been the big story in the market over the past few years, and as a result all the other investment areas have been largely ignored. The consumer staples and healthcare sectors in particular, which are well known for their dividend payments, have been sidelined. Find which healthcare stocks hedge funds are investing [\u2026]",
+   "title": "Sector Rotation Alert: 10 Reliable Dividend Stocks Hedge Funds Are Piling Into"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.trefis.com/stock/nvda/articles/635129/nvidia-stock-is-down-43-since-the-fed-s-first-hike-tech-spending-survived-the-last-six/2026-12-16",
+   "source": "Trefis",
+   "summary": "Today's big story: 3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160.",
+   "title": "Nvidia Stock Is Down 43% Since The Fed's First Hike. Tech Spending Survived The Last Six"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://247wallst.com/investing/2026/12/16/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell/",
+   "source": "24/7 Wall St.",
+   "summary": "Five straight losses erased the Dow's entire 2026 gain, and a hot inflation print reignited rate-hike fears. With retail sales landing before the open, the index's priciest consumer names face a test that could decide whether the rebound spreads beyond chips.",
+   "title": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.trefis.com/stock/xly/articles/635364/xly-etf-how-much-rides-on-amazon-and-tesla/2026-12-16",
+   "source": "Trefis",
+   "summary": "The State Street Consumer Discretionary Select Sector SPDR ETF (XLY) is down about 4% this year counting dividends. An S&P 500 fund, which holds the 500 largest US companies, is up about 2%. If a large part of your savings is in XLY, that is a reason to look at what the money rides on. The fund holds companies that sell what people want more than need, such as cars and hotels. But much of your money sits in just two, Amazon and Tesla.",
+   "title": "XLY ETF: How Much Rides On Amazon And Tesla?"
+  },
+  {
    "date": "2026-12-15",
    "link": "https://www.barrons.com/articles/a-diy-boom-ahead-0695ef57?siteid=yhoof2&yptr=yahoo",
    "source": "Barrons.com",
@@ -114,116 +142,88 @@
    "source": "Insider Monkey",
    "summary": "Zevenbergen Capital Investments, an investment management firm, released its Q3 2026 investor letter for the \u201cZevenbergen Income Growth Strategy.\u201d The letter can be downloaded here. The strategy returned +2.9% (net) in Q3 2026, outperforming the S&P 500\u2019s 2.4%. Technology and healthcare led the performance, while consumer discretionary, utilities, and telecom detracted. Despite market volatility\u2014driven by [\u2026]",
    "title": "Housing Turnover Slowdown Weighed on The Home Depot (HD)"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/home-depots-digital-investments-enhance-153300234.html",
-   "source": "Zacks",
-   "summary": "HD's digital investments are fueling online sales growth, with AI-powered tools and faster delivery enhancing the shopping experience and engagement.",
-   "title": "Can Home Depot's Digital Investments Enhance Customer Loyalty?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.tikr.com/blog/cummins-vs-home-depot-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261215-8888wxp4",
-   "source": "TIKR",
-   "summary": "Key TakeawaysCummins yields 2. 1% and Home Depot 2.",
-   "title": "Cummins vs. Home Depot: Which Dividend Stock Pays You More in 10 Years?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/real-estate/articles/home-depot-hd-win-big-012111234.html",
-   "source": "Insider Monkey",
-   "summary": "On our list of the 10 Best Blue Chip Stocks to Buy for Next 5 Years, The Home Depot, Inc. (NYSE:HD) comes in at No. 8. Five years is long enough for a good business to grow through a full economic cycle, and short enough that the price you pay still matters. Over that stretch, [\u2026]",
-   "title": "Can Home Depot (HD) Win Big When the Housing Market Finally Thaws?"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://www.tikr.com/blog/home-depot-or-tc-energy-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261214-c59xm8gx",
-   "source": "TIKR",
-   "summary": "Key TakeawaysHome Depot yields 2. 7% and TC Energy 3.",
-   "title": "Home Depot or TC Energy: The One Dividend Stock I\u2019d Hold for the Next 10 Years"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "e8954b5cd358",
+  "digest": "1f4ed3879d7d",
   "items": [
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-rotation-alert-10-reliable-203624420.html",
+    "plain": "",
+    "source": "Insider Monkey",
+    "summary": "AI stocks have been the big story in the market over the past few years, and as a result all the other investment areas have been largely ignored. The consumer staples and healthcare sectors in particular, which are well known for their dividend payments, have been sidelined. Find which healthcare stocks hedge funds are investing [\u2026]",
+    "tag": "neutral",
+    "title": "Sector Rotation Alert: 10 Reliable Dividend Stocks Hedge Funds Are Piling Into",
+    "why": ""
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.trefis.com/stock/nvda/articles/635129/nvidia-stock-is-down-43-since-the-fed-s-first-hike-tech-spending-survived-the-last-six/2026-12-16",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: 3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160.",
+    "tag": "neutral",
+    "title": "Nvidia Stock Is Down 43% Since The Fed's First Hike. Tech Spending Survived The Last Six",
+    "why": ""
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://247wallst.com/investing/2026/12/16/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Five straight losses erased the Dow's entire 2026 gain, and a hot inflation print reignited rate-hike fears. With retail sales landing before the open, the index's priciest consumer names face a test that could decide whether the rebound spreads beyond chips.",
+    "tag": "neutral",
+    "title": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell",
+    "why": ""
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.trefis.com/stock/xly/articles/635364/xly-etf-how-much-rides-on-amazon-and-tesla/2026-12-16",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "The State Street Consumer Discretionary Select Sector SPDR ETF (XLY) is down about 4% this year counting dividends. An S&P 500 fund, which holds the 500 largest US companies, is up about 2%. If a large part of your savings is in XLY, that is a reason to look at what the money rides on. The fund holds companies that sell what people want more than need, such as cars and hotels. But much of your money sits in just two, Amazon and Tesla.",
+    "tag": "neutral",
+    "title": "XLY ETF: How Much Rides On Amazon And Tesla?",
+    "why": ""
+   },
    {
     "date": "2026-12-15",
     "link": "https://www.barrons.com/articles/a-diy-boom-ahead-0695ef57?siteid=yhoof2&yptr=yahoo",
-    "plain": "Rising interest rates mean people keep cars longer to buy replacement parts.",
+    "plain": "",
     "source": "Barrons.com",
     "summary": "As interest rates rise, drivers keep their cars longer, prompting more purchases of replacement parts.",
     "tag": "neutral",
     "title": "A DIY Boom Ahead?",
-    "why": "This talks about cars, not home improvement supplies."
+    "why": ""
    },
    {
     "date": "2026-12-15",
     "link": "https://finance.yahoo.com/real-estate/articles/housing-turnover-slowdown-weighed-home-163346477.html",
-    "plain": "A slow housing turnover market weighed down results for the company.",
+    "plain": "A slowdown in people buying and selling homes hurt Home Depot's business.",
     "source": "Insider Monkey",
     "summary": "Zevenbergen Capital Investments, an investment management firm, released its Q3 2026 investor letter for the \u201cZevenbergen Income Growth Strategy.\u201d The letter can be downloaded here. The strategy returned +2.9% (net) in Q3 2026, outperforming the S&P 500\u2019s 2.4%. Technology and healthcare led the performance, while consumer discretionary, utilities, and telecom detracted. Despite market volatility\u2014driven by [\u2026]",
     "tag": "bad",
     "title": "Housing Turnover Slowdown Weighed on The Home Depot (HD)",
-    "why": "Fewer house moves mean fewer home repair and upgrade projects."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/home-depots-digital-investments-enhance-153300234.html",
-    "plain": "Digital investments like artificial intelligence tools and fast delivery help grow online sales.",
-    "source": "Zacks",
-    "summary": "HD's digital investments are fueling online sales growth, with AI-powered tools and faster delivery enhancing the shopping experience and engagement.",
-    "tag": "good",
-    "title": "Can Home Depot's Digital Investments Enhance Customer Loyalty?",
-    "why": "Better online shopping tools bring in more customer sales."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.tikr.com/blog/cummins-vs-home-depot-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261215-8888wxp4",
-    "plain": "The article compares dividend payments between companies.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysCummins yields 2. 1% and Home Depot 2.",
-    "tag": "neutral",
-    "title": "Cummins vs. Home Depot: Which Dividend Stock Pays You More in 10 Years?",
-    "why": "It discusses stock payouts rather than business operations."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/real-estate/articles/home-depot-hd-win-big-012111234.html",
-    "plain": "The company is ranked among blue chip stocks to buy for the next five years.",
-    "source": "Insider Monkey",
-    "summary": "On our list of the 10 Best Blue Chip Stocks to Buy for Next 5 Years, The Home Depot, Inc. (NYSE:HD) comes in at No. 8. Five years is long enough for a good business to grow through a full economic cycle, and short enough that the price you pay still matters. Over that stretch, [\u2026]",
-    "tag": "good",
-    "title": "Can Home Depot (HD) Win Big When the Housing Market Finally Thaws?",
-    "why": "Long-term business growth creates a strong market position."
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://www.tikr.com/blog/home-depot-or-tc-energy-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261214-c59xm8gx",
-    "plain": "An article compares the dividend yield of Home Depot to another company.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysHome Depot yields 2. 7% and TC Energy 3.",
-    "tag": "neutral",
-    "title": "Home Depot or TC Energy: The One Dividend Stock I\u2019d Hold for the Next 10 Years",
-    "why": "It focuses on stock dividends instead of store business."
+    "why": "Fewer home sales mean fewer people buying supplies for new homes."
    }
   ],
-  "overview": "Recent news highlights challenges from a slow housing market, while digital upgrades help drive online sales growth."
+  "overview": "Recent news shows that fewer people moving into new homes has slowed down business for Home Depot."
  },
- "news_fetched": "2026-12-16",
+ "news_fetched": "2026-12-17",
  "profile": {
   "beta": 0.907,
   "city": "Atlanta",
   "country": "United States",
   "employees": 470000.0,
-  "forward_pe": 21.061705,
+  "forward_pe": 20.946941,
   "high_52w": 397.63,
   "industry": "Home Improvement Retail",
   "long_name": "The Home Depot, Inc.",
   "low_52w": 277.15,
-  "market_cap": 329630515200.0,
-  "pe": 23.181755,
+  "market_cap": 327834370048.0,
+  "pe": 23.055439,
   "profit_margin": 0.08375,
   "quote_type": "EQUITY",
   "revenue": 171222007808.0,

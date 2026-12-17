@@ -21,128 +21,128 @@
  },
  "news": [
   {
-   "date": "2026-12-16",
-   "link": "https://www.fool.com/investing/2026/12/16/alphabet-vs-amazon-which-is-the-better-ai-stock-to-own-for-the-next-10-years/",
-   "source": "Motley Fool",
-   "summary": "Two of the biggest AI infrastructure spenders could see huge returns on those investments over the next decade.",
-   "title": "Alphabet vs. Amazon: Which Is the Better AI Stock to Own for the Next 10 Years?"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.retail-insight-network.com/news/amazon-30-minute-delivery-300-us-locations/",
-   "source": "Retail Insight Network",
-   "summary": "The expanded footprint covers major metropolitan areas including Los Angeles, Chicago, Houston, Miami, Washington, DC, and Nashville.",
-   "title": "Amazon expands 30-minute delivery service to 300 US locations"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/walmarts-myntra-wins-court-relief-090101385.html",
-   "source": "GuruFocus.com",
-   "summary": "An Indian court temporarily halts proceedings over alleged violations of foreign investment rules.",
-   "title": "Walmart's Myntra Wins Court Relief in $535 Million India Case"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM",
+   "date": "2026-12-17",
+   "link": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB",
    "source": "Stocktwits",
-   "summary": "The Pentagon is seeking the funds mainly for compute to support AI used in combat operations, intelligence collection and analysis, The Washington Post reported.",
-   "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity"
+   "summary": "Trump called the White House Accord on Super Intelligence, first announced in September, a \u201cresounding success.\u201d",
+   "title": "Amazon, Microsoft Join Google, Meta In Trump\u2019s AI Safety Pact: What It Means For Big Tech"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/technology/ai/articles/agreed-allow-amazon-microsoft-trump-013532974.html",
+   "source": "Benzinga",
+   "summary": "On Wednesday, President Donald Trump said that Amazon.com, Inc. (NASDAQ:AMZN) and Microsoft Corp. (NASDAQ:MSFT) will be allowed to join the White House Accord on Super Intelligence. Amazon, Microsoft to Make Same AI Commitments In a Truth Social post, Trump called the agreement a \"resounding success,\" saying the participating companies have been working with his administration to protect American interests and improve people\u2019s lives. In September, Alphabet Inc. (NASDAQ:GOOG) (NASDAQ:GOOG) CEO Su",
+   "title": "\u2018I have Agreed to Allow\u2019: Amazon, Microsoft Get Trump\u2019s Nod to Sign \u2018Historic\u2019 White House Super Intelligence Accord"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://www.wsj.com/business/retail/new-york-amazon-delivery-bill-america-5c0af75b?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "The law tying the tech giant more closely to the drivers who wear its blue vests would likely be the first of many, say both fans and critics.",
+   "title": "How Mamdani\u2019s Amazon Delivery Bill Could Reverberate Across America"
   },
   {
    "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html",
-   "source": "Zacks",
-   "summary": "Despite record-low AI sentiment, surging hyperscaler spending, resilient GPU demand and improving cash flow prospects signal long-term growth potential.",
-   "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle"
+   "link": "https://finance.yahoo.com/video/nyc-delivery-protection-act-poised-to-license-regulate-amazon-delivery-drivers-144550756.html",
+   "source": "Yahoo Finance Video",
+   "summary": "\u201cThe 8:30\u201d hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss New York City's potential enactment of the Delivery Protection Act, which would license and regulate delivery drivers and companies like Amazon (AMZN) that use third-party services, and whether the rule is as burdensome as Amazon warns or as necessary as the city states.",
+   "title": "NYC Delivery Protection Act poised to license, regulate Amazon delivery drivers"
   },
   {
    "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-amazon-073900961.html",
-   "source": "Zacks",
-   "summary": "AMZN, MS, AMAT and APT offer growth opportunities backed by AI demand, expanding wealth management operations and improving profitability.",
-   "title": "The Zacks Analyst Blog Highlights Amazon, Morgan Stanley, Applied Materials and Alpha Pro Tech"
+   "link": "https://finance.yahoo.com/technology/article/beyond-gpus-amazons-multibillion-dollar-bet-on-laser-chips-125933561.html",
+   "source": "Yahoo Finance",
+   "summary": "The next big opportunity in AI chips may have less to do with processing information than with moving it.\n\nAmazon (AMZN) is spending billions of dollars on specialized laser chips from European semiconductor maker STMicroelectronics (STM), under a multiyear agreement announced Wednesday. The deal underscores a growing area of AI infrastructure spending beyond the graphics processing units, or GPUs, that have made Nvidia (NVDA) the world's most valuable chip designer.",
+   "title": "Beyond GPUs: Amazon's multibillion-dollar bet on laser chips"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/",
+   "source": "Motley Fool",
+   "summary": "J.P. Morgan named Alphabet, Amazon, and Meta Platforms as its top internet stock picks for 2027.",
+   "title": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "97ca7711b43d",
+  "by": "gemini",
+  "digest": "fc10dcffb1f2",
   "items": [
    {
-    "date": "2026-12-16",
-    "link": "https://www.fool.com/investing/2026/12/16/alphabet-vs-amazon-which-is-the-better-ai-stock-to-own-for-the-next-10-years/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Two of the biggest AI infrastructure spenders could see huge returns on those investments over the next decade.",
-    "tag": "neutral",
-    "title": "Alphabet vs. Amazon: Which Is the Better AI Stock to Own for the Next 10 Years?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.retail-insight-network.com/news/amazon-30-minute-delivery-300-us-locations/",
-    "plain": "",
-    "source": "Retail Insight Network",
-    "summary": "The expanded footprint covers major metropolitan areas including Los Angeles, Chicago, Houston, Miami, Washington, DC, and Nashville.",
-    "tag": "good",
-    "title": "Amazon expands 30-minute delivery service to 300 US locations",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/walmarts-myntra-wins-court-relief-090101385.html",
-    "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "An Indian court temporarily halts proceedings over alleged violations of foreign investment rules.",
-    "tag": "good",
-    "title": "Walmart's Myntra Wins Court Relief in $535 Million India Case",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM",
-    "plain": "",
+    "date": "2026-12-17",
+    "link": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB",
+    "plain": "Amazon was allowed to join the White House Accord on Super Intelligence safety pact.",
     "source": "Stocktwits",
-    "summary": "The Pentagon is seeking the funds mainly for compute to support AI used in combat operations, intelligence collection and analysis, The Washington Post reported.",
+    "summary": "Trump called the White House Accord on Super Intelligence, first announced in September, a \u201cresounding success.\u201d",
     "tag": "neutral",
-    "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
-    "why": ""
+    "title": "Amazon, Microsoft Join Google, Meta In Trump\u2019s AI Safety Pact: What It Means For Big Tech",
+    "why": "It shows participation in government safety agreements without direct business impact."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/technology/ai/articles/agreed-allow-amazon-microsoft-trump-013532974.html",
+    "plain": "President Trump announced that Amazon and Microsoft can sign the Super Intelligence Accord.",
+    "source": "Benzinga",
+    "summary": "On Wednesday, President Donald Trump said that Amazon.com, Inc. (NASDAQ:AMZN) and Microsoft Corp. (NASDAQ:MSFT) will be allowed to join the White House Accord on Super Intelligence. Amazon, Microsoft to Make Same AI Commitments In a Truth Social post, Trump called the agreement a \"resounding success,\" saying the participating companies have been working with his administration to protect American interests and improve people\u2019s lives. In September, Alphabet Inc. (NASDAQ:GOOG) (NASDAQ:GOOG) CEO Su",
+    "tag": "neutral",
+    "title": "\u2018I have Agreed to Allow\u2019: Amazon, Microsoft Get Trump\u2019s Nod to Sign \u2018Historic\u2019 White House Super Intelligence Accord",
+    "why": "Official inclusion in the government agreement involves working on American artificial intelligence protection."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.wsj.com/business/retail/new-york-amazon-delivery-bill-america-5c0af75b?siteid=yhoof2&yptr=yahoo",
+    "plain": "A new law in New York City ties Amazon more closely to the drivers who deliver its packages.",
+    "source": "The Wall Street Journal",
+    "summary": "The law tying the tech giant more closely to the drivers who wear its blue vests would likely be the first of many, say both fans and critics.",
+    "tag": "bad",
+    "title": "How Mamdani\u2019s Amazon Delivery Bill Could Reverberate Across America",
+    "why": "New regulations and licensing for drivers could create extra rules and burdens."
    },
    {
     "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "Despite record-low AI sentiment, surging hyperscaler spending, resilient GPU demand and improving cash flow prospects signal long-term growth potential.",
-    "tag": "good",
-    "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
-    "why": ""
+    "link": "https://finance.yahoo.com/video/nyc-delivery-protection-act-poised-to-license-regulate-amazon-delivery-drivers-144550756.html",
+    "plain": "New York City is considering a law to license and regulate delivery drivers and companies like Amazon.",
+    "source": "Yahoo Finance Video",
+    "summary": "\u201cThe 8:30\u201d hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss New York City's potential enactment of the Delivery Protection Act, which would license and regulate delivery drivers and companies like Amazon (AMZN) that use third-party services, and whether the rule is as burdensome as Amazon warns or as necessary as the city states.",
+    "tag": "bad",
+    "title": "NYC Delivery Protection Act poised to license, regulate Amazon delivery drivers",
+    "why": "City oversight of third-party delivery services could increase business costs."
    },
    {
     "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-amazon-073900961.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "AMZN, MS, AMAT and APT offer growth opportunities backed by AI demand, expanding wealth management operations and improving profitability.",
+    "link": "https://finance.yahoo.com/technology/article/beyond-gpus-amazons-multibillion-dollar-bet-on-laser-chips-125933561.html",
+    "plain": "Amazon is spending billions of dollars on a multiyear deal for specialized laser chips.",
+    "source": "Yahoo Finance",
+    "summary": "The next big opportunity in AI chips may have less to do with processing information than with moving it.\n\nAmazon (AMZN) is spending billions of dollars on specialized laser chips from European semiconductor maker STMicroelectronics (STM), under a multiyear agreement announced Wednesday. The deal underscores a growing area of AI infrastructure spending beyond the graphics processing units, or GPUs, that have made Nvidia (NVDA) the world's most valuable chip designer.",
     "tag": "good",
-    "title": "The Zacks Analyst Blog Highlights Amazon, Morgan Stanley, Applied Materials and Alpha Pro Tech",
-    "why": ""
+    "title": "Beyond GPUs: Amazon's multibillion-dollar bet on laser chips",
+    "why": "Investing in advanced technology helps build better artificial intelligence infrastructure."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/",
+    "plain": "An analyst named Amazon as one of their top internet stock picks for the year 2027.",
+    "source": "Motley Fool",
+    "summary": "J.P. Morgan named Alphabet, Amazon, and Meta Platforms as its top internet stock picks for 2027.",
+    "tag": "neutral",
+    "title": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
+    "why": "External analyst opinions do not directly change everyday operations."
    }
   ],
-  "overview": null
+  "overview": "Amazon joined a government artificial intelligence safety pact and is investing billions in new laser chips. Meanwhile, the company faces a new delivery driver law in New York City."
  },
- "news_fetched": "2026-12-16",
+ "news_fetched": "2026-12-17",
  "profile": {
   "beta": 1.46,
   "city": "Seattle",
   "country": "United States",
   "employees": 1638000.0,
-  "forward_pe": 22.94959,
+  "forward_pe": 22.896532,
   "high_52w": 287.2,
   "industry": "Internet Retail",
   "long_name": "Amazon.com, Inc.",
   "low_52w": 196.0,
-  "market_cap": 2712691802112.0,
-  "pe": 19.957836,
+  "market_cap": 2706420269056.0,
+  "pe": 19.911694,
   "profit_margin": 0.16900998,
   "quote_type": "EQUITY",
   "revenue": 797455024128.0,

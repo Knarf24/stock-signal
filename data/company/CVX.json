@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-16",
-   "link": "https://stocktwits.com/news-articles/markets/equity/midweek-oil-wrap-brent-tumbles-below-85-on-supply-concerns-us-strategic-petroleum-reserve-hits-44-year-low-analyst-price-targets-on-top-companies/cN56yuKRaRh",
-   "source": "Stocktwits",
-   "summary": "Brent crude, the global oil benchmark, settled down 1.9% to $83.17 a barrel on Tuesday, marking its lowest close in four months amid growing supply concerns.",
-   "title": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.fool.com/investing/2026/12/15/why-ai-data-centers-are-building-their-own-power-plants-next-to-the-gas-wells/",
-   "source": "Motley Fool",
-   "summary": "Nobody seems to like AI data centers right now because they use so much electricity, but the energy sector has a solution.",
-   "title": "Why AI Data Centers Are Building Their Own Power Plants Next to the Gas Wells"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.proactiveinvestors.com/companies/news/1103590/sintana-energy-sees-full-2027-catalyst-slate-with-almost-no-capital-required-1103590.html",
-   "source": "Proactive",
-   "summary": "Sintana Energy Inc (TSX-V:SEI, OTCQB:SEUSF, AIM:SEI) is participating in two of the three active exploration drilling programs in Namibia's Orange Basin without providing capital, CEO Robert Bose said in a year-end shareholder letter. Bose said Sintana is alone in having that exposure, and...",
-   "title": "Sintana Energy sees full 2027 catalyst slate with almost no capital required"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.proactiveinvestors.com/companies/news/1103590/sintana-energy-sees-full-2027-catalyst-slate-with-almost-no-capital-required-1103590.html",
-   "source": "Proactive",
-   "summary": "Sintana Energy Inc (TSX-V:SEI, OTCQB:SEUSF, AIM:SEI) is participating in two of the three active exploration drilling programs in Namibia's Orange Basin without providing capital, CEO Robert Bose said in a year-end shareholder letter. Bose said Sintana is alone in having that exposure, and...",
-   "title": "Sintana Energy sees full 2027 catalyst slate with almost no capital required"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/energy/articles/chevron-advances-iraq-oilfield-talks-140200445.html",
-   "source": "Zacks",
-   "summary": "Chevron's Iraq talks offer access to a major producing oilfield, but investment requirements and contractual terms will determine its financial appeal.",
-   "title": "Chevron Advances Iraq Oilfield Talks: What's Next for the Stock?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/where-does-chevron-cvx-value-130915142.html",
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-gets-texas-approval-021647108.html",
    "source": "Simply Wall St.",
-   "summary": "Chevron has delivered a 111.0% share price gain over the past five years, and after a recent pullback, many investors are asking whether the current valuation is still grounded in what the business earns. That 111.0% return over five years puts real weight on the question of whether Chevron's earnings record and outlook can justify where the shares trade today. With management committing to a large multi year capital program that shifts more spending toward international oil and gas projects...",
-   "title": "Where Does Chevron (CVX) Value Sit After Its 2027 Spending Shift?"
+   "summary": "Chevron (NYSE: CVX) and a partner have received Texas approval for a 2.7 gigawatt power plant tied to a Microsoft data center in the Permian Basin. The permitted facility is described as one of the largest proposed power projects in Texas, directly supporting energy demand from cloud computing operations. Texas regulators cleared the project in December 2026, putting Chevron into a larger role in supplying electricity for digital infrastructure build out. The 2.7 gigawatt Microsoft linked...",
+   "title": "Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/energy/articles/5-energy-stocks-hedge-funds-004349329.html",
+   "source": "Insider Monkey",
+   "summary": "Energy has been the best-performing sector this year, surging by almost 24% since the beginning of 2026. This compares to almost flat gains delivered by the wider market this year. This is due to the ongoing supply disruptions as a result of the US-Iran war, which pushed Brent crude above even the $ 120-per-barrel mark [\u2026]",
+   "title": "5 Energy Stocks Hedge Funds Are Buying Hand Over Fist Before 2027"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/energy/articles/six-weeks-decide-namibias-oil-000000951.html",
+   "source": "Oilprice.com",
+   "summary": "Global energy majors continue expanding their presence as Namibia\u2019s oil production potential exceeds 400,000 bpd by the 2030s.",
+   "title": "Six Weeks That Will Decide Namibia's Oil Future"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/energy/articles/exxon-mobil-stocks-move-lower-193155287.html",
+   "source": "GuruFocus.com",
+   "summary": "Baghdad targets 970,000 barrels a day at Majnoon and 6.6 million barrels of southern export capacity; contract terms are unpublished.",
+   "title": "Exxon Mobil Stocks Move Lower After Signing Iraq Term Sheet for Majnoon Oilfield"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.tikr.com/blog/musk-evs-win-on-efficiency-even-if-the-whole-grid-is-powered-by-hydrocarbons-bad-news-for-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261216-fhp4f65m",
+   "source": "TIKR",
+   "summary": "Key TakeawaysTesla CEO Elon Musk said on Dec. 14 that EVs use less fuel than gasoline cars even if all their electricity comes from burning fossil fuels.",
+   "title": "Musk: EVs Win on Efficiency \u201cEven if the Whole Grid Is Powered by Hydrocarbons.\u201d Bad News for Exxon and Chevron"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://247wallst.com/investing/2026/12/16/20-years-on-wall-street-taught-me-5-large-cap-high-yield-energy-giants-you-never-sell/",
+   "source": "24/7 Wall St.",
+   "summary": "A former Bear Stearns and Lehman broker watched Wall Street firms collapse, then built a dividend test that no oil crash could break. Which five energy payers passed, and which one cut its payout before?",
+   "title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Energy Giants You Never Sell"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "4fc4779256ed",
+  "by": "gemini",
+  "digest": "9547a3136612",
   "items": [
    {
-    "date": "2026-12-16",
-    "link": "https://stocktwits.com/news-articles/markets/equity/midweek-oil-wrap-brent-tumbles-below-85-on-supply-concerns-us-strategic-petroleum-reserve-hits-44-year-low-analyst-price-targets-on-top-companies/cN56yuKRaRh",
-    "plain": "",
-    "source": "Stocktwits",
-    "summary": "Brent crude, the global oil benchmark, settled down 1.9% to $83.17 a barrel on Tuesday, marking its lowest close in four months amid growing supply concerns.",
-    "tag": "bad",
-    "title": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.fool.com/investing/2026/12/15/why-ai-data-centers-are-building-their-own-power-plants-next-to-the-gas-wells/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Nobody seems to like AI data centers right now because they use so much electricity, but the energy sector has a solution.",
-    "tag": "neutral",
-    "title": "Why AI Data Centers Are Building Their Own Power Plants Next to the Gas Wells",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.proactiveinvestors.com/companies/news/1103590/sintana-energy-sees-full-2027-catalyst-slate-with-almost-no-capital-required-1103590.html",
-    "plain": "",
-    "source": "Proactive",
-    "summary": "Sintana Energy Inc (TSX-V:SEI, OTCQB:SEUSF, AIM:SEI) is participating in two of the three active exploration drilling programs in Namibia's Orange Basin without providing capital, CEO Robert Bose said in a year-end shareholder letter. Bose said Sintana is alone in having that exposure, and...",
-    "tag": "neutral",
-    "title": "Sintana Energy sees full 2027 catalyst slate with almost no capital required",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.proactiveinvestors.com/companies/news/1103590/sintana-energy-sees-full-2027-catalyst-slate-with-almost-no-capital-required-1103590.html",
-    "plain": "",
-    "source": "Proactive",
-    "summary": "Sintana Energy Inc (TSX-V:SEI, OTCQB:SEUSF, AIM:SEI) is participating in two of the three active exploration drilling programs in Namibia's Orange Basin without providing capital, CEO Robert Bose said in a year-end shareholder letter. Bose said Sintana is alone in having that exposure, and...",
-    "tag": "neutral",
-    "title": "Sintana Energy sees full 2027 catalyst slate with almost no capital required",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/energy/articles/chevron-advances-iraq-oilfield-talks-140200445.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "Chevron's Iraq talks offer access to a major producing oilfield, but investment requirements and contractual terms will determine its financial appeal.",
-    "tag": "neutral",
-    "title": "Chevron Advances Iraq Oilfield Talks: What's Next for the Stock?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/where-does-chevron-cvx-value-130915142.html",
-    "plain": "",
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-gets-texas-approval-021647108.html",
+    "plain": "Texas approved a giant power plant project for Chevron and a partner to power a data center.",
     "source": "Simply Wall St.",
-    "summary": "Chevron has delivered a 111.0% share price gain over the past five years, and after a recent pullback, many investors are asking whether the current valuation is still grounded in what the business earns. That 111.0% return over five years puts real weight on the question of whether Chevron's earnings record and outlook can justify where the shares trade today. With management committing to a large multi year capital program that shifts more spending toward international oil and gas projects...",
+    "summary": "Chevron (NYSE: CVX) and a partner have received Texas approval for a 2.7 gigawatt power plant tied to a Microsoft data center in the Permian Basin. The permitted facility is described as one of the largest proposed power projects in Texas, directly supporting energy demand from cloud computing operations. Texas regulators cleared the project in December 2026, putting Chevron into a larger role in supplying electricity for digital infrastructure build out. The 2.7 gigawatt Microsoft linked...",
     "tag": "good",
-    "title": "Where Does Chevron (CVX) Value Sit After Its 2027 Spending Shift?",
-    "why": ""
+    "title": "Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin",
+    "why": "It expands Chevron into a major new power supply role."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/energy/articles/5-energy-stocks-hedge-funds-004349329.html",
+    "plain": "Energy stocks surged because supply issues pushed oil prices above one hundred twenty dollars a barrel.",
+    "source": "Insider Monkey",
+    "summary": "Energy has been the best-performing sector this year, surging by almost 24% since the beginning of 2026. This compares to almost flat gains delivered by the wider market this year. This is due to the ongoing supply disruptions as a result of the US-Iran war, which pushed Brent crude above even the $ 120-per-barrel mark [\u2026]",
+    "tag": "good",
+    "title": "5 Energy Stocks Hedge Funds Are Buying Hand Over Fist Before 2027",
+    "why": "Higher oil prices increase revenue from oil sales."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/energy/articles/six-weeks-decide-namibias-oil-000000951.html",
+    "plain": "Namibia expects high oil production in the future, drawing interest from global energy companies.",
+    "source": "Oilprice.com",
+    "summary": "Global energy majors continue expanding their presence as Namibia\u2019s oil production potential exceeds 400,000 bpd by the 2030s.",
+    "tag": "neutral",
+    "title": "Six Weeks That Will Decide Namibia's Oil Future",
+    "why": "It mentions general regional growth without naming Chevron specifically."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/energy/articles/exxon-mobil-stocks-move-lower-193155287.html",
+    "plain": "Another oil company signed a deal in Iraq to boost local oil production capacity.",
+    "source": "GuruFocus.com",
+    "summary": "Baghdad targets 970,000 barrels a day at Majnoon and 6.6 million barrels of southern export capacity; contract terms are unpublished.",
+    "tag": "neutral",
+    "title": "Exxon Mobil Stocks Move Lower After Signing Iraq Term Sheet for Majnoon Oilfield",
+    "why": "This news is about a competitor, not Chevron."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.tikr.com/blog/musk-evs-win-on-efficiency-even-if-the-whole-grid-is-powered-by-hydrocarbons-bad-news-for-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261216-fhp4f65m",
+    "plain": "A tech CEO stated that electric cars are more efficient than gasoline cars even with fossil fuel power.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysTesla CEO Elon Musk said on Dec. 14 that EVs use less fuel than gasoline cars even if all their electricity comes from burning fossil fuels.",
+    "tag": "bad",
+    "title": "Musk: EVs Win on Efficiency \u201cEven if the Whole Grid Is Powered by Hydrocarbons.\u201d Bad News for Exxon and Chevron",
+    "why": "It suggests future threats to gasoline demand."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://247wallst.com/investing/2026/12/16/20-years-on-wall-street-taught-me-5-large-cap-high-yield-energy-giants-you-never-sell/",
+    "plain": "An article discusses picking reliable large energy companies that pay steady cash rewards to their owners.",
+    "source": "24/7 Wall St.",
+    "summary": "A former Bear Stearns and Lehman broker watched Wall Street firms collapse, then built a dividend test that no oil crash could break. Which five energy payers passed, and which one cut its payout before?",
+    "tag": "neutral",
+    "title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Energy Giants You Never Sell",
+    "why": "It is an opinion piece about stock choices, not direct business news."
    }
   ],
-  "overview": null
+  "overview": "Recent news covers Chevron getting a large power plant approved in Texas, rising oil prices, and comments on electric vehicles."
  },
- "news_fetched": "2026-12-16",
+ "news_fetched": "2026-12-17",
  "profile": {
   "beta": 0.486,
   "city": "Houston",
   "country": "United States",
   "employees": 43039.0,
-  "forward_pe": 11.603293,
+  "forward_pe": 11.6875515,
   "high_52w": 236.48,
   "industry": "Oil & Gas Integrated",
   "long_name": "Chevron Corporation",
-  "low_52w": 146.49,
-  "market_cap": 373508964352.0,
-  "pe": 14.054332,
+  "low_52w": 147.08,
+  "market_cap": 376221204480.0,
+  "pe": 14.156387,
   "profit_margin": 0.11873999,
   "quote_type": "EQUITY",
   "revenue": 227179003904.0,

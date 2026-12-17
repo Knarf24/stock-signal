@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ceg-stock-trades-premium-value-161000107.html",
+   "source": "Zacks",
+   "summary": "Constellation Energy???s nuclear fleet and long-term power deals support its premium valuation, while weaker margins give buyers a reason to wait.",
+   "title": "CEG Stock Trades at Premium Value: Should You Buy, Hold or Sell?"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.tikr.com/blog/better-dividend-stock-dominion-vs-mge-energy?ref=yahoofinancedividend&tlnk=yf-261216-354mqj6h",
+   "source": "TIKR",
+   "summary": "Key TakeawaysMGE Energy raised its dividend 7. 0% in August, its 51st consecutive year of increases, while Dominion Energy\u2019s has held at $2.",
+   "title": "Better Dividend Stock: Dominion vs. MGE Energy"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.investors.com/news/nextera-energy-stock-baaja-means-for-solar-energy-players/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "In the twilight of their grip on Capitol Hill, Republicans managed to heave BAAJA \u2014 divisive new rules to streamline data center and energy projects \u2014 over the finish line. The legislation, helped along by dozens upon dozens of Democrats, provokes questions that'll take months if not years to answer for industry players such as NextEra Energy (NEE), First Solar...",
+   "title": "New Energy Deadlines Do What Now? First Solar, NextEra Face The BAAJA"
+  },
+  {
    "date": "2026-12-15",
    "link": "https://247wallst.com/investing/2026/12/15/if-a-bear-market-comes-these-utility-dividend-stocks-are-the-safe-place-to-be/",
    "source": "24/7 Wall St.",
@@ -120,109 +141,88 @@
    "source": "TIKR",
    "summary": "Key TakeawaysDominion Energy and NextEra Energy reached a settlement with South Carolina regulators\u2019 staff on Dec. 8 over their $66.",
    "title": "Dominion or Watermark Utilities: Only One Gets My Dividend Dollars for the Next 20 Years"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://247wallst.com/investing/2026/12/14/the-wind-farms-solar-fields-and-dams-behind-the-grid-90000-across-these-3-clean-power-stocks-pays-more-than-4100-a-year/",
-   "source": "24/7 Wall St.",
-   "summary": "Behind every light switch sits a ridge of turbines, a field of panels or a river held back by a dam. Three owners of those assets sell power on decades-long contracts, and one of them carries a risk that already bit shareholders this year.",
-   "title": "The Wind Farms, Solar Fields and Dams Behind the Grid: $90,000 Across These 3 Clean Power Stocks Pays More Than $4,100 a Year"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://www.tikr.com/blog/dominion-or-avista-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261214-2fpx6jcm",
-   "source": "TIKR",
-   "summary": "Key TakeawaysDominion Energy yields 4. 2% and has paid $2.",
-   "title": "Dominion or Avista: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/14/constellation-energy-vs-nextera-energy-which-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Constellation's nuclear fleet and NextEra's Florida utility and renewables business take very different routes, and the trade-off between them matters for investors.",
-   "title": "Constellation Energy vs. NextEra Energy: Which Stock Has the Stronger Investment Case?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "4e89b3eef877",
+  "digest": "7d084a2a0f82",
   "items": [
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ceg-stock-trades-premium-value-161000107.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Constellation Energy???s nuclear fleet and long-term power deals support its premium valuation, while weaker margins give buyers a reason to wait.",
+    "tag": "neutral",
+    "title": "CEG Stock Trades at Premium Value: Should You Buy, Hold or Sell?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.tikr.com/blog/better-dividend-stock-dominion-vs-mge-energy?ref=yahoofinancedividend&tlnk=yf-261216-354mqj6h",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysMGE Energy raised its dividend 7. 0% in August, its 51st consecutive year of increases, while Dominion Energy\u2019s has held at $2.",
+    "tag": "neutral",
+    "title": "Better Dividend Stock: Dominion vs. MGE Energy",
+    "why": ""
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.investors.com/news/nextera-energy-stock-baaja-means-for-solar-energy-players/?src=A00220&yptr=yahoo",
+    "plain": "Lawmakers passed new rules to speed up data center and energy projects, which raises new questions for energy companies like NextEra.",
+    "source": "Investor's Business Daily",
+    "summary": "In the twilight of their grip on Capitol Hill, Republicans managed to heave BAAJA \u2014 divisive new rules to streamline data center and energy projects \u2014 over the finish line. The legislation, helped along by dozens upon dozens of Democrats, provokes questions that'll take months if not years to answer for industry players such as NextEra Energy (NEE), First Solar...",
+    "tag": "mixed",
+    "title": "New Energy Deadlines Do What Now? First Solar, NextEra Face The BAAJA",
+    "why": "New rules bring uncertainty to building future energy projects."
+   },
    {
     "date": "2026-12-15",
     "link": "https://247wallst.com/investing/2026/12/15/if-a-bear-market-comes-these-utility-dividend-stocks-are-the-safe-place-to-be/",
-    "plain": "Writers point out that NextEra is one of the power companies people look to for steady cash payouts when the broader stock market drops.",
+    "plain": "",
     "source": "24/7 Wall St.",
     "summary": "The S&P 500 just shed 7.55% in a month, and income portfolios are usually the first to feel the pain. Five power companies say they can keep the checks coming, but one of them once slashed its dividend nearly 42%.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "If a Bear Market Comes, These Utility Dividend Stocks Are the Safe Place to Be",
-    "why": "Steady cash payouts attract people looking for reliable income."
+    "why": ""
    },
    {
     "date": "2026-12-15",
     "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-declines-more-214505228.html",
-    "plain": "The company's stock price dropped by 1.35 percent on the latest trading day, ending at $79.20.",
+    "plain": "",
     "source": "Zacks",
     "summary": "The latest trading day saw NextEra Energy (NEE) settling at $79.2, representing a -1.35% change from its previous close.",
-    "tag": "neutral",
+    "tag": "bad",
     "title": "NextEra Energy (NEE) Declines More Than Market: Some Information for Investors",
-    "why": "Daily stock price changes do not change underlying business operations."
+    "why": ""
    },
    {
     "date": "2026-12-15",
     "link": "https://www.tikr.com/blog/dominion-or-watermark-utilities-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261215-4g3jwpff",
-    "plain": "NextEra and Dominion Energy reached a settlement with regulators in South Carolina regarding money matters.",
+    "plain": "Dominion Energy and NextEra Energy reached a settlement with South Carolina regulators over money matters.",
     "source": "TIKR",
     "summary": "Key TakeawaysDominion Energy and NextEra Energy reached a settlement with South Carolina regulators\u2019 staff on Dec. 8 over their $66.",
     "tag": "neutral",
     "title": "Dominion or Watermark Utilities: Only One Gets My Dividend Dollars for the Next 20 Years",
-    "why": "Settling regulatory matters brings resolution to legal discussions."
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://247wallst.com/investing/2026/12/14/the-wind-farms-solar-fields-and-dams-behind-the-grid-90000-across-these-3-clean-power-stocks-pays-more-than-4100-a-year/",
-    "plain": "NextEra is highlighted as a clean power company that sells electricity using long-term contracts.",
-    "source": "24/7 Wall St.",
-    "summary": "Behind every light switch sits a ridge of turbines, a field of panels or a river held back by a dam. Three owners of those assets sell power on decades-long contracts, and one of them carries a risk that already bit shareholders this year.",
-    "tag": "good",
-    "title": "The Wind Farms, Solar Fields and Dams Behind the Grid: $90,000 Across These 3 Clean Power Stocks Pays More Than $4,100 a Year",
-    "why": "Long-term contracts secure predictable revenue for the business."
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://www.tikr.com/blog/dominion-or-avista-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261214-2fpx6jcm",
-    "plain": "An article discusses dividend choices among utility companies, mentioning past payments made by Dominion Energy.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysDominion Energy yields 4. 2% and has paid $2.",
-    "tag": "neutral",
-    "title": "Dominion or Avista: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
-    "why": "General commentary on utility dividends does not alter company operations."
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/14/constellation-energy-vs-nextera-energy-which-stock-is-a-better-buy-for-2027/",
-    "plain": "Analysts compare NextEra and Constellation Energy, noting their different business models in Florida utilities, nuclear power, and renewable energy.",
-    "source": "Motley Fool",
-    "summary": "Constellation's nuclear fleet and NextEra's Florida utility and renewables business take very different routes, and the trade-off between them matters for investors.",
-    "tag": "neutral",
-    "title": "Constellation Energy vs. NextEra Energy: Which Stock Has the Stronger Investment Case?",
-    "why": "Comparing different business models provides information without changing operations."
+    "why": "Resolving a legal dispute settles a regulatory matter."
    }
   ],
-  "overview": "NextEra Energy remains a key focus for income and clean energy, while working through regulatory settlements and market comparisons."
+  "overview": "NextEra Energy faces new rules for energy projects from Congress and reached a settlement in South Carolina."
  },
- "news_fetched": "2026-12-16",
+ "news_fetched": "2026-12-17",
  "profile": {
   "beta": 0.588,
   "city": "Juno Beach",
   "country": "United States",
   "employees": 17400.0,
-  "forward_pe": 18.125145,
+  "forward_pe": 18.328825,
   "high_52w": 98.75,
   "industry": "Utilities - Regulated Electric",
   "long_name": "NextEra Energy, Inc.",
   "low_52w": 74.41,
-  "market_cap": 166106644480.0,
-  "pe": 14.270269,
+  "market_cap": 167973240832.0,
+  "pe": 14.43063,
   "profit_margin": 0.40370998,
   "quote_type": "EQUITY",
   "revenue": 28824999936.0,

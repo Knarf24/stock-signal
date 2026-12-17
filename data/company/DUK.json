@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-stock-slides-215003095.html",
+   "source": "Zacks",
+   "summary": "In the closing of the recent trading day, Duke Energy (DUK) stood at $123.92, denoting a -1.17% move from the preceding trading day.",
+   "title": "Duke Energy (DUK) Stock Slides as Market Rises: Facts to Know Before You Trade"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ceg-stock-trades-premium-value-161000107.html",
+   "source": "Zacks",
+   "summary": "Constellation Energy???s nuclear fleet and long-term power deals support its premium valuation, while weaker margins give buyers a reason to wait.",
+   "title": "CEG Stock Trades at Premium Value: Should You Buy, Hold or Sell?"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://247wallst.com/investing/2026/12/16/the-5-days-of-dividends-day-3-defensive-dividend-stocks-for-the-new-year/",
+   "source": "24/7 Wall St.",
+   "summary": "Detergent, soda, snacks, electricity and gas keep selling when budgets tighten. Five dividend payers built on those habits passed our toughness tests, yet one has the thinnest cushion of the group, and another just kept a 70-year streak alive.",
+   "title": "The 5 Days of Dividends, Day 3: Defensive Dividend Stocks for the New Year"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://247wallst.com/investing/2026/12/16/wednesdays-top-analysts-dividend-stock-calls-from-wall-street-pfizer-general-motors-general-dynamics-and-more/",
+   "source": "24/7 Wall St.",
+   "summary": "Three firms slashed targets on a 6.5% yielder while HSBC and Morgan Stanley split on two blue-chip names. Income investors face a harder question than which stock wins: does a safe payout mean a safe share price?",
+   "title": "Wednesday\u2019s Top Analysts\u2019 Dividend Stock Calls From Wall Street: Pfizer, General Motors, General Dynamics and More"
+  },
+  {
    "date": "2026-12-15",
    "link": "https://finance.yahoo.com/markets/stocks/articles/exelon-corporation-exc-vs-aep-232024294.html",
    "source": "Insider Monkey",
@@ -113,116 +141,88 @@
    "source": "24/7 Wall St.",
    "summary": "The S&P 500 just shed 7.55% in a month, and income portfolios are usually the first to feel the pain. Five power companies say they can keep the checks coming, but one of them once slashed its dividend nearly 42%.",
    "title": "If a Bear Market Comes, These Utility Dividend Stocks Are the Safe Place to Be"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-lists-top-u-151045675.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- Goldman Sachs has identified its top U.S. power and utility stock picks heading into 2027, favoring companies with visible earnings growth, limited near-term policy risk, and attractive valuations on a PEG ratio basis.",
-   "title": "Goldman Sachs Lists Top U.S. Power Stocks for 2027"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181/",
-   "source": "Utility Dive",
-   "summary": "The Southeastern Regional Transmission Planning process favors utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
-   "title": "Southeast utilities stymie regional transmission planning to boost profits, complaint alleges"
-  },
-  {
-   "date": "2026-12-14",
-   "link": "https://247wallst.com/investing/2026/12/14/4-utility-dividend-stocks-retirees-can-count-on-forever/",
-   "source": "24/7 Wall St.",
-   "summary": "When recessions gut travel budgets and dining out, one bill still gets paid every month. Four utilities turn that habit into dividends, yet each one carries a hidden catch that retirees should weigh before they buy.",
-   "title": "4 Utility Dividend Stocks Retirees Can Count On Forever"
-  },
-  {
-   "date": "2026-12-13",
-   "link": "https://247wallst.com/investing/2026/12/13/4-high-yield-dividend-stocks-roth-ira-investors-should-own-for-tax-free-income/",
-   "source": "24/7 Wall St.",
-   "summary": "Four household-name dividend payers can look identical in any brokerage account, yet where you hold them quietly decides how much the IRS takes each year. One of them carries a far heavier tax drag than the rest, and the gap compounds.",
-   "title": "4 High-Yield Dividend Stocks Roth IRA Investors Should Own for Tax-Free Income"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "06e930e88dfb",
+  "by": "gemini",
+  "digest": "b82b711b58d1",
   "items": [
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-stock-slides-215003095.html",
+    "plain": "Duke Energy's stock price dropped by 1.17 percent to $123.92 at the end of a recent trading day.",
+    "source": "Zacks",
+    "summary": "In the closing of the recent trading day, Duke Energy (DUK) stood at $123.92, denoting a -1.17% move from the preceding trading day.",
+    "tag": "neutral",
+    "title": "Duke Energy (DUK) Stock Slides as Market Rises: Facts to Know Before You Trade",
+    "why": "Daily share price changes do not affect everyday business operations."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ceg-stock-trades-premium-value-161000107.html",
+    "plain": "A news report discusses Constellation Energy's nuclear power deals and weaker profit margins.",
+    "source": "Zacks",
+    "summary": "Constellation Energy???s nuclear fleet and long-term power deals support its premium valuation, while weaker margins give buyers a reason to wait.",
+    "tag": "neutral",
+    "title": "CEG Stock Trades at Premium Value: Should You Buy, Hold or Sell?",
+    "why": "This report covers a competitor and does not change Duke's business."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://247wallst.com/investing/2026/12/16/the-5-days-of-dividends-day-3-defensive-dividend-stocks-for-the-new-year/",
+    "plain": "An article notes electricity and gas keep selling when budgets tighten for five dividend-paying companies.",
+    "source": "24/7 Wall St.",
+    "summary": "Detergent, soda, snacks, electricity and gas keep selling when budgets tighten. Five dividend payers built on those habits passed our toughness tests, yet one has the thinnest cushion of the group, and another just kept a 70-year streak alive.",
+    "tag": "good",
+    "title": "The 5 Days of Dividends, Day 3: Defensive Dividend Stocks for the New Year",
+    "why": "Steady demand for electricity and gas helps keep customer sales stable."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://247wallst.com/investing/2026/12/16/wednesdays-top-analysts-dividend-stock-calls-from-wall-street-pfizer-general-motors-general-dynamics-and-more/",
+    "plain": "Market analysts updated their price targets and payout opinions on several large companies.",
+    "source": "24/7 Wall St.",
+    "summary": "Three firms slashed targets on a 6.5% yielder while HSBC and Morgan Stanley split on two blue-chip names. Income investors face a harder question than which stock wins: does a safe payout mean a safe share price?",
+    "tag": "neutral",
+    "title": "Wednesday\u2019s Top Analysts\u2019 Dividend Stock Calls From Wall Street: Pfizer, General Motors, General Dynamics and More",
+    "why": "Financial analyst opinions do not alter Duke Energy's actual business."
+   },
    {
     "date": "2026-12-15",
     "link": "https://finance.yahoo.com/markets/stocks/articles/exelon-corporation-exc-vs-aep-232024294.html",
-    "plain": "",
+    "plain": "An investment piece reviews a competitor's power grid investment plan and compares it to Duke Energy.",
     "source": "Insider Monkey",
     "summary": "Is EXC a good stock to buy? We came across a bullish thesis on Exelon Corporation on Astute Optics \u2013 US\u2019s Substack. In this article, we will summarize the bulls\u2019 thesis on EXC. Exelon Corporation\u2019s share was trading at $42.77 when that thesis was published. The stock is unchanged in 3 months. EXC\u2019s trailing and forward P/E [\u2026]",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Exelon Corporation (EXC) vs. AEP and DUK: Can a $41.7 Billion Grid Investment Turn Into Sustainable Earnings Growth?",
-    "why": ""
+    "why": "A competitor's spending strategy does not change Duke's own operations."
    },
    {
     "date": "2026-12-15",
     "link": "https://247wallst.com/investing/2026/12/15/if-a-bear-market-comes-these-utility-dividend-stocks-are-the-safe-place-to-be/",
-    "plain": "",
+    "plain": "A report highlights five power companies planning to maintain cash payouts during a market downturn.",
     "source": "24/7 Wall St.",
     "summary": "The S&P 500 just shed 7.55% in a month, and income portfolios are usually the first to feel the pain. Five power companies say they can keep the checks coming, but one of them once slashed its dividend nearly 42%.",
     "tag": "neutral",
     "title": "If a Bear Market Comes, These Utility Dividend Stocks Are the Safe Place to Be",
-    "why": ""
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-lists-top-u-151045675.html",
-    "plain": "",
-    "source": "Investing.com",
-    "summary": "Investing.com -- Goldman Sachs has identified its top U.S. power and utility stock picks heading into 2027, favoring companies with visible earnings growth, limited near-term policy risk, and attractive valuations on a PEG ratio basis.",
-    "tag": "good",
-    "title": "Goldman Sachs Lists Top U.S. Power Stocks for 2027",
-    "why": ""
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181/",
-    "plain": "",
-    "source": "Utility Dive",
-    "summary": "The Southeastern Regional Transmission Planning process favors utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
-    "tag": "good",
-    "title": "Southeast utilities stymie regional transmission planning to boost profits, complaint alleges",
-    "why": ""
-   },
-   {
-    "date": "2026-12-14",
-    "link": "https://247wallst.com/investing/2026/12/14/4-utility-dividend-stocks-retirees-can-count-on-forever/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "When recessions gut travel budgets and dining out, one bill still gets paid every month. Four utilities turn that habit into dividends, yet each one carries a hidden catch that retirees should weigh before they buy.",
-    "tag": "neutral",
-    "title": "4 Utility Dividend Stocks Retirees Can Count On Forever",
-    "why": ""
-   },
-   {
-    "date": "2026-12-13",
-    "link": "https://247wallst.com/investing/2026/12/13/4-high-yield-dividend-stocks-roth-ira-investors-should-own-for-tax-free-income/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Four household-name dividend payers can look identical in any brokerage account, yet where you hold them quietly decides how much the IRS takes each year. One of them carries a far heavier tax drag than the rest, and the gap compounds.",
-    "tag": "neutral",
-    "title": "4 High-Yield Dividend Stocks Roth IRA Investors Should Own for Tax-Free Income",
-    "why": ""
+    "why": "Market commentary about power firms does not change daily business activities."
    }
   ],
-  "overview": null
+  "overview": "Recent news highlights steady customer demand for power utilities while comparing Duke Energy to its competitors. Other reports focus on broad market trends and analyst opinions rather than company operations."
  },
- "news_fetched": "2026-12-16",
+ "news_fetched": "2026-12-17",
  "profile": {
   "beta": 0.296,
   "city": "Charlotte",
   "country": "United States",
   "employees": 26441.0,
-  "forward_pe": 17.469894,
+  "forward_pe": 17.265087,
   "high_52w": 134.49,
   "industry": "Utilities - Regulated Electric",
   "long_name": "Duke Energy Corporation",
   "low_52w": 112.4,
-  "market_cap": 97767620608.0,
-  "pe": 18.38563,
+  "market_cap": 96621453312.0,
+  "pe": 18.170088,
   "profit_margin": 0.16158001,
   "quote_type": "EQUITY",
   "revenue": 33365000192.0,

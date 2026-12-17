@@ -22,128 +22,128 @@
  },
  "news": [
   {
+   "date": "2026-12-17",
+   "link": "https://www.thestreet.com/technology/netflix-has-a-subscriber-problem-that-amazon-prime-avoids",
+   "source": "TheStreet",
+   "summary": "Americans have regrets, and that\u2019s an issue for the streaming giant.",
+   "title": "Netflix has a subscriber problem that Amazon Prime avoids"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.tikr.com/blog/the-existential-threat-to-netflix-and-disney-is-clawing-viewers-back-from-gta-vi-per-julia-alexander?ref=yahoofinance&tlnk=yf-261216-rqhvpjr7",
+   "source": "TIKR",
+   "summary": "Key TakeawaysTake-Two Interactive released Grand Theft Auto VI on Nov. 19, and media analyst Julia Alexander says the bigger threat to Netflix and Disney is whether they can win back the viewers they lose to it.",
+   "title": "The \u201cExistential\u201d Threat to Netflix and Disney Is Clawing Viewers Back From GTA VI, per Julia Alexander"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/gtn-vs-nflx-stock-better-154002259.html",
+   "source": "Zacks",
+   "summary": "GTN vs. NFLX: Which Stock Is the Better Value Option?",
+   "title": "GTN vs. NFLX: Which Stock Is the Better Value Option?"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html",
+   "source": "GuruFocus.com",
+   "summary": "Britain introduces television-style standards for major streaming platforms.",
+   "title": "Netflix, Amazon and Disney Face Tougher UK Streaming Rules"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.fool.com/investing/2026/12/16/is-netflix-still-a-subscription-stock-worth-buying-in-december-and-holding-until-2030/",
+   "source": "Motley Fool",
+   "summary": "The streaming leader is priced for a decline, but its margins and buybacks tell a different story.",
+   "title": "Is Netflix Still a Subscription Stock Worth Buying in December and Holding Until 2030?"
+  },
+  {
    "date": "2026-12-16",
    "link": "https://www.thestreet.com/investing/netflix-live-sports-bet-subscribers-pay",
    "source": "TheStreet",
    "summary": "Netflix\u2019s co-CEO pointed to a telling detail days before the World Cup reports. It says a lot about where your monthly payment goes.",
    "title": "Netflix is betting big on something subscribers barely watch"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.fool.com/investing/2026/12/15/why-netflix-s-massive-world-cup-deal-could-be-a-game-changer-for-shareholders/",
-   "source": "Motley Fool",
-   "summary": "Netflix is pushing all in on sports after a huge World Cup deal.",
-   "title": "Why Netflix's Massive World Cup Deal Could Be a Game-Changer for Shareholders"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9",
-   "source": "TIKR",
-   "summary": "Key TakeawaysEvercore ISI\u2019s Mark Mahaney named Amazon, Meta and Netflix his top three large-cap picks for 2027, calling the setup the most attractive he\u2019s seen since 2023. Alphabet didn\u2019t make his list, even though the stock trades at 19x forward earnings.",
-   "title": "Amazon, Meta and Netflix Are Mark Mahaney\u2019s \u201cTop Three Picks in Large Cap.\u201d Time to Buy?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-dips-more-broader-214503959.html",
-   "source": "Zacks",
-   "summary": "Netflix (NFLX) closed the most recent trading day at $58.57, moving 1.41% from the previous trading session.",
-   "title": "Netflix (NFLX) Dips More Than Broader Market: What You Should Know"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-stocks-fall-1-59-195152210.html",
-   "source": "GuruFocus.com",
-   "summary": "Jefferies kept its Buy rating but flagged a changing internet landscape; shares lost 4% on Monday.",
-   "title": "Netflix Stocks Fall 1.59% as Selling Continues After Jefferies Trims Target to $80"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.thestreet.com/entertainment/netflix-subscribers-reveal-what-theyll-do-if-prices-rise-3",
-   "source": "TheStreet",
-   "summary": "A Wall Street survey just tested your next Netflix bill, and the answer hints at when it could arrive.",
-   "title": "Netflix subscribers reveal what they\u2019ll do if prices rise $3"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "fdcc861a184c",
+  "digest": "8de588bc0b8e",
   "items": [
+   {
+    "date": "2026-12-17",
+    "link": "https://www.thestreet.com/technology/netflix-has-a-subscriber-problem-that-amazon-prime-avoids",
+    "plain": "Americans have subscription regrets, creating a challenge for the streaming company.",
+    "source": "TheStreet",
+    "summary": "Americans have regrets, and that\u2019s an issue for the streaming giant.",
+    "tag": "bad",
+    "title": "Netflix has a subscriber problem that Amazon Prime avoids",
+    "why": "Customer regret can lead to cancelled subscriptions and lower revenue."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.tikr.com/blog/the-existential-threat-to-netflix-and-disney-is-clawing-viewers-back-from-gta-vi-per-julia-alexander?ref=yahoofinance&tlnk=yf-261216-rqhvpjr7",
+    "plain": "The video game Grand Theft Auto VI is taking viewers away from Netflix and Disney.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysTake-Two Interactive released Grand Theft Auto VI on Nov. 19, and media analyst Julia Alexander says the bigger threat to Netflix and Disney is whether they can win back the viewers they lose to it.",
+    "tag": "bad",
+    "title": "The \u201cExistential\u201d Threat to Netflix and Disney Is Clawing Viewers Back From GTA VI, per Julia Alexander",
+    "why": "People spending time playing games watch fewer movies and shows."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/gtn-vs-nflx-stock-better-154002259.html",
+    "plain": "An article compared the value of company shares between Netflix and another business.",
+    "source": "Zacks",
+    "summary": "GTN vs. NFLX: Which Stock Is the Better Value Option?",
+    "tag": "neutral",
+    "title": "GTN vs. NFLX: Which Stock Is the Better Value Option?",
+    "why": "This is a stock market comparison and does not change daily business operations."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html",
+    "plain": "Britain is introducing traditional television rules for major streaming platforms.",
+    "source": "GuruFocus.com",
+    "summary": "Britain introduces television-style standards for major streaming platforms.",
+    "tag": "mixed",
+    "title": "Netflix, Amazon and Disney Face Tougher UK Streaming Rules",
+    "why": "New regulations may create extra costs or operational changes."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.fool.com/investing/2026/12/16/is-netflix-still-a-subscription-stock-worth-buying-in-december-and-holding-until-2030/",
+    "plain": "An analysis looked at whether the streaming leader is worth buying and holding until 2030.",
+    "source": "Motley Fool",
+    "summary": "The streaming leader is priced for a decline, but its margins and buybacks tell a different story.",
+    "tag": "neutral",
+    "title": "Is Netflix Still a Subscription Stock Worth Buying in December and Holding Until 2030?",
+    "why": "This discusses share purchasing rather than daily business performance."
+   },
    {
     "date": "2026-12-16",
     "link": "https://www.thestreet.com/investing/netflix-live-sports-bet-subscribers-pay",
-    "plain": "Netflix is spending money on content that viewers barely watch.",
+    "plain": "Netflix is investing heavily in content that subscribers barely watch.",
     "source": "TheStreet",
     "summary": "Netflix\u2019s co-CEO pointed to a telling detail days before the World Cup reports. It says a lot about where your monthly payment goes.",
     "tag": "bad",
     "title": "Netflix is betting big on something subscribers barely watch",
-    "why": "Money is spent on things customers do not watch."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.fool.com/investing/2026/12/15/why-netflix-s-massive-world-cup-deal-could-be-a-game-changer-for-shareholders/",
-    "plain": "Netflix is making a major push into live sports after signing a big World Cup deal.",
-    "source": "Motley Fool",
-    "summary": "Netflix is pushing all in on sports after a huge World Cup deal.",
-    "tag": "good",
-    "title": "Why Netflix's Massive World Cup Deal Could Be a Game-Changer for Shareholders",
-    "why": "New sports content can attract more paying customers."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9",
-    "plain": "An analyst named Netflix as one of his top three large company choices for the future.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysEvercore ISI\u2019s Mark Mahaney named Amazon, Meta and Netflix his top three large-cap picks for 2027, calling the setup the most attractive he\u2019s seen since 2023. Alphabet didn\u2019t make his list, even though the stock trades at 19x forward earnings.",
-    "tag": "good",
-    "title": "Amazon, Meta and Netflix Are Mark Mahaney\u2019s \u201cTop Three Picks in Large Cap.\u201d Time to Buy?",
-    "why": "Positive expert attention helps business confidence."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-dips-more-broader-214503959.html",
-    "plain": "The company share price dropped by a small amount during the latest trading day.",
-    "source": "Zacks",
-    "summary": "Netflix (NFLX) closed the most recent trading day at $58.57, moving 1.41% from the previous trading session.",
-    "tag": "neutral",
-    "title": "Netflix (NFLX) Dips More Than Broader Market: What You Should Know",
-    "why": "Daily stock price changes do not affect core business operations."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-stocks-fall-1-59-195152210.html",
-    "plain": "An expert lowered their price target for Netflix shares while pointing out a changing internet landscape.",
-    "source": "GuruFocus.com",
-    "summary": "Jefferies kept its Buy rating but flagged a changing internet landscape; shares lost 4% on Monday.",
-    "tag": "mixed",
-    "title": "Netflix Stocks Fall 1.59% as Selling Continues After Jefferies Trims Target to $80",
-    "why": "Lower expectations and market shifts create business challenges."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.thestreet.com/entertainment/netflix-subscribers-reveal-what-theyll-do-if-prices-rise-3",
-    "plain": "A survey asked subscribers how they would react if their monthly bill goes up by three dollars.",
-    "source": "TheStreet",
-    "summary": "A Wall Street survey just tested your next Netflix bill, and the answer hints at when it could arrive.",
-    "tag": "neutral",
-    "title": "Netflix subscribers reveal what they\u2019ll do if prices rise $3",
-    "why": "Testing price reactions does not change current business revenue."
+    "why": "Spending money on unpopular features wastes resources that could improve the service."
    }
   ],
-  "overview": "Netflix is focusing heavily on sports and large events like the World Cup, while facing discussions about potential price increases and shifting stock prices."
+  "overview": "Recent news covers Netflix facing subscriber regret, growing competition from video games, and new broadcasting rules in the United Kingdom."
  },
- "news_fetched": "2026-12-16",
+ "news_fetched": "2026-12-17",
  "profile": {
   "beta": 1.59,
   "city": "Los Gatos",
   "country": "United States",
   "employees": 16000.0,
-  "forward_pe": 15.587617,
+  "forward_pe": 15.861737,
   "high_52w": 108.95,
   "industry": "Entertainment",
   "long_name": "Netflix, Inc.",
   "low_52w": 56.56,
-  "market_cap": 240507518976.0,
-  "pe": 17.175953,
+  "market_cap": 244737032192.0,
+  "pe": 17.478004,
   "profit_margin": 0.29691,
   "quote_type": "EQUITY",
   "revenue": 49734631424.0,

@@ -102,127 +102,127 @@
  "news": [
   {
    "date": "2026-12-16",
-   "link": "https://stocktwits.com/news-articles/markets/equity/msft-googl-cat-mdlz-bac-schw-6-discounted-blue-chip-giants-for-2027/cN56CTQRaRi",
-   "source": "Stocktwits",
-   "summary": "Morningstar cites wide competitive advantages, attractive valuations and earnings potential.",
-   "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027"
+   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "The Dow Jones index rises after an inflation and AI-driven sell-off a day earlier. Crypto stocks are on the move.",
+   "title": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://www.tikr.com/blog/ge-vernova-lost-20-in-3-months-as-jpmorgan-calls-a-peak-its-backlog-is-still-growing?ref=yahoofinance&tlnk=yf-261215-cvg8cwr9",
-   "source": "TIKR",
-   "summary": "Key TakeawaysGE Vernova has lost 19. 6% in three months, less than Caterpillar and Vertiv, after JPMorgan downgraded it on \u201cpeaking Power orders and FCF.",
-   "title": "GE Vernova Lost 20% in 3 Months as JPMorgan Calls a Peak. Its Backlog Is Still Growing"
+   "date": "2026-12-16",
+   "link": "https://www.barrons.com/articles/stock-movers-399fd6c0?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Many AI-related stocks rise on Wednesday.",
+   "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-caterpillar-172300885.html",
-   "source": "Zacks",
-   "summary": "CAT, ASTE, HY and KMTUY are positioned to benefit from infrastructure spending, data center expansion and mining demand despite rising industry costs.",
-   "title": "Zacks Industry Outlook Highlights Caterpillar, Astec Industries, Hyster-Yale and Komatsu"
+   "date": "2026-12-16",
+   "link": "https://www.investors.com/news/ai-infrastructure-stocks-power-up-ge-vernova-bloom-energy-caterpillar/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "Amid a broader artificial intelligence bounce, AI infrastructure stocks powered up Wednesday, led by GE Vernova and Bloom Energy.",
+   "title": "AI Infrastructure Stocks Power Up; GE Vernova, Bloom Energy Jump"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-vs-komatsu-heavy-equipment-163900225.html",
-   "source": "Zacks",
-   "summary": "CAT's stronger earnings outlook and record backlog give it an edge, while KMTUY trades at a lower valuation.",
-   "title": "Caterpillar vs. Komatsu: Which Heavy Equipment Stock is the Better Buy?"
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-rotation-alert-5-reliable-203634342.html",
+   "source": "Insider Monkey",
+   "summary": "AI stocks have been the big story in the market over the past few years, and as a result, all the other investment areas have been largely ignored. The consumer staples and healthcare sectors in particular, which are well known for their dividend payments, have been sidelined. Find which healthcare stocks hedge funds are investing [\u2026]",
+   "title": "Sector Rotation Alert: 5 Reliable Dividend Stocks Hedge Funds Are Piling Into"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://www.pjstar.com/story/business/manufacturing/2026/12/15/caterpillar-wins-illinois-manufacturing-award/93235505007/",
-   "source": "Journal Star",
-   "summary": "\u201cWe\u2019re excited to honor Caterpillar as the 2026 Manufacturer of the Year in recognition of the company\u2019s vision, innovation and enduring investment throughout Illinois.\u201d",
-   "title": "Why Caterpillar won Illinois manufacturing award"
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stocks-climb-4-4-175823157.html",
+   "source": "GuruFocus.com",
+   "summary": "Barclays moves to Overweight from Equal Weight, arguing mining and construction now matter more than the AI power trade.",
+   "title": "Caterpillar Stocks Climb 4.4% After Barclays Upgrade Despite Target Cut to $625"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://www.trefis.com/stock/cat/articles/634861/can-caterpillar-stock-jump-50-2/2026-12-15",
-   "source": "Trefis",
-   "summary": "If you own Caterpillar or are thinking about buying it, you have a stock and a business going in opposite directions. The shares have lost about half their value since the end of June, while sales over the past year grew about 20%. Could the stock gain 50% over the next three years, to about $800, and what would have to go right.",
-   "title": "Can Caterpillar Stock Jump 50%?"
+   "date": "2026-12-16",
+   "link": "https://www.fool.com/investing/2026/12/16/cathie-wood-goes-bargain-hunting-3-stocks-she-just-bought/",
+   "source": "Motley Fool",
+   "summary": "Ark Invest's Tuesday shopping list included a chipmaker, a heavy-equipment giant, and a home-sharing platform. Here is what each might offer and what could go wrong.",
+   "title": "Cathie Wood Goes Bargain Hunting: 3 Stocks She Just Bought"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "d48f9cc535f3",
+  "by": "gemini",
+  "digest": "04bbfcc6660e",
   "items": [
    {
     "date": "2026-12-16",
-    "link": "https://stocktwits.com/news-articles/markets/equity/msft-googl-cat-mdlz-bac-schw-6-discounted-blue-chip-giants-for-2027/cN56CTQRaRi",
-    "plain": "",
-    "source": "Stocktwits",
-    "summary": "Morningstar cites wide competitive advantages, attractive valuations and earnings potential.",
+    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/?src=A00220&yptr=yahoo",
+    "plain": "The stock market went up after a drop the day before.",
+    "source": "Investor's Business Daily",
+    "summary": "The Dow Jones index rises after an inflation and AI-driven sell-off a day earlier. Crypto stocks are on the move.",
     "tag": "neutral",
-    "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
-    "why": ""
+    "title": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble",
+    "why": "General market movements do not directly change business operations."
    },
    {
-    "date": "2026-12-15",
-    "link": "https://www.tikr.com/blog/ge-vernova-lost-20-in-3-months-as-jpmorgan-calls-a-peak-its-backlog-is-still-growing?ref=yahoofinance&tlnk=yf-261215-cvg8cwr9",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysGE Vernova has lost 19. 6% in three months, less than Caterpillar and Vertiv, after JPMorgan downgraded it on \u201cpeaking Power orders and FCF.",
-    "tag": "bad",
-    "title": "GE Vernova Lost 20% in 3 Months as JPMorgan Calls a Peak. Its Backlog Is Still Growing",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-caterpillar-172300885.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "CAT, ASTE, HY and KMTUY are positioned to benefit from infrastructure spending, data center expansion and mining demand despite rising industry costs.",
+    "date": "2026-12-16",
+    "link": "https://www.barrons.com/articles/stock-movers-399fd6c0?siteid=yhoof2&yptr=yahoo",
+    "plain": "Many stocks connected to artificial intelligence went up on Wednesday.",
+    "source": "Barrons.com",
+    "summary": "Many AI-related stocks rise on Wednesday.",
     "tag": "neutral",
-    "title": "Zacks Industry Outlook Highlights Caterpillar, Astec Industries, Hyster-Yale and Komatsu",
-    "why": ""
+    "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
+    "why": "This describes general market activity rather than company actions."
    },
    {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-vs-komatsu-heavy-equipment-163900225.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "CAT's stronger earnings outlook and record backlog give it an edge, while KMTUY trades at a lower valuation.",
+    "date": "2026-12-16",
+    "link": "https://www.investors.com/news/ai-infrastructure-stocks-power-up-ge-vernova-bloom-energy-caterpillar/?src=A00220&yptr=yahoo",
+    "plain": "Stocks related to building artificial intelligence systems went up on Wednesday.",
+    "source": "Investor's Business Daily",
+    "summary": "Amid a broader artificial intelligence bounce, AI infrastructure stocks powered up Wednesday, led by GE Vernova and Bloom Energy.",
+    "tag": "neutral",
+    "title": "AI Infrastructure Stocks Power Up; GE Vernova, Bloom Energy Jump",
+    "why": "This is a general trend for a group of companies."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-rotation-alert-5-reliable-203634342.html",
+    "plain": "Big investment funds are moving money into different types of stocks after years of focusing on artificial intelligence.",
+    "source": "Insider Monkey",
+    "summary": "AI stocks have been the big story in the market over the past few years, and as a result, all the other investment areas have been largely ignored. The consumer staples and healthcare sectors in particular, which are well known for their dividend payments, have been sidelined. Find which healthcare stocks hedge funds are investing [\u2026]",
+    "tag": "neutral",
+    "title": "Sector Rotation Alert: 5 Reliable Dividend Stocks Hedge Funds Are Piling Into",
+    "why": "This discusses broad market trends instead of Caterpillar specifically."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stocks-climb-4-4-175823157.html",
+    "plain": "Barclays gave the company a higher rating, saying mining and construction are now more important than artificial intelligence power.",
+    "source": "GuruFocus.com",
+    "summary": "Barclays moves to Overweight from Equal Weight, arguing mining and construction now matter more than the AI power trade.",
     "tag": "good",
-    "title": "Caterpillar vs. Komatsu: Which Heavy Equipment Stock is the Better Buy?",
-    "why": ""
+    "title": "Caterpillar Stocks Climb 4.4% After Barclays Upgrade Despite Target Cut to $625",
+    "why": "A major financial firm expressed more confidence in the company's core markets."
    },
    {
-    "date": "2026-12-15",
-    "link": "https://www.pjstar.com/story/business/manufacturing/2026/12/15/caterpillar-wins-illinois-manufacturing-award/93235505007/",
-    "plain": "",
-    "source": "Journal Star",
-    "summary": "\u201cWe\u2019re excited to honor Caterpillar as the 2026 Manufacturer of the Year in recognition of the company\u2019s vision, innovation and enduring investment throughout Illinois.\u201d",
+    "date": "2026-12-16",
+    "link": "https://www.fool.com/investing/2026/12/16/cathie-wood-goes-bargain-hunting-3-stocks-she-just-bought/",
+    "plain": "An investment fund run by Cathie Wood recently bought shares of a heavy equipment giant.",
+    "source": "Motley Fool",
+    "summary": "Ark Invest's Tuesday shopping list included a chipmaker, a heavy-equipment giant, and a home-sharing platform. Here is what each might offer and what could go wrong.",
     "tag": "neutral",
-    "title": "Why Caterpillar won Illinois manufacturing award",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.trefis.com/stock/cat/articles/634861/can-caterpillar-stock-jump-50-2/2026-12-15",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "If you own Caterpillar or are thinking about buying it, you have a stock and a business going in opposite directions. The shares have lost about half their value since the end of June, while sales over the past year grew about 20%. Could the stock gain 50% over the next three years, to about $800, and what would have to go right.",
-    "tag": "good",
-    "title": "Can Caterpillar Stock Jump 50%?",
-    "why": ""
+    "title": "Cathie Wood Goes Bargain Hunting: 3 Stocks She Just Bought",
+    "why": "Buying shares on the open market is an investment action, not business operations."
    }
   ],
-  "overview": null
+  "overview": "Caterpillar received a positive rating upgrade from a financial firm as analysts highlight its mining and construction business."
  },
- "news_fetched": "2026-12-16",
+ "news_fetched": "2026-12-17",
  "profile": {
   "beta": 1.654,
   "city": "Irving",
   "country": "United States",
   "employees": 118000.0,
-  "forward_pe": 16.443567,
+  "forward_pe": 16.94543,
   "high_52w": 1073.46,
   "industry": "Farm & Heavy Construction Machinery",
   "long_name": "Caterpillar Inc.",
   "low_52w": 508.11,
-  "market_cap": 241838522368.0,
-  "pe": 20.741758,
+  "market_cap": 249219514368.0,
+  "pe": 21.526878,
   "profit_margin": 0.15212,
   "quote_type": "EQUITY",
   "revenue": 77772996608.0,

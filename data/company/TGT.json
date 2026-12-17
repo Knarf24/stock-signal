@@ -102,128 +102,128 @@
  },
  "news": [
   {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-play-costco-stock-q1-151400957.html",
+   "source": "Zacks",
+   "summary": "Costco stock slides despite strong Q1 results. Can membership growth, digital momentum and expansion offset premium valuation and near-term earnings pressures?",
+   "title": "How Investors Should Play Costco Stock After Its Q1 Earnings Report"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/technology/ai/articles/costcos-digital-sales-surge-19-150100492.html",
+   "source": "Zacks",
+   "summary": "Costco's digital sales climb 19.6% as stronger online traffic, expanded same-day delivery and AI-powered enhancements make shopping more convenient.",
+   "title": "Costco's Digital Sales Surge 19.6%: Can AI Sustain the Momentum?"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/expedia-thor-industries-highlighted-zacks-142700183.html",
+   "source": "Zacks",
+   "summary": "Expedia rides resilient travel demand, THOR struggles with weakening RV sales, while Target, Best Buy and Five Below target holiday spending.",
+   "title": "Expedia and THOR Industries have been highlighted as Zacks Bull and Bear of the Day"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-target-corporation-130005212.html",
+   "source": "Zacks",
+   "summary": "Zacks.com users have recently been watching Target (TGT) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
+   "title": "Investors Heavily Search Target Corporation (TGT): Here is What You Need to Know"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.tikr.com/blog/opinion-walmart-costco-and-starbucks-multiples-are-frankly-indefensible-per-ed-elson-who-falls-first?ref=yahoofinance&tlnk=yf-261216-95r692fm",
+   "source": "TIKR",
+   "summary": "Key TakeawaysEd Elson called the trailing multiples on Walmart, Costco and Starbucks indefensible, and he expects investors to move into bonds in 2027. Walmart\u2019s premium to its own history is the biggest of the three: 39x forward earnings against a five-year average of 30x, and Target grew comparable sales nearly twice as fast last quarter.",
+   "title": "Opinion: Walmart, Costco and Starbucks Multiples Are \u201cFrankly Indefensible,\u201d per Ed Elson. Who Falls First?"
+  },
+  {
    "date": "2026-12-15",
    "link": "https://www.thestreet.com/retail/dollar-general-cuts-1600-products-with-more-to-come",
    "source": "TheStreet",
    "summary": "The chain is betting that shoppers want low prices more than anything else.",
    "title": "Dollar General quietly made a major in-store change"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-strategies-drive-sales-growth-155100255.html",
-   "source": "Zacks",
-   "summary": "Target, Best Buy and Five Below step up holiday efforts with exclusive gifts, tech promotions and value deals as retailers chase record seasonal sales.",
-   "title": "Can Holiday Strategies Drive Sales Growth for TGT, BBY and FIVE?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/wmt-stock-15-5-3-132600466.html",
-   "source": "Zacks",
-   "summary": "Walmart's 15.5% stock rally reflects strong digital growth and improving profitability, but its premium valuation raises questions about further upside.",
-   "title": "WMT Stock Up 15.5% in 3 Months: How to Play It Ahead of 2027?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.trefis.com/stock/tgt/articles/634938/what-did-you-miss-before-target-stock-s-run/2026-12-15",
-   "source": "Trefis",
-   "summary": "If you watched Target stock climb over the past year without owning it, you may wonder whether you missed something obvious. From December 11, 2025 to December 14, 2026 it returned about 74% with dividends, while the S&P 500 returned about 2%. Over that time the retailer's sales started growing again after more than a year of declines. Very little of that could be read in Target's reports beforehand, but you can read it in them now.",
-   "title": "What Did You Miss Before Target Stock's Run?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.fool.com/investing/2026/12/15/how-much-income-10-000-in-target-stock-pays-each-year/",
-   "source": "Motley Fool",
-   "summary": "This retailer's dependable payout might matter more to income investors than its stunning 2026 rally.",
-   "title": "Here's How Much Income $10,000 in Target Stock Pays Each Year"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/target-shareholders-got-051046423.html",
-   "source": "Simply Wall St.",
-   "summary": "Isaac Mizrahi returning to Target as creative director at large, together with a fresh Hollister partnership to chase back to school budgets, gave the retailer a very different feel by mid 2026 than the cautious research notes pinned to it a year earlier. Holding Target over the past year would have returned 72.7%, including dividends. If you were deciding on 14 December 2025, what had to sound credible about margins, leadership and demand before any of this news hit the tape? If the move has...",
-   "title": "What Target Shareholders Got Right"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "5d6ac6028866",
+  "digest": "033c3d3a6ce6",
   "items": [
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-play-costco-stock-q1-151400957.html",
+    "plain": "Costco stock fell even after reporting strong first-quarter results, while facing questions about membership growth and online momentum.",
+    "source": "Zacks",
+    "summary": "Costco stock slides despite strong Q1 results. Can membership growth, digital momentum and expansion offset premium valuation and near-term earnings pressures?",
+    "tag": "mixed",
+    "title": "How Investors Should Play Costco Stock After Its Q1 Earnings Report",
+    "why": "Strong results help, but higher costs and high valuations create pressure."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/technology/ai/articles/costcos-digital-sales-surge-19-150100492.html",
+    "plain": "Costco grew its online sales by nearly twenty percent due to more website traffic and better delivery options.",
+    "source": "Zacks",
+    "summary": "Costco's digital sales climb 19.6% as stronger online traffic, expanded same-day delivery and AI-powered enhancements make shopping more convenient.",
+    "tag": "good",
+    "title": "Costco's Digital Sales Surge 19.6%: Can AI Sustain the Momentum?",
+    "why": "Higher online sales bring in more customer purchases."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/expedia-thor-industries-highlighted-zacks-142700183.html",
+    "plain": "Target, along with other retailers, is focusing heavily on capturing holiday shopping spending.",
+    "source": "Zacks",
+    "summary": "Expedia rides resilient travel demand, THOR struggles with weakening RV sales, while Target, Best Buy and Five Below target holiday spending.",
+    "tag": "good",
+    "title": "Expedia and THOR Industries have been highlighted as Zacks Bull and Bear of the Day",
+    "why": "Holiday shopping events usually bring in high customer spending."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-target-corporation-130005212.html",
+    "plain": "Online users have been searching for more information about Target lately.",
+    "source": "Zacks",
+    "summary": "Zacks.com users have recently been watching Target (TGT) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
+    "tag": "neutral",
+    "title": "Investors Heavily Search Target Corporation (TGT): Here is What You Need to Know",
+    "why": "Public interest does not directly change everyday business operations."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.tikr.com/blog/opinion-walmart-costco-and-starbucks-multiples-are-frankly-indefensible-per-ed-elson-who-falls-first?ref=yahoofinance&tlnk=yf-261216-95r692fm",
+    "plain": "An analyst noted that Target grew its comparable sales nearly twice as fast as Walmart last quarter.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysEd Elson called the trailing multiples on Walmart, Costco and Starbucks indefensible, and he expects investors to move into bonds in 2027. Walmart\u2019s premium to its own history is the biggest of the three: 39x forward earnings against a five-year average of 30x, and Target grew comparable sales nearly twice as fast last quarter.",
+    "tag": "good",
+    "title": "Opinion: Walmart, Costco and Starbucks Multiples Are \u201cFrankly Indefensible,\u201d per Ed Elson. Who Falls First?",
+    "why": "Faster sales growth shows strong customer demand compared to rivals."
+   },
    {
     "date": "2026-12-15",
     "link": "https://www.thestreet.com/retail/dollar-general-cuts-1600-products-with-more-to-come",
-    "plain": "Dollar General changed its stores to focus heavily on low prices.",
+    "plain": "Dollar General made a major in-store change to focus on low prices.",
     "source": "TheStreet",
     "summary": "The chain is betting that shoppers want low prices more than anything else.",
     "tag": "neutral",
     "title": "Dollar General quietly made a major in-store change",
-    "why": "This is about a competitor, not Target."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-strategies-drive-sales-growth-155100255.html",
-    "plain": "Target is pushing holiday sales with exclusive gifts, tech promotions, and value deals to chase record seasonal sales.",
-    "source": "Zacks",
-    "summary": "Target, Best Buy and Five Below step up holiday efforts with exclusive gifts, tech promotions and value deals as retailers chase record seasonal sales.",
-    "tag": "good",
-    "title": "Can Holiday Strategies Drive Sales Growth for TGT, BBY and FIVE?",
-    "why": "More sales help grow the business."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/wmt-stock-15-5-3-132600466.html",
-    "plain": "Walmart saw strong digital growth and improving profit.",
-    "source": "Zacks",
-    "summary": "Walmart's 15.5% stock rally reflects strong digital growth and improving profitability, but its premium valuation raises questions about further upside.",
-    "tag": "neutral",
-    "title": "WMT Stock Up 15.5% in 3 Months: How to Play It Ahead of 2027?",
-    "why": "This is about Walmart, a different company."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.trefis.com/stock/tgt/articles/634938/what-did-you-miss-before-target-stock-s-run/2026-12-15",
-    "plain": "Target's sales started growing again after more than a year of falling numbers.",
-    "source": "Trefis",
-    "summary": "If you watched Target stock climb over the past year without owning it, you may wonder whether you missed something obvious. From December 11, 2025 to December 14, 2026 it returned about 74% with dividends, while the S&P 500 returned about 2%. Over that time the retailer's sales started growing again after more than a year of declines. Very little of that could be read in Target's reports beforehand, but you can read it in them now.",
-    "tag": "good",
-    "title": "What Did You Miss Before Target Stock's Run?",
-    "why": "Growing sales mean healthier business operations."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.fool.com/investing/2026/12/15/how-much-income-10-000-in-target-stock-pays-each-year/",
-    "plain": "Target pays a dependable cash reward to its shareholders each year.",
-    "source": "Motley Fool",
-    "summary": "This retailer's dependable payout might matter more to income investors than its stunning 2026 rally.",
-    "tag": "good",
-    "title": "Here's How Much Income $10,000 in Target Stock Pays Each Year",
-    "why": "Shows steady financial health and cash flow."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/target-shareholders-got-051046423.html",
-    "plain": "Target brought back Isaac Mizrahi as creative director and partnered with Hollister to attract back-to-school shoppers.",
-    "source": "Simply Wall St.",
-    "summary": "Isaac Mizrahi returning to Target as creative director at large, together with a fresh Hollister partnership to chase back to school budgets, gave the retailer a very different feel by mid 2026 than the cautious research notes pinned to it a year earlier. Holding Target over the past year would have returned 72.7%, including dividends. If you were deciding on 14 December 2025, what had to sound credible about margins, leadership and demand before any of this news hit the tape? If the move has...",
-    "tag": "good",
-    "title": "What Target Shareholders Got Right",
-    "why": "New partnerships and designers attract more shoppers."
+    "why": "This news describes a competitor rather than Target."
    }
   ],
-  "overview": "Recent news highlights Target's holiday sales efforts, returning growth after past declines, and new creative partnerships to attract shoppers."
+  "overview": "Target is drawing attention from people searching for market news, and reports show the company grew its sales faster than some competitors last quarter."
  },
- "news_fetched": "2026-12-16",
+ "news_fetched": "2026-12-17",
  "profile": {
   "beta": 0.883,
   "city": "Minneapolis",
   "country": "United States",
   "employees": 400000.0,
-  "forward_pe": 16.239029,
+  "forward_pe": 16.62399,
   "high_52w": 180.86,
   "industry": "Discount Stores",
   "long_name": "Target Corporation",
   "low_52w": 93.77,
-  "market_cap": 71809433600.0,
-  "pe": 14.740706,
+  "market_cap": 73511739392.0,
+  "pe": 15.49332,
   "profit_margin": 0.04488,
   "quote_type": "EQUITY",
   "revenue": 109501997056.0,

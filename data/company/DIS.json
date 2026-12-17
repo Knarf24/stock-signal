@@ -23,6 +23,10 @@
   [
    "2026-06-30",
    0.75
+  ],
+  [
+   "2026-12-16",
+   1.0
   ]
  ],
  "explain": {
@@ -45,128 +49,128 @@
  },
  "news": [
   {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-falls-more-214505600.html",
+   "date": "2026-12-16",
+   "link": "https://www.wsj.com/business/media/abc-renews-jimmy-kimmel-late-night-deal-for-another-year-8ccbae5b?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "The comedian has been a critic and target of President Trump and his allies.",
+   "title": "ABC Renews Jimmy Kimmel Late Night Deal for Another Year"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://247wallst.com/investing/2026/12/16/bofa-sees-50-upside-in-disney-stock-with-a-street-high-195-target/",
+   "source": "24/7 Wall St.",
+   "summary": "Disney hit its highest price in over four years on the day BofA made its boldest call, yet the shares still slipped. The real test lies in what investors must believe about earnings, an extra week, and a looming blockbuster.",
+   "title": "BofA Sees 50% Upside in Disney Stock With a Street-High $195 Target"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.thestreet.com/entertainment/disneys-avengers-could-miss-one-record-on-a-1-billion-weekend",
+   "source": "TheStreet",
+   "summary": "\u201cDunesday\u201d is tracking to be one of the biggest moviegoing weekend ever. One number from 2019 may still be out of reach.",
+   "title": "Disney's Avengers could miss one record on a $1 billion weekend"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/vsnt-dis-better-value-stock-154003595.html",
    "source": "Zacks",
-   "summary": "The latest trading day saw Walt Disney (DIS) settling at $129.72, representing a -1.88% change from its previous close.",
-   "title": "Walt Disney (DIS) Falls More Steeply Than Broader Market: What Investors Need to Know"
+   "summary": "VSNT vs. DIS: Which Stock Is the Better Value Option?",
+   "title": "VSNT or DIS: Which Is the Better Value Stock Right Now?"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://www.investors.com/news/disney-stock-breakout-sp-500/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "Disney stock is up about 14% in 2026.",
-   "title": "Disney Stock In Profit-Taking Zone After Two Bull Calls On Wall Street"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-says-comcast-investors-miss-194413823.html",
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html",
    "source": "GuruFocus.com",
-   "summary": "Wall Street may be overlooking a lucrative entertainment business.",
-   "title": "JPMorgan Says Comcast Investors Miss the Bigger Story"
+   "summary": "Britain introduces television-style standards for major streaming platforms.",
+   "title": "Netflix, Amazon and Disney Face Tougher UK Streaming Rules"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/disney-stocks-edge-lower-bank-185102599.html",
-   "source": "GuruFocus.com",
-   "summary": "The bank added Disney to its US 1 best-ideas list, yet shares slipped after touching a 52-week high.",
-   "title": "Disney Stocks Edge Lower After Bank of America Lifts Target to $195"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.proactiveinvestors.com/companies/news/1103614/disney-trades-in-line-with-the-s-p-500-but-bofa-sees-room-for-more-1103614.html",
-   "source": "Proactive",
-   "summary": "Walt Disney Co (NYSE:DIS, XETRA:WDP)'s growing reliance on parks, cruises, and subscription streaming gives investors reason to value the company more like a premium consumer brand, Bank of America said. The bank added Disney to its US 1 List and raised its price target to $195 from $135,...",
-   "title": "Disney trades in line with the S&P 500, but BofA sees room for more"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-cheap-partnerships-180834891.html",
-   "source": "Simply Wall St.",
-   "summary": "Walt Disney (DIS) is back in focus after appointing Jennifer Prince as its first Head of Commercial Partnerships, a new role aimed at coordinating brand relationships across its media, streaming and Experiences operations. Recent trading has reflected a mix of profit taking and renewed interest in Walt Disney, with the share price at US$132.21 after an 11.13% 1 month share price return and a 24.23% 3 month share price return. The 1 year total shareholder return of 20.57% and 3 year total...",
-   "title": "Is Walt Disney (DIS) Cheap On Its New Partnerships Push?"
+   "date": "2026-12-16",
+   "link": "https://www.tikr.com/blog/disney-is-near-its-high-bank-of-america-sees-another-49?ref=yahoofinance&tlnk=yf-261216-76x9gq34",
+   "source": "TIKR",
+   "summary": "Key TakeawaysBank of America raised its Disney price target to $195 from $135 on Dec. 15, 50% above the share price, and added the stock to its list of best ideas.",
+   "title": "Disney Is Near Its High. Bank of America Sees Another 50%"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "7c1462de2a67",
+  "digest": "0b1a50939187",
   "items": [
    {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-falls-more-214505600.html",
-    "plain": "Disney share prices dropped by nearly two percent on the latest trading day.",
+    "date": "2026-12-16",
+    "link": "https://www.wsj.com/business/media/abc-renews-jimmy-kimmel-late-night-deal-for-another-year-8ccbae5b?siteid=yhoof2&yptr=yahoo",
+    "plain": "ABC signed Jimmy Kimmel to stay on for another year.",
+    "source": "The Wall Street Journal",
+    "summary": "The comedian has been a critic and target of President Trump and his allies.",
+    "tag": "good",
+    "title": "ABC Renews Jimmy Kimmel Late Night Deal for Another Year",
+    "why": "It keeps a popular late-night show on the network."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://247wallst.com/investing/2026/12/16/bofa-sees-50-upside-in-disney-stock-with-a-street-high-195-target/",
+    "plain": "A bank predicts Disney shares could rise high in value.",
+    "source": "24/7 Wall St.",
+    "summary": "Disney hit its highest price in over four years on the day BofA made its boldest call, yet the shares still slipped. The real test lies in what investors must believe about earnings, an extra week, and a looming blockbuster.",
+    "tag": "neutral",
+    "title": "BofA Sees 50% Upside in Disney Stock With a Street-High $195 Target",
+    "why": "Stock market predictions do not change daily business operations."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.thestreet.com/entertainment/disneys-avengers-could-miss-one-record-on-a-1-billion-weekend",
+    "plain": "Disney has a massive movie weekend coming, though one old record might stay safe.",
+    "source": "TheStreet",
+    "summary": "\u201cDunesday\u201d is tracking to be one of the biggest moviegoing weekend ever. One number from 2019 may still be out of reach.",
+    "tag": "good",
+    "title": "Disney's Avengers could miss one record on a $1 billion weekend",
+    "why": "Big ticket sales bring high revenue to the studio."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/vsnt-dis-better-value-stock-154003595.html",
+    "plain": "Financial writers compared Disney to another company to see which is a better purchase.",
     "source": "Zacks",
-    "summary": "The latest trading day saw Walt Disney (DIS) settling at $129.72, representing a -1.88% change from its previous close.",
+    "summary": "VSNT vs. DIS: Which Stock Is the Better Value Option?",
     "tag": "neutral",
-    "title": "Walt Disney (DIS) Falls More Steeply Than Broader Market: What Investors Need to Know",
-    "why": "Daily market price drops do not directly change day-to-day business operations."
+    "title": "VSNT or DIS: Which Is the Better Value Stock Right Now?",
+    "why": "Comparisons of stock value do not affect company operations."
    },
    {
-    "date": "2026-12-15",
-    "link": "https://www.investors.com/news/disney-stock-breakout-sp-500/?src=A00220&yptr=yahoo",
-    "plain": "Disney stock prices have risen about fourteen percent overall during the year.",
-    "source": "Investor's Business Daily",
-    "summary": "Disney stock is up about 14% in 2026.",
-    "tag": "neutral",
-    "title": "Disney Stock In Profit-Taking Zone After Two Bull Calls On Wall Street",
-    "why": "Stock price movements reflect market trading rather than business operations."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-says-comcast-investors-miss-194413823.html",
-    "plain": "Analysts note that Wall Street might be ignoring a profitable entertainment business.",
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html",
+    "plain": "The UK is bringing stricter television rules to streaming services like Disney.",
     "source": "GuruFocus.com",
-    "summary": "Wall Street may be overlooking a lucrative entertainment business.",
-    "tag": "good",
-    "title": "JPMorgan Says Comcast Investors Miss the Bigger Story",
-    "why": "Highlighting a profitable business can draw more attention to the company."
+    "summary": "Britain introduces television-style standards for major streaming platforms.",
+    "tag": "bad",
+    "title": "Netflix, Amazon and Disney Face Tougher UK Streaming Rules",
+    "why": "New regulations can increase compliance costs and limit content."
    },
    {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/disney-stocks-edge-lower-bank-185102599.html",
-    "plain": "A major bank raised its expected price for Disney shares and added the company to its top ideas list, while shares dipped slightly.",
-    "source": "GuruFocus.com",
-    "summary": "The bank added Disney to its US 1 best-ideas list, yet shares slipped after touching a 52-week high.",
+    "date": "2026-12-16",
+    "link": "https://www.tikr.com/blog/disney-is-near-its-high-bank-of-america-sees-another-49?ref=yahoofinance&tlnk=yf-261216-76x9gq34",
+    "plain": "Bank of America raised its expected price for Disney shares.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysBank of America raised its Disney price target to $195 from $135 on Dec. 15, 50% above the share price, and added the stock to its list of best ideas.",
     "tag": "neutral",
-    "title": "Disney Stocks Edge Lower After Bank of America Lifts Target to $195",
-    "why": "Bank share price targets are market opinions and do not alter business operations."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.proactiveinvestors.com/companies/news/1103614/disney-trades-in-line-with-the-s-p-500-but-bofa-sees-room-for-more-1103614.html",
-    "plain": "Bank of America says Disney relies more on theme parks, cruises, and streaming, making it look like a top consumer brand.",
-    "source": "Proactive",
-    "summary": "Walt Disney Co (NYSE:DIS, XETRA:WDP)'s growing reliance on parks, cruises, and subscription streaming gives investors reason to value the company more like a premium consumer brand, Bank of America said. The bank added Disney to its US 1 List and raised its price target to $195 from $135,...",
-    "tag": "good",
-    "title": "Disney trades in line with the S&P 500, but BofA sees room for more",
-    "why": "Strong performance in parks, cruises, and streaming brings steady revenue."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-cheap-partnerships-180834891.html",
-    "plain": "Disney named Jennifer Prince as its first Head of Commercial Partnerships to connect brand relationships across media and streaming.",
-    "source": "Simply Wall St.",
-    "summary": "Walt Disney (DIS) is back in focus after appointing Jennifer Prince as its first Head of Commercial Partnerships, a new role aimed at coordinating brand relationships across its media, streaming and Experiences operations. Recent trading has reflected a mix of profit taking and renewed interest in Walt Disney, with the share price at US$132.21 after an 11.13% 1 month share price return and a 24.23% 3 month share price return. The 1 year total shareholder return of 20.57% and 3 year total...",
-    "tag": "good",
-    "title": "Is Walt Disney (DIS) Cheap On Its New Partnerships Push?",
-    "why": "New leadership helps coordinate brand relationships and business growth."
+    "title": "Disney Is Near Its High. Bank of America Sees Another 50%",
+    "why": "Analyst price updates do not change the underlying business."
    }
   ],
-  "overview": "Recent news covers Disney's daily share price changes, new partnerships, and strong support from major banks highlighting its theme parks, cruises, and streaming services."
+  "overview": "Disney is keeping its late-night host for another year, facing new streaming rules in the UK, and earning strong box office and analyst projections."
  },
- "news_fetched": "2026-12-16",
+ "news_fetched": "2026-12-17",
  "profile": {
   "beta": 1.353,
   "city": "Burbank",
   "country": "United States",
   "employees": 180180.0,
-  "forward_pe": 15.1150055,
-  "high_52w": 134.33,
+  "forward_pe": 14.709515,
+  "high_52w": 134.39,
   "industry": "Entertainment",
   "long_name": "The Walt Disney Company",
   "low_52w": 92.19,
-  "market_cap": 221565616128.0,
-  "pe": 23.040852,
+  "market_cap": 215621664768.0,
+  "pe": 22.869564,
   "profit_margin": 0.09672,
   "quote_type": "EQUITY",
   "revenue": 102343999488.0,

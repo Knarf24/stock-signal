@@ -102,127 +102,127 @@
  "news": [
   {
    "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-074600200.html",
-   "source": "Zacks",
-   "summary": "GIS and NKE face a crucial earnings test on Dec. 17 as investors seek turnaround signs amid weak demand, profitability pressures and steep stock declines.",
-   "title": "Zacks Investment Ideas feature highlights: General Mills, Nike, Adidas, Deckers Outdoor and On"
+   "link": "https://finance.yahoo.com/video/nvidia-sheds-51-of-market-cap-anthropics-massive-cash-burn-estimates-150752147.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi discusses the breaking news on Apple and Micron's $8.5 billion memory deal, then lays out why Nvidia's $3 trillion wipeout may be a value trap. Sozzi puts Fed Chairman Kevin Warsh on his Wall of Underperformers and flags the massive cash burn buried in Wall Street's glowing reports on Anthropic (ANT). \n\nTech legend John Chambers joins with his 2027 predictions, including why half of AI's boats could sink.",
+   "title": "Nvidia sheds 51% of market cap, Anthropic's massive cash burn estimates"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/options/articles/nike-q2-earnings-preview-options-194202559.html",
-   "source": "TipRanks",
-   "summary": "Nike (NKE) will announce its fiscal second-quarter results on December 17. Shares of the athleisure apparel company have plunged about 46% year-to-date due to declining sales, guidance cuts, and intense competition. Wall Street analysts are cautious on NKE stock due to ongoing challenges. According to TipRanks Options Trading Tool, options traders are pricing in an 8.29% move in either direction in NKE stock in reaction to Q2 FY27 earnings. Importantly, an options-implied move measures the expec",
-   "title": "Nike Q2 Earnings Preview: Options Traders Expect an 8.29% Move in NKE Stock"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/general-mills-nike-stock-rebound-190200238.html",
-   "source": "Zacks",
-   "summary": "Wall Street will be watching General Mills and Nike closely on Thursday, Dec. 17, hoping their fiscal Q2 results offer signs of a turnaround.",
-   "title": "Can General Mills or Nike Stock Rebound as Q2 Earnings Approach?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nike-fiscal-second-quarter-results-190028249.html",
-   "source": "MT Newswires",
-   "summary": "Nike's (NKE) fiscal second-quarter results could fall short of Wall Street's expectations amid ongoi",
-   "title": "Nike Fiscal Second-Quarter Results Could Miss Street Views, Oppenheimer Says"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.proactiveinvestors.com/companies/news/1103615/nike-set-for-earnings-beat-as-jefferies-sees-turnaround-gaining-traction-1103615.html",
-   "source": "Proactive",
-   "summary": "Nike Inc (NYSE:NKE, XETRA:NKE) fiscal second-quarter earnings will beat Wall Street\u2019s estimate by $0.05 a share, Jefferies forecasts, with margins contributing to the expected beat. The broker projects earnings of $0.44 a share on revenue of $11.4 billion, compared with consensus estimates of...",
-   "title": "Nike set for earnings beat as Jefferies sees turnaround gaining traction"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.thestreet.com/investing/anthropic-in-coreweave-out-nasdaq-100",
+   "date": "2026-12-16",
+   "link": "https://www.thestreet.com/investing/stocks/nke-nike-oppenheimer-expects-nikes-q2-results-to-be-soft-but-in-line",
    "source": "TheStreet",
-   "summary": "Anthropic\u2019s arrival comes with a buyer that has no choice. The neocloud\u2019s exit carries a warning for anyone chasing data center stocks.",
-   "title": "Anthropic gets an elite club seat the day CoreWeave loses one"
+   "summary": "Wall Street braces for Nike\u2019s 11% revenue decline ahead of Dec. 17 report.",
+   "title": "Nike investors get a sobering preview ahead of key earnings"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-earnings-trading-risks-acn-210644612.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- Five notable US reports land before the open on Thursday, Dec 17, 2026. Micron and Nike report after the close, so they fall outside a premarket plan. Prices below are as of Dec 16, 3:16 PM EST. Consensus figures come from the earnings calendar.",
+   "title": "Premarket earnings trading risks for ACN, KMX, GIS, FDS and CTAS"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.trefis.com/stock/nke/articles/635146/nike-stock-down-47-tax-loss-or-january-bounce/2026-12-16",
+   "source": "Trefis",
+   "summary": "For questions about this article or underlying research, email help@trefis.com.",
+   "title": "Nike Stock Down 47%: Tax Loss Or January Bounce?"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.trefis.com/stock/nke/articles/634319/nike-stock-at-34-buy-or-sell-on-china-s-13/2026-12-16",
+   "source": "Trefis",
+   "summary": "For questions about this article or underlying research, email help@trefis.com.",
+   "title": "Nike Stock At $34: Buy Or Sell On China's 13%?"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nke-better-value-stock-now-154003268.html",
+   "source": "Zacks",
+   "summary": "WWW vs. NKE: Which Stock Is the Better Value Option?",
+   "title": "WWW or NKE: Which Is the Better Value Stock Right Now?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "b1d536ac7a69",
+  "digest": "6029c892e150",
   "items": [
    {
     "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-074600200.html",
-    "plain": "Nike faces an important earnings report on December 17 while dealing with weak demand and falling profits.",
-    "source": "Zacks",
-    "summary": "GIS and NKE face a crucial earnings test on Dec. 17 as investors seek turnaround signs amid weak demand, profitability pressures and steep stock declines.",
-    "tag": "bad",
-    "title": "Zacks Investment Ideas feature highlights: General Mills, Nike, Adidas, Deckers Outdoor and On",
-    "why": "Weak demand and profitability pressures hurt business growth."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/options/articles/nike-q2-earnings-preview-options-194202559.html",
-    "plain": "Nike is reporting its quarterly results on December 17 following a steep drop in sales and tough competition.",
-    "source": "TipRanks",
-    "summary": "Nike (NKE) will announce its fiscal second-quarter results on December 17. Shares of the athleisure apparel company have plunged about 46% year-to-date due to declining sales, guidance cuts, and intense competition. Wall Street analysts are cautious on NKE stock due to ongoing challenges. According to TipRanks Options Trading Tool, options traders are pricing in an 8.29% move in either direction in NKE stock in reaction to Q2 FY27 earnings. Importantly, an options-implied move measures the expec",
-    "tag": "bad",
-    "title": "Nike Q2 Earnings Preview: Options Traders Expect an 8.29% Move in NKE Stock",
-    "why": "Declining sales and tough competition hurt the company."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/general-mills-nike-stock-rebound-190200238.html",
-    "plain": "Analysts are watching Nike's upcoming quarterly results closely to see if the business is improving.",
-    "source": "Zacks",
-    "summary": "Wall Street will be watching General Mills and Nike closely on Thursday, Dec. 17, hoping their fiscal Q2 results offer signs of a turnaround.",
+    "link": "https://finance.yahoo.com/video/nvidia-sheds-51-of-market-cap-anthropics-massive-cash-burn-estimates-150752147.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi discusses the breaking news on Apple and Micron's $8.5 billion memory deal, then lays out why Nvidia's $3 trillion wipeout may be a value trap. Sozzi puts Fed Chairman Kevin Warsh on his Wall of Underperformers and flags the massive cash burn buried in Wall Street's glowing reports on Anthropic (ANT). \n\nTech legend John Chambers joins with his 2027 predictions, including why half of AI's boats could sink.",
     "tag": "neutral",
-    "title": "Can General Mills or Nike Stock Rebound as Q2 Earnings Approach?",
-    "why": "Watching for changes does not change business operations."
+    "title": "Nvidia sheds 51% of market cap, Anthropic's massive cash burn estimates",
+    "why": ""
    },
    {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nike-fiscal-second-quarter-results-190028249.html",
-    "plain": "Financial analysts warn that Nike's upcoming quarterly results might fall below expectations.",
-    "source": "MT Newswires",
-    "summary": "Nike's (NKE) fiscal second-quarter results could fall short of Wall Street's expectations amid ongoi",
-    "tag": "bad",
-    "title": "Nike Fiscal Second-Quarter Results Could Miss Street Views, Oppenheimer Says",
-    "why": "Falling short of expectations shows weaker business performance."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.proactiveinvestors.com/companies/news/1103615/nike-set-for-earnings-beat-as-jefferies-sees-turnaround-gaining-traction-1103615.html",
-    "plain": "An investment firm forecasts that Nike will beat profit expectations due to its profit margins.",
-    "source": "Proactive",
-    "summary": "Nike Inc (NYSE:NKE, XETRA:NKE) fiscal second-quarter earnings will beat Wall Street\u2019s estimate by $0.05 a share, Jefferies forecasts, with margins contributing to the expected beat. The broker projects earnings of $0.44 a share on revenue of $11.4 billion, compared with consensus estimates of...",
-    "tag": "good",
-    "title": "Nike set for earnings beat as Jefferies sees turnaround gaining traction",
-    "why": "Higher profits than expected show a stronger business."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.thestreet.com/investing/anthropic-in-coreweave-out-nasdaq-100",
-    "plain": "Tech companies Anthropic and CoreWeave made changes regarding data center clubs.",
+    "date": "2026-12-16",
+    "link": "https://www.thestreet.com/investing/stocks/nke-nike-oppenheimer-expects-nikes-q2-results-to-be-soft-but-in-line",
+    "plain": "Wall Street expects Nike's revenue to drop by 11 percent ahead of its upcoming earnings report.",
     "source": "TheStreet",
-    "summary": "Anthropic\u2019s arrival comes with a buyer that has no choice. The neocloud\u2019s exit carries a warning for anyone chasing data center stocks.",
+    "summary": "Wall Street braces for Nike\u2019s 11% revenue decline ahead of Dec. 17 report.",
+    "tag": "bad",
+    "title": "Nike investors get a sobering preview ahead of key earnings",
+    "why": "Lower revenue means the company is making less money from sales."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-earnings-trading-risks-acn-210644612.html",
+    "plain": "",
+    "source": "Investing.com",
+    "summary": "Investing.com -- Five notable US reports land before the open on Thursday, Dec 17, 2026. Micron and Nike report after the close, so they fall outside a premarket plan. Prices below are as of Dec 16, 3:16 PM EST. Consensus figures come from the earnings calendar.",
     "tag": "neutral",
-    "title": "Anthropic gets an elite club seat the day CoreWeave loses one",
-    "why": "This news is about technology companies, not Nike."
+    "title": "Premarket earnings trading risks for ACN, KMX, GIS, FDS and CTAS",
+    "why": ""
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.trefis.com/stock/nke/articles/635146/nike-stock-down-47-tax-loss-or-january-bounce/2026-12-16",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "For questions about this article or underlying research, email help@trefis.com.",
+    "tag": "bad",
+    "title": "Nike Stock Down 47%: Tax Loss Or January Bounce?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.trefis.com/stock/nke/articles/634319/nike-stock-at-34-buy-or-sell-on-china-s-13/2026-12-16",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "For questions about this article or underlying research, email help@trefis.com.",
+    "tag": "neutral",
+    "title": "Nike Stock At $34: Buy Or Sell On China's 13%?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nke-better-value-stock-now-154003268.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "WWW vs. NKE: Which Stock Is the Better Value Option?",
+    "tag": "neutral",
+    "title": "WWW or NKE: Which Is the Better Value Stock Right Now?",
+    "why": ""
    }
   ],
-  "overview": "Nike is facing weak demand and declining sales as it prepares to report its latest financial results."
+  "overview": "Recent news shows Nike facing an expected drop in sales before its earnings report, while financial writers discuss its stock price and how it compares to other companies."
  },
- "news_fetched": "2026-12-16",
+ "news_fetched": "2026-12-17",
  "profile": {
   "beta": 1.031,
   "city": "Beaverton",
   "country": "United States",
   "employees": 73000.0,
-  "forward_pe": 24.66955,
+  "forward_pe": 24.51628,
   "high_52w": 68.49,
   "industry": "Footwear & Accessories",
   "long_name": "NIKE, Inc.",
   "low_52w": 31.97,
-  "market_cap": 50203435008.0,
-  "pe": 16.25,
+  "market_cap": 49891524608.0,
+  "pe": 16.149038,
   "profit_margin": 0.0674,
   "quote_type": "EQUITY",
   "revenue": 45890998272.0,

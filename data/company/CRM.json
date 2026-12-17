@@ -65,128 +65,128 @@
  },
  "news": [
   {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/technology/ai/articles/marc-benioff-says-ai-taking-233008123.html",
-   "source": "Benzinga",
-   "summary": "Quick Read Salesforce customers are spending more on AI-powered services and upgrading to premium software to improve employee productivity. Despite raising its full-year revenue forecast, Salesforce anticipates slower quarterly growth as a stronger U.S. dollar weighs on its outlook. Sponsored:...",
-   "title": "Marc Benioff Says AI Is Taking Off at Salesforce. So Why Is Revenue Growth About to Slow?"
+   "date": "2026-12-17",
+   "link": "https://stocktwits.com/news-articles/markets/equity/meta-reportedly-plans-to-set-monthly-ai-limits-to-curb-compute-costs/cNdTxZIRac2",
+   "source": "Stocktwits",
+   "summary": "Meta plans to enforce role-based monthly AI token allowances for full-time workers starting in January to control internal spending after surging usage, The Information reported.",
+   "title": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23",
-   "source": "TIKR",
-   "summary": "Key TakeawaysAI scientist Gary Marcus said on CNBC\u2019s Fast Money that AI spending has risen about 1,000x in recent years, while the productivity gain is \u201cbasically none. \u201dMicrosoft\u2019s capital expenditures nearly quintupled to $116 billion in fiscal 2026, and Alphabet and Meta each guide to well over $100 billion this year.",
-   "title": "AI\u2019s Productivity Gain Is \u201cBasically None\u201d After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong"
+   "date": "2026-12-16",
+   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "The Dow Jones index rises after an inflation and AI-driven sell-off a day earlier. Crypto stocks are on the move.",
+   "title": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-ties-google-cloud-191019171.html",
+   "date": "2026-12-16",
+   "link": "https://www.barrons.com/articles/salesforce-stock-sell-ai-software-55c5694e?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "KeyBanc downgrades Salesforce as more businesses look to cut spending on traditional software.",
+   "title": "Salesforce\u2019s AI Push Could Hurt the Business That Built It"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.barrons.com/articles/oracle-stock-price-technical-analysis-53a456fc?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "The worst of Oracle\u2019s stock decline could be behind it.",
+   "title": "Has Oracle Stock Finally Hit Bottom? What the Charts Tell Us."
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://www.trefis.com/stock/nke/articles/635146/nike-stock-down-47-tax-loss-or-january-bounce/2026-12-16",
+   "source": "Trefis",
+   "summary": "For questions about this article or underlying research, email help@trefis.com.",
+   "title": "Nike Stock Down 47%: Tax Loss Or January Bounce?"
+  },
+  {
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-fair-value-160752323.html",
    "source": "Simply Wall St.",
-   "summary": "Salesforce (CRM) just deepened its ties with Google Cloud through Geminiforce, plugging Salesforce, Slack and Tableau directly into Google\u2019s Gemini agent, a move that could matter for how investors view Salesforce\u2019s role in AI. That context lands in a tricky moment for Salesforce shareholders. The share price is around US$164.50 and has fallen about 24% over the past month and roughly 36% year to date. Meanwhile, the 1-year total shareholder return is down about 35%, signalling pressure on...",
-   "title": "Salesforce (CRM) Ties Up With Google Cloud As Its AI Narrative Tests Value"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/technology/ai/articles/hubspot-makes-radical-ai-move-183207827.html",
-   "source": "GuruFocus.com",
-   "summary": "The software giant is rewriting its longstanding business playbook.",
-   "title": "HubSpot Makes Radical AI Move as Growth Concerns Mount"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ai-top-11-stock-picks-144459362.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- These are data-driven candidates from a live screen, not forecasts or buy recommendations. Each sector is ranked by InvestingPro Fair Value upside, with analyst target upside above 5\u201310% and a minimum market cap required. Screener values are snapshots and may lag live prices.",
-   "title": "What are AI\u2019s top 11 stock picks across every U.S. sector for 2027?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/servicenows-contract-backlog-grows-sustain-143900863.html",
-   "source": "Zacks",
-   "summary": "NOW's growing contract backlog and larger enterprise deals strengthen revenue visibility, even as near-term backlog growth is expected to slow.",
-   "title": "ServiceNow's Contract Backlog Grows: Can It Sustain Revenue Growth?"
+   "summary": "Salesforce has just seen its assessed fair value reset from US$281.23 to US$249.08, a change that puts fresh attention on how analysts are thinking about the stock. That move lines up with a split narrative, with bullish voices pointing to data and AI opportunities, while more cautious analysts highlight softer guidance, acquisition risk and questions around long run growth. In the sections that follow, you will see how these shifting views come together and what to watch as the Salesforce...",
+   "title": "Salesforce (CRM) Stock Fair Value Falls As Soft Guidance And M And A Risks Weigh"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "d4a7af1d91e7",
+  "digest": "47ac164549ce",
   "items": [
    {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/technology/ai/articles/marc-benioff-says-ai-taking-233008123.html",
-    "plain": "Salesforce customers are buying more artificial intelligence tools, but overall revenue growth is expected to slow down.",
-    "source": "Benzinga",
-    "summary": "Quick Read Salesforce customers are spending more on AI-powered services and upgrading to premium software to improve employee productivity. Despite raising its full-year revenue forecast, Salesforce anticipates slower quarterly growth as a stronger U.S. dollar weighs on its outlook. Sponsored:...",
-    "tag": "mixed",
-    "title": "Marc Benioff Says AI Is Taking Off at Salesforce. So Why Is Revenue Growth About to Slow?",
-    "why": "AI sales are up, but total growth is slowing."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysAI scientist Gary Marcus said on CNBC\u2019s Fast Money that AI spending has risen about 1,000x in recent years, while the productivity gain is \u201cbasically none. \u201dMicrosoft\u2019s capital expenditures nearly quintupled to $116 billion in fiscal 2026, and Alphabet and Meta each guide to well over $100 billion this year.",
-    "tag": "good",
-    "title": "AI\u2019s Productivity Gain Is \u201cBasically None\u201d After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-ties-google-cloud-191019171.html",
-    "plain": "Salesforce connected its software products directly to Google Cloud and the Gemini artificial intelligence agent.",
-    "source": "Simply Wall St.",
-    "summary": "Salesforce (CRM) just deepened its ties with Google Cloud through Geminiforce, plugging Salesforce, Slack and Tableau directly into Google\u2019s Gemini agent, a move that could matter for how investors view Salesforce\u2019s role in AI. That context lands in a tricky moment for Salesforce shareholders. The share price is around US$164.50 and has fallen about 24% over the past month and roughly 36% year to date. Meanwhile, the 1-year total shareholder return is down about 35%, signalling pressure on...",
-    "tag": "good",
-    "title": "Salesforce (CRM) Ties Up With Google Cloud As Its AI Narrative Tests Value",
-    "why": "It improves the artificial intelligence features offered to users."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/technology/ai/articles/hubspot-makes-radical-ai-move-183207827.html",
-    "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "The software giant is rewriting its longstanding business playbook.",
-    "tag": "good",
-    "title": "HubSpot Makes Radical AI Move as Growth Concerns Mount",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ai-top-11-stock-picks-144459362.html",
-    "plain": "",
-    "source": "Investing.com",
-    "summary": "Investing.com -- These are data-driven candidates from a live screen, not forecasts or buy recommendations. Each sector is ranked by InvestingPro Fair Value upside, with analyst target upside above 5\u201310% and a minimum market cap required. Screener values are snapshots and may lag live prices.",
+    "date": "2026-12-17",
+    "link": "https://stocktwits.com/news-articles/markets/equity/meta-reportedly-plans-to-set-monthly-ai-limits-to-curb-compute-costs/cNdTxZIRac2",
+    "plain": "Meta plans to limit artificial intelligence use for workers to control spending.",
+    "source": "Stocktwits",
+    "summary": "Meta plans to enforce role-based monthly AI token allowances for full-time workers starting in January to control internal spending after surging usage, The Information reported.",
     "tag": "neutral",
-    "title": "What are AI\u2019s top 11 stock picks across every U.S. sector for 2027?",
-    "why": ""
+    "title": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs",
+    "why": "This is about Meta spending control, not Salesforce."
    },
    {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/servicenows-contract-backlog-grows-sustain-143900863.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "NOW's growing contract backlog and larger enterprise deals strengthen revenue visibility, even as near-term backlog growth is expected to slow.",
-    "tag": "good",
-    "title": "ServiceNow's Contract Backlog Grows: Can It Sustain Revenue Growth?",
-    "why": ""
+    "date": "2026-12-16",
+    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/?src=A00220&yptr=yahoo",
+    "plain": "The stock market index rises after a previous sell-off, while crypto stocks move.",
+    "source": "Investor's Business Daily",
+    "summary": "The Dow Jones index rises after an inflation and AI-driven sell-off a day earlier. Crypto stocks are on the move.",
+    "tag": "neutral",
+    "title": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble",
+    "why": "This is general stock market news, not Salesforce."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.barrons.com/articles/salesforce-stock-sell-ai-software-55c5694e?siteid=yhoof2&yptr=yahoo",
+    "plain": "Experts lowered their rating on Salesforce because companies might spend less on older software types.",
+    "source": "Barrons.com",
+    "summary": "KeyBanc downgrades Salesforce as more businesses look to cut spending on traditional software.",
+    "tag": "bad",
+    "title": "Salesforce\u2019s AI Push Could Hurt the Business That Built It",
+    "why": "Lower spending on traditional software hurts Salesforce sales."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.barrons.com/articles/oracle-stock-price-technical-analysis-53a456fc?siteid=yhoof2&yptr=yahoo",
+    "plain": "Charts suggest the worst of the stock decline for Oracle might be over.",
+    "source": "Barrons.com",
+    "summary": "The worst of Oracle\u2019s stock decline could be behind it.",
+    "tag": "neutral",
+    "title": "Has Oracle Stock Finally Hit Bottom? What the Charts Tell Us.",
+    "why": "This is about Oracle, not Salesforce."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.trefis.com/stock/nke/articles/635146/nike-stock-down-47-tax-loss-or-january-bounce/2026-12-16",
+    "plain": "Nike stock is down forty seven percent, raising questions about tax loss selling or a rebound.",
+    "source": "Trefis",
+    "summary": "For questions about this article or underlying research, email help@trefis.com.",
+    "tag": "neutral",
+    "title": "Nike Stock Down 47%: Tax Loss Or January Bounce?",
+    "why": "This is about Nike, not Salesforce."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-fair-value-160752323.html",
+    "plain": "Analysts lowered their estimated value for Salesforce due to weaker forecasts and buyout risks, while others remain positive about artificial intelligence.",
+    "source": "Simply Wall St.",
+    "summary": "Salesforce has just seen its assessed fair value reset from US$281.23 to US$249.08, a change that puts fresh attention on how analysts are thinking about the stock. That move lines up with a split narrative, with bullish voices pointing to data and AI opportunities, while more cautious analysts highlight softer guidance, acquisition risk and questions around long run growth. In the sections that follow, you will see how these shifting views come together and what to watch as the Salesforce...",
+    "tag": "mixed",
+    "title": "Salesforce (CRM) Stock Fair Value Falls As Soft Guidance And M And A Risks Weigh",
+    "why": "Weaker forecasts hurt the business, but artificial intelligence offers new opportunities."
    }
   ],
-  "overview": "Salesforce is growing its artificial intelligence services and partnering with Google Cloud, but faces slower revenue growth due to currency changes."
+  "overview": "Salesforce faces new questions as experts lower its estimated value and warn that its new artificial intelligence tools might hurt traditional software sales."
  },
- "news_fetched": "2026-12-16",
+ "news_fetched": "2026-12-17",
  "profile": {
   "beta": 1.271,
   "city": "San Francisco",
   "country": "United States",
   "employees": 83334.0,
-  "forward_pe": 10.006397,
+  "forward_pe": 9.737449,
   "high_52w": 269.11,
   "industry": "Software - Application",
   "long_name": "Salesforce, Inc.",
   "low_52w": 146.32,
-  "market_cap": 128235601920.0,
-  "pe": 14.358289,
+  "market_cap": 124788924416.0,
+  "pe": 13.972371,
   "profit_margin": 0.21209998,
   "quote_type": "EQUITY",
   "revenue": 45309001728.0,

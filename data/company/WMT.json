@@ -102,127 +102,127 @@
  "news": [
   {
    "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/walmarts-myntra-wins-court-relief-090101385.html",
-   "source": "GuruFocus.com",
-   "summary": "An Indian court temporarily halts proceedings over alleged violations of foreign investment rules.",
-   "title": "Walmart's Myntra Wins Court Relief in $535 Million India Case"
+   "link": "https://finance.yahoo.com/markets/article/flower-foods-recalls-36-bread-brands-affecting-walmarts-private-label-daves-killer-bread-160723670.html",
+   "source": "Yahoo Finance",
+   "summary": "Flower Foods (FLO), which manufactures Dave's Killer Bread and Walmart's (WMT) Great Value private-label bread, recalled 36 products sold in 12 states.",
+   "title": "Flower Foods recalls 36 bread brands, affecting Walmart's private label, Dave's Killer Bread"
   },
   {
    "date": "2026-12-16",
-   "link": "https://www.fool.com/investing/2026/12/15/wealthy-shoppers-are-trading-down-these-3-discount-retailers-are-cashing-in/",
-   "source": "Motley Fool",
-   "summary": "Walmart, TJX, and BJ's are each turning a one-time bargain hunt into a habit, and I think one of them has the best shot at keeping those shoppers through 2027.",
-   "title": "Wealthy Shoppers Are Trading Down. These 3 Discount Retailers Are Cashing In."
+   "link": "https://www.trefis.com/stock/spy/articles/631251/jobless-claims-went-from-208-000-to-6-1-million-in-4-weeks-what-would-a-bioterror-attack-d/2026-12-16",
+   "source": "Trefis",
+   "summary": "The series: AI and America\u2019s jobs, the 2030 map, and every marker, live, on the Jobs Tracker.",
+   "title": "Jobless Claims Went From 208,000 To 6.1 Million In 4 Weeks. What Would A Bioterror Attack Do?"
   },
   {
    "date": "2026-12-16",
-   "link": "https://www.thestreet.com/retail/walmart-plus-is-it-worth-it-heres-what-i-think",
-   "source": "TheStreet",
-   "summary": "Walmart\u2019s membership program has some key benefits, but some areas need to be improved.",
-   "title": "I finally tried Walmart+, and here\u2019s what I think"
+   "link": "https://www.marketbeat.com/articles/market-bottom-by-christmas-the-fed-oracle-and-cybersecurity-stocks-hold-the-clues/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "source": "MarketBeat",
+   "summary": "Marc Chaikin sees a market bottom taking shape before Christmas, citing a 2018-style Fed setup, nosebleed Costco and Walmart multiples and cybersecurity demand.",
+   "title": "Will the Market Bottom by Christmas\u2014or Is Another Wave of Selling Ahead?"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-premium-price-tag-225320310.html",
-   "source": "Insider Monkey",
-   "summary": "Costco Wholesale Corporation (NASDAQ:COST) closed at $1011 on December 15, 2026. The stock is up 17.3% this year. The S&P 500 ETF (SPY) is up 1% over the same stretch. Costco\u2019s strong performance and premium multiple is probably why Michael Burry is shorting it (and these other 9 stocks). Bull Case The retail king carried [\u2026]",
-   "title": "Is Costco (COST)\u2019s Premium Price Tag Still Worth Paying?"
+   "date": "2026-12-16",
+   "link": "https://www.retaildive.com/news/walmart-completes-twenty-five-rapid-store-remodels-2026/886026/",
+   "source": "Retail Dive",
+   "summary": "The company's quick-turn remodel pilot for Neighborhood Markets, which features LED lighting and expanded aisles, was first announced in March.",
+   "title": "Walmart completes over 25 rapid store remodels"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://www.barrons.com/articles/albertsons-stock-grocery-prices-problem-93d20acb?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "The grocery chain plans to unveil a more comprehensive turnaround strategy and updated financial targets when it reports fourth-quarter earnings in the spring.",
-   "title": "How Higher Grocery Prices Sent Albertson\u2019s Stock to Fresh Lows"
+   "date": "2026-12-16",
+   "link": "https://www.tikr.com/blog/symbotic-is-58-below-its-january-high-a-director-who-joined-in-august-just-bought-3-2-million-of-stock?ref=yahoofinance&tlnk=yf-261216-vhxfj8vf",
+   "source": "TIKR",
+   "summary": "Key TakeawaysSymbotic director Steve Pagliuca bought 100,000 shares for $3. 2 million on Dec.",
+   "title": "Symbotic Is 57% Below Its January High. A Director Who Joined in August Just Bought $3.2 Million of Stock"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://www.investors.com/news/5-dow-jones-stocks-flash-warning-as-nvidia-hits-new-low/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "Even the resilient Dow stocks are starting to slip. The Dow Jones Industrial Average has reentered a correction, hitting an eight-month low. Take note.",
-   "title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low"
+   "date": "2026-12-16",
+   "link": "https://finance.yahoo.com/technology/ai/articles/costcos-digital-sales-surge-19-150100492.html",
+   "source": "Zacks",
+   "summary": "Costco's digital sales climb 19.6% as stronger online traffic, expanded same-day delivery and AI-powered enhancements make shopping more convenient.",
+   "title": "Costco's Digital Sales Surge 19.6%: Can AI Sustain the Momentum?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "6481b8ede03c",
+  "digest": "a4743e2bbc01",
   "items": [
    {
     "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/walmarts-myntra-wins-court-relief-090101385.html",
-    "plain": "An Indian court has temporarily stopped a case against Walmart's Myntra involving money rules.",
-    "source": "GuruFocus.com",
-    "summary": "An Indian court temporarily halts proceedings over alleged violations of foreign investment rules.",
-    "tag": "good",
-    "title": "Walmart's Myntra Wins Court Relief in $535 Million India Case",
-    "why": "It prevents a major legal penalty or business disruption in India."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.fool.com/investing/2026/12/15/wealthy-shoppers-are-trading-down-these-3-discount-retailers-are-cashing-in/",
-    "plain": "Rich shoppers are shopping at Walmart to save money and turning it into a regular habit.",
-    "source": "Motley Fool",
-    "summary": "Walmart, TJX, and BJ's are each turning a one-time bargain hunt into a habit, and I think one of them has the best shot at keeping those shoppers through 2027.",
-    "tag": "good",
-    "title": "Wealthy Shoppers Are Trading Down. These 3 Discount Retailers Are Cashing In.",
-    "why": "It brings in more customers and increases store sales."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.thestreet.com/retail/walmart-plus-is-it-worth-it-heres-what-i-think",
-    "plain": "A reviewer tested Walmart's paid membership program and found good benefits along with areas needing work.",
-    "source": "TheStreet",
-    "summary": "Walmart\u2019s membership program has some key benefits, but some areas need to be improved.",
-    "tag": "neutral",
-    "title": "I finally tried Walmart+, and here\u2019s what I think",
-    "why": "It highlights mixed customer feedback on the subscription service."
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-premium-price-tag-225320310.html",
-    "plain": "",
-    "source": "Insider Monkey",
-    "summary": "Costco Wholesale Corporation (NASDAQ:COST) closed at $1011 on December 15, 2026. The stock is up 17.3% this year. The S&P 500 ETF (SPY) is up 1% over the same stretch. Costco\u2019s strong performance and premium multiple is probably why Michael Burry is shorting it (and these other 9 stocks). Bull Case The retail king carried [\u2026]",
-    "tag": "neutral",
-    "title": "Is Costco (COST)\u2019s Premium Price Tag Still Worth Paying?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.barrons.com/articles/albertsons-stock-grocery-prices-problem-93d20acb?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "Barrons.com",
-    "summary": "The grocery chain plans to unveil a more comprehensive turnaround strategy and updated financial targets when it reports fourth-quarter earnings in the spring.",
-    "tag": "neutral",
-    "title": "How Higher Grocery Prices Sent Albertson\u2019s Stock to Fresh Lows",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.investors.com/news/5-dow-jones-stocks-flash-warning-as-nvidia-hits-new-low/?src=A00220&yptr=yahoo",
-    "plain": "",
-    "source": "Investor's Business Daily",
-    "summary": "Even the resilient Dow stocks are starting to slip. The Dow Jones Industrial Average has reentered a correction, hitting an eight-month low. Take note.",
+    "link": "https://finance.yahoo.com/markets/article/flower-foods-recalls-36-bread-brands-affecting-walmarts-private-label-daves-killer-bread-160723670.html",
+    "plain": "Flower Foods recalled several bread brands, which affects Walmart store brand bread and Dave's Killer Bread.",
+    "source": "Yahoo Finance",
+    "summary": "Flower Foods (FLO), which manufactures Dave's Killer Bread and Walmart's (WMT) Great Value private-label bread, recalled 36 products sold in 12 states.",
     "tag": "bad",
-    "title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
-    "why": ""
+    "title": "Flower Foods recalls 36 bread brands, affecting Walmart's private label, Dave's Killer Bread",
+    "why": "Product recalls cause lost sales and unhappy shoppers."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.trefis.com/stock/spy/articles/631251/jobless-claims-went-from-208-000-to-6-1-million-in-4-weeks-what-would-a-bioterror-attack-d/2026-12-16",
+    "plain": "A report discussed past jobless claims and a future jobs tracker.",
+    "source": "Trefis",
+    "summary": "The series: AI and America\u2019s jobs, the 2030 map, and every marker, live, on the Jobs Tracker.",
+    "tag": "neutral",
+    "title": "Jobless Claims Went From 208,000 To 6.1 Million In 4 Weeks. What Would A Bioterror Attack Do?",
+    "why": "It is general economic news rather than company news."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.marketbeat.com/articles/market-bottom-by-christmas-the-fed-oracle-and-cybersecurity-stocks-hold-the-clues/?utm_source=yahoofinance&utm_medium=yahoofinance",
+    "plain": "An analyst noted that Walmart stock prices are very high compared to earnings.",
+    "source": "MarketBeat",
+    "summary": "Marc Chaikin sees a market bottom taking shape before Christmas, citing a 2018-style Fed setup, nosebleed Costco and Walmart multiples and cybersecurity demand.",
+    "tag": "neutral",
+    "title": "Will the Market Bottom by Christmas\u2014or Is Another Wave of Selling Ahead?",
+    "why": "It is an analyst opinion about market prices."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.retaildive.com/news/walmart-completes-twenty-five-rapid-store-remodels-2026/886026/",
+    "plain": "Walmart finished over twenty five fast store updates with better lights and wider aisles.",
+    "source": "Retail Dive",
+    "summary": "The company's quick-turn remodel pilot for Neighborhood Markets, which features LED lighting and expanded aisles, was first announced in March.",
+    "tag": "good",
+    "title": "Walmart completes over 25 rapid store remodels",
+    "why": "Better stores can attract more shoppers."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://www.tikr.com/blog/symbotic-is-58-below-its-january-high-a-director-who-joined-in-august-just-bought-3-2-million-of-stock?ref=yahoofinance&tlnk=yf-261216-vhxfj8vf",
+    "plain": "A company director bought millions of dollars worth of Symbotic stock.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysSymbotic director Steve Pagliuca bought 100,000 shares for $3. 2 million on Dec.",
+    "tag": "neutral",
+    "title": "Symbotic Is 57% Below Its January High. A Director Who Joined in August Just Bought $3.2 Million of Stock",
+    "why": "This is about a different company, not Walmart."
+   },
+   {
+    "date": "2026-12-16",
+    "link": "https://finance.yahoo.com/technology/ai/articles/costcos-digital-sales-surge-19-150100492.html",
+    "plain": "Competitor Costco saw online sales grow through better delivery and technology.",
+    "source": "Zacks",
+    "summary": "Costco's digital sales climb 19.6% as stronger online traffic, expanded same-day delivery and AI-powered enhancements make shopping more convenient.",
+    "tag": "neutral",
+    "title": "Costco's Digital Sales Surge 19.6%: Can AI Sustain the Momentum?",
+    "why": "This news is about Costco, not Walmart."
    }
   ],
-  "overview": "Recent news shows Walmart winning legal relief in India, attracting wealthier shoppers looking for bargains, and working on improving its membership program."
+  "overview": "Walmart faces a bread recall and high stock valuations, while completing quick store remodels to improve shopping."
  },
- "news_fetched": "2026-12-16",
+ "news_fetched": "2026-12-17",
  "profile": {
   "beta": 0.508,
   "city": "Bentonville",
   "country": "United States",
   "employees": 2100000.0,
-  "forward_pe": 37.28278,
+  "forward_pe": 36.9947,
   "high_52w": 135.16,
   "industry": "Discount Stores",
   "long_name": "Walmart Inc.",
   "low_52w": 102.15,
-  "market_cap": 953067044864.0,
-  "pe": 43.608696,
+  "market_cap": 945702895616.0,
+  "pe": 43.27174,
   "profit_margin": 0.02802,
   "quote_type": "EQUITY",
   "revenue": 745178988544.0,
