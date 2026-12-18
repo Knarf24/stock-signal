@@ -101,128 +101,128 @@
  },
  "news": [
   {
+   "date": "2026-12-18",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/17/american-express-vs-mastercard-which-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Amex lends to its cardholders while Mastercard earns fees without taking on credit risk, and their valuations sit far apart.",
+   "title": "American Express vs. Mastercard: Which Stock Is a Better Buy for 2027?"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://www.fool.com/coverage/charts/2026/12/17/coinbase-global-vs-mastercard-which-financal-stock-has-a-better-revenue-trend/",
+   "source": "Motley Fool",
+   "summary": "Coinbase's revenue peaked in the quarter ended Dec. 31, 2024, while Mastercard's revenue has moved higher more often in recent quarters.",
+   "title": "Coinbase Global vs. Mastercard: Which Financal Stock Has a Better Revenue Trend?"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://247wallst.com/investing/2026/12/17/mastercard-is-22-of-bilionaire-chuck-akres-4-4-billion-portfolio-after-a-12-trim/",
+   "source": "24/7 Wall St.",
+   "summary": "Chuck Akre sold some of his firm's biggest winner while other big investors piled in. The filing stays silent on why, but Mastercard's numbers and the size of the bet offer some clues worth weighing before your next portfolio check.",
+   "title": "Mastercard Is 22% of Bilionaire Chuck Akre\u2019s $4.4 Billion Portfolio After a 12% Trim"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-payment-stock-161500958.html",
+   "source": "Zacks",
+   "summary": "V's stronger cross-border volume growth, higher adjusted operating margin and lower valuation give it a slight edge over MA heading into 2027.",
+   "title": "Visa vs. Mastercard: Which Payment Stock Looks Better Going Into 2027?"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://www.trefis.com/stock/ma/articles/635768/what-is-mastercard-building-that-could-lift-the-stock/2026-12-17",
+   "source": "Trefis",
+   "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+   "title": "What Is Mastercard Building That Could Lift The Stock?"
+  },
+  {
    "date": "2026-12-17",
    "link": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/",
    "source": "Motley Fool",
    "summary": "Investors have been diving into top sector names in a flight to stability.",
    "title": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/technology/ai/articles/mastercard-ma-expands-global-ai-181126761.html",
-   "source": "Simply Wall St.",
-   "summary": "Mastercard (NYSE: MA) expanded its partnership with AppZen to roll out AI powered card spend intelligence across global commercial programs. The collaboration integrates AppZen's Card Audit tool into Mastercard's commercial payments offering to automate compliance checks and spend controls. The AI system is designed to flag potential fraud and policy breaches on corporate card transactions before reimbursement or settlement. The expanded Mastercard and AppZen card spend intelligence rollout...",
-   "title": "Mastercard (MA) Expands Global AI Card Spend Intelligence for Commercial Payments"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/16/sofi-technologies-vs-s-and-p-global-which-financial-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "SoFi's revenue grew about 35% last year while staying profitable, but S&P Global's cash generation tells a different story for buy-and-hold investors.",
-   "title": "SoFi Technologies vs. S&P Global: Which Financial Stock Is a Better Buy for 2027?"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/technology/ai/articles/mastercard-turn-ai-powered-spend-161300464.html",
-   "source": "Zacks",
-   "summary": "MA's expanded AppZen partnership brings AI-powered spending oversight to commercial cards, opening avenues for differentiation and revenue growth.",
-   "title": "Can Mastercard Turn AI-Powered Spend Audits Into a Stronger Edge?"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://247wallst.com/investing/2026/12/16/forget-visa-and-mastercard-these-3-overlooked-payments-stocks-also-pay-dividends/",
-   "source": "24/7 Wall St.",
-   "summary": "Three payments companies collect a toll on every swipe, deposit and balance check, yet one of them dangles a yield above 7% after its stock collapsed. Is that income a bargain or a trap heading into 2027?",
-   "title": "Forget Visa and Mastercard: These 3 Overlooked Payments Stocks Also Pay Dividends"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.tikr.com/blog/visa-is-up-20-in-a-year-bank-of-americas-500-target-needs-its-premium-multiple-to-hold?ref=yahoofinance&tlnk=yf-261216-2rf8rpc7",
-   "source": "TIKR",
-   "summary": "Key TakeawaysOn Dec. 10, Bank of America kept its Buy rating on Visa and raised its price target to $500 from $450, about 20% above today\u2019s price.",
-   "title": "Visa Is Up 20% in a Year. Bank of America\u2019s $500 Target Needs Its Premium Multiple to Hold"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "6a9e4ee3d6de",
+  "by": "gemini",
+  "digest": "93f2d0ea909a",
   "items": [
+   {
+    "date": "2026-12-18",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/17/american-express-vs-mastercard-which-stock-is-a-better-buy-for-2027/",
+    "plain": "Articles compare how Mastercard makes money from fees without lending money, unlike competitors that lend to cardholders.",
+    "source": "Motley Fool",
+    "summary": "Amex lends to its cardholders while Mastercard earns fees without taking on credit risk, and their valuations sit far apart.",
+    "tag": "neutral",
+    "title": "American Express vs. Mastercard: Which Stock Is a Better Buy for 2027?",
+    "why": "It explains the business model without affecting daily operations."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.fool.com/coverage/charts/2026/12/17/coinbase-global-vs-mastercard-which-financal-stock-has-a-better-revenue-trend/",
+    "plain": "Mastercard shows a history of growing revenue more often in recent quarters compared to Coinbase.",
+    "source": "Motley Fool",
+    "summary": "Coinbase's revenue peaked in the quarter ended Dec. 31, 2024, while Mastercard's revenue has moved higher more often in recent quarters.",
+    "tag": "good",
+    "title": "Coinbase Global vs. Mastercard: Which Financal Stock Has a Better Revenue Trend?",
+    "why": "Steady revenue growth shows the core business is performing well."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://247wallst.com/investing/2026/12/17/mastercard-is-22-of-bilionaire-chuck-akres-4-4-billion-portfolio-after-a-12-trim/",
+    "plain": "A well known billionaire investor sold a portion of his Mastercard shares while keeping a large stake.",
+    "source": "24/7 Wall St.",
+    "summary": "Chuck Akre sold some of his firm's biggest winner while other big investors piled in. The filing stays silent on why, but Mastercard's numbers and the size of the bet offer some clues worth weighing before your next portfolio check.",
+    "tag": "neutral",
+    "title": "Mastercard Is 22% of Bilionaire Chuck Akre\u2019s $4.4 Billion Portfolio After a 12% Trim",
+    "why": "Investors buy and sell for many personal reasons."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-payment-stock-161500958.html",
+    "plain": "Analysts compare Mastercard and Visa, noting Visa has stronger growth in international payments and lower valuation.",
+    "source": "Zacks",
+    "summary": "V's stronger cross-border volume growth, higher adjusted operating margin and lower valuation give it a slight edge over MA heading into 2027.",
+    "tag": "mixed",
+    "title": "Visa vs. Mastercard: Which Payment Stock Looks Better Going Into 2027?",
+    "why": "Competition can impact market share and future growth."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.trefis.com/stock/ma/articles/635768/what-is-mastercard-building-that-could-lift-the-stock/2026-12-17",
+    "plain": "Financial articles discuss what Mastercard is building to grow its business, alongside broader market news about major technology companies.",
+    "source": "Trefis",
+    "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+    "tag": "neutral",
+    "title": "What Is Mastercard Building That Could Lift The Stock?",
+    "why": "It discusses general market topics without specific business impacts."
+   },
    {
     "date": "2026-12-17",
     "link": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/",
-    "plain": "",
+    "plain": "Mastercard is named among financial stocks that have risen over ten percent as investors look for stable companies.",
     "source": "Motley Fool",
     "summary": "Investors have been diving into top sector names in a flight to stability.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/technology/ai/articles/mastercard-ma-expands-global-ai-181126761.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Mastercard (NYSE: MA) expanded its partnership with AppZen to roll out AI powered card spend intelligence across global commercial programs. The collaboration integrates AppZen's Card Audit tool into Mastercard's commercial payments offering to automate compliance checks and spend controls. The AI system is designed to flag potential fraud and policy breaches on corporate card transactions before reimbursement or settlement. The expanded Mastercard and AppZen card spend intelligence rollout...",
-    "tag": "good",
-    "title": "Mastercard (MA) Expands Global AI Card Spend Intelligence for Commercial Payments",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/16/sofi-technologies-vs-s-and-p-global-which-financial-stock-is-a-better-buy-for-2027/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "SoFi's revenue grew about 35% last year while staying profitable, but S&P Global's cash generation tells a different story for buy-and-hold investors.",
-    "tag": "neutral",
-    "title": "SoFi Technologies vs. S&P Global: Which Financial Stock Is a Better Buy for 2027?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/technology/ai/articles/mastercard-turn-ai-powered-spend-161300464.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "MA's expanded AppZen partnership brings AI-powered spending oversight to commercial cards, opening avenues for differentiation and revenue growth.",
-    "tag": "good",
-    "title": "Can Mastercard Turn AI-Powered Spend Audits Into a Stronger Edge?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://247wallst.com/investing/2026/12/16/forget-visa-and-mastercard-these-3-overlooked-payments-stocks-also-pay-dividends/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Three payments companies collect a toll on every swipe, deposit and balance check, yet one of them dangles a yield above 7% after its stock collapsed. Is that income a bargain or a trap heading into 2027?",
-    "tag": "neutral",
-    "title": "Forget Visa and Mastercard: These 3 Overlooked Payments Stocks Also Pay Dividends",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.tikr.com/blog/visa-is-up-20-in-a-year-bank-of-americas-500-target-needs-its-premium-multiple-to-hold?ref=yahoofinance&tlnk=yf-261216-2rf8rpc7",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysOn Dec. 10, Bank of America kept its Buy rating on Visa and raised its price target to $500 from $450, about 20% above today\u2019s price.",
-    "tag": "good",
-    "title": "Visa Is Up 20% in a Year. Bank of America\u2019s $500 Target Needs Its Premium Multiple to Hold",
-    "why": ""
+    "why": "Investor preference for stability supports the company's strong market standing."
    }
   ],
-  "overview": null
+  "overview": "Mastercard is frequently compared to other financial companies. Large investors and analysts are reviewing its steady revenue growth and market position as a stable choice."
  },
- "news_fetched": "2026-12-17",
+ "news_fetched": "2026-12-18",
  "profile": {
   "beta": 0.752,
   "city": "Purchase",
   "country": "United States",
   "employees": 39800.0,
-  "forward_pe": 27.746704,
+  "forward_pe": 27.881845,
   "high_52w": 682.16,
   "industry": "Credit Services",
   "long_name": "Mastercard Incorporated",
   "low_52w": 464.52,
-  "market_cap": 559852617728.0,
-  "pe": 33.628468,
+  "market_cap": 562579439616.0,
+  "pe": 33.792255,
   "profit_margin": 0.46732,
   "quote_type": "EQUITY",
   "revenue": 36288000000.0,

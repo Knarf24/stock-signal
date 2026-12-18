@@ -20,128 +20,128 @@
  },
  "news": [
   {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/video/whats-being-misread-about-nvidias-chip-financing-as-gpu-prices-rise-220011592.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Hydra Host co-founder and CEO Aaron Ginn sits down with Deirdre Bosa to discuss Anthropic's (ANT) latest pursuit of purchasing $17 billion in Nvidia (NVDA) chips \u2014 as per Bloomberg reporting \u2014 as GPU prices continue to rise, and what to expect from US Secretary of Commerce Howard Lutnick's testimony before Congress.",
-   "title": "What's being misread about Nvidia's chip financing as GPU prices rise"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.investors.com/news/defense-stocks-morgan-stanley-rating-update-general-dynamics-boeing-lockheed-martin-northrop-grumman/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "Morgan Stanley cuts defense targets, hits General Dynamics with double downgrade as 2027 requires more careful stock selection.",
-   "title": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.barrons.com/articles/united-states-china-trade-india-vietnam-27018257?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "The United States touted deals with India and Vietnam at the G20, but there was no extension of a trade truce with China that is set to end Jan. 10.",
-   "title": "No China Truce Extension at G20 Summit. What Comes Next for Trade."
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-boeing-ba-based-194742464.html",
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-increases-yet-falls-214503386.html",
    "source": "Zacks",
-   "summary": "Based on the average brokerage recommendation (ABR), Boeing (BA) should be added to one's portfolio. Wall Street analysts' overly optimistic recommendations cast doubt on the effectiveness of this highly sought-after metric. So, is the stock worth buying?",
-   "title": "Is It Worth Investing in Boeing (BA) Based on Wall Street's Bullish Views?"
+   "summary": "Boeing (BA) closed at $152.2 in the latest trading session, marking a +1.12% move from the prior day.",
+   "title": "Boeing (BA) Increases Yet Falls Behind Market: What Investors Need to Know"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://www.barchart.com/story/news/9316178/how-to-play-boeing-stock-as-777x-engine-woes-drag-on",
-   "source": "Barchart",
-   "summary": "The latest 777X engine troubles have complicated Boeing's recovery, but its gradual recovery suggests there is still plenty to build on.",
-   "title": "How to Play Boeing Stock as 777X Engine Woes Drag On"
+   "date": "2026-12-17",
+   "link": "https://www.thestreet.com/investing/stocks/ge-ge-aerospace-ceo-larry-culp-expresses-very-high-confidence-in-new-ge9x-mid-seal-fix",
+   "source": "TheStreet",
+   "summary": "Larry Culp says GE is confident it can resolve the engine problem as questions grow over the Boeing 777X\u2019s planned 2027 entry into service.",
+   "title": "GE CEO delivers reassuring message after troubling engine setback"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://247wallst.com/investing/2026/12/16/trump-says-china-ordered-250-boeing-jets-boeing-stock-hit-a-52-week-low-anyway/",
-   "source": "24/7 Wall St.",
-   "summary": "Trump promised a second wave of 250 Boeing jets, yet no buyer, model, or delivery date followed. The real story may be hiding in a trade truce deadline and a factory problem that no Chinese order can fix.",
-   "title": "Trump Says China Ordered 250 Boeing Jets. Boeing Stock Hit a 52-Week Low Anyway"
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-ups-risks-could-look-180857354.html",
+   "source": "Simply Wall St.",
+   "summary": "Owning United Parcel Service directly means your money rises and falls with the company\u2019s own issues. Simply Wall St flags that its 6.09% dividend is not well covered by earnings and that it carries a high level of debt. If you hold UPS inside a fund that also owns other businesses, those company specific risks have less power to swing your overall portfolio, and any upside from UPS alone has less punch too. Right now investors are weighing fresh news. UPS has ordered 20 Boeing freighters to...",
+   "title": "Why UPS Risks Could Look Smaller Inside 3 ETFs"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/gilat-satellite-apos-revenue-expected-171304220.html",
+   "source": "MT Newswires",
+   "summary": "Gilat Satellite Networks' (GILT) organic revenue is expected to decline in 2027 due to rocket launch",
+   "title": "Gilat Satellite's Revenue Expected to Recover After Rocket Launch Delays, Oppenheimer Says"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://stocktwits.com/news-articles/markets/equity/boeing-lands-ups-freighter-order-boosting-777-8-f-firm-orders-past-100/cNdcVrlRa28",
+   "source": "Stocktwits",
+   "summary": "UPS Executive Vice President and Chief Global Operations Officer Nando Cesarone said the new aircraft would add long-range cargo capacity and strengthen the resilience of the company's operations.",
+   "title": "Boeing Lands UPS Freighter Order, Boosting 777-8F Firm Orders Past 100"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ups-orders-boeing-777-freighter-154946428.html",
+   "source": "FreightWaves",
+   "summary": "UPS has picked Boeing over Airbus to expand and modernize its cargo fleet, placing an order for 20 777 freighter aircraft. The post UPS orders Boeing 777 freighter aircraft for first time appeared first on FreightWaves.",
+   "title": "UPS orders Boeing 777 freighter aircraft for first time"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "b92980565e53",
+  "digest": "56e610792267",
   "items": [
    {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/video/whats-being-misread-about-nvidias-chip-financing-as-gpu-prices-rise-220011592.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "Hydra Host co-founder and CEO Aaron Ginn sits down with Deirdre Bosa to discuss Anthropic's (ANT) latest pursuit of purchasing $17 billion in Nvidia (NVDA) chips \u2014 as per Bloomberg reporting \u2014 as GPU prices continue to rise, and what to expect from US Secretary of Commerce Howard Lutnick's testimony before Congress.",
-    "tag": "good",
-    "title": "What's being misread about Nvidia's chip financing as GPU prices rise",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.investors.com/news/defense-stocks-morgan-stanley-rating-update-general-dynamics-boeing-lockheed-martin-northrop-grumman/?src=A00220&yptr=yahoo",
-    "plain": "",
-    "source": "Investor's Business Daily",
-    "summary": "Morgan Stanley cuts defense targets, hits General Dynamics with double downgrade as 2027 requires more careful stock selection.",
-    "tag": "bad",
-    "title": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.barrons.com/articles/united-states-china-trade-india-vietnam-27018257?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "Barrons.com",
-    "summary": "The United States touted deals with India and Vietnam at the G20, but there was no extension of a trade truce with China that is set to end Jan. 10.",
-    "tag": "neutral",
-    "title": "No China Truce Extension at G20 Summit. What Comes Next for Trade.",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-boeing-ba-based-194742464.html",
-    "plain": "",
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-increases-yet-falls-214503386.html",
+    "plain": "Boeing's stock price went up by a small amount in the latest trading session.",
     "source": "Zacks",
-    "summary": "Based on the average brokerage recommendation (ABR), Boeing (BA) should be added to one's portfolio. Wall Street analysts' overly optimistic recommendations cast doubt on the effectiveness of this highly sought-after metric. So, is the stock worth buying?",
+    "summary": "Boeing (BA) closed at $152.2 in the latest trading session, marking a +1.12% move from the prior day.",
     "tag": "neutral",
-    "title": "Is It Worth Investing in Boeing (BA) Based on Wall Street's Bullish Views?",
+    "title": "Boeing (BA) Increases Yet Falls Behind Market: What Investors Need to Know",
+    "why": "Stock price changes do not change daily business operations."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.thestreet.com/investing/stocks/ge-ge-aerospace-ceo-larry-culp-expresses-very-high-confidence-in-new-ge9x-mid-seal-fix",
+    "plain": "An engine maker is confident it can fix problems as questions arise about the Boeing 777X plane starting service in 2027.",
+    "source": "TheStreet",
+    "summary": "Larry Culp says GE is confident it can resolve the engine problem as questions grow over the Boeing 777X\u2019s planned 2027 entry into service.",
+    "tag": "mixed",
+    "title": "GE CEO delivers reassuring message after troubling engine setback",
+    "why": "Engine confidence is good, but questions about the plane are concerning."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-ups-risks-could-look-180857354.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "Owning United Parcel Service directly means your money rises and falls with the company\u2019s own issues. Simply Wall St flags that its 6.09% dividend is not well covered by earnings and that it carries a high level of debt. If you hold UPS inside a fund that also owns other businesses, those company specific risks have less power to swing your overall portfolio, and any upside from UPS alone has less punch too. Right now investors are weighing fresh news. UPS has ordered 20 Boeing freighters to...",
+    "tag": "neutral",
+    "title": "Why UPS Risks Could Look Smaller Inside 3 ETFs",
     "why": ""
    },
    {
-    "date": "2026-12-16",
-    "link": "https://www.barchart.com/story/news/9316178/how-to-play-boeing-stock-as-777x-engine-woes-drag-on",
-    "plain": "New engine problems with the 777X airplane have made it harder for Boeing to recover.",
-    "source": "Barchart",
-    "summary": "The latest 777X engine troubles have complicated Boeing's recovery, but its gradual recovery suggests there is still plenty to build on.",
-    "tag": "bad",
-    "title": "How to Play Boeing Stock as 777X Engine Woes Drag On",
-    "why": "Engine troubles slow down recovery and hurt airplane manufacturing."
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/gilat-satellite-apos-revenue-expected-171304220.html",
+    "plain": "",
+    "source": "MT Newswires",
+    "summary": "Gilat Satellite Networks' (GILT) organic revenue is expected to decline in 2027 due to rocket launch",
+    "tag": "mixed",
+    "title": "Gilat Satellite's Revenue Expected to Recover After Rocket Launch Delays, Oppenheimer Says",
+    "why": ""
    },
    {
-    "date": "2026-12-16",
-    "link": "https://247wallst.com/investing/2026/12/16/trump-says-china-ordered-250-boeing-jets-boeing-stock-hit-a-52-week-low-anyway/",
-    "plain": "A large plane order was promised, but details are missing while trade deadlines and factory issues remain.",
-    "source": "24/7 Wall St.",
-    "summary": "Trump promised a second wave of 250 Boeing jets, yet no buyer, model, or delivery date followed. The real story may be hiding in a trade truce deadline and a factory problem that no Chinese order can fix.",
-    "tag": "mixed",
-    "title": "Trump Says China Ordered 250 Boeing Jets. Boeing Stock Hit a 52-Week Low Anyway",
-    "why": "Unconfirmed orders offer hope, but factory problems and trade rules cause concern."
+    "date": "2026-12-17",
+    "link": "https://stocktwits.com/news-articles/markets/equity/boeing-lands-ups-freighter-order-boosting-777-8-f-firm-orders-past-100/cNdcVrlRa28",
+    "plain": "UPS ordered new cargo planes from Boeing, pushing total orders for that model past 100.",
+    "source": "Stocktwits",
+    "summary": "UPS Executive Vice President and Chief Global Operations Officer Nando Cesarone said the new aircraft would add long-range cargo capacity and strengthen the resilience of the company's operations.",
+    "tag": "good",
+    "title": "Boeing Lands UPS Freighter Order, Boosting 777-8F Firm Orders Past 100",
+    "why": "More orders bring more revenue to the company."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ups-orders-boeing-777-freighter-154946428.html",
+    "plain": "UPS chose Boeing instead of its competitor to buy twenty new cargo airplanes.",
+    "source": "FreightWaves",
+    "summary": "UPS has picked Boeing over Airbus to expand and modernize its cargo fleet, placing an order for 20 777 freighter aircraft. The post UPS orders Boeing 777 freighter aircraft for first time appeared first on FreightWaves.",
+    "tag": "good",
+    "title": "UPS orders Boeing 777 freighter aircraft for first time",
+    "why": "Winning a large order over a rival brings new business."
    }
   ],
-  "overview": "Boeing faces ongoing engine problems with its 777X airplanes and uncertain orders from China, which complicate the company's business recovery."
+  "overview": "Boeing received a major order for cargo planes from UPS, though it faces ongoing questions about the upcoming 777X jet and engine concerns."
  },
- "news_fetched": "2026-12-17",
+ "news_fetched": "2026-12-18",
  "profile": {
   "beta": 1.315,
   "city": "Arlington",
   "country": "United States",
   "employees": 182000.0,
-  "forward_pe": 72.72833,
+  "forward_pe": 73.54007,
   "high_52w": 254.35,
   "industry": "Aerospace & Defense",
   "long_name": "The Boeing Company",
-  "low_52w": 147.9716,
-  "market_cap": 119279566848.0,
-  "pe": 15.630322,
+  "low_52w": 147.97,
+  "market_cap": 120610873344.0,
+  "pe": 15.706915,
   "profit_margin": 0.08066,
   "quote_type": "EQUITY",
   "revenue": 94913003520.0,

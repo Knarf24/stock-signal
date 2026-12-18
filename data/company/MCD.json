@@ -102,127 +102,127 @@
  "news": [
   {
    "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/video/whos-making-money-o-avengers-endgame-214555971.html",
+   "source": "Yahoo Finance Video",
+   "summary": "The business of Marvel's Avengers: Endgame extends far beyond the box office. Yahoo Finance's Pras Subramanian takes a closer look at the companies poised to cash in on the superhero blockbuster ahead of its theatrical release.\n\nFrom Disney (DIS) and movie theater operators to McDonald's (MCD), Audi, Dunkin', and Hasbro (HAS), Subramanian breaks down how Hollywood's superhero phenomenon creates business opportunities across industries.",
+   "title": "Who's making money off Avengers: Endgame?"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/video/heres-gets-paid-avengers-doomsday-120000128.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Avengers: Doomsday is the first Avengers movie in more than seven years, and Yahoo Finance Senior Reporter Pras Subramanian follows the money: from Marvel's original $525 million loan to Robert Downey Jr.'s reported nine-figure payday, the theaters' cut, Dunkin's Doom drinks, Hasbro's toy bump, and why Dune: Part Three just stole Marvel's IMAX screens.",
+   "title": "Here's who gets paid when Avengers: Doomsday hits theaters"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/news/amd-under-armour-downgraded-wall-133533194.html",
+   "source": "The Fly",
+   "summary": "Micron downgraded, Dollar General upgraded: Wall Street's top analyst calls",
+   "title": "Micron downgraded, Dollar General upgraded: Wall Street's top analyst calls"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://www.trefis.com/stock/cost/articles/635454/why-costco-stock-beat-mcdonald-s-289-to-69/2026-12-17",
+   "source": "Trefis",
+   "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+   "title": "Why Costco Stock Beat McDonald's, 289% To 69%"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://www.trefis.com/stock/aapl/articles/635648/could-a-strong-dollar-cost-apple-16-billion/2026-12-17",
+   "source": "Trefis",
+   "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+   "title": "Could A Strong Dollar Cost Apple $16 Billion?"
+  },
+  {
+   "date": "2026-12-17",
    "link": "https://www.bisnow.com/news/denver/retail/retail-properties-near-broomfield-flatiron-crossing-sell-slated-for-redevelopment",
    "source": "Bisnow",
    "summary": "Wall Development Group bought three retail properties near Broomfield's FlatIron Crossing, with plans to redevelop two vacant buildings.",
    "title": "Macerich Sells 3 Retail Properties Near Broomfield Mall"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-facing-franchisees-push-181055985.html",
-   "source": "Simply Wall St.",
-   "summary": "McDonald's (NYSE:MCD) franchisees are challenging corporate directives to fund costly restaurant remodels and technology upgrades tied to chicken and beverage offerings. Owner-operators are raising concerns that required spending on new digital equipment, kitchen layouts, and beverage systems is pressuring store-level economics. Franchise representatives are seeking changes to the timing and cost sharing of the upgrade program in discussions with McDonald's leadership. The franchisee...",
-   "title": "What Is McDonald's (MCD) Facing As Franchisees Push Back On Costly Upgrades?"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bros-defend-28-1-shop-144700624.html",
-   "source": "Zacks",
-   "summary": "Dutch Bros faces a margin test as higher rents and fading tariff benefits challenge profitability ahead of roughly 250 planned shop openings in 2027.",
-   "title": "Can BROS Defend Its 28.1% Shop Margin as Expansion Costs Rise?"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.trefis.com/stock/xly/articles/635364/xly-etf-how-much-rides-on-amazon-and-tesla/2026-12-16",
-   "source": "Trefis",
-   "summary": "The State Street Consumer Discretionary Select Sector SPDR ETF (XLY) is down about 4% this year counting dividends. An S&P 500 fund, which holds the 500 largest US companies, is up about 2%. If a large part of your savings is in XLY, that is a reason to look at what the money rides on. The fund holds companies that sell what people want more than need, such as cars and hotels. But much of your money sits in just two, Amazon and Tesla.",
-   "title": "XLY ETF: How Much Rides On Amazon And Tesla?"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.trefis.com/stock/mcd/articles/635231/what-could-lift-mcdonald-s-stock-from-here/2026-12-16",
-   "source": "Trefis",
-   "summary": "McDonald's has had a slow year at home. US comparable sales, which leave out newly opened restaurants, slipped 0.2% in the September quarter, though they turned positive in September itself. But the company is taking a newer part of its menu to thousands more restaurants, and customers who order it tend to spend more. What is it, and could it send the stock higher.",
-   "title": "What Could Lift McDonald's Stock From Here?"
-  },
-  {
-   "date": "2026-12-15",
-   "link": "https://www.tikr.com/blog/wells-fargo-raises-its-mcdonalds-target-to-320-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261215-863rj39g",
-   "source": "TIKR",
-   "summary": "Key TakeawaysWells Fargo raised its McDonald\u2019s price target to $320 from $300, 11. 3% above the Dec.",
-   "title": "Wells Fargo Raises Its McDonald\u2019s Target to $320. Is It Still Too Low?"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "8ebf61f9f31c",
+  "by": "gemini",
+  "digest": "75be83a099eb",
   "items": [
    {
     "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/video/whos-making-money-o-avengers-endgame-214555971.html",
+    "plain": "McDonalds is listed among companies working to make money from the release of the movie Avengers Endgame.",
+    "source": "Yahoo Finance Video",
+    "summary": "The business of Marvel's Avengers: Endgame extends far beyond the box office. Yahoo Finance's Pras Subramanian takes a closer look at the companies poised to cash in on the superhero blockbuster ahead of its theatrical release.\n\nFrom Disney (DIS) and movie theater operators to McDonald's (MCD), Audi, Dunkin', and Hasbro (HAS), Subramanian breaks down how Hollywood's superhero phenomenon creates business opportunities across industries.",
+    "tag": "good",
+    "title": "Who's making money off Avengers: Endgame?",
+    "why": "Movie promotions can help bring more customers into restaurants."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/video/heres-gets-paid-avengers-doomsday-120000128.html",
+    "plain": "News reports mention upcoming Avengers movies and how various brands take part in making money from them.",
+    "source": "Yahoo Finance Video",
+    "summary": "Avengers: Doomsday is the first Avengers movie in more than seven years, and Yahoo Finance Senior Reporter Pras Subramanian follows the money: from Marvel's original $525 million loan to Robert Downey Jr.'s reported nine-figure payday, the theaters' cut, Dunkin's Doom drinks, Hasbro's toy bump, and why Dune: Part Three just stole Marvel's IMAX screens.",
+    "tag": "good",
+    "title": "Here's who gets paid when Avengers: Doomsday hits theaters",
+    "why": "Movie partnerships create business opportunities and extra sales."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/news/amd-under-armour-downgraded-wall-133533194.html",
+    "plain": "Analyst ratings change for other companies like Micron and Dollar General.",
+    "source": "The Fly",
+    "summary": "Micron downgraded, Dollar General upgraded: Wall Street's top analyst calls",
+    "tag": "neutral",
+    "title": "Micron downgraded, Dollar General upgraded: Wall Street's top analyst calls",
+    "why": "This news is about other companies, not McDonalds."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.trefis.com/stock/cost/articles/635454/why-costco-stock-beat-mcdonald-s-289-to-69/2026-12-17",
+    "plain": "A financial report compares past stock gains between Costco and McDonalds.",
+    "source": "Trefis",
+    "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+    "tag": "neutral",
+    "title": "Why Costco Stock Beat McDonald's, 289% To 69%",
+    "why": "It shares past market data without affecting daily operations."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.trefis.com/stock/aapl/articles/635648/could-a-strong-dollar-cost-apple-16-billion/2026-12-17",
+    "plain": "A report discusses currency values and how a strong dollar might affect Apple.",
+    "source": "Trefis",
+    "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+    "tag": "neutral",
+    "title": "Could A Strong Dollar Cost Apple $16 Billion?",
+    "why": "This article focuses entirely on Apple and money exchange rates."
+   },
+   {
+    "date": "2026-12-17",
     "link": "https://www.bisnow.com/news/denver/retail/retail-properties-near-broomfield-flatiron-crossing-sell-slated-for-redevelopment",
-    "plain": "",
+    "plain": "A real estate company sells three retail properties near a mall.",
     "source": "Bisnow",
     "summary": "Wall Development Group bought three retail properties near Broomfield's FlatIron Crossing, with plans to redevelop two vacant buildings.",
     "tag": "neutral",
     "title": "Macerich Sells 3 Retail Properties Near Broomfield Mall",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-facing-franchisees-push-181055985.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "McDonald's (NYSE:MCD) franchisees are challenging corporate directives to fund costly restaurant remodels and technology upgrades tied to chicken and beverage offerings. Owner-operators are raising concerns that required spending on new digital equipment, kitchen layouts, and beverage systems is pressuring store-level economics. Franchise representatives are seeking changes to the timing and cost sharing of the upgrade program in discussions with McDonald's leadership. The franchisee...",
-    "tag": "neutral",
-    "title": "What Is McDonald's (MCD) Facing As Franchisees Push Back On Costly Upgrades?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bros-defend-28-1-shop-144700624.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "Dutch Bros faces a margin test as higher rents and fading tariff benefits challenge profitability ahead of roughly 250 planned shop openings in 2027.",
-    "tag": "mixed",
-    "title": "Can BROS Defend Its 28.1% Shop Margin as Expansion Costs Rise?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.trefis.com/stock/xly/articles/635364/xly-etf-how-much-rides-on-amazon-and-tesla/2026-12-16",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "The State Street Consumer Discretionary Select Sector SPDR ETF (XLY) is down about 4% this year counting dividends. An S&P 500 fund, which holds the 500 largest US companies, is up about 2%. If a large part of your savings is in XLY, that is a reason to look at what the money rides on. The fund holds companies that sell what people want more than need, such as cars and hotels. But much of your money sits in just two, Amazon and Tesla.",
-    "tag": "neutral",
-    "title": "XLY ETF: How Much Rides On Amazon And Tesla?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.trefis.com/stock/mcd/articles/635231/what-could-lift-mcdonald-s-stock-from-here/2026-12-16",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "McDonald's has had a slow year at home. US comparable sales, which leave out newly opened restaurants, slipped 0.2% in the September quarter, though they turned positive in September itself. But the company is taking a newer part of its menu to thousands more restaurants, and customers who order it tend to spend more. What is it, and could it send the stock higher.",
-    "tag": "neutral",
-    "title": "What Could Lift McDonald's Stock From Here?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-15",
-    "link": "https://www.tikr.com/blog/wells-fargo-raises-its-mcdonalds-target-to-320-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261215-863rj39g",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysWells Fargo raised its McDonald\u2019s price target to $320 from $300, 11. 3% above the Dec.",
-    "tag": "good",
-    "title": "Wells Fargo Raises Its McDonald\u2019s Target to $320. Is It Still Too Low?",
-    "why": ""
+    "why": "This is about real estate sales involving other companies."
    }
   ],
-  "overview": null
+  "overview": "Recent news mentions McDonald's as part of promotional business tied to upcoming superhero movies, alongside general market reports comparing company performance."
  },
- "news_fetched": "2026-12-17",
+ "news_fetched": "2026-12-18",
  "profile": {
   "beta": 0.399,
   "city": "Chicago",
   "country": "United States",
   "employees": 150000.0,
-  "forward_pe": 20.45351,
+  "forward_pe": 20.523447,
   "high_52w": 341.75,
   "industry": "Restaurants",
   "long_name": "McDonald's Corporation",
   "low_52w": 229.2,
-  "market_cap": 196913954816.0,
-  "pe": 22.445696,
+  "market_cap": 197393874944.0,
+  "pe": 22.126581,
   "profit_margin": 0.32377,
   "quote_type": "EQUITY",
   "revenue": 27782000640.0,

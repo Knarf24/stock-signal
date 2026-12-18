@@ -103,127 +103,127 @@
  "news": [
   {
    "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-gets-texas-approval-021647108.html",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-chevron-cvx-gained-214504055.html",
+   "source": "Zacks",
+   "summary": "Chevron (CVX) closed at $196.74 in the latest trading session, marking a +2.04% move from the prior day.",
+   "title": "Here's Why Chevron (CVX) Gained But Lagged the Market Today"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/energy/articles/power-plant-approval-chevron-cvx-192257858.html",
    "source": "Simply Wall St.",
-   "summary": "Chevron (NYSE: CVX) and a partner have received Texas approval for a 2.7 gigawatt power plant tied to a Microsoft data center in the Permian Basin. The permitted facility is described as one of the largest proposed power projects in Texas, directly supporting energy demand from cloud computing operations. Texas regulators cleared the project in December 2026, putting Chevron into a larger role in supplying electricity for digital infrastructure build out. The 2.7 gigawatt Microsoft linked...",
-   "title": "Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin"
+   "summary": "Chevron and partner Joulent have secured Texas environmental approvals for the 2.7 gigawatt Project Kilby gas plant in the Permian Basin, backed by a 20 year power contract to supply electricity to a Microsoft data center campus starting from expected first power in 2028. The move expands Chevron beyond traditional oil and gas into contracted power generation for data infrastructure. This adds a new revenue stream that is less tied to crude price swings and more closely linked to long term...",
+   "title": "How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story"
   },
   {
    "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/energy/articles/5-energy-stocks-hedge-funds-004349329.html",
-   "source": "Insider Monkey",
-   "summary": "Energy has been the best-performing sector this year, surging by almost 24% since the beginning of 2026. This compares to almost flat gains delivered by the wider market this year. This is due to the ongoing supply disruptions as a result of the US-Iran war, which pushed Brent crude above even the $ 120-per-barrel mark [\u2026]",
-   "title": "5 Energy Stocks Hedge Funds Are Buying Hand Over Fist Before 2027"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/energy/articles/six-weeks-decide-namibias-oil-000000951.html",
-   "source": "Oilprice.com",
-   "summary": "Global energy majors continue expanding their presence as Namibia\u2019s oil production potential exceeds 400,000 bpd by the 2030s.",
-   "title": "Six Weeks That Will Decide Namibia's Oil Future"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/energy/articles/exxon-mobil-stocks-move-lower-193155287.html",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/chevron-stocks-rise-2-06-175611430.html",
    "source": "GuruFocus.com",
-   "summary": "Baghdad targets 970,000 barrels a day at Majnoon and 6.6 million barrels of southern export capacity; contract terms are unpublished.",
-   "title": "Exxon Mobil Stocks Move Lower After Signing Iraq Term Sheet for Majnoon Oilfield"
+   "summary": "Strikes on tankers from the northern Gulf to the Gulf of Aden push Brent toward $88, reviving supply worries.",
+   "title": "Chevron Stocks Rise 2.06% as Gulf Tanker Attacks Lift Oil Prices"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://www.tikr.com/blog/musk-evs-win-on-efficiency-even-if-the-whole-grid-is-powered-by-hydrocarbons-bad-news-for-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261216-fhp4f65m",
-   "source": "TIKR",
-   "summary": "Key TakeawaysTesla CEO Elon Musk said on Dec. 14 that EVs use less fuel than gasoline cars even if all their electricity comes from burning fossil fuels.",
-   "title": "Musk: EVs Win on Efficiency \u201cEven if the Whole Grid Is Powered by Hydrocarbons.\u201d Bad News for Exxon and Chevron"
+   "date": "2026-12-17",
+   "link": "https://www.fool.com/coverage/charts/2026/12/17/chevron-vs-enbridge-which-energy-giant-is-seeing-better-revenue-trends/",
+   "source": "Motley Fool",
+   "summary": "Chevron's revenue rose year over year in most quarters, while Enbridge's rose in four of seven, a comparison worth weighing before the next report.",
+   "title": "Chevron vs. Enbridge: Which Energy Giant Is Seeing Better Revenue Trends?"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://247wallst.com/investing/2026/12/16/20-years-on-wall-street-taught-me-5-large-cap-high-yield-energy-giants-you-never-sell/",
+   "date": "2026-12-17",
+   "link": "https://247wallst.com/investing/2026/12/17/exxon-mobils-20-billion-buyback-plan-could-face-more-pressure-than-its-dividend-as-oil-prices-fall/",
    "source": "24/7 Wall St.",
-   "summary": "A former Bear Stearns and Lehman broker watched Wall Street firms collapse, then built a dividend test that no oil crash could break. Which five energy payers passed, and which one cut its payout before?",
-   "title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Energy Giants You Never Sell"
+   "summary": "Exxon just extended a 44-year dividend streak while crude slid and the stock sank. Its CEO swears the payout is untouchable, but one other cash commitment may be the first to give if a bad quarter hits.",
+   "title": "Exxon Mobil\u2019s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://247wallst.com/investing/2026/12/17/now-chevron-stock-is-becoming-an-ai-play/",
+   "source": "24/7 Wall St.",
+   "summary": "Texas just cleared a gas-fired power plant that Chevron wants to build for a Microsoft data center. Before shareholders cheer, a few unanswered questions about cost, timing, and politics could decide whether it ever matters to the stock.",
+   "title": "Now Chevron Stock Is Becoming an AI Play"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "9547a3136612",
+  "by": "rules",
+  "digest": "12d42eda953b",
   "items": [
    {
     "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-gets-texas-approval-021647108.html",
-    "plain": "Texas approved a giant power plant project for Chevron and a partner to power a data center.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-chevron-cvx-gained-214504055.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Chevron (CVX) closed at $196.74 in the latest trading session, marking a +2.04% move from the prior day.",
+    "tag": "neutral",
+    "title": "Here's Why Chevron (CVX) Gained But Lagged the Market Today",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/energy/articles/power-plant-approval-chevron-cvx-192257858.html",
+    "plain": "",
     "source": "Simply Wall St.",
-    "summary": "Chevron (NYSE: CVX) and a partner have received Texas approval for a 2.7 gigawatt power plant tied to a Microsoft data center in the Permian Basin. The permitted facility is described as one of the largest proposed power projects in Texas, directly supporting energy demand from cloud computing operations. Texas regulators cleared the project in December 2026, putting Chevron into a larger role in supplying electricity for digital infrastructure build out. The 2.7 gigawatt Microsoft linked...",
+    "summary": "Chevron and partner Joulent have secured Texas environmental approvals for the 2.7 gigawatt Project Kilby gas plant in the Permian Basin, backed by a 20 year power contract to supply electricity to a Microsoft data center campus starting from expected first power in 2028. The move expands Chevron beyond traditional oil and gas into contracted power generation for data infrastructure. This adds a new revenue stream that is less tied to crude price swings and more closely linked to long term...",
     "tag": "good",
-    "title": "Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin",
-    "why": "It expands Chevron into a major new power supply role."
+    "title": "How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story",
+    "why": ""
    },
    {
     "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/energy/articles/5-energy-stocks-hedge-funds-004349329.html",
-    "plain": "Energy stocks surged because supply issues pushed oil prices above one hundred twenty dollars a barrel.",
-    "source": "Insider Monkey",
-    "summary": "Energy has been the best-performing sector this year, surging by almost 24% since the beginning of 2026. This compares to almost flat gains delivered by the wider market this year. This is due to the ongoing supply disruptions as a result of the US-Iran war, which pushed Brent crude above even the $ 120-per-barrel mark [\u2026]",
-    "tag": "good",
-    "title": "5 Energy Stocks Hedge Funds Are Buying Hand Over Fist Before 2027",
-    "why": "Higher oil prices increase revenue from oil sales."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/energy/articles/six-weeks-decide-namibias-oil-000000951.html",
-    "plain": "Namibia expects high oil production in the future, drawing interest from global energy companies.",
-    "source": "Oilprice.com",
-    "summary": "Global energy majors continue expanding their presence as Namibia\u2019s oil production potential exceeds 400,000 bpd by the 2030s.",
-    "tag": "neutral",
-    "title": "Six Weeks That Will Decide Namibia's Oil Future",
-    "why": "It mentions general regional growth without naming Chevron specifically."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/energy/articles/exxon-mobil-stocks-move-lower-193155287.html",
-    "plain": "Another oil company signed a deal in Iraq to boost local oil production capacity.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/chevron-stocks-rise-2-06-175611430.html",
+    "plain": "",
     "source": "GuruFocus.com",
-    "summary": "Baghdad targets 970,000 barrels a day at Majnoon and 6.6 million barrels of southern export capacity; contract terms are unpublished.",
+    "summary": "Strikes on tankers from the northern Gulf to the Gulf of Aden push Brent toward $88, reviving supply worries.",
+    "tag": "good",
+    "title": "Chevron Stocks Rise 2.06% as Gulf Tanker Attacks Lift Oil Prices",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.fool.com/coverage/charts/2026/12/17/chevron-vs-enbridge-which-energy-giant-is-seeing-better-revenue-trends/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Chevron's revenue rose year over year in most quarters, while Enbridge's rose in four of seven, a comparison worth weighing before the next report.",
     "tag": "neutral",
-    "title": "Exxon Mobil Stocks Move Lower After Signing Iraq Term Sheet for Majnoon Oilfield",
-    "why": "This news is about a competitor, not Chevron."
+    "title": "Chevron vs. Enbridge: Which Energy Giant Is Seeing Better Revenue Trends?",
+    "why": ""
    },
    {
-    "date": "2026-12-16",
-    "link": "https://www.tikr.com/blog/musk-evs-win-on-efficiency-even-if-the-whole-grid-is-powered-by-hydrocarbons-bad-news-for-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261216-fhp4f65m",
-    "plain": "A tech CEO stated that electric cars are more efficient than gasoline cars even with fossil fuel power.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysTesla CEO Elon Musk said on Dec. 14 that EVs use less fuel than gasoline cars even if all their electricity comes from burning fossil fuels.",
-    "tag": "bad",
-    "title": "Musk: EVs Win on Efficiency \u201cEven if the Whole Grid Is Powered by Hydrocarbons.\u201d Bad News for Exxon and Chevron",
-    "why": "It suggests future threats to gasoline demand."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://247wallst.com/investing/2026/12/16/20-years-on-wall-street-taught-me-5-large-cap-high-yield-energy-giants-you-never-sell/",
-    "plain": "An article discusses picking reliable large energy companies that pay steady cash rewards to their owners.",
+    "date": "2026-12-17",
+    "link": "https://247wallst.com/investing/2026/12/17/exxon-mobils-20-billion-buyback-plan-could-face-more-pressure-than-its-dividend-as-oil-prices-fall/",
+    "plain": "",
     "source": "24/7 Wall St.",
-    "summary": "A former Bear Stearns and Lehman broker watched Wall Street firms collapse, then built a dividend test that no oil crash could break. Which five energy payers passed, and which one cut its payout before?",
+    "summary": "Exxon just extended a 44-year dividend streak while crude slid and the stock sank. Its CEO swears the payout is untouchable, but one other cash commitment may be the first to give if a bad quarter hits.",
+    "tag": "mixed",
+    "title": "Exxon Mobil\u2019s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://247wallst.com/investing/2026/12/17/now-chevron-stock-is-becoming-an-ai-play/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Texas just cleared a gas-fired power plant that Chevron wants to build for a Microsoft data center. Before shareholders cheer, a few unanswered questions about cost, timing, and politics could decide whether it ever matters to the stock.",
     "tag": "neutral",
-    "title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Energy Giants You Never Sell",
-    "why": "It is an opinion piece about stock choices, not direct business news."
+    "title": "Now Chevron Stock Is Becoming an AI Play",
+    "why": ""
    }
   ],
-  "overview": "Recent news covers Chevron getting a large power plant approved in Texas, rising oil prices, and comments on electric vehicles."
+  "overview": null
  },
- "news_fetched": "2026-12-17",
+ "news_fetched": "2026-12-18",
  "profile": {
   "beta": 0.486,
   "city": "Houston",
   "country": "United States",
   "employees": 43039.0,
-  "forward_pe": 11.6875515,
+  "forward_pe": 11.9257765,
   "high_52w": 236.48,
   "industry": "Oil & Gas Integrated",
   "long_name": "Chevron Corporation",
   "low_52w": 147.08,
-  "market_cap": 376221204480.0,
-  "pe": 14.156387,
+  "market_cap": 383889637376.0,
+  "pe": 14.444935,
   "profit_margin": 0.11873999,
   "quote_type": "EQUITY",
   "revenue": 227179003904.0,

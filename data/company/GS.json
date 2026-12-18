@@ -103,127 +103,127 @@
  "news": [
   {
    "date": "2026-12-17",
-   "link": "https://stocktwits.com/news-articles/markets/equity/jbl-stock-jabil-goldman-sachs-bullish-q1-earnings-price-target/cNdT6rWRac7",
-   "source": "Stocktwits",
-   "summary": "Goldman Sachs sees multiple streams of revenue opportunities for Jabil.",
-   "title": "JBL Stock Heads For Best Week Since March 2020: What\u2019s Driving Goldman Sachs\u2019s Bullish Call Despite Price Target Cut?"
+   "link": "https://finance.yahoo.com/video/apollos-44b-spacex-deal-and-the-anti-ai-trade-reed-rayman-142214512.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Reed Rayman has spent 2026 writing some of the biggest checks in AI, including a $44 billion financing for SpaceX, and he still thinks the smartest money is also betting against the trend. The Apollo Global Management partner and Yahoo chairman joins Yahoo Finance Executive Editor Brian Sozzi to explain how Apollo structures these mega-deals so it isn't betting on what Nvidia chips are worth in three years, why he expects power, land, and capital to slow the 2027 build-out more than chip supply, and why that makes him bearish on some AI equities but bullish on AI credit.\n\nDisclosure: Yahoo is ",
+   "title": "Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://www.tikr.com/blog/anthropic-is-in-talks-to-borrow-17-billion-for-nvidia-chips-thats-good-news-for-nvidias-cash-flow?ref=yahoofinance&tlnk=yf-261216-qhrw8vc6",
-   "source": "TIKR",
-   "summary": "Key TakeawaysAnthropic is reportedly in early talks to borrow about $17 billion to buy Nvidia chips, with Goldman Sachs, Apollo and Blackstone arranging the debt. That\u2019s good news for Nvidia\u2019s cash flow, since outside lenders would carry most of the risk on the order.",
-   "title": "Anthropic Is in Talks to Borrow $17 Billion for Nvidia Chips. That\u2019s Good News for Nvidia\u2019s Cash Flow"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/video/goldman-top-us-equity-sale-195154956.html",
-   "source": "Bloomberg",
-   "summary": "Goldman Sachs is on track to lead its peers in working on US equity capital markets offerings in 2026, as deals got bigger to fund the artificial intelligence boom. Bloomberg's Scarlet Fu reports.",
-   "title": "Goldman to Top US Equity Sale Ranks"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://247wallst.com/investing/2026/12/16/the-dow-and-nasdaq-have-now-wiped-out-all-of-their-2026-gains/",
-   "source": "24/7 Wall St.",
-   "summary": "Five straight losing days have erased a year of progress, and the damage is not spread evenly. A few pricey stocks, a hot inflation reading, and one China report are driving the slide, but small caps tell a different story.",
-   "title": "The Dow and Nasdaq Have Now Wiped Out All of Their 2026 Gains"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-eyes-fewer-junior-162900391.html",
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-increases-yet-214503974.html",
    "source": "Zacks",
-   "summary": "GS may cut junior banker hiring by at least 10% as AI takes on routine work, while productivity gains could support efficiency.",
-   "title": "Goldman Sachs Eyes Fewer Junior Bankers: Can AI Fill the Gap?"
+   "summary": "The latest trading day saw Goldman Sachs (GS) settling at $813.53, representing a +2.6% change from its previous close.",
+   "title": "Goldman Sachs (GS) Increases Yet Falls Behind Market: What Investors Need to Know"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://www.barrons.com/articles/cleveland-cliffs-goldman-buy-steel-037876e5?siteid=yhoof2&yptr=yahoo",
+   "date": "2026-12-17",
+   "link": "https://www.barrons.com/articles/anthropic-ai-chips-nvidia-3e5439bb?siteid=yhoof2&yptr=yahoo",
    "source": "Barrons.com",
-   "summary": "When things start to get better in a commodity market, it can be the more challenged stocks that do the best.",
-   "title": "Why Goldman Is Betting on Unloved Steel Stock Cleveland-Cliffs"
+   "summary": "The company is reportedly in talks to raise $17 billion through the debt market to buy Nvidia chips.",
+   "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://www.barrons.com/articles/cleveland-cliffs-insiders-stock-a4bb98bc?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Top executives at Cleveland-Cliffs including its outgoing CEO have spent millions buying up shares of the steel maker on the open market.",
+   "title": "Cleveland-Cliffs Insiders Load Up on Battered Stock as Goldman Bets on a Comeback"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://www.thestreet.com/investing/goldman-sachs-sees-twist-in-oil-supply-amid-hormuz-crisis",
+   "source": "TheStreet",
+   "summary": "The oil market may be approaching a turning point that goes beyond daily price swings.",
+   "title": "Goldman Sachs sees twist in oil supply amid Hormuz crisis"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://www.barchart.com/story/news/9334947/dear-spacex-stock-fans-mark-your-calendars-for-december-18",
+   "source": "Barchart",
+   "summary": "Goldman Sachs has agreed to waive a specific condition of Musk\u2019s post-IPO lock-up agreement. Here\u2019s what the news means for SpaceX stock.",
+   "title": "Dear SpaceX Stock Fans, Mark Your Calendars for December 18"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "63e0f61bb05e",
+  "by": "rules",
+  "digest": "1edec8669091",
   "items": [
    {
     "date": "2026-12-17",
-    "link": "https://stocktwits.com/news-articles/markets/equity/jbl-stock-jabil-goldman-sachs-bullish-q1-earnings-price-target/cNdT6rWRac7",
-    "plain": "Goldman Sachs sees multiple ways for Jabil to make money and remains positive on the company.",
-    "source": "Stocktwits",
-    "summary": "Goldman Sachs sees multiple streams of revenue opportunities for Jabil.",
-    "tag": "good",
-    "title": "JBL Stock Heads For Best Week Since March 2020: What\u2019s Driving Goldman Sachs\u2019s Bullish Call Despite Price Target Cut?",
-    "why": "New money-making opportunities can help the client grow."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.tikr.com/blog/anthropic-is-in-talks-to-borrow-17-billion-for-nvidia-chips-thats-good-news-for-nvidias-cash-flow?ref=yahoofinance&tlnk=yf-261216-qhrw8vc6",
-    "plain": "Goldman Sachs is helping arrange a seventeen billion dollar loan for Anthropic to buy computer chips.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysAnthropic is reportedly in early talks to borrow about $17 billion to buy Nvidia chips, with Goldman Sachs, Apollo and Blackstone arranging the debt. That\u2019s good news for Nvidia\u2019s cash flow, since outside lenders would carry most of the risk on the order.",
-    "tag": "good",
-    "title": "Anthropic Is in Talks to Borrow $17 Billion for Nvidia Chips. That\u2019s Good News for Nvidia\u2019s Cash Flow",
-    "why": "Arranging large loans brings in fees for the bank."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/video/goldman-top-us-equity-sale-195154956.html",
-    "plain": "Goldman Sachs is leading the way in helping companies sell shares to the public in the United States.",
-    "source": "Bloomberg",
-    "summary": "Goldman Sachs is on track to lead its peers in working on US equity capital markets offerings in 2026, as deals got bigger to fund the artificial intelligence boom. Bloomberg's Scarlet Fu reports.",
-    "tag": "good",
-    "title": "Goldman to Top US Equity Sale Ranks",
-    "why": "Leading major deals brings in high status and fees."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://247wallst.com/investing/2026/12/16/the-dow-and-nasdaq-have-now-wiped-out-all-of-their-2026-gains/",
-    "plain": "The stock market lost all of its gains for the year after five straight days of falling prices.",
-    "source": "24/7 Wall St.",
-    "summary": "Five straight losing days have erased a year of progress, and the damage is not spread evenly. A few pricey stocks, a hot inflation reading, and one China report are driving the slide, but small caps tell a different story.",
+    "link": "https://finance.yahoo.com/video/apollos-44b-spacex-deal-and-the-anti-ai-trade-reed-rayman-142214512.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Reed Rayman has spent 2026 writing some of the biggest checks in AI, including a $44 billion financing for SpaceX, and he still thinks the smartest money is also betting against the trend. The Apollo Global Management partner and Yahoo chairman joins Yahoo Finance Executive Editor Brian Sozzi to explain how Apollo structures these mega-deals so it isn't betting on what Nvidia chips are worth in three years, why he expects power, land, and capital to slow the 2027 build-out more than chip supply, and why that makes him bearish on some AI equities but bullish on AI credit.\n\nDisclosure: Yahoo is ",
     "tag": "neutral",
-    "title": "The Dow and Nasdaq Have Now Wiped Out All of Their 2026 Gains",
-    "why": "This is a general market event without direct action mentioned for the bank."
+    "title": "Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman",
+    "why": ""
    },
    {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-eyes-fewer-junior-162900391.html",
-    "plain": "Goldman Sachs might hire ten percent fewer entry-level bankers because artificial intelligence can do routine tasks.",
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-increases-yet-214503974.html",
+    "plain": "",
     "source": "Zacks",
-    "summary": "GS may cut junior banker hiring by at least 10% as AI takes on routine work, while productivity gains could support efficiency.",
-    "tag": "good",
-    "title": "Goldman Sachs Eyes Fewer Junior Bankers: Can AI Fill the Gap?",
-    "why": "Lower hiring costs can make the business more efficient."
+    "summary": "The latest trading day saw Goldman Sachs (GS) settling at $813.53, representing a +2.6% change from its previous close.",
+    "tag": "bad",
+    "title": "Goldman Sachs (GS) Increases Yet Falls Behind Market: What Investors Need to Know",
+    "why": ""
    },
    {
-    "date": "2026-12-16",
-    "link": "https://www.barrons.com/articles/cleveland-cliffs-goldman-buy-steel-037876e5?siteid=yhoof2&yptr=yahoo",
-    "plain": "Goldman Sachs is placing a positive bet on Cleveland-Cliffs, a struggling steel company.",
+    "date": "2026-12-17",
+    "link": "https://www.barrons.com/articles/anthropic-ai-chips-nvidia-3e5439bb?siteid=yhoof2&yptr=yahoo",
+    "plain": "",
     "source": "Barrons.com",
-    "summary": "When things start to get better in a commodity market, it can be the more challenged stocks that do the best.",
+    "summary": "The company is reportedly in talks to raise $17 billion through the debt market to buy Nvidia chips.",
     "tag": "neutral",
-    "title": "Why Goldman Is Betting on Unloved Steel Stock Cleveland-Cliffs",
-    "why": "It shows a sector bet but lacks specific business impact details."
+    "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.barrons.com/articles/cleveland-cliffs-insiders-stock-a4bb98bc?siteid=yhoof2&yptr=yahoo",
+    "plain": "",
+    "source": "Barrons.com",
+    "summary": "Top executives at Cleveland-Cliffs including its outgoing CEO have spent millions buying up shares of the steel maker on the open market.",
+    "tag": "neutral",
+    "title": "Cleveland-Cliffs Insiders Load Up on Battered Stock as Goldman Bets on a Comeback",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.thestreet.com/investing/goldman-sachs-sees-twist-in-oil-supply-amid-hormuz-crisis",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "The oil market may be approaching a turning point that goes beyond daily price swings.",
+    "tag": "neutral",
+    "title": "Goldman Sachs sees twist in oil supply amid Hormuz crisis",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.barchart.com/story/news/9334947/dear-spacex-stock-fans-mark-your-calendars-for-december-18",
+    "plain": "",
+    "source": "Barchart",
+    "summary": "Goldman Sachs has agreed to waive a specific condition of Musk\u2019s post-IPO lock-up agreement. Here\u2019s what the news means for SpaceX stock.",
+    "tag": "neutral",
+    "title": "Dear SpaceX Stock Fans, Mark Your Calendars for December 18",
+    "why": ""
    }
   ],
-  "overview": "Goldman Sachs is arranging major loans, leading stock sales, and exploring artificial intelligence to handle routine banking tasks."
+  "overview": null
  },
- "news_fetched": "2026-12-17",
+ "news_fetched": "2026-12-18",
  "profile": {
   "beta": 1.285,
   "city": "New York",
   "country": "United States",
   "employees": 47500.0,
-  "forward_pe": 10.664033,
+  "forward_pe": 10.954123,
   "high_52w": 1153.99,
   "industry": "Capital Markets",
   "long_name": "The Goldman Sachs Group, Inc.",
   "low_52w": 770.09,
-  "market_cap": 228711333888.0,
-  "pe": 11.401006,
+  "market_cap": 234932862976.0,
+  "pe": 11.711143,
   "profit_margin": 0.31208,
   "quote_type": "EQUITY",
   "revenue": 71036002304.0,

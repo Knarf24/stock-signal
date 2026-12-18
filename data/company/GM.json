@@ -94,128 +94,128 @@
  },
  "news": [
   {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-gm-surpasses-market-214504000.html",
-   "source": "Zacks",
-   "summary": "The latest trading day saw General Motors (GM) settling at $82.55, representing a +2.05% change from its previous close.",
-   "title": "General Motors (GM) Surpasses Market Returns: Some Facts Worth Knowing"
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/article/house-follows-senate-in-passing-china-car-ban-bill-with-trumps-signature-the-last-hurdle-164528356.html",
+   "source": "Yahoo Finance",
+   "summary": "US lawmakers have crossed the finish line its push to codify a ban on Chinese cars into law. The question is whether President Trump will sign it.",
+   "title": "House follows Senate in passing China car ban bill, with Trump's signature the last hurdle"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://247wallst.com/investing/etf/2026/12/16/qqq-holders-start-owning-anthropic-on-dec-21-after-the-stock-already-ran-62-2-above-its-83-ipo-price/",
+   "date": "2026-12-17",
+   "link": "https://www.investors.com/news/sp-500-nasdaq-anthropic-coreweave-cheniere-energy-roivant/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "The S&P 500 and the Nasdaq 100 will rebalance after the close on Friday.",
+   "title": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205520561.html",
+   "source": "MT Newswires",
+   "summary": "Consumer stocks rose late Thursday afternoon with the State Street Consumer Staples Select Sector SP",
+   "title": "Sector Update: Consumer Stocks Rise Late Afternoon"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://www.barrons.com/articles/chinese-car-ban-ford-gm-stock-cd8801e4?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "The House of Representatives passed a bill effectively banning the sale of Chinese cars in the U.S.",
+   "title": "Chinese Cars Aren\u2019t Coming to the U.S. What It Means for Ford and GM Stock."
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://www.fool.com/investing/2026/12/17/mp-materials-and-usa-rare-earth-both-have-washington-s-support-only-one-has-a-price-floor-at-home/",
+   "source": "Motley Fool",
+   "summary": "Grants and loans can fund a build-out, but rare-earth profits still depend on price floors.",
+   "title": "MP Materials and USA Rare Earth Both Have Washington's Support. Only One Has a Price Floor at Home."
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://247wallst.com/investing/2026/12/17/ford-is-still-down-11-this-year-could-congresss-15-year-ban-on-chinese-cars-now-headed-to-trump-get-ford-stock-back-to-13/",
    "source": "24/7 Wall St.",
-   "summary": "Your retirement account's QQQ shares are about to take on a hot new AI name, and the timing may not be in your favor. Here is what index funds buy, when they buy it, and who already collected the gains.",
-   "title": "QQQ Holders Start Owning Anthropic on Dec. 21, After the Stock Already Ran 62.2% Above Its $83 IPO Price"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.freep.com/story/money/cars/general-motors/2026/12/16/commercial-electric-van-plan-scrapped-gm-hyundai/93265014007/",
-   "source": "Detroit Free Press",
-   "summary": "GM and Hyundai are reportedly walking away from an agreement for joint vehicle development. But GM says the collaboration is still on.",
-   "title": "GM reportedly drops plan to build EV van with Hyundai. What we know"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://stocktwits.com/news-articles/markets/equity/tesla-s-us-sales-set-to-fall-10-in-2026-toyota-to-close-gap-on-gm-cox-automotive-says/cNdGKLyRaTM",
-   "source": "Stocktwits",
-   "summary": "Cox Automotive sees Tesla\u2019s market share declining to 3.3% from 3.6% last year.",
-   "title": "Tesla\u2019s US Sales Set To Fall 10% In 2026, Toyota To Close Gap On GM, Cox Automotive Says"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://247wallst.com/investing/2026/12/16/will-bill-ford-come-back-as-ford-ceo/",
-   "source": "24/7 Wall St.",
-   "summary": "Ford's stock has stumbled for five years, its footprint has shrunk to one market, and the family holds all the voting power. With options running thin, one familiar name may hold the only play left in a brutal industry.",
-   "title": "Will Bill Ford Come Back As Ford CEO?"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-chevron-upgraded-wall-streets-134235004.html",
-   "source": "The Fly",
-   "summary": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls",
-   "title": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls"
+   "summary": "Congress just built a 15-year wall around Detroit, and the vote was nearly unanimous. So why is Ford stock still stuck below last year's price, and what would it take for the shield to finally pay off?",
+   "title": "Ford Is Still Down 11% This Year. Could Congress\u2019s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "0154ed06bdd2",
+  "by": "rules",
+  "digest": "8bfc5b0cfe50",
   "items": [
    {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-gm-surpasses-market-214504000.html",
-    "plain": "General Motors stock price went up by two percent to reach $82.55.",
-    "source": "Zacks",
-    "summary": "The latest trading day saw General Motors (GM) settling at $82.55, representing a +2.05% change from its previous close.",
-    "tag": "neutral",
-    "title": "General Motors (GM) Surpasses Market Returns: Some Facts Worth Knowing",
-    "why": "Stock price changes do not change the core business operations."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://247wallst.com/investing/etf/2026/12/16/qqq-holders-start-owning-anthropic-on-dec-21-after-the-stock-already-ran-62-2-above-its-83-ipo-price/",
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/article/house-follows-senate-in-passing-china-car-ban-bill-with-trumps-signature-the-last-hurdle-164528356.html",
     "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Your retirement account's QQQ shares are about to take on a hot new AI name, and the timing may not be in your favor. Here is what index funds buy, when they buy it, and who already collected the gains.",
-    "tag": "neutral",
-    "title": "QQQ Holders Start Owning Anthropic on Dec. 21, After the Stock Already Ran 62.2% Above Its $83 IPO Price",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.freep.com/story/money/cars/general-motors/2026/12/16/commercial-electric-van-plan-scrapped-gm-hyundai/93265014007/",
-    "plain": "General Motors reportedly dropped a plan to build an electric van with Hyundai, though GM says they are still working together.",
-    "source": "Detroit Free Press",
-    "summary": "GM and Hyundai are reportedly walking away from an agreement for joint vehicle development. But GM says the collaboration is still on.",
-    "tag": "mixed",
-    "title": "GM reportedly drops plan to build EV van with Hyundai. What we know",
-    "why": "Joint work on electric vans faced changes but cooperation continues."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://stocktwits.com/news-articles/markets/equity/tesla-s-us-sales-set-to-fall-10-in-2026-toyota-to-close-gap-on-gm-cox-automotive-says/cNdGKLyRaTM",
-    "plain": "An automotive report says Toyota is expected to close the sales gap on General Motors as Tesla sales fall.",
-    "source": "Stocktwits",
-    "summary": "Cox Automotive sees Tesla\u2019s market share declining to 3.3% from 3.6% last year.",
+    "source": "Yahoo Finance",
+    "summary": "US lawmakers have crossed the finish line its push to codify a ban on Chinese cars into law. The question is whether President Trump will sign it.",
     "tag": "bad",
-    "title": "Tesla\u2019s US Sales Set To Fall 10% In 2026, Toyota To Close Gap On GM, Cox Automotive Says",
-    "why": "Competitors getting closer to sales totals can reduce market dominance."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://247wallst.com/investing/2026/12/16/will-bill-ford-come-back-as-ford-ceo/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Ford's stock has stumbled for five years, its footprint has shrunk to one market, and the family holds all the voting power. With options running thin, one familiar name may hold the only play left in a brutal industry.",
-    "tag": "neutral",
-    "title": "Will Bill Ford Come Back As Ford CEO?",
+    "title": "House follows Senate in passing China car ban bill, with Trump's signature the last hurdle",
     "why": ""
    },
    {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-chevron-upgraded-wall-streets-134235004.html",
+    "date": "2026-12-17",
+    "link": "https://www.investors.com/news/sp-500-nasdaq-anthropic-coreweave-cheniere-energy-roivant/?src=A00220&yptr=yahoo",
     "plain": "",
-    "source": "The Fly",
-    "summary": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls",
-    "tag": "mixed",
-    "title": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls",
+    "source": "Investor's Business Daily",
+    "summary": "The S&P 500 and the Nasdaq 100 will rebalance after the close on Friday.",
+    "tag": "neutral",
+    "title": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205520561.html",
+    "plain": "",
+    "source": "MT Newswires",
+    "summary": "Consumer stocks rose late Thursday afternoon with the State Street Consumer Staples Select Sector SP",
+    "tag": "good",
+    "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.barrons.com/articles/chinese-car-ban-ford-gm-stock-cd8801e4?siteid=yhoof2&yptr=yahoo",
+    "plain": "",
+    "source": "Barrons.com",
+    "summary": "The House of Representatives passed a bill effectively banning the sale of Chinese cars in the U.S.",
+    "tag": "neutral",
+    "title": "Chinese Cars Aren\u2019t Coming to the U.S. What It Means for Ford and GM Stock.",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.fool.com/investing/2026/12/17/mp-materials-and-usa-rare-earth-both-have-washington-s-support-only-one-has-a-price-floor-at-home/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Grants and loans can fund a build-out, but rare-earth profits still depend on price floors.",
+    "tag": "neutral",
+    "title": "MP Materials and USA Rare Earth Both Have Washington's Support. Only One Has a Price Floor at Home.",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://247wallst.com/investing/2026/12/17/ford-is-still-down-11-this-year-could-congresss-15-year-ban-on-chinese-cars-now-headed-to-trump-get-ford-stock-back-to-13/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Congress just built a 15-year wall around Detroit, and the vote was nearly unanimous. So why is Ford stock still stuck below last year's price, and what would it take for the shield to finally pay off?",
+    "tag": "bad",
+    "title": "Ford Is Still Down 11% This Year. Could Congress\u2019s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?",
     "why": ""
    }
   ],
-  "overview": "Recent news covers General Motors stock price changes, changes in partnership plans, and competitors closing sales gaps."
+  "overview": null
  },
- "news_fetched": "2026-12-17",
+ "news_fetched": "2026-12-18",
  "profile": {
   "beta": 1.415,
   "city": "Detroit",
   "country": "United States",
   "employees": 156000.0,
-  "forward_pe": 5.5869365,
+  "forward_pe": 5.6424336,
   "high_52w": 93.7,
   "industry": "Auto Manufacturers",
   "long_name": "General Motors Company",
   "low_52w": 70.43,
-  "market_cap": 69635006464.0,
-  "pe": 18.063457,
+  "market_cap": 70326722560.0,
+  "pe": 18.242887,
   "profit_margin": 0.021170001,
   "quote_type": "EQUITY",
   "revenue": 186952007680.0,

@@ -21,127 +21,127 @@
  "news": [
   {
    "date": "2026-12-17",
-   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys.",
-   "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys"
+   "link": "https://finance.yahoo.com/markets/stocks/article/tesla-faces-robotaxi-setback-with-crash-in-round-rock-texas-151419262.html",
+   "source": "Yahoo Finance",
+   "summary": "Tesla's burgeoning robotaxi network hit a setback in Texas this week.",
+   "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas"
   },
   {
    "date": "2026-12-17",
-   "link": "https://247wallst.com/investing/2026/12/16/jim-cramer-is-delighted-for-spacex-holders-that-the-tesla-deal-died/",
-   "source": "24/7 Wall St.",
-   "summary": "Tesla and SpaceX walked away from the table over valuation, and one famous TV host says one side got lucky. His math on premiums, earnings multiples, and Elon Musk's role reveals who he thinks dodged the bigger risk, and why bulls still expect a sequel.",
-   "title": "Jim Cramer Is \u2018Delighted\u2019 for SpaceX Holders That the Tesla Deal Died"
+   "link": "https://www.fool.com/investing/2026/12/17/tesla-stock-is-down-18-in-2026-europe-could-help-in-2027/",
+   "source": "Motley Fool",
+   "summary": "Tesla's stock has been under pressure, but a vote in Europe could unlock a big new market for its self-driving software.",
+   "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027."
   },
   {
    "date": "2026-12-17",
-   "link": "https://stocktwits.com/news-articles/markets/equity/meta-reportedly-plans-to-set-monthly-ai-limits-to-curb-compute-costs/cNdTxZIRac2",
-   "source": "Stocktwits",
-   "summary": "Meta plans to enforce role-based monthly AI token allowances for full-time workers starting in January to control internal spending after surging usage, The Information reported.",
-   "title": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs"
+   "link": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional",
+   "source": "TheStreet",
+   "summary": "One quiet pay plan twist backs his claim.",
+   "title": "Elon Musk says owning a Tesla, or any car, will soon be optional"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/did-robotaxi-competition-just-shift-232109393.html",
-   "source": "Simply Wall St.",
-   "summary": "Recent updates around Uber Technologies focus on partnerships in autonomous driving and retail, including fully driverless rides in Las Vegas through Motional and long-term robotaxi plans with Rivian, while Tesla and Waymo advance their own self-driving services. An interesting twist is that Uber is committing large resources to autonomous partnerships just as rivals roll out lower priced robotaxis, which raises practical questions about who captures trip economics when the driver cost...",
-   "title": "Did Robotaxi Competition Just Shift Uber Stock's Investment Narrative?"
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/technology/articles/elon-musks-tesla-cybercab-undercuts-223008308.html",
+   "source": "Benzinga",
+   "summary": "Quick Read Tesla\u2019s Cybercab undercut Uber\u2019s surge pricing by nearly 70% in one Austin ride comparison, offering a glimpse of how Elon Musk\u2019s robotaxi service could challenge traditional ride-hailing companies. Tesla investor and YouTuber Dave Lee said he paid $13...",
+   "title": "Elon Musk's Tesla Cybercab Undercuts Uber by Nearly 70% During Surge Pricing in Austin, Says YouTuber Dave Lee: 'Can't Wait to See...'"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://www.barrons.com/articles/spacex-broadcom-nvidia-chips-ai-tech-6daf6161?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "A SpaceX AI chip could be ready for service by 2029, according to a published report.",
-   "title": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia."
+   "date": "2026-12-17",
+   "link": "https://www.tikr.com/blog/musk-promises-2027-will-be-even-wilder-teslas-robotaxi-now-has-to-show-up-in-its-revenue?ref=yahoofinance&tlnk=yf-261217-mcfgjvmj",
+   "source": "TIKR",
+   "summary": "Key TakeawaysElon Musk replied on X that \u201cthe world in 2027 will be even wilder\u201d to a post that credited Tesla with Cybercab in commercial service, 15 million estimated autonomous miles and eight US cities. Robotaxi revenue is still small even at WeRide: WeRide\u2019s robotaxi revenue passed RMB100 million for the first time.",
+   "title": "Musk Promises 2027 \u201cWill Be Even Wilder.\u201d Tesla\u2019s Robotaxi Now Has to Show Up in Its Revenue"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/technology/ai/articles/spacex-partners-broadcom-develop-custom-223311851.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- SpaceX (NASDAQ:SPCX) is developing a custom artificial intelligence chip in partnership with Broadcom Inc (NASDAQ:AVGO), Reuters reported Wednesday, citing two people briefed on the plans. The initiative positions Elon Musk\u2019s aerospace and technology firm to diversify its silicon supply chain and potentially reduce its reliance on Nvidia.",
-   "title": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports"
+   "date": "2026-12-17",
+   "link": "https://www.fool.com/investing/2026/12/17/stellantis-plans-to-idle-north-american-production-plants-should-tesla-rivian-or-lucid-investors-worry/",
+   "source": "Motley Fool",
+   "summary": "Stellantis is pausing every North American assembly plant it runs.",
+   "title": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "b48d366beb56",
+  "digest": "d339bbdbb56f",
   "items": [
    {
     "date": "2026-12-17",
-    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
-    "plain": "",
-    "source": "Investor's Business Daily",
-    "summary": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys.",
+    "link": "https://finance.yahoo.com/markets/stocks/article/tesla-faces-robotaxi-setback-with-crash-in-round-rock-texas-151419262.html",
+    "plain": "A Tesla robotaxi was involved in a crash in Texas.",
+    "source": "Yahoo Finance",
+    "summary": "Tesla's burgeoning robotaxi network hit a setback in Texas this week.",
+    "tag": "bad",
+    "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas",
+    "why": "Crashes slow down the testing and approval of self-driving cars."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.fool.com/investing/2026/12/17/tesla-stock-is-down-18-in-2026-europe-could-help-in-2027/",
+    "plain": "A vote in Europe could help Tesla sell its self-driving software.",
+    "source": "Motley Fool",
+    "summary": "Tesla's stock has been under pressure, but a vote in Europe could unlock a big new market for its self-driving software.",
     "tag": "good",
-    "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-    "why": ""
+    "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
+    "why": "It opens up a brand new market for their software."
    },
    {
     "date": "2026-12-17",
-    "link": "https://247wallst.com/investing/2026/12/16/jim-cramer-is-delighted-for-spacex-holders-that-the-tesla-deal-died/",
-    "plain": "Tesla and SpaceX stopped talking about a deal because they could not agree on the price.",
-    "source": "24/7 Wall St.",
-    "summary": "Tesla and SpaceX walked away from the table over valuation, and one famous TV host says one side got lucky. His math on premiums, earnings multiples, and Elon Musk's role reveals who he thinks dodged the bigger risk, and why bulls still expect a sequel.",
+    "link": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional",
+    "plain": "Elon Musk claims owning a car will soon be optional.",
+    "source": "TheStreet",
+    "summary": "One quiet pay plan twist backs his claim.",
     "tag": "neutral",
-    "title": "Jim Cramer Is \u2018Delighted\u2019 for SpaceX Holders That the Tesla Deal Died",
-    "why": "The potential deal was canceled, leaving both companies independent."
+    "title": "Elon Musk says owning a Tesla, or any car, will soon be optional",
+    "why": "It is a future prediction rather than a business event."
    },
    {
     "date": "2026-12-17",
-    "link": "https://stocktwits.com/news-articles/markets/equity/meta-reportedly-plans-to-set-monthly-ai-limits-to-curb-compute-costs/cNdTxZIRac2",
-    "plain": "",
-    "source": "Stocktwits",
-    "summary": "Meta plans to enforce role-based monthly AI token allowances for full-time workers starting in January to control internal spending after surging usage, The Information reported.",
-    "tag": "neutral",
-    "title": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs",
-    "why": ""
+    "link": "https://finance.yahoo.com/technology/articles/elon-musks-tesla-cybercab-undercuts-223008308.html",
+    "plain": "A Tesla robotaxi ride was much cheaper than Uber during surge pricing in Austin.",
+    "source": "Benzinga",
+    "summary": "Quick Read Tesla\u2019s Cybercab undercut Uber\u2019s surge pricing by nearly 70% in one Austin ride comparison, offering a glimpse of how Elon Musk\u2019s robotaxi service could challenge traditional ride-hailing companies. Tesla investor and YouTuber Dave Lee said he paid $13...",
+    "tag": "good",
+    "title": "Elon Musk's Tesla Cybercab Undercuts Uber by Nearly 70% During Surge Pricing in Austin, Says YouTuber Dave Lee: 'Can't Wait to See...'",
+    "why": "Lower prices could help Tesla compete against traditional ride services."
    },
    {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/did-robotaxi-competition-just-shift-232109393.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Recent updates around Uber Technologies focus on partnerships in autonomous driving and retail, including fully driverless rides in Las Vegas through Motional and long-term robotaxi plans with Rivian, while Tesla and Waymo advance their own self-driving services. An interesting twist is that Uber is committing large resources to autonomous partnerships just as rivals roll out lower priced robotaxis, which raises practical questions about who captures trip economics when the driver cost...",
-    "tag": "neutral",
-    "title": "Did Robotaxi Competition Just Shift Uber Stock's Investment Narrative?",
-    "why": ""
+    "date": "2026-12-17",
+    "link": "https://www.tikr.com/blog/musk-promises-2027-will-be-even-wilder-teslas-robotaxi-now-has-to-show-up-in-its-revenue?ref=yahoofinance&tlnk=yf-261217-mcfgjvmj",
+    "plain": "Tesla's self-driving cars are operating in several cities, but money made from them is still small.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysElon Musk replied on X that \u201cthe world in 2027 will be even wilder\u201d to a post that credited Tesla with Cybercab in commercial service, 15 million estimated autonomous miles and eight US cities. Robotaxi revenue is still small even at WeRide: WeRide\u2019s robotaxi revenue passed RMB100 million for the first time.",
+    "tag": "mixed",
+    "title": "Musk Promises 2027 \u201cWill Be Even Wilder.\u201d Tesla\u2019s Robotaxi Now Has to Show Up in Its Revenue",
+    "why": "Growth is happening, but it is not yet a big source of money."
    },
    {
-    "date": "2026-12-16",
-    "link": "https://www.barrons.com/articles/spacex-broadcom-nvidia-chips-ai-tech-6daf6161?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "Barrons.com",
-    "summary": "A SpaceX AI chip could be ready for service by 2029, according to a published report.",
+    "date": "2026-12-17",
+    "link": "https://www.fool.com/investing/2026/12/17/stellantis-plans-to-idle-north-american-production-plants-should-tesla-rivian-or-lucid-investors-worry/",
+    "plain": "Another car company, Stellantis, is pausing its North American factories.",
+    "source": "Motley Fool",
+    "summary": "Stellantis is pausing every North American assembly plant it runs.",
     "tag": "neutral",
-    "title": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/technology/ai/articles/spacex-partners-broadcom-develop-custom-223311851.html",
-    "plain": "",
-    "source": "Investing.com",
-    "summary": "Investing.com -- SpaceX (NASDAQ:SPCX) is developing a custom artificial intelligence chip in partnership with Broadcom Inc (NASDAQ:AVGO), Reuters reported Wednesday, citing two people briefed on the plans. The initiative positions Elon Musk\u2019s aerospace and technology firm to diversify its silicon supply chain and potentially reduce its reliance on Nvidia.",
-    "tag": "neutral",
-    "title": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
-    "why": ""
+    "title": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
+    "why": "The news is about a rival company, not Tesla itself."
    }
   ],
-  "overview": "Recent news focuses on a failed business deal between Tesla and SpaceX over valuation, alongside broader tech industry updates involving artificial intelligence chips and self-driving competitors."
+  "overview": "Tesla is expanding its robotaxi service and self-driving goals, though it recently faced a crash in Texas and questions about bringing in steady money."
  },
- "news_fetched": "2026-12-17",
+ "news_fetched": "2026-12-18",
  "profile": {
   "beta": 1.713,
   "city": "Austin",
   "country": "United States",
   "employees": 134785.0,
-  "forward_pe": 167.92688,
+  "forward_pe": 173.68672,
   "high_52w": 498.83,
   "industry": "Auto Manufacturers",
   "long_name": "Tesla, Inc.",
   "low_52w": 297.38,
-  "market_cap": 1437064757248.0,
-  "pe": 403.95557,
+  "market_cap": 1486355562496.0,
+  "pe": 417.81113,
   "profit_margin": 0.031070001,
   "quote_type": "EQUITY",
   "revenue": 103569997824.0,

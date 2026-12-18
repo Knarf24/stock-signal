@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-play-costco-stock-q1-151400957.html",
-   "source": "Zacks",
-   "summary": "Costco stock slides despite strong Q1 results. Can membership growth, digital momentum and expansion offset premium valuation and near-term earnings pressures?",
-   "title": "How Investors Should Play Costco Stock After Its Q1 Earnings Report"
+   "date": "2026-12-17",
+   "link": "https://www.fool.com/coverage/charts/2026/12/17/home-depot-vs-target-which-retail-giant-show-the-superior-revenue-trend/",
+   "source": "Motley Fool",
+   "summary": "Home Depot's revenue peaked in the quarter ended Aug. 2, 2026, while Target's rose in five of seven quarters, and the article tracks eight quarters of results side by side.",
+   "title": "Home Depot vs. Target: Which Retail Giant Show the Superior Revenue Trend?"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/technology/ai/articles/costcos-digital-sales-surge-19-150100492.html",
-   "source": "Zacks",
-   "summary": "Costco's digital sales climb 19.6% as stronger online traffic, expanded same-day delivery and AI-powered enhancements make shopping more convenient.",
-   "title": "Costco's Digital Sales Surge 19.6%: Can AI Sustain the Momentum?"
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/small-business/articles/returnpro-nrf-release-latest-data-194455327.html",
+   "source": "Exec Edge",
+   "summary": "By Karen Roman ReturnPro together with the National Retail Federation said they released early findings from their \u201cState of Retail Returns 2027\u201d report, which found that around 1 in 5 holiday sales are expected to be returned in 2026. The full study, expected for early January 2027, found holiday returns are projected to rise with [\u2026] The post ReturnPro & NRF Release Latest Data on Holiday Retail Returns appeared first on ExecEdge.",
+   "title": "ReturnPro & NRF Release Latest Data on Holiday Retail Returns"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/expedia-thor-industries-highlighted-zacks-142700183.html",
-   "source": "Zacks",
-   "summary": "Expedia rides resilient travel demand, THOR struggles with weakening RV sales, while Target, Best Buy and Five Below target holiday spending.",
-   "title": "Expedia and THOR Industries have been highlighted as Zacks Bull and Bear of the Day"
+   "date": "2026-12-17",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/17/mercadolibre-vs-target-which-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Can MercadoLibre's fintech-fueled growth in Latin America outpace Target's omnichannel stability in the U.S. over the next few years?",
+   "title": "MercadoLibre vs. Target: Which Stock Is a Better Buy for 2027?"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-target-corporation-130005212.html",
-   "source": "Zacks",
-   "summary": "Zacks.com users have recently been watching Target (TGT) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
-   "title": "Investors Heavily Search Target Corporation (TGT): Here is What You Need to Know"
+   "date": "2026-12-17",
+   "link": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
+   "source": "Retail Dive",
+   "summary": "Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Target.",
+   "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://www.tikr.com/blog/opinion-walmart-costco-and-starbucks-multiples-are-frankly-indefensible-per-ed-elson-who-falls-first?ref=yahoofinance&tlnk=yf-261216-95r692fm",
-   "source": "TIKR",
-   "summary": "Key TakeawaysEd Elson called the trailing multiples on Walmart, Costco and Starbucks indefensible, and he expects investors to move into bonds in 2027. Walmart\u2019s premium to its own history is the biggest of the three: 39x forward earnings against a five-year average of 30x, and Target grew comparable sales nearly twice as fast last quarter.",
-   "title": "Opinion: Walmart, Costco and Starbucks Multiples Are \u201cFrankly Indefensible,\u201d per Ed Elson. Who Falls First?"
+   "date": "2026-12-17",
+   "link": "https://wwd.com/beauty-industry-news/beauty-features/prequel-skin-care-ulta-beauty-nationwide-launch-1239503111/",
+   "source": "WWD",
+   "summary": "The dermatologist-founded skin care brand will enter more than 1,500 doors on Dec. 26.",
+   "title": "EXCLUSIVE: Prequel to Launch at Ulta Beauty Nationwide"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://www.thestreet.com/retail/dollar-general-cuts-1600-products-with-more-to-come",
+   "date": "2026-12-17",
+   "link": "https://www.thestreet.com/retail/costco-has-a-bold-strategy-to-force-vendors-to-lower-prices",
    "source": "TheStreet",
-   "summary": "The chain is betting that shoppers want low prices more than anything else.",
-   "title": "Dollar General quietly made a major in-store change"
+   "summary": "Members benefit, and sometimes the chain doesn\u2019t even have to ask.",
+   "title": "Costco has a quiet plan that helps members"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "033c3d3a6ce6",
+  "by": "rules",
+  "digest": "93f924fe66b3",
   "items": [
    {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-play-costco-stock-q1-151400957.html",
-    "plain": "Costco stock fell even after reporting strong first-quarter results, while facing questions about membership growth and online momentum.",
-    "source": "Zacks",
-    "summary": "Costco stock slides despite strong Q1 results. Can membership growth, digital momentum and expansion offset premium valuation and near-term earnings pressures?",
-    "tag": "mixed",
-    "title": "How Investors Should Play Costco Stock After Its Q1 Earnings Report",
-    "why": "Strong results help, but higher costs and high valuations create pressure."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/technology/ai/articles/costcos-digital-sales-surge-19-150100492.html",
-    "plain": "Costco grew its online sales by nearly twenty percent due to more website traffic and better delivery options.",
-    "source": "Zacks",
-    "summary": "Costco's digital sales climb 19.6% as stronger online traffic, expanded same-day delivery and AI-powered enhancements make shopping more convenient.",
-    "tag": "good",
-    "title": "Costco's Digital Sales Surge 19.6%: Can AI Sustain the Momentum?",
-    "why": "Higher online sales bring in more customer purchases."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/expedia-thor-industries-highlighted-zacks-142700183.html",
-    "plain": "Target, along with other retailers, is focusing heavily on capturing holiday shopping spending.",
-    "source": "Zacks",
-    "summary": "Expedia rides resilient travel demand, THOR struggles with weakening RV sales, while Target, Best Buy and Five Below target holiday spending.",
-    "tag": "good",
-    "title": "Expedia and THOR Industries have been highlighted as Zacks Bull and Bear of the Day",
-    "why": "Holiday shopping events usually bring in high customer spending."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-target-corporation-130005212.html",
-    "plain": "Online users have been searching for more information about Target lately.",
-    "source": "Zacks",
-    "summary": "Zacks.com users have recently been watching Target (TGT) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
+    "date": "2026-12-17",
+    "link": "https://www.fool.com/coverage/charts/2026/12/17/home-depot-vs-target-which-retail-giant-show-the-superior-revenue-trend/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Home Depot's revenue peaked in the quarter ended Aug. 2, 2026, while Target's rose in five of seven quarters, and the article tracks eight quarters of results side by side.",
     "tag": "neutral",
-    "title": "Investors Heavily Search Target Corporation (TGT): Here is What You Need to Know",
-    "why": "Public interest does not directly change everyday business operations."
+    "title": "Home Depot vs. Target: Which Retail Giant Show the Superior Revenue Trend?",
+    "why": ""
    },
    {
-    "date": "2026-12-16",
-    "link": "https://www.tikr.com/blog/opinion-walmart-costco-and-starbucks-multiples-are-frankly-indefensible-per-ed-elson-who-falls-first?ref=yahoofinance&tlnk=yf-261216-95r692fm",
-    "plain": "An analyst noted that Target grew its comparable sales nearly twice as fast as Walmart last quarter.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysEd Elson called the trailing multiples on Walmart, Costco and Starbucks indefensible, and he expects investors to move into bonds in 2027. Walmart\u2019s premium to its own history is the biggest of the three: 39x forward earnings against a five-year average of 30x, and Target grew comparable sales nearly twice as fast last quarter.",
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/small-business/articles/returnpro-nrf-release-latest-data-194455327.html",
+    "plain": "",
+    "source": "Exec Edge",
+    "summary": "By Karen Roman ReturnPro together with the National Retail Federation said they released early findings from their \u201cState of Retail Returns 2027\u201d report, which found that around 1 in 5 holiday sales are expected to be returned in 2026. The full study, expected for early January 2027, found holiday returns are projected to rise with [\u2026] The post ReturnPro & NRF Release Latest Data on Holiday Retail Returns appeared first on ExecEdge.",
+    "tag": "neutral",
+    "title": "ReturnPro & NRF Release Latest Data on Holiday Retail Returns",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/17/mercadolibre-vs-target-which-stock-is-a-better-buy-for-2027/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Can MercadoLibre's fintech-fueled growth in Latin America outpace Target's omnichannel stability in the U.S. over the next few years?",
     "tag": "good",
-    "title": "Opinion: Walmart, Costco and Starbucks Multiples Are \u201cFrankly Indefensible,\u201d per Ed Elson. Who Falls First?",
-    "why": "Faster sales growth shows strong customer demand compared to rivals."
+    "title": "MercadoLibre vs. Target: Which Stock Is a Better Buy for 2027?",
+    "why": ""
    },
    {
-    "date": "2026-12-15",
-    "link": "https://www.thestreet.com/retail/dollar-general-cuts-1600-products-with-more-to-come",
-    "plain": "Dollar General made a major in-store change to focus on low prices.",
+    "date": "2026-12-17",
+    "link": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
+    "plain": "",
+    "source": "Retail Dive",
+    "summary": "Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Target.",
+    "tag": "bad",
+    "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://wwd.com/beauty-industry-news/beauty-features/prequel-skin-care-ulta-beauty-nationwide-launch-1239503111/",
+    "plain": "",
+    "source": "WWD",
+    "summary": "The dermatologist-founded skin care brand will enter more than 1,500 doors on Dec. 26.",
+    "tag": "good",
+    "title": "EXCLUSIVE: Prequel to Launch at Ulta Beauty Nationwide",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.thestreet.com/retail/costco-has-a-bold-strategy-to-force-vendors-to-lower-prices",
+    "plain": "",
     "source": "TheStreet",
-    "summary": "The chain is betting that shoppers want low prices more than anything else.",
+    "summary": "Members benefit, and sometimes the chain doesn\u2019t even have to ask.",
     "tag": "neutral",
-    "title": "Dollar General quietly made a major in-store change",
-    "why": "This news describes a competitor rather than Target."
+    "title": "Costco has a quiet plan that helps members",
+    "why": ""
    }
   ],
-  "overview": "Target is drawing attention from people searching for market news, and reports show the company grew its sales faster than some competitors last quarter."
+  "overview": null
  },
- "news_fetched": "2026-12-17",
+ "news_fetched": "2026-12-18",
  "profile": {
   "beta": 0.883,
   "city": "Minneapolis",
   "country": "United States",
   "employees": 400000.0,
-  "forward_pe": 16.62399,
+  "forward_pe": 16.707945,
   "high_52w": 180.86,
   "industry": "Discount Stores",
   "long_name": "Target Corporation",
   "low_52w": 93.77,
-  "market_cap": 73511739392.0,
-  "pe": 15.49332,
+  "market_cap": 73882992640.0,
+  "pe": 15.571566,
   "profit_margin": 0.04488,
   "quote_type": "EQUITY",
   "revenue": 109501997056.0,

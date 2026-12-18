@@ -66,127 +66,127 @@
  "news": [
   {
    "date": "2026-12-17",
-   "link": "https://stocktwits.com/news-articles/markets/equity/meta-reportedly-plans-to-set-monthly-ai-limits-to-curb-compute-costs/cNdTxZIRac2",
-   "source": "Stocktwits",
-   "summary": "Meta plans to enforce role-based monthly AI token allowances for full-time workers starting in January to control internal spending after surging usage, The Information reported.",
-   "title": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs"
+   "link": "https://247wallst.com/investing/2026/12/17/meta-will-give-employees-monthly-ai-token-budgets-starting-in-january/",
+   "source": "24/7 Wall St.",
+   "summary": "Employees were racing each other on leaderboards to burn the most AI tokens, and Meta's leadership noticed. A reported memo reveals how the company plans to rein in the habit without slowing the AI push it started.",
+   "title": "Meta Will Give Employees Monthly AI Token Budgets Starting in January"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "The Dow Jones index rises after an inflation and AI-driven sell-off a day earlier. Crypto stocks are on the move.",
-   "title": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble"
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zeta-global-stock-surges-91-172900161.html",
+   "source": "Zacks",
+   "summary": "ZETA surges 91% in six months as strategic acquisitions, rising AI adoption and improving profitability strengthen its long-term growth prospects.",
+   "title": "Zeta Global Stock Surges 91% in Six Months: Is it Still a Buy?"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://www.barrons.com/articles/salesforce-stock-sell-ai-software-55c5694e?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "KeyBanc downgrades Salesforce as more businesses look to cut spending on traditional software.",
-   "title": "Salesforce\u2019s AI Push Could Hurt the Business That Built It"
+   "date": "2026-12-17",
+   "link": "https://247wallst.com/investing/2026/12/17/salesforce-stock-is-down-57-and-just-got-a-sell-rating/",
+   "source": "24/7 Wall St.",
+   "summary": "Wall Street sees a bargain in Salesforce, but one KeyBanc analyst says CIOs will cut its budget first. As AI agents skip the login screen, a decades-old pricing model faces its biggest test.",
+   "title": "Salesforce Stock Is Down 57% and Just Got a Sell Rating"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://www.barrons.com/articles/oracle-stock-price-technical-analysis-53a456fc?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "The worst of Oracle\u2019s stock decline could be behind it.",
-   "title": "Has Oracle Stock Finally Hit Bottom? What the Charts Tell Us."
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.trefis.com/stock/nke/articles/635146/nike-stock-down-47-tax-loss-or-january-bounce/2026-12-16",
-   "source": "Trefis",
-   "summary": "For questions about this article or underlying research, email help@trefis.com.",
-   "title": "Nike Stock Down 47%: Tax Loss Or January Bounce?"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-fair-value-160752323.html",
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-still-essential-ai-140952272.html",
    "source": "Simply Wall St.",
-   "summary": "Salesforce has just seen its assessed fair value reset from US$281.23 to US$249.08, a change that puts fresh attention on how analysts are thinking about the stock. That move lines up with a split narrative, with bullish voices pointing to data and AI opportunities, while more cautious analysts highlight softer guidance, acquisition risk and questions around long run growth. In the sections that follow, you will see how these shifting views come together and what to watch as the Salesforce...",
-   "title": "Salesforce (CRM) Stock Fair Value Falls As Soft Guidance And M And A Risks Weigh"
+   "summary": "Salesforce (NYSE:CRM) drew fresh attention after investor Joseph Carlson publicly disclosed a complete exit from the stock. Carlson said he is reallocating capital toward Meta Platforms and away from Salesforce and Intuit, referencing his updated AI thesis. He pointed to Anthropic's Claude AI and what he termed a \"SaaS apocalypse\" as core reasons for shifting his portfolio stance. Carlson's Salesforce exit tied to Claude and a \"SaaS apocalypse\" is one data point in a broader CRM story. Find...",
+   "title": "Is Salesforce (CRM) Still Essential As AI Challenges The SaaS Model?"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/technology/ai/articles/gwres-hyperexponential-buyout-ai-led-115300548.html",
+   "source": "Zacks",
+   "summary": "Guidewire closes its $1.7 billion hyperexponential acquisition, expanding AI-powered underwriting and pricing capabilities as it updates consolidated guidance.",
+   "title": "GWRE's Hyperexponential Buyout: Can AI-Led Underwriting Drive Growth?"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://www.trefis.com/stock/crm/articles/635718/how-much-could-you-make-buying-salesforce-stock-today/2026-12-17",
+   "source": "Trefis",
+   "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+   "title": "How Much Could You Make Buying Salesforce Stock Today?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "47ac164549ce",
+  "digest": "2ff29f9af565",
   "items": [
    {
     "date": "2026-12-17",
-    "link": "https://stocktwits.com/news-articles/markets/equity/meta-reportedly-plans-to-set-monthly-ai-limits-to-curb-compute-costs/cNdTxZIRac2",
-    "plain": "Meta plans to limit artificial intelligence use for workers to control spending.",
-    "source": "Stocktwits",
-    "summary": "Meta plans to enforce role-based monthly AI token allowances for full-time workers starting in January to control internal spending after surging usage, The Information reported.",
+    "link": "https://247wallst.com/investing/2026/12/17/meta-will-give-employees-monthly-ai-token-budgets-starting-in-january/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Employees were racing each other on leaderboards to burn the most AI tokens, and Meta's leadership noticed. A reported memo reveals how the company plans to rein in the habit without slowing the AI push it started.",
     "tag": "neutral",
-    "title": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs",
-    "why": "This is about Meta spending control, not Salesforce."
+    "title": "Meta Will Give Employees Monthly AI Token Budgets Starting in January",
+    "why": ""
    },
    {
-    "date": "2026-12-16",
-    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/?src=A00220&yptr=yahoo",
-    "plain": "The stock market index rises after a previous sell-off, while crypto stocks move.",
-    "source": "Investor's Business Daily",
-    "summary": "The Dow Jones index rises after an inflation and AI-driven sell-off a day earlier. Crypto stocks are on the move.",
-    "tag": "neutral",
-    "title": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble",
-    "why": "This is general stock market news, not Salesforce."
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zeta-global-stock-surges-91-172900161.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "ZETA surges 91% in six months as strategic acquisitions, rising AI adoption and improving profitability strengthen its long-term growth prospects.",
+    "tag": "good",
+    "title": "Zeta Global Stock Surges 91% in Six Months: Is it Still a Buy?",
+    "why": ""
    },
    {
-    "date": "2026-12-16",
-    "link": "https://www.barrons.com/articles/salesforce-stock-sell-ai-software-55c5694e?siteid=yhoof2&yptr=yahoo",
-    "plain": "Experts lowered their rating on Salesforce because companies might spend less on older software types.",
-    "source": "Barrons.com",
-    "summary": "KeyBanc downgrades Salesforce as more businesses look to cut spending on traditional software.",
+    "date": "2026-12-17",
+    "link": "https://247wallst.com/investing/2026/12/17/salesforce-stock-is-down-57-and-just-got-a-sell-rating/",
+    "plain": "An analyst warns that company technology leaders will cut Salesforce budgets first as artificial intelligence changes software use.",
+    "source": "24/7 Wall St.",
+    "summary": "Wall Street sees a bargain in Salesforce, but one KeyBanc analyst says CIOs will cut its budget first. As AI agents skip the login screen, a decades-old pricing model faces its biggest test.",
     "tag": "bad",
-    "title": "Salesforce\u2019s AI Push Could Hurt the Business That Built It",
-    "why": "Lower spending on traditional software hurts Salesforce sales."
+    "title": "Salesforce Stock Is Down 57% and Just Got a Sell Rating",
+    "why": "Potential budget cuts threaten sales growth for the company."
    },
    {
-    "date": "2026-12-16",
-    "link": "https://www.barrons.com/articles/oracle-stock-price-technical-analysis-53a456fc?siteid=yhoof2&yptr=yahoo",
-    "plain": "Charts suggest the worst of the stock decline for Oracle might be over.",
-    "source": "Barrons.com",
-    "summary": "The worst of Oracle\u2019s stock decline could be behind it.",
-    "tag": "neutral",
-    "title": "Has Oracle Stock Finally Hit Bottom? What the Charts Tell Us.",
-    "why": "This is about Oracle, not Salesforce."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.trefis.com/stock/nke/articles/635146/nike-stock-down-47-tax-loss-or-january-bounce/2026-12-16",
-    "plain": "Nike stock is down forty seven percent, raising questions about tax loss selling or a rebound.",
-    "source": "Trefis",
-    "summary": "For questions about this article or underlying research, email help@trefis.com.",
-    "tag": "neutral",
-    "title": "Nike Stock Down 47%: Tax Loss Or January Bounce?",
-    "why": "This is about Nike, not Salesforce."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-fair-value-160752323.html",
-    "plain": "Analysts lowered their estimated value for Salesforce due to weaker forecasts and buyout risks, while others remain positive about artificial intelligence.",
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-still-essential-ai-140952272.html",
+    "plain": "An investor sold all of their Salesforce shares, moving money to other companies because of new artificial intelligence tools.",
     "source": "Simply Wall St.",
-    "summary": "Salesforce has just seen its assessed fair value reset from US$281.23 to US$249.08, a change that puts fresh attention on how analysts are thinking about the stock. That move lines up with a split narrative, with bullish voices pointing to data and AI opportunities, while more cautious analysts highlight softer guidance, acquisition risk and questions around long run growth. In the sections that follow, you will see how these shifting views come together and what to watch as the Salesforce...",
-    "tag": "mixed",
-    "title": "Salesforce (CRM) Stock Fair Value Falls As Soft Guidance And M And A Risks Weigh",
-    "why": "Weaker forecasts hurt the business, but artificial intelligence offers new opportunities."
+    "summary": "Salesforce (NYSE:CRM) drew fresh attention after investor Joseph Carlson publicly disclosed a complete exit from the stock. Carlson said he is reallocating capital toward Meta Platforms and away from Salesforce and Intuit, referencing his updated AI thesis. He pointed to Anthropic's Claude AI and what he termed a \"SaaS apocalypse\" as core reasons for shifting his portfolio stance. Carlson's Salesforce exit tied to Claude and a \"SaaS apocalypse\" is one data point in a broader CRM story. Find...",
+    "tag": "bad",
+    "title": "Is Salesforce (CRM) Still Essential As AI Challenges The SaaS Model?",
+    "why": "Loss of investor confidence can hurt business reputation."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/technology/ai/articles/gwres-hyperexponential-buyout-ai-led-115300548.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Guidewire closes its $1.7 billion hyperexponential acquisition, expanding AI-powered underwriting and pricing capabilities as it updates consolidated guidance.",
+    "tag": "good",
+    "title": "GWRE's Hyperexponential Buyout: Can AI-Led Underwriting Drive Growth?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.trefis.com/stock/crm/articles/635718/how-much-could-you-make-buying-salesforce-stock-today/2026-12-17",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+    "tag": "neutral",
+    "title": "How Much Could You Make Buying Salesforce Stock Today?",
+    "why": ""
    }
   ],
-  "overview": "Salesforce faces new questions as experts lower its estimated value and warn that its new artificial intelligence tools might hurt traditional software sales."
+  "overview": "Salesforce faces rising questions about its business model as new artificial intelligence tools challenge traditional software companies."
  },
- "news_fetched": "2026-12-17",
+ "news_fetched": "2026-12-18",
  "profile": {
   "beta": 1.271,
   "city": "San Francisco",
   "country": "United States",
   "employees": 83334.0,
-  "forward_pe": 9.737449,
+  "forward_pe": 9.890867,
   "high_52w": 269.11,
   "industry": "Software - Application",
   "long_name": "Salesforce, Inc.",
   "low_52w": 146.32,
-  "market_cap": 124788924416.0,
-  "pe": 13.972371,
+  "market_cap": 126755045376.0,
+  "pe": 14.192513,
   "profit_margin": 0.21209998,
   "quote_type": "EQUITY",
   "revenue": 45309001728.0,

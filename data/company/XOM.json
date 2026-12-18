@@ -102,127 +102,127 @@
  "news": [
   {
    "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/energy/articles/5-energy-stocks-hedge-funds-004349329.html",
-   "source": "Insider Monkey",
-   "summary": "Energy has been the best-performing sector this year, surging by almost 24% since the beginning of 2026. This compares to almost flat gains delivered by the wider market this year. This is due to the ongoing supply disruptions as a result of the US-Iran war, which pushed Brent crude above even the $ 120-per-barrel mark [\u2026]",
-   "title": "5 Energy Stocks Hedge Funds Are Buying Hand Over Fist Before 2027"
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-ascends-214504966.html",
+   "source": "Zacks",
+   "summary": "In the most recent trading session, Exxon Mobil Holdings (XOM) closed at $150.13, indicating a +2.2% shift from the previous trading day.",
+   "title": "Exxon Mobil Holdings (XOM) Ascends But Remains Behind Market: Some Facts to Note"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-rotation-alert-5-reliable-203634342.html",
-   "source": "Insider Monkey",
-   "summary": "AI stocks have been the big story in the market over the past few years, and as a result, all the other investment areas have been largely ignored. The consumer staples and healthcare sectors in particular, which are well known for their dividend payments, have been sidelined. Find which healthcare stocks hedge funds are investing [\u2026]",
-   "title": "Sector Rotation Alert: 5 Reliable Dividend Stocks Hedge Funds Are Piling Into"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/energy/articles/exxon-mobil-stocks-move-lower-193155287.html",
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/energy/articles/exxonmobil-stocks-rise-1-9-175606217.html",
    "source": "GuruFocus.com",
-   "summary": "Baghdad targets 970,000 barrels a day at Majnoon and 6.6 million barrels of southern export capacity; contract terms are unpublished.",
-   "title": "Exxon Mobil Stocks Move Lower After Signing Iraq Term Sheet for Majnoon Oilfield"
+   "summary": "Exxon and its partners sanction the long-delayed Papua New Guinea gas export project, targeting first LNG in 2031.",
+   "title": "ExxonMobil Stocks Rise 1.9% After $13.85 Billion Papua LNG Gets Final Approval"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://247wallst.com/investing/2026/12/16/20-years-on-wall-street-taught-me-5-large-cap-high-yield-energy-giants-you-never-sell/",
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/totalenergies-stock-investors-face-5-175111176.html",
+   "source": "GuruFocus.com",
+   "summary": "A massive energy commitment won't pay off quickly--and Wall Street isn't fully on board.",
+   "title": "TotalEnergies stock investors face a 5-year Wall Street test"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://247wallst.com/investing/2026/12/17/exxon-mobils-20-billion-buyback-plan-could-face-more-pressure-than-its-dividend-as-oil-prices-fall/",
    "source": "24/7 Wall St.",
-   "summary": "A former Bear Stearns and Lehman broker watched Wall Street firms collapse, then built a dividend test that no oil crash could break. Which five energy payers passed, and which one cut its payout before?",
-   "title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Energy Giants You Never Sell"
+   "summary": "Exxon just extended a 44-year dividend streak while crude slid and the stock sank. Its CEO swears the payout is untouchable, but one other cash commitment may be the first to give if a bad quarter hits.",
+   "title": "Exxon Mobil\u2019s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://www.trefis.com/stock/xom/articles/635218/why-is-exxonmobil-stock-so-cheap-for-its-cash/2026-12-16",
-   "source": "Trefis",
-   "summary": "Exxon Mobil stock closed Tuesday more than a fifth below its October high. At that price, the free cash flow from the past year comes to about 7% of the company's market value, against 4.5% for the middle company in the S&P 500. A yield that high usually means a good business on sale, or one that buyers expect to shrink. So why does the price give Exxon so little credit for its cash.",
-   "title": "Why Is ExxonMobil Stock So Cheap For Its Cash?"
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/samsung-stock-could-offer-10-164254646.html",
+   "source": "GuruFocus.com",
+   "summary": "KB Securities Predicts 500 Trillion Won in Annual Operating Profit for Samsung",
+   "title": "Samsung Stock Could Offer a 10% Dividend Yield in 2027"
   },
   {
-   "date": "2026-12-15",
-   "link": "https://www.barrons.com/articles/bp-stock-dividend-7e13b2eb?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "BP wants to be known for its growing dividend and regular share buybacks, rather than underperformance, corporate upheaval and lingering environmental liabilities.",
-   "title": "BP\u2019s Strategy Centers on Dividends. Investors Want More Proof."
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/energy/articles/drawing-fresh-attention-exxonmobil-holdings-160857202.html",
+   "source": "Simply Wall St.",
+   "summary": "ExxonMobil Holdings (XOM) just locked in a final investment decision for the Papua LNG project in Papua New Guinea, committing to a long lead liquefied natural gas development that targets a 2031 startup. Recent price action around ExxonMobil Holdings has been choppy, with the share price down 12% over the past month and 10% over the past quarter, even as year-to-date share price return is 19.8% and 1-year total shareholder return is 28.4%. This points to fading short-term momentum around a...",
+   "title": "What Is Drawing Fresh Attention To ExxonMobil Holdings (XOM)?"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "9d298e570828",
+  "by": "gemini",
+  "digest": "71991270fc74",
   "items": [
    {
     "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/energy/articles/5-energy-stocks-hedge-funds-004349329.html",
-    "plain": "",
-    "source": "Insider Monkey",
-    "summary": "Energy has been the best-performing sector this year, surging by almost 24% since the beginning of 2026. This compares to almost flat gains delivered by the wider market this year. This is due to the ongoing supply disruptions as a result of the US-Iran war, which pushed Brent crude above even the $ 120-per-barrel mark [\u2026]",
-    "tag": "good",
-    "title": "5 Energy Stocks Hedge Funds Are Buying Hand Over Fist Before 2027",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-rotation-alert-5-reliable-203634342.html",
-    "plain": "",
-    "source": "Insider Monkey",
-    "summary": "AI stocks have been the big story in the market over the past few years, and as a result, all the other investment areas have been largely ignored. The consumer staples and healthcare sectors in particular, which are well known for their dividend payments, have been sidelined. Find which healthcare stocks hedge funds are investing [\u2026]",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-ascends-214504966.html",
+    "plain": "ExxonMobil shares went up by 2.2 percent in the latest trading session to reach $150.13.",
+    "source": "Zacks",
+    "summary": "In the most recent trading session, Exxon Mobil Holdings (XOM) closed at $150.13, indicating a +2.2% shift from the previous trading day.",
     "tag": "neutral",
-    "title": "Sector Rotation Alert: 5 Reliable Dividend Stocks Hedge Funds Are Piling Into",
-    "why": ""
+    "title": "Exxon Mobil Holdings (XOM) Ascends But Remains Behind Market: Some Facts to Note",
+    "why": "Daily trading price changes do not change core business operations."
    },
    {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/energy/articles/exxon-mobil-stocks-move-lower-193155287.html",
-    "plain": "",
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/energy/articles/exxonmobil-stocks-rise-1-9-175606217.html",
+    "plain": "Exxon and its partners received final approval for a $13.85 billion gas export project.",
     "source": "GuruFocus.com",
-    "summary": "Baghdad targets 970,000 barrels a day at Majnoon and 6.6 million barrels of southern export capacity; contract terms are unpublished.",
-    "tag": "neutral",
-    "title": "Exxon Mobil Stocks Move Lower After Signing Iraq Term Sheet for Majnoon Oilfield",
-    "why": ""
+    "summary": "Exxon and its partners sanction the long-delayed Papua New Guinea gas export project, targeting first LNG in 2031.",
+    "tag": "good",
+    "title": "ExxonMobil Stocks Rise 1.9% After $13.85 Billion Papua LNG Gets Final Approval",
+    "why": "Expands future energy production and potential revenue sources."
    },
    {
-    "date": "2026-12-16",
-    "link": "https://247wallst.com/investing/2026/12/16/20-years-on-wall-street-taught-me-5-large-cap-high-yield-energy-giants-you-never-sell/",
-    "plain": "",
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/totalenergies-stock-investors-face-5-175111176.html",
+    "plain": "TotalEnergies faces a five-year test as a massive energy commitment takes time to pay off.",
+    "source": "GuruFocus.com",
+    "summary": "A massive energy commitment won't pay off quickly--and Wall Street isn't fully on board.",
+    "tag": "neutral",
+    "title": "TotalEnergies stock investors face a 5-year Wall Street test",
+    "why": "This headline discusses a different company, TotalEnergies."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://247wallst.com/investing/2026/12/17/exxon-mobils-20-billion-buyback-plan-could-face-more-pressure-than-its-dividend-as-oil-prices-fall/",
+    "plain": "Exxon extended its 44-year streak of regular cash payouts to shareholders while oil prices fell.",
     "source": "24/7 Wall St.",
-    "summary": "A former Bear Stearns and Lehman broker watched Wall Street firms collapse, then built a dividend test that no oil crash could break. Which five energy payers passed, and which one cut its payout before?",
-    "tag": "bad",
-    "title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Energy Giants You Never Sell",
-    "why": ""
+    "summary": "Exxon just extended a 44-year dividend streak while crude slid and the stock sank. Its CEO swears the payout is untouchable, but one other cash commitment may be the first to give if a bad quarter hits.",
+    "tag": "mixed",
+    "title": "Exxon Mobil\u2019s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall",
+    "why": "Rewarding shareholders is positive, but falling oil prices pressure extra cash plans."
    },
    {
-    "date": "2026-12-16",
-    "link": "https://www.trefis.com/stock/xom/articles/635218/why-is-exxonmobil-stock-so-cheap-for-its-cash/2026-12-16",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "Exxon Mobil stock closed Tuesday more than a fifth below its October high. At that price, the free cash flow from the past year comes to about 7% of the company's market value, against 4.5% for the middle company in the S&P 500. A yield that high usually means a good business on sale, or one that buyers expect to shrink. So why does the price give Exxon so little credit for its cash.",
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/samsung-stock-could-offer-10-164254646.html",
+    "plain": "KB Securities predicts a large annual operating profit for Samsung in 2027.",
+    "source": "GuruFocus.com",
+    "summary": "KB Securities Predicts 500 Trillion Won in Annual Operating Profit for Samsung",
     "tag": "neutral",
-    "title": "Why Is ExxonMobil Stock So Cheap For Its Cash?",
-    "why": ""
+    "title": "Samsung Stock Could Offer a 10% Dividend Yield in 2027",
+    "why": "This headline is about Samsung, not ExxonMobil."
    },
    {
-    "date": "2026-12-15",
-    "link": "https://www.barrons.com/articles/bp-stock-dividend-7e13b2eb?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "Barrons.com",
-    "summary": "BP wants to be known for its growing dividend and regular share buybacks, rather than underperformance, corporate upheaval and lingering environmental liabilities.",
-    "tag": "neutral",
-    "title": "BP\u2019s Strategy Centers on Dividends. Investors Want More Proof.",
-    "why": ""
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/energy/articles/drawing-fresh-attention-exxonmobil-holdings-160857202.html",
+    "plain": "ExxonMobil finalized its investment decision for the Papua New Guinea gas project targeting a 2031 startup.",
+    "source": "Simply Wall St.",
+    "summary": "ExxonMobil Holdings (XOM) just locked in a final investment decision for the Papua LNG project in Papua New Guinea, committing to a long lead liquefied natural gas development that targets a 2031 startup. Recent price action around ExxonMobil Holdings has been choppy, with the share price down 12% over the past month and 10% over the past quarter, even as year-to-date share price return is 19.8% and 1-year total shareholder return is 28.4%. This points to fading short-term momentum around a...",
+    "tag": "good",
+    "title": "What Is Drawing Fresh Attention To ExxonMobil Holdings (XOM)?",
+    "why": "Secures approval to build a large long-term development project."
    }
   ],
-  "overview": null
+  "overview": "ExxonMobil approved a major gas project in Papua New Guinea and maintained its regular cash payout to shareholders, while facing dropping oil prices that put pressure on its share buyback plans."
  },
- "news_fetched": "2026-12-17",
+ "news_fetched": "2026-12-18",
  "profile": {
   "beta": 0.193,
   "city": "Spring",
   "country": "United States",
   "employees": 57900.0,
-  "forward_pe": 12.042898,
+  "forward_pe": 12.307695,
   "high_52w": 188.5,
   "industry": "Oil & Gas Integrated",
   "long_name": "ExxonMobil Holdings Corporation",
-  "low_52w": 115.17,
-  "market_cap": 599237787648.0,
-  "pe": 15.594479,
+  "low_52w": 115.63,
+  "market_cap": 612413669376.0,
+  "pe": 15.937367,
   "profit_margin": 0.10463,
   "quote_type": "EQUITY",
   "revenue": 388231987200.0,

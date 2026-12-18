@@ -20,6 +20,20 @@
  },
  "news": [
   {
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/deltas-fuel-saving-initiatives-stock-163100861.html",
+   "source": "Zacks",
+   "summary": "DAL's fuel-saving initiatives generated an estimated $306 million in value in 2026, but persistent cost pressures and premium valuation warrant caution.",
+   "title": "Do Delta's Fuel-Saving Initiatives Make the Stock a Buy?"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-broker-liked-stocks-amid-150100357.html",
+   "source": "Zacks",
+   "summary": "Broker-backed picks like Cracker Barrel and Aptiv pair recent estimate revisions with company-specific growth drivers and risks.",
+   "title": "5 Broker-Liked Stocks Amid Fed's Renewed Monetary Tightening"
+  },
+  {
    "date": "2026-12-16",
    "link": "https://finance.yahoo.com/personal-finance/credit-cards/article/american-airlines-is-revamping-its-loyalty-program-and-adding-a-new-status-tier-212359804.html",
    "source": "Yahoo Personal Finance",
@@ -46,90 +60,76 @@
    "source": "Simply Wall St.",
    "summary": "Fuel price swings and class action claims reshape focus on American Airlines Group American Airlines Group (AAL) is back in the spotlight after a consolidated securities class action in Texas challenged management\u2019s messaging around its direct booking push and the revenue guidance cut that followed. Recent trading in American Airlines Group has been choppy, with a 1-day share price return that declined 1.89% after a 7-day gain of 8.15%. The year-to-date share price return is down 19.38% and...",
    "title": "American Airlines Group (AAL) Could Be 19% Undervalued Following Class Action Claims"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/airline-miles-doordash-dash-changed-120944994.html",
-   "source": "Simply Wall St.",
-   "summary": "American Airlines Group announced a partnership with DoorDash that lets eligible AAdvantage members earn miles and Loyalty Points on qualifying delivery orders of $20 or more when accounts are linked, with new DoorDash customers able to receive 2,000 bonus miles on their first qualifying purchase. This tie up positions DoorDash more firmly inside everyday loyalty routines, turning routine food and retail orders into travel rewards that could deepen customer stickiness and differentiate its...",
-   "title": "How Airline Miles At DoorDash (DASH) Has Changed Its Investment Story"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-stock-may-110941974.html",
-   "source": "Simply Wall St.",
-   "summary": "American Airlines Group has seen its share price struggle over the past few years, even with occasional short bursts of strength such as the recent weekly gain. That mixed track record brings the focus back to a simple question for investors: whether the current US$12.48 price is adequately supported by the airline's sales. Over the past 5 years the stock has fallen 31.1%, which puts pressure on the case that its present valuation is well aligned with what the business delivers through its...",
-   "title": "American Airlines (AAL) Stock May Be A Bargain On New Safety Rules"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9b6ceb31be40",
+  "digest": "707d38cba460",
   "items": [
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/deltas-fuel-saving-initiatives-stock-163100861.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "DAL's fuel-saving initiatives generated an estimated $306 million in value in 2026, but persistent cost pressures and premium valuation warrant caution.",
+    "tag": "neutral",
+    "title": "Do Delta's Fuel-Saving Initiatives Make the Stock a Buy?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/5-broker-liked-stocks-amid-150100357.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Broker-backed picks like Cracker Barrel and Aptiv pair recent estimate revisions with company-specific growth drivers and risks.",
+    "tag": "neutral",
+    "title": "5 Broker-Liked Stocks Amid Fed's Renewed Monetary Tightening",
+    "why": ""
+   },
    {
     "date": "2026-12-16",
     "link": "https://finance.yahoo.com/personal-finance/credit-cards/article/american-airlines-is-revamping-its-loyalty-program-and-adding-a-new-status-tier-212359804.html",
-    "plain": "American Airlines is changing its loyalty program, and frequent flyers may need more points to reach the top levels starting in 2027.",
+    "plain": "American Airlines is changing its customer loyalty program, meaning members may need more points to reach higher status levels starting in 2027.",
     "source": "Yahoo Personal Finance",
     "summary": "Starting in 2027, AAdvantage members may need more Loyalty Points to reach higher status tiers within the airline's loyalty program.",
-    "tag": "mixed",
+    "tag": "neutral",
     "title": "American Airlines is revamping its loyalty program and adding a new status tier",
-    "why": "It changes how customers earn and use rewards."
+    "why": "It changes how customers earn status without a clear business impact."
    },
    {
     "date": "2026-12-16",
     "link": "https://www.wsj.com/cmo-today/genesiss-latest-luxury-car-campaign-just-got-shortlisted-for-an-oscar-16090e75?siteid=yhoof2&yptr=yahoo",
-    "plain": "The airline is adding a new starting level to its frequent flyer program called Silverbird to bring in younger travelers.",
+    "plain": "American Airlines is adding a new starting tier called Silverbird to its loyalty program to attract younger travelers.",
     "source": "The Wall Street Journal",
     "summary": "Plus, American Airlines introduces a new entry-level loyalty tier called Silverbird to attract younger travelers.",
     "tag": "good",
     "title": "Genesis\u2019s Latest Luxury Car Campaign Just Got Shortlisted for an Oscar",
-    "why": "It helps attract new customers to the airline."
+    "why": "It helps attract new and younger customers to the airline."
    },
    {
     "date": "2026-12-16",
     "link": "https://www.wsj.com/business/airlines/american-airlines-is-creating-a-new-bottom-rung-on-its-loyalty-ladder-690f3d1d?siteid=yhoof2&yptr=yahoo",
-    "plain": "American Airlines is launching a new bottom level in its loyalty program called Silverbird, offering rewards sooner even though top levels require more points.",
+    "plain": "The new Silverbird tier gives perks to travelers sooner, even though higher status tiers now require more points.",
     "source": "The Wall Street Journal",
     "summary": "The \u201cSilverbird\u201d level offers perks sooner, despite the carrier increasing the points threshold for its highest tiers.",
-    "tag": "good",
+    "tag": "mixed",
     "title": "American Airlines Is Creating a New Bottom Rung on Its Loyalty Ladder",
-    "why": "It rewards casual travelers earlier in their journey."
+    "why": "It rewards new members earlier while making top tiers harder to reach."
    },
    {
     "date": "2026-12-16",
     "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-group-aal-could-121106892.html",
-    "plain": "American Airlines faces a lawsuit in Texas where people claim management gave misleading information about its booking strategy and a profit forecast cut.",
+    "plain": "A lawsuit in Texas challenges what management told the public about direct ticket bookings and a past cut to expected revenue.",
     "source": "Simply Wall St.",
     "summary": "Fuel price swings and class action claims reshape focus on American Airlines Group American Airlines Group (AAL) is back in the spotlight after a consolidated securities class action in Texas challenged management\u2019s messaging around its direct booking push and the revenue guidance cut that followed. Recent trading in American Airlines Group has been choppy, with a 1-day share price return that declined 1.89% after a 7-day gain of 8.15%. The year-to-date share price return is down 19.38% and...",
     "tag": "bad",
     "title": "American Airlines Group (AAL) Could Be 19% Undervalued Following Class Action Claims",
-    "why": "Legal troubles can distract leadership and cost money."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/airline-miles-doordash-dash-changed-120944994.html",
-    "plain": "American Airlines teamed up with DoorDash so customers can earn frequent flyer miles and points when ordering food delivery.",
-    "source": "Simply Wall St.",
-    "summary": "American Airlines Group announced a partnership with DoorDash that lets eligible AAdvantage members earn miles and Loyalty Points on qualifying delivery orders of $20 or more when accounts are linked, with new DoorDash customers able to receive 2,000 bonus miles on their first qualifying purchase. This tie up positions DoorDash more firmly inside everyday loyalty routines, turning routine food and retail orders into travel rewards that could deepen customer stickiness and differentiate its...",
-    "tag": "good",
-    "title": "How Airline Miles At DoorDash (DASH) Has Changed Its Investment Story",
-    "why": "It helps customers earn miles through everyday shopping."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-stock-may-110941974.html",
-    "plain": "The airline has seen its share price fall over the past five years while dealing with safety rules and changing sales.",
-    "source": "Simply Wall St.",
-    "summary": "American Airlines Group has seen its share price struggle over the past few years, even with occasional short bursts of strength such as the recent weekly gain. That mixed track record brings the focus back to a simple question for investors: whether the current US$12.48 price is adequately supported by the airline's sales. Over the past 5 years the stock has fallen 31.1%, which puts pressure on the case that its present valuation is well aligned with what the business delivers through its...",
-    "tag": "neutral",
-    "title": "American Airlines (AAL) Stock May Be A Bargain On New Safety Rules",
-    "why": "It reflects past performance and ongoing regulatory rules."
+    "why": "Legal trouble creates negative attention and potential costs for management."
    }
   ],
-  "overview": "Recent news covers updates to American Airlines' frequent flyer program, new partnerships, and legal challenges regarding its business strategy."
+  "overview": "Recent news about American Airlines focuses on updates to its customer loyalty program and legal claims involving its management."
  },
- "news_fetched": "2026-12-17",
+ "news_fetched": "2026-12-18",
  "profile": {
   "beta": 1.422,
   "city": "Fort Worth",

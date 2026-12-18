@@ -105,128 +105,128 @@
  },
  "news": [
   {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/merck-mrk-stock-declines-while-214505094.html",
-   "source": "Zacks",
-   "summary": "In the most recent trading session, Merck (MRK) closed at $134.4, indicating a -1.13% shift from the previous trading day.",
-   "title": "Merck (MRK) Stock Declines While Market Improves: Some Information for Investors"
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/video/moderna-stock-surges-on-early-cancer-vaccine-results-135435120.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Moderna (MRNA) stock is surging in Thursday's pre-market trading after the company announced promising early test results for its cancer vaccine, developed alongside Merck (MRK).\n\nThe 8:30 Hosts Julie Hyman, Jake Conley, and Pras Subramanian discuss the details of this trial and how Moderna's stock is reacting.",
+   "title": "Moderna stock surges on early cancer vaccine results"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-rotation-alert-5-reliable-203634342.html",
-   "source": "Insider Monkey",
-   "summary": "AI stocks have been the big story in the market over the past few years, and as a result, all the other investment areas have been largely ignored. The consumer staples and healthcare sectors in particular, which are well known for their dividend payments, have been sidelined. Find which healthcare stocks hedge funds are investing [\u2026]",
-   "title": "Sector Rotation Alert: 5 Reliable Dividend Stocks Hedge Funds Are Piling Into"
+   "date": "2026-12-17",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026/card/stocks-to-watch-on-thursday-nvidia-sandisk-micron-xACmtPWFeGpMKNAgRJUV?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "\u2197\ufe0f Nvidia (NVDA), Sandisk (SNDK), Intel (INTC): Shares of chip makers gained ground, extending the tech rally into its second day.",
+   "title": "Stocks to Watch Recap: Moderna, Nvidia, Micron"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://www.proactiveinvestors.com/companies/news/1103704/alaunos-therapeutics-gets-ubs-buy-rating-on-big-pulmonary-hypertension-opportunity-1103704.html",
-   "source": "Proactive",
-   "summary": "Alaunos Therapeutics (NASDAQ:TCRT) has been initiated with a Buy rating and $6 price target by UBS, which sees potential for its pipeline to address a pulmonary hypertension market worth more than $10 billion. The coverage highlights three experimental drug candidates being developed by...",
-   "title": "Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity"
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/news/wall-st-set-rise-open-135625127.html",
+   "source": "Reuters",
+   "summary": "By Chuck Mikolajczak and Anjana Jayakrishnan Nair NEW YORK, Dec 17 (Reuters) - US stocks rallied sharply on Thursday, with technology stocks extending gains for a second straight session, largely on",
+   "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/healthcare/articles/merck-stocks-move-lower-despite-180954076.html",
-   "source": "GuruFocus.com",
-   "summary": "Lipfendra with rosuvastatin beat either drug alone on LDL cholesterol at week eight; the outcomes trial still decides the ceiling.",
-   "title": "Merck Stocks Move Lower Despite Phase 3 Win for Cholesterol Pill Combination"
+   "date": "2026-12-17",
+   "link": "https://www.barrons.com/articles/moderna-mrna-merck-mrk-stock-bladder-cancer-vaccine-c199fa85?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Moderna and Merck\u2019s personalized cancer vaccine, intismeran autogene, shows promising results in a mid-stage bladder cancer trial alongside Keytruda.",
+   "title": "Moderna\u2019s Bladder Cancer Win Is Real. At $89 Billion, So Is the Risk."
   },
   {
-   "date": "2026-12-16",
-   "link": "https://www.tikr.com/blog/pfizer-falls-3-as-goldman-morgan-stanley-cut-targets-to-24-after-soft-2027-outlook?ref=yahoofinance&tlnk=yf-261216-vjpjqm76",
-   "source": "TIKR",
-   "summary": "Key TakeawaysPfizer shares fell 3% after Goldman Sachs and Morgan Stanley cut their price targets to $24, a day after its 2027 outlook came in below Wall Street\u2019s estimates. The debate is now how far earnings fall in 2028, the year generic Eliquis arrives.",
-   "title": "Pfizer Falls 3% as Goldman, Morgan Stanley Cut Targets to $24 After Soft 2027 Outlook"
+   "date": "2026-12-17",
+   "link": "https://www.investors.com/news/technology/moderna-merck-cancer-vaccine-keytruda-bladder-cancer-treatment/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "Merck and Moderna said Thursday promising results in bladder cancer give them confidence to move their cancer vaccine forward.",
+   "title": "Moderna Shoots 10% Higher On Cancer Vaccine Data; But Analysts Have Questions"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://www.trefis.com/stock/pfe/articles/635099/pfizer-stock-falls-4-is-the-6-4-dividend-safer-than-in-2009/2026-12-16",
-   "source": "Trefis",
-   "summary": "Today's big story: Today's big story: 3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160.",
-   "title": "Pfizer Stock Falls 4%. Is The 6.4% Dividend Safer Than In 2009?"
+   "date": "2026-12-17",
+   "link": "https://www.kiplinger.com/investing/stocks/dow-gains-1-057-points-as-nvidia-stock-soars-stock-market-today",
+   "source": "Kiplinger",
+   "summary": "Tech stocks led a massive market rally, with the Dow Jones Industrial Average swinging back into positive year-to-date territory.",
+   "title": "Dow Gains 1,057 Points as Nvidia Stock Soars: Stock Market Today"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "bc74f1c28a0c",
+  "digest": "55ae64f448f7",
   "items": [
    {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/merck-mrk-stock-declines-while-214505094.html",
-    "plain": "Merck stock closed slightly lower at one hundred thirty four dollars and forty cents, dropping a little over one percent.",
-    "source": "Zacks",
-    "summary": "In the most recent trading session, Merck (MRK) closed at $134.4, indicating a -1.13% shift from the previous trading day.",
-    "tag": "neutral",
-    "title": "Merck (MRK) Stock Declines While Market Improves: Some Information for Investors",
-    "why": "Daily share price changes do not impact daily business operations."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-rotation-alert-5-reliable-203634342.html",
-    "plain": "Large investment funds are starting to look at healthcare stocks that share a portion of profits with owners, after ignoring them for artificial intelligence stocks.",
-    "source": "Insider Monkey",
-    "summary": "AI stocks have been the big story in the market over the past few years, and as a result, all the other investment areas have been largely ignored. The consumer staples and healthcare sectors in particular, which are well known for their dividend payments, have been sidelined. Find which healthcare stocks hedge funds are investing [\u2026]",
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/video/moderna-stock-surges-on-early-cancer-vaccine-results-135435120.html",
+    "plain": "Moderna and Merck shared promising early test results for their jointly made cancer vaccine.",
+    "source": "Yahoo Finance Video",
+    "summary": "Moderna (MRNA) stock is surging in Thursday's pre-market trading after the company announced promising early test results for its cancer vaccine, developed alongside Merck (MRK).\n\nThe 8:30 Hosts Julie Hyman, Jake Conley, and Pras Subramanian discuss the details of this trial and how Moderna's stock is reacting.",
     "tag": "good",
-    "title": "Sector Rotation Alert: 5 Reliable Dividend Stocks Hedge Funds Are Piling Into",
-    "why": "More investment attention can bring stability and support for healthcare companies."
+    "title": "Moderna stock surges on early cancer vaccine results",
+    "why": "Successful tests help advance their joint medical product."
    },
    {
-    "date": "2026-12-16",
-    "link": "https://www.proactiveinvestors.com/companies/news/1103704/alaunos-therapeutics-gets-ubs-buy-rating-on-big-pulmonary-hypertension-opportunity-1103704.html",
-    "plain": "Another company named Alaunos Therapeutics received positive ratings for its lung disease drug pipeline.",
-    "source": "Proactive",
-    "summary": "Alaunos Therapeutics (NASDAQ:TCRT) has been initiated with a Buy rating and $6 price target by UBS, which sees potential for its pipeline to address a pulmonary hypertension market worth more than $10 billion. The coverage highlights three experimental drug candidates being developed by...",
+    "date": "2026-12-17",
+    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026/card/stocks-to-watch-on-thursday-nvidia-sandisk-micron-xACmtPWFeGpMKNAgRJUV?siteid=yhoof2&yptr=yahoo",
+    "plain": "",
+    "source": "The Wall Street Journal",
+    "summary": "\u2197\ufe0f Nvidia (NVDA), Sandisk (SNDK), Intel (INTC): Shares of chip makers gained ground, extending the tech rally into its second day.",
     "tag": "neutral",
-    "title": "Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity",
-    "why": "This news is about a different company, not Merck."
+    "title": "Stocks to Watch Recap: Moderna, Nvidia, Micron",
+    "why": ""
    },
    {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/healthcare/articles/merck-stocks-move-lower-despite-180954076.html",
-    "plain": "Merck's new cholesterol pill combination beat single drugs in a major study, though a longer trial is still needed.",
-    "source": "GuruFocus.com",
-    "summary": "Lipfendra with rosuvastatin beat either drug alone on LDL cholesterol at week eight; the outcomes trial still decides the ceiling.",
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/news/wall-st-set-rise-open-135625127.html",
+    "plain": "",
+    "source": "Reuters",
+    "summary": "By Chuck Mikolajczak and Anjana Jayakrishnan Nair NEW YORK, Dec 17 (Reuters) - US stocks rallied sharply on Thursday, with technology stocks extending gains for a second straight session, largely on",
     "tag": "good",
-    "title": "Merck Stocks Move Lower Despite Phase 3 Win for Cholesterol Pill Combination",
-    "why": "Successful drug studies can lead to new medical products to sell."
+    "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+    "why": ""
    },
    {
-    "date": "2026-12-16",
-    "link": "https://www.tikr.com/blog/pfizer-falls-3-as-goldman-morgan-stanley-cut-targets-to-24-after-soft-2027-outlook?ref=yahoofinance&tlnk=yf-261216-vjpjqm76",
-    "plain": "Pfizer shares fell after its future financial outlook missed expectations and banks lowered their targets.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysPfizer shares fell 3% after Goldman Sachs and Morgan Stanley cut their price targets to $24, a day after its 2027 outlook came in below Wall Street\u2019s estimates. The debate is now how far earnings fall in 2028, the year generic Eliquis arrives.",
-    "tag": "neutral",
-    "title": "Pfizer Falls 3% as Goldman, Morgan Stanley Cut Targets to $24 After Soft 2027 Outlook",
-    "why": "This news is about a different competitor company, not Merck."
+    "date": "2026-12-17",
+    "link": "https://www.barrons.com/articles/moderna-mrna-merck-mrk-stock-bladder-cancer-vaccine-c199fa85?siteid=yhoof2&yptr=yahoo",
+    "plain": "The cancer vaccine made by Moderna and Merck showed promising results in a mid-stage bladder cancer study.",
+    "source": "Barrons.com",
+    "summary": "Moderna and Merck\u2019s personalized cancer vaccine, intismeran autogene, shows promising results in a mid-stage bladder cancer trial alongside Keytruda.",
+    "tag": "good",
+    "title": "Moderna\u2019s Bladder Cancer Win Is Real. At $89 Billion, So Is the Risk.",
+    "why": "Positive trial results mean the medical treatment is working."
    },
    {
-    "date": "2026-12-16",
-    "link": "https://www.trefis.com/stock/pfe/articles/635099/pfizer-stock-falls-4-is-the-6-4-dividend-safer-than-in-2009/2026-12-16",
-    "plain": "Market reports discussed unrelated companies like Oracle and Micron alongside discussions of currency rates.",
-    "source": "Trefis",
-    "summary": "Today's big story: Today's big story: 3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160.",
-    "tag": "neutral",
-    "title": "Pfizer Stock Falls 4%. Is The 6.4% Dividend Safer Than In 2009?",
-    "why": "The headline does not contain any business news about Merck."
+    "date": "2026-12-17",
+    "link": "https://www.investors.com/news/technology/moderna-merck-cancer-vaccine-keytruda-bladder-cancer-treatment/?src=A00220&yptr=yahoo",
+    "plain": "Merck and Moderna said good bladder cancer results give them confidence to move their vaccine forward.",
+    "source": "Investor's Business Daily",
+    "summary": "Merck and Moderna said Thursday promising results in bladder cancer give them confidence to move their cancer vaccine forward.",
+    "tag": "good",
+    "title": "Moderna Shoots 10% Higher On Cancer Vaccine Data; But Analysts Have Questions",
+    "why": "Progressing the vaccine brings it closer to the market."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.kiplinger.com/investing/stocks/dow-gains-1-057-points-as-nvidia-stock-soars-stock-market-today",
+    "plain": "",
+    "source": "Kiplinger",
+    "summary": "Tech stocks led a massive market rally, with the Dow Jones Industrial Average swinging back into positive year-to-date territory.",
+    "tag": "good",
+    "title": "Dow Gains 1,057 Points as Nvidia Stock Soars: Stock Market Today",
+    "why": ""
    }
   ],
-  "overview": "Recent news covers Merck stock price shifts, broader healthcare sector trends, and a successful phase three trial for a new cholesterol pill combination."
+  "overview": "Merck and its partner Moderna shared positive early test results for their cancer vaccine when tested alongside Keytruda."
  },
- "news_fetched": "2026-12-17",
+ "news_fetched": "2026-12-18",
  "profile": {
   "beta": 0.14,
   "city": "Rahway",
   "country": "United States",
   "employees": 73000.0,
-  "forward_pe": 14.977184,
+  "forward_pe": 15.380978,
   "high_52w": 156.92,
   "industry": "Drug Manufacturers - General",
   "long_name": "Merck & Co., Inc.",
-  "low_52w": 98.06,
-  "market_cap": 331008540672.0,
-  "pe": 134.27,
+  "low_52w": 98.86,
+  "market_cap": 339932741632.0,
+  "pe": 137.89,
   "profit_margin": 0.03641,
   "quote_type": "EQUITY",
   "revenue": 67377999872.0,

@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-17",
+   "link": "https://www.barrons.com/advisor/articles/growth-stocks-value-stocks-investing-60c61def?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Comparing growth versus value over short periods and trying to game it isn\u2019t an investment strategy so much as a game of whack-a-mole.",
+   "title": "Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn\u2019t Care."
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "The Dow Jones Industrial Average and other major stock indexes surged Thursday, paced by rebounding technology names.",
+   "title": "Stock Market Today: Dow Rips 1,057 Points Higher; Anthropic Thrusts To New Highs (Live Coverage)"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://www.trefis.com/stock/xli/articles/635621/all-83-stocks-in-xli-are-already-in-your-s-p-500-fund-why-add-it/2026-12-17",
+   "source": "Trefis",
+   "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+   "title": "Your S&P 500 Fund Already Owns Every XLI Stock"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://www.tikr.com/blog/caterpillar-is-down-9-in-2026-while-deere-gained-29-4-now-barclays-has-upgraded-it?ref=yahoofinance&tlnk=yf-261217-6vqggfgq",
+   "source": "TIKR",
+   "summary": "Key TakeawaysCaterpillar is down 9% in 2026 and about 49% below its 52-week high, while Deere has gained 29. 4% this year.",
+   "title": "Caterpillar Is Down 9% in 2026 While Deere Gained 29.4%. Now Barclays Has Upgraded It"
+  },
+  {
    "date": "2026-12-16",
    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/?src=A00220&yptr=yahoo",
    "source": "Investor's Business Daily",
@@ -113,116 +141,88 @@
    "source": "Barrons.com",
    "summary": "Many AI-related stocks rise on Wednesday.",
    "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.investors.com/news/ai-infrastructure-stocks-power-up-ge-vernova-bloom-energy-caterpillar/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "Amid a broader artificial intelligence bounce, AI infrastructure stocks powered up Wednesday, led by GE Vernova and Bloom Energy.",
-   "title": "AI Infrastructure Stocks Power Up; GE Vernova, Bloom Energy Jump"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-rotation-alert-5-reliable-203634342.html",
-   "source": "Insider Monkey",
-   "summary": "AI stocks have been the big story in the market over the past few years, and as a result, all the other investment areas have been largely ignored. The consumer staples and healthcare sectors in particular, which are well known for their dividend payments, have been sidelined. Find which healthcare stocks hedge funds are investing [\u2026]",
-   "title": "Sector Rotation Alert: 5 Reliable Dividend Stocks Hedge Funds Are Piling Into"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stocks-climb-4-4-175823157.html",
-   "source": "GuruFocus.com",
-   "summary": "Barclays moves to Overweight from Equal Weight, arguing mining and construction now matter more than the AI power trade.",
-   "title": "Caterpillar Stocks Climb 4.4% After Barclays Upgrade Despite Target Cut to $625"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.fool.com/investing/2026/12/16/cathie-wood-goes-bargain-hunting-3-stocks-she-just-bought/",
-   "source": "Motley Fool",
-   "summary": "Ark Invest's Tuesday shopping list included a chipmaker, a heavy-equipment giant, and a home-sharing platform. Here is what each might offer and what could go wrong.",
-   "title": "Cathie Wood Goes Bargain Hunting: 3 Stocks She Just Bought"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "04bbfcc6660e",
+  "digest": "ce336cf95de0",
   "items": [
+   {
+    "date": "2026-12-17",
+    "link": "https://www.barrons.com/advisor/articles/growth-stocks-value-stocks-investing-60c61def?siteid=yhoof2&yptr=yahoo",
+    "plain": "",
+    "source": "Barrons.com",
+    "summary": "Comparing growth versus value over short periods and trying to game it isn\u2019t an investment strategy so much as a game of whack-a-mole.",
+    "tag": "good",
+    "title": "Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn\u2019t Care.",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
+    "plain": "",
+    "source": "Investor's Business Daily",
+    "summary": "The Dow Jones Industrial Average and other major stock indexes surged Thursday, paced by rebounding technology names.",
+    "tag": "neutral",
+    "title": "Stock Market Today: Dow Rips 1,057 Points Higher; Anthropic Thrusts To New Highs (Live Coverage)",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.trefis.com/stock/xli/articles/635621/all-83-stocks-in-xli-are-already-in-your-s-p-500-fund-why-add-it/2026-12-17",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+    "tag": "neutral",
+    "title": "Your S&P 500 Fund Already Owns Every XLI Stock",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.tikr.com/blog/caterpillar-is-down-9-in-2026-while-deere-gained-29-4-now-barclays-has-upgraded-it?ref=yahoofinance&tlnk=yf-261217-6vqggfgq",
+    "plain": "Caterpillar is down nine percent this year and far below its yearly high, while competitor Deere gained nearly thirty percent.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysCaterpillar is down 9% in 2026 and about 49% below its 52-week high, while Deere has gained 29. 4% this year.",
+    "tag": "neutral",
+    "title": "Caterpillar Is Down 9% in 2026 While Deere Gained 29.4%. Now Barclays Has Upgraded It",
+    "why": "It reports past stock price changes without affecting company operations."
+   },
    {
     "date": "2026-12-16",
     "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/?src=A00220&yptr=yahoo",
-    "plain": "The stock market went up after a drop the day before.",
+    "plain": "",
     "source": "Investor's Business Daily",
     "summary": "The Dow Jones index rises after an inflation and AI-driven sell-off a day earlier. Crypto stocks are on the move.",
     "tag": "neutral",
     "title": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble",
-    "why": "General market movements do not directly change business operations."
+    "why": ""
    },
    {
     "date": "2026-12-16",
     "link": "https://www.barrons.com/articles/stock-movers-399fd6c0?siteid=yhoof2&yptr=yahoo",
-    "plain": "Many stocks connected to artificial intelligence went up on Wednesday.",
+    "plain": "",
     "source": "Barrons.com",
     "summary": "Many AI-related stocks rise on Wednesday.",
     "tag": "neutral",
     "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
-    "why": "This describes general market activity rather than company actions."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.investors.com/news/ai-infrastructure-stocks-power-up-ge-vernova-bloom-energy-caterpillar/?src=A00220&yptr=yahoo",
-    "plain": "Stocks related to building artificial intelligence systems went up on Wednesday.",
-    "source": "Investor's Business Daily",
-    "summary": "Amid a broader artificial intelligence bounce, AI infrastructure stocks powered up Wednesday, led by GE Vernova and Bloom Energy.",
-    "tag": "neutral",
-    "title": "AI Infrastructure Stocks Power Up; GE Vernova, Bloom Energy Jump",
-    "why": "This is a general trend for a group of companies."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-rotation-alert-5-reliable-203634342.html",
-    "plain": "Big investment funds are moving money into different types of stocks after years of focusing on artificial intelligence.",
-    "source": "Insider Monkey",
-    "summary": "AI stocks have been the big story in the market over the past few years, and as a result, all the other investment areas have been largely ignored. The consumer staples and healthcare sectors in particular, which are well known for their dividend payments, have been sidelined. Find which healthcare stocks hedge funds are investing [\u2026]",
-    "tag": "neutral",
-    "title": "Sector Rotation Alert: 5 Reliable Dividend Stocks Hedge Funds Are Piling Into",
-    "why": "This discusses broad market trends instead of Caterpillar specifically."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stocks-climb-4-4-175823157.html",
-    "plain": "Barclays gave the company a higher rating, saying mining and construction are now more important than artificial intelligence power.",
-    "source": "GuruFocus.com",
-    "summary": "Barclays moves to Overweight from Equal Weight, arguing mining and construction now matter more than the AI power trade.",
-    "tag": "good",
-    "title": "Caterpillar Stocks Climb 4.4% After Barclays Upgrade Despite Target Cut to $625",
-    "why": "A major financial firm expressed more confidence in the company's core markets."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.fool.com/investing/2026/12/16/cathie-wood-goes-bargain-hunting-3-stocks-she-just-bought/",
-    "plain": "An investment fund run by Cathie Wood recently bought shares of a heavy equipment giant.",
-    "source": "Motley Fool",
-    "summary": "Ark Invest's Tuesday shopping list included a chipmaker, a heavy-equipment giant, and a home-sharing platform. Here is what each might offer and what could go wrong.",
-    "tag": "neutral",
-    "title": "Cathie Wood Goes Bargain Hunting: 3 Stocks She Just Bought",
-    "why": "Buying shares on the open market is an investment action, not business operations."
+    "why": ""
    }
   ],
-  "overview": "Caterpillar received a positive rating upgrade from a financial firm as analysts highlight its mining and construction business."
+  "overview": "Recent news discusses general stock market movements and mentions Caterpillar's stock dropping this year compared to a rival company."
  },
- "news_fetched": "2026-12-17",
+ "news_fetched": "2026-12-18",
  "profile": {
   "beta": 1.654,
   "city": "Irving",
   "country": "United States",
   "employees": 118000.0,
-  "forward_pe": 16.94543,
+  "forward_pe": 17.723583,
   "high_52w": 1073.46,
   "industry": "Farm & Heavy Construction Machinery",
   "long_name": "Caterpillar Inc.",
   "low_52w": 508.11,
-  "market_cap": 249219514368.0,
-  "pe": 21.526878,
+  "market_cap": 260663951360.0,
+  "pe": 22.35636,
   "profit_margin": 0.15212,
   "quote_type": "EQUITY",
   "revenue": 77772996608.0,

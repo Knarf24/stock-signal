@@ -102,6 +102,34 @@
  "news": [
   {
    "date": "2026-12-17",
+   "link": "https://247wallst.com/investing/2026/12/17/mastercard-is-22-of-bilionaire-chuck-akres-4-4-billion-portfolio-after-a-12-trim/",
+   "source": "24/7 Wall St.",
+   "summary": "Chuck Akre sold some of his firm's biggest winner while other big investors piled in. The filing stays silent on why, but Mastercard's numbers and the size of the bet offer some clues worth weighing before your next portfolio check.",
+   "title": "Mastercard Is 22% of Bilionaire Chuck Akre\u2019s $4.4 Billion Portfolio After a 12% Trim"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://www.fool.com/investing/2026/12/17/3-stocks-i-d-buy-without-hesitation-even-if-the-market-crashes-in-2027/",
+   "source": "Motley Fool",
+   "summary": "These three battle-tested giants outperformed the S&P 500 during both the 2008 crash and the 2022 inflation selloff -- and they're quietly modernizing for the next decade.",
+   "title": "3 Stocks I'd Buy Without Hesitation Even If the Market Crashes in 2027"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://247wallst.com/investing/2026/12/17/northern-trust-is-down-nearly-13-in-a-month-and-these-3-custody-banks-keep-growing-their-dividends/",
+   "source": "24/7 Wall St.",
+   "summary": "Three banks that quietly hold trillions in other people's money posted strong earnings and raised payouts, yet their shares slid anyway. Retirees hunting for growing income may want to know which one has the sturdiest balance sheet and which carries the sharpest risk.",
+   "title": "Northern Trust Is Down Nearly 13% in a Month and These 3 Custody Banks Keep Growing Their Dividends"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-payment-stock-161500958.html",
+   "source": "Zacks",
+   "summary": "V's stronger cross-border volume growth, higher adjusted operating margin and lower valuation give it a slight edge over MA heading into 2027.",
+   "title": "Visa vs. Mastercard: Which Payment Stock Looks Better Going Into 2027?"
+  },
+  {
+   "date": "2026-12-17",
    "link": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/",
    "source": "Motley Fool",
    "summary": "Investors have been diving into top sector names in a flight to stability.",
@@ -113,116 +141,88 @@
    "source": "Zacks",
    "summary": "MA's expanded AppZen partnership brings AI-powered spending oversight to commercial cards, opening avenues for differentiation and revenue growth.",
    "title": "Can Mastercard Turn AI-Powered Spend Audits Into a Stronger Edge?"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://247wallst.com/investing/2026/12/16/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell/",
-   "source": "24/7 Wall St.",
-   "summary": "Five straight losses erased the Dow's entire 2026 gain, and a hot inflation print reignited rate-hike fears. With retail sales landing before the open, the index's priciest consumer names face a test that could decide whether the rebound spreads beyond chips.",
-   "title": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://247wallst.com/investing/2026/12/16/forget-visa-and-mastercard-these-3-overlooked-payments-stocks-also-pay-dividends/",
-   "source": "24/7 Wall St.",
-   "summary": "Three payments companies collect a toll on every swipe, deposit and balance check, yet one of them dangles a yield above 7% after its stock collapsed. Is that income a bargain or a trap heading into 2027?",
-   "title": "Forget Visa and Mastercard: These 3 Overlooked Payments Stocks Also Pay Dividends"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.tikr.com/blog/visa-is-up-20-in-a-year-wells-fargo-sees-another-16?ref=yahoofinance&tlnk=yf-261216-49pp3wxp",
-   "source": "TIKR",
-   "summary": "Key TakeawaysWells Fargo kept its Buy rating on Visa on Dec. 16 and raised its price target to $483, 16% above the stock\u2019s last close.",
-   "title": "Visa Is Up 20% in a Year. Wells Fargo Sees Another 16%"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.kiplinger.com/investing/analysts-top-sandp-500-stocks-to-buy-now",
-   "source": "Kiplinger",
-   "summary": "SharkNinja, Monolithic Power Systems and Take-Two Interactive make Wall Street's list of top-rated stocks this month. Some of the other names might surprise you.",
-   "title": "Analysts' Top S&P 500 Stocks to Buy Now"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "f2ef6438cbd7",
+  "digest": "cc863b739dab",
   "items": [
    {
     "date": "2026-12-17",
+    "link": "https://247wallst.com/investing/2026/12/17/mastercard-is-22-of-bilionaire-chuck-akres-4-4-billion-portfolio-after-a-12-trim/",
+    "plain": "A billionaire investor trimmed his large holding in Visa's main rival, Mastercard.",
+    "source": "24/7 Wall St.",
+    "summary": "Chuck Akre sold some of his firm's biggest winner while other big investors piled in. The filing stays silent on why, but Mastercard's numbers and the size of the bet offer some clues worth weighing before your next portfolio check.",
+    "tag": "neutral",
+    "title": "Mastercard Is 22% of Bilionaire Chuck Akre\u2019s $4.4 Billion Portfolio After a 12% Trim",
+    "why": "This is about a competitor and does not involve Visa directly."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://www.fool.com/investing/2026/12/17/3-stocks-i-d-buy-without-hesitation-even-if-the-market-crashes-in-2027/",
+    "plain": "An article discusses reliable giant companies that perform well even during market crashes.",
+    "source": "Motley Fool",
+    "summary": "These three battle-tested giants outperformed the S&P 500 during both the 2008 crash and the 2022 inflation selloff -- and they're quietly modernizing for the next decade.",
+    "tag": "neutral",
+    "title": "3 Stocks I'd Buy Without Hesitation Even If the Market Crashes in 2027",
+    "why": "General commentary on market history without specific Visa business news."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://247wallst.com/investing/2026/12/17/northern-trust-is-down-nearly-13-in-a-month-and-these-3-custody-banks-keep-growing-their-dividends/",
+    "plain": "Three custody banks posted strong earnings and increased cash payouts to investors.",
+    "source": "24/7 Wall St.",
+    "summary": "Three banks that quietly hold trillions in other people's money posted strong earnings and raised payouts, yet their shares slid anyway. Retirees hunting for growing income may want to know which one has the sturdiest balance sheet and which carries the sharpest risk.",
+    "tag": "neutral",
+    "title": "Northern Trust Is Down Nearly 13% in a Month and These 3 Custody Banks Keep Growing Their Dividends",
+    "why": "This report focuses on custody banks rather than payment networks."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-payment-stock-161500958.html",
+    "plain": "Visa holds a slight edge over its rival due to stronger international spending growth and profit margins.",
+    "source": "Zacks",
+    "summary": "V's stronger cross-border volume growth, higher adjusted operating margin and lower valuation give it a slight edge over MA heading into 2027.",
+    "tag": "good",
+    "title": "Visa vs. Mastercard: Which Payment Stock Looks Better Going Into 2027?",
+    "why": "Higher spending growth and profit margins improve business success."
+   },
+   {
+    "date": "2026-12-17",
     "link": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/",
-    "plain": "Financial stocks went up by more than ten percent since October as people looked for stable investments.",
+    "plain": "Investors are buying top financial sector stocks to find stability.",
     "source": "Motley Fool",
     "summary": "Investors have been diving into top sector names in a flight to stability.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October",
-    "why": "It is a general market trend not specific to Visa."
+    "why": "Increased investor interest brings more attention and stability to the sector."
    },
    {
     "date": "2026-12-16",
     "link": "https://finance.yahoo.com/technology/ai/articles/mastercard-turn-ai-powered-spend-161300464.html",
-    "plain": "Mastercard partnered with AppZen to bring artificial intelligence spending tools to commercial cards.",
+    "plain": "Mastercard expanded a partnership to add artificial intelligence spending tools for business cards.",
     "source": "Zacks",
     "summary": "MA's expanded AppZen partnership brings AI-powered spending oversight to commercial cards, opening avenues for differentiation and revenue growth.",
     "tag": "neutral",
     "title": "Can Mastercard Turn AI-Powered Spend Audits Into a Stronger Edge?",
-    "why": "This news is about a competitor, not Visa."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://247wallst.com/investing/2026/12/16/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell/",
-    "plain": "The stock market index lost its yearly gains due to inflation fears and interest rate worries.",
-    "source": "24/7 Wall St.",
-    "summary": "Five straight losses erased the Dow's entire 2026 gain, and a hot inflation print reignited rate-hike fears. With retail sales landing before the open, the index's priciest consumer names face a test that could decide whether the rebound spreads beyond chips.",
-    "tag": "neutral",
-    "title": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell",
-    "why": "Broad economic concerns affect the whole market rather than Visa alone."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://247wallst.com/investing/2026/12/16/forget-visa-and-mastercard-these-3-overlooked-payments-stocks-also-pay-dividends/",
-    "plain": "Some articles suggest looking at other payment companies that collect fees on transactions and pay money back to investors.",
-    "source": "24/7 Wall St.",
-    "summary": "Three payments companies collect a toll on every swipe, deposit and balance check, yet one of them dangles a yield above 7% after its stock collapsed. Is that income a bargain or a trap heading into 2027?",
-    "tag": "neutral",
-    "title": "Forget Visa and Mastercard: These 3 Overlooked Payments Stocks Also Pay Dividends",
-    "why": "It mentions competitors and general industry income rather than Visa's business operations."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.tikr.com/blog/visa-is-up-20-in-a-year-wells-fargo-sees-another-16?ref=yahoofinance&tlnk=yf-261216-49pp3wxp",
-    "plain": "Visa stock went up by twenty percent in a year, and a bank raised its stock price target.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysWells Fargo kept its Buy rating on Visa on Dec. 16 and raised its price target to $483, 16% above the stock\u2019s last close.",
-    "tag": "neutral",
-    "title": "Visa Is Up 20% in a Year. Wells Fargo Sees Another 16%",
-    "why": "Stock price targets reflect market opinions rather than core business operations."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.kiplinger.com/investing/analysts-top-sandp-500-stocks-to-buy-now",
-    "plain": "Analysts listed various top-rated stocks to buy, which included companies like SharkNinja and Take-Two Interactive.",
-    "source": "Kiplinger",
-    "summary": "SharkNinja, Monolithic Power Systems and Take-Two Interactive make Wall Street's list of top-rated stocks this month. Some of the other names might surprise you.",
-    "tag": "neutral",
-    "title": "Analysts' Top S&P 500 Stocks to Buy Now",
-    "why": "This is a general list that does not mention Visa."
+    "why": "This describes a competitor's new product feature rather than Visa."
    }
   ],
-  "overview": "Recent news highlights general stock market trends, analyst opinions on Visa stock price targets, and broader discussions about payment companies."
+  "overview": "Recent news highlights Visa's strong financial edge and growth compared to competitors, alongside broader discussions about financial sector stocks."
  },
- "news_fetched": "2026-12-17",
+ "news_fetched": "2026-12-18",
  "profile": {
   "beta": 0.768,
   "city": "San Francisco",
   "country": "United States",
   "employees": 34800.0,
-  "forward_pe": 24.442837,
+  "forward_pe": 24.715878,
   "high_52w": 442.23,
   "industry": "Credit Services",
   "long_name": "Visa Inc.",
   "low_52w": 293.89,
-  "market_cap": 781066764288.0,
-  "pe": 34.006493,
+  "market_cap": 789791703040.0,
+  "pe": 34.386364,
   "profit_margin": 0.51203996,
   "quote_type": "EQUITY",
   "revenue": 45902999552.0,

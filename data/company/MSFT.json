@@ -103,127 +103,127 @@
  "news": [
   {
    "date": "2026-12-17",
-   "link": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB",
-   "source": "Stocktwits",
-   "summary": "Trump called the White House Accord on Super Intelligence, first announced in September, a \u201cresounding success.\u201d",
-   "title": "Amazon, Microsoft Join Google, Meta In Trump\u2019s AI Safety Pact: What It Means For Big Tech"
+   "link": "https://finance.yahoo.com/video/why-microsoft-could-be-the-best-cybersecurity-company-in-the-world-194827189.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Host Kenny Polcari, SlateStone Wealth Chief Market Strategist, and his panel of experts weigh in on Microsoft (MSFT) after its stock got hammered, arguing the stock looks undervalued and that its cybersecurity strength could be a tailwind as enterprise AI agents spread.\n\nToday's panel includes Shay Boloor, Futurum Chief Market Strategist; Sarah Kunst, Cleo Capital Managing Director; and Chris Versace, Tematica Research chief investment officer.",
+   "title": "Why Microsoft could be the 'best cybersecurity company in the world'"
   },
   {
    "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-gets-texas-approval-021647108.html",
+   "link": "https://www.tikr.com/blog/openai-owes-about-750-billion-in-computing-contracts-per-kara-swisher-oracle-holders-are-first-in-line?ref=yahoofinance&tlnk=yf-261217-p8p63g3m",
+   "source": "TIKR",
+   "summary": "Key TakeawaysOpenAI missed nearly all of its November revenue targets, and Kara Swisher said it owes about $750 billion in computing contracts. Oracle\u2019s reported $300 billion OpenAI deal is a little under half of its $638 billion backlog.",
+   "title": "OpenAI \u201cOwes About $750 Billion\u201d in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line"
+  },
+  {
+   "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-stock-fair-231725926.html",
    "source": "Simply Wall St.",
-   "summary": "Chevron (NYSE: CVX) and a partner have received Texas approval for a 2.7 gigawatt power plant tied to a Microsoft data center in the Permian Basin. The permitted facility is described as one of the largest proposed power projects in Texas, directly supporting energy demand from cloud computing operations. Texas regulators cleared the project in December 2026, putting Chevron into a larger role in supplying electricity for digital infrastructure build out. The 2.7 gigawatt Microsoft linked...",
-   "title": "Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin"
+   "summary": "The Fair Value estimate for Cerebras Systems has shifted from US$210.18 to US$200.92, signaling a modest reset in how analysts are framing upside for the stock. Recent research blends confidence in Q3 delivery, new contracts and capacity plans with caution about sector wide multiple compression in AI, which is feeding into these revised targets. As you read on, you will see how this evolving narrative around Cerebras Systems is taking shape and what to watch to stay on top of it. Analyst...",
+   "title": "Cerebras Systems (CBRS) Stock Fair Value Edges Lower As AI Multiple Resets Hit Targets"
   },
   {
    "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/technology/ai/articles/agreed-allow-amazon-microsoft-trump-013532974.html",
-   "source": "Benzinga",
-   "summary": "On Wednesday, President Donald Trump said that Amazon.com, Inc. (NASDAQ:AMZN) and Microsoft Corp. (NASDAQ:MSFT) will be allowed to join the White House Accord on Super Intelligence. Amazon, Microsoft to Make Same AI Commitments In a Truth Social post, Trump called the agreement a \"resounding success,\" saying the participating companies have been working with his administration to protect American interests and improve people\u2019s lives. In September, Alphabet Inc. (NASDAQ:GOOG) (NASDAQ:GOOG) CEO Su",
-   "title": "\u2018I have Agreed to Allow\u2019: Amazon, Microsoft Get Trump\u2019s Nod to Sign \u2018Historic\u2019 White House Super Intelligence Accord"
+   "link": "https://www.thestreet.com/crypto/markets/raydium-executive-says-pairing-meme-coins-with-tokenized-stocks-brought-wall-street-to-traders-without-brokerage-accounts",
+   "source": "TheStreet",
+   "summary": "Ben Ungvari says fee-sharing meme coin pairs helped push tokenized stock wallets from 400,000 to 1.9 million.",
+   "title": "Raydium executive says pairing meme coins with tokenized stocks brought Wall Street to traders without brokerage accounts"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/technology/article/cybersecurity-experts-say-dont-panic-about-recent-ai-announcements-185251349.html",
-   "source": "Yahoo Finance",
-   "summary": "Cyberattacks are on the rise, but experts say not to panic.",
-   "title": "Cybersecurity experts say don't panic about recent AI announcements"
+   "date": "2026-12-17",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/",
+   "source": "Motley Fool",
+   "summary": "Today, Dec. 17, 2026, Apple edged higher as the broader tech rally pulled investors toward chip and AI names, with memory giant Micron's deal in view.",
+   "title": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound"
   },
   {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
-   "source": "Reuters",
-   "summary": "By Chuck Mikolajczak and Purvi Agarwal NEW YORK, Dec 16 (Reuters) - US stocks closed higher on Wednesday, rallying after a choppy start to trading as semiconductor stocks strengthened, while the",
-   "title": "US stocks rally, powered by tech shares"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://247wallst.com/investing/2026/12/16/oracle-is-down-42-this-year-even-after-a-15-rebound-in-the-past-week-what-will-it-take-to-get-orcl-stock-back-to-125/",
-   "source": "24/7 Wall St.",
-   "summary": "Oracle posted blowout cloud growth and a record backlog, yet its cash flow is deeply negative and a chipmaker may be bankrolling its customers. Can a rebound survive that tension, or is the stock still a bet on promises?",
-   "title": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125?"
+   "date": "2026-12-17",
+   "link": "https://www.tikr.com/blog/return-on-invested-capital-moves-to-the-forefront-in-2027-per-eric-sheridan-meta-and-microsoft-have-to-show-it?ref=yahoofinance&tlnk=yf-261217-p824mpcc",
+   "source": "TIKR",
+   "summary": "Key TakeawaysGoldman Sachs\u2019 Eric Sheridan expects investors to judge the hyperscalers on the returns from their AI spending in 2027. Microsoft looks better placed than Meta to pass that test, since its cash left after capex has held steady.",
+   "title": "Return on Invested Capital \u201cMoves to the Forefront\u201d in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "ea2750e63d48",
+  "by": "rules",
+  "digest": "b1de44061484",
   "items": [
    {
     "date": "2026-12-17",
-    "link": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB",
-    "plain": "Microsoft joined the White House agreement on super intelligence safety after permission from the president.",
-    "source": "Stocktwits",
-    "summary": "Trump called the White House Accord on Super Intelligence, first announced in September, a \u201cresounding success.\u201d",
+    "link": "https://finance.yahoo.com/video/why-microsoft-could-be-the-best-cybersecurity-company-in-the-world-194827189.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Host Kenny Polcari, SlateStone Wealth Chief Market Strategist, and his panel of experts weigh in on Microsoft (MSFT) after its stock got hammered, arguing the stock looks undervalued and that its cybersecurity strength could be a tailwind as enterprise AI agents spread.\n\nToday's panel includes Shay Boloor, Futurum Chief Market Strategist; Sarah Kunst, Cleo Capital Managing Director; and Chris Versace, Tematica Research chief investment officer.",
     "tag": "neutral",
-    "title": "Amazon, Microsoft Join Google, Meta In Trump\u2019s AI Safety Pact: What It Means For Big Tech",
-    "why": "It shows participation in government safety rules without changing core business."
+    "title": "Why Microsoft could be the 'best cybersecurity company in the world'",
+    "why": ""
    },
    {
     "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-gets-texas-approval-021647108.html",
-    "plain": "Texas approved a huge new power plant built with Chevron to supply energy for a Microsoft data center.",
+    "link": "https://www.tikr.com/blog/openai-owes-about-750-billion-in-computing-contracts-per-kara-swisher-oracle-holders-are-first-in-line?ref=yahoofinance&tlnk=yf-261217-p8p63g3m",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysOpenAI missed nearly all of its November revenue targets, and Kara Swisher said it owes about $750 billion in computing contracts. Oracle\u2019s reported $300 billion OpenAI deal is a little under half of its $638 billion backlog.",
+    "tag": "neutral",
+    "title": "OpenAI \u201cOwes About $750 Billion\u201d in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line",
+    "why": ""
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-stock-fair-231725926.html",
+    "plain": "",
     "source": "Simply Wall St.",
-    "summary": "Chevron (NYSE: CVX) and a partner have received Texas approval for a 2.7 gigawatt power plant tied to a Microsoft data center in the Permian Basin. The permitted facility is described as one of the largest proposed power projects in Texas, directly supporting energy demand from cloud computing operations. Texas regulators cleared the project in December 2026, putting Chevron into a larger role in supplying electricity for digital infrastructure build out. The 2.7 gigawatt Microsoft linked...",
-    "tag": "good",
-    "title": "Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin",
-    "why": "It secures the heavy power supply needed to run cloud computers."
+    "summary": "The Fair Value estimate for Cerebras Systems has shifted from US$210.18 to US$200.92, signaling a modest reset in how analysts are framing upside for the stock. Recent research blends confidence in Q3 delivery, new contracts and capacity plans with caution about sector wide multiple compression in AI, which is feeding into these revised targets. As you read on, you will see how this evolving narrative around Cerebras Systems is taking shape and what to watch to stay on top of it. Analyst...",
+    "tag": "neutral",
+    "title": "Cerebras Systems (CBRS) Stock Fair Value Edges Lower As AI Multiple Resets Hit Targets",
+    "why": ""
    },
    {
     "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/technology/ai/articles/agreed-allow-amazon-microsoft-trump-013532974.html",
-    "plain": "Microsoft received approval to sign the historic White House Accord on Super Intelligence.",
-    "source": "Benzinga",
-    "summary": "On Wednesday, President Donald Trump said that Amazon.com, Inc. (NASDAQ:AMZN) and Microsoft Corp. (NASDAQ:MSFT) will be allowed to join the White House Accord on Super Intelligence. Amazon, Microsoft to Make Same AI Commitments In a Truth Social post, Trump called the agreement a \"resounding success,\" saying the participating companies have been working with his administration to protect American interests and improve people\u2019s lives. In September, Alphabet Inc. (NASDAQ:GOOG) (NASDAQ:GOOG) CEO Su",
+    "link": "https://www.thestreet.com/crypto/markets/raydium-executive-says-pairing-meme-coins-with-tokenized-stocks-brought-wall-street-to-traders-without-brokerage-accounts",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "Ben Ungvari says fee-sharing meme coin pairs helped push tokenized stock wallets from 400,000 to 1.9 million.",
     "tag": "neutral",
-    "title": "\u2018I have Agreed to Allow\u2019: Amazon, Microsoft Get Trump\u2019s Nod to Sign \u2018Historic\u2019 White House Super Intelligence Accord",
-    "why": "It aligns the company with government artificial intelligence commitments."
+    "title": "Raydium executive says pairing meme coins with tokenized stocks brought Wall Street to traders without brokerage accounts",
+    "why": ""
    },
    {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/technology/article/cybersecurity-experts-say-dont-panic-about-recent-ai-announcements-185251349.html",
-    "plain": "Cybersecurity experts advised people not to panic despite an increase in cyberattacks.",
-    "source": "Yahoo Finance",
-    "summary": "Cyberattacks are on the rise, but experts say not to panic.",
-    "tag": "neutral",
-    "title": "Cybersecurity experts say don't panic about recent AI announcements",
-    "why": "It discusses general safety trends rather than Microsoft operations."
+    "date": "2026-12-17",
+    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Today, Dec. 17, 2026, Apple edged higher as the broader tech rally pulled investors toward chip and AI names, with memory giant Micron's deal in view.",
+    "tag": "good",
+    "title": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
+    "why": ""
    },
    {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
-    "plain": "United States stock markets closed higher with support from technology and semiconductor companies.",
-    "source": "Reuters",
-    "summary": "By Chuck Mikolajczak and Purvi Agarwal NEW YORK, Dec 16 (Reuters) - US stocks closed higher on Wednesday, rallying after a choppy start to trading as semiconductor stocks strengthened, while the",
+    "date": "2026-12-17",
+    "link": "https://www.tikr.com/blog/return-on-invested-capital-moves-to-the-forefront-in-2027-per-eric-sheridan-meta-and-microsoft-have-to-show-it?ref=yahoofinance&tlnk=yf-261217-p824mpcc",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysGoldman Sachs\u2019 Eric Sheridan expects investors to judge the hyperscalers on the returns from their AI spending in 2027. Microsoft looks better placed than Meta to pass that test, since its cash left after capex has held steady.",
     "tag": "neutral",
-    "title": "US stocks rally, powered by tech shares",
-    "why": "It describes overall market trends instead of Microsoft specifically."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://247wallst.com/investing/2026/12/16/oracle-is-down-42-this-year-even-after-a-15-rebound-in-the-past-week-what-will-it-take-to-get-orcl-stock-back-to-125/",
-    "plain": "Oracle saw its stock fall significantly this year despite strong cloud growth and negative cash flow.",
-    "source": "24/7 Wall St.",
-    "summary": "Oracle posted blowout cloud growth and a record backlog, yet its cash flow is deeply negative and a chipmaker may be bankrolling its customers. Can a rebound survive that tension, or is the stock still a bet on promises?",
-    "tag": "neutral",
-    "title": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125?",
-    "why": "The news focuses entirely on a competing company and its finances."
+    "title": "Return on Invested Capital \u201cMoves to the Forefront\u201d in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It",
+    "why": ""
    }
   ],
-  "overview": "Microsoft joined a White House agreement on artificial intelligence safety and partnered on a massive new power plant project in Texas. Meanwhile, broader tech and cybersecurity news also filled the headlines."
+  "overview": null
  },
- "news_fetched": "2026-12-17",
+ "news_fetched": "2026-12-18",
  "profile": {
   "beta": 1.057,
   "city": "Redmond",
   "country": "United States",
   "employees": 223000.0,
-  "forward_pe": 17.42997,
+  "forward_pe": 18.12793,
   "high_52w": 559.15,
   "industry": "Software - Infrastructure",
   "long_name": "Microsoft Corporation",
   "low_52w": 349.2,
-  "market_cap": 3136007700480.0,
-  "pe": 22.040188,
+  "market_cap": 3261584637952.0,
+  "pe": 22.922756,
   "profit_margin": 0.41169998,
   "quote_type": "EQUITY",
   "revenue": 346444988416.0,
