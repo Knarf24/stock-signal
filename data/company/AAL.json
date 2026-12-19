@@ -20,6 +20,34 @@
  },
  "news": [
   {
+   "date": "2026-12-18",
+   "link": "https://www.investors.com/news/carnival-cruise-earnings-ccl-stock-rally-revenue-demand-raymond-james-american-airlines-alaska-rating/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "Carnival stock bolted higher following its Friday results. Raymond James upgrades American Airlines, downgrades Alaska Air.",
+   "title": "Carnival Rallies As Demand Fuels Record Revenue, Analyst Shifts Airline Ratings"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.thestreet.com/investing/stocks/aal-american-airlines-after-provo-utah-market-exit-aal-raises-platinum-status-requirements-cuts-mileage-earning-for-non-cardholders",
+   "source": "TheStreet",
+   "summary": "The airline is tightening its programs to improve profitability and compete with rivals.",
+   "title": "After major market exit, American Airlines has more bad news for loyal customers"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wayfair-upgraded-hasbro-downgraded-wall-143806077.html",
+   "source": "The Fly",
+   "summary": "Wayfair upgraded, Hasbro downgraded: Wall Street's top analyst calls",
+   "title": "Wayfair upgraded, Hasbro downgraded: Wall Street's top analyst calls"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/raymond-james-lifts-american-airlines-140005267.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- In a note Friday, Raymond James upgraded American Airlines to Outperform from Market Perform and downgraded Alaska Air Group to Market Perform from Outperform as it revised U.S. airline forecasts following last month\u2019s FAA ground stop.",
+   "title": "Raymond James lifts American Airlines, downgrades Alaska Air after FAA ground stop"
+  },
+  {
    "date": "2026-12-17",
    "link": "https://finance.yahoo.com/markets/stocks/articles/deltas-fuel-saving-initiatives-stock-163100861.html",
    "source": "Zacks",
@@ -32,40 +60,52 @@
    "source": "Zacks",
    "summary": "Broker-backed picks like Cracker Barrel and Aptiv pair recent estimate revisions with company-specific growth drivers and risks.",
    "title": "5 Broker-Liked Stocks Amid Fed's Renewed Monetary Tightening"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/personal-finance/credit-cards/article/american-airlines-is-revamping-its-loyalty-program-and-adding-a-new-status-tier-212359804.html",
-   "source": "Yahoo Personal Finance",
-   "summary": "Starting in 2027, AAdvantage members may need more Loyalty Points to reach higher status tiers within the airline's loyalty program.",
-   "title": "American Airlines is revamping its loyalty program and adding a new status tier"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.wsj.com/cmo-today/genesiss-latest-luxury-car-campaign-just-got-shortlisted-for-an-oscar-16090e75?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "Plus, American Airlines introduces a new entry-level loyalty tier called Silverbird to attract younger travelers.",
-   "title": "Genesis\u2019s Latest Luxury Car Campaign Just Got Shortlisted for an Oscar"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.wsj.com/business/airlines/american-airlines-is-creating-a-new-bottom-rung-on-its-loyalty-ladder-690f3d1d?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "The \u201cSilverbird\u201d level offers perks sooner, despite the carrier increasing the points threshold for its highest tiers.",
-   "title": "American Airlines Is Creating a New Bottom Rung on Its Loyalty Ladder"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-group-aal-could-121106892.html",
-   "source": "Simply Wall St.",
-   "summary": "Fuel price swings and class action claims reshape focus on American Airlines Group American Airlines Group (AAL) is back in the spotlight after a consolidated securities class action in Texas challenged management\u2019s messaging around its direct booking push and the revenue guidance cut that followed. Recent trading in American Airlines Group has been choppy, with a 1-day share price return that declined 1.89% after a 7-day gain of 8.15%. The year-to-date share price return is down 19.38% and...",
-   "title": "American Airlines Group (AAL) Could Be 19% Undervalued Following Class Action Claims"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "707d38cba460",
+  "digest": "a06cf9a7a938",
   "items": [
+   {
+    "date": "2026-12-18",
+    "link": "https://www.investors.com/news/carnival-cruise-earnings-ccl-stock-rally-revenue-demand-raymond-james-american-airlines-alaska-rating/?src=A00220&yptr=yahoo",
+    "plain": "A financial firm named Raymond James upgraded American Airlines and downgraded another airline.",
+    "source": "Investor's Business Daily",
+    "summary": "Carnival stock bolted higher following its Friday results. Raymond James upgrades American Airlines, downgrades Alaska Air.",
+    "tag": "good",
+    "title": "Carnival Rallies As Demand Fuels Record Revenue, Analyst Shifts Airline Ratings",
+    "why": "Higher ratings from financial experts can help business reputation."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.thestreet.com/investing/stocks/aal-american-airlines-after-provo-utah-market-exit-aal-raises-platinum-status-requirements-cuts-mileage-earning-for-non-cardholders",
+    "plain": "The airline is making its customer programs stricter to help increase its profits and compete better.",
+    "source": "TheStreet",
+    "summary": "The airline is tightening its programs to improve profitability and compete with rivals.",
+    "tag": "good",
+    "title": "After major market exit, American Airlines has more bad news for loyal customers",
+    "why": "Stricter rules help the company make more money."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/wayfair-upgraded-hasbro-downgraded-wall-143806077.html",
+    "plain": "",
+    "source": "The Fly",
+    "summary": "Wayfair upgraded, Hasbro downgraded: Wall Street's top analyst calls",
+    "tag": "mixed",
+    "title": "Wayfair upgraded, Hasbro downgraded: Wall Street's top analyst calls",
+    "why": ""
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/raymond-james-lifts-american-airlines-140005267.html",
+    "plain": "Raymond James upgraded American Airlines after reviewing airline forecasts following a government flight stop last month.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- In a note Friday, Raymond James upgraded American Airlines to Outperform from Market Perform and downgraded Alaska Air Group to Market Perform from Outperform as it revised U.S. airline forecasts following last month\u2019s FAA ground stop.",
+    "tag": "good",
+    "title": "Raymond James lifts American Airlines, downgrades Alaska Air after FAA ground stop",
+    "why": "Better forecasts from experts show stronger business prospects."
+   },
    {
     "date": "2026-12-17",
     "link": "https://finance.yahoo.com/markets/stocks/articles/deltas-fuel-saving-initiatives-stock-163100861.html",
@@ -85,69 +125,29 @@
     "tag": "neutral",
     "title": "5 Broker-Liked Stocks Amid Fed's Renewed Monetary Tightening",
     "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/personal-finance/credit-cards/article/american-airlines-is-revamping-its-loyalty-program-and-adding-a-new-status-tier-212359804.html",
-    "plain": "American Airlines is changing its customer loyalty program, meaning members may need more points to reach higher status levels starting in 2027.",
-    "source": "Yahoo Personal Finance",
-    "summary": "Starting in 2027, AAdvantage members may need more Loyalty Points to reach higher status tiers within the airline's loyalty program.",
-    "tag": "neutral",
-    "title": "American Airlines is revamping its loyalty program and adding a new status tier",
-    "why": "It changes how customers earn status without a clear business impact."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.wsj.com/cmo-today/genesiss-latest-luxury-car-campaign-just-got-shortlisted-for-an-oscar-16090e75?siteid=yhoof2&yptr=yahoo",
-    "plain": "American Airlines is adding a new starting tier called Silverbird to its loyalty program to attract younger travelers.",
-    "source": "The Wall Street Journal",
-    "summary": "Plus, American Airlines introduces a new entry-level loyalty tier called Silverbird to attract younger travelers.",
-    "tag": "good",
-    "title": "Genesis\u2019s Latest Luxury Car Campaign Just Got Shortlisted for an Oscar",
-    "why": "It helps attract new and younger customers to the airline."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.wsj.com/business/airlines/american-airlines-is-creating-a-new-bottom-rung-on-its-loyalty-ladder-690f3d1d?siteid=yhoof2&yptr=yahoo",
-    "plain": "The new Silverbird tier gives perks to travelers sooner, even though higher status tiers now require more points.",
-    "source": "The Wall Street Journal",
-    "summary": "The \u201cSilverbird\u201d level offers perks sooner, despite the carrier increasing the points threshold for its highest tiers.",
-    "tag": "mixed",
-    "title": "American Airlines Is Creating a New Bottom Rung on Its Loyalty Ladder",
-    "why": "It rewards new members earlier while making top tiers harder to reach."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-group-aal-could-121106892.html",
-    "plain": "A lawsuit in Texas challenges what management told the public about direct ticket bookings and a past cut to expected revenue.",
-    "source": "Simply Wall St.",
-    "summary": "Fuel price swings and class action claims reshape focus on American Airlines Group American Airlines Group (AAL) is back in the spotlight after a consolidated securities class action in Texas challenged management\u2019s messaging around its direct booking push and the revenue guidance cut that followed. Recent trading in American Airlines Group has been choppy, with a 1-day share price return that declined 1.89% after a 7-day gain of 8.15%. The year-to-date share price return is down 19.38% and...",
-    "tag": "bad",
-    "title": "American Airlines Group (AAL) Could Be 19% Undervalued Following Class Action Claims",
-    "why": "Legal trouble creates negative attention and potential costs for management."
    }
   ],
-  "overview": "Recent news about American Airlines focuses on updates to its customer loyalty program and legal claims involving its management."
+  "overview": "Recent news shows American Airlines receiving an upgrade from a financial firm and tightening customer programs to boost profit."
  },
- "news_fetched": "2026-12-18",
+ "news_fetched": "2026-12-19",
  "profile": {
   "beta": 1.422,
   "city": "Fort Worth",
   "country": "United States",
   "employees": 141100.0,
-  "forward_pe": 10.803469,
+  "forward_pe": 11.356635,
   "high_52w": 18.79,
   "industry": "Airlines",
   "long_name": "American Airlines Group Inc.",
   "low_52w": 10.09,
-  "market_cap": 7958047744.0,
+  "market_cap": 8183337984.0,
   "profit_margin": -0.00789,
   "quote_type": "EQUITY",
   "revenue": 60980998144.0,
   "revenue_growth": 0.193,
   "state": "TX",
   "summary": "American Airlines Group Inc., through its subsidiaries, operates as a network air carrier in the United States, Latin America, Atlantic, and Pacific. The company provides scheduled air transportation services for passengers and cargo through its hubs in Charlotte, Chicago, Dallas/Fort Worth, Los Angeles, Miami, New York, Philadelphia, Phoenix, and Washington, D.C., as well as through partner gateways in London, Doha, Madrid, Seattle/Tacoma, Sydney, and Tokyo. It also operates a mainline fleet of 1,013 aircraft. The company was formerly known as AMR Corporation and changed its name to American Airlines Group Inc. in December 2013. American Airlines Group Inc. was founded in 1926 and is headquartered in Fort Worth, Texas.",
-  "website": "https://www.americanairlines.in",
+  "website": "https://www.aa.com",
   "yahoo_sector": "Industrials"
  }
 }

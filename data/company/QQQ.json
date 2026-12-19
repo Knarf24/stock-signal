@@ -103,123 +103,123 @@
  },
  "news": [
   {
-   "date": "2026-12-18",
-   "link": "https://247wallst.com/investing/2026/12/17/cnbcs-scott-wapner-says-the-nasdaq-just-did-something-it-hasnt-done-since-2008/",
-   "source": "24/7 Wall St.",
-   "summary": "Three straight days of morning rallies fizzled by the closing bell, a pattern that has surfaced only a handful of times in 36 years. Each earlier case landed in a brutal market, so what does it mean for your Nasdaq-heavy funds now?",
-   "title": "CNBC\u2019s Scott Wapner Says the Nasdaq Just Did Something It Hasn\u2019t Done Since 2008"
+   "date": "2026-12-19",
+   "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v",
+   "source": "Stocktwits",
+   "summary": "Cybersecurity stocks were among the top gainers after BofA highlighted a \u201cgolden age\u201d for cybersecurity.",
+   "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade\u2014 ANT, BB, MSFT, NKE In Focus"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181413943.html",
+   "date": "2026-12-18",
+   "link": "https://247wallst.com/investing/etf/2026/12/18/schg-vs-qqq-vs-vug-which-growth-etf-is-the-better-buy-for-investors-in-their-30s/",
+   "source": "24/7 Wall St.",
+   "summary": "One of these three growth ETFs posted the best returns in every window we tested, yet it may not be the smartest pick for a 30-year horizon. Fees, overlap, and a hidden concentration problem change the math.",
+   "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "Shares of AI-lab Anthropic jumped 13% Friday as the stock prepares to join the Nasdaq-100 index Monday morning.",
+   "title": "Anthropic Stock Soars on Nasdaq-100 Eve"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.trefis.com/stock/qqq/articles/635532/1-million-in-qqq-five-years-ago-what-is-it-worth-now-2/2026-12-18",
+   "source": "Trefis",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "title": "QQQ Beat SPY In Five Years Despite 35% Fall"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-advance-us-180811122.html",
    "source": "MT Newswires",
    "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
-   "title": "Exchange-Traded Funds Higher as US Equities Advance After Midday"
+   "title": "Exchange-Traded Funds Advance as US Equities Rise After Midday"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://www.trefis.com/stock/xlk/articles/635536/voo-qqq-and-xlk-do-you-own-816-000-of-the-same-three-stocks/2026-12-17",
-   "source": "Trefis",
-   "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-   "title": "XLK, QQQ And VOO: Count The Stocks, Not Funds"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.trefis.com/stock/qqq/articles/635630/coreweave-joined-qqq-at-118-in-june-friday-the-fund-must-sell-near-47/2026-12-17",
-   "source": "Trefis",
-   "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-   "title": "CoreWeave Joined QQQ At $118 In June. The Fund Must Sell It Around $47 On Friday"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/2-semiconductor-etfs-watch-outsized-151700016.html",
-   "source": "Zacks",
-   "summary": "Wall Street snaps its losing streak on a tech-led rally. Watch SOXL and SOXS closely as both semiconductor ETFs saw massive trading volume spikes.",
-   "title": "2 Semiconductor ETFs to Watch for Outsized Volume in Trading"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://247wallst.com/investing/2026/12/17/retirees-who-thought-three-index-funds-made-them-bulletproof-just-triple-dipped-into-two-stocks-in-free-fall/",
+   "date": "2026-12-18",
+   "link": "https://247wallst.com/investing/2026/12/18/anthropic-climbs-4-to-a-record-high-as-index-funds-get-ready-to-buy-ahead-of-its-nasdaq-100-debut-its-up-48-in-a-month/",
    "source": "24/7 Wall St.",
-   "summary": "Three funds sound like diversification, but open the holdings and the same names keep showing up. One retiree's tidy SPY, QQQ and XLK mix hides a quiet bet that is now hurting at the worst possible time.",
-   "title": "Retirees Who Thought Three Index Funds Made Them Bulletproof Just Triple-Dipped Into Two Stocks in Free Fall"
+   "summary": "Index funds must buy Anthropic on December 21, and traders are already front-running them. But lockup expirations, a skeptical Barron's, and a wave of leveraged short bets could turn the passive-demand story on its head.",
+   "title": "Anthropic Climbs 4% to a Record High as Index Funds Get Ready to Buy Ahead of Its Nasdaq-100 Debut. It\u2019s Up 48% in a Month"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "ff569e89ce55",
+  "digest": "c4462d0a3a27",
   "items": [
    {
-    "date": "2026-12-18",
-    "link": "https://247wallst.com/investing/2026/12/17/cnbcs-scott-wapner-says-the-nasdaq-just-did-something-it-hasnt-done-since-2008/",
-    "plain": "The tech heavy stock collection experienced morning price increases that faded by the end of the day for three days in a row.",
-    "source": "24/7 Wall St.",
-    "summary": "Three straight days of morning rallies fizzled by the closing bell, a pattern that has surfaced only a handful of times in 36 years. Each earlier case landed in a brutal market, so what does it mean for your Nasdaq-heavy funds now?",
-    "tag": "mixed",
-    "title": "CNBC\u2019s Scott Wapner Says the Nasdaq Just Did Something It Hasn\u2019t Done Since 2008",
-    "why": "Unusual daily trading patterns create uncertainty for fund performance."
+    "date": "2026-12-19",
+    "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v",
+    "plain": "US stock markets finished the week higher as artificial intelligence trades rebounded and cybersecurity stocks gained.",
+    "source": "Stocktwits",
+    "summary": "Cybersecurity stocks were among the top gainers after BofA highlighted a \u201cgolden age\u201d for cybersecurity.",
+    "tag": "good",
+    "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade\u2014 ANT, BB, MSFT, NKE In Focus",
+    "why": "Higher stock markets increase overall fund value."
    },
    {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181413943.html",
-    "plain": "Various exchange traded funds, which are baskets of multiple company shares sold together, went up in value as the broader stock market advanced.",
+    "date": "2026-12-18",
+    "link": "https://247wallst.com/investing/etf/2026/12/18/schg-vs-qqq-vs-vug-which-growth-etf-is-the-better-buy-for-investors-in-their-30s/",
+    "plain": "An article compared three growth funds to see which is best for investors in their thirties.",
+    "source": "24/7 Wall St.",
+    "summary": "One of these three growth ETFs posted the best returns in every window we tested, yet it may not be the smartest pick for a 30-year horizon. Fees, overlap, and a hidden concentration problem change the math.",
+    "tag": "neutral",
+    "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
+    "why": "It is an educational comparison without direct impact."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3?siteid=yhoof2&yptr=yahoo",
+    "plain": "Anthropic stock rose as it prepares to join the Nasdaq-100 index.",
+    "source": "The Wall Street Journal",
+    "summary": "Shares of AI-lab Anthropic jumped 13% Friday as the stock prepares to join the Nasdaq-100 index Monday morning.",
+    "tag": "neutral",
+    "title": "Anthropic Stock Soars on Nasdaq-100 Eve",
+    "why": "Index composition updates happen regularly."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.trefis.com/stock/qqq/articles/635532/1-million-in-qqq-five-years-ago-what-is-it-worth-now-2/2026-12-18",
+    "plain": "The QQQ fund outperformed the SPY fund over five years despite a large price fall.",
+    "source": "Trefis",
+    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+    "tag": "good",
+    "title": "QQQ Beat SPY In Five Years Despite 35% Fall",
+    "why": "Past outperformance highlights strong historical fund returns."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-advance-us-180811122.html",
+    "plain": "Broad market exchange-traded funds advanced as United States equities rose after midday.",
     "source": "MT Newswires",
     "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
     "tag": "good",
-    "title": "Exchange-Traded Funds Higher as US Equities Advance After Midday",
-    "why": "Higher fund values generally attract more investor interest."
+    "title": "Exchange-Traded Funds Advance as US Equities Rise After Midday",
+    "why": "Rising equities generally increase fund values."
    },
    {
-    "date": "2026-12-17",
-    "link": "https://www.trefis.com/stock/xlk/articles/635536/voo-qqq-and-xlk-do-you-own-816-000-of-the-same-three-stocks/2026-12-17",
-    "plain": "An analysis suggests that investors should look at the underlying individual company stocks inside funds rather than just focusing on the fund names.",
-    "source": "Trefis",
-    "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-    "tag": "neutral",
-    "title": "XLK, QQQ And VOO: Count The Stocks, Not Funds",
-    "why": "This is an analytical observation rather than a direct business event."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.trefis.com/stock/qqq/articles/635630/coreweave-joined-qqq-at-118-in-june-friday-the-fund-must-sell-near-47/2026-12-17",
-    "plain": "The fund is required to sell shares of CoreWeave at a much lower price than its purchase price.",
-    "source": "Trefis",
-    "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-    "tag": "bad",
-    "title": "CoreWeave Joined QQQ At $118 In June. The Fund Must Sell It Around $47 On Friday",
-    "why": "Selling at a steep loss reduces the value held by the fund."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/2-semiconductor-etfs-watch-outsized-151700016.html",
-    "plain": "The stock market stopped losing value thanks to a rally led by technology companies, while specific chip funds saw high trading activity.",
-    "source": "Zacks",
-    "summary": "Wall Street snaps its losing streak on a tech-led rally. Watch SOXL and SOXS closely as both semiconductor ETFs saw massive trading volume spikes.",
-    "tag": "good",
-    "title": "2 Semiconductor ETFs to Watch for Outsized Volume in Trading",
-    "why": "A rising tech sector supports overall fund health."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://247wallst.com/investing/2026/12/17/retirees-who-thought-three-index-funds-made-them-bulletproof-just-triple-dipped-into-two-stocks-in-free-fall/",
-    "plain": "Holding multiple different funds can still mean owning the exact same failing stocks, which hurts overall results.",
+    "date": "2026-12-18",
+    "link": "https://247wallst.com/investing/2026/12/18/anthropic-climbs-4-to-a-record-high-as-index-funds-get-ready-to-buy-ahead-of-its-nasdaq-100-debut-its-up-48-in-a-month/",
+    "plain": "Anthropic climbed to a record high as index funds prepared to buy shares for the Nasdaq-100 debut.",
     "source": "24/7 Wall St.",
-    "summary": "Three funds sound like diversification, but open the holdings and the same names keep showing up. One retiree's tidy SPY, QQQ and XLK mix hides a quiet bet that is now hurting at the worst possible time.",
-    "tag": "bad",
-    "title": "Retirees Who Thought Three Index Funds Made Them Bulletproof Just Triple-Dipped Into Two Stocks in Free Fall",
-    "why": "Underperforming shared holdings drag down portfolio value."
+    "summary": "Index funds must buy Anthropic on December 21, and traders are already front-running them. But lockup expirations, a skeptical Barron's, and a wave of leveraged short bets could turn the passive-demand story on its head.",
+    "tag": "neutral",
+    "title": "Anthropic Climbs 4% to a Record High as Index Funds Get Ready to Buy Ahead of Its Nasdaq-100 Debut. It\u2019s Up 48% in a Month",
+    "why": "Index funds must adjust holdings to match the index."
    }
   ],
-  "overview": "Recent news covers unusual market patterns, rising fund prices, and warnings about overlapping company holdings inside popular tech funds."
+  "overview": "Recent news covers stock market rebounds, fund comparisons, and Anthropic joining the Nasdaq-100 index."
  },
- "news_fetched": "2026-12-18",
+ "news_fetched": "2026-12-19",
  "profile": {
   "expense_ratio": 0.18,
   "fund_assets": 462439645184.0,
   "high_52w": 762.86,
   "long_name": "Invesco QQQ Trust",
   "low_52w": 555.6,
-  "pe": 25.066618,
+  "pe": 25.461367,
   "quote_type": "ETF",
   "summary": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index\u00ae, the adviser adjusts the securities from time to time to conform to periodic changes in the identity and/or relative weights of index securities. The composition and weighting of the securities portion of a portfolio deposit are also adjusted to conform to changes in the index."
  }

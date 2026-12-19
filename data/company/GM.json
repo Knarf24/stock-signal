@@ -94,128 +94,128 @@
  },
  "news": [
   {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/article/house-follows-senate-in-passing-china-car-ban-bill-with-trumps-signature-the-last-hurdle-164528356.html",
-   "source": "Yahoo Finance",
-   "summary": "US lawmakers have crossed the finish line its push to codify a ban on Chinese cars into law. The question is whether President Trump will sign it.",
-   "title": "House follows Senate in passing China car ban bill, with Trump's signature the last hurdle"
+   "date": "2026-12-19",
+   "link": "https://finance.yahoo.com/video/ford-general-motors-stocks-rise-001947629.html",
+   "source": "USA TODAY",
+   "summary": "Ford Motor Co. and General Motors stock prices rise, while Jeep-parent Stellantis sees its stock price slide for the week ending Dec. 18.",
+   "title": "Ford, General Motors stocks rise for week ending Dec. 18"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://www.investors.com/news/sp-500-nasdaq-anthropic-coreweave-cheniere-energy-roivant/?src=A00220&yptr=yahoo",
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/video/rtx-taps-gm-to-supply-tomahawk-missile-components-215518951.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Senior Reporter Brooke DiPalma and Breaking Business News Reporter Jake Conley discuss RTX (RTX) tapping GM (GM) to supply precision-engineered components for Tomahawk missiles as Pentagon munition stocks run low after the war in Iran.",
+   "title": "RTX taps GM to supply Tomahawk missile components"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.investors.com/news/anthropic-nasdaq-hilton-gm-general-motors-sp-500-cheniere-kimberly-clark/?src=A00220&yptr=yahoo",
    "source": "Investor's Business Daily",
-   "summary": "The S&P 500 and the Nasdaq 100 will rebalance after the close on Friday.",
-   "title": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100"
+   "summary": "The Nasdaq-100 and S&P 500 will undergo a quarterly rebalancing on Friday. Here's the outlook for the new entrants.",
+   "title": "What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205520561.html",
-   "source": "MT Newswires",
-   "summary": "Consumer stocks rose late Thursday afternoon with the State Street Consumer Staples Select Sector SP",
-   "title": "Sector Update: Consumer Stocks Rise Late Afternoon"
+   "date": "2026-12-18",
+   "link": "https://www.tikr.com/blog/rivians-self-driving-could-be-only-six-months-behind-tesla-next-year-teslas-fsd-lead-is-shrinking?ref=yahoofinance&tlnk=yf-261218-rm2jgmwm",
+   "source": "TIKR",
+   "summary": "Key TakeawaysRivian is taking $8,000 off its 2026 R1 Quad models through Dec. 31 and including its $2,500 Autonomy+ driver-assist package for free.",
+   "title": "Rivian\u2019s Self-Driving Could Be \u201cOnly Six Months Behind\u201d Tesla Next Year. Tesla\u2019s FSD Lead Is Shrinking"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://www.barrons.com/articles/chinese-car-ban-ford-gm-stock-cd8801e4?siteid=yhoof2&yptr=yahoo",
+   "date": "2026-12-18",
+   "link": "https://www.barrons.com/livecoverage/stock-market-news-today-121826/card/anthropic-eyes-another-record-high-nears-bullish-targets-Tjf6PEvemKHy4UBHwUh0?siteid=yhoof2&yptr=yahoo",
    "source": "Barrons.com",
-   "summary": "The House of Representatives passed a bill effectively banning the sale of Chinese cars in the U.S.",
-   "title": "Chinese Cars Aren\u2019t Coming to the U.S. What It Means for Ford and GM Stock."
+   "summary": "The stock market is rallying to close out the final full trading week of 2026.",
+   "title": "Anthropic Eyes Another Record High, Nears Bullish Targets"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://www.fool.com/investing/2026/12/17/mp-materials-and-usa-rare-earth-both-have-washington-s-support-only-one-has-a-price-floor-at-home/",
-   "source": "Motley Fool",
-   "summary": "Grants and loans can fund a build-out, but rare-earth profits still depend on price floors.",
-   "title": "MP Materials and USA Rare Earth Both Have Washington's Support. Only One Has a Price Floor at Home."
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://247wallst.com/investing/2026/12/17/ford-is-still-down-11-this-year-could-congresss-15-year-ban-on-chinese-cars-now-headed-to-trump-get-ford-stock-back-to-13/",
-   "source": "24/7 Wall St.",
-   "summary": "Congress just built a 15-year wall around Detroit, and the vote was nearly unanimous. So why is Ford stock still stuck below last year's price, and what would it take for the shield to finally pay off?",
-   "title": "Ford Is Still Down 11% This Year. Could Congress\u2019s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?"
+   "date": "2026-12-18",
+   "link": "https://www.investors.com/news/congress-bans-chinese-cars-geely-xpeng-nio-li-auto-tesla/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "Congress passed legislation that would keep Chinese cars out of the U.S. until at least 2042.",
+   "title": "Geely Buys Volvo Plants, XPeng Eyes AI Chip Spinoff As  U.S. Bans Chinese Cars"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "8bfc5b0cfe50",
+  "by": "gemini",
+  "digest": "6c016919ea87",
   "items": [
    {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/article/house-follows-senate-in-passing-china-car-ban-bill-with-trumps-signature-the-last-hurdle-164528356.html",
+    "date": "2026-12-19",
+    "link": "https://finance.yahoo.com/video/ford-general-motors-stocks-rise-001947629.html",
     "plain": "",
-    "source": "Yahoo Finance",
-    "summary": "US lawmakers have crossed the finish line its push to codify a ban on Chinese cars into law. The question is whether President Trump will sign it.",
-    "tag": "bad",
-    "title": "House follows Senate in passing China car ban bill, with Trump's signature the last hurdle",
+    "source": "USA TODAY",
+    "summary": "Ford Motor Co. and General Motors stock prices rise, while Jeep-parent Stellantis sees its stock price slide for the week ending Dec. 18.",
+    "tag": "good",
+    "title": "Ford, General Motors stocks rise for week ending Dec. 18",
     "why": ""
    },
    {
-    "date": "2026-12-17",
-    "link": "https://www.investors.com/news/sp-500-nasdaq-anthropic-coreweave-cheniere-energy-roivant/?src=A00220&yptr=yahoo",
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/video/rtx-taps-gm-to-supply-tomahawk-missile-components-215518951.html",
+    "plain": "General Motors was chosen to build parts for Tomahawk missiles because military supplies are running low.",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Senior Reporter Brooke DiPalma and Breaking Business News Reporter Jake Conley discuss RTX (RTX) tapping GM (GM) to supply precision-engineered components for Tomahawk missiles as Pentagon munition stocks run low after the war in Iran.",
+    "tag": "good",
+    "title": "RTX taps GM to supply Tomahawk missile components",
+    "why": "It brings in new business making military parts."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.investors.com/news/anthropic-nasdaq-hilton-gm-general-motors-sp-500-cheniere-kimberly-clark/?src=A00220&yptr=yahoo",
     "plain": "",
     "source": "Investor's Business Daily",
-    "summary": "The S&P 500 and the Nasdaq 100 will rebalance after the close on Friday.",
+    "summary": "The Nasdaq-100 and S&P 500 will undergo a quarterly rebalancing on Friday. Here's the outlook for the new entrants.",
     "tag": "neutral",
-    "title": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
+    "title": "What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100",
     "why": ""
    },
    {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205520561.html",
+    "date": "2026-12-18",
+    "link": "https://www.tikr.com/blog/rivians-self-driving-could-be-only-six-months-behind-tesla-next-year-teslas-fsd-lead-is-shrinking?ref=yahoofinance&tlnk=yf-261218-rm2jgmwm",
     "plain": "",
-    "source": "MT Newswires",
-    "summary": "Consumer stocks rose late Thursday afternoon with the State Street Consumer Staples Select Sector SP",
-    "tag": "good",
-    "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
+    "source": "TIKR",
+    "summary": "Key TakeawaysRivian is taking $8,000 off its 2026 R1 Quad models through Dec. 31 and including its $2,500 Autonomy+ driver-assist package for free.",
+    "tag": "neutral",
+    "title": "Rivian\u2019s Self-Driving Could Be \u201cOnly Six Months Behind\u201d Tesla Next Year. Tesla\u2019s FSD Lead Is Shrinking",
     "why": ""
    },
    {
-    "date": "2026-12-17",
-    "link": "https://www.barrons.com/articles/chinese-car-ban-ford-gm-stock-cd8801e4?siteid=yhoof2&yptr=yahoo",
+    "date": "2026-12-18",
+    "link": "https://www.barrons.com/livecoverage/stock-market-news-today-121826/card/anthropic-eyes-another-record-high-nears-bullish-targets-Tjf6PEvemKHy4UBHwUh0?siteid=yhoof2&yptr=yahoo",
     "plain": "",
     "source": "Barrons.com",
-    "summary": "The House of Representatives passed a bill effectively banning the sale of Chinese cars in the U.S.",
-    "tag": "neutral",
-    "title": "Chinese Cars Aren\u2019t Coming to the U.S. What It Means for Ford and GM Stock.",
+    "summary": "The stock market is rallying to close out the final full trading week of 2026.",
+    "tag": "good",
+    "title": "Anthropic Eyes Another Record High, Nears Bullish Targets",
     "why": ""
    },
    {
-    "date": "2026-12-17",
-    "link": "https://www.fool.com/investing/2026/12/17/mp-materials-and-usa-rare-earth-both-have-washington-s-support-only-one-has-a-price-floor-at-home/",
+    "date": "2026-12-18",
+    "link": "https://www.investors.com/news/congress-bans-chinese-cars-geely-xpeng-nio-li-auto-tesla/?src=A00220&yptr=yahoo",
     "plain": "",
-    "source": "Motley Fool",
-    "summary": "Grants and loans can fund a build-out, but rare-earth profits still depend on price floors.",
+    "source": "Investor's Business Daily",
+    "summary": "Congress passed legislation that would keep Chinese cars out of the U.S. until at least 2042.",
     "tag": "neutral",
-    "title": "MP Materials and USA Rare Earth Both Have Washington's Support. Only One Has a Price Floor at Home.",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://247wallst.com/investing/2026/12/17/ford-is-still-down-11-this-year-could-congresss-15-year-ban-on-chinese-cars-now-headed-to-trump-get-ford-stock-back-to-13/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Congress just built a 15-year wall around Detroit, and the vote was nearly unanimous. So why is Ford stock still stuck below last year's price, and what would it take for the shield to finally pay off?",
-    "tag": "bad",
-    "title": "Ford Is Still Down 11% This Year. Could Congress\u2019s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?",
+    "title": "Geely Buys Volvo Plants, XPeng Eyes AI Chip Spinoff As  U.S. Bans Chinese Cars",
     "why": ""
    }
   ],
-  "overview": null
+  "overview": "Recent news shows General Motors was chosen to build missile parts for the military."
  },
- "news_fetched": "2026-12-18",
+ "news_fetched": "2026-12-19",
  "profile": {
   "beta": 1.415,
   "city": "Detroit",
   "country": "United States",
   "employees": 156000.0,
-  "forward_pe": 5.6424336,
+  "forward_pe": 5.7595186,
   "high_52w": 93.7,
   "industry": "Auto Manufacturers",
   "long_name": "General Motors Company",
   "low_52w": 70.43,
-  "market_cap": 70326722560.0,
-  "pe": 18.242887,
+  "market_cap": 71786053632.0,
+  "pe": 18.621443,
   "profit_margin": 0.021170001,
   "quote_type": "EQUITY",
   "revenue": 186952007680.0,

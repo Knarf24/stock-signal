@@ -101,52 +101,102 @@
  },
  "news": [
   {
+   "date": "2026-12-18",
+   "link": "https://www.trefis.com/stock/xli/articles/636192/10-in-xli-lost-62-300-of-1-million-55-200-was-the-market-s-fall/2026-12-18",
+   "source": "Trefis",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "title": "XLI's Worst Fall Cost $62,300; The Market Took $55,200"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/video/nike-slumps-weak-sales-mining-155044025.html",
+   "source": "Bloomberg",
+   "summary": "On this episode of Stock Movers:\n\n- Nike's (NKE) sales slump deepened with weakness spreading beyond troubled areas to the company's products for specific sports. Sales sank 11% in the fiscal second quarter to $11 billion, short of the average of analyst estimates compiled by Bloomberg. Earnings per share slightly missed expectations.\u00a0\n- Caterpillar (CAT) shares have tumbled in recent months, but Barclays' Adam Seiden raised his recommendation on Caterpillar to overweight, citing a years-long replacement cycle in mining equipment that will fuel double-digit growth in Caterpillar's mining unit.",
+   "title": "Nike Slumps on Weak Sales; Mining Cycle Renews Caterpillar Hopes | Stock Movers"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://wwd.com/sourcing-journal/industry-news/senate-democrat-calls-amazon-walmart-nike-gap-inc-tariff-refunds-consumers-1239504873/",
+   "source": "Sourcing Journal",
+   "summary": "The executives of the 11 American corporations that received the biggest tariff refunds this year received letters calling for a public commitment that tariff refunds would benefit consumers, not C-suite bonuses.",
+   "title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Refund Tariffs to Consumers"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.tikr.com/blog/ge-vernova-stock-bank-of-america-1310-price-target?ref=yahoofinance&tlnk=yf-261218-x2xfhvv5",
+   "source": "TIKR",
+   "summary": "Key TakeawaysBank of America kept its Buy rating and $1,310 price target on GE Vernova (GEV:NYSE) on Dec. 17, about 63% above the stock\u2019s price after a 31% slide from its June high.",
+   "title": "GE Vernova Has Tumbled Since June: Why Bank of America Still Sees 63% Upside"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.fool.com/coverage/charts/2026/12/18/caterpillar-vs-eaton-which-industrial-giant-is-enjoying-the-better-revenue-trend/",
+   "source": "Motley Fool",
+   "summary": "Eaton's revenue rose in six of seven quarters sequentially, and the article looks at which of the two industrial names has the steadier recent sales record.",
+   "title": "Caterpillar vs. Eaton: Which Industrial Giant Is Enjoying the Better Revenue Trend?"
+  },
+  {
    "date": "2026-12-17",
    "link": "https://www.barrons.com/advisor/articles/growth-stocks-value-stocks-investing-60c61def?siteid=yhoof2&yptr=yahoo",
    "source": "Barrons.com",
    "summary": "Comparing growth versus value over short periods and trying to game it isn\u2019t an investment strategy so much as a game of whack-a-mole.",
    "title": "Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn\u2019t Care."
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "The Dow Jones Industrial Average and other major stock indexes surged Thursday, paced by rebounding technology names.",
-   "title": "Stock Market Today: Dow Rips 1,057 Points Higher; Anthropic Thrusts To New Highs (Live Coverage)"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.trefis.com/stock/xli/articles/635621/all-83-stocks-in-xli-are-already-in-your-s-p-500-fund-why-add-it/2026-12-17",
-   "source": "Trefis",
-   "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-   "title": "Your S&P 500 Fund Already Owns Every XLI Stock"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.tikr.com/blog/caterpillar-is-down-9-in-2026-while-deere-gained-29-4-now-barclays-has-upgraded-it?ref=yahoofinance&tlnk=yf-261217-6vqggfgq",
-   "source": "TIKR",
-   "summary": "Key TakeawaysCaterpillar is down 9% in 2026 and about 49% below its 52-week high, while Deere has gained 29. 4% this year.",
-   "title": "Caterpillar Is Down 9% in 2026 While Deere Gained 29.4%. Now Barclays Has Upgraded It"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "The Dow Jones index rises after an inflation and AI-driven sell-off a day earlier. Crypto stocks are on the move.",
-   "title": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble"
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://www.barrons.com/articles/stock-movers-399fd6c0?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "Many AI-related stocks rise on Wednesday.",
-   "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "ce336cf95de0",
+  "digest": "236279849735",
   "items": [
+   {
+    "date": "2026-12-18",
+    "link": "https://www.trefis.com/stock/xli/articles/636192/10-in-xli-lost-62-300-of-1-million-55-200-was-the-market-s-fall/2026-12-18",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+    "tag": "bad",
+    "title": "XLI's Worst Fall Cost $62,300; The Market Took $55,200",
+    "why": ""
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/video/nike-slumps-weak-sales-mining-155044025.html",
+    "plain": "A fresh mining cycle is renewing hopes for Caterpillar even though its shares have dropped recently.",
+    "source": "Bloomberg",
+    "summary": "On this episode of Stock Movers:\n\n- Nike's (NKE) sales slump deepened with weakness spreading beyond troubled areas to the company's products for specific sports. Sales sank 11% in the fiscal second quarter to $11 billion, short of the average of analyst estimates compiled by Bloomberg. Earnings per share slightly missed expectations.\u00a0\n- Caterpillar (CAT) shares have tumbled in recent months, but Barclays' Adam Seiden raised his recommendation on Caterpillar to overweight, citing a years-long replacement cycle in mining equipment that will fuel double-digit growth in Caterpillar's mining unit.",
+    "tag": "good",
+    "title": "Nike Slumps on Weak Sales; Mining Cycle Renews Caterpillar Hopes | Stock Movers",
+    "why": "New mining cycles increase demand for heavy machinery."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://wwd.com/sourcing-journal/industry-news/senate-democrat-calls-amazon-walmart-nike-gap-inc-tariff-refunds-consumers-1239504873/",
+    "plain": "",
+    "source": "Sourcing Journal",
+    "summary": "The executives of the 11 American corporations that received the biggest tariff refunds this year received letters calling for a public commitment that tariff refunds would benefit consumers, not C-suite bonuses.",
+    "tag": "bad",
+    "title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Refund Tariffs to Consumers",
+    "why": ""
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.tikr.com/blog/ge-vernova-stock-bank-of-america-1310-price-target?ref=yahoofinance&tlnk=yf-261218-x2xfhvv5",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysBank of America kept its Buy rating and $1,310 price target on GE Vernova (GEV:NYSE) on Dec. 17, about 63% above the stock\u2019s price after a 31% slide from its June high.",
+    "tag": "neutral",
+    "title": "GE Vernova Has Tumbled Since June: Why Bank of America Still Sees 63% Upside",
+    "why": ""
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.fool.com/coverage/charts/2026/12/18/caterpillar-vs-eaton-which-industrial-giant-is-enjoying-the-better-revenue-trend/",
+    "plain": "Reports compared Caterpillar's recent sales records and revenue trends against another industrial company named Eaton.",
+    "source": "Motley Fool",
+    "summary": "Eaton's revenue rose in six of seven quarters sequentially, and the article looks at which of the two industrial names has the steadier recent sales record.",
+    "tag": "neutral",
+    "title": "Caterpillar vs. Eaton: Which Industrial Giant Is Enjoying the Better Revenue Trend?",
+    "why": "Comparing sales records does not change current business operations."
+   },
    {
     "date": "2026-12-17",
     "link": "https://www.barrons.com/advisor/articles/growth-stocks-value-stocks-investing-60c61def?siteid=yhoof2&yptr=yahoo",
@@ -156,73 +206,23 @@
     "tag": "good",
     "title": "Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn\u2019t Care.",
     "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
-    "plain": "",
-    "source": "Investor's Business Daily",
-    "summary": "The Dow Jones Industrial Average and other major stock indexes surged Thursday, paced by rebounding technology names.",
-    "tag": "neutral",
-    "title": "Stock Market Today: Dow Rips 1,057 Points Higher; Anthropic Thrusts To New Highs (Live Coverage)",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.trefis.com/stock/xli/articles/635621/all-83-stocks-in-xli-are-already-in-your-s-p-500-fund-why-add-it/2026-12-17",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-    "tag": "neutral",
-    "title": "Your S&P 500 Fund Already Owns Every XLI Stock",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.tikr.com/blog/caterpillar-is-down-9-in-2026-while-deere-gained-29-4-now-barclays-has-upgraded-it?ref=yahoofinance&tlnk=yf-261217-6vqggfgq",
-    "plain": "Caterpillar is down nine percent this year and far below its yearly high, while competitor Deere gained nearly thirty percent.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysCaterpillar is down 9% in 2026 and about 49% below its 52-week high, while Deere has gained 29. 4% this year.",
-    "tag": "neutral",
-    "title": "Caterpillar Is Down 9% in 2026 While Deere Gained 29.4%. Now Barclays Has Upgraded It",
-    "why": "It reports past stock price changes without affecting company operations."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/?src=A00220&yptr=yahoo",
-    "plain": "",
-    "source": "Investor's Business Daily",
-    "summary": "The Dow Jones index rises after an inflation and AI-driven sell-off a day earlier. Crypto stocks are on the move.",
-    "tag": "neutral",
-    "title": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble",
-    "why": ""
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://www.barrons.com/articles/stock-movers-399fd6c0?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "Barrons.com",
-    "summary": "Many AI-related stocks rise on Wednesday.",
-    "tag": "neutral",
-    "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
-    "why": ""
    }
   ],
-  "overview": "Recent news discusses general stock market movements and mentions Caterpillar's stock dropping this year compared to a rival company."
+  "overview": "Recent news links Caterpillar to a renewing mining cycle and compares its steady revenue trends with another industrial giant."
  },
- "news_fetched": "2026-12-18",
+ "news_fetched": "2026-12-19",
  "profile": {
   "beta": 1.654,
   "city": "Irving",
   "country": "United States",
   "employees": 118000.0,
-  "forward_pe": 17.723583,
+  "forward_pe": 17.76932,
   "high_52w": 1073.46,
   "industry": "Farm & Heavy Construction Machinery",
   "long_name": "Caterpillar Inc.",
   "low_52w": 508.11,
-  "market_cap": 260663951360.0,
-  "pe": 22.35636,
+  "market_cap": 261336596480.0,
+  "pe": 22.41405,
   "profit_margin": 0.15212,
   "quote_type": "EQUITY",
   "revenue": 77772996608.0,

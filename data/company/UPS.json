@@ -101,11 +101,25 @@
  },
  "news": [
   {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/news/york-city-due-pass-safety-171327520.html",
-   "source": "Reuters",
-   "summary": "NEW YORK, Dec 17 (Reuters) - New York City lawmakers approved new licensing rules in a Thursday vote that target Amazon.com's use of subcontracted package couriers in a move that could upend how the online retailer conducts business in the nation's largest city.",
-   "title": "New York City approves safety bill regulating Amazon package deliveries"
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ups-boosts-global-reach-20-170000038.html",
+   "source": "Zacks",
+   "summary": "United Parcel Service plans to add 20 Boeing 777 freighters, expanding its global cargo capacity and network flexibility to support growing customer demand.",
+   "title": "UPS Boosts Global Reach With 20 Additional Boeing 777 Aircraft"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.tikr.com/blog/amazon-threatens-to-serve-new-york-city-from-surrounding-areas-instead-ups-could-be-the-real-winner?ref=yahoofinance&tlnk=yf-261218-qxx49qr8",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAmazon (AMZN) warned it could move delivery operations outside New York City, where the City Council passed the Delivery Protection Act on Dec. 17.",
+   "title": "Amazon Threatens to Serve New York City \u201cFrom Surrounding Areas Instead.\u201d UPS Could Be the Real Winner"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.fool.com/investing/2026/12/18/here-s-where-i-think-ups-stock-finishes-2027/",
+   "source": "Motley Fool",
+   "summary": "The stock has already traded near my estimate twice this year, only to fall back each time.",
+   "title": "Here's Where I Think UPS Stock Finishes 2027"
   },
   {
    "date": "2026-12-17",
@@ -116,113 +130,99 @@
   },
   {
    "date": "2026-12-17",
+   "link": "https://finance.yahoo.com/news/york-city-due-pass-safety-171327520.html",
+   "source": "Reuters",
+   "summary": "NEW YORK, Dec 17 (Reuters) - New York City lawmakers approved new licensing rules in a Thursday vote that target Amazon.com's use of subcontracted package couriers in a move that could upend how the online retailer conducts business in the nation's largest city.",
+   "title": "New York City approves safety bill regulating Amazon package deliveries"
+  },
+  {
+   "date": "2026-12-17",
    "link": "https://finance.yahoo.com/small-business/articles/returnpro-nrf-release-latest-data-194455327.html",
    "source": "Exec Edge",
    "summary": "By Karen Roman ReturnPro together with the National Retail Federation said they released early findings from their \u201cState of Retail Returns 2027\u201d report, which found that around 1 in 5 holiday sales are expected to be returned in 2026. The full study, expected for early January 2027, found holiday returns are projected to rise with [\u2026] The post ReturnPro & NRF Release Latest Data on Holiday Retail Returns appeared first on ExecEdge.",
    "title": "ReturnPro & NRF Release Latest Data on Holiday Retail Returns"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-ups-risks-could-look-180857354.html",
-   "source": "Simply Wall St.",
-   "summary": "Owning United Parcel Service directly means your money rises and falls with the company\u2019s own issues. Simply Wall St flags that its 6.09% dividend is not well covered by earnings and that it carries a high level of debt. If you hold UPS inside a fund that also owns other businesses, those company specific risks have less power to swing your overall portfolio, and any upside from UPS alone has less punch too. Right now investors are weighing fresh news. UPS has ordered 20 Boeing freighters to...",
-   "title": "Why UPS Risks Could Look Smaller Inside 3 ETFs"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://stocktwits.com/news-articles/markets/equity/boeing-lands-ups-freighter-order-boosting-777-8-f-firm-orders-past-100/cNdcVrlRa28",
-   "source": "Stocktwits",
-   "summary": "UPS Executive Vice President and Chief Global Operations Officer Nando Cesarone said the new aircraft would add long-range cargo capacity and strengthen the resilience of the company's operations.",
-   "title": "Boeing Lands UPS Freighter Order, Boosting 777-8F Firm Orders Past 100"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ups-orders-boeing-777-freighter-154946428.html",
-   "source": "FreightWaves",
-   "summary": "UPS has picked Boeing over Airbus to expand and modernize its cargo fleet, placing an order for 20 777 freighter aircraft. The post UPS orders Boeing 777 freighter aircraft for first time appeared first on FreightWaves.",
-   "title": "UPS orders Boeing 777 freighter aircraft for first time"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "151c9f405bf7",
+  "digest": "c53c22bbba7a",
   "items": [
    {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/news/york-city-due-pass-safety-171327520.html",
-    "plain": "New York City passed new rules targeting Amazon and its delivery couriers.",
-    "source": "Reuters",
-    "summary": "NEW YORK, Dec 17 (Reuters) - New York City lawmakers approved new licensing rules in a Thursday vote that target Amazon.com's use of subcontracted package couriers in a move that could upend how the online retailer conducts business in the nation's largest city.",
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ups-boosts-global-reach-20-170000038.html",
+    "plain": "UPS plans to buy 20 new cargo planes from Boeing to expand its global delivery network and handle more customer orders.",
+    "source": "Zacks",
+    "summary": "United Parcel Service plans to add 20 Boeing 777 freighters, expanding its global cargo capacity and network flexibility to support growing customer demand.",
+    "tag": "good",
+    "title": "UPS Boosts Global Reach With 20 Additional Boeing 777 Aircraft",
+    "why": "More planes help UPS carry more packages globally."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.tikr.com/blog/amazon-threatens-to-serve-new-york-city-from-surrounding-areas-instead-ups-could-be-the-real-winner?ref=yahoofinance&tlnk=yf-261218-qxx49qr8",
+    "plain": "Amazon warned it might move deliveries outside New York City due to a new local delivery bill, which could benefit UPS.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAmazon (AMZN) warned it could move delivery operations outside New York City, where the City Council passed the Delivery Protection Act on Dec. 17.",
+    "tag": "good",
+    "title": "Amazon Threatens to Serve New York City \u201cFrom Surrounding Areas Instead.\u201d UPS Could Be the Real Winner",
+    "why": "Competitor challenges in a major city can help UPS."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.fool.com/investing/2026/12/18/here-s-where-i-think-ups-stock-finishes-2027/",
+    "plain": "A financial writer shares a personal guess about where the company share price will finish at the end of next year.",
+    "source": "Motley Fool",
+    "summary": "The stock has already traded near my estimate twice this year, only to fall back each time.",
     "tag": "neutral",
-    "title": "New York City approves safety bill regulating Amazon package deliveries",
-    "why": "The new rules focus on Amazon rather than UPS directly."
+    "title": "Here's Where I Think UPS Stock Finishes 2027",
+    "why": "Opinion about share price does not change business operations."
    },
    {
     "date": "2026-12-17",
     "link": "https://finance.yahoo.com/technology/article/nyc-passes-mamdani-backed-bill-that-amazon-said-will-make-it-move-delivery-operations-out-of-the-city-212134148.html",
-    "plain": "New York City passed a law that Amazon says could force it to move its local delivery operations away.",
+    "plain": "New York City passed a new delivery bill that Amazon stated might force it to move its delivery operations.",
     "source": "Yahoo Finance",
     "summary": "NYC passes Mamdani-backed bill that Amazon says will make it move delivery operations out of the city",
     "tag": "neutral",
     "title": "NYC passes Mamdani-backed bill that Amazon said will make it move delivery operations out of the city",
-    "why": "It is about Amazon changing operations, not UPS."
+    "why": "The new law targets a competitor rather than UPS directly."
+   },
+   {
+    "date": "2026-12-17",
+    "link": "https://finance.yahoo.com/news/york-city-due-pass-safety-171327520.html",
+    "plain": "New York City approved new licensing rules that target subcontracted couriers used by online retailers like Amazon.",
+    "source": "Reuters",
+    "summary": "NEW YORK, Dec 17 (Reuters) - New York City lawmakers approved new licensing rules in a Thursday vote that target Amazon.com's use of subcontracted package couriers in a move that could upend how the online retailer conducts business in the nation's largest city.",
+    "tag": "neutral",
+    "title": "New York City approves safety bill regulating Amazon package deliveries",
+    "why": "The regulation focuses on competitor delivery methods."
    },
    {
     "date": "2026-12-17",
     "link": "https://finance.yahoo.com/small-business/articles/returnpro-nrf-release-latest-data-194455327.html",
-    "plain": "A new report estimates that about one in five holiday sales will be returned by shoppers.",
+    "plain": "A new report projects that about one in five holiday sales will be returned by shoppers during the season.",
     "source": "Exec Edge",
     "summary": "By Karen Roman ReturnPro together with the National Retail Federation said they released early findings from their \u201cState of Retail Returns 2027\u201d report, which found that around 1 in 5 holiday sales are expected to be returned in 2026. The full study, expected for early January 2027, found holiday returns are projected to rise with [\u2026] The post ReturnPro & NRF Release Latest Data on Holiday Retail Returns appeared first on ExecEdge.",
-    "tag": "mixed",
+    "tag": "neutral",
     "title": "ReturnPro & NRF Release Latest Data on Holiday Retail Returns",
-    "why": "High returns mean more shipping work, but also extra costs."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-ups-risks-could-look-180857354.html",
-    "plain": "Reports note that UPS carries a high amount of debt and its dividend payments are not fully covered by earnings.",
-    "source": "Simply Wall St.",
-    "summary": "Owning United Parcel Service directly means your money rises and falls with the company\u2019s own issues. Simply Wall St flags that its 6.09% dividend is not well covered by earnings and that it carries a high level of debt. If you hold UPS inside a fund that also owns other businesses, those company specific risks have less power to swing your overall portfolio, and any upside from UPS alone has less punch too. Right now investors are weighing fresh news. UPS has ordered 20 Boeing freighters to...",
-    "tag": "bad",
-    "title": "Why UPS Risks Could Look Smaller Inside 3 ETFs",
-    "why": "High debt and weak earnings coverage are financial risks."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://stocktwits.com/news-articles/markets/equity/boeing-lands-ups-freighter-order-boosting-777-8-f-firm-orders-past-100/cNdcVrlRa28",
-    "plain": "UPS announced that buying new cargo planes will add long-range capacity and strengthen its operations.",
-    "source": "Stocktwits",
-    "summary": "UPS Executive Vice President and Chief Global Operations Officer Nando Cesarone said the new aircraft would add long-range cargo capacity and strengthen the resilience of the company's operations.",
-    "tag": "good",
-    "title": "Boeing Lands UPS Freighter Order, Boosting 777-8F Firm Orders Past 100",
-    "why": "New planes improve cargo capacity and operational resilience."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ups-orders-boeing-777-freighter-154946428.html",
-    "plain": "UPS ordered twenty 777 freighter cargo planes from Boeing to modernize its fleet.",
-    "source": "FreightWaves",
-    "summary": "UPS has picked Boeing over Airbus to expand and modernize its cargo fleet, placing an order for 20 777 freighter aircraft. The post UPS orders Boeing 777 freighter aircraft for first time appeared first on FreightWaves.",
-    "tag": "good",
-    "title": "UPS orders Boeing 777 freighter aircraft for first time",
-    "why": "New cargo planes upgrade the delivery fleet."
+    "why": "Return rates reflect general retail trends rather than UPS specifics."
    }
   ],
-  "overview": "Recent news shows UPS buying new cargo planes to improve its network while facing issues like high debt and heavy holiday return rates."
+  "overview": "UPS is expanding its cargo planes to meet customer demand, while a new New York City safety bill targeting competitors could impact local delivery operations."
  },
- "news_fetched": "2026-12-18",
+ "news_fetched": "2026-12-19",
  "profile": {
   "beta": 0.917,
   "city": "Atlanta",
   "country": "United States",
   "employees": 460000.0,
-  "forward_pe": 13.512176,
+  "forward_pe": 13.600761,
   "high_52w": 122.41,
   "industry": "Integrated Freight & Logistics",
   "long_name": "United Parcel Service, Inc.",
   "low_52w": 91.56,
-  "market_cap": 92946399232.0,
-  "pe": 21.032755,
+  "market_cap": 93576486912.0,
+  "pe": 21.175337,
   "profit_margin": 0.0484,
   "quote_type": "EQUITY",
   "revenue": 91367997440.0,

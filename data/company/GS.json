@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/video/apollos-44b-spacex-deal-and-the-anti-ai-trade-reed-rayman-142214512.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Reed Rayman has spent 2026 writing some of the biggest checks in AI, including a $44 billion financing for SpaceX, and he still thinks the smartest money is also betting against the trend. The Apollo Global Management partner and Yahoo chairman joins Yahoo Finance Executive Editor Brian Sozzi to explain how Apollo structures these mega-deals so it isn't betting on what Nvidia chips are worth in three years, why he expects power, land, and capital to slow the 2027 build-out more than chip supply, and why that makes him bearish on some AI equities but bullish on AI credit.\n\nDisclosure: Yahoo is ",
-   "title": "Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-increases-yet-214503974.html",
-   "source": "Zacks",
-   "summary": "The latest trading day saw Goldman Sachs (GS) settling at $813.53, representing a +2.6% change from its previous close.",
-   "title": "Goldman Sachs (GS) Increases Yet Falls Behind Market: What Investors Need to Know"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.barrons.com/articles/anthropic-ai-chips-nvidia-3e5439bb?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "The company is reportedly in talks to raise $17 billion through the debt market to buy Nvidia chips.",
-   "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.barrons.com/articles/cleveland-cliffs-insiders-stock-a4bb98bc?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "Top executives at Cleveland-Cliffs including its outgoing CEO have spent millions buying up shares of the steel maker on the open market.",
-   "title": "Cleveland-Cliffs Insiders Load Up on Battered Stock as Goldman Bets on a Comeback"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.thestreet.com/investing/goldman-sachs-sees-twist-in-oil-supply-amid-hormuz-crisis",
+   "date": "2026-12-19",
+   "link": "https://www.thestreet.com/latest-news/goldman-sachs-7-dollar-catch-2027-oil-price-targets",
    "source": "TheStreet",
-   "summary": "The oil market may be approaching a turning point that goes beyond daily price swings.",
-   "title": "Goldman Sachs sees twist in oil supply amid Hormuz crisis"
+   "summary": "One hidden shipping cost rattles the crude forecast.",
+   "title": "Goldman Sachs warns 2027 oil prices face stubborn $7 gap"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://www.barchart.com/story/news/9334947/dear-spacex-stock-fans-mark-your-calendars-for-december-18",
-   "source": "Barchart",
-   "summary": "Goldman Sachs has agreed to waive a specific condition of Musk\u2019s post-IPO lock-up agreement. Here\u2019s what the news means for SpaceX stock.",
-   "title": "Dear SpaceX Stock Fans, Mark Your Calendars for December 18"
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-group-gs-using-221019268.html",
+   "source": "Simply Wall St.",
+   "summary": "Goldman Sachs Group (NYSE:GS) is working with Apollo on a new financing structure that uses Nvidia GPUs as collateral for AI borrowers. Nvidia is involved in the risk tranching of these GPU backed loans, sharing exposure across different layers of the capital structure. The arrangement is linked to Anthropic's plan to raise sizable debt funding to support large scale Nvidia chip purchases for AI workloads. The Goldman Sachs and Apollo GPU collateral deal is important, but investors need to...",
+   "title": "How Is Goldman Sachs Group (GS) Using GPU Backed Loans To Fund AI Growth?"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-buy-2027-201927369.html",
+   "source": "TipRanks",
+   "summary": "Goldman Sachs (GS) has picked Delta Air Lines (DAL), Allegiant Travel (ALGT), and United Airlines (UAL) as its top airline stocks for 2027. The bank expects lower fuel prices and easing costs to help airlines improve profits next year. Why Goldman Is Bullish Goldman estimates that higher jet fuel prices following the start of the Iran war will cause airline industry profits to fall 40% year-over-year in 2026. Still, airlines have managed to handle higher fuel costs better than expected. They hav",
+   "title": "3 Airline Stocks to Buy for 2027, According to Goldman Sachs"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-expands-spacex-stock-170422037.html",
+   "source": "GuruFocus.com",
+   "summary": "The billionaire and his space exploration company plan to distribute additional shares as more families activate eligible investment accounts.",
+   "title": "Elon Musk Expands SpaceX Stock Giveaway for American Children"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/video/central-banks-end-2026-treading-163029601.html",
+   "source": "Bloomberg",
+   "summary": "Central banks around the world are heading into 2027 with a more difficult balancing act   how to contain stubborn inflation without inflicting unnecessary damage on their economies.\nRobert Kaplan, Vice Chairman at Goldman Sachs discusses the December Fed rate decision and outlook for inflation going into the new year.",
+   "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/exclusive-jpmorgan-trumps-goldman-sachs-for-top-deal-fee-2PwNao810GSmd3smbch9?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "I wrote a story earlier this week reporting that Goldman Sachs was in line to score one of the biggest deal fees ever.",
+   "title": "Exclusive: JPMorgan Trumps Goldman Sachs for Top Deal Fee"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "1edec8669091",
+  "by": "gemini",
+  "digest": "c3837faba6d6",
   "items": [
    {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/video/apollos-44b-spacex-deal-and-the-anti-ai-trade-reed-rayman-142214512.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "Reed Rayman has spent 2026 writing some of the biggest checks in AI, including a $44 billion financing for SpaceX, and he still thinks the smartest money is also betting against the trend. The Apollo Global Management partner and Yahoo chairman joins Yahoo Finance Executive Editor Brian Sozzi to explain how Apollo structures these mega-deals so it isn't betting on what Nvidia chips are worth in three years, why he expects power, land, and capital to slow the 2027 build-out more than chip supply, and why that makes him bearish on some AI equities but bullish on AI credit.\n\nDisclosure: Yahoo is ",
-    "tag": "neutral",
-    "title": "Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-increases-yet-214503974.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "The latest trading day saw Goldman Sachs (GS) settling at $813.53, representing a +2.6% change from its previous close.",
-    "tag": "bad",
-    "title": "Goldman Sachs (GS) Increases Yet Falls Behind Market: What Investors Need to Know",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.barrons.com/articles/anthropic-ai-chips-nvidia-3e5439bb?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "Barrons.com",
-    "summary": "The company is reportedly in talks to raise $17 billion through the debt market to buy Nvidia chips.",
-    "tag": "neutral",
-    "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.barrons.com/articles/cleveland-cliffs-insiders-stock-a4bb98bc?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "Barrons.com",
-    "summary": "Top executives at Cleveland-Cliffs including its outgoing CEO have spent millions buying up shares of the steel maker on the open market.",
-    "tag": "neutral",
-    "title": "Cleveland-Cliffs Insiders Load Up on Battered Stock as Goldman Bets on a Comeback",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.thestreet.com/investing/goldman-sachs-sees-twist-in-oil-supply-amid-hormuz-crisis",
-    "plain": "",
+    "date": "2026-12-19",
+    "link": "https://www.thestreet.com/latest-news/goldman-sachs-7-dollar-catch-2027-oil-price-targets",
+    "plain": "Goldman Sachs warns that a shipping cost gap will impact oil prices in the year 2027.",
     "source": "TheStreet",
-    "summary": "The oil market may be approaching a turning point that goes beyond daily price swings.",
+    "summary": "One hidden shipping cost rattles the crude forecast.",
     "tag": "neutral",
-    "title": "Goldman Sachs sees twist in oil supply amid Hormuz crisis",
-    "why": ""
+    "title": "Goldman Sachs warns 2027 oil prices face stubborn $7 gap",
+    "why": "It is an oil price forecast without direct business impact."
    },
    {
-    "date": "2026-12-17",
-    "link": "https://www.barchart.com/story/news/9334947/dear-spacex-stock-fans-mark-your-calendars-for-december-18",
-    "plain": "",
-    "source": "Barchart",
-    "summary": "Goldman Sachs has agreed to waive a specific condition of Musk\u2019s post-IPO lock-up agreement. Here\u2019s what the news means for SpaceX stock.",
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-group-gs-using-221019268.html",
+    "plain": "Goldman Sachs is using computer chips as security to help fund artificial intelligence growth.",
+    "source": "Simply Wall St.",
+    "summary": "Goldman Sachs Group (NYSE:GS) is working with Apollo on a new financing structure that uses Nvidia GPUs as collateral for AI borrowers. Nvidia is involved in the risk tranching of these GPU backed loans, sharing exposure across different layers of the capital structure. The arrangement is linked to Anthropic's plan to raise sizable debt funding to support large scale Nvidia chip purchases for AI workloads. The Goldman Sachs and Apollo GPU collateral deal is important, but investors need to...",
+    "tag": "good",
+    "title": "How Is Goldman Sachs Group (GS) Using GPU Backed Loans To Fund AI Growth?",
+    "why": "New financing deals create business opportunities in the technology sector."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-buy-2027-201927369.html",
+    "plain": "Goldman Sachs chose three airline stocks as top picks because lower fuel costs should help airline profits.",
+    "source": "TipRanks",
+    "summary": "Goldman Sachs (GS) has picked Delta Air Lines (DAL), Allegiant Travel (ALGT), and United Airlines (UAL) as its top airline stocks for 2027. The bank expects lower fuel prices and easing costs to help airlines improve profits next year. Why Goldman Is Bullish Goldman estimates that higher jet fuel prices following the start of the Iran war will cause airline industry profits to fall 40% year-over-year in 2026. Still, airlines have managed to handle higher fuel costs better than expected. They hav",
     "tag": "neutral",
-    "title": "Dear SpaceX Stock Fans, Mark Your Calendars for December 18",
-    "why": ""
+    "title": "3 Airline Stocks to Buy for 2027, According to Goldman Sachs",
+    "why": "Picking stocks for others reflects research views rather than direct revenue."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-expands-spacex-stock-170422037.html",
+    "plain": "Elon Musk and his space company are giving away shares as families open investment accounts.",
+    "source": "GuruFocus.com",
+    "summary": "The billionaire and his space exploration company plan to distribute additional shares as more families activate eligible investment accounts.",
+    "tag": "neutral",
+    "title": "Elon Musk Expands SpaceX Stock Giveaway for American Children",
+    "why": "This is about a different company and does not involve Goldman Sachs."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/video/central-banks-end-2026-treading-163029601.html",
+    "plain": "A Goldman Sachs leader discussed how central banks are trying to control rising prices without hurting the economy.",
+    "source": "Bloomberg",
+    "summary": "Central banks around the world are heading into 2027 with a more difficult balancing act   how to contain stubborn inflation without inflicting unnecessary damage on their economies.\nRobert Kaplan, Vice Chairman at Goldman Sachs discusses the December Fed rate decision and outlook for inflation going into the new year.",
+    "tag": "neutral",
+    "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
+    "why": "Executive commentary provides economic insights without changing business operations."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/exclusive-jpmorgan-trumps-goldman-sachs-for-top-deal-fee-2PwNao810GSmd3smbch9?siteid=yhoof2&yptr=yahoo",
+    "plain": "A competitor earned a higher deal fee than Goldman Sachs for a major business transaction.",
+    "source": "The Wall Street Journal",
+    "summary": "I wrote a story earlier this week reporting that Goldman Sachs was in line to score one of the biggest deal fees ever.",
+    "tag": "bad",
+    "title": "Exclusive: JPMorgan Trumps Goldman Sachs for Top Deal Fee",
+    "why": "Losing out on top fees means lower revenue from deals."
    }
   ],
-  "overview": null
+  "overview": "Goldman Sachs is navigating fluctuating energy forecasts, financing artificial intelligence hardware, and discussing economic risks with central banks."
  },
- "news_fetched": "2026-12-18",
+ "news_fetched": "2026-12-19",
  "profile": {
   "beta": 1.285,
   "city": "New York",
   "country": "United States",
   "employees": 47500.0,
-  "forward_pe": 10.954123,
+  "forward_pe": 11.093513,
   "high_52w": 1153.99,
   "industry": "Capital Markets",
   "long_name": "The Goldman Sachs Group, Inc.",
   "low_52w": 770.09,
-  "market_cap": 234932862976.0,
-  "pe": 11.711143,
+  "market_cap": 237358596096.0,
+  "pe": 11.832063,
   "profit_margin": 0.31208,
   "quote_type": "EQUITY",
   "revenue": 71036002304.0,

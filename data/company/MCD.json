@@ -101,18 +101,18 @@
  },
  "news": [
   {
+   "date": "2026-12-18",
+   "link": "https://www.trefis.com/stock/cmg/articles/636267/chipotle-cmg-stock-s-slide-bargain-or-warning/2026-12-18",
+   "source": "Trefis",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "title": "Chipotle (CMG) Stock's Slide: Bargain Or Warning?"
+  },
+  {
    "date": "2026-12-17",
    "link": "https://finance.yahoo.com/video/whos-making-money-o-avengers-endgame-214555971.html",
    "source": "Yahoo Finance Video",
    "summary": "The business of Marvel's Avengers: Endgame extends far beyond the box office. Yahoo Finance's Pras Subramanian takes a closer look at the companies poised to cash in on the superhero blockbuster ahead of its theatrical release.\n\nFrom Disney (DIS) and movie theater operators to McDonald's (MCD), Audi, Dunkin', and Hasbro (HAS), Subramanian breaks down how Hollywood's superhero phenomenon creates business opportunities across industries.",
    "title": "Who's making money off Avengers: Endgame?"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/video/heres-gets-paid-avengers-doomsday-120000128.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Avengers: Doomsday is the first Avengers movie in more than seven years, and Yahoo Finance Senior Reporter Pras Subramanian follows the money: from Marvel's original $525 million loan to Robert Downey Jr.'s reported nine-figure payday, the theaters' cut, Dunkin's Doom drinks, Hasbro's toy bump, and why Dune: Part Three just stole Marvel's IMAX screens.",
-   "title": "Here's who gets paid when Avengers: Doomsday hits theaters"
   },
   {
    "date": "2026-12-17",
@@ -137,92 +137,92 @@
   },
   {
    "date": "2026-12-17",
-   "link": "https://www.bisnow.com/news/denver/retail/retail-properties-near-broomfield-flatiron-crossing-sell-slated-for-redevelopment",
-   "source": "Bisnow",
-   "summary": "Wall Development Group bought three retail properties near Broomfield's FlatIron Crossing, with plans to redevelop two vacant buildings.",
-   "title": "Macerich Sells 3 Retail Properties Near Broomfield Mall"
+   "link": "https://finance.yahoo.com/video/heres-gets-paid-avengers-doomsday-120000128.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Avengers: Doomsday is the first Avengers movie in more than seven years, and Yahoo Finance Senior Reporter Pras Subramanian follows the money: from Marvel's original $525 million loan to Robert Downey Jr.'s reported nine-figure payday, the theaters' cut, Dunkin's Doom drinks, Hasbro's toy bump, and why Dune: Part Three just stole Marvel's IMAX screens.",
+   "title": "Here's who gets paid when Avengers: Doomsday hits theaters"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "75be83a099eb",
+  "digest": "43aa40500c8d",
   "items": [
+   {
+    "date": "2026-12-18",
+    "link": "https://www.trefis.com/stock/cmg/articles/636267/chipotle-cmg-stock-s-slide-bargain-or-warning/2026-12-18",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+    "tag": "bad",
+    "title": "Chipotle (CMG) Stock's Slide: Bargain Or Warning?",
+    "why": ""
+   },
    {
     "date": "2026-12-17",
     "link": "https://finance.yahoo.com/video/whos-making-money-o-avengers-endgame-214555971.html",
-    "plain": "McDonalds is listed among companies working to make money from the release of the movie Avengers Endgame.",
+    "plain": "McDonald's is listed among the companies that stand to make money from the release of the movie Avengers: Endgame.",
     "source": "Yahoo Finance Video",
     "summary": "The business of Marvel's Avengers: Endgame extends far beyond the box office. Yahoo Finance's Pras Subramanian takes a closer look at the companies poised to cash in on the superhero blockbuster ahead of its theatrical release.\n\nFrom Disney (DIS) and movie theater operators to McDonald's (MCD), Audi, Dunkin', and Hasbro (HAS), Subramanian breaks down how Hollywood's superhero phenomenon creates business opportunities across industries.",
     "tag": "good",
     "title": "Who's making money off Avengers: Endgame?",
-    "why": "Movie promotions can help bring more customers into restaurants."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/video/heres-gets-paid-avengers-doomsday-120000128.html",
-    "plain": "News reports mention upcoming Avengers movies and how various brands take part in making money from them.",
-    "source": "Yahoo Finance Video",
-    "summary": "Avengers: Doomsday is the first Avengers movie in more than seven years, and Yahoo Finance Senior Reporter Pras Subramanian follows the money: from Marvel's original $525 million loan to Robert Downey Jr.'s reported nine-figure payday, the theaters' cut, Dunkin's Doom drinks, Hasbro's toy bump, and why Dune: Part Three just stole Marvel's IMAX screens.",
-    "tag": "good",
-    "title": "Here's who gets paid when Avengers: Doomsday hits theaters",
-    "why": "Movie partnerships create business opportunities and extra sales."
+    "why": "Promotions around major movies can bring in extra customers."
    },
    {
     "date": "2026-12-17",
     "link": "https://finance.yahoo.com/news/amd-under-armour-downgraded-wall-133533194.html",
-    "plain": "Analyst ratings change for other companies like Micron and Dollar General.",
+    "plain": "",
     "source": "The Fly",
     "summary": "Micron downgraded, Dollar General upgraded: Wall Street's top analyst calls",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "Micron downgraded, Dollar General upgraded: Wall Street's top analyst calls",
-    "why": "This news is about other companies, not McDonalds."
+    "why": ""
    },
    {
     "date": "2026-12-17",
     "link": "https://www.trefis.com/stock/cost/articles/635454/why-costco-stock-beat-mcdonald-s-289-to-69/2026-12-17",
-    "plain": "A financial report compares past stock gains between Costco and McDonalds.",
+    "plain": "",
     "source": "Trefis",
     "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Why Costco Stock Beat McDonald's, 289% To 69%",
-    "why": "It shares past market data without affecting daily operations."
+    "why": ""
    },
    {
     "date": "2026-12-17",
     "link": "https://www.trefis.com/stock/aapl/articles/635648/could-a-strong-dollar-cost-apple-16-billion/2026-12-17",
-    "plain": "A report discusses currency values and how a strong dollar might affect Apple.",
+    "plain": "",
     "source": "Trefis",
     "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Could A Strong Dollar Cost Apple $16 Billion?",
-    "why": "This article focuses entirely on Apple and money exchange rates."
+    "why": ""
    },
    {
     "date": "2026-12-17",
-    "link": "https://www.bisnow.com/news/denver/retail/retail-properties-near-broomfield-flatiron-crossing-sell-slated-for-redevelopment",
-    "plain": "A real estate company sells three retail properties near a mall.",
-    "source": "Bisnow",
-    "summary": "Wall Development Group bought three retail properties near Broomfield's FlatIron Crossing, with plans to redevelop two vacant buildings.",
+    "link": "https://finance.yahoo.com/video/heres-gets-paid-avengers-doomsday-120000128.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Avengers: Doomsday is the first Avengers movie in more than seven years, and Yahoo Finance Senior Reporter Pras Subramanian follows the money: from Marvel's original $525 million loan to Robert Downey Jr.'s reported nine-figure payday, the theaters' cut, Dunkin's Doom drinks, Hasbro's toy bump, and why Dune: Part Three just stole Marvel's IMAX screens.",
     "tag": "neutral",
-    "title": "Macerich Sells 3 Retail Properties Near Broomfield Mall",
-    "why": "This is about real estate sales involving other companies."
+    "title": "Here's who gets paid when Avengers: Doomsday hits theaters",
+    "why": ""
    }
   ],
-  "overview": "Recent news mentions McDonald's as part of promotional business tied to upcoming superhero movies, alongside general market reports comparing company performance."
+  "overview": "Recent news mentions McDonald's as one of the brands connected to the business around major superhero movies."
  },
- "news_fetched": "2026-12-18",
+ "news_fetched": "2026-12-19",
  "profile": {
   "beta": 0.399,
   "city": "Chicago",
   "country": "United States",
   "employees": 150000.0,
-  "forward_pe": 20.523447,
+  "forward_pe": 20.737722,
   "high_52w": 341.75,
   "industry": "Restaurants",
   "long_name": "McDonald's Corporation",
   "low_52w": 229.2,
-  "market_cap": 197393874944.0,
-  "pe": 22.126581,
+  "market_cap": 199454785536.0,
+  "pe": 22.357595,
   "profit_margin": 0.32377,
   "quote_type": "EQUITY",
   "revenue": 27782000640.0,

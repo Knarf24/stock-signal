@@ -102,6 +102,34 @@
  "news": [
   {
    "date": "2026-12-18",
+   "link": "https://www.thestreet.com/investing/bill-ackman-stupid-cheap-starbucks",
+   "source": "TheStreet",
+   "summary": "Ackman says the stocks he knows are \u2018stupid cheap,\u2019 yet something Starbucks customers notice on every visit helped keep him out.",
+   "title": "Why Starbucks landed in Bill Ackman's 'too-hard pile'"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.trefis.com/stock/sbux/articles/636358/is-starbucks-stock-overvalued/2026-12-18",
+   "source": "Trefis",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "title": "Is Starbucks Stock Overvalued?"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/store-overhaul-change-starbucks-sbux-111119834.html",
+   "source": "Simply Wall St.",
+   "summary": "Starbucks is shifting its Back to Starbucks program from a turnaround focus to a growth agenda, closing about 250 weaker North American caf\u00e9s while committing over US$1b to remodel thousands of locations and trialling smaller store formats aimed at faster, higher margin cold beverage sales. Management now highlights store uplift projects, margin recovery and a potential 5,000 additional North American units as proof points that operational fixes and capital spending are reshaping Starbucks'...",
+   "title": "Will Store Overhaul Change Starbucks (SBUX) Narrative"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.tikr.com/blog/att-or-starbucks-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261218-gwc8m3c6",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAT&T yields 4. 9% on a dividend it plans to keep at $1.",
+   "title": "AT&T or Starbucks: The One Dividend Stock I\u2019d Hold for the Next 20 Years"
+  },
+  {
+   "date": "2026-12-18",
    "link": "https://www.fool.com/coverage/better-buy/2026/12/17/procter-gamble-vs-starbucks-which-stock-is-a-better-buy-for-2027/",
    "source": "Motley Fool",
    "summary": "Procter & Gamble's essentials and Starbucks' coffeehouse footprint carry very different risks, and the choice comes down to which one fits your portfolio.",
@@ -113,116 +141,88 @@
    "source": "TIKR",
    "summary": "Key TakeawaysStarbucks is still up 19. 8% in 2026 but sits roughly 10% below its 52-week high, while Chipotle is down 1.",
    "title": "Starbucks Is Still Up 19.8% in 2026 After a 10% Slide: Take Profits, or Buy More?"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.nrn.com/fast-casual/former-starbucks-ceo-howard-schultz-invests-in-pura-vida-miami",
-   "source": "Nation's Restaurant News",
-   "summary": "The coffeehouse empire builder joins TSG Consumer as a backer of the beachy fast-casual concept, and will serve as a board member.",
-   "title": "Former Starbucks CEO Howard Schultz invests in Pura Vida Miami"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.nrn.com/quick-service/tae-kim-named-ceo-of-bb-q-chicken-for-the-americas",
-   "source": "Nation's Restaurant News",
-   "summary": "The Korea-born quick-service chain is growing across the U.S., Canada, Central and South America.",
-   "title": "Tae Kim named CEO of Bb.q Chicken for the Americas"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.tikr.com/blog/nexstar-media-or-starbucks-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261217-36c8xh8g",
-   "source": "TIKR",
-   "summary": "Key TakeawaysNexstar Media yields 3. 8% and pays out 18% of its free cash flow as dividends, while Starbucks yields 2.",
-   "title": "Nexstar Media or Starbucks: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.wsj.com/cmo-today/why-co-branded-credit-cards-are-so-hard-for-big-brands-to-keep-b48d080a?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "Plus, ABC trims Jimmy Kimmel\u2019s salary in a new one-year deal as broadcast late-night ad spending falls sharply.",
-   "title": "Why Co-Branded Credit Cards Are So Hard for Big Brands to Keep"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "4da9eec880fd",
+  "by": "gemini",
+  "digest": "1be4cd5610c5",
   "items": [
    {
     "date": "2026-12-18",
+    "link": "https://www.thestreet.com/investing/bill-ackman-stupid-cheap-starbucks",
+    "plain": "A well-known investor avoided Starbucks because of something customers notice on every visit.",
+    "source": "TheStreet",
+    "summary": "Ackman says the stocks he knows are \u2018stupid cheap,\u2019 yet something Starbucks customers notice on every visit helped keep him out.",
+    "tag": "bad",
+    "title": "Why Starbucks landed in Bill Ackman's 'too-hard pile'",
+    "why": "It shows a prominent investor lacks confidence in the business."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.trefis.com/stock/sbux/articles/636358/is-starbucks-stock-overvalued/2026-12-18",
+    "plain": "An article questioned the company value alongside news about Chinese cars and Tesla.",
+    "source": "Trefis",
+    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+    "tag": "neutral",
+    "title": "Is Starbucks Stock Overvalued?",
+    "why": "The headline discusses stock valuation without new business facts."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/store-overhaul-change-starbucks-sbux-111119834.html",
+    "plain": "Starbucks is closing weak cafes, spending over one billion dollars to remodel others, and testing smaller shops for cold drinks.",
+    "source": "Simply Wall St.",
+    "summary": "Starbucks is shifting its Back to Starbucks program from a turnaround focus to a growth agenda, closing about 250 weaker North American caf\u00e9s while committing over US$1b to remodel thousands of locations and trialling smaller store formats aimed at faster, higher margin cold beverage sales. Management now highlights store uplift projects, margin recovery and a potential 5,000 additional North American units as proof points that operational fixes and capital spending are reshaping Starbucks'...",
+    "tag": "good",
+    "title": "Will Store Overhaul Change Starbucks (SBUX) Narrative",
+    "why": "Remodeling stores and cutting weak ones can increase future profits."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.tikr.com/blog/att-or-starbucks-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261218-gwc8m3c6",
+    "plain": "An article compared holding Starbucks shares to AT&T shares for long term income.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAT&T yields 4. 9% on a dividend it plans to keep at $1.",
+    "tag": "neutral",
+    "title": "AT&T or Starbucks: The One Dividend Stock I\u2019d Hold for the Next 20 Years",
+    "why": "It compares investment choices rather than reporting business operations."
+   },
+   {
+    "date": "2026-12-18",
     "link": "https://www.fool.com/coverage/better-buy/2026/12/17/procter-gamble-vs-starbucks-which-stock-is-a-better-buy-for-2027/",
-    "plain": "",
+    "plain": "An article compared Starbucks and Procter and Gamble to see which fits an investor portfolio better.",
     "source": "Motley Fool",
     "summary": "Procter & Gamble's essentials and Starbucks' coffeehouse footprint carry very different risks, and the choice comes down to which one fits your portfolio.",
     "tag": "neutral",
     "title": "Procter & Gamble vs. Starbucks: Which Stock Is a Better Buy for 2027?",
-    "why": ""
+    "why": "It offers stock buying opinions instead of business news."
    },
    {
     "date": "2026-12-17",
     "link": "https://www.tikr.com/blog/starbucks-is-still-up-19-8-in-2026-after-a-10-slide-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261217-vc9vcmcx",
-    "plain": "",
+    "plain": "Starbucks shares are up nineteen percent this year despite dropping ten percent from their yearly high.",
     "source": "TIKR",
     "summary": "Key TakeawaysStarbucks is still up 19. 8% in 2026 but sits roughly 10% below its 52-week high, while Chipotle is down 1.",
     "tag": "neutral",
     "title": "Starbucks Is Still Up 19.8% in 2026 After a 10% Slide: Take Profits, or Buy More?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.nrn.com/fast-casual/former-starbucks-ceo-howard-schultz-invests-in-pura-vida-miami",
-    "plain": "",
-    "source": "Nation's Restaurant News",
-    "summary": "The coffeehouse empire builder joins TSG Consumer as a backer of the beachy fast-casual concept, and will serve as a board member.",
-    "tag": "neutral",
-    "title": "Former Starbucks CEO Howard Schultz invests in Pura Vida Miami",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.nrn.com/quick-service/tae-kim-named-ceo-of-bb-q-chicken-for-the-americas",
-    "plain": "",
-    "source": "Nation's Restaurant News",
-    "summary": "The Korea-born quick-service chain is growing across the U.S., Canada, Central and South America.",
-    "tag": "neutral",
-    "title": "Tae Kim named CEO of Bb.q Chicken for the Americas",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.tikr.com/blog/nexstar-media-or-starbucks-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261217-36c8xh8g",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysNexstar Media yields 3. 8% and pays out 18% of its free cash flow as dividends, while Starbucks yields 2.",
-    "tag": "neutral",
-    "title": "Nexstar Media or Starbucks: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.wsj.com/cmo-today/why-co-branded-credit-cards-are-so-hard-for-big-brands-to-keep-b48d080a?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "The Wall Street Journal",
-    "summary": "Plus, ABC trims Jimmy Kimmel\u2019s salary in a new one-year deal as broadcast late-night ad spending falls sharply.",
-    "tag": "bad",
-    "title": "Why Co-Branded Credit Cards Are So Hard for Big Brands to Keep",
-    "why": ""
+    "why": "It tracks share price movements rather than company operations."
    }
   ],
-  "overview": null
+  "overview": "Starbucks is updating its store designs, closing some weaker cafes, and focusing on growth while facing questions from investors about its business path."
  },
- "news_fetched": "2026-12-18",
+ "news_fetched": "2026-12-19",
  "profile": {
   "beta": 0.981,
   "city": "Seattle",
   "country": "United States",
   "employees": 306000.0,
-  "forward_pe": 27.577139,
+  "forward_pe": 28.140594,
   "high_52w": 112.12,
   "industry": "Restaurants",
   "long_name": "Starbucks Corporation",
   "low_52w": 83.02,
-  "market_cap": 117179473920.0,
-  "pe": 47.146786,
+  "market_cap": 119573684224.0,
+  "pe": 47.457012,
   "profit_margin": 0.06665,
   "quote_type": "EQUITY",
   "revenue": 37910601728.0,

@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-17",
-   "link": "https://www.barrons.com/advisor/articles/growth-stocks-value-stocks-investing-60c61def?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "Comparing growth versus value over short periods and trying to game it isn\u2019t an investment strategy so much as a game of whack-a-mole.",
-   "title": "Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn\u2019t Care."
+   "date": "2026-12-18",
+   "link": "https://www.investors.com/research/the-new-america/ati-stock-aerospace-defense-leader/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "Aerospace and defense leader ATI stock is positioned to hit a new buy point as quarterly earnings and sales growth accelerate.",
+   "title": "Defense Supplier ATI Poised To Hit Buy Point As Profit Growth Accelerates"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/healthcare/articles/ge-healthcare-gehc-stock-may-210910933.html",
-   "source": "Simply Wall St.",
-   "summary": "GE HealthCare Technologies has slipped in recent weeks, with the stock easing back while investors digest what its earnings profile really justifies. With the shares now trading around the mid US$70s, the question is how well that price lines up with the profit power of the business. The share price has fallen about 7.0% over the past month, which puts a fresh spotlight on whether current earnings are enough to support where the stock trades today. New long term partnerships, such as the 10...",
-   "title": "GE HealthCare (GEHC) Stock May Be Undervalued After A 10 Year Care Alliance"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.thestreet.com/investing/stocks/ge-ge-aerospace-ceo-larry-culp-expresses-very-high-confidence-in-new-ge9x-mid-seal-fix",
-   "source": "TheStreet",
-   "summary": "Larry Culp says GE is confident it can resolve the engine problem as questions grow over the Boeing 777X\u2019s planned 2027 entry into service.",
-   "title": "GE CEO delivers reassuring message after troubling engine setback"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.trefis.com/stock/xli/articles/635621/all-83-stocks-in-xli-are-already-in-your-s-p-500-fund-why-add-it/2026-12-17",
+   "date": "2026-12-18",
+   "link": "https://www.trefis.com/stock/ge/articles/636865/the-dates-that-matter-most-for-ge-aerospace-stock/2026-12-18",
    "source": "Trefis",
-   "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-   "title": "Your S&P 500 Fund Already Owns Every XLI Stock"
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "title": "The Dates That Matter Most For GE Aerospace Stock"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://www.tikr.com/blog/boeing-stock-bank-of-america-235-price-target?ref=yahoofinance&tlnk=yf-261217-w3c9q26x",
-   "source": "TIKR",
-   "summary": "Key TakeawaysBank of America reiterated its Buy rating on Boeing (BA:NYSE) on Dec. 16 with a $235 target, 56% above the stock\u2019s Dec.",
-   "title": "Boeing Keeps Stumbling: Why Bank of America Still Sees 56% Upside"
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/video/how-nike-lost-its-edge--and-its-customers-184644360.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Today's Market Hang panel, led by SlateStone Wealth Chief Market Strategist Kenny Polcari, examines Nike's (NKE) fall from grace and the missteps behind its prolonged slump.\n\n\"Nike abandoned its customers,\" says Futurum CEO Daniel Newman, arguing that the sportswear giant shifted its identity from a performance-driven company to an apparel brand focused on political messaging.\n\nToday's panel includes Yahoo Finance's Senior Business Reporter Brooke DiPalma, Futurum CEO Daniel Newman, Barron's Reporter Jacob Sonenshine, and VistaShares Co-Founder and CEOAdam Patti.",
+   "title": "How Nike lost its edge \u2014 and its customers"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-ge-092000660.html",
+   "date": "2026-12-18",
+   "link": "https://www.trefis.com/stock/xli/articles/636192/10-in-xli-lost-62-300-of-1-million-55-200-was-the-market-s-fall/2026-12-18",
+   "source": "Trefis",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "title": "XLI's Worst Fall Cost $62,300; The Market Took $55,200"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://247wallst.com/investing/2026/12/18/ge-vernova-ge-aerospace-and-ge-healthcare-one-spinoff-left-the-others-behind/",
+   "source": "24/7 Wall St.",
+   "summary": "General Electric split into three public companies, and the results could not be more lopsided. One spinoff turned a $1,000 stake into a fortune while another trails the market, so which one deserves your money now?",
+   "title": "GE Vernova, GE Aerospace, and GE HealthCare: One Spinoff Left the Others Behind"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/aercap-adds-korean-air-freighter-145200099.html",
    "source": "Zacks",
-   "summary": "Explore the latest Zacks research on GE, ORCL, AXP, CLST and HOUR.",
-   "title": "The Zacks Analyst Blog Highlights GE Aerospace, Oracle, American Express, Catalyst Bancorp and Hour Loop"
+   "summary": "AER expands its cargo leasing business with two Korean Air freighter agreements, strengthening future rental income opportunities through 2027 deliveries.",
+   "title": "AerCap Adds Korean Air Freighter Leases With 2027 Deliveries Ahead"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "387b9bbf59d4",
+  "digest": "e5d6db037d51",
   "items": [
    {
-    "date": "2026-12-17",
-    "link": "https://www.barrons.com/advisor/articles/growth-stocks-value-stocks-investing-60c61def?siteid=yhoof2&yptr=yahoo",
-    "plain": "An article discusses how long-term investors should not worry about choosing between growth and value stocks.",
-    "source": "Barrons.com",
-    "summary": "Comparing growth versus value over short periods and trying to game it isn\u2019t an investment strategy so much as a game of whack-a-mole.",
+    "date": "2026-12-18",
+    "link": "https://www.investors.com/research/the-new-america/ati-stock-aerospace-defense-leader/?src=A00220&yptr=yahoo",
+    "plain": "Defense supplier ATI is seeing faster profit and sales growth.",
+    "source": "Investor's Business Daily",
+    "summary": "Aerospace and defense leader ATI stock is positioned to hit a new buy point as quarterly earnings and sales growth accelerate.",
     "tag": "neutral",
-    "title": "Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn\u2019t Care.",
-    "why": "This is general investment commentary, not direct company news."
+    "title": "Defense Supplier ATI Poised To Hit Buy Point As Profit Growth Accelerates",
+    "why": "This news is about another company, not GE Aerospace."
    },
    {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/healthcare/articles/ge-healthcare-gehc-stock-may-210910933.html",
-    "plain": "GE HealthCare shares fell about seven percent over the past month as people look at its profit power.",
-    "source": "Simply Wall St.",
-    "summary": "GE HealthCare Technologies has slipped in recent weeks, with the stock easing back while investors digest what its earnings profile really justifies. With the shares now trading around the mid US$70s, the question is how well that price lines up with the profit power of the business. The share price has fallen about 7.0% over the past month, which puts a fresh spotlight on whether current earnings are enough to support where the stock trades today. New long term partnerships, such as the 10...",
-    "tag": "neutral",
-    "title": "GE HealthCare (GEHC) Stock May Be Undervalued After A 10 Year Care Alliance",
-    "why": "Stock price shifts do not directly change business operations."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.thestreet.com/investing/stocks/ge-ge-aerospace-ceo-larry-culp-expresses-very-high-confidence-in-new-ge9x-mid-seal-fix",
-    "plain": "The boss of GE says the company can fix an engine problem related to a new airplane.",
-    "source": "TheStreet",
-    "summary": "Larry Culp says GE is confident it can resolve the engine problem as questions grow over the Boeing 777X\u2019s planned 2027 entry into service.",
-    "tag": "bad",
-    "title": "GE CEO delivers reassuring message after troubling engine setback",
-    "why": "Engine setbacks create challenges for product delivery and client trust."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.trefis.com/stock/xli/articles/635621/all-83-stocks-in-xli-are-already-in-your-s-p-500-fund-why-add-it/2026-12-17",
-    "plain": "An article mentions broad index funds and a large tech company's financial bills.",
+    "date": "2026-12-18",
+    "link": "https://www.trefis.com/stock/ge/articles/636865/the-dates-that-matter-most-for-ge-aerospace-stock/2026-12-18",
+    "plain": "A report discusses important dates for GE Aerospace stock and mentions a ban on Chinese cars.",
     "source": "Trefis",
-    "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
     "tag": "neutral",
-    "title": "Your S&P 500 Fund Already Owns Every XLI Stock",
-    "why": "This is general market commentary unrelated to GE operations."
+    "title": "The Dates That Matter Most For GE Aerospace Stock",
+    "why": "It mentions the stock dates without giving specific business updates."
    },
    {
-    "date": "2026-12-17",
-    "link": "https://www.tikr.com/blog/boeing-stock-bank-of-america-235-price-target?ref=yahoofinance&tlnk=yf-261217-w3c9q26x",
-    "plain": "A financial firm maintains a positive outlook on Boeing despite ongoing problems.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysBank of America reiterated its Buy rating on Boeing (BA:NYSE) on Dec. 16 with a $235 target, 56% above the stock\u2019s Dec.",
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/video/how-nike-lost-its-edge--and-its-customers-184644360.html",
+    "plain": "Experts discuss why Nike lost customers and sales due to missteps and changing its focus.",
+    "source": "Yahoo Finance Video",
+    "summary": "Today's Market Hang panel, led by SlateStone Wealth Chief Market Strategist Kenny Polcari, examines Nike's (NKE) fall from grace and the missteps behind its prolonged slump.\n\n\"Nike abandoned its customers,\" says Futurum CEO Daniel Newman, arguing that the sportswear giant shifted its identity from a performance-driven company to an apparel brand focused on political messaging.\n\nToday's panel includes Yahoo Finance's Senior Business Reporter Brooke DiPalma, Futurum CEO Daniel Newman, Barron's Reporter Jacob Sonenshine, and VistaShares Co-Founder and CEOAdam Patti.",
     "tag": "neutral",
-    "title": "Boeing Keeps Stumbling: Why Bank of America Still Sees 56% Upside",
-    "why": "This news focuses on Boeing rather than GE operations."
+    "title": "How Nike lost its edge \u2014 and its customers",
+    "why": "This story is entirely about Nike, not GE Aerospace."
    },
    {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-ge-092000660.html",
-    "plain": "A research blog mentions GE Aerospace alongside several other companies.",
+    "date": "2026-12-18",
+    "link": "https://www.trefis.com/stock/xli/articles/636192/10-in-xli-lost-62-300-of-1-million-55-200-was-the-market-s-fall/2026-12-18",
+    "plain": "A financial report looks at past market losses and a new ban on Chinese cars.",
+    "source": "Trefis",
+    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+    "tag": "neutral",
+    "title": "XLI's Worst Fall Cost $62,300; The Market Took $55,200",
+    "why": "The details focus on broad market trends rather than GE Aerospace."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://247wallst.com/investing/2026/12/18/ge-vernova-ge-aerospace-and-ge-healthcare-one-spinoff-left-the-others-behind/",
+    "plain": "General Electric split into three separate companies, and their financial results vary widely.",
+    "source": "24/7 Wall St.",
+    "summary": "General Electric split into three public companies, and the results could not be more lopsided. One spinoff turned a $1,000 stake into a fortune while another trails the market, so which one deserves your money now?",
+    "tag": "neutral",
+    "title": "GE Vernova, GE Aerospace, and GE HealthCare: One Spinoff Left the Others Behind",
+    "why": "It reviews past spinoff results without giving new business updates."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/aercap-adds-korean-air-freighter-145200099.html",
+    "plain": "AerCap is expanding its cargo leasing business with two new freighter agreements for Korean Air.",
     "source": "Zacks",
-    "summary": "Explore the latest Zacks research on GE, ORCL, AXP, CLST and HOUR.",
+    "summary": "AER expands its cargo leasing business with two Korean Air freighter agreements, strengthening future rental income opportunities through 2027 deliveries.",
     "tag": "neutral",
-    "title": "The Zacks Analyst Blog Highlights GE Aerospace, Oracle, American Express, Catalyst Bancorp and Hour Loop",
-    "why": "Mentioning a company in a research blog brings no new business changes."
+    "title": "AerCap Adds Korean Air Freighter Leases With 2027 Deliveries Ahead",
+    "why": "This news is about AerCap, not GE Aerospace."
    }
   ],
-  "overview": "Recent news covers general stock market commentary and a reassurance from the leader of GE regarding an aircraft engine issue."
+  "overview": "Recent news discusses the performance of companies split from General Electric, along with unrelated market updates about other businesses."
  },
- "news_fetched": "2026-12-18",
+ "news_fetched": "2026-12-19",
  "profile": {
   "beta": 1.365,
   "city": "Evendale",
   "country": "United States",
   "employees": 57000.0,
-  "forward_pe": 35.582745,
+  "forward_pe": 36.396584,
   "high_52w": 388.84,
   "industry": "Aerospace & Defense",
   "long_name": "GE Aerospace",
   "low_52w": 268.91,
-  "market_cap": 342917840896.0,
-  "pe": 37.925716,
+  "market_cap": 350760992768.0,
+  "pe": 38.793144,
   "profit_margin": 0.17313999,
   "quote_type": "EQUITY",
   "revenue": 52576002048.0,

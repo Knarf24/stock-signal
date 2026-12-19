@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-18",
+   "link": "https://247wallst.com/personal-finance/2026/12/18/if-you-sell-a-small-business-for-1-million-at-64-this-is-roughly-what-the-proceeds-can-pay-you-each-month-in-dividends/",
+   "source": "24/7 Wall St.",
+   "summary": "The deposit clears, the paychecks stop, and a $1 million sale suddenly has to cover your life. Before you chase a big yield, see why the smaller monthly check might outlast the flashy one, and what the tax bill and Medicare gap can quietly take.",
+   "title": "If You Sell a Small Business for $1 Million at 64, This Is Roughly What the Proceeds Can Pay You Each Month in Dividends"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://247wallst.com/investing/2026/12/18/exxon-stock-rises-on-a-14-5-billion-lng-bet/",
+   "source": "24/7 Wall St.",
+   "summary": "Exxon just committed to a gas plant that will not ship a single cargo for five years. The money is real, the financing is not final, and the stock's next move may depend on something else entirely.",
+   "title": "Exxon Stock Rises on a $14.5 Billion LNG Bet"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/energy/articles/3-funds-oil-gas-exposure-121146999.html",
+   "source": "Simply Wall St.",
+   "summary": "Two funds can share an energy label yet give you very different engines under the hood. IXC has about 94.4% of its holdings in oil and gas businesses, while NANR has only 41%, with a large slice in areas like gold and agricultural products. That split matters more when crude climbs. Recent shipping attacks in the Middle East and tighter US inventories have lifted oil prices, which directly changes what producers can charge for unhedged barrels. If you want to explore that theme, IXC, IYE and...",
+   "title": "3 Funds With Oil And Gas Exposure As Oil Climbs 3%"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?siteid=yhoof2&yptr=yahoo",
+   "source": "The Wall Street Journal",
+   "summary": "Called Papua LNG, the development is operated by ExxonMobil\u2019s local affiliate and is expected to deliver about 6 million tons of LNG a year.",
+   "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project"
+  },
+  {
    "date": "2026-12-17",
    "link": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-ascends-214504966.html",
    "source": "Zacks",
@@ -113,116 +141,88 @@
    "source": "GuruFocus.com",
    "summary": "Exxon and its partners sanction the long-delayed Papua New Guinea gas export project, targeting first LNG in 2031.",
    "title": "ExxonMobil Stocks Rise 1.9% After $13.85 Billion Papua LNG Gets Final Approval"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/totalenergies-stock-investors-face-5-175111176.html",
-   "source": "GuruFocus.com",
-   "summary": "A massive energy commitment won't pay off quickly--and Wall Street isn't fully on board.",
-   "title": "TotalEnergies stock investors face a 5-year Wall Street test"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://247wallst.com/investing/2026/12/17/exxon-mobils-20-billion-buyback-plan-could-face-more-pressure-than-its-dividend-as-oil-prices-fall/",
-   "source": "24/7 Wall St.",
-   "summary": "Exxon just extended a 44-year dividend streak while crude slid and the stock sank. Its CEO swears the payout is untouchable, but one other cash commitment may be the first to give if a bad quarter hits.",
-   "title": "Exxon Mobil\u2019s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/samsung-stock-could-offer-10-164254646.html",
-   "source": "GuruFocus.com",
-   "summary": "KB Securities Predicts 500 Trillion Won in Annual Operating Profit for Samsung",
-   "title": "Samsung Stock Could Offer a 10% Dividend Yield in 2027"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/energy/articles/drawing-fresh-attention-exxonmobil-holdings-160857202.html",
-   "source": "Simply Wall St.",
-   "summary": "ExxonMobil Holdings (XOM) just locked in a final investment decision for the Papua LNG project in Papua New Guinea, committing to a long lead liquefied natural gas development that targets a 2031 startup. Recent price action around ExxonMobil Holdings has been choppy, with the share price down 12% over the past month and 10% over the past quarter, even as year-to-date share price return is 19.8% and 1-year total shareholder return is 28.4%. This points to fading short-term momentum around a...",
-   "title": "What Is Drawing Fresh Attention To ExxonMobil Holdings (XOM)?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "71991270fc74",
+  "digest": "dcd81d7dcd0e",
   "items": [
+   {
+    "date": "2026-12-18",
+    "link": "https://247wallst.com/personal-finance/2026/12/18/if-you-sell-a-small-business-for-1-million-at-64-this-is-roughly-what-the-proceeds-can-pay-you-each-month-in-dividends/",
+    "plain": "An article discusses how selling a small business for one million dollars could pay out monthly cash rewards.",
+    "source": "24/7 Wall St.",
+    "summary": "The deposit clears, the paychecks stop, and a $1 million sale suddenly has to cover your life. Before you chase a big yield, see why the smaller monthly check might outlast the flashy one, and what the tax bill and Medicare gap can quietly take.",
+    "tag": "neutral",
+    "title": "If You Sell a Small Business for $1 Million at 64, This Is Roughly What the Proceeds Can Pay You Each Month in Dividends",
+    "why": "It is general retirement advice and not about the company."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://247wallst.com/investing/2026/12/18/exxon-stock-rises-on-a-14-5-billion-lng-bet/",
+    "plain": "Exxon committed to a large gas plant project that will take five years to ship its first cargo.",
+    "source": "24/7 Wall St.",
+    "summary": "Exxon just committed to a gas plant that will not ship a single cargo for five years. The money is real, the financing is not final, and the stock's next move may depend on something else entirely.",
+    "tag": "good",
+    "title": "Exxon Stock Rises on a $14.5 Billion LNG Bet",
+    "why": "It expands future production capacity for the company."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/energy/articles/3-funds-oil-gas-exposure-121146999.html",
+    "plain": "Shipping attacks and low supplies raised oil prices, which affects oil funds.",
+    "source": "Simply Wall St.",
+    "summary": "Two funds can share an energy label yet give you very different engines under the hood. IXC has about 94.4% of its holdings in oil and gas businesses, while NANR has only 41%, with a large slice in areas like gold and agricultural products. That split matters more when crude climbs. Recent shipping attacks in the Middle East and tighter US inventories have lifted oil prices, which directly changes what producers can charge for unhedged barrels. If you want to explore that theme, IXC, IYE and...",
+    "tag": "good",
+    "title": "3 Funds With Oil And Gas Exposure As Oil Climbs 3%",
+    "why": "Higher oil prices generally bring more revenue to oil businesses."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?siteid=yhoof2&yptr=yahoo",
+    "plain": "Exxon and its partners reached a final decision to move forward with a large gas project.",
+    "source": "The Wall Street Journal",
+    "summary": "Called Papua LNG, the development is operated by ExxonMobil\u2019s local affiliate and is expected to deliver about 6 million tons of LNG a year.",
+    "tag": "good",
+    "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
+    "why": "It secures a major new energy development project."
+   },
    {
     "date": "2026-12-17",
     "link": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-ascends-214504966.html",
-    "plain": "ExxonMobil shares went up by 2.2 percent in the latest trading session to reach $150.13.",
+    "plain": "Exxon shares closed at one hundred fifty dollars and thirteen cents after rising two percent.",
     "source": "Zacks",
     "summary": "In the most recent trading session, Exxon Mobil Holdings (XOM) closed at $150.13, indicating a +2.2% shift from the previous trading day.",
     "tag": "neutral",
     "title": "Exxon Mobil Holdings (XOM) Ascends But Remains Behind Market: Some Facts to Note",
-    "why": "Daily trading price changes do not change core business operations."
+    "why": "Stock price changes do not directly impact day-to-day business operations."
    },
    {
     "date": "2026-12-17",
     "link": "https://finance.yahoo.com/energy/articles/exxonmobil-stocks-rise-1-9-175606217.html",
-    "plain": "Exxon and its partners received final approval for a $13.85 billion gas export project.",
+    "plain": "Exxon approved a delayed gas export project in Papua New Guinea to start shipping in twenty thirty-one.",
     "source": "GuruFocus.com",
     "summary": "Exxon and its partners sanction the long-delayed Papua New Guinea gas export project, targeting first LNG in 2031.",
     "tag": "good",
     "title": "ExxonMobil Stocks Rise 1.9% After $13.85 Billion Papua LNG Gets Final Approval",
-    "why": "Expands future energy production and potential revenue sources."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/totalenergies-stock-investors-face-5-175111176.html",
-    "plain": "TotalEnergies faces a five-year test as a massive energy commitment takes time to pay off.",
-    "source": "GuruFocus.com",
-    "summary": "A massive energy commitment won't pay off quickly--and Wall Street isn't fully on board.",
-    "tag": "neutral",
-    "title": "TotalEnergies stock investors face a 5-year Wall Street test",
-    "why": "This headline discusses a different company, TotalEnergies."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://247wallst.com/investing/2026/12/17/exxon-mobils-20-billion-buyback-plan-could-face-more-pressure-than-its-dividend-as-oil-prices-fall/",
-    "plain": "Exxon extended its 44-year streak of regular cash payouts to shareholders while oil prices fell.",
-    "source": "24/7 Wall St.",
-    "summary": "Exxon just extended a 44-year dividend streak while crude slid and the stock sank. Its CEO swears the payout is untouchable, but one other cash commitment may be the first to give if a bad quarter hits.",
-    "tag": "mixed",
-    "title": "Exxon Mobil\u2019s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall",
-    "why": "Rewarding shareholders is positive, but falling oil prices pressure extra cash plans."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/samsung-stock-could-offer-10-164254646.html",
-    "plain": "KB Securities predicts a large annual operating profit for Samsung in 2027.",
-    "source": "GuruFocus.com",
-    "summary": "KB Securities Predicts 500 Trillion Won in Annual Operating Profit for Samsung",
-    "tag": "neutral",
-    "title": "Samsung Stock Could Offer a 10% Dividend Yield in 2027",
-    "why": "This headline is about Samsung, not ExxonMobil."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/energy/articles/drawing-fresh-attention-exxonmobil-holdings-160857202.html",
-    "plain": "ExxonMobil finalized its investment decision for the Papua New Guinea gas project targeting a 2031 startup.",
-    "source": "Simply Wall St.",
-    "summary": "ExxonMobil Holdings (XOM) just locked in a final investment decision for the Papua LNG project in Papua New Guinea, committing to a long lead liquefied natural gas development that targets a 2031 startup. Recent price action around ExxonMobil Holdings has been choppy, with the share price down 12% over the past month and 10% over the past quarter, even as year-to-date share price return is 19.8% and 1-year total shareholder return is 28.4%. This points to fading short-term momentum around a...",
-    "tag": "good",
-    "title": "What Is Drawing Fresh Attention To ExxonMobil Holdings (XOM)?",
-    "why": "Secures approval to build a large long-term development project."
+    "why": "It clears the path for future product sales."
    }
   ],
-  "overview": "ExxonMobil approved a major gas project in Papua New Guinea and maintained its regular cash payout to shareholders, while facing dropping oil prices that put pressure on its share buyback plans."
+  "overview": "ExxonMobil made a major financial commitment to build a massive gas export project in Papua New Guinea."
  },
- "news_fetched": "2026-12-18",
+ "news_fetched": "2026-12-19",
  "profile": {
   "beta": 0.193,
   "city": "Spring",
   "country": "United States",
   "employees": 57900.0,
-  "forward_pe": 12.307695,
+  "forward_pe": 12.6503725,
   "high_52w": 188.5,
   "industry": "Oil & Gas Integrated",
   "long_name": "ExxonMobil Holdings Corporation",
-  "low_52w": 115.63,
-  "market_cap": 612413669376.0,
-  "pe": 15.937367,
+  "low_52w": 115.96,
+  "market_cap": 629464825856.0,
+  "pe": 15.875514,
   "profit_margin": 0.10463,
   "quote_type": "EQUITY",
   "revenue": 388231987200.0,

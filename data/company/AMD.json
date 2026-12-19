@@ -21,127 +21,127 @@
  "news": [
   {
    "date": "2026-12-18",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26",
-   "source": "Stocktwits",
-   "summary": "Micron Technologies\u2019 revenue forecasts for the upcoming second quarter failed to meet the higher end of Wall Street expectations.",
-   "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce \u2014 NVDA, MU, MRNA, GOOG In Focus"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Host Kenny Polcari, SlateStone Wealth Chief Market Strategist, and his panel of experts weigh in on Nvidia's (NVDA) valuation against Micron (MU), Broadcom (AVGO), and AMD (AMD), which benefit from a second source of AI chip demand.\n\nToday's panel includes Shay Boloor, Futurum Chief Market Strategist; Sarah Kunst, Cleo Capital Managing Director; and Chris Versace, Tematica Research chief investment officer.",
-   "title": "Could Nvidia be 'dead money' for a while?"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/video/lutnick-nvidia-and-amd-cant-be-let-off-the-hook-over-chip-exports-172729963.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Commerce Secretary Howard Lutnick agreed with Sen. Bernie Moreno (R-Ohio) during his testimony before the Senate Banking Committee that chip makers Nvidia (NVDA) and AMD (AMD) should face tough penalties over chip smuggling into China.",
-   "title": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.tikr.com/blog/openai-owes-about-750-billion-in-computing-contracts-per-kara-swisher-oracle-holders-are-first-in-line?ref=yahoofinance&tlnk=yf-261217-p8p63g3m",
+   "link": "https://www.tikr.com/blog/nvidias-pricing-power-is-shrinking-before-our-eyes-investors-expect-amd-and-broadcom-get-the-opening?ref=yahoofinance&tlnk=yf-261218-hfph6rrw",
    "source": "TIKR",
-   "summary": "Key TakeawaysOpenAI missed nearly all of its November revenue targets, and Kara Swisher said it owes about $750 billion in computing contracts. Oracle\u2019s reported $300 billion OpenAI deal is a little under half of its $638 billion backlog.",
-   "title": "OpenAI \u201cOwes About $750 Billion\u201d in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line"
+   "summary": "Key TakeawaysNvidia expects its gross margin to fall to 71% to 72% in the quarter ending in January, down from 74. 8% in its latest quarter.",
+   "title": "Nvidia\u2019s Pricing Power Is \u201cShrinking Before Our Eyes,\u201d Investors Expect. AMD and Broadcom Get the Opening"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://www.tikr.com/blog/opinion-nvidia-has-the-best-chip-in-the-world-at-9-6x-forward-earnings-per-david-katz-time-to-buy?ref=yahoofinance&tlnk=yf-261217-hwf5m5h2",
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html",
+   "source": "TipRanks",
+   "summary": "Wells Fargo analyst Joseph Quatrochi has named eight semiconductor stocks as its \u201cTop Picks\u201d for 2027. The list includes Advanced Micro Devices (AMD), Broadcom (AVGO), and ASML (ASML), along with five other stocks discussed below. Wells Fargo expects semiconductor industry revenue to grow about 42% in 2027 to $2.3 trillion. The firm forecasts memory growth of 49%, while the rest of the industry could expand 35%. Still, it expects industry growth to slow to 15% in 2028. Quatrochi, a 5-star analys",
+   "title": "Wells Fargo Names 8 Semiconductor \u201cTop Picks\u201d for 2027, Expects 42% Industry Growth"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.tikr.com/blog/22-of-communist-chinese-compute-is-our-chips-says-sen-ricketts-nvidias-export-fight-just-got-harder?ref=yahoofinance&tlnk=yf-261218-c236grqm",
    "source": "TIKR",
-   "summary": "Key TakeawaysNvidia closed at its lowest level since May 2025 on Dec. 14, erasing the rally after Jensen Huang\u2019s return as CEO.",
-   "title": "Opinion: Nvidia Has \u201cthe Best Chip in the World\u201d at 9.6x Forward Earnings, per David Katz. Time to Buy?"
+   "summary": "Key TakeawaysSen. Pete Ricketts said reports put US chips at 22% of China\u2019s computing power.",
+   "title": "\u201c22% of Communist Chinese Compute Is Our Chips,\u201d Says Sen. Ricketts. Nvidia\u2019s Export Fight Just Got Harder"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/",
-   "source": "Motley Fool",
-   "summary": "CPU demand looks set to soar.",
-   "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm"
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/video/gop-lawmakers-thinking-lutnick-replacement-192807647.html",
+   "source": "Bloomberg",
+   "summary": "Greg Allen, founder and CEO of Decision Tree Research, said that Republican lawmakers on Capitol Hill are thinking about who could replace Howard Lutnick as Commerce Secretary after he defended his record on export controls in front of the Senate Banking Committee.  Allen said that no one is 'campaigning for the job', but pushed back on the idea that the only person Lutnick needs to keep happy is President Trump, as the balance of power shifts in Washington.",
+   "title": "GOP Lawmakers Thinking About Lutnick Replacement, Says Allen"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Market Hang host and SlateStone Wealth chief market strategist Kenny Polcari, along with his panel of experts, weigh in on how Anthropic (ANT) could be setting the pace for AI model revenues across the broader ecosystem. Plus, the team discusses the Micron (MU) results: Revenue is up 366% year over year; they raised forward guidance and announced stock buybacks, yet the stock is in the red.\n\nToday's panel includes Yahoo Finance's Senior Business Reporter Brooke DiPalma, Futurum CEO Daniel Newman, Barron's Reporter Jacob Sonenshine, and VistaShares Co-Founder and CEO Adam Patti.",
+   "title": "Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.tikr.com/blog/nvidia-has-now-been-removed-from-the-broader-semi-trade-per-ted-mortonson-its-troubles-wont-sink-broadcom-and-amd?ref=yahoofinance&tlnk=yf-261218-23m64ffg",
+   "source": "TIKR",
+   "summary": "Key TakeawaysBaird\u2019s Ted Mortonson says Nvidia\u2019s model has changed and the stock now trades apart from the rest of the chip group as investigations into the company widen. Nvidia\u2019s probes and governance questions are its own, so they don\u2019t have to drag down Broadcom or AMD.",
+   "title": "Nvidia \u201cHas Now Been Removed From the Broader Semi-Trade,\u201d per Ted Mortonson. Its Troubles Won\u2019t Sink Broadcom and AMD"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "246cd3909998",
+  "by": "gemini",
+  "digest": "c4bcbccc38ff",
   "items": [
    {
     "date": "2026-12-18",
-    "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26",
-    "plain": "",
-    "source": "Stocktwits",
-    "summary": "Micron Technologies\u2019 revenue forecasts for the upcoming second quarter failed to meet the higher end of Wall Street expectations.",
-    "tag": "good",
-    "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce \u2014 NVDA, MU, MRNA, GOOG In Focus",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "Host Kenny Polcari, SlateStone Wealth Chief Market Strategist, and his panel of experts weigh in on Nvidia's (NVDA) valuation against Micron (MU), Broadcom (AVGO), and AMD (AMD), which benefit from a second source of AI chip demand.\n\nToday's panel includes Shay Boloor, Futurum Chief Market Strategist; Sarah Kunst, Cleo Capital Managing Director; and Chris Versace, Tematica Research chief investment officer.",
-    "tag": "neutral",
-    "title": "Could Nvidia be 'dead money' for a while?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/video/lutnick-nvidia-and-amd-cant-be-let-off-the-hook-over-chip-exports-172729963.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "Commerce Secretary Howard Lutnick agreed with Sen. Bernie Moreno (R-Ohio) during his testimony before the Senate Banking Committee that chip makers Nvidia (NVDA) and AMD (AMD) should face tough penalties over chip smuggling into China.",
-    "tag": "neutral",
-    "title": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.tikr.com/blog/openai-owes-about-750-billion-in-computing-contracts-per-kara-swisher-oracle-holders-are-first-in-line?ref=yahoofinance&tlnk=yf-261217-p8p63g3m",
-    "plain": "",
+    "link": "https://www.tikr.com/blog/nvidias-pricing-power-is-shrinking-before-our-eyes-investors-expect-amd-and-broadcom-get-the-opening?ref=yahoofinance&tlnk=yf-261218-hfph6rrw",
+    "plain": "A major competitor expects its profit margin to drop, which could give other chip makers room to compete.",
     "source": "TIKR",
-    "summary": "Key TakeawaysOpenAI missed nearly all of its November revenue targets, and Kara Swisher said it owes about $750 billion in computing contracts. Oracle\u2019s reported $300 billion OpenAI deal is a little under half of its $638 billion backlog.",
-    "tag": "neutral",
-    "title": "OpenAI \u201cOwes About $750 Billion\u201d in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line",
-    "why": ""
+    "summary": "Key TakeawaysNvidia expects its gross margin to fall to 71% to 72% in the quarter ending in January, down from 74. 8% in its latest quarter.",
+    "tag": "good",
+    "title": "Nvidia\u2019s Pricing Power Is \u201cShrinking Before Our Eyes,\u201d Investors Expect. AMD and Broadcom Get the Opening",
+    "why": "Lower competitor profit margins open the door for competitors to gain ground."
    },
    {
-    "date": "2026-12-17",
-    "link": "https://www.tikr.com/blog/opinion-nvidia-has-the-best-chip-in-the-world-at-9-6x-forward-earnings-per-david-katz-time-to-buy?ref=yahoofinance&tlnk=yf-261217-hwf5m5h2",
-    "plain": "",
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html",
+    "plain": "A financial firm named AMD as a top pick for 2027 and expects strong industry growth.",
+    "source": "TipRanks",
+    "summary": "Wells Fargo analyst Joseph Quatrochi has named eight semiconductor stocks as its \u201cTop Picks\u201d for 2027. The list includes Advanced Micro Devices (AMD), Broadcom (AVGO), and ASML (ASML), along with five other stocks discussed below. Wells Fargo expects semiconductor industry revenue to grow about 42% in 2027 to $2.3 trillion. The firm forecasts memory growth of 49%, while the rest of the industry could expand 35%. Still, it expects industry growth to slow to 15% in 2028. Quatrochi, a 5-star analys",
+    "tag": "good",
+    "title": "Wells Fargo Names 8 Semiconductor \u201cTop Picks\u201d for 2027, Expects 42% Industry Growth",
+    "why": "Industry growth and top pick status bring positive attention to the business."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.tikr.com/blog/22-of-communist-chinese-compute-is-our-chips-says-sen-ricketts-nvidias-export-fight-just-got-harder?ref=yahoofinance&tlnk=yf-261218-c236grqm",
+    "plain": "A senator noted that United States chips make up a significant portion of computer power in China.",
     "source": "TIKR",
-    "summary": "Key TakeawaysNvidia closed at its lowest level since May 2025 on Dec. 14, erasing the rally after Jensen Huang\u2019s return as CEO.",
-    "tag": "good",
-    "title": "Opinion: Nvidia Has \u201cthe Best Chip in the World\u201d at 9.6x Forward Earnings, per David Katz. Time to Buy?",
-    "why": ""
+    "summary": "Key TakeawaysSen. Pete Ricketts said reports put US chips at 22% of China\u2019s computing power.",
+    "tag": "neutral",
+    "title": "\u201c22% of Communist Chinese Compute Is Our Chips,\u201d Says Sen. Ricketts. Nvidia\u2019s Export Fight Just Got Harder",
+    "why": "This highlights existing market dynamics without directly impacting company operations."
    },
    {
-    "date": "2026-12-17",
-    "link": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "CPU demand looks set to soar.",
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/video/gop-lawmakers-thinking-lutnick-replacement-192807647.html",
+    "plain": "Lawmakers are reportedly discussing a potential replacement for the Commerce Secretary following export control discussions.",
+    "source": "Bloomberg",
+    "summary": "Greg Allen, founder and CEO of Decision Tree Research, said that Republican lawmakers on Capitol Hill are thinking about who could replace Howard Lutnick as Commerce Secretary after he defended his record on export controls in front of the Senate Banking Committee.  Allen said that no one is 'campaigning for the job', but pushed back on the idea that the only person Lutnick needs to keep happy is President Trump, as the balance of power shifts in Washington.",
+    "tag": "neutral",
+    "title": "GOP Lawmakers Thinking About Lutnick Replacement, Says Allen",
+    "why": "Government leadership changes do not directly alter the company's daily business."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html",
+    "plain": "Another technology company reported higher revenue, though its share price fell despite the good financial results.",
+    "source": "Yahoo Finance Video",
+    "summary": "Market Hang host and SlateStone Wealth chief market strategist Kenny Polcari, along with his panel of experts, weigh in on how Anthropic (ANT) could be setting the pace for AI model revenues across the broader ecosystem. Plus, the team discusses the Micron (MU) results: Revenue is up 366% year over year; they raised forward guidance and announced stock buybacks, yet the stock is in the red.\n\nToday's panel includes Yahoo Finance's Senior Business Reporter Brooke DiPalma, Futurum CEO Daniel Newman, Barron's Reporter Jacob Sonenshine, and VistaShares Co-Founder and CEO Adam Patti.",
+    "tag": "neutral",
+    "title": "Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues",
+    "why": "Another company's financial results do not directly affect operations."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.tikr.com/blog/nvidia-has-now-been-removed-from-the-broader-semi-trade-per-ted-mortonson-its-troubles-wont-sink-broadcom-and-amd?ref=yahoofinance&tlnk=yf-261218-23m64ffg",
+    "plain": "An expert noted that investigations facing one chip maker are separate and should not drag down competitors like AMD.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysBaird\u2019s Ted Mortonson says Nvidia\u2019s model has changed and the stock now trades apart from the rest of the chip group as investigations into the company widen. Nvidia\u2019s probes and governance questions are its own, so they don\u2019t have to drag down Broadcom or AMD.",
     "tag": "good",
-    "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
-    "why": ""
+    "title": "Nvidia \u201cHas Now Been Removed From the Broader Semi-Trade,\u201d per Ted Mortonson. Its Troubles Won\u2019t Sink Broadcom and AMD",
+    "why": "Separation from a rival's troubles protects the company from shared negative sentiment."
    }
   ],
-  "overview": null
+  "overview": "Recent news highlights industry growth and opportunities for chip makers as a competitor faces shifting profit margins and regulatory questions."
  },
- "news_fetched": "2026-12-18",
+ "news_fetched": "2026-12-19",
  "profile": {
   "beta": 2.573,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 31000.0,
-  "forward_pe": 28.80698,
+  "forward_pe": 29.071508,
   "high_52w": 658.52,
   "industry": "Semiconductors",
   "long_name": "Advanced Micro Devices, Inc.",
   "low_52w": 188.22,
-  "market_cap": 839416152064.0,
-  "pe": 108.371796,
+  "market_cap": 848783867904.0,
+  "pe": 109.58121,
   "profit_margin": 0.16769,
   "quote_type": "EQUITY",
   "revenue": 45435998208.0,

@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-18",
+   "link": "https://www.trefis.com/stock/ceg/articles/636804/what-moved-constellation-energy-stock/2026-12-18",
+   "source": "Trefis",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "title": "What Moved Constellation Energy Stock?"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.trefis.com/stock/xlu/articles/636188/xlu-fell-less-in-7-of-9-s-p-500-falls-it-also-fell-16-while-stocks-rose/2026-12-18",
+   "source": "Trefis",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "title": "XLU Fell Less In 7 Of 9 Market Falls"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.trefis.com/stock/pcg/articles/636338/how-has-pg-e-pcg-stock-s-story-changed/2026-12-18",
+   "source": "Trefis",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "title": "How Has PG&E (PCG) Stock's Story Changed?"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/energy/articles/south-korea-approves-another-7-100000725.html",
+   "source": "Oilprice.com",
+   "summary": "South Korea has approved another $7.6 billion for a massive Texas natural gas power plant designed to supply AI data centers.",
+   "title": "South Korea Approves Another $7.6 Billion for Massive Texas Gas Power Plant"
+  },
+  {
    "date": "2026-12-17",
    "link": "https://finance.yahoo.com/energy/articles/why-nextera-energy-nee-getting-221113147.html",
    "source": "Simply Wall St.",
@@ -113,116 +141,88 @@
    "source": "TIKR",
    "summary": "Key TakeawaysA hypothetical $600,000 portfolio split evenly across STAG Industrial, U. S.",
    "title": "A $600,000 Portfolio in STAG Industrial, U.S. Bancorp and Dominion Pays $25,186 a Year in Dividends. Here\u2019s What Happens if One Cuts"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.fool.com/coverage/charts/2026/12/17/constellation-energy-vs-nextera-energy-which-nuclear-power-giant-is-seeing-superior-revenue-trends/",
-   "source": "Motley Fool",
-   "summary": "Constellation's Google nuclear deal and LS Power asset sale landed this fall, while NextEra's Texas energy campus plan marked a different kind of year.",
-   "title": "Constellation Energy vs. NextEra Energy: Which Nuclear Power Giant Is Seeing Superior Revenue Trends?"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/video/chesapeake-utilities-cfo-eei-florida-164048184.html",
-   "source": "NYSE",
-   "summary": "How is Chesapeake Utilities expanding its energy infrastructure while balancing growing customer demand, operational efficiency, and affordability?\n\nAt the 61st EEI Financial Conference in Phoenix, Arizona, Ashley Mastronardi spoke with Jeff Sylvester, Chief Financial Officer, Chesapeake Utilities (NYSE: CPK), about the company's long-term growth strategy, major infrastructure investments, regulatory priorities, and expansion opportunities across Florida and the Mid-Atlantic region.\n\nA major theme throughout the conversation is infrastructure investment. Jeff Sylvester explains how Chesapeake ",
-   "title": "Chesapeake Utilities CFO at EEI Florida Important Part of Growth Strategy"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.fool.com/investing/2026/12/17/i-bought-this-ai-power-stock-in-the-sell-off-here-s-why-i-d-buy-more/",
-   "source": "Motley Fool",
-   "summary": "NextEra Energy is helping supply the electricity needed to power the AI boom. I bought shares during the recent market weakness and could buy even more in the future.",
-   "title": "I Bought This AI Power Stock in the Sell-Off. Here's Why I'd Buy More."
-  },
-  {
-   "date": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ceg-stock-trades-premium-value-161000107.html",
-   "source": "Zacks",
-   "summary": "Constellation Energy???s nuclear fleet and long-term power deals support its premium valuation, while weaker margins give buyers a reason to wait.",
-   "title": "CEG Stock Trades at Premium Value: Should You Buy, Hold or Sell?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "147bd92a8851",
+  "digest": "e6db726beecb",
   "items": [
+   {
+    "date": "2026-12-18",
+    "link": "https://www.trefis.com/stock/ceg/articles/636804/what-moved-constellation-energy-stock/2026-12-18",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+    "tag": "neutral",
+    "title": "What Moved Constellation Energy Stock?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.trefis.com/stock/xlu/articles/636188/xlu-fell-less-in-7-of-9-s-p-500-falls-it-also-fell-16-while-stocks-rose/2026-12-18",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+    "tag": "bad",
+    "title": "XLU Fell Less In 7 Of 9 Market Falls",
+    "why": ""
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.trefis.com/stock/pcg/articles/636338/how-has-pg-e-pcg-stock-s-story-changed/2026-12-18",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+    "tag": "neutral",
+    "title": "How Has PG&E (PCG) Stock's Story Changed?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/energy/articles/south-korea-approves-another-7-100000725.html",
+    "plain": "",
+    "source": "Oilprice.com",
+    "summary": "South Korea has approved another $7.6 billion for a massive Texas natural gas power plant designed to supply AI data centers.",
+    "tag": "neutral",
+    "title": "South Korea Approves Another $7.6 Billion for Massive Texas Gas Power Plant",
+    "why": ""
+   },
    {
     "date": "2026-12-17",
     "link": "https://finance.yahoo.com/energy/articles/why-nextera-energy-nee-getting-221113147.html",
-    "plain": "NextEra moved forward with buying Dominion Energy and planned a big Texas energy campus for data centers.",
+    "plain": "NextEra Energy advanced its plan to buy Dominion Energy and shared details for a huge Texas energy campus.",
     "source": "Simply Wall St.",
     "summary": "NextEra Energy (NEE) is back in focus after two developments. The business advanced its planned Dominion Energy acquisition, and it outlined a 22-gigawatt Texas energy campus tied to new data center demand. Recent price action reflects investors weighing these expansion plans against execution risk. NextEra Energy has seen its share price return slip 6.2% over the past month and 1.0% year to date. However, the 3 year total shareholder return of 46.2% highlights how long term holders have...",
     "tag": "good",
     "title": "Why NextEra Energy (NEE) Is Getting Attention Today",
-    "why": "Expanding operations and building new facilities helps the business grow."
+    "why": "Growing through new projects and purchases helps expand the business."
    },
    {
     "date": "2026-12-17",
     "link": "https://www.tikr.com/blog/a-600000-portfolio-in-stag-industrial-u-s-bancorp-and-dominion-pays-25260-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261217-c42mcm9x",
-    "plain": "A sample investment portfolio included Dominion Energy and discussed what happens if a dividend is cut.",
+    "plain": "",
     "source": "TIKR",
     "summary": "Key TakeawaysA hypothetical $600,000 portfolio split evenly across STAG Industrial, U. S.",
-    "tag": "neutral",
+    "tag": "bad",
     "title": "A $600,000 Portfolio in STAG Industrial, U.S. Bancorp and Dominion Pays $25,186 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-    "why": "This is a hypothetical portfolio example, not company news."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.fool.com/coverage/charts/2026/12/17/constellation-energy-vs-nextera-energy-which-nuclear-power-giant-is-seeing-superior-revenue-trends/",
-    "plain": "An article compared revenue trends between nuclear power giants Constellation Energy and NextEra Energy.",
-    "source": "Motley Fool",
-    "summary": "Constellation's Google nuclear deal and LS Power asset sale landed this fall, while NextEra's Texas energy campus plan marked a different kind of year.",
-    "tag": "neutral",
-    "title": "Constellation Energy vs. NextEra Energy: Which Nuclear Power Giant Is Seeing Superior Revenue Trends?",
-    "why": "Comparing revenue trends does not change the daily business."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/video/chesapeake-utilities-cfo-eei-florida-164048184.html",
-    "plain": "An interview with the Chief Financial Officer of Chesapeake Utilities discussed growth strategy and infrastructure.",
-    "source": "NYSE",
-    "summary": "How is Chesapeake Utilities expanding its energy infrastructure while balancing growing customer demand, operational efficiency, and affordability?\n\nAt the 61st EEI Financial Conference in Phoenix, Arizona, Ashley Mastronardi spoke with Jeff Sylvester, Chief Financial Officer, Chesapeake Utilities (NYSE: CPK), about the company's long-term growth strategy, major infrastructure investments, regulatory priorities, and expansion opportunities across Florida and the Mid-Atlantic region.\n\nA major theme throughout the conversation is infrastructure investment. Jeff Sylvester explains how Chesapeake ",
-    "tag": "neutral",
-    "title": "Chesapeake Utilities CFO at EEI Florida Important Part of Growth Strategy",
-    "why": "This news is about a different company, Chesapeake Utilities."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.fool.com/investing/2026/12/17/i-bought-this-ai-power-stock-in-the-sell-off-here-s-why-i-d-buy-more/",
-    "plain": "NextEra Energy is helping supply the electricity needed to power the artificial intelligence boom.",
-    "source": "Motley Fool",
-    "summary": "NextEra Energy is helping supply the electricity needed to power the AI boom. I bought shares during the recent market weakness and could buy even more in the future.",
-    "tag": "good",
-    "title": "I Bought This AI Power Stock in the Sell-Off. Here's Why I'd Buy More.",
-    "why": "Supplying electricity for artificial intelligence creates high demand for power."
-   },
-   {
-    "date": "2026-12-16",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ceg-stock-trades-premium-value-161000107.html",
-    "plain": "An article discussed whether Constellation Energy stock is a good buy, hold, or sell.",
-    "source": "Zacks",
-    "summary": "Constellation Energy???s nuclear fleet and long-term power deals support its premium valuation, while weaker margins give buyers a reason to wait.",
-    "tag": "neutral",
-    "title": "CEG Stock Trades at Premium Value: Should You Buy, Hold or Sell?",
-    "why": "This news is about a different company, Constellation Energy."
+    "why": ""
    }
   ],
-  "overview": "NextEra Energy is making progress on buying Dominion Energy and is planning a huge new energy campus in Texas to power artificial intelligence data centers."
+  "overview": "NextEra Energy is moving forward with buying Dominion Energy and planning a huge Texas energy campus for data centers, while its stock value dropped slightly."
  },
- "news_fetched": "2026-12-18",
+ "news_fetched": "2026-12-19",
  "profile": {
   "beta": 0.588,
   "city": "Juno Beach",
   "country": "United States",
   "employees": 17400.0,
-  "forward_pe": 18.612604,
+  "forward_pe": 18.81526,
   "high_52w": 98.75,
   "industry": "Utilities - Regulated Electric",
   "long_name": "NextEra Energy, Inc.",
   "low_52w": 74.41,
-  "market_cap": 170573905920.0,
-  "pe": 14.654054,
+  "market_cap": 172482445312.0,
+  "pe": 14.89855,
   "profit_margin": 0.40370998,
   "quote_type": "EQUITY",
   "revenue": 28824999936.0,

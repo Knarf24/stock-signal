@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-18",
-   "link": "https://www.marketbeat.com/instant-alerts/transcript-what-nike-nke-said-on-its-q2-earnings-call-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "source": "MarketBeat",
-   "summary": "NIKE (NYSE:NKE) reported an 11% decline in fiscal second-quarter revenue and reaffirmed its full-year outlook, as efforts to reduce inventory and reset distribution in Greater China weighed on sales. Revenue fell to $11 billion in the quarter, with Greater China down 32% and North America declining",
-   "title": "What NIKE (NKE) Said on Its Q2 Earnings Call"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nke-stock-drops-after-hours-we-are-not-where-we-want-to-be-says-cfo-after-q2-earnings-disappoint/cNdd5XmRa2C",
+   "date": "2026-12-19",
+   "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v",
    "source": "Stocktwits",
-   "summary": "The stock, already down nearly 47% year-to-date, reacted to deep declines in Greater China and lifestyle categories that outweighed modest margin gains.",
-   "title": "NKE Stock Drops After-Hours: \u2018We Are Not Where We Want To Be,\u2019 Says CFO After Q2 Earnings Disappoint"
+   "summary": "Cybersecurity stocks were among the top gainers after BofA highlighted a \u201cgolden age\u201d for cybersecurity.",
+   "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade\u2014 ANT, BB, MSFT, NKE In Focus"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/article/nike-posts-weaker-than-expected-q2-earnings-reiterates-outlook-as-stock-sinks-further-214309759.html",
+   "date": "2026-12-19",
+   "link": "https://www.barrons.com/articles/stocks-today-santa-rally-beginning-ea8d9076?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "The market was in a festive mood on Friday.",
+   "title": "Review & Preview: Santa\u2019s Coming!"
+  },
+  {
+   "date": "2026-12-19",
+   "link": "https://www.tikr.com/blog/nike-stock-is-back-at-2013-prices-in-its-worst-year-in-at-least-2-decades-it-still-isnt-cheap?ref=yahoofinance&tlnk=yf-261218-7gv3x768",
+   "source": "TIKR",
+   "summary": "Key TakeawaysNike stock is down 50% in 2026, its worst calendar year in at least two decades and its fifth losing year in a row, and it trades at prices last seen in 2013. Analysts expect fiscal 2027 earnings of $1.",
+   "title": "Nike Stock Is Back at 2013 Prices in Its Worst Year in at Least 2 Decades. It Still Isn\u2019t Cheap"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/video/how-nike-lost-its-edge--and-its-customers-184644360.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Today's Market Hang panel, led by SlateStone Wealth Chief Market Strategist Kenny Polcari, examines Nike's (NKE) fall from grace and the missteps behind its prolonged slump.\n\n\"Nike abandoned its customers,\" says Futurum CEO Daniel Newman, arguing that the sportswear giant shifted its identity from a performance-driven company to an apparel brand focused on political messaging.\n\nToday's panel includes Yahoo Finance's Senior Business Reporter Brooke DiPalma, Futurum CEO Daniel Newman, Barron's Reporter Jacob Sonenshine, and VistaShares Co-Founder and CEOAdam Patti.",
+   "title": "How Nike lost its edge \u2014 and its customers"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/markets/stocks/article/analyst-says-nike-has-a-major-problem-big-is-the-enemy-of-cool-180715462.html",
    "source": "Yahoo Finance",
-   "summary": "Nike has been struggling to successfully turn around its ailing business.",
-   "title": "Nike posts weaker-than-expected Q2 earnings, reiterates outlook as stock sinks further"
+   "summary": "Nike's turnaround is well off in the distance.",
+   "title": "Analyst says Nike has a major problem: 'Big is the enemy of cool'"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/article/nike-has-a-china-problem-a-discount-problem-and-a-much-bigger-turnaround-problem-165148119.html",
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/markets/article/nikes-earnings-disaster-shows-its-turnaround-is-going-nowhere-103407545.html",
    "source": "Yahoo Finance",
-   "summary": "Those looking for good news from beat-up Nike may have to keep waiting.",
-   "title": "Nike has a China problem, a discount problem, and a much bigger turnaround problem"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.thestreet.com/latest-news/nike-nke-q2-2027-earnings-call-stock-updates",
-   "source": "TheStreet",
-   "summary": "Nike\u2019s five-year turnaround plan prioritizes shoring up profitability. Can its Q2 earnings report give investors more confidence in its ability to get there?",
-   "title": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-q2-2027-earnings-232049191.html",
-   "source": "GuruFocus.com",
-   "summary": "AI-generated: Nike Inc (NKE) posted an 11% revenue decline to $11 billion with Greater China down 32%, while reaffirming high single-digit FY2027 revenue decline guidance and targeting ~$2.5 billion in annualized",
-   "title": "Nike (NKE) Q2 2027 Earnings Call: Revenue Down 11%"
+   "summary": "Nike remains in trouble.",
+   "title": "Nike's earnings disaster shows its turnaround is going nowhere"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "6301c55847d2",
+  "digest": "8bf70bf31a61",
   "items": [
    {
-    "date": "2026-12-18",
-    "link": "https://www.marketbeat.com/instant-alerts/transcript-what-nike-nke-said-on-its-q2-earnings-call-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "Nike reported an 11 percent drop in revenue to $11 billion in its second quarter, with sales in Greater China dropping 32 percent.",
-    "source": "MarketBeat",
-    "summary": "NIKE (NYSE:NKE) reported an 11% decline in fiscal second-quarter revenue and reaffirmed its full-year outlook, as efforts to reduce inventory and reset distribution in Greater China weighed on sales. Revenue fell to $11 billion in the quarter, with Greater China down 32% and North America declining",
-    "tag": "bad",
-    "title": "What NIKE (NKE) Said on Its Q2 Earnings Call",
-    "why": "Lower revenue means the company is bringing in less money from sales."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://stocktwits.com/news-articles/markets/equity/nke-stock-drops-after-hours-we-are-not-where-we-want-to-be-says-cfo-after-q2-earnings-disappoint/cNdd5XmRa2C",
-    "plain": "The chief financial officer said the company is not where it wants to be after disappointing quarterly results.",
+    "date": "2026-12-19",
+    "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v",
+    "plain": "Nike was mentioned alongside other companies as stock market indexes went up at the end of the week.",
     "source": "Stocktwits",
-    "summary": "The stock, already down nearly 47% year-to-date, reacted to deep declines in Greater China and lifestyle categories that outweighed modest margin gains.",
-    "tag": "bad",
-    "title": "NKE Stock Drops After-Hours: \u2018We Are Not Where We Want To Be,\u2019 Says CFO After Q2 Earnings Disappoint",
-    "why": "Admitting performance is poor shows ongoing struggles with business goals."
+    "summary": "Cybersecurity stocks were among the top gainers after BofA highlighted a \u201cgolden age\u201d for cybersecurity.",
+    "tag": "neutral",
+    "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade\u2014 ANT, BB, MSFT, NKE In Focus",
+    "why": "General market movement does not directly change Nike's business operations."
    },
    {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/article/nike-posts-weaker-than-expected-q2-earnings-reiterates-outlook-as-stock-sinks-further-214309759.html",
-    "plain": "Nike posted weaker earnings than expected and continues to struggle with turning around its ailing business.",
+    "date": "2026-12-19",
+    "link": "https://www.barrons.com/articles/stocks-today-santa-rally-beginning-ea8d9076?siteid=yhoof2&yptr=yahoo",
+    "plain": "The stock market had a festive and positive mood on Friday.",
+    "source": "Barrons.com",
+    "summary": "The market was in a festive mood on Friday.",
+    "tag": "neutral",
+    "title": "Review & Preview: Santa\u2019s Coming!",
+    "why": "A festive market mood does not change everyday business sales."
+   },
+   {
+    "date": "2026-12-19",
+    "link": "https://www.tikr.com/blog/nike-stock-is-back-at-2013-prices-in-its-worst-year-in-at-least-2-decades-it-still-isnt-cheap?ref=yahoofinance&tlnk=yf-261218-7gv3x768",
+    "plain": "Nike had its worst year in decades with falling share prices and low expected earnings.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysNike stock is down 50% in 2026, its worst calendar year in at least two decades and its fifth losing year in a row, and it trades at prices last seen in 2013. Analysts expect fiscal 2027 earnings of $1.",
+    "tag": "bad",
+    "title": "Nike Stock Is Back at 2013 Prices in Its Worst Year in at Least 2 Decades. It Still Isn\u2019t Cheap",
+    "why": "Lower earnings and terrible yearly performance show weak business health."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/video/how-nike-lost-its-edge--and-its-customers-184644360.html",
+    "plain": "Experts say Nike lost customers because it focused on political messages instead of performance gear.",
+    "source": "Yahoo Finance Video",
+    "summary": "Today's Market Hang panel, led by SlateStone Wealth Chief Market Strategist Kenny Polcari, examines Nike's (NKE) fall from grace and the missteps behind its prolonged slump.\n\n\"Nike abandoned its customers,\" says Futurum CEO Daniel Newman, arguing that the sportswear giant shifted its identity from a performance-driven company to an apparel brand focused on political messaging.\n\nToday's panel includes Yahoo Finance's Senior Business Reporter Brooke DiPalma, Futurum CEO Daniel Newman, Barron's Reporter Jacob Sonenshine, and VistaShares Co-Founder and CEOAdam Patti.",
+    "tag": "bad",
+    "title": "How Nike lost its edge \u2014 and its customers",
+    "why": "Losing customers hurts overall sales and brand strength."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/markets/stocks/article/analyst-says-nike-has-a-major-problem-big-is-the-enemy-of-cool-180715462.html",
+    "plain": "An analyst stated that Nike is too big to be cool anymore, meaning its recovery is far away.",
     "source": "Yahoo Finance",
-    "summary": "Nike has been struggling to successfully turn around its ailing business.",
+    "summary": "Nike's turnaround is well off in the distance.",
     "tag": "bad",
-    "title": "Nike posts weaker-than-expected Q2 earnings, reiterates outlook as stock sinks further",
-    "why": "Struggling to turn the business around harms overall sales growth."
+    "title": "Analyst says Nike has a major problem: 'Big is the enemy of cool'",
+    "why": "Losing its cool factor makes it harder to attract shoppers."
    },
    {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/article/nike-has-a-china-problem-a-discount-problem-and-a-much-bigger-turnaround-problem-165148119.html",
-    "plain": "Reports note that Nike faces major problems in China, issues with discounting, and a large overall turnaround challenge.",
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/markets/article/nikes-earnings-disaster-shows-its-turnaround-is-going-nowhere-103407545.html",
+    "plain": "Bad earnings reports show that Nike is still in trouble and its recovery is not working.",
     "source": "Yahoo Finance",
-    "summary": "Those looking for good news from beat-up Nike may have to keep waiting.",
+    "summary": "Nike remains in trouble.",
     "tag": "bad",
-    "title": "Nike has a China problem, a discount problem, and a much bigger turnaround problem",
-    "why": "Persistent market and discounting problems hurt profitability and brand strength."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.thestreet.com/latest-news/nike-nke-q2-2027-earnings-call-stock-updates",
-    "plain": "Nike's five-year turnaround plan focuses on improving profitability while questions remain about its progress.",
-    "source": "TheStreet",
-    "summary": "Nike\u2019s five-year turnaround plan prioritizes shoring up profitability. Can its Q2 earnings report give investors more confidence in its ability to get there?",
-    "tag": "mixed",
-    "title": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast",
-    "why": "Focusing on profit helps, but the turnaround is still uncertain."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-q2-2027-earnings-232049191.html",
-    "plain": "Revenue fell 11 percent to $11 billion, while the company reaffirmed its full year guidance and targets for annualized savings.",
-    "source": "GuruFocus.com",
-    "summary": "AI-generated: Nike Inc (NKE) posted an 11% revenue decline to $11 billion with Greater China down 32%, while reaffirming high single-digit FY2027 revenue decline guidance and targeting ~$2.5 billion in annualized",
-    "tag": "bad",
-    "title": "Nike (NKE) Q2 2027 Earnings Call: Revenue Down 11%",
-    "why": "Falling revenue and lower regional sales outweigh cost-saving targets."
+    "title": "Nike's earnings disaster shows its turnaround is going nowhere",
+    "why": "Poor earnings mean the company is making less money than needed."
    }
   ],
-  "overview": "Nike recently reported a drop in sales and revenue as it works through a difficult turnaround plan. The company is facing deep declines in Greater China and lifestyle categories."
+  "overview": "Recent news shows Nike facing a severe business slump, falling sales, and lost customers as analysts question its turnaround efforts and brand identity."
  },
- "news_fetched": "2026-12-18",
+ "news_fetched": "2026-12-19",
  "profile": {
   "beta": 1.031,
   "city": "Beaverton",
   "country": "United States",
   "employees": 73000.0,
-  "forward_pe": 24.822823,
+  "forward_pe": 23.988335,
   "high_52w": 68.49,
   "industry": "Footwear & Accessories",
   "long_name": "NIKE, Inc.",
-  "low_52w": 31.97,
-  "market_cap": 50515349504.0,
-  "pe": 16.350962,
+  "low_52w": 31.715,
+  "market_cap": 47158554624.0,
+  "pe": 15.264423,
   "profit_margin": 0.0674,
   "quote_type": "EQUITY",
   "revenue": 45890998272.0,

@@ -102,127 +102,127 @@
  },
  "news": [
   {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ford-motor-f-rises-trails-214503448.html",
-   "source": "Zacks",
-   "summary": "The latest trading day saw Ford Motor (F) settling at $11.61, representing a +1.57% change from its previous close.",
-   "title": "Ford Motor (F) Rises But Trails Market: What Investors Should Know"
+   "date": "2026-12-19",
+   "link": "https://finance.yahoo.com/video/ford-general-motors-stocks-rise-001947629.html",
+   "source": "USA TODAY",
+   "summary": "Ford Motor Co. and General Motors stock prices rise, while Jeep-parent Stellantis sees its stock price slide for the week ending Dec. 18.",
+   "title": "Ford, General Motors stocks rise for week ending Dec. 18"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://www.barrons.com/articles/chinese-car-ban-ford-gm-stock-cd8801e4?siteid=yhoof2&yptr=yahoo",
+   "date": "2026-12-18",
+   "link": "https://www.investors.com/news/congress-bans-chinese-cars-geely-xpeng-nio-li-auto-tesla/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "Congress passed legislation that would keep Chinese cars out of the U.S. until at least 2042.",
+   "title": "Geely Buys Volvo Plants, XPeng Eyes AI Chip Spinoff As  U.S. Bans Chinese Cars"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.trefis.com/stock/f/articles/636775/why-is-ford-stock-so-cheap-follow-the-cash/2026-12-18",
+   "source": "Trefis",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "title": "Why Is Ford Stock So Cheap? Follow The Cash"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.tikr.com/blog/gm-promotes-sterling-anderson-to-president-barra-weve-invested-100-billion-since-2020?ref=yahoofinance&tlnk=yf-261218-phjw5pvq",
+   "source": "TIKR",
+   "summary": "Key TakeawaysGeneral Motors will make product chief Sterling Anderson president and Mark Reuss vice chair on January 11, with both reporting to CEO Mary Barra. Barra tied the change to software, autonomy and AI, noting GM has invested $100 billion since 2020 in its people, products and technology.",
+   "title": "GM Promotes Sterling Anderson to President. Barra: \u201cWe\u2019ve Invested $100 Billion Since 2020\u201d"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.barrons.com/articles/stellantis-stock-jpmorgan-downgrade-f770a8a2?siteid=yhoof2&yptr=yahoo",
    "source": "Barrons.com",
-   "summary": "The House of Representatives passed a bill effectively banning the sale of Chinese cars in the U.S.",
-   "title": "Chinese Cars Aren\u2019t Coming to the U.S. What It Means for Ford and GM Stock."
+   "summary": "JPMorgan downgraded the Chrysler parent\u2019s shares and slashed its price target, citing a deteriorating North American production outlook.",
+   "title": "J.P. Morgan Says Sell Stellantis Stock. 2027 Isn\u2019t Looking Much Better."
   },
   {
-   "date": "2026-12-17",
-   "link": "https://247wallst.com/investing/2026/12/17/ford-is-still-down-11-this-year-could-congresss-15-year-ban-on-chinese-cars-now-headed-to-trump-get-ford-stock-back-to-13/",
-   "source": "24/7 Wall St.",
-   "summary": "Congress just built a 15-year wall around Detroit, and the vote was nearly unanimous. So why is Ford stock still stuck below last year's price, and what would it take for the shield to finally pay off?",
-   "title": "Ford Is Still Down 11% This Year. Could Congress\u2019s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://247wallst.com/investing/2026/12/17/cathie-woods-ark-sees-46-trillion-in-spacex-profit-by-2036-what-it-means-for-tesla-shareholders/",
-   "source": "24/7 Wall St.",
-   "summary": "Tesla's most direct route to SpaceX's upside just collapsed, yet shares are rebounding and the stock still trades at a steep premium. Can autonomy and energy justify the price without a rocket company attached?",
-   "title": "Cathie Wood\u2019s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://247wallst.com/investing/2026/12/17/a-65-year-old-who-bought-1000-tesla-shares-at-311-just-watched-a-tech-rally-push-it-up-4-heres-how-much-his-gain-has-grown/",
-   "source": "24/7 Wall St.",
-   "summary": "One retiree's Tesla stake jumped in a single morning, yet five years of holding tells a quieter story. With earnings looming and a bear case from Jim Cramer, the real question is whether he should cash in or keep riding.",
-   "title": "A 65-Year-Old Who Bought 1,000 Tesla Shares at $311 Just Watched a Tech Rally Push It Up 4%. Here\u2019s How Much His Gain Has Grown"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.barchart.com/story/news/9333618/tesla-not-ford-and-gm-would-be-the-biggest-beneficiary-of-a-u-s-ban-on-chinese-automakers",
-   "source": "Barchart",
-   "summary": "The Connected Vehicle Security Act of 2026 would ban Chinese automakers from the U.S. market. More than legacy automakers, the move would benefit Tesla.",
-   "title": "Tesla, Not Ford and GM, Would Be the Biggest Beneficiary of a U.S. Ban on Chinese Automakers"
+   "date": "2026-12-18",
+   "link": "https://www.trefis.com/stock/gm/articles/636274/what-is-gm-stock-s-biggest-opportunity/2026-12-18",
+   "source": "Trefis",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "title": "How Big Is GM's Software Business For The Stock?"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "b36262f50e2b",
+  "by": "gemini",
+  "digest": "7545ce7c07c5",
   "items": [
    {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ford-motor-f-rises-trails-214503448.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "The latest trading day saw Ford Motor (F) settling at $11.61, representing a +1.57% change from its previous close.",
-    "tag": "good",
-    "title": "Ford Motor (F) Rises But Trails Market: What Investors Should Know",
-    "why": ""
+    "date": "2026-12-19",
+    "link": "https://finance.yahoo.com/video/ford-general-motors-stocks-rise-001947629.html",
+    "plain": "Ford and General Motors saw their stock prices go up for the week ending December 18.",
+    "source": "USA TODAY",
+    "summary": "Ford Motor Co. and General Motors stock prices rise, while Jeep-parent Stellantis sees its stock price slide for the week ending Dec. 18.",
+    "tag": "neutral",
+    "title": "Ford, General Motors stocks rise for week ending Dec. 18",
+    "why": "Stock price changes do not directly impact daily business operations."
    },
    {
-    "date": "2026-12-17",
-    "link": "https://www.barrons.com/articles/chinese-car-ban-ford-gm-stock-cd8801e4?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
+    "date": "2026-12-18",
+    "link": "https://www.investors.com/news/congress-bans-chinese-cars-geely-xpeng-nio-li-auto-tesla/?src=A00220&yptr=yahoo",
+    "plain": "Congress passed a law to keep Chinese cars out of the United States until at least 2042.",
+    "source": "Investor's Business Daily",
+    "summary": "Congress passed legislation that would keep Chinese cars out of the U.S. until at least 2042.",
+    "tag": "good",
+    "title": "Geely Buys Volvo Plants, XPeng Eyes AI Chip Spinoff As  U.S. Bans Chinese Cars",
+    "why": "It reduces foreign competition for companies like Ford in the United States."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.trefis.com/stock/f/articles/636775/why-is-ford-stock-so-cheap-follow-the-cash/2026-12-18",
+    "plain": "An article discussed why Ford shares are inexpensive and mentioned Congress voting to ban Chinese cars.",
+    "source": "Trefis",
+    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+    "tag": "neutral",
+    "title": "Why Is Ford Stock So Cheap? Follow The Cash",
+    "why": "Opinion articles about share prices do not change business operations."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.tikr.com/blog/gm-promotes-sterling-anderson-to-president-barra-weve-invested-100-billion-since-2020?ref=yahoofinance&tlnk=yf-261218-phjw5pvq",
+    "plain": "General Motors promoted leaders and highlighted major investments in software and technology since 2020.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysGeneral Motors will make product chief Sterling Anderson president and Mark Reuss vice chair on January 11, with both reporting to CEO Mary Barra. Barra tied the change to software, autonomy and AI, noting GM has invested $100 billion since 2020 in its people, products and technology.",
+    "tag": "neutral",
+    "title": "GM Promotes Sterling Anderson to President. Barra: \u201cWe\u2019ve Invested $100 Billion Since 2020\u201d",
+    "why": "This news is about a competitor and does not involve Ford."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.barrons.com/articles/stellantis-stock-jpmorgan-downgrade-f770a8a2?siteid=yhoof2&yptr=yahoo",
+    "plain": "A bank downgraded the stock of rival company Stellantis because of poor production outlooks in North America.",
     "source": "Barrons.com",
-    "summary": "The House of Representatives passed a bill effectively banning the sale of Chinese cars in the U.S.",
+    "summary": "JPMorgan downgraded the Chrysler parent\u2019s shares and slashed its price target, citing a deteriorating North American production outlook.",
     "tag": "neutral",
-    "title": "Chinese Cars Aren\u2019t Coming to the U.S. What It Means for Ford and GM Stock.",
-    "why": ""
+    "title": "J.P. Morgan Says Sell Stellantis Stock. 2027 Isn\u2019t Looking Much Better.",
+    "why": "Financial analyst ratings apply only to rival companies."
    },
    {
-    "date": "2026-12-17",
-    "link": "https://247wallst.com/investing/2026/12/17/ford-is-still-down-11-this-year-could-congresss-15-year-ban-on-chinese-cars-now-headed-to-trump-get-ford-stock-back-to-13/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Congress just built a 15-year wall around Detroit, and the vote was nearly unanimous. So why is Ford stock still stuck below last year's price, and what would it take for the shield to finally pay off?",
-    "tag": "bad",
-    "title": "Ford Is Still Down 11% This Year. Could Congress\u2019s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://247wallst.com/investing/2026/12/17/cathie-woods-ark-sees-46-trillion-in-spacex-profit-by-2036-what-it-means-for-tesla-shareholders/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Tesla's most direct route to SpaceX's upside just collapsed, yet shares are rebounding and the stock still trades at a steep premium. Can autonomy and energy justify the price without a rocket company attached?",
+    "date": "2026-12-18",
+    "link": "https://www.trefis.com/stock/gm/articles/636274/what-is-gm-stock-s-biggest-opportunity/2026-12-18",
+    "plain": "An article discussed the size of General Motors software business after the new law banning Chinese cars.",
+    "source": "Trefis",
+    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
     "tag": "neutral",
-    "title": "Cathie Wood\u2019s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://247wallst.com/investing/2026/12/17/a-65-year-old-who-bought-1000-tesla-shares-at-311-just-watched-a-tech-rally-push-it-up-4-heres-how-much-his-gain-has-grown/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "One retiree's Tesla stake jumped in a single morning, yet five years of holding tells a quieter story. With earnings looming and a bear case from Jim Cramer, the real question is whether he should cash in or keep riding.",
-    "tag": "good",
-    "title": "A 65-Year-Old Who Bought 1,000 Tesla Shares at $311 Just Watched a Tech Rally Push It Up 4%. Here\u2019s How Much His Gain Has Grown",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.barchart.com/story/news/9333618/tesla-not-ford-and-gm-would-be-the-biggest-beneficiary-of-a-u-s-ban-on-chinese-automakers",
-    "plain": "",
-    "source": "Barchart",
-    "summary": "The Connected Vehicle Security Act of 2026 would ban Chinese automakers from the U.S. market. More than legacy automakers, the move would benefit Tesla.",
-    "tag": "bad",
-    "title": "Tesla, Not Ford and GM, Would Be the Biggest Beneficiary of a U.S. Ban on Chinese Automakers",
-    "why": ""
+    "title": "How Big Is GM's Software Business For The Stock?",
+    "why": "This discusses a competitor's business strategy rather than Ford."
    }
   ],
-  "overview": null
+  "overview": "Recent news focuses on a new law keeping Chinese cars out of the United States and stock price movements for major automakers."
  },
- "news_fetched": "2026-12-18",
+ "news_fetched": "2026-12-19",
  "profile": {
   "beta": 1.883,
   "city": "Dearborn",
   "country": "United States",
   "employees": 169000.0,
-  "forward_pe": 6.222765,
+  "forward_pe": 6.408351,
   "high_52w": 17.78,
   "industry": "Auto Manufacturers",
   "long_name": "Ford Motor Company",
   "low_52w": 11.05,
-  "market_cap": 46361255936.0,
+  "market_cap": 47359557632.0,
   "profit_margin": -0.041690003,
   "quote_type": "EQUITY",
   "revenue": 186965000192.0,

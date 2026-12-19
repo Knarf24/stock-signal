@@ -103,128 +103,128 @@
  },
  "news": [
   {
-   "date": "2026-12-17",
-   "link": "https://www.barrons.com/articles/anthropic-ai-chips-nvidia-3e5439bb?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "The company is reportedly in talks to raise $17 billion through the debt market to buy Nvidia chips.",
-   "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile"
+   "date": "2026-12-18",
+   "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoin-posts-another-losing-week-8458",
+   "source": "CryptoProwl",
+   "summary": "Bitcoin\u2019s (CRYPTO: $BTC) December struggles continue as the largest cryptocurrency posted another losing week...",
+   "title": "Weekly Wrap: Bitcoin Posts Another Losing Week"
   },
   {
-   "date": "2026-12-17",
-   "link": "https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/",
-   "source": "Banking Dive",
-   "summary": "JPMorgan chose to close accounts connected to Donald Trump one day after he left office, the report found. But D.C.\u2019s U.S. attorney said the bank didn\u2019t break any laws.",
-   "title": "DOJ blasts JPMorgan, other banks in debanking report"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-lutnick-in-the-hot-seat-over-lax-oversight-bb385f40?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "Plus, Trump officials signal end to debanking probes into JPMorgan, other big banks; House Democrats target AI.",
-   "title": "The Morning Risk Report: Lutnick in the Hot Seat Over Lax Oversight"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://www.usatoday.com/story/money/personal-finance/2026/12/17/do-american-investors-own-too-much-ai-stock/93259468007/",
-   "source": "USA TODAY",
-   "summary": "Artificial intelligence companies make up 42% of the average investor\u2019s stock portfolio, according to a new analysis and that could be a problem. AI stocks have foundered in recent weeks.",
-   "title": "AI stocks are sinking. You may own more than you know"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-strategists-see-140-billion-093251198.html",
-   "source": "Bloomberg",
-   "summary": "Global stocks look set to receive a last-minute driver for a year-end rally as fund managers overhaul their portfolios in the final days of this quarter.",
-   "title": "JPMorgan Strategists See $140 Billion Stock Buying Into Year End"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/chipotle-mexican-grill-cmg-stock-061557401.html",
+   "date": "2026-12-18",
+   "link": "https://finance.yahoo.com/technology/ai/articles/infleqtion-infq-deepened-quantum-computing-221310395.html",
    "source": "Simply Wall St.",
-   "summary": "The analyst fair value estimate for Chipotle Mexican Grill has shifted from US$40.57 to US$41.45, a relatively small move that still matters for anyone tracking the stock's valuation story. Behind that change is a debate among analysts who are balancing better than expected Q3 comps and ongoing Recipe for Growth initiatives against softer guidance, grill-related brand questions, and uncertainty around a possible Starbucks transaction. In the sections that follow, you will see how this...",
-   "title": "Chipotle Mexican Grill (CMG) Stock Sees Modest Fair Value Lift As Analysts Weigh Growth Risks"
+   "summary": "Infleqtion (NYSE:INFQ) reported multiple new quantum computing collaborations, including financial modeling work with JPMorganChase using its Sqale system. The company disclosed a quantum networking partnership with memQ, Inc. focused on integrating hardware for interoperable quantum links. Infleqtion also expanded work with academic groups to advance neutral atom quantum computing platforms for hardware and software research. The rapid run of JPMorganChase experiments, memQ networking work,...",
+   "title": "Infleqtion (INFQ) Deepened Its Quantum Computing Partnerships Across Finance Networking And Research"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://247wallst.com/investing/2026/12/18/140-billion-of-stock-buying-could-be-coming-before-year-end-jpmorgan-says/",
+   "source": "24/7 Wall St.",
+   "summary": "A brutal quarter has left pension funds and balanced portfolios badly out of balance, and the fix forces them to buy what everyone fears. With a record options expiration and a thin holiday week ahead, the timing could matter more than the size.",
+   "title": "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/",
+   "source": "Motley Fool",
+   "summary": "Index funds are buying.",
+   "title": "Why Anthropic Stock Is Up Again"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.barrons.com/articles/stock-market-federal-reserve-ai-jpmorgan-6831ef1b?siteid=yhoof2&yptr=yahoo",
+   "source": "Barrons.com",
+   "summary": "Stocks have had a rough year. More interest rate hikes and other factors could mean further trouble ahead in 2027.",
+   "title": "The Triple Threat That Could Trip Up Stocks in 2027"
+  },
+  {
+   "date": "2026-12-18",
+   "link": "https://www.investors.com/research/options/jpmorgan-jpm-stock-covered-call-options-dividend/?src=A00220&yptr=yahoo",
+   "source": "Investor's Business Daily",
+   "summary": "JPMorgan currently pays a 2.2% dividend and we can increase that yield by trading a long-term covered call strategy.",
+   "title": "A Covered Call Is One Way To Boost JPMorgan Stock's Dividend"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c55804d87b37",
+  "digest": "857e59434fd5",
   "items": [
    {
-    "date": "2026-12-17",
-    "link": "https://www.barrons.com/articles/anthropic-ai-chips-nvidia-3e5439bb?siteid=yhoof2&yptr=yahoo",
+    "date": "2026-12-18",
+    "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoin-posts-another-losing-week-8458",
+    "plain": "",
+    "source": "CryptoProwl",
+    "summary": "Bitcoin\u2019s (CRYPTO: $BTC) December struggles continue as the largest cryptocurrency posted another losing week...",
+    "tag": "neutral",
+    "title": "Weekly Wrap: Bitcoin Posts Another Losing Week",
+    "why": ""
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://finance.yahoo.com/technology/ai/articles/infleqtion-infq-deepened-quantum-computing-221310395.html",
+    "plain": "JPMorgan teamed up with a quantum computing company to work on financial modeling using new computer systems.",
+    "source": "Simply Wall St.",
+    "summary": "Infleqtion (NYSE:INFQ) reported multiple new quantum computing collaborations, including financial modeling work with JPMorganChase using its Sqale system. The company disclosed a quantum networking partnership with memQ, Inc. focused on integrating hardware for interoperable quantum links. Infleqtion also expanded work with academic groups to advance neutral atom quantum computing platforms for hardware and software research. The rapid run of JPMorganChase experiments, memQ networking work,...",
+    "tag": "good",
+    "title": "Infleqtion (INFQ) Deepened Its Quantum Computing Partnerships Across Finance Networking And Research",
+    "why": "Advanced technology helps the bank improve its financial models."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://247wallst.com/investing/2026/12/18/140-billion-of-stock-buying-could-be-coming-before-year-end-jpmorgan-says/",
+    "plain": "JPMorgan says pension funds and other large portfolios might buy up to 140 billion dollars in stock before the year ends.",
+    "source": "24/7 Wall St.",
+    "summary": "A brutal quarter has left pension funds and balanced portfolios badly out of balance, and the fix forces them to buy what everyone fears. With a record options expiration and a thin holiday week ahead, the timing could matter more than the size.",
+    "tag": "neutral",
+    "title": "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says",
+    "why": "This reports on market activity rather than bank operations."
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Index funds are buying.",
+    "tag": "neutral",
+    "title": "Why Anthropic Stock Is Up Again",
+    "why": ""
+   },
+   {
+    "date": "2026-12-18",
+    "link": "https://www.barrons.com/articles/stock-market-federal-reserve-ai-jpmorgan-6831ef1b?siteid=yhoof2&yptr=yahoo",
     "plain": "",
     "source": "Barrons.com",
-    "summary": "The company is reportedly in talks to raise $17 billion through the debt market to buy Nvidia chips.",
+    "summary": "Stocks have had a rough year. More interest rate hikes and other factors could mean further trouble ahead in 2027.",
     "tag": "neutral",
-    "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
+    "title": "The Triple Threat That Could Trip Up Stocks in 2027",
     "why": ""
    },
    {
-    "date": "2026-12-17",
-    "link": "https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/",
-    "plain": "The government reported that JPMorgan closed accounts linked to Donald Trump, but noted the bank broke no laws.",
-    "source": "Banking Dive",
-    "summary": "JPMorgan chose to close accounts connected to Donald Trump one day after he left office, the report found. But D.C.\u2019s U.S. attorney said the bank didn\u2019t break any laws.",
-    "tag": "neutral",
-    "title": "DOJ blasts JPMorgan, other banks in debanking report",
-    "why": "The bank followed the law even though the report criticized them."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-lutnick-in-the-hot-seat-over-lax-oversight-bb385f40?siteid=yhoof2&yptr=yahoo",
-    "plain": "Trump officials signaled an end to investigations into big banks regarding the closure of customer accounts.",
-    "source": "The Wall Street Journal",
-    "summary": "Plus, Trump officials signal end to debanking probes into JPMorgan, other big banks; House Democrats target AI.",
-    "tag": "good",
-    "title": "The Morning Risk Report: Lutnick in the Hot Seat Over Lax Oversight",
-    "why": "It removes regulatory pressure and legal investigations from the bank."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://www.usatoday.com/story/money/personal-finance/2026/12/17/do-american-investors-own-too-much-ai-stock/93259468007/",
+    "date": "2026-12-18",
+    "link": "https://www.investors.com/research/options/jpmorgan-jpm-stock-covered-call-options-dividend/?src=A00220&yptr=yahoo",
     "plain": "",
-    "source": "USA TODAY",
-    "summary": "Artificial intelligence companies make up 42% of the average investor\u2019s stock portfolio, according to a new analysis and that could be a problem. AI stocks have foundered in recent weeks.",
-    "tag": "neutral",
-    "title": "AI stocks are sinking. You may own more than you know",
-    "why": ""
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-strategists-see-140-billion-093251198.html",
-    "plain": "JPMorgan experts predict that global stocks could see a surge of stock buying as the year ends.",
-    "source": "Bloomberg",
-    "summary": "Global stocks look set to receive a last-minute driver for a year-end rally as fund managers overhaul their portfolios in the final days of this quarter.",
-    "tag": "neutral",
-    "title": "JPMorgan Strategists See $140 Billion Stock Buying Into Year End",
-    "why": "It is an external market prediction rather than direct bank business."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/chipotle-mexican-grill-cmg-stock-061557401.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "The analyst fair value estimate for Chipotle Mexican Grill has shifted from US$40.57 to US$41.45, a relatively small move that still matters for anyone tracking the stock's valuation story. Behind that change is a debate among analysts who are balancing better than expected Q3 comps and ongoing Recipe for Growth initiatives against softer guidance, grill-related brand questions, and uncertainty around a possible Starbucks transaction. In the sections that follow, you will see how this...",
+    "source": "Investor's Business Daily",
+    "summary": "JPMorgan currently pays a 2.2% dividend and we can increase that yield by trading a long-term covered call strategy.",
     "tag": "good",
-    "title": "Chipotle Mexican Grill (CMG) Stock Sees Modest Fair Value Lift As Analysts Weigh Growth Risks",
+    "title": "A Covered Call Is One Way To Boost JPMorgan Stock's Dividend",
     "why": ""
    }
   ],
-  "overview": "Recent news covers JPMorgan in relation to bank account closures, government investigations, and stock market forecasts."
+  "overview": "Recent news highlights JPMorgan working on new technology partnerships and estimating large stock purchases by other retirement funds."
  },
- "news_fetched": "2026-12-18",
+ "news_fetched": "2026-12-19",
  "profile": {
   "beta": 1.026,
   "city": "New York",
   "country": "United States",
   "employees": 322964.0,
-  "forward_pe": 11.734929,
+  "forward_pe": 11.872517,
   "high_52w": 366.5,
   "industry": "Banks - Diversified",
   "long_name": "JPMorgan Chase & Co.",
   "low_52w": 279.1,
-  "market_cap": 799072911360.0,
-  "pe": 12.621644,
+  "market_cap": 807916142592.0,
+  "pe": 12.761326,
   "profit_margin": 0.34592,
   "quote_type": "EQUITY",
   "revenue": 190732992512.0,
