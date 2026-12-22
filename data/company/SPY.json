@@ -1,10 +1,6 @@
 {
  "dividends": [
   [
-   "2021-12-17",
-   1.633
-  ],
-  [
    "2022-03-18",
    1.366
   ],
@@ -79,6 +75,10 @@
   [
    "2026-09-18",
    1.889
+  ],
+  [
+   "2026-12-18",
+   2.337
   ]
  ],
  "explain": {
@@ -99,123 +99,123 @@
  },
  "news": [
   {
-   "date": "2026-12-19",
-   "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v",
+   "date": "2026-12-22",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV",
    "source": "Stocktwits",
-   "summary": "Cybersecurity stocks were among the top gainers after BofA highlighted a \u201cgolden age\u201d for cybersecurity.",
-   "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade\u2014 ANT, BB, MSFT, NKE In Focus"
+   "summary": "U.S. Senators approved and sent a bipartisan package of artificial intelligence export restrictions to President Donald Trump on Monday.",
+   "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally \u2014 NVDA, ANT, DKNG, AMZN, UBER In Focus"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://247wallst.com/investing/2026/12/18/140-billion-of-stock-buying-could-be-coming-before-year-end-jpmorgan-says/",
+   "date": "2026-12-21",
+   "link": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-s-wilson-is-very-bullish-on-s-and-p-500-thinks-bull-market-has-resumed-in-earnest/cNdQVrVRaEj",
+   "source": "Stocktwits",
+   "summary": "Morgan Stanley\u2019s Mike Wilson argues that a sharp rebound from recent lows signals the end of a months-long pullback and sets up an 8,700 S&P 500 target for 2027.",
+   "title": "Morgan Stanley\u2019s Wilson Is \u2018Very\u2019 Bullish On S&P 500, Thinks Bull Market \u2018Has Resumed In Earnest\u2019"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://247wallst.com/personal-finance/2026/12/21/hes-gen-x-and-has-survived-three-market-crashes-so-at-58-he-keeps-his-800000-401k-in-cash-playing-it-safe-costs-him-about-308000-before-he-even-retires/",
    "source": "24/7 Wall St.",
-   "summary": "A brutal quarter has left pension funds and balanced portfolios badly out of balance, and the fix forces them to buy what everyone fears. With a record options expiration and a thin holiday week ahead, the timing could matter more than the size.",
-   "title": "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says"
+   "summary": "Three crashes taught him to flee the stock market, and moving to cash felt painless because his statement showed no fee, no tax, and no loss. The real bill arrives quietly, and it has nothing to do with red days.",
+   "title": "He\u2019s Gen X and Has Survived Three Market Crashes, So at 58 He Keeps His $800,000 401(k) in Cash. Playing It Safe Costs Him About $308,000 Before He Even Retires"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.barrons.com/articles/consumer-stocks-christmas-tree-sales-holiday-spending-93354417?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "Christmas tree vendors are reporting slower sales in New York City, a potential warning sign for consumer spending.",
-   "title": "Christmas Tree Sales Offer Clues for Consumer Stocks This Holiday Season"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://www.trefis.com/stock/qqq/articles/635532/1-million-in-qqq-five-years-ago-what-is-it-worth-now-2/2026-12-18",
+   "date": "2026-12-21",
+   "link": "https://www.trefis.com/stock/spy/articles/636963/the-s-p-500-rose-1-three-days-straight-after-39-such-runs-since-1950-it-was-up-a-year-late/2026-12-21",
    "source": "Trefis",
-   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "title": "QQQ Beat SPY In Five Years Despite 35% Fall"
+   "summary": "The S&P 500 rose more than 1% three days in a row to the December 18 close, a run it had put together 39 times before since 1950, and this one came after a fall rather than as a Santa rally. Most of those runs, 35 of 39, also began 5% or more below the 52-week high; this one began 11.8% below. A year after the 39 earlier runs, the index was higher 33 times, or 85%, with a median gain of 17.9%, against 75% and 10.6% across all days.",
+   "title": "The S&P 500 Rose 1% Three Days Straight"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://247wallst.com/investing/2026/12/18/the-feds-hammack-sees-a-few-more-rate-hikes-in-2027/",
-   "source": "24/7 Wall St.",
-   "summary": "Stocks staged a blowout rally on the very day a Fed official signaled the tightening isn't over. With Treasury yields now beating what the S&P 500 earns, SPY buyers face a question about what they're actually paying for.",
-   "title": "The Fed\u2019s Hammack Sees \u201ca Few More\u201d Rate Hikes in 2027"
+   "date": "2026-12-21",
+   "link": "https://www.trefis.com/stock/spy/articles/636957/santa-skipped-the-s-p-500-3-years-running-stocks-rose-the-next-year-after-12-of-17-misses/2026-12-21",
+   "source": "Trefis",
+   "summary": "The S&P 500 fell in the year-end Santa window in 2023, 2024 and 2025, the first three misses in a row since 1950. A miss barely moved the odds: after 17 misses with a full next year, stocks rose in 12, or 71%, against 42 of 57 years, or 74%, after a rally. The window moves a $1 million stock portfolio about $16,750 in a typical year, while the year after moves it about $143,100.",
+   "title": "Santa Skipped The S&P 500 Three Years Running"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://finance.yahoo.com/markets/options/articles/defined-outcome-etf-tapr-hits-163400554.html",
-   "source": "Zacks",
-   "summary": "TAPR hits a new 52-week high as investors seek equity-market gains with downside protection.",
-   "title": "Defined Outcome ETF (TAPR) Hits New 52-Week High"
+   "date": "2026-12-21",
+   "link": "https://www.trefis.com/stock/amzn/articles/636900/can-fed-hikes-stop-the-ai-build-out-none-of-the-last-5-ended-that-way/2026-12-21",
+   "source": "Trefis",
+   "summary": "The Fed raised its rate on December 9 and markets expect another hike in January, but in five build-outs since 1994, rate hikes alone never ended one. Over the last four quarters Amazon, Alphabet, Microsoft and Meta spent $615 billion on building, about $0.91 for every $1 of cash their businesses brought in, and Amazon is already at $1.28. The 2000 build-out ended when builders ran short of their own cash, even as the Fed cut, so the builders' cash matters more than the Fed.",
+   "title": "Can Fed Hikes Stop Amazon's AI Build-Out?"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "8ee2315f93de",
+  "by": "rules",
+  "digest": "f761344476a2",
   "items": [
    {
-    "date": "2026-12-19",
-    "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v",
-    "plain": "Stock markets finished the week higher as artificial intelligence shares bounced back and cybersecurity companies gained attention.",
+    "date": "2026-12-22",
+    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV",
+    "plain": "",
     "source": "Stocktwits",
-    "summary": "Cybersecurity stocks were among the top gainers after BofA highlighted a \u201cgolden age\u201d for cybersecurity.",
+    "summary": "U.S. Senators approved and sent a bipartisan package of artificial intelligence export restrictions to President Donald Trump on Monday.",
     "tag": "good",
-    "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade\u2014 ANT, BB, MSFT, NKE In Focus",
-    "why": "Higher stock values mean the index fund grows."
+    "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally \u2014 NVDA, ANT, DKNG, AMZN, UBER In Focus",
+    "why": ""
    },
    {
-    "date": "2026-12-18",
-    "link": "https://247wallst.com/investing/2026/12/18/140-billion-of-stock-buying-could-be-coming-before-year-end-jpmorgan-says/",
-    "plain": "JPMorgan says large pension funds may need to buy billions of dollars in stocks before the end of the year.",
+    "date": "2026-12-21",
+    "link": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-s-wilson-is-very-bullish-on-s-and-p-500-thinks-bull-market-has-resumed-in-earnest/cNdQVrVRaEj",
+    "plain": "",
+    "source": "Stocktwits",
+    "summary": "Morgan Stanley\u2019s Mike Wilson argues that a sharp rebound from recent lows signals the end of a months-long pullback and sets up an 8,700 S&P 500 target for 2027.",
+    "tag": "neutral",
+    "title": "Morgan Stanley\u2019s Wilson Is \u2018Very\u2019 Bullish On S&P 500, Thinks Bull Market \u2018Has Resumed In Earnest\u2019",
+    "why": ""
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://247wallst.com/personal-finance/2026/12/21/hes-gen-x-and-has-survived-three-market-crashes-so-at-58-he-keeps-his-800000-401k-in-cash-playing-it-safe-costs-him-about-308000-before-he-even-retires/",
+    "plain": "",
     "source": "24/7 Wall St.",
-    "summary": "A brutal quarter has left pension funds and balanced portfolios badly out of balance, and the fix forces them to buy what everyone fears. With a record options expiration and a thin holiday week ahead, the timing could matter more than the size.",
-    "tag": "good",
-    "title": "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says",
-    "why": "Extra buying pushes stock prices up."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://www.barrons.com/articles/consumer-stocks-christmas-tree-sales-holiday-spending-93354417?siteid=yhoof2&yptr=yahoo",
-    "plain": "Christmas tree sellers in New York City report slower sales, which might mean shoppers are spending less money.",
-    "source": "Barrons.com",
-    "summary": "Christmas tree vendors are reporting slower sales in New York City, a potential warning sign for consumer spending.",
+    "summary": "Three crashes taught him to flee the stock market, and moving to cash felt painless because his statement showed no fee, no tax, and no loss. The real bill arrives quietly, and it has nothing to do with red days.",
     "tag": "bad",
-    "title": "Christmas Tree Sales Offer Clues for Consumer Stocks This Holiday Season",
-    "why": "Lower consumer spending hurts company revenues."
+    "title": "He\u2019s Gen X and Has Survived Three Market Crashes, So at 58 He Keeps His $800,000 401(k) in Cash. Playing It Safe Costs Him About $308,000 Before He Even Retires",
+    "why": ""
    },
    {
-    "date": "2026-12-18",
-    "link": "https://www.trefis.com/stock/qqq/articles/635532/1-million-in-qqq-five-years-ago-what-is-it-worth-now-2/2026-12-18",
-    "plain": "A technology index fund beat the S&P 500 over five years, while Congress voted to ban Chinese cars.",
+    "date": "2026-12-21",
+    "link": "https://www.trefis.com/stock/spy/articles/636963/the-s-p-500-rose-1-three-days-straight-after-39-such-runs-since-1950-it-was-up-a-year-late/2026-12-21",
+    "plain": "",
     "source": "Trefis",
-    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-    "tag": "neutral",
-    "title": "QQQ Beat SPY In Five Years Despite 35% Fall",
-    "why": "This is a comparison of past performance and government rules."
+    "summary": "The S&P 500 rose more than 1% three days in a row to the December 18 close, a run it had put together 39 times before since 1950, and this one came after a fall rather than as a Santa rally. Most of those runs, 35 of 39, also began 5% or more below the 52-week high; this one began 11.8% below. A year after the 39 earlier runs, the index was higher 33 times, or 85%, with a median gain of 17.9%, against 75% and 10.6% across all days.",
+    "tag": "mixed",
+    "title": "The S&P 500 Rose 1% Three Days Straight",
+    "why": ""
    },
    {
-    "date": "2026-12-18",
-    "link": "https://247wallst.com/investing/2026/12/18/the-feds-hammack-sees-a-few-more-rate-hikes-in-2027/",
-    "plain": "A Federal Reserve official hinted at more interest rate increases in the future.",
-    "source": "24/7 Wall St.",
-    "summary": "Stocks staged a blowout rally on the very day a Fed official signaled the tightening isn't over. With Treasury yields now beating what the S&P 500 earns, SPY buyers face a question about what they're actually paying for.",
+    "date": "2026-12-21",
+    "link": "https://www.trefis.com/stock/spy/articles/636957/santa-skipped-the-s-p-500-3-years-running-stocks-rose-the-next-year-after-12-of-17-misses/2026-12-21",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "The S&P 500 fell in the year-end Santa window in 2023, 2024 and 2025, the first three misses in a row since 1950. A miss barely moved the odds: after 17 misses with a full next year, stocks rose in 12, or 71%, against 42 of 57 years, or 74%, after a rally. The window moves a $1 million stock portfolio about $16,750 in a typical year, while the year after moves it about $143,100.",
     "tag": "bad",
-    "title": "The Fed\u2019s Hammack Sees \u201ca Few More\u201d Rate Hikes in 2027",
-    "why": "Higher rates make safe bonds more attractive than stocks."
+    "title": "Santa Skipped The S&P 500 Three Years Running",
+    "why": ""
    },
    {
-    "date": "2026-12-18",
-    "link": "https://finance.yahoo.com/markets/options/articles/defined-outcome-etf-tapr-hits-163400554.html",
-    "plain": "A specific investment fund reached a new high price as people looked for market gains with protection against losses.",
-    "source": "Zacks",
-    "summary": "TAPR hits a new 52-week high as investors seek equity-market gains with downside protection.",
-    "tag": "neutral",
-    "title": "Defined Outcome ETF (TAPR) Hits New 52-Week High",
-    "why": "It describes the milestone of a different financial product."
+    "date": "2026-12-21",
+    "link": "https://www.trefis.com/stock/amzn/articles/636900/can-fed-hikes-stop-the-ai-build-out-none-of-the-last-5-ended-that-way/2026-12-21",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "The Fed raised its rate on December 9 and markets expect another hike in January, but in five build-outs since 1994, rate hikes alone never ended one. Over the last four quarters Amazon, Alphabet, Microsoft and Meta spent $615 billion on building, about $0.91 for every $1 of cash their businesses brought in, and Amazon is already at $1.28. The 2000 build-out ended when builders ran short of their own cash, even as the Fed cut, so the builders' cash matters more than the Fed.",
+    "tag": "good",
+    "title": "Can Fed Hikes Stop Amazon's AI Build-Out?",
+    "why": ""
    }
   ],
-  "overview": "Recent news covers market rebounds, holiday spending clues, and predictions about interest rates affecting the stock market."
+  "overview": null
  },
- "news_fetched": "2026-12-19",
+ "news_fetched": "2026-12-22",
  "profile": {
   "expense_ratio": 0.0945,
   "fund_assets": 783604776960.0,
   "high_52w": 781.62,
   "long_name": "State Street SPDR S&P 500 ETF Trust",
   "low_52w": 629.28,
-  "pe": 22.065958,
+  "pe": 22.190031,
   "quote_type": "ETF",
   "summary": "The trust seeks to achieve its investment objective by holding a portfolio of the common stocks that are included in the index (the \u201cPortfolio\u201d), with the weight of each stock in the Portfolio substantially corresponding to the weight of such stock in the index."
  }

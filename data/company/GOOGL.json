@@ -65,128 +65,128 @@
  },
  "news": [
   {
-   "date": "2026-12-18",
-   "link": "https://www.fool.com/investing/2026/12/18/where-will-constellation-energy-stock-be-in-5-years-these-3-nuclear-deals-hold-the-answer/",
+   "date": "2026-12-22",
+   "link": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/",
    "source": "Motley Fool",
-   "summary": "Constellation Energy has gotten caught up in the AI trade, but these AI deals haven't actually kicked in just yet.",
-   "title": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer."
+   "summary": "The search giant's new AI model makes Gemini a more compelling choice for businesses, but its spending plans are still a concern.",
+   "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/hedge-funds-5-favorite-stocks-223739156.html",
-   "source": "Insider Monkey",
-   "summary": "Chris Hohn\u2019s TCI Fund Management generated $18.9 billion in profits for investors in 2025, according to Institutional Investor, and The Wall Street Journal reported that made it the most profitable hedge-fund firm of the year. Hohn\u2019s main fund rose 27.8%, and Hohn himself earned $4.9 billion, a new record for an individual on Institutional Investor\u2018s [\u2026]",
-   "title": "Hedge Funds\u2019 5 Favorite Stocks Right Now"
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/primoris-services-prim-stock-looks-001303704.html",
+   "source": "Simply Wall St.",
+   "summary": "Primoris Services has seen sharp swings in recent years, and the current share price now raises a clear question for investors who care most about cash flows. After such a volatile run, the issue is whether the cash the business can generate over time lines up with where the stock trades today. Over the past 5 years the stock has gained 215.8%, which puts a lot of weight on whether the underlying cash generation can support that kind of value creation. Primoris Services has been linked to...",
+   "title": "Primoris Services (PRIM) Stock Looks Reasonable Despite A 44% Cash Flow Gap"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.barrons.com/articles/berkshire-hathaway-stock-lennar-2d4df87b?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "Berkshire Hathaway holds a 12% stake in Lennar worth about $1.9 billion, which has lost value since Berkshire accumulated it at higher prices.",
-   "title": "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next."
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://www.barrons.com/articles/the-bond-market-will-send-you-the-bill-3e07eb1f?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "Readers weigh in on the outlook for 2027, Jensen Huang\u2019s future with Nvidia, and the case for animal testing vs. new approach methodologies.",
-   "title": "The Bond Market Will Send You the Bill"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/",
+   "date": "2026-12-21",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/",
    "source": "Motley Fool",
-   "summary": "Apple shares climbed as investors weighed how the memory supply deal could shape costs and margins, today, Dec. 18, 2026.",
-   "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement"
+   "summary": "Alphabet's rally ties to fresh AI momentum as investors watch whether cloud demand keeps pace, today, Dec. 21, 2026.",
+   "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.barrons.com/articles/tesla-stock-price-cybercab-crash-2a544026?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "A Tesla Cybercab recently crashed into a road barrier in Austin, Texas. Investors need to be ready to evaluate those types of incidents.",
-   "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue"
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/markets/article/oracle-stock-extends-gains-as-ai-trade-rebounds-143718155.html",
+   "source": "Yahoo Finance",
+   "summary": "Oracle stock jumped as the artificial intelligence trade rose.",
+   "title": "Oracle stock rises on AI trade optimism, US government data initiative"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html",
+   "source": "Yahoo Finance",
+   "summary": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 models.",
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/video/why-berkshire-is-betting-on-deltas-premium-airline-model-213512624.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Berkshire Hathaway (BRK-B, BRK-A) is doubling down on Delta Air Lines (DAL), with its second-biggest stock purchase this year bringing its stake in the airline above 10%.\n\nYahoo Finance Senior Business Reporter Brooke DiPalma and Senior Autos Reporter Pras Subramanian break down Berkshire's latest portfolio move and why it makes sense.",
+   "title": "Why Berkshire is betting on Delta\u2019s premium-airline model"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "a79726bb664f",
+  "digest": "041e3b3c66a6",
   "items": [
    {
-    "date": "2026-12-18",
-    "link": "https://www.fool.com/investing/2026/12/18/where-will-constellation-energy-stock-be-in-5-years-these-3-nuclear-deals-hold-the-answer/",
-    "plain": "Constellation Energy is linked to artificial intelligence deals, but those deals have not started yet.",
+    "date": "2026-12-22",
+    "link": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/",
+    "plain": "Google made a new artificial intelligence model that matches a rival at a lower cost, though high spending worries some.",
     "source": "Motley Fool",
-    "summary": "Constellation Energy has gotten caught up in the AI trade, but these AI deals haven't actually kicked in just yet.",
-    "tag": "neutral",
-    "title": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
-    "why": "No direct impact on Alphabet's business operations."
+    "summary": "The search giant's new AI model makes Gemini a more compelling choice for businesses, but its spending plans are still a concern.",
+    "tag": "mixed",
+    "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
+    "why": "Lower costs help business, but high spending worries people."
    },
    {
-    "date": "2026-12-18",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/hedge-funds-5-favorite-stocks-223739156.html",
-    "plain": "A hedge fund called TCI Fund Management made record profits for its investors in 2025.",
-    "source": "Insider Monkey",
-    "summary": "Chris Hohn\u2019s TCI Fund Management generated $18.9 billion in profits for investors in 2025, according to Institutional Investor, and The Wall Street Journal reported that made it the most profitable hedge-fund firm of the year. Hohn\u2019s main fund rose 27.8%, and Hohn himself earned $4.9 billion, a new record for an individual on Institutional Investor\u2018s [\u2026]",
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/primoris-services-prim-stock-looks-001303704.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "Primoris Services has seen sharp swings in recent years, and the current share price now raises a clear question for investors who care most about cash flows. After such a volatile run, the issue is whether the cash the business can generate over time lines up with where the stock trades today. Over the past 5 years the stock has gained 215.8%, which puts a lot of weight on whether the underlying cash generation can support that kind of value creation. Primoris Services has been linked to...",
     "tag": "neutral",
-    "title": "Hedge Funds\u2019 5 Favorite Stocks Right Now",
-    "why": "Reports on a different company's financial profits."
+    "title": "Primoris Services (PRIM) Stock Looks Reasonable Despite A 44% Cash Flow Gap",
+    "why": ""
    },
    {
-    "date": "2026-12-18",
-    "link": "https://www.barrons.com/articles/berkshire-hathaway-stock-lennar-2d4df87b?siteid=yhoof2&yptr=yahoo",
-    "plain": "Berkshire Hathaway holds a stake in a home building company that has lost value.",
-    "source": "Barrons.com",
-    "summary": "Berkshire Hathaway holds a 12% stake in Lennar worth about $1.9 billion, which has lost value since Berkshire accumulated it at higher prices.",
-    "tag": "neutral",
-    "title": "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.",
-    "why": "Focuses entirely on Berkshire Hathaway and Lennar."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://www.barrons.com/articles/the-bond-market-will-send-you-the-bill-3e07eb1f?siteid=yhoof2&yptr=yahoo",
-    "plain": "Readers shared their thoughts on the bond market, Nvidia leadership, and animal testing.",
-    "source": "Barrons.com",
-    "summary": "Readers weigh in on the outlook for 2027, Jensen Huang\u2019s future with Nvidia, and the case for animal testing vs. new approach methodologies.",
-    "tag": "neutral",
-    "title": "The Bond Market Will Send You the Bill",
-    "why": "Discusses general reader opinions on unrelated topics."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/",
-    "plain": "Apple shares went up after a supply agreement involving memory chips.",
+    "date": "2026-12-21",
+    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/",
+    "plain": "Google's parent company rose because people praised its new Gemini Helium artificial intelligence model.",
     "source": "Motley Fool",
-    "summary": "Apple shares climbed as investors weighed how the memory supply deal could shape costs and margins, today, Dec. 18, 2026.",
-    "tag": "neutral",
-    "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
-    "why": "About Apple and Micron, not Alphabet."
+    "summary": "Alphabet's rally ties to fresh AI momentum as investors watch whether cloud demand keeps pace, today, Dec. 21, 2026.",
+    "tag": "good",
+    "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
+    "why": "Praise for new products helps business growth."
    },
    {
-    "date": "2026-12-18",
-    "link": "https://www.barrons.com/articles/tesla-stock-price-cybercab-crash-2a544026?siteid=yhoof2&yptr=yahoo",
-    "plain": "A Tesla robotaxi crashed into a road barrier in Texas.",
-    "source": "Barrons.com",
-    "summary": "A Tesla Cybercab recently crashed into a road barrier in Austin, Texas. Investors need to be ready to evaluate those types of incidents.",
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/markets/article/oracle-stock-extends-gains-as-ai-trade-rebounds-143718155.html",
+    "plain": "",
+    "source": "Yahoo Finance",
+    "summary": "Oracle stock jumped as the artificial intelligence trade rose.",
+    "tag": "good",
+    "title": "Oracle stock rises on AI trade optimism, US government data initiative",
+    "why": ""
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html",
+    "plain": "",
+    "source": "Yahoo Finance",
+    "summary": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 models.",
+    "tag": "good",
+    "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+    "why": ""
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/video/why-berkshire-is-betting-on-deltas-premium-airline-model-213512624.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Berkshire Hathaway (BRK-B, BRK-A) is doubling down on Delta Air Lines (DAL), with its second-biggest stock purchase this year bringing its stake in the airline above 10%.\n\nYahoo Finance Senior Business Reporter Brooke DiPalma and Senior Autos Reporter Pras Subramanian break down Berkshire's latest portfolio move and why it makes sense.",
     "tag": "neutral",
-    "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
-    "why": "Concerns Tesla, not Alphabet."
+    "title": "Why Berkshire is betting on Delta\u2019s premium-airline model",
+    "why": ""
    }
   ],
-  "overview": "Recent news mentions unrelated market topics, other companies, and hedge funds without sharing direct business updates about Alphabet."
+  "overview": "Recent news focuses on Google building new artificial intelligence models at lower costs, though spending plans remain a concern."
  },
- "news_fetched": "2026-12-19",
+ "news_fetched": "2026-12-22",
  "profile": {
   "beta": 1.197,
   "city": "Mountain View",
   "country": "United States",
   "employees": 204757.0,
-  "forward_pe": 18.334946,
+  "forward_pe": 18.843529,
   "high_52w": 408.61,
   "industry": "Internet Content & Information",
   "long_name": "Alphabet Inc.",
   "low_52w": 259.0,
-  "market_cap": 3472931946496.0,
-  "pe": 14.751436,
+  "market_cap": 3567226978304.0,
+  "pe": 15.010864,
   "profit_margin": 0.50031,
   "quote_type": "EQUITY",
   "revenue": 471097999360.0,

@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-19",
-   "link": "https://www.thestreet.com/latest-news/goldman-sachs-7-dollar-catch-2027-oil-price-targets",
-   "source": "TheStreet",
-   "summary": "One hidden shipping cost rattles the crude forecast.",
-   "title": "Goldman Sachs warns 2027 oil prices face stubborn $7 gap"
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-sees-20-profit-155401533.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- Goldman Sachs expects global automotive operating profits to rise 20% in 2027, even as the industry continues to face structural oversupply, according to a new research note.",
+   "title": "Goldman Sachs Sees 20% Profit Rise for Global Auto Stocks in 2027"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-group-gs-using-221019268.html",
-   "source": "Simply Wall St.",
-   "summary": "Goldman Sachs Group (NYSE:GS) is working with Apollo on a new financing structure that uses Nvidia GPUs as collateral for AI borrowers. Nvidia is involved in the risk tranching of these GPU backed loans, sharing exposure across different layers of the capital structure. The arrangement is linked to Anthropic's plan to raise sizable debt funding to support large scale Nvidia chip purchases for AI workloads. The Goldman Sachs and Apollo GPU collateral deal is important, but investors need to...",
-   "title": "How Is Goldman Sachs Group (GS) Using GPU Backed Loans To Fund AI Growth?"
+   "date": "2026-12-21",
+   "link": "https://247wallst.com/investing/2026/12/21/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell-2/",
+   "source": "24/7 Wall St.",
+   "summary": "The Dow just snapped back from erasing its yearly gains, but the rebound leaned on tech while the Fed and the bond market pulled in opposite directions. Two Dow heavyweights and one inflation report could decide what happens next.",
+   "title": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-buy-2027-201927369.html",
-   "source": "TipRanks",
-   "summary": "Goldman Sachs (GS) has picked Delta Air Lines (DAL), Allegiant Travel (ALGT), and United Airlines (UAL) as its top airline stocks for 2027. The bank expects lower fuel prices and easing costs to help airlines improve profits next year. Why Goldman Is Bullish Goldman estimates that higher jet fuel prices following the start of the Iran war will cause airline industry profits to fall 40% year-over-year in 2026. Still, airlines have managed to handle higher fuel costs better than expected. They hav",
-   "title": "3 Airline Stocks to Buy for 2027, According to Goldman Sachs"
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investec-deal-broaden-bcs-uk-135300834.html",
+   "source": "Zacks",
+   "summary": "Barclays is buying Investec's UK broking and equities franchise, adding clients and expanding research coverage. The deal may lift fees with little capital use.",
+   "title": "Will Investec Deal Broaden BCS' UK Investment Banking Capabilities?"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-expands-spacex-stock-170422037.html",
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-names-top-3-113359326.html",
    "source": "GuruFocus.com",
-   "summary": "The billionaire and his space exploration company plan to distribute additional shares as more families activate eligible investment accounts.",
-   "title": "Elon Musk Expands SpaceX Stock Giveaway for American Children"
+   "summary": "A challenging year could set up an unexpected recovery.",
+   "title": "Goldman Sachs Names Its Top 3 Airline Stocks for 2027"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://finance.yahoo.com/video/central-banks-end-2026-treading-163029601.html",
-   "source": "Bloomberg",
-   "summary": "Central banks around the world are heading into 2027 with a more difficult balancing act   how to contain stubborn inflation without inflicting unnecessary damage on their economies.\nRobert Kaplan, Vice Chairman at Goldman Sachs discusses the December Fed rate decision and outlook for inflation going into the new year.",
-   "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up"
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/personal-finance/banking/article/best-cd-rates-today-monday-december-21-2026-earn-470-apy-110000509.html",
+   "source": "Yahoo Personal Finance",
+   "summary": "Today, Monday, December 21, 2026, the highest CD rate among our verified partners is 4.70%, offered by Marcus by Goldman Sachs on its 18-month CD.",
+   "title": "Best CD rates today, Monday, December 21, 2026: Earn 4.70% APY"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/exclusive-jpmorgan-trumps-goldman-sachs-for-top-deal-fee-2PwNao810GSmd3smbch9?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "I wrote a story earlier this week reporting that Goldman Sachs was in line to score one of the biggest deal fees ever.",
-   "title": "Exclusive: JPMorgan Trumps Goldman Sachs for Top Deal Fee"
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/energy/articles/goldman-sachs-sees-upside-risk-104500011.html",
+   "source": "Oilprice.com",
+   "summary": "Goldman Sachs sees upside risks for oil prices as traders underestimate the potential for prolonged supply disruptions from the Iran war.",
+   "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c3837faba6d6",
+  "digest": "0e415d8e88d6",
   "items": [
    {
-    "date": "2026-12-19",
-    "link": "https://www.thestreet.com/latest-news/goldman-sachs-7-dollar-catch-2027-oil-price-targets",
-    "plain": "Goldman Sachs warns that a shipping cost gap will impact oil prices in the year 2027.",
-    "source": "TheStreet",
-    "summary": "One hidden shipping cost rattles the crude forecast.",
-    "tag": "neutral",
-    "title": "Goldman Sachs warns 2027 oil prices face stubborn $7 gap",
-    "why": "It is an oil price forecast without direct business impact."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-group-gs-using-221019268.html",
-    "plain": "Goldman Sachs is using computer chips as security to help fund artificial intelligence growth.",
-    "source": "Simply Wall St.",
-    "summary": "Goldman Sachs Group (NYSE:GS) is working with Apollo on a new financing structure that uses Nvidia GPUs as collateral for AI borrowers. Nvidia is involved in the risk tranching of these GPU backed loans, sharing exposure across different layers of the capital structure. The arrangement is linked to Anthropic's plan to raise sizable debt funding to support large scale Nvidia chip purchases for AI workloads. The Goldman Sachs and Apollo GPU collateral deal is important, but investors need to...",
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-sees-20-profit-155401533.html",
+    "plain": "Goldman Sachs predicts that global car companies will see their profits increase by twenty percent in the year 2027.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- Goldman Sachs expects global automotive operating profits to rise 20% in 2027, even as the industry continues to face structural oversupply, according to a new research note.",
     "tag": "good",
-    "title": "How Is Goldman Sachs Group (GS) Using GPU Backed Loans To Fund AI Growth?",
-    "why": "New financing deals create business opportunities in the technology sector."
+    "title": "Goldman Sachs Sees 20% Profit Rise for Global Auto Stocks in 2027",
+    "why": "Positive research reports can help attract clients to the bank."
    },
    {
-    "date": "2026-12-18",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-buy-2027-201927369.html",
-    "plain": "Goldman Sachs chose three airline stocks as top picks because lower fuel costs should help airline profits.",
-    "source": "TipRanks",
-    "summary": "Goldman Sachs (GS) has picked Delta Air Lines (DAL), Allegiant Travel (ALGT), and United Airlines (UAL) as its top airline stocks for 2027. The bank expects lower fuel prices and easing costs to help airlines improve profits next year. Why Goldman Is Bullish Goldman estimates that higher jet fuel prices following the start of the Iran war will cause airline industry profits to fall 40% year-over-year in 2026. Still, airlines have managed to handle higher fuel costs better than expected. They hav",
+    "date": "2026-12-21",
+    "link": "https://247wallst.com/investing/2026/12/21/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell-2/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "The Dow just snapped back from erasing its yearly gains, but the rebound leaned on tech while the Fed and the bond market pulled in opposite directions. Two Dow heavyweights and one inflation report could decide what happens next.",
     "tag": "neutral",
-    "title": "3 Airline Stocks to Buy for 2027, According to Goldman Sachs",
-    "why": "Picking stocks for others reflects research views rather than direct revenue."
+    "title": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell",
+    "why": ""
    },
    {
-    "date": "2026-12-18",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-expands-spacex-stock-170422037.html",
-    "plain": "Elon Musk and his space company are giving away shares as families open investment accounts.",
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/investec-deal-broaden-bcs-uk-135300834.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Barclays is buying Investec's UK broking and equities franchise, adding clients and expanding research coverage. The deal may lift fees with little capital use.",
+    "tag": "neutral",
+    "title": "Will Investec Deal Broaden BCS' UK Investment Banking Capabilities?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-names-top-3-113359326.html",
+    "plain": "",
     "source": "GuruFocus.com",
-    "summary": "The billionaire and his space exploration company plan to distribute additional shares as more families activate eligible investment accounts.",
+    "summary": "A challenging year could set up an unexpected recovery.",
     "tag": "neutral",
-    "title": "Elon Musk Expands SpaceX Stock Giveaway for American Children",
-    "why": "This is about a different company and does not involve Goldman Sachs."
+    "title": "Goldman Sachs Names Its Top 3 Airline Stocks for 2027",
+    "why": ""
    },
    {
-    "date": "2026-12-18",
-    "link": "https://finance.yahoo.com/video/central-banks-end-2026-treading-163029601.html",
-    "plain": "A Goldman Sachs leader discussed how central banks are trying to control rising prices without hurting the economy.",
-    "source": "Bloomberg",
-    "summary": "Central banks around the world are heading into 2027 with a more difficult balancing act   how to contain stubborn inflation without inflicting unnecessary damage on their economies.\nRobert Kaplan, Vice Chairman at Goldman Sachs discusses the December Fed rate decision and outlook for inflation going into the new year.",
-    "tag": "neutral",
-    "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
-    "why": "Executive commentary provides economic insights without changing business operations."
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/personal-finance/banking/article/best-cd-rates-today-monday-december-21-2026-earn-470-apy-110000509.html",
+    "plain": "Marcus by Goldman Sachs offered a high annual percentage yield of 4.70 percent on an eighteen-month certificate of deposit.",
+    "source": "Yahoo Personal Finance",
+    "summary": "Today, Monday, December 21, 2026, the highest CD rate among our verified partners is 4.70%, offered by Marcus by Goldman Sachs on its 18-month CD.",
+    "tag": "good",
+    "title": "Best CD rates today, Monday, December 21, 2026: Earn 4.70% APY",
+    "why": "High interest rates help attract more customer savings deposits."
    },
    {
-    "date": "2026-12-18",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/exclusive-jpmorgan-trumps-goldman-sachs-for-top-deal-fee-2PwNao810GSmd3smbch9?siteid=yhoof2&yptr=yahoo",
-    "plain": "A competitor earned a higher deal fee than Goldman Sachs for a major business transaction.",
-    "source": "The Wall Street Journal",
-    "summary": "I wrote a story earlier this week reporting that Goldman Sachs was in line to score one of the biggest deal fees ever.",
-    "tag": "bad",
-    "title": "Exclusive: JPMorgan Trumps Goldman Sachs for Top Deal Fee",
-    "why": "Losing out on top fees means lower revenue from deals."
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/energy/articles/goldman-sachs-sees-upside-risk-104500011.html",
+    "plain": "Goldman Sachs warns that oil prices could rise because traders are underestimating supply problems from the war involving Iran.",
+    "source": "Oilprice.com",
+    "summary": "Goldman Sachs sees upside risks for oil prices as traders underestimate the potential for prolonged supply disruptions from the Iran war.",
+    "tag": "neutral",
+    "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
+    "why": "This is a market prediction that does not directly impact bank operations."
    }
   ],
-  "overview": "Goldman Sachs is navigating fluctuating energy forecasts, financing artificial intelligence hardware, and discussing economic risks with central banks."
+  "overview": "Goldman Sachs published industry predictions for cars, airlines, and oil, while continuing to offer high interest rates on savings accounts through Marcus."
  },
- "news_fetched": "2026-12-19",
+ "news_fetched": "2026-12-22",
  "profile": {
   "beta": 1.285,
   "city": "New York",
   "country": "United States",
   "employees": 47500.0,
-  "forward_pe": 11.093513,
+  "forward_pe": 11.063586,
   "high_52w": 1153.99,
   "industry": "Capital Markets",
   "long_name": "The Goldman Sachs Group, Inc.",
   "low_52w": 770.09,
-  "market_cap": 237358596096.0,
-  "pe": 11.832063,
+  "market_cap": 236718276608.0,
+  "pe": 11.800143,
   "profit_margin": 0.31208,
   "quote_type": "EQUITY",
   "revenue": 71036002304.0,

@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-19",
-   "link": "https://www.barrons.com/articles/nvidia-stock-recovery-uphill-battle-0104c8a4?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "Stocks hit by scandals can take almost a year to claw back losses.",
-   "title": "Nvidia Stock\u2019s Recovery Is an Uphill Battle"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://finance.yahoo.com/small-business/articles/walmart-actually-cheaper-target-groceries-180940222.html",
-   "source": "The Penny Hoarder",
-   "summary": "You\u2019ve probably shopped at both, but is Walmart or Target cheaper for groceries? Walmart is generally cheaper when it comes to staples like bread, peanut butter and canned goods and household items like laundry detergent. However, there are some key differences to consider before deciding where to do your regular shopping. The Penny Hoarder shopped\u2026 This was originally published on The Penny Hoarder, a personal finance website that empowers millions of readers nationwide to make smart decisions",
-   "title": "We Priced 27 Groceries at Walmart vs. Target \u2014 Here\u2019s Where Target Won"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-extends-same-day-151124301.html",
-   "source": "Simply Wall St.",
-   "summary": "Target (NYSE:TGT) is extending same-day delivery via its Shipt unit through Christmas Eve to reach last-minute holiday shoppers. The Shipt service expansion focuses on rapid fulfillment for gifts, d\u00e9cor, and essentials ordered in the final days before December 24, 2026. By leaning on Shipt\u2019s network of independent shoppers, Target is emphasizing convenience for customers who prefer to avoid in-store holiday crowds. Target\u2019s push for same-day delivery via Shipt through Christmas Eve is only...",
-   "title": "Target (TGT) Extends Same Day Delivery Through Christmas Eve With Shipt"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://www.trefis.com/stock/tgt/articles/636259/should-you-buy-cheap-target-stock-at-this-price/2026-12-18",
+   "date": "2026-12-21",
+   "link": "https://www.trefis.com/stock/has/articles/636960/toy-prices-jumped-8-7-the-most-since-1981-hasbro-is-up-37-mattel-down-30/2026-12-21",
    "source": "Trefis",
-   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "title": "Should You Buy Cheap Target Stock At This Price?"
+   "summary": "Toy prices rose 8.7% in the 12 months to November 2026, the most since February 1981, after falling every year from 1997 to 2020. Toys are only 0.29% of the household bill, so the rise barely dents a family budget, but it split the two big American toy makers: Hasbro, which mostly sells Magic cards, rose 37% in the year to December 18, while Mattel, which sells only toys, fell 30.",
+   "title": "Toy Prices Jumped 8.7% And Hasbro Rose 37%"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://wwd.com/sourcing-journal/industry-news/senate-democrat-calls-amazon-walmart-nike-gap-inc-tariff-refunds-consumers-1239504873/",
-   "source": "Sourcing Journal",
-   "summary": "The executives of the 11 American corporations that received the biggest tariff refunds this year received letters calling for a public commitment that tariff refunds would benefit consumers, not C-suite bonuses.",
-   "title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Refund Tariffs to Consumers"
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-leave-out-rivals-225305949.html",
+   "source": "Yahoo Finance",
+   "summary": "Amazon announced Monday that US users of the viral personal AI assistant Instinct can now get product recommendations from Amazon's Alexa for Shopping.",
+   "title": "Amazon opens up to outside AI shopping agents \u2014 as long as they leave out rivals"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.marketbeat.com/articles/rezolve-ai-is-buying-time-but-can-its-stock-shake-off-the-short-sellers/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "source": "MarketBeat",
-   "summary": "Rezolve AI targets positive adjusted EBITDA by June 2027, aided by extended debt maturities, cost cuts, client growth, and a bullish Wall Street outlook amid high short interest.",
-   "title": "Rezolve AI Is Buying Time, But Can Its Stock Shake Off the Short Sellers?"
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-trees-raised-fy26-guidance-162500064.html",
+   "source": "Zacks",
+   "summary": "DLTR raises its fiscal 2026 earnings outlook as rising customer traffic, multi-price initiatives and stronger store execution fuel growth momentum.",
+   "title": "Is Dollar Tree's Raised FY26 Guidance Signaling Stronger Growth?"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-raises-fiscal-2027-outlook-153000974.html",
+   "source": "Zacks",
+   "summary": "Walmart raises its fiscal 2027 sales, operating income and earnings outlook as digital gains support profitability. Can rising costs and timing effects limit momentum?",
+   "title": "Walmart Raises Fiscal 2027 Outlook: Can Profit Growth Outpace Sales?"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/buy-walmart-digital-growth-despite-152500950.html",
+   "source": "Zacks",
+   "summary": "Walmart's digital growth and expanding fee businesses support its outlook, but premium valuation, rising costs and weaker free cash flow complicate the buy case.",
+   "title": "Should You Buy Walmart for Digital Growth Despite Its Premium Price?"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-gains-12-8-3-152200227.html",
+   "source": "Zacks",
+   "summary": "Walmart's 12.8% stock rally highlights digital growth, improving e-commerce profitability and expanding fee businesses. Can momentum overcome valuation and cost pressures?",
+   "title": "Walmart Gains 12.8% in 3 Months: Can Digital Momentum Keep It Going?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "6d56944b35cc",
+  "digest": "72a40da96ae4",
   "items": [
    {
-    "date": "2026-12-19",
-    "link": "https://www.barrons.com/articles/nvidia-stock-recovery-uphill-battle-0104c8a4?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "Barrons.com",
-    "summary": "Stocks hit by scandals can take almost a year to claw back losses.",
-    "tag": "neutral",
-    "title": "Nvidia Stock\u2019s Recovery Is an Uphill Battle",
-    "why": ""
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://finance.yahoo.com/small-business/articles/walmart-actually-cheaper-target-groceries-180940222.html",
-    "plain": "A comparison showed that Walmart is generally cheaper for basic groceries and household items than Target.",
-    "source": "The Penny Hoarder",
-    "summary": "You\u2019ve probably shopped at both, but is Walmart or Target cheaper for groceries? Walmart is generally cheaper when it comes to staples like bread, peanut butter and canned goods and household items like laundry detergent. However, there are some key differences to consider before deciding where to do your regular shopping. The Penny Hoarder shopped\u2026 This was originally published on The Penny Hoarder, a personal finance website that empowers millions of readers nationwide to make smart decisions",
-    "tag": "bad",
-    "title": "We Priced 27 Groceries at Walmart vs. Target \u2014 Here\u2019s Where Target Won",
-    "why": "Customers may choose rivals for cheaper everyday items."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-extends-same-day-151124301.html",
-    "plain": "Target is keeping its Shipt same-day delivery service going through Christmas Eve to help last-minute holiday shoppers.",
-    "source": "Simply Wall St.",
-    "summary": "Target (NYSE:TGT) is extending same-day delivery via its Shipt unit through Christmas Eve to reach last-minute holiday shoppers. The Shipt service expansion focuses on rapid fulfillment for gifts, d\u00e9cor, and essentials ordered in the final days before December 24, 2026. By leaning on Shipt\u2019s network of independent shoppers, Target is emphasizing convenience for customers who prefer to avoid in-store holiday crowds. Target\u2019s push for same-day delivery via Shipt through Christmas Eve is only...",
-    "tag": "good",
-    "title": "Target (TGT) Extends Same Day Delivery Through Christmas Eve With Shipt",
-    "why": "It helps make shopping easier for holiday buyers."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://www.trefis.com/stock/tgt/articles/636259/should-you-buy-cheap-target-stock-at-this-price/2026-12-18",
-    "plain": "",
+    "date": "2026-12-21",
+    "link": "https://www.trefis.com/stock/has/articles/636960/toy-prices-jumped-8-7-the-most-since-1981-hasbro-is-up-37-mattel-down-30/2026-12-21",
+    "plain": "Toy prices went up 8.7 percent in the year leading to November 2026, marking the largest increase since February 1981.",
     "source": "Trefis",
-    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+    "summary": "Toy prices rose 8.7% in the 12 months to November 2026, the most since February 1981, after falling every year from 1997 to 2020. Toys are only 0.29% of the household bill, so the rise barely dents a family budget, but it split the two big American toy makers: Hasbro, which mostly sells Magic cards, rose 37% in the year to December 18, while Mattel, which sells only toys, fell 30.",
     "tag": "neutral",
-    "title": "Should You Buy Cheap Target Stock At This Price?",
-    "why": ""
+    "title": "Toy Prices Jumped 8.7% And Hasbro Rose 37%",
+    "why": "It shows broader market price shifts affecting toy makers."
    },
    {
-    "date": "2026-12-18",
-    "link": "https://wwd.com/sourcing-journal/industry-news/senate-democrat-calls-amazon-walmart-nike-gap-inc-tariff-refunds-consumers-1239504873/",
-    "plain": "",
-    "source": "Sourcing Journal",
-    "summary": "The executives of the 11 American corporations that received the biggest tariff refunds this year received letters calling for a public commitment that tariff refunds would benefit consumers, not C-suite bonuses.",
-    "tag": "bad",
-    "title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Refund Tariffs to Consumers",
-    "why": ""
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-leave-out-rivals-225305949.html",
+    "plain": "Amazon allowed external artificial intelligence shopping assistants to connect with its shopping system.",
+    "source": "Yahoo Finance",
+    "summary": "Amazon announced Monday that US users of the viral personal AI assistant Instinct can now get product recommendations from Amazon's Alexa for Shopping.",
+    "tag": "neutral",
+    "title": "Amazon opens up to outside AI shopping agents \u2014 as long as they leave out rivals",
+    "why": "It changes how customers interact with online shopping technology."
    },
    {
-    "date": "2026-12-18",
-    "link": "https://www.marketbeat.com/articles/rezolve-ai-is-buying-time-but-can-its-stock-shake-off-the-short-sellers/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "",
-    "source": "MarketBeat",
-    "summary": "Rezolve AI targets positive adjusted EBITDA by June 2027, aided by extended debt maturities, cost cuts, client growth, and a bullish Wall Street outlook amid high short interest.",
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-trees-raised-fy26-guidance-162500064.html",
+    "plain": "Dollar Tree increased its full year financial forecast due to more customer visits and better store performance.",
+    "source": "Zacks",
+    "summary": "DLTR raises its fiscal 2026 earnings outlook as rising customer traffic, multi-price initiatives and stronger store execution fuel growth momentum.",
     "tag": "neutral",
-    "title": "Rezolve AI Is Buying Time, But Can Its Stock Shake Off the Short Sellers?",
-    "why": ""
+    "title": "Is Dollar Tree's Raised FY26 Guidance Signaling Stronger Growth?",
+    "why": "This news focuses entirely on a direct market competitor."
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-raises-fiscal-2027-outlook-153000974.html",
+    "plain": "Walmart raised its sales and profit outlook for fiscal year 2027 because of growth in its digital business.",
+    "source": "Zacks",
+    "summary": "Walmart raises its fiscal 2027 sales, operating income and earnings outlook as digital gains support profitability. Can rising costs and timing effects limit momentum?",
+    "tag": "neutral",
+    "title": "Walmart Raises Fiscal 2027 Outlook: Can Profit Growth Outpace Sales?",
+    "why": "This describes the business performance of a major retail rival."
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/buy-walmart-digital-growth-despite-152500950.html",
+    "plain": "Analyses questioned whether Walmart is a good purchase given its high valuation and rising costs alongside digital growth.",
+    "source": "Zacks",
+    "summary": "Walmart's digital growth and expanding fee businesses support its outlook, but premium valuation, rising costs and weaker free cash flow complicate the buy case.",
+    "tag": "neutral",
+    "title": "Should You Buy Walmart for Digital Growth Despite Its Premium Price?",
+    "why": "It discusses the stock valuation of a competing retailer."
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-gains-12-8-3-152200227.html",
+    "plain": "Walmart saw its stock rise over three months driven by strong digital growth and better online store profits.",
+    "source": "Zacks",
+    "summary": "Walmart's 12.8% stock rally highlights digital growth, improving e-commerce profitability and expanding fee businesses. Can momentum overcome valuation and cost pressures?",
+    "tag": "neutral",
+    "title": "Walmart Gains 12.8% in 3 Months: Can Digital Momentum Keep It Going?",
+    "why": "It covers share price movements and online sales for a competitor."
    }
   ],
-  "overview": "Recent news highlights Target competing with Walmart on grocery prices and extending delivery services for holiday shoppers."
+  "overview": "Recent news covers broader retail and toy market shifts as competitors like Walmart and Dollar Tree raise their outlooks."
  },
- "news_fetched": "2026-12-19",
+ "news_fetched": "2026-12-22",
  "profile": {
   "beta": 0.883,
   "city": "Minneapolis",
   "country": "United States",
   "employees": 400000.0,
-  "forward_pe": 17.08062,
+  "forward_pe": 16.29841,
   "high_52w": 180.86,
   "industry": "Discount Stores",
   "long_name": "Target Corporation",
   "low_52w": 93.77,
-  "market_cap": 75530969088.0,
-  "pe": 15.504646,
+  "market_cap": 72072019968.0,
+  "pe": 14.79461,
   "profit_margin": 0.04488,
   "quote_type": "EQUITY",
   "revenue": 109501997056.0,

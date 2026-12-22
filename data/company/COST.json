@@ -109,128 +109,128 @@
  },
  "news": [
   {
-   "date": "2026-12-19",
-   "link": "https://www.thestreet.com/retail/costco-sams-club-closed-christmas-day-december-25-2026",
-   "source": "TheStreet",
-   "summary": "The two warehouse club giants may be competitors, but there\u2019s one area where they see eye to eye.",
-   "title": "Costco, Sam\u2019s Club finally agree on key store policy"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-tests-costco-stock-170943889.html",
-   "source": "Simply Wall St.",
-   "summary": "Costco Wholesale reported fiscal Q1 2027 sales of US$74.36b and revenue of US$75.77b, with net income of US$2.51b and digital sales growth of 19.6% year over year. Strong membership economics, including Executive members accounting for 77.6% of sales and a 90% renewal rate, underpinned earnings even as management flagged future margin pressure from tariff refund roll offs and price investments. Next, the focus shifts to how Costco Wholesale's strong quarter, paired with valuation concerns,...",
-   "title": "Earnings Beat Tests The Costco Stock Case"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://www.fool.com/investing/2026/12/18/costco-just-paid-its-biggest-special-dividend-ever-history-says-what-the-stock-did-after-the-last-3/",
+   "date": "2026-12-22",
+   "link": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/",
    "source": "Motley Fool",
-   "summary": "A record cash payout might look like a peak, but this retailer's underlying growth suggests otherwise.",
-   "title": "Costco Just Paid Its Biggest Special Dividend Ever. History Says What the Stock Did After the Last 3."
+   "summary": "The special committees of the respective companies could not come to a comprehensive agreement.",
+   "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.trefis.com/stock/cost/articles/636730/what-could-stall-costco-stock-s-run/2026-12-18",
-   "source": "Trefis",
-   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "title": "What Could Stall Costco Stock's Run?"
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/video/supermarkets-are-losing-market-share-is-it-prices-or-the-experience-184858420.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Host Julie Hyman and her panel of experts weigh in on a Wall Street Journal report that big supermarket chains like Kroger (KR) are losing market share as shoppers visit more stores more often, and weigh cost against the shopping experience at Trader Joe's, Costco (COST), farmers' markets, and other alternatives.\n\nToday's panel includes Emily Peck, Axios Markets Reporter; Dave Nadig, ETF.com president; and Paisley Nardini, Tema ETFs Chief Investment Strategist.",
+   "title": "Supermarkets are losing market share: Is it prices or the experience?"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bear-day-lovesac-company-love-145600517.html",
+   "date": "2026-12-21",
+   "link": "https://www.usatoday.com/story/money/personal-finance/2026/12/21/costco-tariff-refunds-price-cuts/93337624007/",
+   "source": "USA TODAY",
+   "summary": "Costco is cutting prices on popular items after recovering $489 million in tariff refunds, passing savings along to shoppers.",
+   "title": "Costco gets $489M in tariff refunds. Here's what's cheaper"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-raises-fiscal-2027-outlook-153000974.html",
    "source": "Zacks",
-   "summary": "A couch maker priced itself out of the holiday rush and is now paying the bill.",
-   "title": "Bear of the Day: The Lovesac Company (LOVE)"
+   "summary": "Walmart raises its fiscal 2027 sales, operating income and earnings outlook as digital gains support profitability. Can rising costs and timing effects limit momentum?",
+   "title": "Walmart Raises Fiscal 2027 Outlook: Can Profit Growth Outpace Sales?"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.trefis.com/stock/cost/articles/636375/costco-stock-has-one-thing-left-to-prove/2026-12-18",
-   "source": "Trefis",
-   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "title": "Costco Stock Has One Thing Left To Prove"
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/buy-walmart-digital-growth-despite-152500950.html",
+   "source": "Zacks",
+   "summary": "Walmart's digital growth and expanding fee businesses support its outlook, but premium valuation, rising costs and weaker free cash flow complicate the buy case.",
+   "title": "Should You Buy Walmart for Digital Growth Despite Its Premium Price?"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-gains-12-8-3-152200227.html",
+   "source": "Zacks",
+   "summary": "Walmart's 12.8% stock rally highlights digital growth, improving e-commerce profitability and expanding fee businesses. Can momentum overcome valuation and cost pressures?",
+   "title": "Walmart Gains 12.8% in 3 Months: Can Digital Momentum Keep It Going?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c7a8f1a4ad2a",
+  "digest": "f63a28a277fd",
   "items": [
    {
-    "date": "2026-12-19",
-    "link": "https://www.thestreet.com/retail/costco-sams-club-closed-christmas-day-december-25-2026",
-    "plain": "Costco and its rival Sam's Club finally agreed on a key store policy.",
-    "source": "TheStreet",
-    "summary": "The two warehouse club giants may be competitors, but there\u2019s one area where they see eye to eye.",
-    "tag": "neutral",
-    "title": "Costco, Sam\u2019s Club finally agree on key store policy",
-    "why": "It shows competitors agreeing on rules without changing business operations."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-tests-costco-stock-170943889.html",
-    "plain": "Costco reported 74.36 billion dollars in sales and 2.51 billion dollars in net income, with strong membership renewals.",
-    "source": "Simply Wall St.",
-    "summary": "Costco Wholesale reported fiscal Q1 2027 sales of US$74.36b and revenue of US$75.77b, with net income of US$2.51b and digital sales growth of 19.6% year over year. Strong membership economics, including Executive members accounting for 77.6% of sales and a 90% renewal rate, underpinned earnings even as management flagged future margin pressure from tariff refund roll offs and price investments. Next, the focus shifts to how Costco Wholesale's strong quarter, paired with valuation concerns,...",
-    "tag": "good",
-    "title": "Earnings Beat Tests The Costco Stock Case",
-    "why": "High sales, profit, and loyal members show the business is growing."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://www.fool.com/investing/2026/12/18/costco-just-paid-its-biggest-special-dividend-ever-history-says-what-the-stock-did-after-the-last-3/",
-    "plain": "Costco just paid out its largest special cash dividend to shareholders ever.",
+    "date": "2026-12-22",
+    "link": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/",
+    "plain": "",
     "source": "Motley Fool",
-    "summary": "A record cash payout might look like a peak, but this retailer's underlying growth suggests otherwise.",
+    "summary": "The special committees of the respective companies could not come to a comprehensive agreement.",
+    "tag": "neutral",
+    "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
+    "why": ""
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/video/supermarkets-are-losing-market-share-is-it-prices-or-the-experience-184858420.html",
+    "plain": "Reports show traditional supermarkets are losing ground to alternatives like Costco as shoppers visit multiple stores to compare prices and experiences.",
+    "source": "Yahoo Finance Video",
+    "summary": "Host Julie Hyman and her panel of experts weigh in on a Wall Street Journal report that big supermarket chains like Kroger (KR) are losing market share as shoppers visit more stores more often, and weigh cost against the shopping experience at Trader Joe's, Costco (COST), farmers' markets, and other alternatives.\n\nToday's panel includes Emily Peck, Axios Markets Reporter; Dave Nadig, ETF.com president; and Paisley Nardini, Tema ETFs Chief Investment Strategist.",
     "tag": "good",
-    "title": "Costco Just Paid Its Biggest Special Dividend Ever. History Says What the Stock Did After the Last 3.",
-    "why": "Returning extra cash to owners shows strong financial health."
+    "title": "Supermarkets are losing market share: Is it prices or the experience?",
+    "why": "Shows shoppers prefer Costco over standard grocery stores."
    },
    {
-    "date": "2026-12-18",
-    "link": "https://www.trefis.com/stock/cost/articles/636730/what-could-stall-costco-stock-s-run/2026-12-18",
-    "plain": "Congress voted to ban Chinese cars, impacting companies with ties to China.",
-    "source": "Trefis",
-    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-    "tag": "neutral",
-    "title": "What Could Stall Costco Stock's Run?",
-    "why": "This news focuses on government rules and automakers rather than Costco."
+    "date": "2026-12-21",
+    "link": "https://www.usatoday.com/story/money/personal-finance/2026/12/21/costco-tariff-refunds-price-cuts/93337624007/",
+    "plain": "Costco got back 489 million dollars in government taxes on imported goods and is using the money to make popular items cheaper.",
+    "source": "USA TODAY",
+    "summary": "Costco is cutting prices on popular items after recovering $489 million in tariff refunds, passing savings along to shoppers.",
+    "tag": "good",
+    "title": "Costco gets $489M in tariff refunds. Here's what's cheaper",
+    "why": "Lower prices attract more shoppers to buy items."
    },
    {
-    "date": "2026-12-18",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bear-day-lovesac-company-love-145600517.html",
-    "plain": "A couch maker named The Lovesac Company struggled with holiday pricing and sales.",
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-raises-fiscal-2027-outlook-153000974.html",
+    "plain": "",
     "source": "Zacks",
-    "summary": "A couch maker priced itself out of the holiday rush and is now paying the bill.",
-    "tag": "neutral",
-    "title": "Bear of the Day: The Lovesac Company (LOVE)",
-    "why": "This story is about a completely different retail company."
+    "summary": "Walmart raises its fiscal 2027 sales, operating income and earnings outlook as digital gains support profitability. Can rising costs and timing effects limit momentum?",
+    "tag": "good",
+    "title": "Walmart Raises Fiscal 2027 Outlook: Can Profit Growth Outpace Sales?",
+    "why": ""
    },
    {
-    "date": "2026-12-18",
-    "link": "https://www.trefis.com/stock/cost/articles/636375/costco-stock-has-one-thing-left-to-prove/2026-12-18",
-    "plain": "Congress voted to ban Chinese cars, leaving major companies waiting for a response.",
-    "source": "Trefis",
-    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-    "tag": "neutral",
-    "title": "Costco Stock Has One Thing Left To Prove",
-    "why": "This headline discusses government policy and car manufacturers."
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/buy-walmart-digital-growth-despite-152500950.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Walmart's digital growth and expanding fee businesses support its outlook, but premium valuation, rising costs and weaker free cash flow complicate the buy case.",
+    "tag": "good",
+    "title": "Should You Buy Walmart for Digital Growth Despite Its Premium Price?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-gains-12-8-3-152200227.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Walmart's 12.8% stock rally highlights digital growth, improving e-commerce profitability and expanding fee businesses. Can momentum overcome valuation and cost pressures?",
+    "tag": "good",
+    "title": "Walmart Gains 12.8% in 3 Months: Can Digital Momentum Keep It Going?",
+    "why": ""
    }
   ],
-  "overview": "Costco reported strong quarterly sales and profits alongside a record cash payout to members, while competitors found common ground on store policies."
+  "overview": "Costco received large tariff refunds and is passing the savings to shoppers by cutting prices, while shoppers continue visiting stores for the experience."
  },
- "news_fetched": "2026-12-19",
+ "news_fetched": "2026-12-22",
  "profile": {
   "beta": 0.823,
   "city": "Issaquah",
   "country": "United States",
   "employees": 355000.0,
-  "forward_pe": 41.48391,
+  "forward_pe": 41.11667,
   "high_52w": 1123.67,
   "industry": "Discount Stores",
   "long_name": "Costco Wholesale Corporation",
   "low_52w": 846.8,
-  "market_cap": 461976829952.0,
-  "pe": 47.49179,
+  "market_cap": 457334980608.0,
+  "pe": 46.048264,
   "profit_margin": 0.03125,
   "quote_type": "EQUITY",
   "revenue": 311614013440.0,

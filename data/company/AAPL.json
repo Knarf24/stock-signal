@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-19",
-   "link": "https://247wallst.com/investing/2026/12/18/tim-cook-calls-it-a-proud-milestone-as-apple-starts-assembling-mac-minis-in-houston-under-its-600-billion-u-s-commitment/",
+   "date": "2026-12-22",
+   "link": "https://247wallst.com/investing/etf/2026/12/21/buffett-named-vanguard-for-his-90-10-plan-2-ishares-etfs-do-it-for-180-a-year-on-500000/",
    "source": "24/7 Wall St.",
-   "summary": "Apple's first Houston-built Mac minis are shipping, but the label on the box hides what actually comes from Texas. Before shareholders cheer, look at who does the work, what still arrives from overseas, and the memory deal that reaches deeper.",
-   "title": "Tim Cook Calls It \u2018A Proud Milestone\u2019 as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment"
+   "summary": "Buffett's famous one-sentence portfolio came with a brand name attached, but the two funds that copy it here carry a quirk he never mentioned. One sleeve is shorter than he described, and the other rides almost entirely on stocks.",
+   "title": "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.fool.com/investing/2026/12/18/apples-newest-iphone-could-kick-off-a-big-upgrade-cycle-is-the-stock-a-buy-before-2027/",
+   "date": "2026-12-21",
+   "link": "https://www.fool.com/investing/2026/12/21/with-services-growth-slowing-apple-is-capping-free-siri-ai-usage-to-push-icloud-upgrades-will-it-pay-off/",
    "source": "Motley Fool",
-   "summary": "Apple's first foldable iPhone is finally easy to find in stores, and I think the real test is how many people holding older iPhones decide 2027 is the year to trade up.",
-   "title": "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?"
+   "summary": "Apple may be moving in the right direction, but it could be too early.",
+   "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.barrons.com/articles/apple-and-4-more-stocks-get-analyst-attention-c47b1426?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "Analysts also report on Sphere Entertainment, Lyft, Veeva Systems, and Oracle.",
-   "title": "Apple and 4 More Stocks Get Analyst Attention"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://247wallst.com/investing/etf/2026/12/18/schg-vs-qqq-vs-vug-which-growth-etf-is-the-better-buy-for-investors-in-their-30s/",
+   "date": "2026-12-21",
+   "link": "https://247wallst.com/investing/2026/12/21/from-1000-to-more-than-12000-in-a-decade-apples-run-continues-with-shares-up-more-than-20-in-2026/",
    "source": "24/7 Wall St.",
-   "summary": "One of these three growth ETFs posted the best returns in every window we tested, yet it may not be the smartest pick for a 30-year horizon. Fees, overlap, and a hidden concentration problem change the math.",
-   "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?"
+   "summary": "Apple rewarded patient shareholders handsomely, but the same stock now trades at a premium with memory costs squeezing margins and a new CEO betting on foldables and Siri AI. Can the next decade possibly keep pace?",
+   "title": "From $1,000 to More Than $12,000 in a Decade: Apple\u2019s Run Continues, With Shares Up More Than 20% in 2026"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/",
-   "source": "Motley Fool",
-   "summary": "Apple shares climbed as investors weighed how the memory supply deal could shape costs and margins, today, Dec. 18, 2026.",
-   "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement"
+   "date": "2026-12-21",
+   "link": "https://www.thestreet.com/crypto/markets/cybersecurity-firm-warns-iphone-users-to-act-now-to-avoid-hacks",
+   "source": "TheStreet",
+   "summary": "Kaspersky identifies exploit kits targeting vulnerable iPhones to hack online wallets.",
+   "title": "Cybersecurity firm warns iPhone users to act now to avoid hacks"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.fool.com/investing/2026/12/18/if-apple-and-nvidia-had-the-same-valuation-this-is-how-much-nvidia-s-stock-would-be-worth/",
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
+   "source": "AFP",
+   "summary": "Stock markets rose Monday at the start of a holiday-shortened week as AI sentiment recovered after recent volatility, while investors brushed off US moves to restrict chip exports.\"Last week's moves demonstrated again how AI sentiment has been the dominant market driver for almost every asset class,\" said Deutsche Bank managing director Jim Reid.",
+   "title": "Stock markets rise on AI bounceback as US mulls export controls"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://www.fool.com/investing/2026/12/21/apple-ceo-john-ternus-made-usd8-billion-deal-micron-apple-stock-buy-december/",
    "source": "Motley Fool",
-   "summary": "Apple currently trades at a premium valuation, while Nvidia does not.",
-   "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth"
+   "summary": "Securing a critical component years in advance is smart, but it might not help shareholders anytime soon.",
+   "title": "Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "b4b0d1f7cdca",
+  "by": "rules",
+  "digest": "6a6ef58710a9",
   "items": [
    {
-    "date": "2026-12-19",
-    "link": "https://247wallst.com/investing/2026/12/18/tim-cook-calls-it-a-proud-milestone-as-apple-starts-assembling-mac-minis-in-houston-under-its-600-billion-u-s-commitment/",
-    "plain": "Apple started building Mac mini computers in Houston, Texas, as part of a large financial commitment to the United States.",
+    "date": "2026-12-22",
+    "link": "https://247wallst.com/investing/etf/2026/12/21/buffett-named-vanguard-for-his-90-10-plan-2-ishares-etfs-do-it-for-180-a-year-on-500000/",
+    "plain": "",
     "source": "24/7 Wall St.",
-    "summary": "Apple's first Houston-built Mac minis are shipping, but the label on the box hides what actually comes from Texas. Before shareholders cheer, look at who does the work, what still arrives from overseas, and the memory deal that reaches deeper.",
-    "tag": "good",
-    "title": "Tim Cook Calls It \u2018A Proud Milestone\u2019 as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
-    "why": "Building products locally can improve the company's supply chain and public image."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://www.fool.com/investing/2026/12/18/apples-newest-iphone-could-kick-off-a-big-upgrade-cycle-is-the-stock-a-buy-before-2027/",
-    "plain": "Apple released its first foldable iPhone, and people are waiting to see if owners of older phones will buy it.",
-    "source": "Motley Fool",
-    "summary": "Apple's first foldable iPhone is finally easy to find in stores, and I think the real test is how many people holding older iPhones decide 2027 is the year to trade up.",
-    "tag": "good",
-    "title": "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?",
-    "why": "New product launches can encourage customers to buy upgraded devices."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://www.barrons.com/articles/apple-and-4-more-stocks-get-analyst-attention-c47b1426?siteid=yhoof2&yptr=yahoo",
-    "plain": "Financial analysts published reports focusing on Apple alongside other major companies.",
-    "source": "Barrons.com",
-    "summary": "Analysts also report on Sphere Entertainment, Lyft, Veeva Systems, and Oracle.",
+    "summary": "Buffett's famous one-sentence portfolio came with a brand name attached, but the two funds that copy it here carry a quirk he never mentioned. One sleeve is shorter than he described, and the other rides almost entirely on stocks.",
     "tag": "neutral",
-    "title": "Apple and 4 More Stocks Get Analyst Attention",
-    "why": "General analyst attention does not directly change day to day business operations."
+    "title": "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
+    "why": ""
    },
    {
-    "date": "2026-12-18",
-    "link": "https://247wallst.com/investing/etf/2026/12/18/schg-vs-qqq-vs-vug-which-growth-etf-is-the-better-buy-for-investors-in-their-30s/",
-    "plain": "Financial writers compared different exchange traded funds, which are baskets of various stocks, for younger adults.",
+    "date": "2026-12-21",
+    "link": "https://www.fool.com/investing/2026/12/21/with-services-growth-slowing-apple-is-capping-free-siri-ai-usage-to-push-icloud-upgrades-will-it-pay-off/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Apple may be moving in the right direction, but it could be too early.",
+    "tag": "good",
+    "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://247wallst.com/investing/2026/12/21/from-1000-to-more-than-12000-in-a-decade-apples-run-continues-with-shares-up-more-than-20-in-2026/",
+    "plain": "",
     "source": "24/7 Wall St.",
-    "summary": "One of these three growth ETFs posted the best returns in every window we tested, yet it may not be the smartest pick for a 30-year horizon. Fees, overlap, and a hidden concentration problem change the math.",
+    "summary": "Apple rewarded patient shareholders handsomely, but the same stock now trades at a premium with memory costs squeezing margins and a new CEO betting on foldables and Siri AI. Can the next decade possibly keep pace?",
     "tag": "neutral",
-    "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
-    "why": "This is general investment advice rather than direct news about Apple's business."
+    "title": "From $1,000 to More Than $12,000 in a Decade: Apple\u2019s Run Continues, With Shares Up More Than 20% in 2026",
+    "why": ""
    },
    {
-    "date": "2026-12-18",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/",
-    "plain": "Apple reached a memory chip supply agreement with Micron, which investors watched closely for its effect on costs.",
-    "source": "Motley Fool",
-    "summary": "Apple shares climbed as investors weighed how the memory supply deal could shape costs and margins, today, Dec. 18, 2026.",
+    "date": "2026-12-21",
+    "link": "https://www.thestreet.com/crypto/markets/cybersecurity-firm-warns-iphone-users-to-act-now-to-avoid-hacks",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "Kaspersky identifies exploit kits targeting vulnerable iPhones to hack online wallets.",
+    "tag": "bad",
+    "title": "Cybersecurity firm warns iPhone users to act now to avoid hacks",
+    "why": ""
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
+    "plain": "",
+    "source": "AFP",
+    "summary": "Stock markets rose Monday at the start of a holiday-shortened week as AI sentiment recovered after recent volatility, while investors brushed off US moves to restrict chip exports.\"Last week's moves demonstrated again how AI sentiment has been the dominant market driver for almost every asset class,\" said Deutsche Bank managing director Jim Reid.",
     "tag": "good",
-    "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
-    "why": "Securing reliable chip supplies helps Apple build and sell its devices efficiently."
+    "title": "Stock markets rise on AI bounceback as US mulls export controls",
+    "why": ""
    },
    {
-    "date": "2026-12-18",
-    "link": "https://www.fool.com/investing/2026/12/18/if-apple-and-nvidia-had-the-same-valuation-this-is-how-much-nvidia-s-stock-would-be-worth/",
-    "plain": "An article compared the price valuations of Apple and Nvidia to see what their stock values would look like side by side.",
+    "date": "2026-12-21",
+    "link": "https://www.fool.com/investing/2026/12/21/apple-ceo-john-ternus-made-usd8-billion-deal-micron-apple-stock-buy-december/",
+    "plain": "",
     "source": "Motley Fool",
-    "summary": "Apple currently trades at a premium valuation, while Nvidia does not.",
+    "summary": "Securing a critical component years in advance is smart, but it might not help shareholders anytime soon.",
     "tag": "neutral",
-    "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
-    "why": "Comparing stock market valuations does not change how the company makes or sells products."
+    "title": "Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?",
+    "why": ""
    }
   ],
-  "overview": "Recent news covers Apple starting to build computers in Texas, launching new phones, and making a chip supply deal."
+  "overview": null
  },
- "news_fetched": "2026-12-19",
+ "news_fetched": "2026-12-22",
  "profile": {
   "beta": 1.071,
   "city": "Cupertino",
   "country": "United States",
   "employees": 167000.0,
-  "forward_pe": 31.945704,
+  "forward_pe": 32.347675,
   "high_52w": 360.83,
   "industry": "Consumer Electronics",
   "long_name": "Apple Inc.",
   "low_52w": 243.42,
-  "market_cap": 4908390023168.0,
-  "pe": 37.612476,
+  "market_cap": 4970151673856.0,
+  "pe": 37.054173,
   "profit_margin": 0.27604,
   "quote_type": "EQUITY",
   "revenue": 478833999872.0,

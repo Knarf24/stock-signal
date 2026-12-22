@@ -22,128 +22,128 @@
  },
  "news": [
   {
-   "date": "2026-12-18",
-   "link": "https://247wallst.com/investing/2026/12/18/disney-just-raised-its-dividend-33-and-finally-surpassed-its-pre-pandemic-payout/",
-   "source": "24/7 Wall St.",
-   "summary": "Disney's bigger checks arrive just as content spending, a massive parks buildout, and shaky reviews pile on pressure. The cash flow math and one buyback lever reveal whether income investors can trust this comeback payout.",
-   "title": "Disney Just Raised Its Dividend 33% and Finally Surpassed Its Pre-Pandemic Payout"
+   "date": "2026-12-22",
+   "link": "https://www.fool.com/investing/2026/12/21/will-netflix-bounce-back-in-2027-hollywood-execs-think-it-s-a-buy/",
+   "source": "Motley Fool",
+   "summary": "Netflix looks primed for a recovery in 2027. Will it come through for investors?",
+   "title": "Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a Buy."
   },
   {
-   "date": "2026-12-18",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-stocks-rise-fifa-confirms-180710026.html",
-   "source": "GuruFocus.com",
-   "summary": "FIFA made Netflix the exclusive U.S. home for all 104 matches of both the 2030 and 2034 men's World Cups.",
-   "title": "Netflix Stocks Rise After FIFA Confirms Its $3.8 Billion World Cup Win"
+   "date": "2026-12-22",
+   "link": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/",
+   "source": "Motley Fool",
+   "summary": "A faster ride in an electric air taxi could be big business. But is it big enough for Archer shareholders to make 100 times their money?",
+   "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.trefis.com/stock/dis/articles/636773/disney-stock-what-happens-before-summer/2026-12-18",
-   "source": "Trefis",
-   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "title": "Disney Stock: What Happens Before Summer?"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://www.tikr.com/blog/netflix-keeps-sliding-why-argus-sees-53-upside?ref=yahoofinance&tlnk=yf-261218-m4ffhmq5",
-   "source": "TIKR",
-   "summary": "Key TakeawaysArgus Research kept its Buy rating and $95 target on Netflix on Dec. 18.",
-   "title": "Netflix Keeps Sliding: Why Argus Sees 53% Upside"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://www.trefis.com/stock/skyd/articles/636756/what-matters-now-for-skydance-stock/2026-12-18",
-   "source": "Trefis",
-   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "title": "What Matters Now For Skydance Stock?"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-fully-priced-3-151058937.html",
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/media-advertising/articles/world-cup-rights-impact-netflix-010933899.html",
    "source": "Simply Wall St.",
-   "summary": "Netflix has had a rough year in the market, and recent multibillion dollar sports rights deals mean investors now have to ask whether the current share price still lines up with the cash the business can produce over time. The stock is down 35.7% over the past year, which puts fresh focus on whether the market has reset expectations for Netflix's long term cash generation too far or not far enough. Committing more than US$3.5b for U.S. World Cup rights, alongside other premium sports deals,...",
-   "title": "Is Netflix (NFLX) Fully Priced After Its $3.5B World Cup Bet?"
+   "summary": "Netflix has already secured exclusive U.S. and Puerto Rico streaming rights to every match of the 2030 and 2034 FIFA Men's World Cups, covering English and Spanish broadcasts across all subscription tiers, with no current plans to share games with traditional TV partners. This World Cup move pushes Netflix deeper into live sports and advertising, while raising execution questions around paywalled access, reach, and whether the reported US$3.8b rights outlay can be supported by future...",
+   "title": "How World Cup Rights Will Impact Netflix (NFLX) Investors"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/buy-disney-dis-stock-higher-220800651.html",
+   "source": "Zacks",
+   "summary": "With improving earnings prospects and a Street-high price target of $195, can Disney stock reach higher highs heading into 2027?",
+   "title": "Buy Disney (DIS) Stock for Higher Highs?"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://www.trefis.com/stock/dis/articles/637237/disney-stock-at-129-parks-bet-not-marvel/2026-12-21",
+   "source": "Trefis",
+   "summary": "A box-office record barely moves Disney: its parks, cruises and products earned $11.19 billion of $19.73 billion in segment profit in fiscal 2026, 57% of the total. When the parks closed in fiscal 2020, that business swung from a $6.76 billion profit to an $81 million loss, and the stock fell 43.1% from its high against 33.7% for the S&P 500 fund SPY. The thing to watch is whether Experiences profit, up 12% in fiscal 2026, starts falling from a year earlier.",
+   "title": "Disney Stock At $129: Parks Bet, Not Marvel?"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://www.trefis.com/stock/skyd/articles/636896/what-changed-in-skydance-s-story/2026-12-21",
+   "source": "Trefis",
+   "summary": "If you own Skydance, you're paying about 28 times the profit it made over the past year, more than the 21 times for the S&P 500 as a whole. A price like that makes sense mainly if profit grows, so it's worth noticing that management now talks about its streaming business differently. As recently as August 2026, it highlighted how many subscribers Paramount+ had added. What is it stressing now, and is that good news for you.",
+   "title": "What Changed In Skydance's Story?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "5a068b77601f",
+  "digest": "1a7dc3d66f1d",
   "items": [
    {
-    "date": "2026-12-18",
-    "link": "https://247wallst.com/investing/2026/12/18/disney-just-raised-its-dividend-33-and-finally-surpassed-its-pre-pandemic-payout/",
-    "plain": "Disney raised the money it pays out to its shareholders by a third.",
-    "source": "24/7 Wall St.",
-    "summary": "Disney's bigger checks arrive just as content spending, a massive parks buildout, and shaky reviews pile on pressure. The cash flow math and one buyback lever reveal whether income investors can trust this comeback payout.",
+    "date": "2026-12-22",
+    "link": "https://www.fool.com/investing/2026/12/21/will-netflix-bounce-back-in-2027-hollywood-execs-think-it-s-a-buy/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Netflix looks primed for a recovery in 2027. Will it come through for investors?",
     "tag": "neutral",
-    "title": "Disney Just Raised Its Dividend 33% and Finally Surpassed Its Pre-Pandemic Payout",
-    "why": "This news is about Disney, not Netflix."
+    "title": "Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a Buy.",
+    "why": ""
    },
    {
-    "date": "2026-12-18",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-stocks-rise-fifa-confirms-180710026.html",
-    "plain": "FIFA made Netflix the exclusive United States home for every match of the 2030 and 2034 men's World Cups.",
-    "source": "GuruFocus.com",
-    "summary": "FIFA made Netflix the exclusive U.S. home for all 104 matches of both the 2030 and 2034 men's World Cups.",
-    "tag": "good",
-    "title": "Netflix Stocks Rise After FIFA Confirms Its $3.8 Billion World Cup Win",
-    "why": "Securing exclusive sports events attracts more viewers to the platform."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://www.trefis.com/stock/dis/articles/636773/disney-stock-what-happens-before-summer/2026-12-18",
-    "plain": "Congress voted to ban Chinese cars and Tesla has money riding on China's answer.",
-    "source": "Trefis",
-    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+    "date": "2026-12-22",
+    "link": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "A faster ride in an electric air taxi could be big business. But is it big enough for Archer shareholders to make 100 times their money?",
     "tag": "neutral",
-    "title": "Disney Stock: What Happens Before Summer?",
-    "why": "This news is about cars and other companies, not Netflix."
+    "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
+    "why": ""
    },
    {
-    "date": "2026-12-18",
-    "link": "https://www.tikr.com/blog/netflix-keeps-sliding-why-argus-sees-53-upside?ref=yahoofinance&tlnk=yf-261218-m4ffhmq5",
-    "plain": "A research group kept a positive rating and a price target on Netflix shares.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysArgus Research kept its Buy rating and $95 target on Netflix on Dec. 18.",
-    "tag": "neutral",
-    "title": "Netflix Keeps Sliding: Why Argus Sees 53% Upside",
-    "why": "Analyst ratings focus on stock market opinions rather than core business operations."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://www.trefis.com/stock/skyd/articles/636756/what-matters-now-for-skydance-stock/2026-12-18",
-    "plain": "Congress voted to ban Chinese cars and Tesla has money riding on China's answer.",
-    "source": "Trefis",
-    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-    "tag": "neutral",
-    "title": "What Matters Now For Skydance Stock?",
-    "why": "This news is about cars and other companies, not Netflix."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-fully-priced-3-151058937.html",
-    "plain": "Netflix spent billions on sports deals while its stock price fell over the past year.",
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/media-advertising/articles/world-cup-rights-impact-netflix-010933899.html",
+    "plain": "Netflix bought the exclusive streaming rights for the 2030 and 2034 Men's World Cups in the United States and Puerto Rico.",
     "source": "Simply Wall St.",
-    "summary": "Netflix has had a rough year in the market, and recent multibillion dollar sports rights deals mean investors now have to ask whether the current share price still lines up with the cash the business can produce over time. The stock is down 35.7% over the past year, which puts fresh focus on whether the market has reset expectations for Netflix's long term cash generation too far or not far enough. Committing more than US$3.5b for U.S. World Cup rights, alongside other premium sports deals,...",
-    "tag": "mixed",
-    "title": "Is Netflix (NFLX) Fully Priced After Its $3.5B World Cup Bet?",
-    "why": "High spending on big sports rights creates questions about future cash generation."
+    "summary": "Netflix has already secured exclusive U.S. and Puerto Rico streaming rights to every match of the 2030 and 2034 FIFA Men's World Cups, covering English and Spanish broadcasts across all subscription tiers, with no current plans to share games with traditional TV partners. This World Cup move pushes Netflix deeper into live sports and advertising, while raising execution questions around paywalled access, reach, and whether the reported US$3.8b rights outlay can be supported by future...",
+    "tag": "good",
+    "title": "How World Cup Rights Will Impact Netflix (NFLX) Investors",
+    "why": "It brings more viewers and grows the advertising business."
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/buy-disney-dis-stock-higher-220800651.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "With improving earnings prospects and a Street-high price target of $195, can Disney stock reach higher highs heading into 2027?",
+    "tag": "neutral",
+    "title": "Buy Disney (DIS) Stock for Higher Highs?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://www.trefis.com/stock/dis/articles/637237/disney-stock-at-129-parks-bet-not-marvel/2026-12-21",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "A box-office record barely moves Disney: its parks, cruises and products earned $11.19 billion of $19.73 billion in segment profit in fiscal 2026, 57% of the total. When the parks closed in fiscal 2020, that business swung from a $6.76 billion profit to an $81 million loss, and the stock fell 43.1% from its high against 33.7% for the S&P 500 fund SPY. The thing to watch is whether Experiences profit, up 12% in fiscal 2026, starts falling from a year earlier.",
+    "tag": "neutral",
+    "title": "Disney Stock At $129: Parks Bet, Not Marvel?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://www.trefis.com/stock/skyd/articles/636896/what-changed-in-skydance-s-story/2026-12-21",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "If you own Skydance, you're paying about 28 times the profit it made over the past year, more than the 21 times for the S&P 500 as a whole. A price like that makes sense mainly if profit grows, so it's worth noticing that management now talks about its streaming business differently. As recently as August 2026, it highlighted how many subscribers Paramount+ had added. What is it stressing now, and is that good news for you.",
+    "tag": "neutral",
+    "title": "What Changed In Skydance's Story?",
+    "why": ""
    }
   ],
-  "overview": "Recent news about Netflix focuses on its massive multibillion-dollar sports deals, including becoming the exclusive home for World Cup matches."
+  "overview": "Recent news focuses on Netflix securing big live sports rights for upcoming World Cup matches."
  },
- "news_fetched": "2026-12-19",
+ "news_fetched": "2026-12-22",
  "profile": {
   "beta": 1.59,
   "city": "Los Gatos",
   "country": "United States",
   "employees": 16000.0,
-  "forward_pe": 16.37538,
+  "forward_pe": 16.78523,
   "high_52w": 108.95,
   "industry": "Entertainment",
   "long_name": "Netflix, Inc.",
   "low_52w": 56.56,
-  "market_cap": 252662235136.0,
-  "pe": 17.783236,
+  "market_cap": 258985984000.0,
+  "pe": 17.917614,
   "profit_margin": 0.29691,
   "quote_type": "EQUITY",
   "revenue": 49734631424.0,

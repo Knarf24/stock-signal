@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-18",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ups-boosts-global-reach-20-170000038.html",
-   "source": "Zacks",
-   "summary": "United Parcel Service plans to add 20 Boeing 777 freighters, expanding its global cargo capacity and network flexibility to support growing customer demand.",
-   "title": "UPS Boosts Global Reach With 20 Additional Boeing 777 Aircraft"
+   "date": "2026-12-21",
+   "link": "https://wwd.com/sourcing-journal/logistics/ups-20-boeing-777-aircrafts-global-expansion-air-freight-1239508674/",
+   "source": "Sourcing Journal",
+   "summary": "UPS is turbo-charging its growth with plans to add at least 20 new aircraft to its global fleet.",
+   "title": "UPS to Add 20 New Boeing 777 Aircrafts to Its Fleet in Push for Global Expansion"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.tikr.com/blog/amazon-threatens-to-serve-new-york-city-from-surrounding-areas-instead-ups-could-be-the-real-winner?ref=yahoofinance&tlnk=yf-261218-qxx49qr8",
+   "date": "2026-12-21",
+   "link": "https://247wallst.com/investing/2026/12/21/steve-liesman-says-long-term-investors-want-fedex-over-ups-ups-pays-retirees-5-9-and-hasnt-raised-since-early-2025/",
+   "source": "24/7 Wall St.",
+   "summary": "One package giant pays retirees a fat yield but spends nearly every free dollar to do it, while its rival slashed its dividend and rebuilt itself. Which payout strategy actually serves long-term investors in 2027?",
+   "title": "Steve Liesman Says Long-Term Investors Want FedEx Over UPS. UPS Pays Retirees 5.9% and Hasn\u2019t Raised Since Early 2025"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://www.supplychaindive.com/news/ups-targets-healthcare-tech-air-freight-volumes-with-20-new-freighters/886332/",
+   "source": "Supply Chain Dive",
+   "summary": "The company will acquire eight Boeing B777Fs and 12 B777-8Fs as it moves away from shorter-distance e-commerce shipments to higher value verticals.",
+   "title": "UPS targets healthcare, tech air freight volumes with 20 new freighters"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://www.supplychaindive.com/news/fedex-ups-and-usps-improved-on-time-delivery-rates-during-cyber-week/886330/",
+   "source": "Supply Chain Dive",
+   "summary": "The top parcel carriers all posted rates of 99% or higher between Nov. 29 and Dec. 5, per ShipMatrix, after a wave of network investments.",
+   "title": "FedEx, UPS and USPS improved on-time delivery rates during Cyber Week"
+  },
+  {
+   "date": "2026-12-20",
+   "link": "https://www.tikr.com/blog/better-dividend-stock-eastman-chemical-vs-ups?ref=yahoofinancedividend&tlnk=yf-261220-9rr349r2",
    "source": "TIKR",
-   "summary": "Key TakeawaysAmazon (AMZN) warned it could move delivery operations outside New York City, where the City Council passed the Delivery Protection Act on Dec. 17.",
-   "title": "Amazon Threatens to Serve New York City \u201cFrom Surrounding Areas Instead.\u201d UPS Could Be the Real Winner"
+   "summary": "Key TakeawaysEastman Chemical raised its quarterly dividend 1. 2% on Dec.",
+   "title": "Better Dividend Stock: Eastman Chemical vs. UPS"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.fool.com/investing/2026/12/18/here-s-where-i-think-ups-stock-finishes-2027/",
-   "source": "Motley Fool",
-   "summary": "The stock has already traded near my estimate twice this year, only to fall back each time.",
-   "title": "Here's Where I Think UPS Stock Finishes 2027"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/technology/article/nyc-passes-mamdani-backed-bill-that-amazon-said-will-make-it-move-delivery-operations-out-of-the-city-212134148.html",
-   "source": "Yahoo Finance",
-   "summary": "NYC passes Mamdani-backed bill that Amazon says will make it move delivery operations out of the city",
-   "title": "NYC passes Mamdani-backed bill that Amazon said will make it move delivery operations out of the city"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/news/york-city-due-pass-safety-171327520.html",
-   "source": "Reuters",
-   "summary": "NEW YORK, Dec 17 (Reuters) - New York City lawmakers approved new licensing rules in a Thursday vote that target Amazon.com's use of subcontracted package couriers in a move that could upend how the online retailer conducts business in the nation's largest city.",
-   "title": "New York City approves safety bill regulating Amazon package deliveries"
-  },
-  {
-   "date": "2026-12-17",
-   "link": "https://finance.yahoo.com/small-business/articles/returnpro-nrf-release-latest-data-194455327.html",
-   "source": "Exec Edge",
-   "summary": "By Karen Roman ReturnPro together with the National Retail Federation said they released early findings from their \u201cState of Retail Returns 2027\u201d report, which found that around 1 in 5 holiday sales are expected to be returned in 2026. The full study, expected for early January 2027, found holiday returns are projected to rise with [\u2026] The post ReturnPro & NRF Release Latest Data on Holiday Retail Returns appeared first on ExecEdge.",
-   "title": "ReturnPro & NRF Release Latest Data on Holiday Retail Returns"
+   "date": "2026-12-20",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/could-boeing-ba-gain-20-031107110.html",
+   "source": "Simply Wall St.",
+   "summary": "UPS placed an order with Boeing (NYSE:BA) for 20 widebody freighters to expand its global cargo fleet. The deal includes the first 777-8 Freighters to join the UPS lineup, introducing the next-generation 777 variant to its operations. The new aircraft are expected to feed into Boeing's commercial backlog and future delivery schedule once final terms are executed. This UPS 777-8 freighter order sits alongside broader themes in Boeing's business that recent research has highlighted. Ask...",
+   "title": "What Could Boeing (BA) Gain From Its 20 Freighter Order?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c53c22bbba7a",
+  "digest": "1e5c20d6f249",
   "items": [
    {
-    "date": "2026-12-18",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ups-boosts-global-reach-20-170000038.html",
-    "plain": "UPS plans to buy 20 new cargo planes from Boeing to expand its global delivery network and handle more customer orders.",
-    "source": "Zacks",
-    "summary": "United Parcel Service plans to add 20 Boeing 777 freighters, expanding its global cargo capacity and network flexibility to support growing customer demand.",
+    "date": "2026-12-21",
+    "link": "https://wwd.com/sourcing-journal/logistics/ups-20-boeing-777-aircrafts-global-expansion-air-freight-1239508674/",
+    "plain": "UPS plans to buy at least 20 new cargo planes to help grow its delivery business around the world.",
+    "source": "Sourcing Journal",
+    "summary": "UPS is turbo-charging its growth with plans to add at least 20 new aircraft to its global fleet.",
     "tag": "good",
-    "title": "UPS Boosts Global Reach With 20 Additional Boeing 777 Aircraft",
-    "why": "More planes help UPS carry more packages globally."
+    "title": "UPS to Add 20 New Boeing 777 Aircrafts to Its Fleet in Push for Global Expansion",
+    "why": "New planes help the company expand its global delivery services."
    },
    {
-    "date": "2026-12-18",
-    "link": "https://www.tikr.com/blog/amazon-threatens-to-serve-new-york-city-from-surrounding-areas-instead-ups-could-be-the-real-winner?ref=yahoofinance&tlnk=yf-261218-qxx49qr8",
-    "plain": "Amazon warned it might move deliveries outside New York City due to a new local delivery bill, which could benefit UPS.",
+    "date": "2026-12-21",
+    "link": "https://247wallst.com/investing/2026/12/21/steve-liesman-says-long-term-investors-want-fedex-over-ups-ups-pays-retirees-5-9-and-hasnt-raised-since-early-2025/",
+    "plain": "A report compared how UPS and its rival pay money to retired workers, noting UPS has not raised its payout since early 2025.",
+    "source": "24/7 Wall St.",
+    "summary": "One package giant pays retirees a fat yield but spends nearly every free dollar to do it, while its rival slashed its dividend and rebuilt itself. Which payout strategy actually serves long-term investors in 2027?",
+    "tag": "neutral",
+    "title": "Steve Liesman Says Long-Term Investors Want FedEx Over UPS. UPS Pays Retirees 5.9% and Hasn\u2019t Raised Since Early 2025",
+    "why": "It compares payment strategies without changing daily operations."
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://www.supplychaindive.com/news/ups-targets-healthcare-tech-air-freight-volumes-with-20-new-freighters/886332/",
+    "plain": "UPS bought new Boeing freighters to target high-value healthcare and technology shipments instead of short online shopping deliveries.",
+    "source": "Supply Chain Dive",
+    "summary": "The company will acquire eight Boeing B777Fs and 12 B777-8Fs as it moves away from shorter-distance e-commerce shipments to higher value verticals.",
+    "tag": "good",
+    "title": "UPS targets healthcare, tech air freight volumes with 20 new freighters",
+    "why": "Focusing on healthcare and tech brings in more valuable shipping business."
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://www.supplychaindive.com/news/fedex-ups-and-usps-improved-on-time-delivery-rates-during-cyber-week/886330/",
+    "plain": "UPS improved its on-time delivery rate to over 99 percent during Cyber Week after investing in its network.",
+    "source": "Supply Chain Dive",
+    "summary": "The top parcel carriers all posted rates of 99% or higher between Nov. 29 and Dec. 5, per ShipMatrix, after a wave of network investments.",
+    "tag": "good",
+    "title": "FedEx, UPS and USPS improved on-time delivery rates during Cyber Week",
+    "why": "Better on-time delivery keeps customers happy and builds trust."
+   },
+   {
+    "date": "2026-12-20",
+    "link": "https://www.tikr.com/blog/better-dividend-stock-eastman-chemical-vs-ups?ref=yahoofinancedividend&tlnk=yf-261220-9rr349r2",
+    "plain": "An article compared dividend stocks, mentioning that Eastman Chemical raised the regular cash payout given to its shareholders.",
     "source": "TIKR",
-    "summary": "Key TakeawaysAmazon (AMZN) warned it could move delivery operations outside New York City, where the City Council passed the Delivery Protection Act on Dec. 17.",
+    "summary": "Key TakeawaysEastman Chemical raised its quarterly dividend 1. 2% on Dec.",
+    "tag": "neutral",
+    "title": "Better Dividend Stock: Eastman Chemical vs. UPS",
+    "why": "It discusses another company's cash payouts to shareholders."
+   },
+   {
+    "date": "2026-12-20",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/could-boeing-ba-gain-20-031107110.html",
+    "plain": "UPS ordered 20 widebody freighters from Boeing, including next-generation models to expand its cargo fleet operations.",
+    "source": "Simply Wall St.",
+    "summary": "UPS placed an order with Boeing (NYSE:BA) for 20 widebody freighters to expand its global cargo fleet. The deal includes the first 777-8 Freighters to join the UPS lineup, introducing the next-generation 777 variant to its operations. The new aircraft are expected to feed into Boeing's commercial backlog and future delivery schedule once final terms are executed. This UPS 777-8 freighter order sits alongside broader themes in Boeing's business that recent research has highlighted. Ask...",
     "tag": "good",
-    "title": "Amazon Threatens to Serve New York City \u201cFrom Surrounding Areas Instead.\u201d UPS Could Be the Real Winner",
-    "why": "Competitor challenges in a major city can help UPS."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://www.fool.com/investing/2026/12/18/here-s-where-i-think-ups-stock-finishes-2027/",
-    "plain": "A financial writer shares a personal guess about where the company share price will finish at the end of next year.",
-    "source": "Motley Fool",
-    "summary": "The stock has already traded near my estimate twice this year, only to fall back each time.",
-    "tag": "neutral",
-    "title": "Here's Where I Think UPS Stock Finishes 2027",
-    "why": "Opinion about share price does not change business operations."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/technology/article/nyc-passes-mamdani-backed-bill-that-amazon-said-will-make-it-move-delivery-operations-out-of-the-city-212134148.html",
-    "plain": "New York City passed a new delivery bill that Amazon stated might force it to move its delivery operations.",
-    "source": "Yahoo Finance",
-    "summary": "NYC passes Mamdani-backed bill that Amazon says will make it move delivery operations out of the city",
-    "tag": "neutral",
-    "title": "NYC passes Mamdani-backed bill that Amazon said will make it move delivery operations out of the city",
-    "why": "The new law targets a competitor rather than UPS directly."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/news/york-city-due-pass-safety-171327520.html",
-    "plain": "New York City approved new licensing rules that target subcontracted couriers used by online retailers like Amazon.",
-    "source": "Reuters",
-    "summary": "NEW YORK, Dec 17 (Reuters) - New York City lawmakers approved new licensing rules in a Thursday vote that target Amazon.com's use of subcontracted package couriers in a move that could upend how the online retailer conducts business in the nation's largest city.",
-    "tag": "neutral",
-    "title": "New York City approves safety bill regulating Amazon package deliveries",
-    "why": "The regulation focuses on competitor delivery methods."
-   },
-   {
-    "date": "2026-12-17",
-    "link": "https://finance.yahoo.com/small-business/articles/returnpro-nrf-release-latest-data-194455327.html",
-    "plain": "A new report projects that about one in five holiday sales will be returned by shoppers during the season.",
-    "source": "Exec Edge",
-    "summary": "By Karen Roman ReturnPro together with the National Retail Federation said they released early findings from their \u201cState of Retail Returns 2027\u201d report, which found that around 1 in 5 holiday sales are expected to be returned in 2026. The full study, expected for early January 2027, found holiday returns are projected to rise with [\u2026] The post ReturnPro & NRF Release Latest Data on Holiday Retail Returns appeared first on ExecEdge.",
-    "tag": "neutral",
-    "title": "ReturnPro & NRF Release Latest Data on Holiday Retail Returns",
-    "why": "Return rates reflect general retail trends rather than UPS specifics."
+    "title": "What Could Boeing (BA) Gain From Its 20 Freighter Order?",
+    "why": "Expanding the cargo fleet helps handle more freight."
    }
   ],
-  "overview": "UPS is expanding its cargo planes to meet customer demand, while a new New York City safety bill targeting competitors could impact local delivery operations."
+  "overview": "UPS is buying 20 new cargo planes to focus on healthcare and tech shipments, while delivering high on-time delivery rates during the holiday shopping season."
  },
- "news_fetched": "2026-12-19",
+ "news_fetched": "2026-12-22",
  "profile": {
   "beta": 0.917,
   "city": "Atlanta",
   "country": "United States",
   "employees": 460000.0,
-  "forward_pe": 13.600761,
+  "forward_pe": 13.902725,
   "high_52w": 122.41,
   "industry": "Integrated Freight & Logistics",
   "long_name": "United Parcel Service, Inc.",
   "low_52w": 91.56,
-  "market_cap": 93576486912.0,
-  "pe": 21.175337,
+  "market_cap": 95654068224.0,
+  "pe": 21.479923,
   "profit_margin": 0.0484,
   "quote_type": "EQUITY",
   "revenue": 91367997440.0,

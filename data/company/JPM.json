@@ -103,128 +103,128 @@
  },
  "news": [
   {
-   "date": "2026-12-18",
-   "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoin-posts-another-losing-week-8458",
-   "source": "CryptoProwl",
-   "summary": "Bitcoin\u2019s (CRYPTO: $BTC) December struggles continue as the largest cryptocurrency posted another losing week...",
-   "title": "Weekly Wrap: Bitcoin Posts Another Losing Week"
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-co-bank-america-235137314.html",
+   "source": "MT Newswires",
+   "summary": "JPMorgan Chase & Co (JPM) and Bank of America Corp. (BAC) will keep their current surcharges for glo",
+   "title": "JPMorgan Chase & Co, Bank of America Avoid Higher Capital Surcharges Next Year Under Fed Cap"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://finance.yahoo.com/technology/ai/articles/infleqtion-infq-deepened-quantum-computing-221310395.html",
-   "source": "Simply Wall St.",
-   "summary": "Infleqtion (NYSE:INFQ) reported multiple new quantum computing collaborations, including financial modeling work with JPMorganChase using its Sqale system. The company disclosed a quantum networking partnership with memQ, Inc. focused on integrating hardware for interoperable quantum links. Infleqtion also expanded work with academic groups to advance neutral atom quantum computing platforms for hardware and software research. The rapid run of JPMorganChase experiments, memQ networking work,...",
-   "title": "Infleqtion (INFQ) Deepened Its Quantum Computing Partnerships Across Finance Networking And Research"
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/economy/policy/articles/fed-holds-jpmorgan-bofa-capital-233022373.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- The Federal Reserve announced Monday that it will cap 2027 capital surcharges for JPMorgan Chase & Co (NYSE:JPM) and Bank of America Corp (NYSE:BAC) at 2026 levels, sparing both lenders from scheduled increases next year. The temporary freeze keeps the additional buffer flat through Dec. 31, 2027, preventing what regulators described as \"unnecessary volatility in capital requirements\" during a transitional period before broader rule changes take effect.",
+   "title": "Fed holds JPMorgan, BofA capital surcharges flat through 2027"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://247wallst.com/investing/2026/12/18/140-billion-of-stock-buying-could-be-coming-before-year-end-jpmorgan-says/",
+   "date": "2026-12-21",
+   "link": "https://247wallst.com/investing/2026/12/21/elon-musks-spacex-could-reach-500-in-2027-says-jpmorgan-heres-the-one-shift-behind-the-call/",
    "source": "24/7 Wall St.",
-   "summary": "A brutal quarter has left pension funds and balanced portfolios badly out of balance, and the fix forces them to buy what everyone fears. With a record options expiration and a thin holiday week ahead, the timing could matter more than the size.",
-   "title": "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says"
+   "summary": "SpaceX now earns more from AI compute than from rockets or Starlink, and one JPMorgan analyst thinks that pivot justifies a price far beyond what Wall Street expects. The math behind it hinges on a single bet Musk keeps repeating.",
+   "title": "Elon Musk\u2019s SpaceX Could Reach $500 in 2027, Says JPMorgan. Here\u2019s the One Shift Behind the Call"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/",
-   "source": "Motley Fool",
-   "summary": "Index funds are buying.",
-   "title": "Why Anthropic Stock Is Up Again"
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/technology/articles/jpmorgan-names-top-7-semiconductor-162414023.html",
+   "source": "GuruFocus.com",
+   "summary": "Broadcom Leads JPMorgan's 2027 Chip Picks as Custom AI Processors Gain Ground",
+   "title": "JPMorgan Names Top 7 Semiconductor Stocks for 2027"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.barrons.com/articles/stock-market-federal-reserve-ai-jpmorgan-6831ef1b?siteid=yhoof2&yptr=yahoo",
-   "source": "Barrons.com",
-   "summary": "Stocks have had a rough year. More interest rate hikes and other factors could mean further trouble ahead in 2027.",
-   "title": "The Triple Threat That Could Trip Up Stocks in 2027"
+   "date": "2026-12-21",
+   "link": "https://247wallst.com/investing/2026/12/21/spacex-stock-fell-22-in-its-first-month-in-the-nasdaq-100-now-its-anthropics-turn/",
+   "source": "24/7 Wall St.",
+   "summary": "Anthropic hits the Nasdaq-100 on a record close, with three share unlocks looming and no earnings report to back its valuation. SpaceX's rocky first month in the index offers a warning, but one detail separates the two stocks.",
+   "title": "SpaceX Stock Fell 22% in Its First Month in the Nasdaq-100. Now It\u2019s Anthropic\u2019s Turn"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://www.investors.com/research/options/jpmorgan-jpm-stock-covered-call-options-dividend/?src=A00220&yptr=yahoo",
-   "source": "Investor's Business Daily",
-   "summary": "JPMorgan currently pays a 2.2% dividend and we can increase that yield by trading a long-term covered call strategy.",
-   "title": "A Covered Call Is One Way To Boost JPMorgan Stock's Dividend"
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/technology/ai/articles/does-jpmorgan-chase-jpm-july-140818334.html",
+   "source": "Simply Wall St.",
+   "summary": "JPMorgan Chase (NYSE:JPM) has set July 2027 as its deadline to shift key infrastructure to post-quantum encryption. The bank is pairing the encryption overhaul with coordinated financing work in the semiconductor sector to support required hardware changes. Rival financial institutions are beginning to outline their own quantum security timelines in response to JPMorgan Chase's move. JPMorgan's July 2027 push into post-quantum encryption sits within wider technology risk trends that our...",
+   "title": "What Does JPMorgan Chase (JPM) July 2027 Quantum Security Deadline Mean?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "857e59434fd5",
+  "digest": "e79e2dc75494",
   "items": [
    {
-    "date": "2026-12-18",
-    "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoin-posts-another-losing-week-8458",
-    "plain": "",
-    "source": "CryptoProwl",
-    "summary": "Bitcoin\u2019s (CRYPTO: $BTC) December struggles continue as the largest cryptocurrency posted another losing week...",
-    "tag": "neutral",
-    "title": "Weekly Wrap: Bitcoin Posts Another Losing Week",
-    "why": ""
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://finance.yahoo.com/technology/ai/articles/infleqtion-infq-deepened-quantum-computing-221310395.html",
-    "plain": "JPMorgan teamed up with a quantum computing company to work on financial modeling using new computer systems.",
-    "source": "Simply Wall St.",
-    "summary": "Infleqtion (NYSE:INFQ) reported multiple new quantum computing collaborations, including financial modeling work with JPMorganChase using its Sqale system. The company disclosed a quantum networking partnership with memQ, Inc. focused on integrating hardware for interoperable quantum links. Infleqtion also expanded work with academic groups to advance neutral atom quantum computing platforms for hardware and software research. The rapid run of JPMorganChase experiments, memQ networking work,...",
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-co-bank-america-235137314.html",
+    "plain": "Regulators will not increase the extra financial buffer JPMorgan needs to hold next year, keeping it at current levels.",
+    "source": "MT Newswires",
+    "summary": "JPMorgan Chase & Co (JPM) and Bank of America Corp. (BAC) will keep their current surcharges for glo",
     "tag": "good",
-    "title": "Infleqtion (INFQ) Deepened Its Quantum Computing Partnerships Across Finance Networking And Research",
-    "why": "Advanced technology helps the bank improve its financial models."
+    "title": "JPMorgan Chase & Co, Bank of America Avoid Higher Capital Surcharges Next Year Under Fed Cap",
+    "why": "It keeps more cash free for regular business use."
    },
    {
-    "date": "2026-12-18",
-    "link": "https://247wallst.com/investing/2026/12/18/140-billion-of-stock-buying-could-be-coming-before-year-end-jpmorgan-says/",
-    "plain": "JPMorgan says pension funds and other large portfolios might buy up to 140 billion dollars in stock before the year ends.",
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/economy/policy/articles/fed-holds-jpmorgan-bofa-capital-233022373.html",
+    "plain": "The Federal Reserve decided to freeze JPMorgan's required capital buffer flat through the end of 2027.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- The Federal Reserve announced Monday that it will cap 2027 capital surcharges for JPMorgan Chase & Co (NYSE:JPM) and Bank of America Corp (NYSE:BAC) at 2026 levels, sparing both lenders from scheduled increases next year. The temporary freeze keeps the additional buffer flat through Dec. 31, 2027, preventing what regulators described as \"unnecessary volatility in capital requirements\" during a transitional period before broader rule changes take effect.",
+    "tag": "good",
+    "title": "Fed holds JPMorgan, BofA capital surcharges flat through 2027",
+    "why": "It prevents unexpected costs from holding extra money in reserve."
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://247wallst.com/investing/2026/12/21/elon-musks-spacex-could-reach-500-in-2027-says-jpmorgan-heres-the-one-shift-behind-the-call/",
+    "plain": "A bank analyst published a positive outlook on SpaceX due to its growth in artificial intelligence computer technology.",
     "source": "24/7 Wall St.",
-    "summary": "A brutal quarter has left pension funds and balanced portfolios badly out of balance, and the fix forces them to buy what everyone fears. With a record options expiration and a thin holiday week ahead, the timing could matter more than the size.",
+    "summary": "SpaceX now earns more from AI compute than from rockets or Starlink, and one JPMorgan analyst thinks that pivot justifies a price far beyond what Wall Street expects. The math behind it hinges on a single bet Musk keeps repeating.",
     "tag": "neutral",
-    "title": "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says",
-    "why": "This reports on market activity rather than bank operations."
+    "title": "Elon Musk\u2019s SpaceX Could Reach $500 in 2027, Says JPMorgan. Here\u2019s the One Shift Behind the Call",
+    "why": "It shows research work rather than direct business income."
    },
    {
-    "date": "2026-12-18",
-    "link": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Index funds are buying.",
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/technology/articles/jpmorgan-names-top-7-semiconductor-162414023.html",
+    "plain": "The bank released its list of top recommended computer chip stocks to watch for the year 2027.",
+    "source": "GuruFocus.com",
+    "summary": "Broadcom Leads JPMorgan's 2027 Chip Picks as Custom AI Processors Gain Ground",
     "tag": "neutral",
-    "title": "Why Anthropic Stock Is Up Again",
-    "why": ""
+    "title": "JPMorgan Names Top 7 Semiconductor Stocks for 2027",
+    "why": "It is standard research output rather than operational activity."
    },
    {
-    "date": "2026-12-18",
-    "link": "https://www.barrons.com/articles/stock-market-federal-reserve-ai-jpmorgan-6831ef1b?siteid=yhoof2&yptr=yahoo",
-    "plain": "",
-    "source": "Barrons.com",
-    "summary": "Stocks have had a rough year. More interest rate hikes and other factors could mean further trouble ahead in 2027.",
+    "date": "2026-12-21",
+    "link": "https://247wallst.com/investing/2026/12/21/spacex-stock-fell-22-in-its-first-month-in-the-nasdaq-100-now-its-anthropics-turn/",
+    "plain": "A news report discussed how a space company stock dropped after joining an index, while another tech company joins.",
+    "source": "24/7 Wall St.",
+    "summary": "Anthropic hits the Nasdaq-100 on a record close, with three share unlocks looming and no earnings report to back its valuation. SpaceX's rocky first month in the index offers a warning, but one detail separates the two stocks.",
     "tag": "neutral",
-    "title": "The Triple Threat That Could Trip Up Stocks in 2027",
-    "why": ""
+    "title": "SpaceX Stock Fell 22% in Its First Month in the Nasdaq-100. Now It\u2019s Anthropic\u2019s Turn",
+    "why": "The news focuses on external tech companies, not JPMorgan."
    },
    {
-    "date": "2026-12-18",
-    "link": "https://www.investors.com/research/options/jpmorgan-jpm-stock-covered-call-options-dividend/?src=A00220&yptr=yahoo",
-    "plain": "",
-    "source": "Investor's Business Daily",
-    "summary": "JPMorgan currently pays a 2.2% dividend and we can increase that yield by trading a long-term covered call strategy.",
-    "tag": "good",
-    "title": "A Covered Call Is One Way To Boost JPMorgan Stock's Dividend",
-    "why": ""
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/technology/ai/articles/does-jpmorgan-chase-jpm-july-140818334.html",
+    "plain": "The bank set a strict timeline to upgrade its core computer systems to advanced quantum security by July 2027.",
+    "source": "Simply Wall St.",
+    "summary": "JPMorgan Chase (NYSE:JPM) has set July 2027 as its deadline to shift key infrastructure to post-quantum encryption. The bank is pairing the encryption overhaul with coordinated financing work in the semiconductor sector to support required hardware changes. Rival financial institutions are beginning to outline their own quantum security timelines in response to JPMorgan Chase's move. JPMorgan's July 2027 push into post-quantum encryption sits within wider technology risk trends that our...",
+    "tag": "neutral",
+    "title": "What Does JPMorgan Chase (JPM) July 2027 Quantum Security Deadline Mean?",
+    "why": "It is an internal technology upgrade for security purposes."
    }
   ],
-  "overview": "Recent news highlights JPMorgan working on new technology partnerships and estimating large stock purchases by other retirement funds."
+  "overview": "JPMorgan Chase avoids higher regulatory reserve requirements, sets a quantum security deadline, and provides market research on chip stocks and space technology."
  },
- "news_fetched": "2026-12-19",
+ "news_fetched": "2026-12-22",
  "profile": {
   "beta": 1.026,
   "city": "New York",
   "country": "United States",
   "employees": 322964.0,
-  "forward_pe": 11.872517,
+  "forward_pe": 11.949737,
   "high_52w": 366.5,
   "industry": "Banks - Diversified",
   "long_name": "JPMorgan Chase & Co.",
   "low_52w": 279.1,
-  "market_cap": 807916142592.0,
-  "pe": 12.761326,
+  "market_cap": 812430655488.0,
+  "pe": 12.620874,
   "profit_margin": 0.34592,
   "quote_type": "EQUITY",
   "revenue": 190732992512.0,

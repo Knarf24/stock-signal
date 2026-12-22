@@ -83,6 +83,10 @@
   [
    "2026-09-21",
    0.751
+  ],
+  [
+   "2026-12-21",
+   1.181
   ]
  ],
  "explain": {
@@ -103,123 +107,123 @@
  },
  "news": [
   {
-   "date": "2026-12-19",
-   "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v",
-   "source": "Stocktwits",
-   "summary": "Cybersecurity stocks were among the top gainers after BofA highlighted a \u201cgolden age\u201d for cybersecurity.",
-   "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade\u2014 ANT, BB, MSFT, NKE In Focus"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://247wallst.com/investing/etf/2026/12/18/schg-vs-qqq-vs-vug-which-growth-etf-is-the-better-buy-for-investors-in-their-30s/",
-   "source": "24/7 Wall St.",
-   "summary": "One of these three growth ETFs posted the best returns in every window we tested, yet it may not be the smartest pick for a 30-year horizon. Fees, overlap, and a hidden concentration problem change the math.",
-   "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3?siteid=yhoof2&yptr=yahoo",
-   "source": "The Wall Street Journal",
-   "summary": "Shares of AI-lab Anthropic jumped 13% Friday as the stock prepares to join the Nasdaq-100 index Monday morning.",
-   "title": "Anthropic Stock Soars on Nasdaq-100 Eve"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://www.trefis.com/stock/qqq/articles/635532/1-million-in-qqq-five-years-ago-what-is-it-worth-now-2/2026-12-18",
+   "date": "2026-12-21",
+   "link": "https://www.trefis.com/stock/ant/articles/636985/3-things-to-watch-this-week-anthropic-s-155-inflation-s-0-3-and-santa-s-3-year-miss/2026-12-21",
    "source": "Trefis",
-   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "title": "QQQ Beat SPY In Five Years Despite 35% Fall"
+   "summary": "Last week the S&P 500 rose 5.9% in three days, its best three days since April 2025, yet the S&P 500 fund is only back where it stood on Nov 18. Three things this week show whether that jump holds: Anthropic's first days in the Nasdaq-100 after a 12.8% index-day jump to $155.07, Wednesday's November reading of the Fed's preferred inflation gauge after core prices rose 3.3% in the year to October, and a Santa window that missed in 2023, 2024 and 2025.",
+   "title": "Anthropic, Inflation And Santa: 3 Things To Watch"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-advance-us-180811122.html",
+   "date": "2026-12-21",
+   "link": "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21",
+   "source": "Trefis",
+   "summary": "The average S&P 500 stock beat the index by 5.8 points so far in 2026, counting dividends, the widest lead in a rising year since 2010. Rebuilt from its holdings, the index got just 0.3 points of its gain from its ten largest companies, about 41% of it on New Year\u2019s Eve, and 8.3 points from the other 492. A lead this big has come five times since 2004, and it said nothing reliable about the next year.",
+   "title": "Equal Weight Beat The S&P 500. Switch Now?"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-180636449.html",
    "source": "MT Newswires",
-   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
-   "title": "Exchange-Traded Funds Advance as US Equities Rise After Midday"
+   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded Inve",
+   "title": "Exchange-Traded Funds Higher as US Equities Rise After Midday"
   },
   {
-   "date": "2026-12-18",
-   "link": "https://247wallst.com/investing/2026/12/18/anthropic-climbs-4-to-a-record-high-as-index-funds-get-ready-to-buy-ahead-of-its-nasdaq-100-debut-its-up-48-in-a-month/",
+   "date": "2026-12-21",
+   "link": "https://www.fool.com/investing/2026/12/21/why-anthropic-stock-is-down-today/",
+   "source": "Motley Fool",
+   "summary": "Anthropic just joined the Nasdaq-100. Why is it falling?",
+   "title": "Why Anthropic Stock Is Down Today"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://www.trefis.com/stock/mu/articles/636965/micron-stock-fell-34-as-sales-doubled-peak-in/2026-12-21",
+   "source": "Trefis",
+   "summary": "Micron (MU) closed at $806.37 on Friday, December 18, 34% below its record close of $1,213.56 on June 25, even as it sold a record $63.6 billion of memory chips in the quarter to early December. In six of the seven memory cycles since 1995, the stock topped by the month its best sales quarter ended; in 2010 it peaked five months after. After past peaks it fell 50% to 93% from its high, and investors now pay 5.0 times its past year of sales, down from 17.9 on May 27.",
+   "title": "Micron Stock Fell 34% As Sales Doubled. Peak In?"
+  },
+  {
+   "date": "2026-12-21",
+   "link": "https://247wallst.com/investing/2026/12/21/qqq-just-added-kimberly-clark-a-diaper-stock-with-a-5-yield/",
    "source": "24/7 Wall St.",
-   "summary": "Index funds must buy Anthropic on December 21, and traders are already front-running them. But lockup expirations, a skeptical Barron's, and a wave of leveraged short bets could turn the passive-demand story on its head.",
-   "title": "Anthropic Climbs 4% to a Record High as Index Funds Get Ready to Buy Ahead of Its Nasdaq-100 Debut. It\u2019s Up 48% in a Month"
+   "summary": "A consumer staples giant just crashed a fund packed with chip and software stocks, and it brought a mountain of fresh debt along. Does a dividend this big hold up once the Kenvue bills come due?",
+   "title": "QQQ Just Added Kimberly-Clark, a Diaper Stock With a 5% Yield"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c4462d0a3a27",
+  "digest": "1f69bc702168",
   "items": [
    {
-    "date": "2026-12-19",
-    "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v",
-    "plain": "US stock markets finished the week higher as artificial intelligence trades rebounded and cybersecurity stocks gained.",
-    "source": "Stocktwits",
-    "summary": "Cybersecurity stocks were among the top gainers after BofA highlighted a \u201cgolden age\u201d for cybersecurity.",
-    "tag": "good",
-    "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade\u2014 ANT, BB, MSFT, NKE In Focus",
-    "why": "Higher stock markets increase overall fund value."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://247wallst.com/investing/etf/2026/12/18/schg-vs-qqq-vs-vug-which-growth-etf-is-the-better-buy-for-investors-in-their-30s/",
-    "plain": "An article compared three growth funds to see which is best for investors in their thirties.",
-    "source": "24/7 Wall St.",
-    "summary": "One of these three growth ETFs posted the best returns in every window we tested, yet it may not be the smartest pick for a 30-year horizon. Fees, overlap, and a hidden concentration problem change the math.",
-    "tag": "neutral",
-    "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
-    "why": "It is an educational comparison without direct impact."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3?siteid=yhoof2&yptr=yahoo",
-    "plain": "Anthropic stock rose as it prepares to join the Nasdaq-100 index.",
-    "source": "The Wall Street Journal",
-    "summary": "Shares of AI-lab Anthropic jumped 13% Friday as the stock prepares to join the Nasdaq-100 index Monday morning.",
-    "tag": "neutral",
-    "title": "Anthropic Stock Soars on Nasdaq-100 Eve",
-    "why": "Index composition updates happen regularly."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://www.trefis.com/stock/qqq/articles/635532/1-million-in-qqq-five-years-ago-what-is-it-worth-now-2/2026-12-18",
-    "plain": "The QQQ fund outperformed the SPY fund over five years despite a large price fall.",
+    "date": "2026-12-21",
+    "link": "https://www.trefis.com/stock/ant/articles/636985/3-things-to-watch-this-week-anthropic-s-155-inflation-s-0-3-and-santa-s-3-year-miss/2026-12-21",
+    "plain": "Anthropic joined the Nasdaq-100 after a big price jump, while investors watch inflation reports.",
     "source": "Trefis",
-    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-    "tag": "good",
-    "title": "QQQ Beat SPY In Five Years Despite 35% Fall",
-    "why": "Past outperformance highlights strong historical fund returns."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-advance-us-180811122.html",
-    "plain": "Broad market exchange-traded funds advanced as United States equities rose after midday.",
-    "source": "MT Newswires",
-    "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
-    "tag": "good",
-    "title": "Exchange-Traded Funds Advance as US Equities Rise After Midday",
-    "why": "Rising equities generally increase fund values."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://247wallst.com/investing/2026/12/18/anthropic-climbs-4-to-a-record-high-as-index-funds-get-ready-to-buy-ahead-of-its-nasdaq-100-debut-its-up-48-in-a-month/",
-    "plain": "Anthropic climbed to a record high as index funds prepared to buy shares for the Nasdaq-100 debut.",
-    "source": "24/7 Wall St.",
-    "summary": "Index funds must buy Anthropic on December 21, and traders are already front-running them. But lockup expirations, a skeptical Barron's, and a wave of leveraged short bets could turn the passive-demand story on its head.",
+    "summary": "Last week the S&P 500 rose 5.9% in three days, its best three days since April 2025, yet the S&P 500 fund is only back where it stood on Nov 18. Three things this week show whether that jump holds: Anthropic's first days in the Nasdaq-100 after a 12.8% index-day jump to $155.07, Wednesday's November reading of the Fed's preferred inflation gauge after core prices rose 3.3% in the year to October, and a Santa window that missed in 2023, 2024 and 2025.",
     "tag": "neutral",
-    "title": "Anthropic Climbs 4% to a Record High as Index Funds Get Ready to Buy Ahead of Its Nasdaq-100 Debut. It\u2019s Up 48% in a Month",
-    "why": "Index funds must adjust holdings to match the index."
+    "title": "Anthropic, Inflation And Santa: 3 Things To Watch",
+    "why": "It shows index changes without changing core business operations."
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21",
+    "plain": "The average stock in the S&P 500 beat the overall index lead in 2026.",
+    "source": "Trefis",
+    "summary": "The average S&P 500 stock beat the index by 5.8 points so far in 2026, counting dividends, the widest lead in a rising year since 2010. Rebuilt from its holdings, the index got just 0.3 points of its gain from its ten largest companies, about 41% of it on New Year\u2019s Eve, and 8.3 points from the other 492. A lead this big has come five times since 2004, and it said nothing reliable about the next year.",
+    "tag": "neutral",
+    "title": "Equal Weight Beat The S&P 500. Switch Now?",
+    "why": "It describes market statistics rather than direct fund business actions."
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-180636449.html",
+    "plain": "Exchange-traded funds rose as US equities went higher after midday.",
+    "source": "MT Newswires",
+    "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded Inve",
+    "tag": "neutral",
+    "title": "Exchange-Traded Funds Higher as US Equities Rise After Midday",
+    "why": "It reports broad market price movement, not company business performance."
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://www.fool.com/investing/2026/12/21/why-anthropic-stock-is-down-today/",
+    "plain": "Anthropic stock fell shortly after joining the Nasdaq-100 index.",
+    "source": "Motley Fool",
+    "summary": "Anthropic just joined the Nasdaq-100. Why is it falling?",
+    "tag": "neutral",
+    "title": "Why Anthropic Stock Is Down Today",
+    "why": "Stock price drops do not directly impact the fund's business."
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://www.trefis.com/stock/mu/articles/636965/micron-stock-fell-34-as-sales-doubled-peak-in/2026-12-21",
+    "plain": "Micron stock fell 34 percent from its record close despite selling record memory chips.",
+    "source": "Trefis",
+    "summary": "Micron (MU) closed at $806.37 on Friday, December 18, 34% below its record close of $1,213.56 on June 25, even as it sold a record $63.6 billion of memory chips in the quarter to early December. In six of the seven memory cycles since 1995, the stock topped by the month its best sales quarter ended; in 2010 it peaked five months after. After past peaks it fell 50% to 93% from its high, and investors now pay 5.0 times its past year of sales, down from 17.9 on May 27.",
+    "tag": "neutral",
+    "title": "Micron Stock Fell 34% As Sales Doubled. Peak In?",
+    "why": "It discusses stock price drops rather than the fund's direct business."
+   },
+   {
+    "date": "2026-12-21",
+    "link": "https://247wallst.com/investing/2026/12/21/qqq-just-added-kimberly-clark-a-diaper-stock-with-a-5-yield/",
+    "plain": "Kimberly-Clark was added to the fund, bringing fresh debt along with its consumer staples business.",
+    "source": "24/7 Wall St.",
+    "summary": "A consumer staples giant just crashed a fund packed with chip and software stocks, and it brought a mountain of fresh debt along. Does a dividend this big hold up once the Kenvue bills come due?",
+    "tag": "mixed",
+    "title": "QQQ Just Added Kimberly-Clark, a Diaper Stock With a 5% Yield",
+    "why": "Adding a consumer company diversifies the fund with steady products and added debt."
    }
   ],
-  "overview": "Recent news covers stock market rebounds, fund comparisons, and Anthropic joining the Nasdaq-100 index."
+  "overview": "Recent news covers market movements, including Anthropic joining the Nasdaq-100 and Kimberly-Clark being added to the fund."
  },
- "news_fetched": "2026-12-19",
+ "news_fetched": "2026-12-22",
  "profile": {
   "expense_ratio": 0.18,
   "fund_assets": 462439645184.0,
   "high_52w": 762.86,
   "long_name": "Invesco QQQ Trust",
   "low_52w": 555.6,
-  "pe": 25.461367,
+  "pe": 25.464745,
   "quote_type": "ETF",
   "summary": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index\u00ae, the adviser adjusts the securities from time to time to conform to periodic changes in the identity and/or relative weights of index securities. The composition and weighting of the securities portion of a portfolio deposit are also adjusted to conform to changes in the index."
  }
