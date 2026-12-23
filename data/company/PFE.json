@@ -101,116 +101,116 @@
  },
  "news": [
   {
+   "date": "2026-12-23",
+   "link": "https://www.thestreet.com/investing/chevron-pfizer-could-offer-income-security-as-sp-500-risks-rise",
+   "source": "TheStreet",
+   "summary": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
+   "title": "Strategist picks Chevron & Pfizer for dividends as S&P risks rise"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/video/pfizer-six-percent-dividend-pays-222130775.html",
+   "source": " TheStreet",
+   "summary": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
+   "title": "Pfizer\u2019s Six Percent Dividend Pays Investors To Wait"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://www.trefis.com/stock/pfe/articles/637534/where-could-pfizer-s-next-growth-come-from/2026-12-22",
+   "source": "Trefis",
+   "summary": "Pfizer stock has slipped about 15% from its highest close of the past year, and the company's total sales were close to flat over that time. Yet one group of its medicines is growing quickly, and management is putting money behind it to make up for older drugs that are losing patent protection. So which medicines are these, and is the plan working yet.",
+   "title": "Where Could Pfizer's Next Growth Come From?"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://www.trefis.com/stock/mrna/articles/636675/moderna-stock-up-284-merck-2-which-to-own/2026-12-21",
+   "source": "Trefis",
+   "summary": "Moderna and Merck split the profits of the same cancer vaccine, yet from August 18, the day before its big result, to the December 17 close Moderna rose 284% and Merck 2%. When a small and a big company share a drug, the small one moves far more both ways: after its March 2020 COVID vaccine deal with Pfizer, BioNTech rose 1,018% to its high and then fell 78%. In eight past pairs since 2016, small partners fell a median 58% from their highs and big partners 33%, and the small partner ended ahead",
+   "title": "Same Vaccine, Moderna Up 284% And Merck 2%"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://www.tikr.com/blog/merck-and-modernas-cancer-vaccine-could-be-approved-in-2027-per-scott-gottlieb-thats-a-year-before-keytrudas-cliff?ref=yahoofinance&tlnk=yf-261222-cwjw243w",
+   "source": "TIKR",
+   "summary": "Key TakeawaysFormer FDA Commissioner Scott Gottlieb said Merck and Moderna could have their personalized cancer vaccine approved in melanoma in 2027. That would give Merck a new cancer franchise about a year or more before Keytruda, nearly half its 2025 sales, loses its U.",
+   "title": "Merck and Moderna\u2019s Cancer Vaccine Could Be Approved in 2027, per Scott Gottlieb. That\u2019s a Year Before Keytruda\u2019s Cliff"
+  },
+  {
    "date": "2026-12-21",
    "link": "https://247wallst.com/investing/2026/12/21/pfizer-pays-6-6-but-hasnt-raised-its-dividend-since-early-2025-retirees-are-being-paid-to-wait-or-set-up-for-a-cut/",
    "source": "24/7 Wall St.",
    "summary": "Pfizer's big yield looks safe on paper, yet its free cash flow barely covers the check it writes shareholders. With Eliquis patents expiring and a 2028 trough looming, one number shows how thin the cushion really is.",
    "title": "Pfizer Pays 6.6% but Hasn\u2019t Raised Its Dividend Since Early 2025. Retirees Are Being Paid to Wait or Set Up for a Cut"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://www.barchart.com/story/news/9383422/pfizer-has-huge-unusual-call-options-activity-is-pfe-too-cheap",
-   "source": "Barchart",
-   "summary": "Pfizer showed unusually heavy call option volume on Friday at an at-the-money strike price expiring in about a month. The market has absorbed its disappointing 2027 guidance. PFE may be too cheap here.",
-   "title": "Pfizer Has Huge, Unusual Call Options Activity - Is PFE Too Cheap?"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/healthcare/articles/corcepts-lifyorli-create-long-term-135100348.html",
-   "source": "Zacks",
-   "summary": "CORT aims to build on Lifyorli's early sales momentum as it explores ways to diversify its revenue base from its lead Cushing's syndrome drug, Korlym.",
-   "title": "Can Corcept's Lifyorli Create Long-Term Value Beyond Korlym?"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/healthcare/articles/does-milvexians-setback-weaken-bmys-130100525.html",
-   "source": "Zacks",
-   "summary": "BMY's milvexian setback raises the stakes for its upcoming AF readout as Camzyos and Eliquis sales support its cardiovascular franchise.",
-   "title": "Does Milvexian's Setback Weaken BMY's Long-Term Growth Outlook?"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/healthcare/articles/gt-biopharma-upping-dose-2027-024959980.html",
-   "source": "Simply Wall St.",
-   "summary": "Cell therapies are costly to manufacture and hard on patients. GT Biopharma (NASDAQ:GTBP) is testing a leaner approach with higher-dose trials set for 2027.",
-   "title": "GT Biopharma Is Upping The Dose In Its 2027 Clinical Trials"
-  },
-  {
-   "date": "2026-12-20",
-   "link": "https://www.fool.com/investing/2026/12/20/eli-lillys-next-weight-loss-drug-just-beat-its-current-best-seller-heres-what-it-means-for-novo-nordisk-viking-and-pfizer/",
-   "source": "Motley Fool",
-   "summary": "Eli Lilly's retatrutide threatens to dominate the weight-loss market, but there's still plenty to play for the rest of the industry.",
-   "title": "Eli Lilly's Next Weight-Loss Drug Just Beat Its Current Best Seller. Here's What It Means for Novo Nordisk, Viking, and Pfizer."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "2542a0578857",
+  "digest": "d870c715d566",
   "items": [
+   {
+    "date": "2026-12-23",
+    "link": "https://www.thestreet.com/investing/chevron-pfizer-could-offer-income-security-as-sp-500-risks-rise",
+    "plain": "A market expert chose Pfizer for regular cash payments to investors as the wider stock market faces risks.",
+    "source": "TheStreet",
+    "summary": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
+    "tag": "neutral",
+    "title": "Strategist picks Chevron & Pfizer for dividends as S&P risks rise",
+    "why": "It shows steady income for investors without changing business operations."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/video/pfizer-six-percent-dividend-pays-222130775.html",
+    "plain": "Pfizer offers a high dividend, which is a share of company profits paid to investors.",
+    "source": " TheStreet",
+    "summary": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
+    "tag": "neutral",
+    "title": "Pfizer\u2019s Six Percent Dividend Pays Investors To Wait",
+    "why": "It reflects ongoing cash payouts to shareholders."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://www.trefis.com/stock/pfe/articles/637534/where-could-pfizer-s-next-growth-come-from/2026-12-22",
+    "plain": "Pfizer sales are flat and some drugs are losing legal protection, but growing medicines might replace them.",
+    "source": "Trefis",
+    "summary": "Pfizer stock has slipped about 15% from its highest close of the past year, and the company's total sales were close to flat over that time. Yet one group of its medicines is growing quickly, and management is putting money behind it to make up for older drugs that are losing patent protection. So which medicines are these, and is the plan working yet.",
+    "tag": "mixed",
+    "title": "Where Could Pfizer's Next Growth Come From?",
+    "why": "New growing medicines help offset losses from older drugs."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://www.trefis.com/stock/mrna/articles/636675/moderna-stock-up-284-merck-2-which-to-own/2026-12-21",
+    "plain": "When a small company works with a giant like Pfizer, the small company stock price swings wildly.",
+    "source": "Trefis",
+    "summary": "Moderna and Merck split the profits of the same cancer vaccine, yet from August 18, the day before its big result, to the December 17 close Moderna rose 284% and Merck 2%. When a small and a big company share a drug, the small one moves far more both ways: after its March 2020 COVID vaccine deal with Pfizer, BioNTech rose 1,018% to its high and then fell 78%. In eight past pairs since 2016, small partners fell a median 58% from their highs and big partners 33%, and the small partner ended ahead",
+    "tag": "neutral",
+    "title": "Same Vaccine, Moderna Up 284% And Merck 2%",
+    "why": "It describes market price swings for partners rather than Pfizer business results."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://www.tikr.com/blog/merck-and-modernas-cancer-vaccine-could-be-approved-in-2027-per-scott-gottlieb-thats-a-year-before-keytrudas-cliff?ref=yahoofinance&tlnk=yf-261222-cwjw243w",
+    "plain": "Competitors Merck and Moderna might get a cancer vaccine approved in 2027.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysFormer FDA Commissioner Scott Gottlieb said Merck and Moderna could have their personalized cancer vaccine approved in melanoma in 2027. That would give Merck a new cancer franchise about a year or more before Keytruda, nearly half its 2025 sales, loses its U.",
+    "tag": "neutral",
+    "title": "Merck and Moderna\u2019s Cancer Vaccine Could Be Approved in 2027, per Scott Gottlieb. That\u2019s a Year Before Keytruda\u2019s Cliff",
+    "why": "It focuses on rival companies and their product timelines."
+   },
    {
     "date": "2026-12-21",
     "link": "https://247wallst.com/investing/2026/12/21/pfizer-pays-6-6-but-hasnt-raised-its-dividend-since-early-2025-retirees-are-being-paid-to-wait-or-set-up-for-a-cut/",
-    "plain": "Pfizer pays a large cash reward to its owners called a dividend, but its available cash barely covers the payment.",
+    "plain": "Pfizer pays a large dividend, but cash leftover after expenses barely covers these payments as drug patents expire.",
     "source": "24/7 Wall St.",
     "summary": "Pfizer's big yield looks safe on paper, yet its free cash flow barely covers the check it writes shareholders. With Eliquis patents expiring and a 2028 trough looming, one number shows how thin the cushion really is.",
     "tag": "bad",
     "title": "Pfizer Pays 6.6% but Hasn\u2019t Raised Its Dividend Since Early 2025. Retirees Are Being Paid to Wait or Set Up for a Cut",
-    "why": "Low cash cushion makes future shareholder payments risky."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://www.barchart.com/story/news/9383422/pfizer-has-huge-unusual-call-options-activity-is-pfe-too-cheap",
-    "plain": "Investors traded a very high number of contracts betting on the company's future share price after a weak outlook.",
-    "source": "Barchart",
-    "summary": "Pfizer showed unusually heavy call option volume on Friday at an at-the-money strike price expiring in about a month. The market has absorbed its disappointing 2027 guidance. PFE may be too cheap here.",
-    "tag": "neutral",
-    "title": "Pfizer Has Huge, Unusual Call Options Activity - Is PFE Too Cheap?",
-    "why": "Trading activity reflects market interest rather than direct business operations."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/healthcare/articles/corcepts-lifyorli-create-long-term-135100348.html",
-    "plain": "Corcept is working to grow sales of its new medicine to rely less on its older drug.",
-    "source": "Zacks",
-    "summary": "CORT aims to build on Lifyorli's early sales momentum as it explores ways to diversify its revenue base from its lead Cushing's syndrome drug, Korlym.",
-    "tag": "neutral",
-    "title": "Can Corcept's Lifyorli Create Long-Term Value Beyond Korlym?",
-    "why": "This news is about another company, not Pfizer."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/healthcare/articles/does-milvexians-setback-weaken-bmys-130100525.html",
-    "plain": "A competitor suffered a setback with a medicine that competes in the same heart disease market.",
-    "source": "Zacks",
-    "summary": "BMY's milvexian setback raises the stakes for its upcoming AF readout as Camzyos and Eliquis sales support its cardiovascular franchise.",
-    "tag": "neutral",
-    "title": "Does Milvexian's Setback Weaken BMY's Long-Term Growth Outlook?",
-    "why": "This describes a rival firm's product setback."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/healthcare/articles/gt-biopharma-upping-dose-2027-024959980.html",
-    "plain": "GT Biopharma is testing a new approach for its medical treatments with higher-dose trials.",
-    "source": "Simply Wall St.",
-    "summary": "Cell therapies are costly to manufacture and hard on patients. GT Biopharma (NASDAQ:GTBP) is testing a leaner approach with higher-dose trials set for 2027.",
-    "tag": "neutral",
-    "title": "GT Biopharma Is Upping The Dose In Its 2027 Clinical Trials",
-    "why": "This discusses a different company's clinical trials."
-   },
-   {
-    "date": "2026-12-20",
-    "link": "https://www.fool.com/investing/2026/12/20/eli-lillys-next-weight-loss-drug-just-beat-its-current-best-seller-heres-what-it-means-for-novo-nordisk-viking-and-pfizer/",
-    "plain": "A rival company created a new weight-loss medicine that performs better than existing top-selling products.",
-    "source": "Motley Fool",
-    "summary": "Eli Lilly's retatrutide threatens to dominate the weight-loss market, but there's still plenty to play for the rest of the industry.",
-    "tag": "bad",
-    "title": "Eli Lilly's Next Weight-Loss Drug Just Beat Its Current Best Seller. Here's What It Means for Novo Nordisk, Viking, and Pfizer.",
-    "why": "Stronger rival weight-loss products threaten market competition."
+    "why": "Low cash cushion makes maintaining payments difficult."
    }
   ],
-  "overview": "Pfizer faces challenges with cash flow and patent expirations while dealing with competitive pressures in the drug market."
+  "overview": "Pfizer faces slower sales and the loss of drug protections, while experts discuss its dividend payments and future growth plans."
  },
- "news_fetched": "2026-12-22",
+ "news_fetched": "2026-12-23",
  "profile": {
   "beta": 0.312,
   "city": "New York",

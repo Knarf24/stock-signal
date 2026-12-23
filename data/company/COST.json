@@ -110,115 +110,115 @@
  "news": [
   {
    "date": "2026-12-22",
-   "link": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/",
-   "source": "Motley Fool",
-   "summary": "The special committees of the respective companies could not come to a comprehensive agreement.",
-   "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety"
+   "link": "https://finance.yahoo.com/markets/stocks/article/costco-uses-tariff-refunds-to-lower-prices-on-ground-beef-toilet-paper-155015262.html",
+   "source": "Yahoo Finance",
+   "summary": "Costco is lowering its prices on its best-selling items.",
+   "title": "Costco uses tariff refunds to lower prices on ground beef, toilet paper"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/video/supermarkets-are-losing-market-share-is-it-prices-or-the-experience-184858420.html",
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/video/costcos-489-million-tariff-refund-is-a-win-for-shoppers-144846827.html",
    "source": "Yahoo Finance Video",
-   "summary": "Host Julie Hyman and her panel of experts weigh in on a Wall Street Journal report that big supermarket chains like Kroger (KR) are losing market share as shoppers visit more stores more often, and weigh cost against the shopping experience at Trader Joe's, Costco (COST), farmers' markets, and other alternatives.\n\nToday's panel includes Emily Peck, Axios Markets Reporter; Dave Nadig, ETF.com president; and Paisley Nardini, Tema ETFs Chief Investment Strategist.",
-   "title": "Supermarkets are losing market share: Is it prices or the experience?"
+   "summary": "Costco (COST) is passing savings back to customers after receiving $489 million in tariff refunds.\n\n\u201cThe 8:30\" hosts Jake Conley, Julie Hyman, and Pras Subramanian break down the wholesale retailer's pricing strategy and where shoppers can expect to see savings.",
+   "title": "Costco's $489 million tariff refund is a win for shoppers"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://www.usatoday.com/story/money/personal-finance/2026/12/21/costco-tariff-refunds-price-cuts/93337624007/",
-   "source": "USA TODAY",
-   "summary": "Costco is cutting prices on popular items after recovering $489 million in tariff refunds, passing savings along to shoppers.",
-   "title": "Costco gets $489M in tariff refunds. Here's what's cheaper"
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-cost-cuts-prices-211254277.html",
+   "source": "Simply Wall St.",
+   "summary": "Costco Wholesale (COST) is back in focus after using tariff refunds to cut prices on staple items, while its warehouses add new wellness and sports nutrition offerings that broaden the retailer\u2019s health focused shelf space. The tariff driven price cuts landed into a period where Costco Wholesale\u2019s 90 day share price return of 14.58% and year to date share price gain of 20.60% had already outpaced its recent pullback, with the stock down 6.50% over 30 days to US$1,030.56 as investors weigh...",
+   "title": "Costco Wholesale (COST) Cuts Prices And Expands Wellness, Is The Premium Already Priced In?"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-raises-fiscal-2027-outlook-153000974.html",
-   "source": "Zacks",
-   "summary": "Walmart raises its fiscal 2027 sales, operating income and earnings outlook as digital gains support profitability. Can rising costs and timing effects limit momentum?",
-   "title": "Walmart Raises Fiscal 2027 Outlook: Can Profit Growth Outpace Sales?"
+   "date": "2026-12-22",
+   "link": "https://www.foxbusiness.com/markets/costco-cutting-prices-popular-items-after-receiving-tariff-refunds",
+   "source": "Fox Business",
+   "summary": "Costco is turning $489 million in IEEPA tariff refunds into lower prices on ribeye steaks, Kirkland coffee, Christmas trees and more, Ron Vachris says.",
+   "title": "Costco cutting prices on popular items after receiving tariff refunds"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/buy-walmart-digital-growth-despite-152500950.html",
-   "source": "Zacks",
-   "summary": "Walmart's digital growth and expanding fee businesses support its outlook, but premium valuation, rising costs and weaker free cash flow complicate the buy case.",
-   "title": "Should You Buy Walmart for Digital Growth Despite Its Premium Price?"
+   "date": "2026-12-22",
+   "link": "https://www.thestreet.com/retail/costco-shares-big-expansion-plans-as-competition-heats-up",
+   "source": "TheStreet",
+   "summary": "The warehouse club giant has no intention of slowing down.",
+   "title": "Costco shares big expansion plans as competition heats up"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-gains-12-8-3-152200227.html",
-   "source": "Zacks",
-   "summary": "Walmart's 12.8% stock rally highlights digital growth, improving e-commerce profitability and expanding fee businesses. Can momentum overcome valuation and cost pressures?",
-   "title": "Walmart Gains 12.8% in 3 Months: Can Digital Momentum Keep It Going?"
+   "date": "2026-12-22",
+   "link": "https://www.thestreet.com/retail/costco-says-more-executive-member-benefits-are-coming",
+   "source": "TheStreet",
+   "summary": "The company is taking big steps to encourage members to sign up for the higher-cost tier.",
+   "title": "Costco says more Executive member benefits are coming"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "f63a28a277fd",
+  "digest": "62f8073ea1a4",
   "items": [
    {
     "date": "2026-12-22",
-    "link": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "The special committees of the respective companies could not come to a comprehensive agreement.",
-    "tag": "neutral",
-    "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
-    "why": ""
+    "link": "https://finance.yahoo.com/markets/stocks/article/costco-uses-tariff-refunds-to-lower-prices-on-ground-beef-toilet-paper-155015262.html",
+    "plain": "Costco is using tax refunds to lower prices on ground beef and toilet paper.",
+    "source": "Yahoo Finance",
+    "summary": "Costco is lowering its prices on its best-selling items.",
+    "tag": "good",
+    "title": "Costco uses tariff refunds to lower prices on ground beef, toilet paper",
+    "why": "Lower prices attract more shoppers to the stores."
    },
    {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/video/supermarkets-are-losing-market-share-is-it-prices-or-the-experience-184858420.html",
-    "plain": "Reports show traditional supermarkets are losing ground to alternatives like Costco as shoppers visit multiple stores to compare prices and experiences.",
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/video/costcos-489-million-tariff-refund-is-a-win-for-shoppers-144846827.html",
+    "plain": "Costco received a 489 million dollar tax refund and is passing the savings to customers.",
     "source": "Yahoo Finance Video",
-    "summary": "Host Julie Hyman and her panel of experts weigh in on a Wall Street Journal report that big supermarket chains like Kroger (KR) are losing market share as shoppers visit more stores more often, and weigh cost against the shopping experience at Trader Joe's, Costco (COST), farmers' markets, and other alternatives.\n\nToday's panel includes Emily Peck, Axios Markets Reporter; Dave Nadig, ETF.com president; and Paisley Nardini, Tema ETFs Chief Investment Strategist.",
+    "summary": "Costco (COST) is passing savings back to customers after receiving $489 million in tariff refunds.\n\n\u201cThe 8:30\" hosts Jake Conley, Julie Hyman, and Pras Subramanian break down the wholesale retailer's pricing strategy and where shoppers can expect to see savings.",
     "tag": "good",
-    "title": "Supermarkets are losing market share: Is it prices or the experience?",
-    "why": "Shows shoppers prefer Costco over standard grocery stores."
+    "title": "Costco's $489 million tariff refund is a win for shoppers",
+    "why": "Passing savings to customers builds loyalty and drives sales."
    },
    {
-    "date": "2026-12-21",
-    "link": "https://www.usatoday.com/story/money/personal-finance/2026/12/21/costco-tariff-refunds-price-cuts/93337624007/",
-    "plain": "Costco got back 489 million dollars in government taxes on imported goods and is using the money to make popular items cheaper.",
-    "source": "USA TODAY",
-    "summary": "Costco is cutting prices on popular items after recovering $489 million in tariff refunds, passing savings along to shoppers.",
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-cost-cuts-prices-211254277.html",
+    "plain": "Costco cut prices using tax refunds and added new wellness and sports nutrition products.",
+    "source": "Simply Wall St.",
+    "summary": "Costco Wholesale (COST) is back in focus after using tariff refunds to cut prices on staple items, while its warehouses add new wellness and sports nutrition offerings that broaden the retailer\u2019s health focused shelf space. The tariff driven price cuts landed into a period where Costco Wholesale\u2019s 90 day share price return of 14.58% and year to date share price gain of 20.60% had already outpaced its recent pullback, with the stock down 6.50% over 30 days to US$1,030.56 as investors weigh...",
     "tag": "good",
-    "title": "Costco gets $489M in tariff refunds. Here's what's cheaper",
-    "why": "Lower prices attract more shoppers to buy items."
+    "title": "Costco Wholesale (COST) Cuts Prices And Expands Wellness, Is The Premium Already Priced In?",
+    "why": "Adding health products broadens what shoppers can buy."
    },
    {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-raises-fiscal-2027-outlook-153000974.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "Walmart raises its fiscal 2027 sales, operating income and earnings outlook as digital gains support profitability. Can rising costs and timing effects limit momentum?",
+    "date": "2026-12-22",
+    "link": "https://www.foxbusiness.com/markets/costco-cutting-prices-popular-items-after-receiving-tariff-refunds",
+    "plain": "Costco is using 489 million dollars in tax refunds to lower prices on steaks, coffee, and trees.",
+    "source": "Fox Business",
+    "summary": "Costco is turning $489 million in IEEPA tariff refunds into lower prices on ribeye steaks, Kirkland coffee, Christmas trees and more, Ron Vachris says.",
     "tag": "good",
-    "title": "Walmart Raises Fiscal 2027 Outlook: Can Profit Growth Outpace Sales?",
-    "why": ""
+    "title": "Costco cutting prices on popular items after receiving tariff refunds",
+    "why": "Cheaper popular items encourage people to shop more."
    },
    {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/buy-walmart-digital-growth-despite-152500950.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "Walmart's digital growth and expanding fee businesses support its outlook, but premium valuation, rising costs and weaker free cash flow complicate the buy case.",
+    "date": "2026-12-22",
+    "link": "https://www.thestreet.com/retail/costco-shares-big-expansion-plans-as-competition-heats-up",
+    "plain": "Costco shared big plans to continue expanding its warehouse clubs.",
+    "source": "TheStreet",
+    "summary": "The warehouse club giant has no intention of slowing down.",
     "tag": "good",
-    "title": "Should You Buy Walmart for Digital Growth Despite Its Premium Price?",
-    "why": ""
+    "title": "Costco shares big expansion plans as competition heats up",
+    "why": "Opening more stores helps reach more customers."
    },
    {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-gains-12-8-3-152200227.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "Walmart's 12.8% stock rally highlights digital growth, improving e-commerce profitability and expanding fee businesses. Can momentum overcome valuation and cost pressures?",
+    "date": "2026-12-22",
+    "link": "https://www.thestreet.com/retail/costco-says-more-executive-member-benefits-are-coming",
+    "plain": "Costco announced that more benefits are coming for its highest-cost member tier.",
+    "source": "TheStreet",
+    "summary": "The company is taking big steps to encourage members to sign up for the higher-cost tier.",
     "tag": "good",
-    "title": "Walmart Gains 12.8% in 3 Months: Can Digital Momentum Keep It Going?",
-    "why": ""
+    "title": "Costco says more Executive member benefits are coming",
+    "why": "Extra benefits encourage people to join the higher tier."
    }
   ],
-  "overview": "Costco received large tariff refunds and is passing the savings to shoppers by cutting prices, while shoppers continue visiting stores for the experience."
+  "overview": "Costco received a large refund on import taxes and is using the money to lower prices for shoppers while planning store growth and new member benefits."
  },
- "news_fetched": "2026-12-22",
+ "news_fetched": "2026-12-23",
  "profile": {
   "beta": 0.823,
   "city": "Issaquah",

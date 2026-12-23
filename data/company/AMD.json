@@ -20,116 +20,116 @@
  },
  "news": [
   {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/shares-rise-asia-inflation-nvidia-005107009.html",
-   "source": "Reuters",
-   "summary": "By Pete Schroeder WASHINGTON, Dec 21 (Reuters) - Wall Street advanced for a fourth day and oil settled higher on Monday as markets showed fresh signs of shaking off recent turmoil, although doubts",
-   "title": "Wall Street and oil gain as investors eye AI, inflation risks"
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
+   "source": "Yahoo Finance",
+   "summary": "Nvidia stock led the chip sector lower on Tuesday as AI trade headwinds mounted.",
+   "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://247wallst.com/investing/2026/12/21/28-of-30-chip-stocks-are-now-beating-nvidia/",
-   "source": "24/7 Wall St.",
-   "summary": "The chip industry is booming, yet the world's most famous chipmaker sits near the bottom of its own benchmark. A delayed filing, a regulatory cloud, and a strangely cheap valuation raise the question of what the market sees that investors don't.",
-   "title": "28 of 30 Chip Stocks Are Now Beating Nvidia"
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- President Donald Trump signaled reservations Tuesday over sweeping semiconductor export restrictions passed unanimously by Congress, warning the legislation could inflict substantial damage on the domestic chip industry. According to an interview with The Wall Street Journal, the president said the measure \"could drive these stocks down very substantially,\" adding a fresh layer of policy uncertainty to a sector already navigating heightened geopolitical headwinds.",
+   "title": "Trump signals skepticism on chip export bill in WSJ interview"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64356336/openai-gpt-ada-anthropic?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-   "source": "Benzinga Private Markets",
-   "summary": "More than a billion people use ChatGPT every week, but OpenAI\u2019s newest model won\u2019t be available in ChatGPT. OpenAI unveiled GPT-Ada on Monday and is offering it only to a select group of companies and research organizations, including AMD (NASDAQ:AMD),...",
-   "title": "OpenAI Unveils GPT-Ada as AI Access Battle With Anthropic Intensifies"
+   "date": "2026-12-22",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/",
+   "source": "Motley Fool",
+   "summary": "Lawmakers tightened AI chip export controls while S&P Global cut the rating, leaving investors weighing China exposure, today, Dec. 22, 2026.",
+   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64356336/openai-gpt-ada-anthropic?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-   "source": "Benzinga Prediction Markets",
-   "summary": "More than a billion people use ChatGPT every week, but OpenAI\u2019s newest model won\u2019t be available in ChatGPT. OpenAI unveiled GPT-Ada on Monday and is offering it only to a select group of companies and research organizations, including AMD (NASDAQ:AMD),...",
-   "title": "OpenAI Unveils GPT-Ada as AI Access Battle With Anthropic Intensifies"
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214502324.html",
+   "source": "Zacks",
+   "summary": "Advanced Micro Devices (AMD) closed the most recent trading day at $475.64, moving 5.8% from the previous trading session.",
+   "title": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-falls-2-4-192539599.html",
-   "source": "GuruFocus.com",
-   "summary": "AMD shares slipped with other chipmakers ahead of the House vote, though AMD has told investors its China data center GPU sales are too small to matter.",
-   "title": "AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales"
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance's Julie Hyman and Brooke DiPalma take investors through the closing bell, breaking down the market fallout from the House's passage of the Export Controls Modernization Act and what tighter restrictions on US technology exports to China could mean for the tech sector.",
+   "title": "Wall Street weighs the fallout from new AI chip restrictions"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://www.trefis.com/stock/mrvl/articles/637040/is-marvell-stock-priced-right-against-its-chip-peers/2026-12-21",
-   "source": "Trefis",
-   "summary": "Marvell Technology stock costs about 110 times its earnings over the past four quarters, the second-highest price in a group of five chip makers. Yet Marvell ranks fourth of the five on sales growth and is tied with Advanced Micro Devices for the lowest operating margin, the share of sales left over as profit. Buyers appear to be paying for the faster growth Marvell expects. Is the stock priced right against its peers.",
-   "title": "Is Marvell Stock Priced Right Against Its Chip Peers?"
+   "date": "2026-12-22",
+   "link": "https://www.kiplinger.com/investing/stocks/nasdaq-dragged-by-new-us-curbs-on-ai-chips-stock-market-today",
+   "source": "Kiplinger",
+   "summary": "We were never going to jingle all the way into 2027 on an extended Santa Claus rally. Perhaps today's price action is a refreshing pause.",
+   "title": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "7f079e455163",
+  "digest": "0b4f45fbcaf4",
   "items": [
    {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/markets/world-indices/articles/shares-rise-asia-inflation-nvidia-005107009.html",
-    "plain": "Stock markets rose and oil prices went up as markets showed signs of recovery.",
-    "source": "Reuters",
-    "summary": "By Pete Schroeder WASHINGTON, Dec 21 (Reuters) - Wall Street advanced for a fourth day and oil settled higher on Monday as markets showed fresh signs of shaking off recent turmoil, although doubts",
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
+    "plain": "Competitor Nvidia saw its credit rating lowered by S&P, causing its stock price to drop four percent.",
+    "source": "Yahoo Finance",
+    "summary": "Nvidia stock led the chip sector lower on Tuesday as AI trade headwinds mounted.",
+    "tag": "bad",
+    "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+    "why": "Industry troubles often signal broader sector weakness."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
+    "plain": "President Trump questioned a new chip export bill, warning that strict limits could hurt domestic chipmakers.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- President Donald Trump signaled reservations Tuesday over sweeping semiconductor export restrictions passed unanimously by Congress, warning the legislation could inflict substantial damage on the domestic chip industry. According to an interview with The Wall Street Journal, the president said the measure \"could drive these stocks down very substantially,\" adding a fresh layer of policy uncertainty to a sector already navigating heightened geopolitical headwinds.",
+    "tag": "bad",
+    "title": "Trump signals skepticism on chip export bill in WSJ interview",
+    "why": "New export restrictions limit sales markets."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/",
+    "plain": "Congress passed stricter export rules for artificial intelligence chips, leading to a drop in chip stocks.",
+    "source": "Motley Fool",
+    "summary": "Lawmakers tightened AI chip export controls while S&P Global cut the rating, leaving investors weighing China exposure, today, Dec. 22, 2026.",
+    "tag": "bad",
+    "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+    "why": "Selling chips to international buyers becomes harder."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214502324.html",
+    "plain": "AMD stock closed at $475.64, falling by 5.8 percent in a single trading session.",
+    "source": "Zacks",
+    "summary": "Advanced Micro Devices (AMD) closed the most recent trading day at $475.64, moving 5.8% from the previous trading session.",
     "tag": "neutral",
-    "title": "Wall Street and oil gain as investors eye AI, inflation risks",
-    "why": "General market trends do not directly change AMD business operations."
+    "title": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights",
+    "why": "This is a price change without business news."
    },
    {
-    "date": "2026-12-21",
-    "link": "https://247wallst.com/investing/2026/12/21/28-of-30-chip-stocks-are-now-beating-nvidia/",
-    "plain": "Many chip stocks are performing better than Nvidia in the current booming chip industry.",
-    "source": "24/7 Wall St.",
-    "summary": "The chip industry is booming, yet the world's most famous chipmaker sits near the bottom of its own benchmark. A delayed filing, a regulatory cloud, and a strangely cheap valuation raise the question of what the market sees that investors don't.",
-    "tag": "good",
-    "title": "28 of 30 Chip Stocks Are Now Beating Nvidia",
-    "why": "High demand for computer chips helps the entire industry."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64356336/openai-gpt-ada-anthropic?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-    "plain": "OpenAI gave a select group of companies, including AMD, access to its new GPT-Ada model.",
-    "source": "Benzinga Private Markets",
-    "summary": "More than a billion people use ChatGPT every week, but OpenAI\u2019s newest model won\u2019t be available in ChatGPT. OpenAI unveiled GPT-Ada on Monday and is offering it only to a select group of companies and research organizations, including AMD (NASDAQ:AMD),...",
-    "tag": "good",
-    "title": "OpenAI Unveils GPT-Ada as AI Access Battle With Anthropic Intensifies",
-    "why": "Working with advanced artificial intelligence creators helps business growth."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64356336/openai-gpt-ada-anthropic?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-    "plain": "OpenAI shared its new GPT-Ada model with a special group of organizations, including AMD.",
-    "source": "Benzinga Prediction Markets",
-    "summary": "More than a billion people use ChatGPT every week, but OpenAI\u2019s newest model won\u2019t be available in ChatGPT. OpenAI unveiled GPT-Ada on Monday and is offering it only to a select group of companies and research organizations, including AMD (NASDAQ:AMD),...",
-    "tag": "good",
-    "title": "OpenAI Unveils GPT-Ada as AI Access Battle With Anthropic Intensifies",
-    "why": "Early access to new artificial intelligence tools benefits technology partners."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-falls-2-4-192539599.html",
-    "plain": "AMD shares dropped ahead of a government vote on chip rules for China, though sales there are small.",
-    "source": "GuruFocus.com",
-    "summary": "AMD shares slipped with other chipmakers ahead of the House vote, though AMD has told investors its China data center GPU sales are too small to matter.",
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html",
+    "plain": "Wall Street analysts discussed how new limits on technology exports to China will impact technology companies.",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance's Julie Hyman and Brooke DiPalma take investors through the closing bell, breaking down the market fallout from the House's passage of the Export Controls Modernization Act and what tighter restrictions on US technology exports to China could mean for the tech sector.",
     "tag": "bad",
-    "title": "AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales",
-    "why": "New government rules create uncertainty for international chip sales."
+    "title": "Wall Street weighs the fallout from new AI chip restrictions",
+    "why": "Restricted access to the Chinese market reduces revenue potential."
    },
    {
-    "date": "2026-12-21",
-    "link": "https://www.trefis.com/stock/mrvl/articles/637040/is-marvell-stock-priced-right-against-its-chip-peers/2026-12-21",
-    "plain": "A report noted that AMD shares a low profit margin compared to other chip makers.",
-    "source": "Trefis",
-    "summary": "Marvell Technology stock costs about 110 times its earnings over the past four quarters, the second-highest price in a group of five chip makers. Yet Marvell ranks fourth of the five on sales growth and is tied with Advanced Micro Devices for the lowest operating margin, the share of sales left over as profit. Buyers appear to be paying for the faster growth Marvell expects. Is the stock priced right against its peers.",
+    "date": "2026-12-22",
+    "link": "https://www.kiplinger.com/investing/stocks/nasdaq-dragged-by-new-us-curbs-on-ai-chips-stock-market-today",
+    "plain": "New United States government rules on artificial intelligence chips caused the Nasdaq market index to drop.",
+    "source": "Kiplinger",
+    "summary": "We were never going to jingle all the way into 2027 on an extended Santa Claus rally. Perhaps today's price action is a refreshing pause.",
     "tag": "bad",
-    "title": "Is Marvell Stock Priced Right Against Its Chip Peers?",
-    "why": "Lower profit margins mean less money left over from sales."
+    "title": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today",
+    "why": "Broader market declines reflect regulatory pressure on the sector."
    }
   ],
-  "overview": "AMD is working with OpenAI on new technology while facing new chip rules in China."
+  "overview": "AMD shares dropped as the government passed tighter rules on selling artificial intelligence chips to foreign countries. These new export controls affect chipmakers across the technology sector."
  },
- "news_fetched": "2026-12-22",
+ "news_fetched": "2026-12-23",
  "profile": {
   "beta": 2.573,
   "city": "Santa Clara",

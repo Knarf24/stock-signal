@@ -101,116 +101,116 @@
  },
  "news": [
   {
+   "date": "2026-12-22",
+   "link": "https://www.tikr.com/blog/musk-the-limiting-factor-for-ai-deployment-is-fundamentally-electrical-power-thats-good-news-for-tesla-energy?ref=yahoofinance&tlnk=yf-261222-9m7q33hm",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAt Davos in January, Elon Musk said electrical power is the limiting factor for AI deployment, and Tesla just built its 30,000th Megapack 2 XL. If Musk is right, Tesla\u2019s energy storage business sells into the AI buildout\u2019s tightest bottleneck.",
+   "title": "Musk: \u201cThe Limiting Factor for AI Deployment Is Fundamentally Electrical Power.\u201d That\u2019s Good News for Tesla Energy"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://www.thestreet.com/investing/stocks/ba-boeing-says-ge-aerospace-ge9x-engine-durability-issue-critical-to-777x-certification-deliveries",
+   "source": "TheStreet",
+   "summary": "The latest engine setback puts Boeing\u2019s 2027 certification and delivery target under further pressure.",
+   "title": "Boeing makes troubling admission about its delayed 777X"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://www.barchart.com/story/news/9397985/a-nearly-45-million-reason-to-buy-ge-aerospace-stock-today",
+   "source": "Barchart",
+   "summary": "GE Aerospace secured a $45 million contract from the U.S. Air Force. But does that warrant buying GE shares? Let\u2019s find out!",
+   "title": "A Nearly $45 Million Reason to Buy GE Aerospace Stock Today"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://www.trefis.com/stock/gev/articles/637510/own-ge-vernova-its-46-billion-prepaid-isn-t-yours/2026-12-22",
+   "source": "Trefis",
+   "summary": "GE Vernova stock has risen about 20% over six straight up days, so owners fairly ask whether it now costs too much. Customers have already paid the company about $46 billion in advance, a sum equal to about a fifth of its market value. That money is owed back as equipment, though. Only about 6% of the price is backed by cash the owners actually keep, and nearly all the rest depends on GE Vernova turning its orders into profit.",
+   "title": "Own GE Vernova? Its $46 Billion Prepaid Isn't Yours"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ge-aerospace-sees-costs-climb-143700936.html",
+   "source": "Zacks",
+   "summary": "GE faces mounting cost pressures as investments in engine manufacturing and aftermarket services threaten near-term margin growth.",
+   "title": "GE Aerospace Sees Costs Climb: Will Rising Expenses Hurt Margins?"
+  },
+  {
    "date": "2026-12-21",
    "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-says-ge-engine-fix-185245126.html",
    "source": "Investing.com",
    "summary": "Investing.com -- Boeing Co (NYSE:BA) said Monday that resolving a durability issue with GE Aerospace\u2019s (NYSE:GE) GE9X engine will be critical to securing regulatory approval and initiating deliveries for the long-delayed 777X jetliner. Shares of Boeing rose 2.5% amid the update, while GE Aerospace gained 2.2%.",
    "title": "Boeing says GE engine fix is critical for 777X approval as testing hits 75%"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://www.fool.com/investing/2026/12/21/the-1-ai-infrastructure-stock-id-buy-before-2027/",
-   "source": "Motley Fool",
-   "summary": "GE Vernova remains one of the best long-term plays in the booming AI market.",
-   "title": "The 1 AI Infrastructure Stock I'd Buy Before 2027"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/technology/articles/boeing-sees-ge-engine-issue-182534214.html",
-   "source": "Reuters",
-   "summary": "Dec 21 () - Boeing said on Monday resolving a durability issue with GE Aerospace's engine for its 777X jet would be critical \u200cto securing certification and delivering the aircraft to customers, as it \u200cgrapples with a recent setback. GE Aerospace said on December 13 it was changing its approach \u200bto the 777X engine's mid-seal design after a fix for a durability issue identified earlier this year fell short.",
-   "title": "Boeing sees GE engine issue fix as key to 777X certification"
-  },
-  {
-   "date": "2026-12-20",
-   "link": "https://247wallst.com/investing/2026/12/20/retirees-with-400000-in-these-industrial-giants-collect-a-paycheck-every-quarter-heres-how-much/",
-   "source": "24/7 Wall St.",
-   "summary": "Four industrial giants pay retirees every quarter, yet each one carries a hidden risk, from spin-off resets to buybacks outpacing dividends to a billion-dollar chemical bill. Which one leads the pack, and which one drags it down?",
-   "title": "Retirees With $400,000 in These Industrial Giants Collect a Paycheck Every Quarter. Here\u2019s How Much"
-  },
-  {
-   "date": "2026-12-20",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-cheap-777x-engine-020738038.html",
-   "source": "Simply Wall St.",
-   "summary": "The latest move in Boeing (BA) shares stems from fresh concern around the 777X program. GE Aerospace reported that a fix to the GE9X engine durability issue failed validation testing, reviving worries about further certification delays. Boeing shares have slipped over 2026, with the 90 day share price return down 21.12% and the year to date share price return down 31.36%, as each new production setback, including the latest 777X engine issue, reinforces concerns already reflected in a 1 year...",
-   "title": "Is Boeing (BA) Cheap After The New 777X Engine Setback?"
-  },
-  {
-   "date": "2026-12-18",
-   "link": "https://www.trefis.com/stock/ge/articles/636865/the-dates-that-matter-most-for-ge-aerospace-stock/2026-12-18",
-   "source": "Trefis",
-   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "title": "The Dates That Matter Most For GE Aerospace Stock"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "b2b37b4037e9",
+  "digest": "b00d9ab949ed",
   "items": [
+   {
+    "date": "2026-12-22",
+    "link": "https://www.tikr.com/blog/musk-the-limiting-factor-for-ai-deployment-is-fundamentally-electrical-power-thats-good-news-for-tesla-energy?ref=yahoofinance&tlnk=yf-261222-9m7q33hm",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAt Davos in January, Elon Musk said electrical power is the limiting factor for AI deployment, and Tesla just built its 30,000th Megapack 2 XL. If Musk is right, Tesla\u2019s energy storage business sells into the AI buildout\u2019s tightest bottleneck.",
+    "tag": "neutral",
+    "title": "Musk: \u201cThe Limiting Factor for AI Deployment Is Fundamentally Electrical Power.\u201d That\u2019s Good News for Tesla Energy",
+    "why": ""
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://www.thestreet.com/investing/stocks/ba-boeing-says-ge-aerospace-ge9x-engine-durability-issue-critical-to-777x-certification-deliveries",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "The latest engine setback puts Boeing\u2019s 2027 certification and delivery target under further pressure.",
+    "tag": "neutral",
+    "title": "Boeing makes troubling admission about its delayed 777X",
+    "why": ""
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://www.barchart.com/story/news/9397985/a-nearly-45-million-reason-to-buy-ge-aerospace-stock-today",
+    "plain": "GE Aerospace secured a forty-five million dollar contract from the United States Air Force.",
+    "source": "Barchart",
+    "summary": "GE Aerospace secured a $45 million contract from the U.S. Air Force. But does that warrant buying GE shares? Let\u2019s find out!",
+    "tag": "good",
+    "title": "A Nearly $45 Million Reason to Buy GE Aerospace Stock Today",
+    "why": "It brings in revenue from a government customer."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://www.trefis.com/stock/gev/articles/637510/own-ge-vernova-its-46-billion-prepaid-isn-t-yours/2026-12-22",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "GE Vernova stock has risen about 20% over six straight up days, so owners fairly ask whether it now costs too much. Customers have already paid the company about $46 billion in advance, a sum equal to about a fifth of its market value. That money is owed back as equipment, though. Only about 6% of the price is backed by cash the owners actually keep, and nearly all the rest depends on GE Vernova turning its orders into profit.",
+    "tag": "neutral",
+    "title": "Own GE Vernova? Its $46 Billion Prepaid Isn't Yours",
+    "why": ""
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ge-aerospace-sees-costs-climb-143700936.html",
+    "plain": "GE faces higher expenses for making engines and services, which could hurt profit margins.",
+    "source": "Zacks",
+    "summary": "GE faces mounting cost pressures as investments in engine manufacturing and aftermarket services threaten near-term margin growth.",
+    "tag": "bad",
+    "title": "GE Aerospace Sees Costs Climb: Will Rising Expenses Hurt Margins?",
+    "why": "Rising costs reduce the profit kept from sales."
+   },
    {
     "date": "2026-12-21",
     "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-says-ge-engine-fix-185245126.html",
-    "plain": "Boeing says fixing an engine problem with the GE9X is vital for getting approval and starting deliveries for the 777X airplane.",
+    "plain": "Boeing stated that fixing an engine durability issue for the GE9X engine is critical to getting the jet approved.",
     "source": "Investing.com",
     "summary": "Investing.com -- Boeing Co (NYSE:BA) said Monday that resolving a durability issue with GE Aerospace\u2019s (NYSE:GE) GE9X engine will be critical to securing regulatory approval and initiating deliveries for the long-delayed 777X jetliner. Shares of Boeing rose 2.5% amid the update, while GE Aerospace gained 2.2%.",
-    "tag": "bad",
+    "tag": "mixed",
     "title": "Boeing says GE engine fix is critical for 777X approval as testing hits 75%",
-    "why": "Engine durability issues delay aircraft approval and product deliveries."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://www.fool.com/investing/2026/12/21/the-1-ai-infrastructure-stock-id-buy-before-2027/",
-    "plain": "A report highlights GE Vernova as a strong long term option for the artificial intelligence infrastructure market.",
-    "source": "Motley Fool",
-    "summary": "GE Vernova remains one of the best long-term plays in the booming AI market.",
-    "tag": "good",
-    "title": "The 1 AI Infrastructure Stock I'd Buy Before 2027",
-    "why": "High demand in the artificial intelligence market helps business growth."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/technology/articles/boeing-sees-ge-engine-issue-182534214.html",
-    "plain": "Boeing notes that fixing the GE engine is key to certifying the 777X, while GE changed its seal design after an earlier fix failed.",
-    "source": "Reuters",
-    "summary": "Dec 21 () - Boeing said on Monday resolving a durability issue with GE Aerospace's engine for its 777X jet would be critical \u200cto securing certification and delivering the aircraft to customers, as it \u200cgrapples with a recent setback. GE Aerospace said on December 13 it was changing its approach \u200bto the 777X engine's mid-seal design after a fix for a durability issue identified earlier this year fell short.",
-    "tag": "bad",
-    "title": "Boeing sees GE engine issue fix as key to 777X certification",
-    "why": "Design flaws and testing setbacks delay product certification."
-   },
-   {
-    "date": "2026-12-20",
-    "link": "https://247wallst.com/investing/2026/12/20/retirees-with-400000-in-these-industrial-giants-collect-a-paycheck-every-quarter-heres-how-much/",
-    "plain": "Four industrial giants, including major companies, pay regular cash distributions to retirees while facing hidden business risks.",
-    "source": "24/7 Wall St.",
-    "summary": "Four industrial giants pay retirees every quarter, yet each one carries a hidden risk, from spin-off resets to buybacks outpacing dividends to a billion-dollar chemical bill. Which one leads the pack, and which one drags it down?",
-    "tag": "neutral",
-    "title": "Retirees With $400,000 in These Industrial Giants Collect a Paycheck Every Quarter. Here\u2019s How Much",
-    "why": "Routine dividend payments happen alongside standard business risks."
-   },
-   {
-    "date": "2026-12-20",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-cheap-777x-engine-020738038.html",
-    "plain": "GE Aerospace reported that a durability fix for the GE9X engine failed testing, bringing back worries about delivery delays.",
-    "source": "Simply Wall St.",
-    "summary": "The latest move in Boeing (BA) shares stems from fresh concern around the 777X program. GE Aerospace reported that a fix to the GE9X engine durability issue failed validation testing, reviving worries about further certification delays. Boeing shares have slipped over 2026, with the 90 day share price return down 21.12% and the year to date share price return down 31.36%, as each new production setback, including the latest 777X engine issue, reinforces concerns already reflected in a 1 year...",
-    "tag": "bad",
-    "title": "Is Boeing (BA) Cheap After The New 777X Engine Setback?",
-    "why": "Failed engine tests cause certification delays for customers."
-   },
-   {
-    "date": "2026-12-18",
-    "link": "https://www.trefis.com/stock/ge/articles/636865/the-dates-that-matter-most-for-ge-aerospace-stock/2026-12-18",
-    "plain": "A financial report mentions upcoming dates for the company alongside broader news about a ban on Chinese cars and Tesla.",
-    "source": "Trefis",
-    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-    "tag": "neutral",
-    "title": "The Dates That Matter Most For GE Aerospace Stock",
-    "why": "The headline focuses mainly on unrelated automotive news."
+    "why": "It highlights engine performance challenges but is key for future sales."
    }
   ],
-  "overview": "GE Aerospace is working to fix an engine durability issue needed for Boeing to get regulatory approval for its new jet. Meanwhile, analysts are discussing the company's place in industrial markets and retirement dividend payouts."
+  "overview": "GE Aerospace recently secured a major military contract and is working on fixing an engine durability issue for a new jet."
  },
- "news_fetched": "2026-12-22",
+ "news_fetched": "2026-12-23",
  "profile": {
   "beta": 1.365,
   "city": "Evendale",

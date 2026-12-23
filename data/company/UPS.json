@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-22",
+   "link": "https://www.trefis.com/stock/ups/articles/637582/which-dates-could-move-ups-stock-the-most/2026-12-22",
+   "source": "Trefis",
+   "summary": "Shares of United Parcel Service closed at $112.34 on Monday, and with dividends counted they returned about 17% over the past year, against about 10% for the S&P 500. In October, management raised its outlook for 2026 and said it still expects the October to December quarter to bring higher revenue and operating profit than a year earlier. Below are the events most likely to move UPS stock over the next six months.",
+   "title": "Which Dates Could Move UPS Stock The Most?"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://www.tikr.com/blog/a-1500000-portfolio-in-first-interstate-bancsystem-international-paper-and-ups-pays-90529-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261222-67gv8cpq",
+   "source": "TIKR",
+   "summary": "Key TakeawaysA $1,500,000 portfolio split evenly across First Interstate BancSystem, International Paper and UPS pays $91,462 a year in dividends at today\u2019s prices, about $7,620 a month. International Paper has guided to about $550 million of cash dividends in 2027, roughly 44% less than it paid over the last twelve months.",
+   "title": "A $1,500,000 Portfolio in First Interstate BancSystem, International Paper and UPS Pays $91,462 a Year in Dividends. Here\u2019s What Happens if One Cuts"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/costco-cuts-prices-receiving-305-191527984.html",
+   "source": "GuruFocus.com",
+   "summary": "The retailer is passing tariff savings on to shoppers.",
+   "title": "Costco Cuts Prices After Receiving $305 Million in Tariff Refunds"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://www.trefis.com/stock/wsm/articles/631692/where-does-your-peppermint-bark-money-go/2026-12-22",
+   "source": "Trefis",
+   "summary": "When you buy a tin of Williams Sonoma Peppermint Bark, your money goes first to the store whose name is on the tin. Its parent, Williams-Sonoma, kept 18.1 cents of operating profit from each $1 of sales in its latest fiscal year. That is close to the 18.5 cents of a year earlier, even as chocolate got more expensive.",
+   "title": "Where Does Your Peppermint Bark Money Go?"
+  },
+  {
    "date": "2026-12-21",
    "link": "https://wwd.com/sourcing-journal/logistics/ups-20-boeing-777-aircrafts-global-expansion-air-freight-1239508674/",
    "source": "Sourcing Journal",
@@ -113,104 +141,76 @@
    "source": "24/7 Wall St.",
    "summary": "One package giant pays retirees a fat yield but spends nearly every free dollar to do it, while its rival slashed its dividend and rebuilt itself. Which payout strategy actually serves long-term investors in 2027?",
    "title": "Steve Liesman Says Long-Term Investors Want FedEx Over UPS. UPS Pays Retirees 5.9% and Hasn\u2019t Raised Since Early 2025"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://www.supplychaindive.com/news/ups-targets-healthcare-tech-air-freight-volumes-with-20-new-freighters/886332/",
-   "source": "Supply Chain Dive",
-   "summary": "The company will acquire eight Boeing B777Fs and 12 B777-8Fs as it moves away from shorter-distance e-commerce shipments to higher value verticals.",
-   "title": "UPS targets healthcare, tech air freight volumes with 20 new freighters"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://www.supplychaindive.com/news/fedex-ups-and-usps-improved-on-time-delivery-rates-during-cyber-week/886330/",
-   "source": "Supply Chain Dive",
-   "summary": "The top parcel carriers all posted rates of 99% or higher between Nov. 29 and Dec. 5, per ShipMatrix, after a wave of network investments.",
-   "title": "FedEx, UPS and USPS improved on-time delivery rates during Cyber Week"
-  },
-  {
-   "date": "2026-12-20",
-   "link": "https://www.tikr.com/blog/better-dividend-stock-eastman-chemical-vs-ups?ref=yahoofinancedividend&tlnk=yf-261220-9rr349r2",
-   "source": "TIKR",
-   "summary": "Key TakeawaysEastman Chemical raised its quarterly dividend 1. 2% on Dec.",
-   "title": "Better Dividend Stock: Eastman Chemical vs. UPS"
-  },
-  {
-   "date": "2026-12-20",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/could-boeing-ba-gain-20-031107110.html",
-   "source": "Simply Wall St.",
-   "summary": "UPS placed an order with Boeing (NYSE:BA) for 20 widebody freighters to expand its global cargo fleet. The deal includes the first 777-8 Freighters to join the UPS lineup, introducing the next-generation 777 variant to its operations. The new aircraft are expected to feed into Boeing's commercial backlog and future delivery schedule once final terms are executed. This UPS 777-8 freighter order sits alongside broader themes in Boeing's business that recent research has highlighted. Ask...",
-   "title": "What Could Boeing (BA) Gain From Its 20 Freighter Order?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "1e5c20d6f249",
+  "digest": "21ac7acea63d",
   "items": [
+   {
+    "date": "2026-12-22",
+    "link": "https://www.trefis.com/stock/ups/articles/637582/which-dates-could-move-ups-stock-the-most/2026-12-22",
+    "plain": "UPS management raised its outlook for the year 2026 and expects higher revenue and profit in the final quarter.",
+    "source": "Trefis",
+    "summary": "Shares of United Parcel Service closed at $112.34 on Monday, and with dividends counted they returned about 17% over the past year, against about 10% for the S&P 500. In October, management raised its outlook for 2026 and said it still expects the October to December quarter to bring higher revenue and operating profit than a year earlier. Below are the events most likely to move UPS stock over the next six months.",
+    "tag": "good",
+    "title": "Which Dates Could Move UPS Stock The Most?",
+    "why": "Higher revenue and profit mean better business performance."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://www.tikr.com/blog/a-1500000-portfolio-in-first-interstate-bancsystem-international-paper-and-ups-pays-90529-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261222-67gv8cpq",
+    "plain": "A sample investment portfolio shows that UPS shares pay regular cash rewards, called dividends, to their owners.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysA $1,500,000 portfolio split evenly across First Interstate BancSystem, International Paper and UPS pays $91,462 a year in dividends at today\u2019s prices, about $7,620 a month. International Paper has guided to about $550 million of cash dividends in 2027, roughly 44% less than it paid over the last twelve months.",
+    "tag": "neutral",
+    "title": "A $1,500,000 Portfolio in First Interstate BancSystem, International Paper and UPS Pays $91,462 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+    "why": "This is a general portfolio example rather than direct company news."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-cuts-prices-receiving-305-191527984.html",
+    "plain": "Costco received tariff refunds and cut its prices for shoppers.",
+    "source": "GuruFocus.com",
+    "summary": "The retailer is passing tariff savings on to shoppers.",
+    "tag": "neutral",
+    "title": "Costco Cuts Prices After Receiving $305 Million in Tariff Refunds",
+    "why": "This news is about Costco, not UPS."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://www.trefis.com/stock/wsm/articles/631692/where-does-your-peppermint-bark-money-go/2026-12-22",
+    "plain": "When customers buy holiday treats from Williams Sonoma, a portion of the money becomes operating profit for the retailer.",
+    "source": "Trefis",
+    "summary": "When you buy a tin of Williams Sonoma Peppermint Bark, your money goes first to the store whose name is on the tin. Its parent, Williams-Sonoma, kept 18.1 cents of operating profit from each $1 of sales in its latest fiscal year. That is close to the 18.5 cents of a year earlier, even as chocolate got more expensive.",
+    "tag": "neutral",
+    "title": "Where Does Your Peppermint Bark Money Go?",
+    "why": "This news is about Williams Sonoma, not UPS."
+   },
    {
     "date": "2026-12-21",
     "link": "https://wwd.com/sourcing-journal/logistics/ups-20-boeing-777-aircrafts-global-expansion-air-freight-1239508674/",
-    "plain": "UPS plans to buy at least 20 new cargo planes to help grow its delivery business around the world.",
+    "plain": "UPS plans to add at least 20 new Boeing 777 aircraft to its fleet to grow its global business.",
     "source": "Sourcing Journal",
     "summary": "UPS is turbo-charging its growth with plans to add at least 20 new aircraft to its global fleet.",
     "tag": "good",
     "title": "UPS to Add 20 New Boeing 777 Aircrafts to Its Fleet in Push for Global Expansion",
-    "why": "New planes help the company expand its global delivery services."
+    "why": "New planes help expand global delivery capacity."
    },
    {
     "date": "2026-12-21",
     "link": "https://247wallst.com/investing/2026/12/21/steve-liesman-says-long-term-investors-want-fedex-over-ups-ups-pays-retirees-5-9-and-hasnt-raised-since-early-2025/",
-    "plain": "A report compared how UPS and its rival pay money to retired workers, noting UPS has not raised its payout since early 2025.",
+    "plain": "UPS pays a steady cash reward to retirees, though it has not increased that payment since early 2025.",
     "source": "24/7 Wall St.",
     "summary": "One package giant pays retirees a fat yield but spends nearly every free dollar to do it, while its rival slashed its dividend and rebuilt itself. Which payout strategy actually serves long-term investors in 2027?",
     "tag": "neutral",
     "title": "Steve Liesman Says Long-Term Investors Want FedEx Over UPS. UPS Pays Retirees 5.9% and Hasn\u2019t Raised Since Early 2025",
-    "why": "It compares payment strategies without changing daily operations."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://www.supplychaindive.com/news/ups-targets-healthcare-tech-air-freight-volumes-with-20-new-freighters/886332/",
-    "plain": "UPS bought new Boeing freighters to target high-value healthcare and technology shipments instead of short online shopping deliveries.",
-    "source": "Supply Chain Dive",
-    "summary": "The company will acquire eight Boeing B777Fs and 12 B777-8Fs as it moves away from shorter-distance e-commerce shipments to higher value verticals.",
-    "tag": "good",
-    "title": "UPS targets healthcare, tech air freight volumes with 20 new freighters",
-    "why": "Focusing on healthcare and tech brings in more valuable shipping business."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://www.supplychaindive.com/news/fedex-ups-and-usps-improved-on-time-delivery-rates-during-cyber-week/886330/",
-    "plain": "UPS improved its on-time delivery rate to over 99 percent during Cyber Week after investing in its network.",
-    "source": "Supply Chain Dive",
-    "summary": "The top parcel carriers all posted rates of 99% or higher between Nov. 29 and Dec. 5, per ShipMatrix, after a wave of network investments.",
-    "tag": "good",
-    "title": "FedEx, UPS and USPS improved on-time delivery rates during Cyber Week",
-    "why": "Better on-time delivery keeps customers happy and builds trust."
-   },
-   {
-    "date": "2026-12-20",
-    "link": "https://www.tikr.com/blog/better-dividend-stock-eastman-chemical-vs-ups?ref=yahoofinancedividend&tlnk=yf-261220-9rr349r2",
-    "plain": "An article compared dividend stocks, mentioning that Eastman Chemical raised the regular cash payout given to its shareholders.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysEastman Chemical raised its quarterly dividend 1. 2% on Dec.",
-    "tag": "neutral",
-    "title": "Better Dividend Stock: Eastman Chemical vs. UPS",
-    "why": "It discusses another company's cash payouts to shareholders."
-   },
-   {
-    "date": "2026-12-20",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/could-boeing-ba-gain-20-031107110.html",
-    "plain": "UPS ordered 20 widebody freighters from Boeing, including next-generation models to expand its cargo fleet operations.",
-    "source": "Simply Wall St.",
-    "summary": "UPS placed an order with Boeing (NYSE:BA) for 20 widebody freighters to expand its global cargo fleet. The deal includes the first 777-8 Freighters to join the UPS lineup, introducing the next-generation 777 variant to its operations. The new aircraft are expected to feed into Boeing's commercial backlog and future delivery schedule once final terms are executed. This UPS 777-8 freighter order sits alongside broader themes in Boeing's business that recent research has highlighted. Ask...",
-    "tag": "good",
-    "title": "What Could Boeing (BA) Gain From Its 20 Freighter Order?",
-    "why": "Expanding the cargo fleet helps handle more freight."
+    "why": "Payouts remain steady without changing business operations."
    }
   ],
-  "overview": "UPS is buying 20 new cargo planes to focus on healthcare and tech shipments, while delivering high on-time delivery rates during the holiday shopping season."
+  "overview": "UPS is planning to expand its global delivery fleet with new cargo planes and expects higher money coming in for the end of the year."
  },
- "news_fetched": "2026-12-22",
+ "news_fetched": "2026-12-23",
  "profile": {
   "beta": 0.917,
   "city": "Atlanta",

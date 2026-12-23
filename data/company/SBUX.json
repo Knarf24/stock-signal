@@ -101,11 +101,25 @@
  },
  "news": [
   {
+   "date": "2026-12-22",
+   "link": "https://www.nrn.com/quick-service/church-s-texas-chicken-names-former-starbucks-executive-as-cfo",
+   "source": "Nation's Restaurant News",
+   "summary": "Marc Munson joins the chicken chain as it targets more international growth.",
+   "title": "Church\u2019s Texas Chicken names former Starbucks executive as CFO"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://www.customerexperiencedive.com/news/5-companies-using-cx-fuel-their-turnarounds/886447/",
+   "source": "CX Dive",
+   "summary": "From the financial strength of Starbucks and Target to the early signs of success for Kohl\u2019s and Macy\u2019s, recent turnaround efforts provide a blueprint of how CX can be put to work.",
+   "title": "How 5 companies are using CX to fuel their turnarounds"
+  },
+  {
    "date": "2026-12-21",
    "link": "https://www.thestreet.com/restaurants/macys-gong-cha-starbucks-partnership",
    "source": "TheStreet",
-   "summary": "Macy\u2019s is introducing a popular Asian beverage chain inside its stores, potentially disrupting its Starbucks partnership and changing shoppers\u2019 options.",
-   "title": "Macy's adds Asian cafe chain, threatening Starbucks partnership"
+   "summary": "The company is jumping on a growing trend that could give customers a new reason to visit.",
+   "title": "Macy's brings a surprising new partner to its stores"
   },
   {
    "date": "2026-12-21",
@@ -127,90 +141,76 @@
    "source": "Restaurant Dive",
    "summary": "From McDonald\u2019s to Burger King and Wendy\u2019s, chains are turning to non-food items to drive traffic and enhance the guest experience.",
    "title": "Merch madness: Why restaurants are hawking hats, cups and toys to build loyalty"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mcd-vs-sbux-restaurant-stock-121100998.html",
-   "source": "Zacks",
-   "summary": "Starbucks holds a growth edge over McDonald heading into 2027, but its higher valuation raises the stakes for its turnaround.",
-   "title": "MCD vs. SBUX: Which Restaurant Stock is Better Positioned?"
-  },
-  {
-   "date": "2026-12-20",
-   "link": "https://www.fool.com/investing/2026/12/20/fallen-consumer-brands-with-real-turnaround-plans-2027/",
-   "source": "Motley Fool",
-   "summary": "Better execution could revive these struggling consumer businesses.",
-   "title": "3 Fallen Consumer Brands With Real Turnaround Plans for 2027"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "bcca41c03443",
+  "digest": "b688a1d85c2a",
   "items": [
+   {
+    "date": "2026-12-22",
+    "link": "https://www.nrn.com/quick-service/church-s-texas-chicken-names-former-starbucks-executive-as-cfo",
+    "plain": "A long-time Starbucks executive left to become the financial officer at Church's Texas Chicken.",
+    "source": "Nation's Restaurant News",
+    "summary": "Marc Munson joins the chicken chain as it targets more international growth.",
+    "tag": "neutral",
+    "title": "Church\u2019s Texas Chicken names former Starbucks executive as CFO",
+    "why": "Losing an experienced executive does not directly change day-to-day operations."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://www.customerexperiencedive.com/news/5-companies-using-cx-fuel-their-turnarounds/886447/",
+    "plain": "Reports noted that Starbucks uses strong customer service to help fuel its business turnaround.",
+    "source": "CX Dive",
+    "summary": "From the financial strength of Starbucks and Target to the early signs of success for Kohl\u2019s and Macy\u2019s, recent turnaround efforts provide a blueprint of how CX can be put to work.",
+    "tag": "good",
+    "title": "How 5 companies are using CX to fuel their turnarounds",
+    "why": "Shows the company has strong financial health and good customer service."
+   },
    {
     "date": "2026-12-21",
     "link": "https://www.thestreet.com/restaurants/macys-gong-cha-starbucks-partnership",
-    "plain": "Macys is bringing in a new Asian beverage chain, which could hurt its business partnership with Starbucks.",
+    "plain": "Macy's is bringing in a new partner to its stores to give customers a new reason to visit.",
     "source": "TheStreet",
-    "summary": "Macy\u2019s is introducing a popular Asian beverage chain inside its stores, potentially disrupting its Starbucks partnership and changing shoppers\u2019 options.",
-    "tag": "bad",
-    "title": "Macy's adds Asian cafe chain, threatening Starbucks partnership",
-    "why": "It brings direct competition inside stores."
+    "summary": "The company is jumping on a growing trend that could give customers a new reason to visit.",
+    "tag": "neutral",
+    "title": "Macy's brings a surprising new partner to its stores",
+    "why": "This news is about Macy's, not Starbucks."
    },
    {
     "date": "2026-12-21",
     "link": "https://www.restaurantdive.com/news/churchs-texas-chicken-hires-marc-munson-cfo/886449/",
-    "plain": "A long time Starbucks finance worker left to take a new job at Churchs Texas Chicken.",
+    "plain": "Marc Munson, who worked at Starbucks for nearly 20 years, was hired by Church's Texas Chicken.",
     "source": "Restaurant Dive",
     "summary": "Marc Munson, who spent nearly 20 years at the coffee chain, will guide the chain\u2019s financial strategy, business planning and investment as it returns to growth mode.",
     "tag": "neutral",
     "title": "Church\u2019s Texas Chicken hires Starbucks vet as CFO",
-    "why": "Personnel changes do not directly impact everyday operations."
+    "why": "Staff changes at another company do not impact Starbucks business."
    },
    {
     "date": "2026-12-21",
     "link": "https://247wallst.com/investing/2026/12/21/this-dividend-king-giant-struggled-in-2026-now-it-looks-poised-to-outperform-in-2027/",
-    "plain": "McDonalds had a tough year with customer drops but is trying to bounce back.",
+    "plain": "McDonald's faced struggles in the market and a drop in U.S. customer visits during the year.",
     "source": "24/7 Wall St.",
     "summary": "McDonald's spent 2026 watching the market pull ahead, and a slump in U.S. guest counts did most of the damage. A September turnaround and a national value push hint at a comeback, but one swing factor could still undo it.",
     "tag": "neutral",
     "title": "This Dividend King Giant Struggled in 2026: Now It Looks Poised to Outperform in 2027",
-    "why": "This is about a competitor, not Starbucks."
+    "why": "This article discusses McDonald's, not Starbucks."
    },
    {
     "date": "2026-12-21",
     "link": "https://www.restaurantdive.com/news/restaurant-merchandise-building-customer-loyalty/876871/",
-    "plain": "Fast food places are selling extra items like hats and cups to bring in more shoppers.",
+    "plain": "Restaurants are selling items like hats, cups, and toys to help build customer loyalty.",
     "source": "Restaurant Dive",
     "summary": "From McDonald\u2019s to Burger King and Wendy\u2019s, chains are turning to non-food items to drive traffic and enhance the guest experience.",
     "tag": "neutral",
     "title": "Merch madness: Why restaurants are hawking hats, cups and toys to build loyalty",
-    "why": "It is a general industry trend."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mcd-vs-sbux-restaurant-stock-121100998.html",
-    "plain": "Reports say Starbucks has a growth advantage over McDonalds heading into the new year.",
-    "source": "Zacks",
-    "summary": "Starbucks holds a growth edge over McDonald heading into 2027, but its higher valuation raises the stakes for its turnaround.",
-    "tag": "good",
-    "title": "MCD vs. SBUX: Which Restaurant Stock is Better Positioned?",
-    "why": "It shows stronger expected business growth."
-   },
-   {
-    "date": "2026-12-20",
-    "link": "https://www.fool.com/investing/2026/12/20/fallen-consumer-brands-with-real-turnaround-plans-2027/",
-    "plain": "Struggling brands are working on new plans to improve their business results.",
-    "source": "Motley Fool",
-    "summary": "Better execution could revive these struggling consumer businesses.",
-    "tag": "neutral",
-    "title": "3 Fallen Consumer Brands With Real Turnaround Plans for 2027",
-    "why": "It is a broad mention of consumer brands."
+    "why": "Mentions industry trends for other chains without affecting Starbucks directly."
    }
   ],
-  "overview": "Recent news covers Starbucks facing new store competition, executive talent movement to competitors, and comparisons of growth and strategy against major rivals."
+  "overview": "Recent news highlights Starbucks leaders moving to other companies and highlights the coffee chain's strong financial health used as an example for business turnarounds."
  },
- "news_fetched": "2026-12-22",
+ "news_fetched": "2026-12-23",
  "profile": {
   "beta": 0.981,
   "city": "Seattle",

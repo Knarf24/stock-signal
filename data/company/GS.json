@@ -102,116 +102,116 @@
  },
  "news": [
   {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-sees-20-profit-155401533.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- Goldman Sachs expects global automotive operating profits to rise 20% in 2027, even as the industry continues to face structural oversupply, according to a new research note.",
-   "title": "Goldman Sachs Sees 20% Profit Rise for Global Auto Stocks in 2027"
+   "date": "2026-12-22",
+   "link": "https://www.thestreet.com/investing/goldman-sachs-sends-strong-signal-to-the-oil-market-ahead-of-2027",
+   "source": "TheStreet",
+   "summary": "The outlook for crude is becoming harder to read, and the next move may catch the market off guard.",
+   "title": "Goldman Sachs sends strong signal to the oil market ahead of 2027"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://247wallst.com/investing/2026/12/21/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell-2/",
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-group-gs-worth-190833226.html",
+   "source": "Simply Wall St.",
+   "summary": "Goldman Sachs Group has delivered a 5 year share price gain that has rewarded patient holders, which raises a straightforward question for anyone looking at the stock today. Is the current valuation properly anchored in the returns the bank actually earns on the capital it puts to work. Over the past 5 years, Goldman Sachs Group has returned 138.9%, which makes the current price a live test of how durable its capital returns really are. Recent moves to trim junior banker hiring while leaning...",
+   "title": "Is Goldman Sachs Group (GS) Worth More If AI Lifts Returns?"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://247wallst.com/investing/2026/12/22/target-stock-just-fell-4-6-with-no-news-is-the-big-run-over/",
    "source": "24/7 Wall St.",
-   "summary": "The Dow just snapped back from erasing its yearly gains, but the rebound leaned on tech while the Fed and the bond market pulled in opposite directions. Two Dow heavyweights and one inflation report could decide what happens next.",
-   "title": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell"
+   "summary": "Target has erased most of a monster rally in weeks, and the last time investors loved it this much, the stock lost more than half its value. Thirteen earlier dips this year all healed, but this one carries a different warning.",
+   "title": "Target Stock Just Fell 4.6% With No News. Is the Big Run Over?"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/investec-deal-broaden-bcs-uk-135300834.html",
-   "source": "Zacks",
-   "summary": "Barclays is buying Investec's UK broking and equities franchise, adding clients and expanding research coverage. The deal may lift fees with little capital use.",
-   "title": "Will Investec Deal Broaden BCS' UK Investment Banking Capabilities?"
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-top-branded-consumer-180142012.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- Goldman Sachs has identified its top stock picks in the Americas branded consumer goods sector heading into 2027, flagging a mixed but navigable outlook for apparel and softlines. The firm sees modest consumer demand growth but warns of near-term profit headwinds in the first half of the year. Challenges include tough sales comparisons, tariff pressures, rising raw material and freight costs, and a slow start to the holiday season. Goldman expects conditions to improve in the se",
+   "title": "Goldman Sachs\u2019 Top Branded Consumer Goods Picks for 2027"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-names-top-3-113359326.html",
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/energy/articles/goldman-sachs-sees-oil-prices-163303775.html",
    "source": "GuruFocus.com",
-   "summary": "A challenging year could set up an unexpected recovery.",
-   "title": "Goldman Sachs Names Its Top 3 Airline Stocks for 2027"
+   "summary": "Fresh supply data could complicate Wall Street's 2027 forecasts.",
+   "title": "Goldman Sachs Sees Oil Prices Defying Wall Street"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/personal-finance/banking/article/best-cd-rates-today-monday-december-21-2026-earn-470-apy-110000509.html",
-   "source": "Yahoo Personal Finance",
-   "summary": "Today, Monday, December 21, 2026, the highest CD rate among our verified partners is 4.70%, offered by Marcus by Goldman Sachs on its 18-month CD.",
-   "title": "Best CD rates today, Monday, December 21, 2026: Earn 4.70% APY"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/energy/articles/goldman-sachs-sees-upside-risk-104500011.html",
-   "source": "Oilprice.com",
-   "summary": "Goldman Sachs sees upside risks for oil prices as traders underestimate the potential for prolonged supply disruptions from the Iran war.",
-   "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash"
+   "date": "2026-12-22",
+   "link": "https://247wallst.com/investing/2026/12/22/anthropics-17-billion-nvidia-financing-talks-make-the-stock-a-risky-chase-above-135/",
+   "source": "24/7 Wall St.",
+   "summary": "Nvidia trades at a single-digit forward multiple on booming earnings, yet a reported Anthropic loan hints at a deeper problem. Who is really funding the AI chip boom, and what happens if the lenders blink?",
+   "title": "Anthropic\u2019s $17 Billion Nvidia Financing Talks Make the Stock a Risky Chase Above $135"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "0e415d8e88d6",
+  "by": "rules",
+  "digest": "d9c1b71b7b87",
   "items": [
    {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-sees-20-profit-155401533.html",
-    "plain": "Goldman Sachs predicts that global car companies will see their profits increase by twenty percent in the year 2027.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- Goldman Sachs expects global automotive operating profits to rise 20% in 2027, even as the industry continues to face structural oversupply, according to a new research note.",
+    "date": "2026-12-22",
+    "link": "https://www.thestreet.com/investing/goldman-sachs-sends-strong-signal-to-the-oil-market-ahead-of-2027",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "The outlook for crude is becoming harder to read, and the next move may catch the market off guard.",
     "tag": "good",
-    "title": "Goldman Sachs Sees 20% Profit Rise for Global Auto Stocks in 2027",
-    "why": "Positive research reports can help attract clients to the bank."
+    "title": "Goldman Sachs sends strong signal to the oil market ahead of 2027",
+    "why": ""
    },
    {
-    "date": "2026-12-21",
-    "link": "https://247wallst.com/investing/2026/12/21/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell-2/",
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-group-gs-worth-190833226.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "Goldman Sachs Group has delivered a 5 year share price gain that has rewarded patient holders, which raises a straightforward question for anyone looking at the stock today. Is the current valuation properly anchored in the returns the bank actually earns on the capital it puts to work. Over the past 5 years, Goldman Sachs Group has returned 138.9%, which makes the current price a live test of how durable its capital returns really are. Recent moves to trim junior banker hiring while leaning...",
+    "tag": "good",
+    "title": "Is Goldman Sachs Group (GS) Worth More If AI Lifts Returns?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://247wallst.com/investing/2026/12/22/target-stock-just-fell-4-6-with-no-news-is-the-big-run-over/",
     "plain": "",
     "source": "24/7 Wall St.",
-    "summary": "The Dow just snapped back from erasing its yearly gains, but the rebound leaned on tech while the Fed and the bond market pulled in opposite directions. Two Dow heavyweights and one inflation report could decide what happens next.",
-    "tag": "neutral",
-    "title": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell",
+    "summary": "Target has erased most of a monster rally in weeks, and the last time investors loved it this much, the stock lost more than half its value. Thirteen earlier dips this year all healed, but this one carries a different warning.",
+    "tag": "good",
+    "title": "Target Stock Just Fell 4.6% With No News. Is the Big Run Over?",
     "why": ""
    },
    {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/investec-deal-broaden-bcs-uk-135300834.html",
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-top-branded-consumer-180142012.html",
     "plain": "",
-    "source": "Zacks",
-    "summary": "Barclays is buying Investec's UK broking and equities franchise, adding clients and expanding research coverage. The deal may lift fees with little capital use.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- Goldman Sachs has identified its top stock picks in the Americas branded consumer goods sector heading into 2027, flagging a mixed but navigable outlook for apparel and softlines. The firm sees modest consumer demand growth but warns of near-term profit headwinds in the first half of the year. Challenges include tough sales comparisons, tariff pressures, rising raw material and freight costs, and a slow start to the holiday season. Goldman expects conditions to improve in the se",
     "tag": "neutral",
-    "title": "Will Investec Deal Broaden BCS' UK Investment Banking Capabilities?",
+    "title": "Goldman Sachs\u2019 Top Branded Consumer Goods Picks for 2027",
     "why": ""
    },
    {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-names-top-3-113359326.html",
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/energy/articles/goldman-sachs-sees-oil-prices-163303775.html",
     "plain": "",
     "source": "GuruFocus.com",
-    "summary": "A challenging year could set up an unexpected recovery.",
+    "summary": "Fresh supply data could complicate Wall Street's 2027 forecasts.",
     "tag": "neutral",
-    "title": "Goldman Sachs Names Its Top 3 Airline Stocks for 2027",
+    "title": "Goldman Sachs Sees Oil Prices Defying Wall Street",
     "why": ""
    },
    {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/personal-finance/banking/article/best-cd-rates-today-monday-december-21-2026-earn-470-apy-110000509.html",
-    "plain": "Marcus by Goldman Sachs offered a high annual percentage yield of 4.70 percent on an eighteen-month certificate of deposit.",
-    "source": "Yahoo Personal Finance",
-    "summary": "Today, Monday, December 21, 2026, the highest CD rate among our verified partners is 4.70%, offered by Marcus by Goldman Sachs on its 18-month CD.",
-    "tag": "good",
-    "title": "Best CD rates today, Monday, December 21, 2026: Earn 4.70% APY",
-    "why": "High interest rates help attract more customer savings deposits."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/energy/articles/goldman-sachs-sees-upside-risk-104500011.html",
-    "plain": "Goldman Sachs warns that oil prices could rise because traders are underestimating supply problems from the war involving Iran.",
-    "source": "Oilprice.com",
-    "summary": "Goldman Sachs sees upside risks for oil prices as traders underestimate the potential for prolonged supply disruptions from the Iran war.",
+    "date": "2026-12-22",
+    "link": "https://247wallst.com/investing/2026/12/22/anthropics-17-billion-nvidia-financing-talks-make-the-stock-a-risky-chase-above-135/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Nvidia trades at a single-digit forward multiple on booming earnings, yet a reported Anthropic loan hints at a deeper problem. Who is really funding the AI chip boom, and what happens if the lenders blink?",
     "tag": "neutral",
-    "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
-    "why": "This is a market prediction that does not directly impact bank operations."
+    "title": "Anthropic\u2019s $17 Billion Nvidia Financing Talks Make the Stock a Risky Chase Above $135",
+    "why": ""
    }
   ],
-  "overview": "Goldman Sachs published industry predictions for cars, airlines, and oil, while continuing to offer high interest rates on savings accounts through Marcus."
+  "overview": null
  },
- "news_fetched": "2026-12-22",
+ "news_fetched": "2026-12-23",
  "profile": {
   "beta": 1.285,
   "city": "New York",

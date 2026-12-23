@@ -49,116 +49,116 @@
  },
  "news": [
   {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/buy-disney-dis-stock-higher-220800651.html",
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/video/disney-classified-as-an-ai-safe-stock-by-morgan-stanley-213555071.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Disney (DIS) was labeled an AI-safe stock by Morgan Stanley analysts on Tuesday, who also anticipate a strong first half of 2027 for the media giant.\n\nYahoo Finance's Brooke DiPalma and Julie Hyman discuss Disney's recent box-office performances.",
+   "title": "Disney classified as an 'AI-safe' stock by Morgan Stanley"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-walt-disney-214503812.html",
    "source": "Zacks",
-   "summary": "With improving earnings prospects and a Street-high price target of $195, can Disney stock reach higher highs heading into 2027?",
-   "title": "Buy Disney (DIS) Stock for Higher Highs?"
+   "summary": "Walt Disney (DIS) reached $132.27 at the closing of the latest trading day, reflecting a +1.18% change compared to its last close.",
+   "title": "Why the Market Dipped But Walt Disney (DIS) Gained Today"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/record-460m-dunesday-box-office-212254041.html",
-   "source": "TipRanks",
-   "summary": "Movie theater stocks AMC Entertainment (AMC), IMAX (IMAX), and Cinemark Holdings (CNK) head into Monday\u2019s U.S. opening bell in focus after Dunesday weekend domestic ticket sales hit an estimated record of $460 million. Walt Disney (DIS) led with an estimated $365 million through Sunday for Avengers: Doomsday to set a domestic opening record, while Skydance (SKYD) unit Warner Bros. reported $78 million for Dune: Part Three, Reuters reported. Together, the two releases brought in $443 million dome",
-   "title": "Record $460M Dunesday Box Office Puts AMC, IMAX, and Cinemark Stocks in Focus. Here\u2019s Why."
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-irreplaceable-ip-165139833.html",
+   "source": "Insider Monkey",
+   "summary": "PM Capital, an investment management company, released its Q3 2026 investor letter for its \u201cGlobal Opportunities Fund.\u201d The letter can be downloaded here. The Fund returned 5.8% for the quarter and 25.8% over the past year. Interest rates dominated the September quarter, as elevated oil prices, AI capital expenditure, and excessive government spending sustained inflationary [\u2026]",
+   "title": "Walt Disney (DIS): Irreplaceable IP Library Drives Multi-Channel Monetization Flywheel"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://www.trefis.com/stock/dis/articles/637237/disney-stock-at-129-parks-bet-not-marvel/2026-12-21",
-   "source": "Trefis",
-   "summary": "A box-office record barely moves Disney: its parks, cruises and products earned $11.19 billion of $19.73 billion in segment profit in fiscal 2026, 57% of the total. When the parks closed in fiscal 2020, that business swung from a $6.76 billion profit to an $81 million loss, and the stock fell 43.1% from its high against 33.7% for the S&P 500 fund SPY. The thing to watch is whether Experiences profit, up 12% in fiscal 2026, starts falling from a year earlier.",
-   "title": "Disney Stock At $129: Parks Bet, Not Marvel?"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://www.fool.com/coverage/charts/2026/12/21/adobe-vs-axon-enterprise-is-the-software-publisher-or-taser-maker-seeing-the-better-revenue-trend/",
-   "source": "Motley Fool",
-   "summary": "Adobe's revenue has climbed through the most recent quarters, while Axon Enterprise's sales have also expanded, with its latest reported quarter drawing the closest look.",
-   "title": "Adobe vs. Axon Enterprise: Is the Software Publisher or Taser Maker Seeing the Better Revenue Trend?"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/media-advertising/articles/top-3-streaming-stocks-tap-145200202.html",
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-crossed-above-133502256.html",
    "source": "Zacks",
-   "summary": "Disney, TME and Alphabet expand streaming through live sports, premium memberships and YouTube monetization as digital content demand grows.",
-   "title": "Top 3 Streaming Stocks to Tap Rising Demand for Digital Content"
+   "summary": "Should investors be excited or worried when a stock crosses above the 20-day simple moving average?",
+   "title": "Walt Disney (DIS) Crossed Above the 20-Day Moving Average: What That Means for Investors"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/media-advertising/articles/amc-stock-scores-big-hollywood-121057630.html",
-   "source": "GuruFocus.com",
-   "summary": "A historic moviegoing weekend reveals a bigger industry shift.",
-   "title": "AMC Stock Scores Big as Hollywood Breaks Box-Office Record"
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/top-wide-moat-stocks-invest-130400389.html",
+   "source": "Zacks",
+   "summary": "TER, EL, DIS and CDNS use strong moats to fend off rivals and deliver consistent returns amid market shifts.",
+   "title": "Top Wide-Moat Stocks to Invest in for Sustainable Growth"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://www.barchart.com/story/news/9392282/get-paid-to-wait-buy-disney-at-a-discount-or-earn-options-income",
+   "source": "Barchart",
+   "summary": "On Monday, with Disney trading at $130.73, the February put option with a strike price of $125 was trading around $3.15. Traders selling this put would receive $315 in option premium. In return for receiving this premium, they have an obligation to buy 100 shares of DIS for $125.",
+   "title": "Get Paid to Wait: Buy Disney at a Discount or Earn Options Income"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "7a1b4bf457e2",
+  "by": "gemini",
+  "digest": "8b1e844577b6",
   "items": [
    {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/buy-disney-dis-stock-higher-220800651.html",
-    "plain": "",
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/video/disney-classified-as-an-ai-safe-stock-by-morgan-stanley-213555071.html",
+    "plain": "Analysts at Morgan Stanley called Disney safe from artificial intelligence and expect a strong start to 2027.",
+    "source": "Yahoo Finance Video",
+    "summary": "Disney (DIS) was labeled an AI-safe stock by Morgan Stanley analysts on Tuesday, who also anticipate a strong first half of 2027 for the media giant.\n\nYahoo Finance's Brooke DiPalma and Julie Hyman discuss Disney's recent box-office performances.",
+    "tag": "good",
+    "title": "Disney classified as an 'AI-safe' stock by Morgan Stanley",
+    "why": "It shows strong business safety and positive future expectations."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-walt-disney-214503812.html",
+    "plain": "Disney share prices reached $132.27 at the end of the trading day, increasing by 1.18 percent.",
     "source": "Zacks",
-    "summary": "With improving earnings prospects and a Street-high price target of $195, can Disney stock reach higher highs heading into 2027?",
+    "summary": "Walt Disney (DIS) reached $132.27 at the closing of the latest trading day, reflecting a +1.18% change compared to its last close.",
     "tag": "neutral",
-    "title": "Buy Disney (DIS) Stock for Higher Highs?",
-    "why": ""
+    "title": "Why the Market Dipped But Walt Disney (DIS) Gained Today",
+    "why": "Daily stock price changes do not change core business operations."
    },
    {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/record-460m-dunesday-box-office-212254041.html",
-    "plain": "",
-    "source": "TipRanks",
-    "summary": "Movie theater stocks AMC Entertainment (AMC), IMAX (IMAX), and Cinemark Holdings (CNK) head into Monday\u2019s U.S. opening bell in focus after Dunesday weekend domestic ticket sales hit an estimated record of $460 million. Walt Disney (DIS) led with an estimated $365 million through Sunday for Avengers: Doomsday to set a domestic opening record, while Skydance (SKYD) unit Warner Bros. reported $78 million for Dune: Part Three, Reuters reported. Together, the two releases brought in $443 million dome",
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-irreplaceable-ip-165139833.html",
+    "plain": "An investment firm noted that Disney uses its large library of famous characters to make money across multiple channels.",
+    "source": "Insider Monkey",
+    "summary": "PM Capital, an investment management company, released its Q3 2026 investor letter for its \u201cGlobal Opportunities Fund.\u201d The letter can be downloaded here. The Fund returned 5.8% for the quarter and 25.8% over the past year. Interest rates dominated the September quarter, as elevated oil prices, AI capital expenditure, and excessive government spending sustained inflationary [\u2026]",
     "tag": "good",
-    "title": "Record $460M Dunesday Box Office Puts AMC, IMAX, and Cinemark Stocks in Focus. Here\u2019s Why.",
-    "why": ""
+    "title": "Walt Disney (DIS): Irreplaceable IP Library Drives Multi-Channel Monetization Flywheel",
+    "why": "Using popular characters across many platforms creates steady revenue."
    },
    {
-    "date": "2026-12-21",
-    "link": "https://www.trefis.com/stock/dis/articles/637237/disney-stock-at-129-parks-bet-not-marvel/2026-12-21",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "A box-office record barely moves Disney: its parks, cruises and products earned $11.19 billion of $19.73 billion in segment profit in fiscal 2026, 57% of the total. When the parks closed in fiscal 2020, that business swung from a $6.76 billion profit to an $81 million loss, and the stock fell 43.1% from its high against 33.7% for the S&P 500 fund SPY. The thing to watch is whether Experiences profit, up 12% in fiscal 2026, starts falling from a year earlier.",
-    "tag": "good",
-    "title": "Disney Stock At $129: Parks Bet, Not Marvel?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://www.fool.com/coverage/charts/2026/12/21/adobe-vs-axon-enterprise-is-the-software-publisher-or-taser-maker-seeing-the-better-revenue-trend/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Adobe's revenue has climbed through the most recent quarters, while Axon Enterprise's sales have also expanded, with its latest reported quarter drawing the closest look.",
-    "tag": "neutral",
-    "title": "Adobe vs. Axon Enterprise: Is the Software Publisher or Taser Maker Seeing the Better Revenue Trend?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/media-advertising/articles/top-3-streaming-stocks-tap-145200202.html",
-    "plain": "",
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-crossed-above-133502256.html",
+    "plain": "Disney stock moved past its 20-day simple moving average.",
     "source": "Zacks",
-    "summary": "Disney, TME and Alphabet expand streaming through live sports, premium memberships and YouTube monetization as digital content demand grows.",
-    "tag": "good",
-    "title": "Top 3 Streaming Stocks to Tap Rising Demand for Digital Content",
-    "why": ""
+    "summary": "Should investors be excited or worried when a stock crosses above the 20-day simple moving average?",
+    "tag": "neutral",
+    "title": "Walt Disney (DIS) Crossed Above the 20-Day Moving Average: What That Means for Investors",
+    "why": "This is a technical stock market tracking metric, not a business change."
    },
    {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/media-advertising/articles/amc-stock-scores-big-hollywood-121057630.html",
-    "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "A historic moviegoing weekend reveals a bigger industry shift.",
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/top-wide-moat-stocks-invest-130400389.html",
+    "plain": "Analysts included Disney on a list of companies with strong advantages that help block out competitors.",
+    "source": "Zacks",
+    "summary": "TER, EL, DIS and CDNS use strong moats to fend off rivals and deliver consistent returns amid market shifts.",
     "tag": "good",
-    "title": "AMC Stock Scores Big as Hollywood Breaks Box-Office Record",
-    "why": ""
+    "title": "Top Wide-Moat Stocks to Invest in for Sustainable Growth",
+    "why": "Strong competitive advantages protect the company from rivals."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://www.barchart.com/story/news/9392282/get-paid-to-wait-buy-disney-at-a-discount-or-earn-options-income",
+    "plain": "Traders used options contracts to collect cash payments while agreeing to potentially buy Disney shares at a set price.",
+    "source": "Barchart",
+    "summary": "On Monday, with Disney trading at $130.73, the February put option with a strike price of $125 was trading around $3.15. Traders selling this put would receive $315 in option premium. In return for receiving this premium, they have an obligation to buy 100 shares of DIS for $125.",
+    "tag": "neutral",
+    "title": "Get Paid to Wait: Buy Disney at a Discount or Earn Options Income",
+    "why": "This is financial market trading activity that does not affect company operations."
    }
   ],
-  "overview": null
+  "overview": "Analysts view Disney as safe from artificial intelligence disruption with strong movie success. Experts also highlight Disney for its strong competitive advantages and character collection."
  },
- "news_fetched": "2026-12-22",
+ "news_fetched": "2026-12-23",
  "profile": {
   "beta": 1.353,
   "city": "Burbank",

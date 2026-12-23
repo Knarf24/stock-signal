@@ -20,116 +20,116 @@
  },
  "news": [
   {
-   "date": "2026-12-22",
-   "link": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/",
-   "source": "Motley Fool",
-   "summary": "A faster ride in an electric air taxi could be big business. But is it big enough for Archer shareholders to make 100 times their money?",
-   "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?"
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html",
+   "source": "Moneywise",
+   "summary": "The case puts renewed scrutiny on Tesla's safety claims and raises questions about what happens when passengers put their trust in driverless technology.",
+   "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn\u2019t stop for a semi truck, family\u2019s lawsuit alleges"
   },
   {
    "date": "2026-12-22",
-   "link": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/",
-   "source": "Motley Fool",
-   "summary": "The special committees of the respective companies could not come to a comprehensive agreement.",
-   "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://www.azcentral.com/videos/money/real-estate/2026/12/21/see-the-metropolitan-the-redevelopment-of-metrocenter/93338726007/",
-   "source": "AZCentral | The Arizona Republic",
-   "summary": "The Metropolitan, the redeveloped Metrocenter, will include up to 2,000 housing units on the 80-acre former mall.",
-   "title": "See The Metropolitan, the redevelopment of Metrocenter"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-rivian-jumps-amid-autonomy-and-santa-claus-rally-optimism/",
-   "source": "Motley Fool",
-   "summary": "On Dec. 21, 2026, Rivian shares surged as investors bet on robotaxi plans and watch for R2 ramp confirmation.",
-   "title": "Stock Market Today, Dec. 21: Rivian Jumps Amid Autonomy and Santa Claus Rally Optimism"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/video/spacex-launches-starship-16-following-fuel-leak-delay-213244899.html",
+   "link": "https://finance.yahoo.com/video/the-3-events-that-shaped-tesla-in-2026-135930499.html",
    "source": "Yahoo Finance Video",
-   "summary": "SpaceX (SPCX) launched its Starship Flight 16 on Monday as Elon Musk's space operator deploys a variety of Starlink satellites and hopes to achieve the first-ever catch of both its booster rocket and ship.",
-   "title": "SpaceX launches Starship 16 following fuel leak delay"
+   "summary": "It's been a bumpy road for Tesla shares (TSLA) in 2026, with the stock down 10% as it approaches the end of the year.\n\nThe 8:30 Hosts Jake Conley, Julie Hyman, and Pras Subramanian assess the three biggest events for Elon Musk's EV maker this year.",
+   "title": "The 3 events that shaped Tesla in 2026"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://www.barchart.com/story/news/9385144/a-40-million-reason-to-buy-tesla-stock-today",
-   "source": "Barchart",
-   "summary": "Tesla stock in focus as Texas announced a $40 million grant for the company to support its plans to expand chip development capabilities. Deutsche Bank issued a bullish note on TSLA shares.",
-   "title": "A $40 Million Reason to Buy Tesla Stock Today"
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/technology/article/tesla-3-wild-events-that-defined-an-eventful-2026-110000016.html",
+   "source": "Yahoo Finance",
+   "summary": "It's another year in the books for Tesla investors. And just like last year, it was a roller coaster.",
+   "title": "Tesla: 3 wild events that defined an eventful 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://www.tikr.com/blog/musk-the-limiting-factor-for-ai-deployment-is-fundamentally-electrical-power-thats-good-news-for-tesla-energy?ref=yahoofinance&tlnk=yf-261222-9m7q33hm",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAt Davos in January, Elon Musk said electrical power is the limiting factor for AI deployment, and Tesla just built its 30,000th Megapack 2 XL. If Musk is right, Tesla\u2019s energy storage business sells into the AI buildout\u2019s tightest bottleneck.",
+   "title": "Musk: \u201cThe Limiting Factor for AI Deployment Is Fundamentally Electrical Power.\u201d That\u2019s Good News for Tesla Energy"
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://www.fool.com/investing/2026/12/22/is-rivian-the-next-tesla-or-the-next-lucid-1-number-will-decide/",
+   "source": "Motley Fool",
+   "summary": "Rivian is at a pivotal point in its business development, and the success of the R2 will help determine its future.",
+   "title": "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide."
+  },
+  {
+   "date": "2026-12-22",
+   "link": "https://finance.yahoo.com/technology/ai/articles/tesla-applied-permit-test-autonomous-214724020.html",
+   "source": "LA Times",
+   "summary": "Tesla is asking the California Department of Motor Vehicles for approval to test its robotaxis on roads in the state without a human safety driver present.",
+   "title": "Tesla applies for a permit to test its autonomous vehicles in California. Can it compete with Waymo and Zoox?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "05589f3bdf17",
+  "digest": "9cf49f56511f",
   "items": [
    {
-    "date": "2026-12-22",
-    "link": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "A faster ride in an electric air taxi could be big business. But is it big enough for Archer shareholders to make 100 times their money?",
-    "tag": "neutral",
-    "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
-    "why": ""
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html",
+    "plain": "A family is suing Tesla after a fatal crash involving a semi truck while the car was on Autopilot.",
+    "source": "Moneywise",
+    "summary": "The case puts renewed scrutiny on Tesla's safety claims and raises questions about what happens when passengers put their trust in driverless technology.",
+    "tag": "bad",
+    "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn\u2019t stop for a semi truck, family\u2019s lawsuit alleges",
+    "why": "It creates negative attention for vehicle safety and self-driving technology."
    },
    {
     "date": "2026-12-22",
-    "link": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/",
-    "plain": "Talks to merge Tesla and SpaceX stopped because the companies could not reach a full agreement.",
-    "source": "Motley Fool",
-    "summary": "The special committees of the respective companies could not come to a comprehensive agreement.",
-    "tag": "neutral",
-    "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
-    "why": "No actual business operations changed for Tesla."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://www.azcentral.com/videos/money/real-estate/2026/12/21/see-the-metropolitan-the-redevelopment-of-metrocenter/93338726007/",
-    "plain": "",
-    "source": "AZCentral | The Arizona Republic",
-    "summary": "The Metropolitan, the redeveloped Metrocenter, will include up to 2,000 housing units on the 80-acre former mall.",
-    "tag": "neutral",
-    "title": "See The Metropolitan, the redevelopment of Metrocenter",
-    "why": ""
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-rivian-jumps-amid-autonomy-and-santa-claus-rally-optimism/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "On Dec. 21, 2026, Rivian shares surged as investors bet on robotaxi plans and watch for R2 ramp confirmation.",
-    "tag": "good",
-    "title": "Stock Market Today, Dec. 21: Rivian Jumps Amid Autonomy and Santa Claus Rally Optimism",
-    "why": ""
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/video/spacex-launches-starship-16-following-fuel-leak-delay-213244899.html",
-    "plain": "",
+    "link": "https://finance.yahoo.com/video/the-3-events-that-shaped-tesla-in-2026-135930499.html",
+    "plain": "Analysts looked back at three major events that shaped Tesla's business over the past year.",
     "source": "Yahoo Finance Video",
-    "summary": "SpaceX (SPCX) launched its Starship Flight 16 on Monday as Elon Musk's space operator deploys a variety of Starlink satellites and hopes to achieve the first-ever catch of both its booster rocket and ship.",
-    "tag": "mixed",
-    "title": "SpaceX launches Starship 16 following fuel leak delay",
-    "why": ""
+    "summary": "It's been a bumpy road for Tesla shares (TSLA) in 2026, with the stock down 10% as it approaches the end of the year.\n\nThe 8:30 Hosts Jake Conley, Julie Hyman, and Pras Subramanian assess the three biggest events for Elon Musk's EV maker this year.",
+    "tag": "neutral",
+    "title": "The 3 events that shaped Tesla in 2026",
+    "why": "It is a yearly review rather than a new business event."
    },
    {
-    "date": "2026-12-21",
-    "link": "https://www.barchart.com/story/news/9385144/a-40-million-reason-to-buy-tesla-stock-today",
-    "plain": "Texas gave Tesla a forty million dollar grant to help grow its chip development work.",
-    "source": "Barchart",
-    "summary": "Tesla stock in focus as Texas announced a $40 million grant for the company to support its plans to expand chip development capabilities. Deutsche Bank issued a bullish note on TSLA shares.",
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/technology/article/tesla-3-wild-events-that-defined-an-eventful-2026-110000016.html",
+    "plain": "Reports reviewed another unpredictable year of business events for Tesla.",
+    "source": "Yahoo Finance",
+    "summary": "It's another year in the books for Tesla investors. And just like last year, it was a roller coaster.",
+    "tag": "neutral",
+    "title": "Tesla: 3 wild events that defined an eventful 2026",
+    "why": "It is just a summary of past events."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://www.tikr.com/blog/musk-the-limiting-factor-for-ai-deployment-is-fundamentally-electrical-power-thats-good-news-for-tesla-energy?ref=yahoofinance&tlnk=yf-261222-9m7q33hm",
+    "plain": "Tesla built its 30,000th large battery storage unit as demand grows for power to run artificial intelligence.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAt Davos in January, Elon Musk said electrical power is the limiting factor for AI deployment, and Tesla just built its 30,000th Megapack 2 XL. If Musk is right, Tesla\u2019s energy storage business sells into the AI buildout\u2019s tightest bottleneck.",
     "tag": "good",
-    "title": "A $40 Million Reason to Buy Tesla Stock Today",
-    "why": "Free government money helps fund important technology research."
+    "title": "Musk: \u201cThe Limiting Factor for AI Deployment Is Fundamentally Electrical Power.\u201d That\u2019s Good News for Tesla Energy",
+    "why": "It helps the energy storage business grow."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://www.fool.com/investing/2026/12/22/is-rivian-the-next-tesla-or-the-next-lucid-1-number-will-decide/",
+    "plain": "An article compared competitors Rivian and Lucid, mentioning Tesla as a benchmark.",
+    "source": "Motley Fool",
+    "summary": "Rivian is at a pivotal point in its business development, and the success of the R2 will help determine its future.",
+    "tag": "neutral",
+    "title": "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide.",
+    "why": "It focuses on other companies rather than Tesla itself."
+   },
+   {
+    "date": "2026-12-22",
+    "link": "https://finance.yahoo.com/technology/ai/articles/tesla-applied-permit-test-autonomous-214724020.html",
+    "plain": "Tesla asked California regulators for permission to test self-driving robotaxis on public roads without safety drivers.",
+    "source": "LA Times",
+    "summary": "Tesla is asking the California Department of Motor Vehicles for approval to test its robotaxis on roads in the state without a human safety driver present.",
+    "tag": "mixed",
+    "title": "Tesla applies for a permit to test its autonomous vehicles in California. Can it compete with Waymo and Zoox?",
+    "why": "It is a step toward new technology, but brings strict regulatory challenges."
    }
   ],
-  "overview": "Tesla received a large grant to expand chip development while a potential merger with SpaceX was called off."
+  "overview": "Tesla faces a lawsuit over an accident involving its driver-assist software, while expanding its energy business and seeking permits to test driverless robotaxis."
  },
- "news_fetched": "2026-12-22",
+ "news_fetched": "2026-12-23",
  "profile": {
   "beta": 1.713,
   "city": "Austin",
