@@ -102,127 +102,127 @@
  "news": [
   {
    "date": "2026-12-23",
-   "link": "https://www.fool.com/investing/2026/12/22/this-sector-has-been-a-major-flop-for-greg-abel-s-berkshire-hathaway-this-year/",
-   "source": "Motley Fool",
-   "summary": "It was once a favorite of the CEO's predecessor, Warren Buffett.",
-   "title": "This Sector Has Been a Major Flop for Greg Abel's Berkshire Hathaway This Year"
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-cybersecurity-stocks-reaching-highs-223200916.html",
+   "source": "Zacks",
+   "summary": "As these cybersecurity stocks reach new highs amid AI expansion, can their impressive growth prospects justify their elevated valuations?",
+   "title": "3 Cybersecurity Stocks Reaching New Highs: Is There More Upside Ahead?"
   },
   {
    "date": "2026-12-23",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi",
-   "source": "Stocktwits",
-   "summary": "S&P downgraded Nvidia\u2019s credit rating to AA-, and cautioned that additional rating cuts may follow over the next two years.",
-   "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data \u2014 NVDA, SPCX, BAC, INFQ, COHR In Focus"
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/bitcoin-is-recovering-why-is-crypto-market-sentiment-still-in-extreme-fear/",
+   "source": "24/7 Wall St.",
+   "summary": "Bitcoin climbed 7% this week, yet the crowd's mood barely budged. Traders call panic a contrarian buy signal, but a closer look at how the index is built reveals why this one may be hiding more than it shows.",
+   "title": "Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear?"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://www.thestreet.com/investing/bank-of-america-coherent-upgrade",
-   "source": "TheStreet",
-   "summary": "Coherent\u2019s record revenue and nearly full order book changed the outlook.",
-   "title": "Bank of America flips bullish on a fallen tech stock for 2027"
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-bank-america-calls-quantinuum-201546931.html",
+   "source": "Insider Monkey",
+   "summary": "We just published a list of the 10 Next Generation Stocks to Buy According to Hedge Funds and Quantinuum (NASDAQ:QNT) ranked 8th on this list. Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computers, space systems and the advanced [\u2026]",
+   "title": "Why Bank of America Calls Quantinuum (QNT) \u201cCurrent Performance Leader\u201d"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://stocktwits.com/news-articles/markets/equity/bof-a-ceo-says-bank-is-spending-200-m-more-than-two-quarters-ago-to-defend-against-ai-related-cyber-threats/cNdhslaRaIQ",
-   "source": "Stocktwits",
-   "summary": "Bank of America is sharply increasing its quarterly cybersecurity outlays to counter artificial intelligence-driven threats as it finances massive data center projects.",
-   "title": "BofA CEO Says Bank Is Spending $200M More Than Two Quarters Ago To Defend Against AI-Related Cyber Threats"
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-cut-oklo-oklo-201544178.html",
+   "source": "Insider Monkey",
+   "summary": "We just published a list of the 10 Next Generation Stocks to Buy According to Hedge Funds and Oklo (NYSE:OKLO) ranked 9th on this list. Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computers, space systems and the advanced [\u2026]",
+   "title": "Bank of America Cut Oklo (OKLO) but Kept Its Buy. Why?"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/large-cap-us-bank-stocks-205743879.html",
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/top-internet-retailers-ranked-holiday-172016451.html",
    "source": "Investing.com",
-   "summary": "Investing.com -- Large-cap US banks have lagged while the Fed tightens, which is an unusual pairing. Hikes normally help net interest income (NII). The Fed raised rates on Dec 10 to a 4.00%\u20134.25% target range. Brokerages expect at least one more 25bp hike in 2027 (Dec 9, 2026). CME FedWatch priced a January hike at 100%, and Wells Fargo Investment Institute sees three hikes. Yet the screener shows a 3-month price drop of roughly 8\u201319% across the group. The market appears to be pricing funding co",
-   "title": "Large-cap US bank stocks: valuations, NII outlook and sector signals"
+   "summary": "Investing.com -- Bank of America has released its 18th Annual Holiday Pricing Survey and Recommended Holiday Gift Ideas List, ranking the top online retailers for the 2024 holiday season.",
+   "title": "Top Internet Retailers Ranked for Holiday Shopping by Bank of America"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/fed-gives-jpmorgan-bofa-unexpected-201859502.html",
-   "source": "GuruFocus.com",
-   "summary": "America's biggest lenders just avoided an expensive regulatory hurdle.",
-   "title": "Fed Gives JPMorgan, BofA Unexpected Capital Reprieve"
+   "date": "2026-12-23",
+   "link": "https://247wallst.com/investing/2026/12/23/all-6-big-bank-stocks-are-losing-in-a-winning-year-for-the-sp-500/",
+   "source": "24/7 Wall St.",
+   "summary": "Profits grew at every one of the six biggest U.S. banks, yet their shares keep sinking. Something in the bond market has investors spooked, and a January test could show whether they're right or just early.",
+   "title": "All 6 Big Bank Stocks Are Losing in a Winning Year for the S&P 500"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "fdebec43fcfa",
+  "digest": "dc7c044d5a52",
   "items": [
    {
     "date": "2026-12-23",
-    "link": "https://www.fool.com/investing/2026/12/22/this-sector-has-been-a-major-flop-for-greg-abel-s-berkshire-hathaway-this-year/",
-    "plain": "A sector once loved by Berkshire Hathaway is struggling this year.",
-    "source": "Motley Fool",
-    "summary": "It was once a favorite of the CEO's predecessor, Warren Buffett.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/3-cybersecurity-stocks-reaching-highs-223200916.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "As these cybersecurity stocks reach new highs amid AI expansion, can their impressive growth prospects justify their elevated valuations?",
     "tag": "neutral",
-    "title": "This Sector Has Been a Major Flop for Greg Abel's Berkshire Hathaway This Year",
-    "why": "It discusses general market sectors without naming the bank."
+    "title": "3 Cybersecurity Stocks Reaching New Highs: Is There More Upside Ahead?",
+    "why": ""
    },
    {
     "date": "2026-12-23",
-    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi",
-    "plain": "Stock markets dropped due to worries about chip exports, putting Bank of America in focus along with other companies.",
-    "source": "Stocktwits",
-    "summary": "S&P downgraded Nvidia\u2019s credit rating to AA-, and cautioned that additional rating cuts may follow over the next two years.",
+    "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/bitcoin-is-recovering-why-is-crypto-market-sentiment-still-in-extreme-fear/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Bitcoin climbed 7% this week, yet the crowd's mood barely budged. Traders call panic a contrarian buy signal, but a closer look at how the index is built reveals why this one may be hiding more than it shows.",
     "tag": "neutral",
-    "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data \u2014 NVDA, SPCX, BAC, INFQ, COHR In Focus",
-    "why": "It mentions general market movements and highlights the bank's stock."
+    "title": "Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear?",
+    "why": ""
    },
    {
-    "date": "2026-12-22",
-    "link": "https://www.thestreet.com/investing/bank-of-america-coherent-upgrade",
-    "plain": "Bank of America changed its view to positive on a technology stock for the year 2027.",
-    "source": "TheStreet",
-    "summary": "Coherent\u2019s record revenue and nearly full order book changed the outlook.",
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-bank-america-calls-quantinuum-201546931.html",
+    "plain": "Bank of America called a company named Quantinuum a top performer in advanced technology.",
+    "source": "Insider Monkey",
+    "summary": "We just published a list of the 10 Next Generation Stocks to Buy According to Hedge Funds and Quantinuum (NASDAQ:QNT) ranked 8th on this list. Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computers, space systems and the advanced [\u2026]",
     "tag": "good",
-    "title": "Bank of America flips bullish on a fallen tech stock for 2027",
-    "why": "Positive research can help build client trust and business."
+    "title": "Why Bank of America Calls Quantinuum (QNT) \u201cCurrent Performance Leader\u201d",
+    "why": "It highlights their expertise in analyzing leading tech companies."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://stocktwits.com/news-articles/markets/equity/bof-a-ceo-says-bank-is-spending-200-m-more-than-two-quarters-ago-to-defend-against-ai-related-cyber-threats/cNdhslaRaIQ",
-    "plain": "The bank is spending two hundred million dollars more to protect itself from computer threats driven by artificial intelligence.",
-    "source": "Stocktwits",
-    "summary": "Bank of America is sharply increasing its quarterly cybersecurity outlays to counter artificial intelligence-driven threats as it finances massive data center projects.",
-    "tag": "bad",
-    "title": "BofA CEO Says Bank Is Spending $200M More Than Two Quarters Ago To Defend Against AI-Related Cyber Threats",
-    "why": "Higher spending increases business costs and reduces profits."
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-cut-oklo-oklo-201544178.html",
+    "plain": "Bank of America lowered its rating on a company named Oklo while keeping a positive view.",
+    "source": "Insider Monkey",
+    "summary": "We just published a list of the 10 Next Generation Stocks to Buy According to Hedge Funds and Oklo (NYSE:OKLO) ranked 9th on this list. Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computers, space systems and the advanced [\u2026]",
+    "tag": "neutral",
+    "title": "Bank of America Cut Oklo (OKLO) but Kept Its Buy. Why?",
+    "why": "It shows their changing research opinions without immediate business impact."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/large-cap-us-bank-stocks-205743879.html",
-    "plain": "Large banks lagged while the central bank raised interest rates.",
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/top-internet-retailers-ranked-holiday-172016451.html",
+    "plain": "Bank of America published a yearly list ranking the best online stores for holiday shopping.",
     "source": "Investing.com",
-    "summary": "Investing.com -- Large-cap US banks have lagged while the Fed tightens, which is an unusual pairing. Hikes normally help net interest income (NII). The Fed raised rates on Dec 10 to a 4.00%\u20134.25% target range. Brokerages expect at least one more 25bp hike in 2027 (Dec 9, 2026). CME FedWatch priced a January hike at 100%, and Wells Fargo Investment Institute sees three hikes. Yet the screener shows a 3-month price drop of roughly 8\u201319% across the group. The market appears to be pricing funding co",
-    "tag": "mixed",
-    "title": "Large-cap US bank stocks: valuations, NII outlook and sector signals",
-    "why": "Higher interest rates usually help banks, but stocks lagged."
+    "summary": "Investing.com -- Bank of America has released its 18th Annual Holiday Pricing Survey and Recommended Holiday Gift Ideas List, ranking the top online retailers for the 2024 holiday season.",
+    "tag": "good",
+    "title": "Top Internet Retailers Ranked for Holiday Shopping by Bank of America",
+    "why": "It builds public visibility and trust in their research."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/fed-gives-jpmorgan-bofa-unexpected-201859502.html",
-    "plain": "The central bank gave large lenders an unexpected break from a costly rule.",
-    "source": "GuruFocus.com",
-    "summary": "America's biggest lenders just avoided an expensive regulatory hurdle.",
-    "tag": "good",
-    "title": "Fed Gives JPMorgan, BofA Unexpected Capital Reprieve",
-    "why": "Avoiding costly regulatory rules saves the bank money."
+    "date": "2026-12-23",
+    "link": "https://247wallst.com/investing/2026/12/23/all-6-big-bank-stocks-are-losing-in-a-winning-year-for-the-sp-500/",
+    "plain": "Profits grew at big banks, but their stock values fell due to bond market worries.",
+    "source": "24/7 Wall St.",
+    "summary": "Profits grew at every one of the six biggest U.S. banks, yet their shares keep sinking. Something in the bond market has investors spooked, and a January test could show whether they're right or just early.",
+    "tag": "mixed",
+    "title": "All 6 Big Bank Stocks Are Losing in a Winning Year for the S&P 500",
+    "why": "Higher profits help business, but market worries create negative pressure."
    }
   ],
-  "overview": "Bank of America is facing rising cybersecurity costs and regulatory updates while dealing with broader banking sector trends and market shifts."
+  "overview": "Recent news shows Bank of America analyzing tech companies, reviewing holiday online retailers, and experiencing lower stock values despite growing profits."
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 1.187,
   "city": "Charlotte",
   "country": "United States",
   "employees": 210000.0,
-  "forward_pe": 9.104711,
+  "forward_pe": 9.102769,
   "high_52w": 65.23,
   "industry": "Banks - Diversified",
   "long_name": "Bank of America Corporation",
   "low_52w": 43.55,
-  "market_cap": 323619815424.0,
-  "pe": 11.00939,
+  "market_cap": 323550806016.0,
+  "pe": 11.19093,
   "profit_margin": 0.28064,
   "quote_type": "EQUITY",
   "revenue": 114874998784.0,

@@ -21,127 +21,127 @@
  "news": [
   {
    "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html",
-   "source": "Moneywise",
-   "summary": "The case puts renewed scrutiny on Tesla's safety claims and raises questions about what happens when passengers put their trust in driverless technology.",
-   "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn\u2019t stop for a semi truck, family\u2019s lawsuit alleges"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/video/the-3-events-that-shaped-tesla-in-2026-135930499.html",
+   "link": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html",
    "source": "Yahoo Finance Video",
-   "summary": "It's been a bumpy road for Tesla shares (TSLA) in 2026, with the stock down 10% as it approaches the end of the year.\n\nThe 8:30 Hosts Jake Conley, Julie Hyman, and Pras Subramanian assess the three biggest events for Elon Musk's EV maker this year.",
-   "title": "The 3 events that shaped Tesla in 2026"
+   "summary": "Tesla (TSLA) delivered its first Cybercab to a customer in Austin, Texas. Yahoo Finance Senior Autos Reporter and Senior Business Reporter Brooke DiPalma break down the story.",
+   "title": "Tesla delivers its first Cybercab to a private owner"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/technology/article/tesla-3-wild-events-that-defined-an-eventful-2026-110000016.html",
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html",
    "source": "Yahoo Finance",
-   "summary": "It's another year in the books for Tesla investors. And just like last year, it was a roller coaster.",
-   "title": "Tesla: 3 wild events that defined an eventful 2026"
+   "summary": "Tesla's self-driving and autonomy initiatives hit a new milestone today with the first delivery of a Cybercab to a private individual.",
+   "title": "Tesla delivers first Cybercab to private individual"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://www.tikr.com/blog/musk-the-limiting-factor-for-ai-deployment-is-fundamentally-electrical-power-thats-good-news-for-tesla-energy?ref=yahoofinance&tlnk=yf-261222-9m7q33hm",
-   "source": "TIKR",
-   "summary": "Key TakeawaysAt Davos in January, Elon Musk said electrical power is the limiting factor for AI deployment, and Tesla just built its 30,000th Megapack 2 XL. If Musk is right, Tesla\u2019s energy storage business sells into the AI buildout\u2019s tightest bottleneck.",
-   "title": "Musk: \u201cThe Limiting Factor for AI Deployment Is Fundamentally Electrical Power.\u201d That\u2019s Good News for Tesla Energy"
+   "date": "2026-12-23",
+   "link": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P",
+   "source": "Stocktwits",
+   "summary": "Ark\u2019s research suggests inexpensive robotaxi service could double vehicle miles traveled on U.S. urban roads by 2040.",
+   "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk\u2019s Boring Company Tunnels: Says Traffic Will Worsen Before Improving"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://www.fool.com/investing/2026/12/22/is-rivian-the-next-tesla-or-the-next-lucid-1-number-will-decide/",
-   "source": "Motley Fool",
-   "summary": "Rivian is at a pivotal point in its business development, and the success of the R2 will help determine its future.",
-   "title": "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide."
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
+   "source": "Insider Monkey",
+   "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks [\u2026]",
+   "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/technology/ai/articles/tesla-applied-permit-test-autonomous-214724020.html",
-   "source": "LA Times",
-   "summary": "Tesla is asking the California Department of Motor Vehicles for approval to test its robotaxis on roads in the state without a human safety driver present.",
-   "title": "Tesla applies for a permit to test its autonomous vehicles in California. Can it compete with Waymo and Zoox?"
+   "date": "2026-12-23",
+   "link": "https://www.thestreet.com/automotive/tesla-buyers-face-surprising-shift-in-year-end-deals",
+   "source": "TheStreet",
+   "summary": "Automakers are cutting electric vehicle incentives by nearly $5,000 just as Americans face record monthly car payments.",
+   "title": "Tesla buyers face surprising shift in year-end deals"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/did-tesla-really-sell-75-of-its-bitcoin/",
+   "source": "24/7 Wall St.",
+   "summary": "Tesla's Bitcoin dump made headlines years ago, yet the story keeps resurfacing every earnings season. Filings reveal what the company still holds today, and whether those leftover coins carry any real weight for the crypto market.",
+   "title": "Did Tesla Really Sell 75% of Its Bitcoin?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9cf49f56511f",
+  "digest": "bdabb30c5325",
   "items": [
    {
     "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html",
-    "plain": "A family is suing Tesla after a fatal crash involving a semi truck while the car was on Autopilot.",
-    "source": "Moneywise",
-    "summary": "The case puts renewed scrutiny on Tesla's safety claims and raises questions about what happens when passengers put their trust in driverless technology.",
-    "tag": "bad",
-    "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn\u2019t stop for a semi truck, family\u2019s lawsuit alleges",
-    "why": "It creates negative attention for vehicle safety and self-driving technology."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/video/the-3-events-that-shaped-tesla-in-2026-135930499.html",
-    "plain": "Analysts looked back at three major events that shaped Tesla's business over the past year.",
+    "link": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html",
+    "plain": "Tesla delivered its very first Cybercab to a private owner in Austin, Texas.",
     "source": "Yahoo Finance Video",
-    "summary": "It's been a bumpy road for Tesla shares (TSLA) in 2026, with the stock down 10% as it approaches the end of the year.\n\nThe 8:30 Hosts Jake Conley, Julie Hyman, and Pras Subramanian assess the three biggest events for Elon Musk's EV maker this year.",
-    "tag": "neutral",
-    "title": "The 3 events that shaped Tesla in 2026",
-    "why": "It is a yearly review rather than a new business event."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/technology/article/tesla-3-wild-events-that-defined-an-eventful-2026-110000016.html",
-    "plain": "Reports reviewed another unpredictable year of business events for Tesla.",
-    "source": "Yahoo Finance",
-    "summary": "It's another year in the books for Tesla investors. And just like last year, it was a roller coaster.",
-    "tag": "neutral",
-    "title": "Tesla: 3 wild events that defined an eventful 2026",
-    "why": "It is just a summary of past events."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://www.tikr.com/blog/musk-the-limiting-factor-for-ai-deployment-is-fundamentally-electrical-power-thats-good-news-for-tesla-energy?ref=yahoofinance&tlnk=yf-261222-9m7q33hm",
-    "plain": "Tesla built its 30,000th large battery storage unit as demand grows for power to run artificial intelligence.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysAt Davos in January, Elon Musk said electrical power is the limiting factor for AI deployment, and Tesla just built its 30,000th Megapack 2 XL. If Musk is right, Tesla\u2019s energy storage business sells into the AI buildout\u2019s tightest bottleneck.",
+    "summary": "Tesla (TSLA) delivered its first Cybercab to a customer in Austin, Texas. Yahoo Finance Senior Autos Reporter and Senior Business Reporter Brooke DiPalma break down the story.",
     "tag": "good",
-    "title": "Musk: \u201cThe Limiting Factor for AI Deployment Is Fundamentally Electrical Power.\u201d That\u2019s Good News for Tesla Energy",
-    "why": "It helps the energy storage business grow."
+    "title": "Tesla delivers its first Cybercab to a private owner",
+    "why": "It shows progress in bringing new self-driving vehicles to customers."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://www.fool.com/investing/2026/12/22/is-rivian-the-next-tesla-or-the-next-lucid-1-number-will-decide/",
-    "plain": "An article compared competitors Rivian and Lucid, mentioning Tesla as a benchmark.",
-    "source": "Motley Fool",
-    "summary": "Rivian is at a pivotal point in its business development, and the success of the R2 will help determine its future.",
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html",
+    "plain": "The first delivery of a Cybercab to an individual marks a milestone for Tesla autonomy projects.",
+    "source": "Yahoo Finance",
+    "summary": "Tesla's self-driving and autonomy initiatives hit a new milestone today with the first delivery of a Cybercab to a private individual.",
+    "tag": "good",
+    "title": "Tesla delivers first Cybercab to private individual",
+    "why": "It is a successful step forward for self-driving technology goals."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P",
+    "plain": "Research suggests cheap robotaxis could double vehicle miles traveled on United States city roads by the year 2040.",
+    "source": "Stocktwits",
+    "summary": "Ark\u2019s research suggests inexpensive robotaxi service could double vehicle miles traveled on U.S. urban roads by 2040.",
+    "tag": "good",
+    "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk\u2019s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
+    "why": "Higher travel demand could help the robotaxi business grow."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
+    "plain": "Professional money managers called hedge funds held billions in Tesla stock, though a ride-hailing rival appeared in more portfolios.",
+    "source": "Insider Monkey",
+    "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks [\u2026]",
     "tag": "neutral",
-    "title": "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide.",
-    "why": "It focuses on other companies rather than Tesla itself."
+    "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
+    "why": "It shows how Tesla compares to rivals among large investment funds."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/technology/ai/articles/tesla-applied-permit-test-autonomous-214724020.html",
-    "plain": "Tesla asked California regulators for permission to test self-driving robotaxis on public roads without safety drivers.",
-    "source": "LA Times",
-    "summary": "Tesla is asking the California Department of Motor Vehicles for approval to test its robotaxis on roads in the state without a human safety driver present.",
-    "tag": "mixed",
-    "title": "Tesla applies for a permit to test its autonomous vehicles in California. Can it compete with Waymo and Zoox?",
-    "why": "It is a step toward new technology, but brings strict regulatory challenges."
+    "date": "2026-12-23",
+    "link": "https://www.thestreet.com/automotive/tesla-buyers-face-surprising-shift-in-year-end-deals",
+    "plain": "Car companies are reducing electric vehicle discounts by nearly five thousand dollars while monthly car payments hit record highs.",
+    "source": "TheStreet",
+    "summary": "Automakers are cutting electric vehicle incentives by nearly $5,000 just as Americans face record monthly car payments.",
+    "tag": "bad",
+    "title": "Tesla buyers face surprising shift in year-end deals",
+    "why": "Lower discounts and high payments might make buyers hesitant."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/did-tesla-really-sell-75-of-its-bitcoin/",
+    "plain": "Old news about Tesla selling most of its Bitcoin continues to reappear during earnings season.",
+    "source": "24/7 Wall St.",
+    "summary": "Tesla's Bitcoin dump made headlines years ago, yet the story keeps resurfacing every earnings season. Filings reveal what the company still holds today, and whether those leftover coins carry any real weight for the crypto market.",
+    "tag": "neutral",
+    "title": "Did Tesla Really Sell 75% of Its Bitcoin?",
+    "why": "It is a past event that does not affect current operations."
    }
   ],
-  "overview": "Tesla faces a lawsuit over an accident involving its driver-assist software, while expanding its energy business and seeking permits to test driverless robotaxis."
+  "overview": "Tesla recently delivered its first self-driving Cybercab while facing discussions about robotaxis, hedge fund popularity, and changing vehicle deals."
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 1.713,
   "city": "Austin",
   "country": "United States",
   "employees": 134785.0,
-  "forward_pe": 180.85072,
-  "high_52w": 498.83,
+  "forward_pe": 181.99622,
+  "high_52w": 490.9,
   "industry": "Auto Manufacturers",
   "long_name": "Tesla, Inc.",
   "low_52w": 297.38,
-  "market_cap": 1547662917632.0,
-  "pe": 435.04446,
+  "market_cap": 1557465661440.0,
+  "pe": 437.8,
   "profit_margin": 0.031070001,
   "quote_type": "EQUITY",
   "revenue": 103569997824.0,

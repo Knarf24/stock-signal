@@ -102,6 +102,27 @@
  },
  "news": [
   {
+   "date": "2026-12-23",
+   "link": "https://www.trefis.com/stock/kmb/articles/638161/is-kimberly-clark-stock-s-dividend-safe/2026-12-23",
+   "source": "Trefis",
+   "summary": "If you own Kimberly-Clark shares and plan to live on them once you retire, the dividend probably feels like a paycheck. A dividend is the cash a company pays its shareholders, and Kimberly-Clark's has kept rising in recent years. The shares themselves have lost value over the past five years, though. So the check has been steady, but the savings behind it have not.",
+   "title": "Is Kimberly-Clark Stock's Dividend Safe?"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://www.retaildive.com/news/bed-bath-beyond-neighborhood-intelligence-names-cfo/886713/",
+   "source": "Retail Dive",
+   "summary": "Neighborhood Intelligence has hired Kenneth Walker, who comes with experience from Macy\u2019s, Procter & Gamble and\u00a0QVC Group.",
+   "title": "Bed Bath & Beyond parent company names CFO"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://www.retail-insight-network.com/news/neighborhood-intelligence-appoints-kenneth-walker-cfo/",
+   "source": "Retail Insight Network",
+   "summary": "He was most recently CFO and treasurer of Cornerstone Brands, an omnichannel retail division of QVC Group.",
+   "title": "Neighborhood Intelligence appoints Kenneth Walker as new CFO"
+  },
+  {
    "date": "2026-12-22",
    "link": "https://www.fool.com/investing/2026/12/22/nike-s-dividend-is-under-pressure-here-are-3-dividend-stocks-i-d-rather-own-in-2027/",
    "source": "Motley Fool",
@@ -121,33 +142,42 @@
    "source": "24/7 Wall St.",
    "summary": "A $68,400 dividend paycheck looks like the clear winner at 62. Stretch the plan to 95, and a much smaller check starts to look smarter. Two portfolios, one extra decade, and a surprising crossover.",
    "title": "Planning for Income at 95, Not 85, Changes What a 62-Year-Old Couple Can Safely Pull From $1.2 Million in Dividends"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://www.trefis.com/stock/schd/articles/637330/10-000-in-schd-became-32-600-in-p-g-its-biggest-stock-26-900/2026-12-22",
-   "source": "Trefis",
-   "summary": "In ten years, $10,000 in SCHD, a fund of about 100 US dividend payers, became $32,600 with dividends, more than the $26,900 it would have become in P&G, now the fund\u2019s biggest stock, or the $30,300 in Coca-Cola. It did not beat the whole market: the S&P 500 fund did better over five years, ten years and since SCHD began in October 2011.",
-   "title": "SCHD Beat P&G, Its Biggest Stock, Over Ten Years"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-edge-higher-142033995.html",
-   "source": "MT Newswires",
-   "summary": "Consumer stocks were edging higher pre-bell Tuesday, with the State Street Consumer Staples Select S",
-   "title": "Sector Update: Consumer Stocks Edge Higher Pre-Bell Tuesday"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-stocks-ai-marketing-141116513.html",
-   "source": "Simply Wall St.",
-   "summary": "Procter & Gamble recently reported steady organic sales growth, ongoing use of AI driven marketing tools like Brand OS, and continued dividend increases, reinforcing its focus on brand strength, productivity and long term shareholder returns. The combination of AI enabled advertising experiments with retailers such as Walmart and a multi decade record of dividend growth highlights how Procter & Gamble is trying to balance digital reinvention with the stability of a mature consumer products...",
-   "title": "What Procter & Gamble Stock's AI Marketing Push Means For Shareholders"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "091c454a7d88",
+  "digest": "0311a70f4af7",
   "items": [
+   {
+    "date": "2026-12-23",
+    "link": "https://www.trefis.com/stock/kmb/articles/638161/is-kimberly-clark-stock-s-dividend-safe/2026-12-23",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "If you own Kimberly-Clark shares and plan to live on them once you retire, the dividend probably feels like a paycheck. A dividend is the cash a company pays its shareholders, and Kimberly-Clark's has kept rising in recent years. The shares themselves have lost value over the past five years, though. So the check has been steady, but the savings behind it have not.",
+    "tag": "neutral",
+    "title": "Is Kimberly-Clark Stock's Dividend Safe?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://www.retaildive.com/news/bed-bath-beyond-neighborhood-intelligence-names-cfo/886713/",
+    "plain": "A company named Neighborhood Intelligence hired Kenneth Walker as its new chief financial officer, who has past experience working at Procter and Gamble.",
+    "source": "Retail Dive",
+    "summary": "Neighborhood Intelligence has hired Kenneth Walker, who comes with experience from Macy\u2019s, Procter & Gamble and\u00a0QVC Group.",
+    "tag": "neutral",
+    "title": "Bed Bath & Beyond parent company names CFO",
+    "why": "It is a routine executive hiring update with no direct business impact."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://www.retail-insight-network.com/news/neighborhood-intelligence-appoints-kenneth-walker-cfo/",
+    "plain": "",
+    "source": "Retail Insight Network",
+    "summary": "He was most recently CFO and treasurer of Cornerstone Brands, an omnichannel retail division of QVC Group.",
+    "tag": "neutral",
+    "title": "Neighborhood Intelligence appoints Kenneth Walker as new CFO",
+    "why": ""
+   },
    {
     "date": "2026-12-22",
     "link": "https://www.fool.com/investing/2026/12/22/nike-s-dividend-is-under-pressure-here-are-3-dividend-stocks-i-d-rather-own-in-2027/",
@@ -177,53 +207,23 @@
     "tag": "neutral",
     "title": "Planning for Income at 95, Not 85, Changes What a 62-Year-Old Couple Can Safely Pull From $1.2 Million in Dividends",
     "why": ""
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://www.trefis.com/stock/schd/articles/637330/10-000-in-schd-became-32-600-in-p-g-its-biggest-stock-26-900/2026-12-22",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "In ten years, $10,000 in SCHD, a fund of about 100 US dividend payers, became $32,600 with dividends, more than the $26,900 it would have become in P&G, now the fund\u2019s biggest stock, or the $30,300 in Coca-Cola. It did not beat the whole market: the S&P 500 fund did better over five years, ten years and since SCHD began in October 2011.",
-    "tag": "good",
-    "title": "SCHD Beat P&G, Its Biggest Stock, Over Ten Years",
-    "why": ""
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-edge-higher-142033995.html",
-    "plain": "",
-    "source": "MT Newswires",
-    "summary": "Consumer stocks were edging higher pre-bell Tuesday, with the State Street Consumer Staples Select S",
-    "tag": "neutral",
-    "title": "Sector Update: Consumer Stocks Edge Higher Pre-Bell Tuesday",
-    "why": ""
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-stocks-ai-marketing-141116513.html",
-    "plain": "Procter and Gamble reported steady sales growth, used artificial intelligence marketing tools with retailers like Walmart, and continued to increase its cash payouts.",
-    "source": "Simply Wall St.",
-    "summary": "Procter & Gamble recently reported steady organic sales growth, ongoing use of AI driven marketing tools like Brand OS, and continued dividend increases, reinforcing its focus on brand strength, productivity and long term shareholder returns. The combination of AI enabled advertising experiments with retailers such as Walmart and a multi decade record of dividend growth highlights how Procter & Gamble is trying to balance digital reinvention with the stability of a mature consumer products...",
-    "tag": "good",
-    "title": "What Procter & Gamble Stock's AI Marketing Push Means For Shareholders",
-    "why": "Steady sales growth and better marketing tools help the business make more money."
    }
   ],
-  "overview": "Recent news shows Procter & Gamble is growing its steady sales, using new artificial intelligence tools for marketing, and keeping up its long history of regular cash payouts to shareholders."
+  "overview": "Recent news mentions a former Procter and Gamble employee taking a new finance job at another company."
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 0.334,
   "city": "Cincinnati",
   "country": "United States",
   "employees": 104000.0,
-  "forward_pe": 23.263035,
+  "forward_pe": 23.541288,
   "high_52w": 178.24,
   "industry": "Household & Personal Products",
   "long_name": "The Procter & Gamble Company",
   "low_52w": 137.62,
-  "market_cap": 401115512832.0,
-  "pe": 25.71471,
+  "market_cap": 405913370624.0,
+  "pe": 26.256372,
   "profit_margin": 0.18229,
   "quote_type": "EQUITY",
   "revenue": 87921999872.0,

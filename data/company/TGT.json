@@ -102,128 +102,128 @@
  },
  "news": [
   {
+   "date": "2026-12-23",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/23/alibaba-vs-target-which-shopping-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Target sports a substantial retail footprint with about 2,000 U.S. stores, but Alibaba adds AI strength to its e-commerce mix.",
+   "title": "Alibaba vs. Target: Which Shopping Stock Is a Better Buy for 2027?"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/christmas-toy-prices-jump-8-170913843.html",
+   "source": "GuruFocus.com",
+   "summary": "A decades-long pricing trend is undergoing a dramatic reversal.",
+   "title": "Christmas Toy Prices Jump 8.7%, but There's a Bigger Twist"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://www.trefis.com/stock/wmt/articles/637959/should-one-number-scare-you-about-walmart-stock/2026-12-23",
+   "source": "Trefis",
+   "summary": "The number that should worry a Walmart holder is its free cash flow, the cash left after the company pays for its stores, warehouses and technology. Over the twelve months to October it came to about $13 billion, down from $17 billion two years earlier, even though profit rose. That matters because the share price likely assumes a business that keeps getting stronger.",
+   "title": "Should One Number Scare You About Walmart Stock?"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://247wallst.com/investing/2026/12/23/best-buy-pays-a-4-15-dividend-and-expects-to-earn-nearly-twice-what-it-pays-out/",
+   "source": "24/7 Wall St.",
+   "summary": "Best Buy just posted its strongest sales growth in five years, yet its dividend raises have shrunk to pocket change. Rivals like Walmart are growing payouts faster, and tariff refunds that padded profits are about to vanish.",
+   "title": "Best Buy Pays a 4.15% Dividend and Expects to Earn Nearly Twice What It Pays Out"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
+   "source": "Yahoo Finance",
+   "summary": "Everyone is talking about Big Tech.",
+   "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year"
+  },
+  {
    "date": "2026-12-22",
    "link": "https://www.cantonrep.com/story/business/2026/12/22/stark-enterprises-sells-belden-park-crossings-shopping-center/93346290007/",
    "source": "The Repository",
    "summary": "Stark Enterprises has sold one of its high-traffic shopping in Jackson Township and new stores are coming in.",
    "title": "Stark Enterprises sells Jackson Twp. shopping plaza, new stores coming"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/news/bought-27-grocery-staples-target-160553836.html",
-   "source": "The Penny Hoarder",
-   "summary": "Whether you call it Target or by its more formal name Targ\u00e9t, you\u2019ve probably heard of its reputation for hypnotizing shoppers into a spending spree. You show up looking for toothpaste and all of a sudden your cart is overflowing with everything from fun snacks to new pajamas.To see how it stacks up on affordability\u2026 This was originally published on The Penny Hoarder, a personal finance website that empowers millions of readers nationwide to make smart decisions with their money through actionab",
-   "title": "Why Buying 27 Grocery Staples at Target Made Me Rethink My Shopping Strategy"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://www.fool.com/investing/2026/12/22/meet-the-dividend-stock-that-keeps-raising-its-payout-no-matter-what-the-market-does/",
-   "source": "Motley Fool",
-   "summary": "Target is a Dividend King, a special group that has raised dividends for a minimum of 50 straight years.",
-   "title": "Meet the Dividend Stock That Keeps Raising Its Payout No Matter What the Market Does"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://www.thestreet.com/retail/costco-shares-big-expansion-plans-as-competition-heats-up",
-   "source": "TheStreet",
-   "summary": "The warehouse club giant has no intention of slowing down.",
-   "title": "Costco shares big expansion plans as competition heats up"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/costco-cuts-prices-receiving-305-191527984.html",
-   "source": "GuruFocus.com",
-   "summary": "The retailer is passing tariff savings on to shoppers.",
-   "title": "Costco Cuts Prices After Receiving $305 Million in Tariff Refunds"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://247wallst.com/investing/2026/12/22/target-stock-just-fell-4-6-with-no-news-is-the-big-run-over/",
-   "source": "24/7 Wall St.",
-   "summary": "Target has erased most of a monster rally in weeks, and the last time investors loved it this much, the stock lost more than half its value. Thirteen earlier dips this year all healed, but this one carries a different warning.",
-   "title": "Target Stock Just Fell 4.6% With No News. Is the Big Run Over?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "bc2ea02594d6",
+  "digest": "5e55312ba745",
   "items": [
+   {
+    "date": "2026-12-23",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/23/alibaba-vs-target-which-shopping-stock-is-a-better-buy-for-2027/",
+    "plain": "Target operates about two thousand stores in the United States, while Alibaba focuses on online shopping using artificial intelligence.",
+    "source": "Motley Fool",
+    "summary": "Target sports a substantial retail footprint with about 2,000 U.S. stores, but Alibaba adds AI strength to its e-commerce mix.",
+    "tag": "neutral",
+    "title": "Alibaba vs. Target: Which Shopping Stock Is a Better Buy for 2027?",
+    "why": "It just compares two different shopping businesses."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/christmas-toy-prices-jump-8-170913843.html",
+    "plain": "Prices for Christmas toys increased by eight and seven tenths percent, and pricing trends are changing.",
+    "source": "GuruFocus.com",
+    "summary": "A decades-long pricing trend is undergoing a dramatic reversal.",
+    "tag": "neutral",
+    "title": "Christmas Toy Prices Jump 8.7%, but There's a Bigger Twist",
+    "why": "It describes a general market trend without naming Target."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://www.trefis.com/stock/wmt/articles/637959/should-one-number-scare-you-about-walmart-stock/2026-12-23",
+    "plain": "Walmart saw its leftover cash drop despite making higher profits.",
+    "source": "Trefis",
+    "summary": "The number that should worry a Walmart holder is its free cash flow, the cash left after the company pays for its stores, warehouses and technology. Over the twelve months to October it came to about $13 billion, down from $17 billion two years earlier, even though profit rose. That matters because the share price likely assumes a business that keeps getting stronger.",
+    "tag": "neutral",
+    "title": "Should One Number Scare You About Walmart Stock?",
+    "why": "This news is about Walmart, not Target."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://247wallst.com/investing/2026/12/23/best-buy-pays-a-4-15-dividend-and-expects-to-earn-nearly-twice-what-it-pays-out/",
+    "plain": "Best Buy reported strong sales growth, but rivals are raising their cash payouts to owners faster.",
+    "source": "24/7 Wall St.",
+    "summary": "Best Buy just posted its strongest sales growth in five years, yet its dividend raises have shrunk to pocket change. Rivals like Walmart are growing payouts faster, and tariff refunds that padded profits are about to vanish.",
+    "tag": "neutral",
+    "title": "Best Buy Pays a 4.15% Dividend and Expects to Earn Nearly Twice What It Pays Out",
+    "why": "The news focuses on Best Buy and Walmart."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
+    "plain": "Big technology companies like Google and Amazon were the most discussed businesses this year.",
+    "source": "Yahoo Finance",
+    "summary": "Everyone is talking about Big Tech.",
+    "tag": "neutral",
+    "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
+    "why": "It mentions technology companies, not Target."
+   },
    {
     "date": "2026-12-22",
     "link": "https://www.cantonrep.com/story/business/2026/12/22/stark-enterprises-sells-belden-park-crossings-shopping-center/93346290007/",
-    "plain": "A shopping center where Target may have a store was sold, and new shops are opening.",
+    "plain": "A busy shopping plaza in Jackson Township was sold and new stores will open there.",
     "source": "The Repository",
     "summary": "Stark Enterprises has sold one of its high-traffic shopping in Jackson Township and new stores are coming in.",
     "tag": "neutral",
     "title": "Stark Enterprises sells Jackson Twp. shopping plaza, new stores coming",
-    "why": "New nearby stores might change customer traffic."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/news/bought-27-grocery-staples-target-160553836.html",
-    "plain": "Shoppers often go to Target for one item and end up buying many more things.",
-    "source": "The Penny Hoarder",
-    "summary": "Whether you call it Target or by its more formal name Targ\u00e9t, you\u2019ve probably heard of its reputation for hypnotizing shoppers into a spending spree. You show up looking for toothpaste and all of a sudden your cart is overflowing with everything from fun snacks to new pajamas.To see how it stacks up on affordability\u2026 This was originally published on The Penny Hoarder, a personal finance website that empowers millions of readers nationwide to make smart decisions with their money through actionab",
-    "tag": "good",
-    "title": "Why Buying 27 Grocery Staples at Target Made Me Rethink My Shopping Strategy",
-    "why": "People spending more money helps sales."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://www.fool.com/investing/2026/12/22/meet-the-dividend-stock-that-keeps-raising-its-payout-no-matter-what-the-market-does/",
-    "plain": "Target has increased the cash it shares with its owners for over fifty years.",
-    "source": "Motley Fool",
-    "summary": "Target is a Dividend King, a special group that has raised dividends for a minimum of 50 straight years.",
-    "tag": "good",
-    "title": "Meet the Dividend Stock That Keeps Raising Its Payout No Matter What the Market Does",
-    "why": "Shows steady financial health over many years."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://www.thestreet.com/retail/costco-shares-big-expansion-plans-as-competition-heats-up",
-    "plain": "Competitor Costco is planning to grow its business and build more stores.",
-    "source": "TheStreet",
-    "summary": "The warehouse club giant has no intention of slowing down.",
-    "tag": "bad",
-    "title": "Costco shares big expansion plans as competition heats up",
-    "why": "More stores from rivals mean tougher competition."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-cuts-prices-receiving-305-191527984.html",
-    "plain": "Costco received money back from import taxes and lowered its prices for shoppers.",
-    "source": "GuruFocus.com",
-    "summary": "The retailer is passing tariff savings on to shoppers.",
-    "tag": "bad",
-    "title": "Costco Cuts Prices After Receiving $305 Million in Tariff Refunds",
-    "why": "Lower prices at rivals can attract Target customers."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://247wallst.com/investing/2026/12/22/target-stock-just-fell-4-6-with-no-news-is-the-big-run-over/",
-    "plain": "Target experienced a drop in its market value after a period of gains.",
-    "source": "24/7 Wall St.",
-    "summary": "Target has erased most of a monster rally in weeks, and the last time investors loved it this much, the stock lost more than half its value. Thirteen earlier dips this year all healed, but this one carries a different warning.",
-    "tag": "neutral",
-    "title": "Target Stock Just Fell 4.6% With No News. Is the Big Run Over?",
-    "why": "Stock price changes do not affect store operations."
+    "why": "It describes a local property sale without mentioning Target."
    }
   ],
-  "overview": "Target is facing more competition as rivals grow and cut prices, while shoppers continue to buy extra items in its stores."
+  "overview": "Recent news discusses retail comparisons, toy price changes, and general industry trends across several companies."
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 0.883,
   "city": "Minneapolis",
   "country": "United States",
   "employees": 400000.0,
-  "forward_pe": 16.29841,
+  "forward_pe": 16.42127,
   "high_52w": 180.86,
   "industry": "Discount Stores",
   "long_name": "Target Corporation",
-  "low_52w": 93.77,
-  "market_cap": 72072019968.0,
-  "pe": 14.79461,
+  "low_52w": 94.18,
+  "market_cap": 72615313408.0,
+  "pe": 14.906134,
   "profit_margin": 0.04488,
   "quote_type": "EQUITY",
   "revenue": 109501997056.0,

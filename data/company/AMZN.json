@@ -21,128 +21,128 @@
  },
  "news": [
   {
-   "date": "2026-12-23",
-   "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK",
-   "source": "Stocktwits",
-   "summary": "CNBC\u2019s Jim Cramer recommended investing in SpaceX, Anthropic, Eli Lilly, Amazon and Apple alongside S&P 500 index funds as gifts for your kids this Christmas.",
-   "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://uk.finance.yahoo.com/news/spacex-aims-cap-starship-flight-100521517.html",
-   "source": "Reuters",
-   "summary": "Dec 22 (Reuters) - SpaceX completed the first full recovery of an orbital rocket on Tuesday with the landing of its Starship spacecraft in Texas a day after the rocket's booster made an identical touchdown, a breakthrough in Elon Musk's drive to cut \u200cthe cost of space launches with fully reusable spacecraft. The 17-story-tall Starship orbiter plunged through Earth's atmosphere at the end of a 22-hour orbital voyage, \u200csailed over the South Texas Gulf Coast, flipped itself upright in midair and d",
-   "title": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/",
+   "date": "2026-12-24",
+   "link": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
    "source": "Motley Fool",
-   "summary": "The last time the iPhone maker finished first, it dropped to last the next year -- and its stock still soared.",
-   "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next."
+   "summary": "Amazon and Alphabet both benefit from AI demand, but their cloud growth and valuations suggest one stock has more room to run over the next year.",
+   "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/article/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html",
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/article/mamdanis-win-over-amazon-could-spark-a-broader-big-tech-battle-uber-veteran-says-172744030.html",
    "source": "Yahoo Finance",
-   "summary": "Nearly 3 in 4 investors in a Barclays survey see AI spending peaking by 2028.",
-   "title": "Majority of investors see an AI capex cliff by 2028, Barclays survey shows"
+   "summary": "It's Mamdani vs. Big Tech in 2027.",
+   "title": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/video/major-us-grid-provider-warns-of-power-outages-to-come-what-to-know-143456323.html",
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html",
+   "source": "Yahoo Finance",
+   "summary": "Several big tech trends could power your portfolio in 2027.",
+   "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/video/nyc-mayor-mamdani-takes-on-big-tech-battling-both-waymo-and-amazon-153537515.html",
    "source": "Yahoo Finance Video",
-   "summary": "America's biggest electric grid provider, PJM Interconnection, is warning of future power outages as energy demand is expected to strain modern infrastructure.\n\nThe 8:30 Hosts Jake Conley, Julie Hyman, and Pras Subramanian discuss these grid capacity warnings, especially as more AI data centers come online.",
-   "title": "Major US grid provider warns of power outages to come: What to know"
+   "summary": "Tusk Ventures Founder and CEO Bradley Tusk joins Yahoo Finance Executive Editor Brian Sozzi on Sozzi Unleashed to discuss New York City Mayor Zohran Mamdani's pushback against Waymo and Amazon (AMZN) and what it could mean for the future of business and technological innovation in the city.",
+   "title": "NYC Mayor Mamdani takes on Big Tech, battling both Waymo and Amazon"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/technology/articles/immediately-contact-trump-pitches-3-233007541.html",
-   "source": "Benzinga",
-   "summary": "Quick Read President Donald Trump is urging data center developers to pursue projects in Alabama, Louisiana and West Virginia, saying the states are ready to support new investment. Major tech companies are already expanding in the region. Google has announced...",
-   "title": "'Immediately Contact': Trump Pitches 3 States as Data Center Hubs, Says They Have 'Everything Going'and Want Business"
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
+   "source": "Yahoo Finance",
+   "summary": "Everyone is talking about Big Tech.",
+   "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://247wallst.com/investing/2026/12/23/jim-cramers-5-stocks-to-gift-a-child-for-the-next-10-to-20-years/",
+   "source": "24/7 Wall St.",
+   "summary": "Jim Cramer says to split a child's gift evenly across five stocks, but two of them have never turned a profit and one just stumbled on day one. Which picks carry the real risk for the next two decades?",
+   "title": "Jim Cramer\u2019s 5 Stocks to Gift a Child for the Next 10 to 20 Years"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "d31f8fc4d1fe",
+  "by": "gemini",
+  "digest": "d68206e1a426",
   "items": [
    {
-    "date": "2026-12-23",
-    "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK",
-    "plain": "",
-    "source": "Stocktwits",
-    "summary": "CNBC\u2019s Jim Cramer recommended investing in SpaceX, Anthropic, Eli Lilly, Amazon and Apple alongside S&P 500 index funds as gifts for your kids this Christmas.",
-    "tag": "neutral",
-    "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
-    "why": ""
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://uk.finance.yahoo.com/news/spacex-aims-cap-starship-flight-100521517.html",
-    "plain": "",
-    "source": "Reuters",
-    "summary": "Dec 22 (Reuters) - SpaceX completed the first full recovery of an orbital rocket on Tuesday with the landing of its Starship spacecraft in Texas a day after the rocket's booster made an identical touchdown, a breakthrough in Elon Musk's drive to cut \u200cthe cost of space launches with fully reusable spacecraft. The 17-story-tall Starship orbiter plunged through Earth's atmosphere at the end of a 22-hour orbital voyage, \u200csailed over the South Texas Gulf Coast, flipped itself upright in midair and d",
-    "tag": "neutral",
-    "title": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket",
-    "why": ""
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/",
-    "plain": "",
+    "date": "2026-12-24",
+    "link": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
+    "plain": "Analysts discuss stock price predictions and cloud growth for Amazon and Alphabet.",
     "source": "Motley Fool",
-    "summary": "The last time the iPhone maker finished first, it dropped to last the next year -- and its stock still soared.",
+    "summary": "Amazon and Alphabet both benefit from AI demand, but their cloud growth and valuations suggest one stock has more room to run over the next year.",
     "tag": "neutral",
-    "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
-    "why": ""
+    "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+    "why": "It is an opinion about stock prices, not business operations."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/article/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html",
-    "plain": "",
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/article/mamdanis-win-over-amazon-could-spark-a-broader-big-tech-battle-uber-veteran-says-172744030.html",
+    "plain": "A political win by Mamdani over Amazon could start a wider fight with big technology companies.",
     "source": "Yahoo Finance",
-    "summary": "Nearly 3 in 4 investors in a Barclays survey see AI spending peaking by 2028.",
-    "tag": "neutral",
-    "title": "Majority of investors see an AI capex cliff by 2028, Barclays survey shows",
-    "why": ""
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/video/major-us-grid-provider-warns-of-power-outages-to-come-what-to-know-143456323.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "America's biggest electric grid provider, PJM Interconnection, is warning of future power outages as energy demand is expected to strain modern infrastructure.\n\nThe 8:30 Hosts Jake Conley, Julie Hyman, and Pras Subramanian discuss these grid capacity warnings, especially as more AI data centers come online.",
+    "summary": "It's Mamdani vs. Big Tech in 2027.",
     "tag": "bad",
-    "title": "Major US grid provider warns of power outages to come: What to know",
-    "why": ""
+    "title": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
+    "why": "Political battles can create regulatory hurdles for business operations."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/technology/articles/immediately-contact-trump-pitches-3-233007541.html",
-    "plain": "",
-    "source": "Benzinga",
-    "summary": "Quick Read President Donald Trump is urging data center developers to pursue projects in Alabama, Louisiana and West Virginia, saying the states are ready to support new investment. Major tech companies are already expanding in the region. Google has announced...",
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html",
+    "plain": "Citigroup says personal assistants powered by artificial intelligence could help Amazon make more money in 2027.",
+    "source": "Yahoo Finance",
+    "summary": "Several big tech trends could power your portfolio in 2027.",
+    "tag": "good",
+    "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
+    "why": "New technology trends create opportunities to increase sales."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/video/nyc-mayor-mamdani-takes-on-big-tech-battling-both-waymo-and-amazon-153537515.html",
+    "plain": "New York City Mayor Zohran Mamdani is pushing back against Amazon and Waymo, affecting local business plans.",
+    "source": "Yahoo Finance Video",
+    "summary": "Tusk Ventures Founder and CEO Bradley Tusk joins Yahoo Finance Executive Editor Brian Sozzi on Sozzi Unleashed to discuss New York City Mayor Zohran Mamdani's pushback against Waymo and Amazon (AMZN) and what it could mean for the future of business and technological innovation in the city.",
+    "tag": "bad",
+    "title": "NYC Mayor Mamdani takes on Big Tech, battling both Waymo and Amazon",
+    "why": "Local government opposition can disrupt business plans and growth."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
+    "plain": "Amazon was among the companies that other businesses talked about the most this year.",
+    "source": "Yahoo Finance",
+    "summary": "Everyone is talking about Big Tech.",
     "tag": "neutral",
-    "title": "'Immediately Contact': Trump Pitches 3 States as Data Center Hubs, Says They Have 'Everything Going'and Want Business",
-    "why": ""
+    "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
+    "why": "Being discussed a lot does not directly change the business results."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://247wallst.com/investing/2026/12/23/jim-cramers-5-stocks-to-gift-a-child-for-the-next-10-to-20-years/",
+    "plain": "A television commentator shared a list of five stocks to gift a child.",
+    "source": "24/7 Wall St.",
+    "summary": "Jim Cramer says to split a child's gift evenly across five stocks, but two of them have never turned a profit and one just stumbled on day one. Which picks carry the real risk for the next two decades?",
+    "tag": "neutral",
+    "title": "Jim Cramer\u2019s 5 Stocks to Gift a Child for the Next 10 to 20 Years",
+    "why": "It is an opinion on gift ideas rather than company news."
    }
   ],
-  "overview": null
+  "overview": "Recent news focuses on predictions for Amazon and Alphabet, a political battle with New York City's mayor, and trends in artificial intelligence."
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 1.46,
   "city": "Seattle",
   "country": "United States",
   "employees": 1638000.0,
-  "forward_pe": 24.66484,
+  "forward_pe": 24.995996,
   "high_52w": 287.2,
   "industry": "Internet Retail",
   "long_name": "Amazon.com, Inc.",
   "low_52w": 196.0,
-  "market_cap": 2915438166016.0,
-  "pe": 21.796282,
+  "market_cap": 2954581770240.0,
+  "pe": 22.088924,
   "profit_margin": 0.16900998,
   "quote_type": "EQUITY",
   "revenue": 797455024128.0,

@@ -102,127 +102,127 @@
  "news": [
   {
    "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-growth-require-action-011107981.html",
-   "source": "Simply Wall St.",
-   "summary": "AppZen announced an expanded relationship with Mastercard to layer its AI powered Card Audit tool on Mastercard's commercial payments rails, aiming to give issuers and corporates real time spend oversight, 100% transaction auditing, and tighter compliance on authorized commercial card data. Mastercard's own SpendingPulse data shows U.S. holiday retail sales excluding gas and autos up 5.7% year over year, with e-commerce rising 13.7% and electronics and software up 18.4%, underscoring how...",
-   "title": "Should Holiday Sales Growth Require Action From Mastercard (MA) Investors?"
+   "link": "https://finance.yahoo.com/video/why-lower-income-shoppers-are-driving-holiday-spending-144001689.html",
+   "source": "Yahoo Finance Video",
+   "summary": "New data from Mastercard (MA) and Visa (V) suggest consumers are opening their wallets this holiday season, with in-store and online retail sales climbing 5.7% and 5%, respectively.\n\n\"The 8:30\" hosts, Jake Conley, Julie Hyman, and Pras Subramanian, break down the latest spending data and explore why spending growth among lower-income consumers appears to be outpacing that of higher earners.",
+   "title": "Why lower-income shoppers are driving holiday spending"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-buys-more-of-these-retail-consumer-and-fintech-stocks-while-separate-data-shows-best-holiday-sales-since-2022/cNdhvYmRaIW",
-   "source": "Stocktwits",
-   "summary": "The \u2018Big Short\u2019 investor bought more of consumer firms Lululemon, Birkenstock, JD.com and fintech firm PayPal on Tuesday.",
-   "title": "Michael Burry Buys More Of These Retail Consumer And Fintech Stocks, While Separate Data Shows Best Holiday Sales Since 2022"
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
+   "source": "Insider Monkey",
+   "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks [\u2026]",
+   "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-mastercard-ma-215002613.html",
+   "date": "2026-12-23",
+   "link": "https://www.thestreet.com/restaurants/starbucks-christmas-eve-gift-card-shopping-2026",
+   "source": "TheStreet",
+   "summary": "The coffee giant expects millions of shoppers to turn to a familiar last-minute gift as it celebrates a milestone 25 years in the making.",
+   "title": "Starbucks reveals a major holiday shopping trend ahead of Christmas Eve"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stronger-online-spending-support-visas-141900474.html",
    "source": "Zacks",
-   "summary": "In the latest trading session, MasterCard (MA) closed at $669.88, marking a +1.65% move from the previous day.",
-   "title": "Why the Market Dipped But MasterCard (MA) Gained Today"
+   "summary": "V enters 2027 with stronger holiday spending, rising online sales and AI-assisted shopping offering potential support for its payments business.",
+   "title": "Can Stronger Online Spending Support Visa's Growth in 2027?"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://wwd.com/business-news/retail/mastercard-adobe-issue-positive-holiday-sales-reports-1239509443/",
-   "source": "WWD",
-   "summary": "Sales during the November to December stretch suggest that decent levels of consumer spending should continue into next year.",
-   "title": "Mastercard, Adobe Bullish on Holiday Sales Trends"
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/u-holiday-sales-jump-5-112700461.html",
+   "source": "Zacks",
+   "summary": "MA's holiday spending data reveals strong consumer demand, fueled by technology purchases and online shopping.",
+   "title": "U.S. Holiday Sales Jump 5.7%: Is Mastercard Positioned to Gain?"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://www.tikr.com/blog/a-122-billion-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261222-jvc766pv",
-   "source": "TIKR",
-   "summary": "Key TakeawaysSanders Capital, which manages $122 billion, added to Nvidia, Mastercard and Lockheed Martin in the third quarter, according to its latest 13F. Nvidia was by far the biggest of the three, at 6.",
-   "title": "A $122 Billion Fund Bought These 3 Stocks Last Quarter"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://stocktwits.com/news-articles/markets/equity/amzn-cost-wmt-tgt-in-focus-us-holiday-sales-clock-strongest-year-since-2022-mastercard-data-shows/cNdhVWsRaII",
-   "source": "Stocktwits",
-   "summary": "U.S. holiday retail spending expanded by roughly 5% to 5.7% in 2026 as digital shopping surged and tech demand offset stubborn price pressures.",
-   "title": "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows"
+   "date": "2026-12-23",
+   "link": "https://www.retail-insight-network.com/news/us-holiday-retail-sales-rise-5-7-mastercard/",
+   "source": "Retail Insight Network",
+   "summary": "Electronics and software emerged as the fastest-growing sector, with spending jumping 18.4% compared with the same period a year earlier.",
+   "title": "US holiday retail sales rise 5.7%, says Mastercard SpendingPulse"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "2092bca7d49f",
+  "digest": "602e07db4407",
   "items": [
    {
     "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-growth-require-action-011107981.html",
-    "plain": "AppZen added its artificial intelligence tool to Mastercard commercial payments to give companies better tracking and compliance for spending.",
-    "source": "Simply Wall St.",
-    "summary": "AppZen announced an expanded relationship with Mastercard to layer its AI powered Card Audit tool on Mastercard's commercial payments rails, aiming to give issuers and corporates real time spend oversight, 100% transaction auditing, and tighter compliance on authorized commercial card data. Mastercard's own SpendingPulse data shows U.S. holiday retail sales excluding gas and autos up 5.7% year over year, with e-commerce rising 13.7% and electronics and software up 18.4%, underscoring how...",
+    "link": "https://finance.yahoo.com/video/why-lower-income-shoppers-are-driving-holiday-spending-144001689.html",
+    "plain": "Mastercard data shows holiday sales grew 5.7 percent in stores and 5 percent online, with lower-income shoppers spending more.",
+    "source": "Yahoo Finance Video",
+    "summary": "New data from Mastercard (MA) and Visa (V) suggest consumers are opening their wallets this holiday season, with in-store and online retail sales climbing 5.7% and 5%, respectively.\n\n\"The 8:30\" hosts, Jake Conley, Julie Hyman, and Pras Subramanian, break down the latest spending data and explore why spending growth among lower-income consumers appears to be outpacing that of higher earners.",
     "tag": "good",
-    "title": "Should Holiday Sales Growth Require Action From Mastercard (MA) Investors?",
-    "why": "It improves business payment tools and security."
+    "title": "Why lower-income shoppers are driving holiday spending",
+    "why": "More shopping means more transaction fees for Mastercard."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-buys-more-of-these-retail-consumer-and-fintech-stocks-while-separate-data-shows-best-holiday-sales-since-2022/cNdhvYmRaIW",
-    "plain": "Famous investor Michael Burry bought shares of several retail and financial technology companies, but not Mastercard.",
-    "source": "Stocktwits",
-    "summary": "The \u2018Big Short\u2019 investor bought more of consumer firms Lululemon, Birkenstock, JD.com and fintech firm PayPal on Tuesday.",
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
+    "plain": "Hedge funds invest money in various companies, ranking electric car and ride-hailing stocks by popularity.",
+    "source": "Insider Monkey",
+    "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks [\u2026]",
     "tag": "neutral",
-    "title": "Michael Burry Buys More Of These Retail Consumer And Fintech Stocks, While Separate Data Shows Best Holiday Sales Since 2022",
-    "why": "It does not involve Mastercard business operations."
+    "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
+    "why": "This is general investment news not about Mastercard."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-mastercard-ma-215002613.html",
-    "plain": "Mastercard stock price rose one point six five percent in the latest trading session.",
+    "date": "2026-12-23",
+    "link": "https://www.thestreet.com/restaurants/starbucks-christmas-eve-gift-card-shopping-2026",
+    "plain": "Starbucks expects shoppers to buy many last-minute gifts as it celebrates a milestone anniversary.",
+    "source": "TheStreet",
+    "summary": "The coffee giant expects millions of shoppers to turn to a familiar last-minute gift as it celebrates a milestone 25 years in the making.",
+    "tag": "neutral",
+    "title": "Starbucks reveals a major holiday shopping trend ahead of Christmas Eve",
+    "why": "This focuses on Starbucks rather than Mastercard's business."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/stronger-online-spending-support-visas-141900474.html",
+    "plain": "Stronger holiday spending and online shopping offer potential support for digital payment businesses entering the new year.",
     "source": "Zacks",
-    "summary": "In the latest trading session, MasterCard (MA) closed at $669.88, marking a +1.65% move from the previous day.",
-    "tag": "neutral",
-    "title": "Why the Market Dipped But MasterCard (MA) Gained Today",
-    "why": "Stock price changes do not affect core business operations."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://wwd.com/business-news/retail/mastercard-adobe-issue-positive-holiday-sales-reports-1239509443/",
-    "plain": "Mastercard and Adobe expressed a positive outlook on holiday sales trends, showing continued consumer spending.",
-    "source": "WWD",
-    "summary": "Sales during the November to December stretch suggest that decent levels of consumer spending should continue into next year.",
+    "summary": "V enters 2027 with stronger holiday spending, rising online sales and AI-assisted shopping offering potential support for its payments business.",
     "tag": "good",
-    "title": "Mastercard, Adobe Bullish on Holiday Sales Trends",
-    "why": "More consumer spending means more transactions on Mastercard."
+    "title": "Can Stronger Online Spending Support Visa's Growth in 2027?",
+    "why": "Increased digital spending boosts payment processing activity."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://www.tikr.com/blog/a-122-billion-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261222-jvc766pv",
-    "plain": "Sanders Capital added to its investment in Mastercard during the third quarter.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysSanders Capital, which manages $122 billion, added to Nvidia, Mastercard and Lockheed Martin in the third quarter, according to its latest 13F. Nvidia was by far the biggest of the three, at 6.",
-    "tag": "neutral",
-    "title": "A $122 Billion Fund Bought These 3 Stocks Last Quarter",
-    "why": "An investor buying shares does not change business operations."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://stocktwits.com/news-articles/markets/equity/amzn-cost-wmt-tgt-in-focus-us-holiday-sales-clock-strongest-year-since-2022-mastercard-data-shows/cNdhVWsRaII",
-    "plain": "Mastercard data showed that U.S. holiday retail spending grew by up to five point seven percent.",
-    "source": "Stocktwits",
-    "summary": "U.S. holiday retail spending expanded by roughly 5% to 5.7% in 2026 as digital shopping surged and tech demand offset stubborn price pressures.",
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/u-holiday-sales-jump-5-112700461.html",
+    "plain": "Mastercard spending data reveals strong consumer demand supported by technology purchases and online shopping.",
+    "source": "Zacks",
+    "summary": "MA's holiday spending data reveals strong consumer demand, fueled by technology purchases and online shopping.",
     "tag": "good",
-    "title": "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows",
-    "why": "Higher retail spending increases transaction volume for Mastercard."
+    "title": "U.S. Holiday Sales Jump 5.7%: Is Mastercard Positioned to Gain?",
+    "why": "Higher consumer demand creates more card transactions."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://www.retail-insight-network.com/news/us-holiday-retail-sales-rise-5-7-mastercard/",
+    "plain": "Mastercard SpendingPulse reports that U.S. holiday retail sales rose 5.7 percent, led by electronics and software.",
+    "source": "Retail Insight Network",
+    "summary": "Electronics and software emerged as the fastest-growing sector, with spending jumping 18.4% compared with the same period a year earlier.",
+    "tag": "good",
+    "title": "US holiday retail sales rise 5.7%, says Mastercard SpendingPulse",
+    "why": "Growth in retail sales increases Mastercard's transaction volume."
    }
   ],
-  "overview": "Mastercard teamed up with AppZen to improve spending checks, and new data showed strong U.S. holiday retail sales."
+  "overview": "Recent news shows that holiday retail spending grew by 5.7 percent, driven by strong online purchases and electronics, which Mastercard tracks through its data reports."
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 0.752,
   "city": "Purchase",
   "country": "United States",
   "employees": 39800.0,
-  "forward_pe": 28.419785,
+  "forward_pe": 29.03994,
   "high_52w": 682.16,
   "industry": "Credit Services",
   "long_name": "Mastercard Incorporated",
   "low_52w": 464.52,
-  "market_cap": 574096343040.0,
-  "pe": 34.48404,
+  "market_cap": 586623877120.0,
+  "pe": 35.236523,
   "profit_margin": 0.46732,
   "quote_type": "EQUITY",
   "revenue": 36288000000.0,

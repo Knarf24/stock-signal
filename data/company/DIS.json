@@ -49,128 +49,128 @@
  },
  "news": [
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/video/disney-classified-as-an-ai-safe-stock-by-morgan-stanley-213555071.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Disney (DIS) was labeled an AI-safe stock by Morgan Stanley analysts on Tuesday, who also anticipate a strong first half of 2027 for the media giant.\n\nYahoo Finance's Brooke DiPalma and Julie Hyman discuss Disney's recent box-office performances.",
-   "title": "Disney classified as an 'AI-safe' stock by Morgan Stanley"
+   "date": "2026-12-23",
+   "link": "https://investorshub.advfn.com/market-news/article/42321/stocks-rise-consumer-spending-super-micro-disney-hub-group",
+   "source": "InvestorsHub",
+   "summary": "Key TakeawaysU. S. stocks closed higher on Wednesday as stronger consumer spending offset a three-year high in core inflation, with the Nasdaq Composite up 1.",
+   "title": "Stocks Rise as Consumer Spending Offsets Hot Inflation; Super Micro, Disney Gain and Hub Group Sinks"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-walt-disney-214503812.html",
-   "source": "Zacks",
-   "summary": "Walt Disney (DIS) reached $132.27 at the closing of the latest trading day, reflecting a +1.18% change compared to its last close.",
-   "title": "Why the Market Dipped But Walt Disney (DIS) Gained Today"
+   "date": "2026-12-23",
+   "link": "https://stocktwits.com/news-articles/markets/equity/dis-stock-surges-to-over-four-year-highs-why-these-three-analysts-have-hiked-price-targets-on-disney/cNdK6eBRa7T",
+   "source": "Stocktwits",
+   "summary": "Three major Wall Street firms lifted their price targets on Walt Disney Co. (DIS) this week, citing streaming profitability, record box office momentum, and long-term cost controls.",
+   "title": "DIS Stock Surges To Over Four-Year Highs: Why These Three Analysts Have Hiked Price Targets On Disney"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-irreplaceable-ip-165139833.html",
-   "source": "Insider Monkey",
-   "summary": "PM Capital, an investment management company, released its Q3 2026 investor letter for its \u201cGlobal Opportunities Fund.\u201d The letter can be downloaded here. The Fund returned 5.8% for the quarter and 25.8% over the past year. Interest rates dominated the September quarter, as elevated oil prices, AI capital expenditure, and excessive government spending sustained inflationary [\u2026]",
-   "title": "Walt Disney (DIS): Irreplaceable IP Library Drives Multi-Channel Monetization Flywheel"
+   "date": "2026-12-23",
+   "link": "https://www.kiplinger.com/investing/stocks/stocks-post-healthy-gains-as-risk-appetite-returns-stock-market-today",
+   "source": "Kiplinger",
+   "summary": "Tomorrow is the first of the seven trading days that will determine whether we have a Santa Claus rally for the first time since 2022-23.",
+   "title": "Stocks Post Healthy Gains as Risk Appetite Returns: Stock Market Today"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-crossed-above-133502256.html",
-   "source": "Zacks",
-   "summary": "Should investors be excited or worried when a stock crosses above the 20-day simple moving average?",
-   "title": "Walt Disney (DIS) Crossed Above the 20-Day Moving Average: What That Means for Investors"
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/media-advertising/articles/netflix-stock-gets-fresh-revenue-201700555.html",
+   "source": "GuruFocus.com",
+   "summary": "Netflix Borrows Disney Frozen Magic to Keep KPop Fans Hooked",
+   "title": "Netflix Stock Gets a Fresh Revenue Play Beyond Streaming"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/top-wide-moat-stocks-invest-130400389.html",
-   "source": "Zacks",
-   "summary": "TER, EL, DIS and CDNS use strong moats to fend off rivals and deliver consistent returns amid market shifts.",
-   "title": "Top Wide-Moat Stocks to Invest in for Sustainable Growth"
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/analyst-upgrades-require-action-disney-191038596.html",
+   "source": "Simply Wall St.",
+   "summary": "Walt Disney created a new Head of Commercial Partnerships role and hired Jennifer Prince to unify and expand global brand collaborations across parks, streaming, credit card and loyalty programs. The move tightens the link between Disney\u2019s intellectual property, Experiences segment and streaming ecosystem, aiming to turn cross platform partnerships into more durable, higher margin commercial revenue. We will now look at how this broadened commercial partnerships push could shape Walt...",
+   "title": "Should Analyst Upgrades Require Action From Disney Stock Investors?"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://www.barchart.com/story/news/9392282/get-paid-to-wait-buy-disney-at-a-discount-or-earn-options-income",
-   "source": "Barchart",
-   "summary": "On Monday, with Disney trading at $130.73, the February put option with a strike price of $125 was trading around $3.15. Traders selling this put would receive $315 in option premium. In return for receiving this premium, they have an obligation to buy 100 shares of DIS for $125.",
-   "title": "Get Paid to Wait: Buy Disney at a Discount or Earn Options Income"
+   "date": "2026-12-23",
+   "link": "https://247wallst.com/investing/2026/12/23/prediction-netflix-could-be-the-next-big-stock-market-winner-in-2027/",
+   "source": "24/7 Wall St.",
+   "summary": "Netflix has lost nearly a third of its value this year, yet a rebound is quietly taking shape. Ads, live sports, and record buybacks could rewrite the stock's story, but one big question hangs over the math.",
+   "title": "Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "8b1e844577b6",
+  "digest": "5f443de7cda5",
   "items": [
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/video/disney-classified-as-an-ai-safe-stock-by-morgan-stanley-213555071.html",
-    "plain": "Analysts at Morgan Stanley called Disney safe from artificial intelligence and expect a strong start to 2027.",
-    "source": "Yahoo Finance Video",
-    "summary": "Disney (DIS) was labeled an AI-safe stock by Morgan Stanley analysts on Tuesday, who also anticipate a strong first half of 2027 for the media giant.\n\nYahoo Finance's Brooke DiPalma and Julie Hyman discuss Disney's recent box-office performances.",
+    "date": "2026-12-23",
+    "link": "https://investorshub.advfn.com/market-news/article/42321/stocks-rise-consumer-spending-super-micro-disney-hub-group",
+    "plain": "Disney's stock gained as stronger consumer spending helped offset high inflation.",
+    "source": "InvestorsHub",
+    "summary": "Key TakeawaysU. S. stocks closed higher on Wednesday as stronger consumer spending offset a three-year high in core inflation, with the Nasdaq Composite up 1.",
     "tag": "good",
-    "title": "Disney classified as an 'AI-safe' stock by Morgan Stanley",
-    "why": "It shows strong business safety and positive future expectations."
+    "title": "Stocks Rise as Consumer Spending Offsets Hot Inflation; Super Micro, Disney Gain and Hub Group Sinks",
+    "why": "Consumer spending helps drive sales."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-walt-disney-214503812.html",
-    "plain": "Disney share prices reached $132.27 at the end of the trading day, increasing by 1.18 percent.",
-    "source": "Zacks",
-    "summary": "Walt Disney (DIS) reached $132.27 at the closing of the latest trading day, reflecting a +1.18% change compared to its last close.",
-    "tag": "neutral",
-    "title": "Why the Market Dipped But Walt Disney (DIS) Gained Today",
-    "why": "Daily stock price changes do not change core business operations."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-irreplaceable-ip-165139833.html",
-    "plain": "An investment firm noted that Disney uses its large library of famous characters to make money across multiple channels.",
-    "source": "Insider Monkey",
-    "summary": "PM Capital, an investment management company, released its Q3 2026 investor letter for its \u201cGlobal Opportunities Fund.\u201d The letter can be downloaded here. The Fund returned 5.8% for the quarter and 25.8% over the past year. Interest rates dominated the September quarter, as elevated oil prices, AI capital expenditure, and excessive government spending sustained inflationary [\u2026]",
+    "date": "2026-12-23",
+    "link": "https://stocktwits.com/news-articles/markets/equity/dis-stock-surges-to-over-four-year-highs-why-these-three-analysts-have-hiked-price-targets-on-disney/cNdK6eBRa7T",
+    "plain": "Analysts raised their price targets for Disney due to profitable streaming and popular movies.",
+    "source": "Stocktwits",
+    "summary": "Three major Wall Street firms lifted their price targets on Walt Disney Co. (DIS) this week, citing streaming profitability, record box office momentum, and long-term cost controls.",
     "tag": "good",
-    "title": "Walt Disney (DIS): Irreplaceable IP Library Drives Multi-Channel Monetization Flywheel",
-    "why": "Using popular characters across many platforms creates steady revenue."
+    "title": "DIS Stock Surges To Over Four-Year Highs: Why These Three Analysts Have Hiked Price Targets On Disney",
+    "why": "Streaming profits and hit movies increase earnings."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-crossed-above-133502256.html",
-    "plain": "Disney stock moved past its 20-day simple moving average.",
-    "source": "Zacks",
-    "summary": "Should investors be excited or worried when a stock crosses above the 20-day simple moving average?",
+    "date": "2026-12-23",
+    "link": "https://www.kiplinger.com/investing/stocks/stocks-post-healthy-gains-as-risk-appetite-returns-stock-market-today",
+    "plain": "The stock market posted healthy gains as risk appetite returned.",
+    "source": "Kiplinger",
+    "summary": "Tomorrow is the first of the seven trading days that will determine whether we have a Santa Claus rally for the first time since 2022-23.",
     "tag": "neutral",
-    "title": "Walt Disney (DIS) Crossed Above the 20-Day Moving Average: What That Means for Investors",
-    "why": "This is a technical stock market tracking metric, not a business change."
+    "title": "Stocks Post Healthy Gains as Risk Appetite Returns: Stock Market Today",
+    "why": "Market trends do not directly affect operations."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/top-wide-moat-stocks-invest-130400389.html",
-    "plain": "Analysts included Disney on a list of companies with strong advantages that help block out competitors.",
-    "source": "Zacks",
-    "summary": "TER, EL, DIS and CDNS use strong moats to fend off rivals and deliver consistent returns amid market shifts.",
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/media-advertising/articles/netflix-stock-gets-fresh-revenue-201700555.html",
+    "plain": "Netflix used Disney Frozen elements to keep fans hooked.",
+    "source": "GuruFocus.com",
+    "summary": "Netflix Borrows Disney Frozen Magic to Keep KPop Fans Hooked",
+    "tag": "neutral",
+    "title": "Netflix Stock Gets a Fresh Revenue Play Beyond Streaming",
+    "why": "It mentions Disney content used by a rival."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/analyst-upgrades-require-action-disney-191038596.html",
+    "plain": "Disney hired a new commercial partnerships leader to connect parks, streaming, and brands for more revenue.",
+    "source": "Simply Wall St.",
+    "summary": "Walt Disney created a new Head of Commercial Partnerships role and hired Jennifer Prince to unify and expand global brand collaborations across parks, streaming, credit card and loyalty programs. The move tightens the link between Disney\u2019s intellectual property, Experiences segment and streaming ecosystem, aiming to turn cross platform partnerships into more durable, higher margin commercial revenue. We will now look at how this broadened commercial partnerships push could shape Walt...",
     "tag": "good",
-    "title": "Top Wide-Moat Stocks to Invest in for Sustainable Growth",
-    "why": "Strong competitive advantages protect the company from rivals."
+    "title": "Should Analyst Upgrades Require Action From Disney Stock Investors?",
+    "why": "Better partnerships can increase business revenue."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://www.barchart.com/story/news/9392282/get-paid-to-wait-buy-disney-at-a-discount-or-earn-options-income",
-    "plain": "Traders used options contracts to collect cash payments while agreeing to potentially buy Disney shares at a set price.",
-    "source": "Barchart",
-    "summary": "On Monday, with Disney trading at $130.73, the February put option with a strike price of $125 was trading around $3.15. Traders selling this put would receive $315 in option premium. In return for receiving this premium, they have an obligation to buy 100 shares of DIS for $125.",
+    "date": "2026-12-23",
+    "link": "https://247wallst.com/investing/2026/12/23/prediction-netflix-could-be-the-next-big-stock-market-winner-in-2027/",
+    "plain": "Netflix focuses on ads, live sports, and buybacks for a potential rebound.",
+    "source": "24/7 Wall St.",
+    "summary": "Netflix has lost nearly a third of its value this year, yet a rebound is quietly taking shape. Ads, live sports, and record buybacks could rewrite the stock's story, but one big question hangs over the math.",
     "tag": "neutral",
-    "title": "Get Paid to Wait: Buy Disney at a Discount or Earn Options Income",
-    "why": "This is financial market trading activity that does not affect company operations."
+    "title": "Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027",
+    "why": "This news is about a competitor."
    }
   ],
-  "overview": "Analysts view Disney as safe from artificial intelligence disruption with strong movie success. Experts also highlight Disney for its strong competitive advantages and character collection."
+  "overview": "Recent news highlights Disney gaining from strong consumer spending and streaming profits, alongside a new leadership role to boost partnerships."
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 1.353,
   "city": "Burbank",
   "country": "United States",
   "employees": 180180.0,
-  "forward_pe": 15.237467,
-  "high_52w": 134.39,
+  "forward_pe": 15.701433,
+  "high_52w": 135.435,
   "industry": "Entertainment",
   "long_name": "The Walt Disney Company",
   "low_52w": 92.19,
-  "market_cap": 223290720256.0,
-  "pe": 22.735651,
+  "market_cap": 230481526784.0,
+  "pe": 23.71529,
   "profit_margin": 0.09672,
   "quote_type": "EQUITY",
   "revenue": 102343999488.0,

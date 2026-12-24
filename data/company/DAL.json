@@ -78,6 +78,34 @@
  "news": [
   {
    "date": "2026-12-23",
+   "link": "https://www.fool.com/investing/2026/12/23/tesla-boeing-and-3-under-the-radar-stocks-set-to-soar-in-2027/",
+   "source": "Motley Fool",
+   "summary": "A mix of catalysts, including robotaxis, contrarian value, the likelihood of falling jet fuel prices, tighter data center regulation, and an expanding addressable market, makes these five stocks excellent buys for 2027.",
+   "title": "Tesla, Boeing, and 3 Under-the-Radar Stocks Set to Soar in 2027"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-expands-community-outreach-152000574.html",
+   "source": "Zacks",
+   "summary": "AAL's community outreach and revenue growth offer support, but rising fuel costs and weakening earnings estimates cloud its investment outlook.",
+   "title": "American Airlines Expands Community Outreach: Is AAL Stock a Hold Now?"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html",
+   "source": "Yahoo Finance",
+   "summary": "The Yahoo Finance guide to the holidays' key financial topics.",
+   "title": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://www.fool.com/investing/2026/12/23/greg-abel-s-berkshire-spent-usd308-4-million-on-delta-in-3-days-and-now-owns-more-than-10-of-the-airline/",
+   "source": "Motley Fool",
+   "summary": "The conglomerate\u2019s latest purchase could reveal more about its new leader\u2019s price discipline than about the quality of the business.",
+   "title": "Greg Abel's Berkshire Spent $308.4 Million on Delta in 3 Days and Now Owns More Than 10% of the Airline"
+  },
+  {
+   "date": "2026-12-23",
    "link": "https://www.thestreet.com/investing/stocks/dal-delta-air-lines-jim-cramer-calls-delta-best-airline-says-he-would-buy-own-stock",
    "source": "TheStreet",
    "summary": "Cramer delivers a strong Delta Air Lines endorsement as investors weigh the airline\u2019s growth prospects.",
@@ -89,116 +117,88 @@
    "source": "Trefis",
    "summary": "Delta Air Lines stock sells for about 16 times its earnings over the past year, while the typical company in the S&P 500 sells for about 21 times. That is a discount of roughly a quarter for an airline whose sales are still growing. Is Delta a good business on sale at this price, or a fair price for one whose profits are under strain.",
    "title": "Should You Buy Delta Stock At This Price?"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://www.tikr.com/blog/berkshire-now-owns-more-than-10-of-delta-is-it-rewriting-buffetts-airline-playbook?ref=yahoofinance&tlnk=yf-261222-g8j9mjwr",
-   "source": "TIKR",
-   "summary": "Key TakeawaysBerkshire Hathaway bought 3. 8 million more Delta Air Lines shares from Dec.",
-   "title": "Berkshire Now Owns More Than 10% of Delta. Is It Rewriting Buffett\u2019s Airline Playbook?"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-now-001722019.html",
-   "source": "Simply Wall St.",
-   "summary": "Berkshire Hathaway has disclosed that it now owns 10% of Delta Air Lines (NYSE:DAL), crossing a key regulatory threshold. The conglomerate has continued adding to its Delta Air Lines stake after reaching the 10% ownership level. This degree of institutional concentration introduces a new reference point for how Delta Air Lines is owned and potentially overseen. Berkshire Hathaway becoming a 10% owner of Delta Air Lines and still buying more fits into a broader pattern our research tracks...",
-   "title": "Delta Air Lines (DAL) Now Has A 10% Owner"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://www.barchart.com/story/news/9385854/why-berkshire-hathaway-is-boosting-its-stake-in-delta-air-lines-stock",
-   "source": "Barchart",
-   "summary": "Berkshire Hathaway raised its stake in Delta Air Lines stock. Here\u2019s what makes DAL shares attractive for 2027.",
-   "title": "Why Berkshire Hathaway Is Boosting Its Stake in Delta Air Lines Stock"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://finance.yahoo.com/video/why-berkshire-is-betting-on-deltas-premium-airline-model-213512624.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Berkshire Hathaway (BRK-B, BRK-A) is doubling down on Delta Air Lines (DAL), with its second-biggest stock purchase this year bringing its stake in the airline above 10%.\n\nYahoo Finance Senior Business Reporter Brooke DiPalma and Senior Autos Reporter Pras Subramanian break down Berkshire's latest portfolio move and why it makes sense.",
-   "title": "Why Berkshire is betting on Delta\u2019s premium-airline model"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9f160e7c044d",
+  "digest": "9076ee913b0a",
   "items": [
    {
     "date": "2026-12-23",
+    "link": "https://www.fool.com/investing/2026/12/23/tesla-boeing-and-3-under-the-radar-stocks-set-to-soar-in-2027/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "A mix of catalysts, including robotaxis, contrarian value, the likelihood of falling jet fuel prices, tighter data center regulation, and an expanding addressable market, makes these five stocks excellent buys for 2027.",
+    "tag": "good",
+    "title": "Tesla, Boeing, and 3 Under-the-Radar Stocks Set to Soar in 2027",
+    "why": ""
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-expands-community-outreach-152000574.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "AAL's community outreach and revenue growth offer support, but rising fuel costs and weakening earnings estimates cloud its investment outlook.",
+    "tag": "good",
+    "title": "American Airlines Expands Community Outreach: Is AAL Stock a Hold Now?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html",
+    "plain": "",
+    "source": "Yahoo Finance",
+    "summary": "The Yahoo Finance guide to the holidays' key financial topics.",
+    "tag": "neutral",
+    "title": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more",
+    "why": ""
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://www.fool.com/investing/2026/12/23/greg-abel-s-berkshire-spent-usd308-4-million-on-delta-in-3-days-and-now-owns-more-than-10-of-the-airline/",
+    "plain": "An investment company spent more than 300 million dollars to buy Delta shares over three days, owning over 10 percent now.",
+    "source": "Motley Fool",
+    "summary": "The conglomerate\u2019s latest purchase could reveal more about its new leader\u2019s price discipline than about the quality of the business.",
+    "tag": "good",
+    "title": "Greg Abel's Berkshire Spent $308.4 Million on Delta in 3 Days and Now Owns More Than 10% of the Airline",
+    "why": "A massive investment shows strong outside confidence in the airline."
+   },
+   {
+    "date": "2026-12-23",
     "link": "https://www.thestreet.com/investing/stocks/dal-delta-air-lines-jim-cramer-calls-delta-best-airline-says-he-would-buy-own-stock",
-    "plain": "A television commentator strongly recommended buying shares of Delta Air Lines.",
+    "plain": "A well-known financial commentator strongly recommended Delta stock to the public.",
     "source": "TheStreet",
     "summary": "Cramer delivers a strong Delta Air Lines endorsement as investors weigh the airline\u2019s growth prospects.",
     "tag": "good",
     "title": "Jim Cramer makes emphatic buy call on major airline stock",
-    "why": "It brings positive public attention and highlights growth potential."
+    "why": "Positive public endorsement can bring more attention to the company."
    },
    {
     "date": "2026-12-22",
     "link": "https://www.trefis.com/stock/dal/articles/637476/should-you-buy-delta-stock-at-this-price/2026-12-22",
-    "plain": "Articles compared Delta's share price to its earnings, discussing if the airline is priced fairly.",
+    "plain": "Delta shares sell for a lower price compared to typical companies, while its sales continue to grow.",
     "source": "Trefis",
     "summary": "Delta Air Lines stock sells for about 16 times its earnings over the past year, while the typical company in the S&P 500 sells for about 21 times. That is a discount of roughly a quarter for an airline whose sales are still growing. Is Delta a good business on sale at this price, or a fair price for one whose profits are under strain.",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "Should You Buy Delta Stock At This Price?",
-    "why": "It discusses stock valuation without changing airline business operations."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://www.tikr.com/blog/berkshire-now-owns-more-than-10-of-delta-is-it-rewriting-buffetts-airline-playbook?ref=yahoofinance&tlnk=yf-261222-g8j9mjwr",
-    "plain": "Berkshire Hathaway bought millions more shares of Delta Air Lines.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysBerkshire Hathaway bought 3. 8 million more Delta Air Lines shares from Dec.",
-    "tag": "good",
-    "title": "Berkshire Now Owns More Than 10% of Delta. Is It Rewriting Buffett\u2019s Airline Playbook?",
-    "why": "A major investor is putting more money into the company."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-now-001722019.html",
-    "plain": "Berkshire Hathaway now owns ten percent of Delta Air Lines.",
-    "source": "Simply Wall St.",
-    "summary": "Berkshire Hathaway has disclosed that it now owns 10% of Delta Air Lines (NYSE:DAL), crossing a key regulatory threshold. The conglomerate has continued adding to its Delta Air Lines stake after reaching the 10% ownership level. This degree of institutional concentration introduces a new reference point for how Delta Air Lines is owned and potentially overseen. Berkshire Hathaway becoming a 10% owner of Delta Air Lines and still buying more fits into a broader pattern our research tracks...",
-    "tag": "neutral",
-    "title": "Delta Air Lines (DAL) Now Has A 10% Owner",
-    "why": "It marks a regulatory threshold in ownership concentration."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://www.barchart.com/story/news/9385854/why-berkshire-hathaway-is-boosting-its-stake-in-delta-air-lines-stock",
-    "plain": "An investment firm increased its share ownership in Delta Air Lines.",
-    "source": "Barchart",
-    "summary": "Berkshire Hathaway raised its stake in Delta Air Lines stock. Here\u2019s what makes DAL shares attractive for 2027.",
-    "tag": "good",
-    "title": "Why Berkshire Hathaway Is Boosting Its Stake in Delta Air Lines Stock",
-    "why": "Strong backing from a major investor shows confidence."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://finance.yahoo.com/video/why-berkshire-is-betting-on-deltas-premium-airline-model-213512624.html",
-    "plain": "A large investment group bought more Delta shares, raising its ownership above ten percent.",
-    "source": "Yahoo Finance Video",
-    "summary": "Berkshire Hathaway (BRK-B, BRK-A) is doubling down on Delta Air Lines (DAL), with its second-biggest stock purchase this year bringing its stake in the airline above 10%.\n\nYahoo Finance Senior Business Reporter Brooke DiPalma and Senior Autos Reporter Pras Subramanian break down Berkshire's latest portfolio move and why it makes sense.",
-    "tag": "good",
-    "title": "Why Berkshire is betting on Delta\u2019s premium-airline model",
-    "why": "Increased backing from a prominent investor highlights confidence in the business."
+    "why": "Growing sales are positive, but profits face some strain."
    }
   ],
-  "overview": "Recent news focuses on a major investment firm increasing its ownership stake in Delta Air Lines, alongside positive commentary from market analysts."
+  "overview": "Recent news shows a large company buying a major stake in Delta, while analysts discuss the airline's price and business value."
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 1.393,
   "city": "Atlanta",
   "country": "United States",
   "employees": 100000.0,
-  "forward_pe": 11.047756,
+  "forward_pe": 11.23455,
   "high_52w": 95.68,
   "industry": "Airlines",
   "long_name": "Delta Air Lines, Inc.",
   "low_52w": 55.28,
-  "market_cap": 54086975488.0,
-  "pe": 16.088062,
+  "market_cap": 55001473024.0,
+  "pe": 16.360077,
   "profit_margin": 0.04581,
   "quote_type": "EQUITY",
   "revenue": 71799996416.0,

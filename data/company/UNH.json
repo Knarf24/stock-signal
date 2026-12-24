@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-unh-lost-17-hedge-233227648.html",
+   "source": "Insider Monkey",
+   "summary": "UnitedHealth Group Incorporated (NYSE:UNH) ranks seventh on our list of 10 stocks held by more hedge funds than a $1.49 trillion electric carmaker. A hedge fund can buy another million shares of a stock it already owns without moving the holder count at all. Take the ride-hailing company in third place. One fund held $2.35 [\u2026]",
+   "title": "UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://247wallst.com/investing/2026/12/23/3-health-care-dividend-stocks-that-could-pay-investors-to-wait-for-a-recovery/",
+   "source": "24/7 Wall St.",
+   "summary": "Margins collapsed, pipelines stalled, and patents are expiring, yet three health care giants never stopped sending checks. Which one offers the widest safety cushion, and which payout deserves a second look before you count on it?",
+   "title": "3 Health Care Dividend Stocks That Could Pay Investors to Wait for a Recovery"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/healthcare/articles/mark-cuban-says-hospitals-being-123004073.html",
+   "source": "Benzinga",
+   "summary": "Quick Read Mark Cuban argues that America\u2019s health insurance system is effectively turning hospitals and doctors into lenders by forcing them to collect deductibles and out-of-pocket costs from patients who may not have the money to pay. Cuban says providers...",
+   "title": "Mark Cuban Says Hospitals are Being Turned Into \u2018Subprime Lenders\u2019 by America\u2019s Health Insurance System: \u2018If Someone Can\u2019t Afford Their Deductible\u2019"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://www.tikr.com/blog/25-upside-for-unitedhealth-raymond-james-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261223-qgf6367j",
+   "source": "TIKR",
+   "summary": "Key TakeawaysRaymond James cut its UnitedHealth price target to $430 from $450 on Dec. 22 and kept its Strong Buy rating.",
+   "title": "25% Upside for UnitedHealth? Raymond James Thinks So, and Here\u2019s How"
+  },
+  {
    "date": "2026-12-22",
    "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-registers-bigger-215004012.html",
    "source": "Zacks",
@@ -113,116 +141,88 @@
    "source": "Simply Wall St.",
    "summary": "UnitedHealth Group has been intentionally shrinking its Medicare Advantage and broader membership base to restore profitability, while twice raising full-year adjusted earnings guidance in 2026 despite ongoing pressure in Medicaid margins and elevated medical costs. The company is choosing margin over scale, signaling confidence that pricing discipline, cost control and value-based programs can support earnings even as membership contracts. We will look at how UnitedHealth Group\u2019s focus on...",
    "title": "Does Membership Cuts Change The Bull Case For UnitedHealth Group Stock (UNH)?"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://247wallst.com/investing/2026/12/22/jim-cramer-names-these-2-healthcare-stocks-hed-own/",
-   "source": "24/7 Wall St.",
-   "summary": "Jim Cramer wants both a drugmaker facing a patent cliff and an insurer battered by audits. One has surged this year, the other has lagged, and the risks behind each could decide which call actually pays off.",
-   "title": "Jim Cramer Names These 2 Healthcare Stocks He\u2019d Own"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://247wallst.com/investing/2026/12/22/unitedhealths-cfo-says-this-is-exactly-what-ai-is-built-for/",
-   "source": "24/7 Wall St.",
-   "summary": "UnitedHealth can't control medical inflation, so it is betting on something it can: its own overhead. A bold AI spending plan comes with line items, a deadline, and numbers investors can check every quarter.",
-   "title": "UnitedHealth\u2019s CFO Says This Is \u201cExactly What AI Is Built For\u201d"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-strongest-net-order-143818676.html",
-   "source": "Insider Monkey",
-   "summary": "Seaside Private Capital, a private equity management company, released its third-quarter 2026 investor letter. The letter can be downloaded here. The portfolio returned 2.19% in Q3, essentially in line with the S&P 500\u2019s 2.30%. Year to date, the Fund lags the benchmark at 10.46% versus 12.73%, primarily due to Q2 weakness. The third quarter brought [\u2026]",
-   "title": "Salesforce (CRM): Strongest Net New Order Value Growth in 4 Years Validates AI Agent Strategy"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-freemium-user-expansion-143229437.html",
-   "source": "Insider Monkey",
-   "summary": "Seaside Private Capital, a private equity management company, released its third-quarter 2026 investor letter. The letter can be downloaded here. The portfolio returned 2.19% in Q3, essentially in line with the S&P 500\u2019s 2.30%. Year to date, the Fund lags the benchmark at 10.46% versus 12.73%, primarily due to Q2 weakness. The third quarter brought [\u2026]",
-   "title": "Adobe (ADBE): Freemium User Expansion Positions Platform for Long-Term Monetization Conversion"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "0bc8e6057089",
+  "digest": "939b65abef97",
   "items": [
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-unh-lost-17-hedge-233227648.html",
+    "plain": "Seventeen large investment funds stopped holding the company's stock, while one fund increased its shares significantly.",
+    "source": "Insider Monkey",
+    "summary": "UnitedHealth Group Incorporated (NYSE:UNH) ranks seventh on our list of 10 stocks held by more hedge funds than a $1.49 trillion electric carmaker. A hedge fund can buy another million shares of a stock it already owns without moving the holder count at all. Take the ride-hailing company in third place. One fund held $2.35 [\u2026]",
+    "tag": "neutral",
+    "title": "UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold",
+    "why": "Fund ownership changes do not directly impact daily operations."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://247wallst.com/investing/2026/12/23/3-health-care-dividend-stocks-that-could-pay-investors-to-wait-for-a-recovery/",
+    "plain": "Health care giants faced dropped profit margins and expired patents, but continued to send cash payments to investors.",
+    "source": "24/7 Wall St.",
+    "summary": "Margins collapsed, pipelines stalled, and patents are expiring, yet three health care giants never stopped sending checks. Which one offers the widest safety cushion, and which payout deserves a second look before you count on it?",
+    "tag": "neutral",
+    "title": "3 Health Care Dividend Stocks That Could Pay Investors to Wait for a Recovery",
+    "why": "General industry conditions do not directly report on company operations."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/healthcare/articles/mark-cuban-says-hospitals-being-123004073.html",
+    "plain": "Mark Cuban stated that the insurance system forces hospitals to act as lenders to collect unpaid patient deductibles.",
+    "source": "Benzinga",
+    "summary": "Quick Read Mark Cuban argues that America\u2019s health insurance system is effectively turning hospitals and doctors into lenders by forcing them to collect deductibles and out-of-pocket costs from patients who may not have the money to pay. Cuban says providers...",
+    "tag": "bad",
+    "title": "Mark Cuban Says Hospitals are Being Turned Into \u2018Subprime Lenders\u2019 by America\u2019s Health Insurance System: \u2018If Someone Can\u2019t Afford Their Deductible\u2019",
+    "why": "Criticism of the insurance system can hurt the company's public reputation."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://www.tikr.com/blog/25-upside-for-unitedhealth-raymond-james-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261223-qgf6367j",
+    "plain": "Financial analysts lowered their target price for the company stock while keeping a strong buy rating.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysRaymond James cut its UnitedHealth price target to $430 from $450 on Dec. 22 and kept its Strong Buy rating.",
+    "tag": "neutral",
+    "title": "25% Upside for UnitedHealth? Raymond James Thinks So, and Here\u2019s How",
+    "why": "Analyst ratings focus on stock prices, not business operations."
+   },
    {
     "date": "2026-12-22",
     "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-registers-bigger-215004012.html",
-    "plain": "UnitedHealth's stock price dropped by 1.32 percent in the latest trading session.",
+    "plain": "The company's stock price dropped by 1.32 percent during the most recent trading day.",
     "source": "Zacks",
     "summary": "UnitedHealth Group (UNH) closed the most recent trading day at $344.11, moving 1.32% from the previous trading session.",
     "tag": "neutral",
     "title": "UnitedHealth Group (UNH) Registers a Bigger Fall Than the Market: Important Facts to Note",
-    "why": "Daily stock price changes do not change core business operations."
+    "why": "Daily stock price movements do not reflect business operations."
    },
    {
     "date": "2026-12-22",
     "link": "https://finance.yahoo.com/healthcare/articles/does-membership-cuts-change-bull-181118941.html",
-    "plain": "The company is reducing customer numbers on purpose to focus on higher profits per customer, despite high medical costs.",
+    "plain": "The company is intentionally shrinking its membership base to restore profit margins and raised its earnings guidance twice in 2026.",
     "source": "Simply Wall St.",
     "summary": "UnitedHealth Group has been intentionally shrinking its Medicare Advantage and broader membership base to restore profitability, while twice raising full-year adjusted earnings guidance in 2026 despite ongoing pressure in Medicaid margins and elevated medical costs. The company is choosing margin over scale, signaling confidence that pricing discipline, cost control and value-based programs can support earnings even as membership contracts. We will look at how UnitedHealth Group\u2019s focus on...",
-    "tag": "mixed",
-    "title": "Does Membership Cuts Change The Bull Case For UnitedHealth Group Stock (UNH)?",
-    "why": "Fewer customers reduce total scale, but pricing discipline helps protect profit margins."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://247wallst.com/investing/2026/12/22/jim-cramer-names-these-2-healthcare-stocks-hed-own/",
-    "plain": "A television commentator mentioned UnitedHealth as an insurer currently facing government and regulatory audits.",
-    "source": "24/7 Wall St.",
-    "summary": "Jim Cramer wants both a drugmaker facing a patent cliff and an insurer battered by audits. One has surged this year, the other has lagged, and the risks behind each could decide which call actually pays off.",
-    "tag": "bad",
-    "title": "Jim Cramer Names These 2 Healthcare Stocks He\u2019d Own",
-    "why": "Audits create uncertainty and potential financial or operational risks for the business."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://247wallst.com/investing/2026/12/22/unitedhealths-cfo-says-this-is-exactly-what-ai-is-built-for/",
-    "plain": "UnitedHealth is increasing spending on artificial intelligence technology to lower its internal operating costs.",
-    "source": "24/7 Wall St.",
-    "summary": "UnitedHealth can't control medical inflation, so it is betting on something it can: its own overhead. A bold AI spending plan comes with line items, a deadline, and numbers investors can check every quarter.",
     "tag": "good",
-    "title": "UnitedHealth\u2019s CFO Says This Is \u201cExactly What AI Is Built For\u201d",
-    "why": "Using technology to lower overhead expenses can improve long term business efficiency."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-strongest-net-order-143818676.html",
-    "plain": "An investment fund letter discussed Salesforce and its recent order growth and artificial intelligence strategy.",
-    "source": "Insider Monkey",
-    "summary": "Seaside Private Capital, a private equity management company, released its third-quarter 2026 investor letter. The letter can be downloaded here. The portfolio returned 2.19% in Q3, essentially in line with the S&P 500\u2019s 2.30%. Year to date, the Fund lags the benchmark at 10.46% versus 12.73%, primarily due to Q2 weakness. The third quarter brought [\u2026]",
-    "tag": "neutral",
-    "title": "Salesforce (CRM): Strongest Net New Order Value Growth in 4 Years Validates AI Agent Strategy",
-    "why": "This news is about Salesforce and does not involve UnitedHealth's business operations."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-freemium-user-expansion-143229437.html",
-    "plain": "An investment fund letter talked about Adobe and its efforts to grow free users into paying customers.",
-    "source": "Insider Monkey",
-    "summary": "Seaside Private Capital, a private equity management company, released its third-quarter 2026 investor letter. The letter can be downloaded here. The portfolio returned 2.19% in Q3, essentially in line with the S&P 500\u2019s 2.30%. Year to date, the Fund lags the benchmark at 10.46% versus 12.73%, primarily due to Q2 weakness. The third quarter brought [\u2026]",
-    "tag": "neutral",
-    "title": "Adobe (ADBE): Freemium User Expansion Positions Platform for Long-Term Monetization Conversion",
-    "why": "This news is about Adobe and does not involve UnitedHealth's business operations."
+    "title": "Does Membership Cuts Change The Bull Case For UnitedHealth Group Stock (UNH)?",
+    "why": "Higher earnings guidance and disciplined pricing improve overall business profitability."
    }
   ],
-  "overview": "UnitedHealth is shrinking customer numbers to protect profits, dealing with rising medical costs, and betting on artificial intelligence to cut operating expenses."
+  "overview": "UnitedHealth is shrinking some memberships to protect profits, while facing industry criticism over patient costs and shifting interest from large private investment funds."
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 0.557,
   "city": "Eden Prairie",
   "country": "United States",
   "employees": 390000.0,
-  "forward_pe": 14.755325,
+  "forward_pe": 14.65293,
   "high_52w": 461.62,
   "industry": "Healthcare Plans",
   "long_name": "UnitedHealth Group Incorporated",
   "low_52w": 255.97,
-  "market_cap": 312469979136.0,
-  "pe": 19.92743,
+  "market_cap": 310301589504.0,
+  "pe": 20.029495,
   "profit_margin": 0.03529,
   "quote_type": "EQUITY",
   "revenue": 450059010048.0,

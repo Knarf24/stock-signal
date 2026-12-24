@@ -20,128 +20,128 @@
  },
  "news": [
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
-   "source": "Yahoo Finance",
-   "summary": "Nvidia stock led the chip sector lower on Tuesday as AI trade headwinds mounted.",
-   "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- President Donald Trump signaled reservations Tuesday over sweeping semiconductor export restrictions passed unanimously by Congress, warning the legislation could inflict substantial damage on the domestic chip industry. According to an interview with The Wall Street Journal, the president said the measure \"could drive these stocks down very substantially,\" adding a fresh layer of policy uncertainty to a sector already navigating heightened geopolitical headwinds.",
-   "title": "Trump signals skepticism on chip export bill in WSJ interview"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/",
-   "source": "Motley Fool",
-   "summary": "Lawmakers tightened AI chip export controls while S&P Global cut the rating, leaving investors weighing China exposure, today, Dec. 22, 2026.",
-   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214502324.html",
-   "source": "Zacks",
-   "summary": "Advanced Micro Devices (AMD) closed the most recent trading day at $475.64, moving 5.8% from the previous trading session.",
-   "title": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html",
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
    "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance's Julie Hyman and Brooke DiPalma take investors through the closing bell, breaking down the market fallout from the House's passage of the Export Controls Modernization Act and what tighter restrictions on US technology exports to China could mean for the tech sector.",
-   "title": "Wall Street weighs the fallout from new AI chip restrictions"
+   "summary": "Host Brian Sozzi and his panel of experts weigh in on whether ultra-low P/E ratios in chip stocks signal bargains or warning signs.\n\nToday's panel includes Jessica Inskip, StockBrokers.com Director of Investor Research; Tiernan Ray, The Technology Letter Editor; Jacob Sonenshine, Barron's Reporter; and Matt Cerminaro, Ritholtz Wealth Management Research Associate and Exhibit A co-founder.",
+   "title": "Which cheap chip stocks are winning out"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://www.kiplinger.com/investing/stocks/nasdaq-dragged-by-new-us-curbs-on-ai-chips-stock-market-today",
-   "source": "Kiplinger",
-   "summary": "We were never going to jingle all the way into 2027 on an extended Santa Claus rally. Perhaps today's price action is a refreshing pause.",
-   "title": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today"
+   "date": "2026-12-23",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/",
+   "source": "Motley Fool",
+   "summary": "On Dec. 23, 2026, Nvidia shares climbed as easing export-ban worries and fresh AI-chip demand headlines lifted the stock.",
+   "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/technology/ai/articles/spacex-eyes-250-billion-nvidia-211814304.html",
+   "source": "GuruFocus.com",
+   "summary": "Elon Musk's company deepens its reliance on Nvidia.",
+   "title": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/economy/policy/articles/trump-warns-chip-export-bill-211559057.html",
+   "source": "GuruFocus.com",
+   "summary": "AMD and other chipmakers face fresh uncertainty over China.",
+   "title": "Trump Warns Chip Export Bill Could Trigger Major Trade War"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/technology/articles/elon-musk-powers-stunning-250-210901716.html",
+   "source": "GuruFocus.com",
+   "summary": "Nvidia Stock Has a Powerful Musk Connection Worth Watching",
+   "title": "Elon Musk Powers Stunning $250 Billion SpaceX Bet on Nvidia Chips"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/technology/articles/mizuho-picks-amd-stock-over-200347622.html",
+   "source": "GuruFocus.com",
+   "summary": "AMD shares edged 0.19% lower to $474.76 on Wednesday morning after a 5.8% drop on Tuesday tied to the chip export bill.",
+   "title": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "0b4f45fbcaf4",
+  "by": "rules",
+  "digest": "bb7c25a1087d",
   "items": [
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
-    "plain": "Competitor Nvidia saw its credit rating lowered by S&P, causing its stock price to drop four percent.",
-    "source": "Yahoo Finance",
-    "summary": "Nvidia stock led the chip sector lower on Tuesday as AI trade headwinds mounted.",
-    "tag": "bad",
-    "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
-    "why": "Industry troubles often signal broader sector weakness."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
-    "plain": "President Trump questioned a new chip export bill, warning that strict limits could hurt domestic chipmakers.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- President Donald Trump signaled reservations Tuesday over sweeping semiconductor export restrictions passed unanimously by Congress, warning the legislation could inflict substantial damage on the domestic chip industry. According to an interview with The Wall Street Journal, the president said the measure \"could drive these stocks down very substantially,\" adding a fresh layer of policy uncertainty to a sector already navigating heightened geopolitical headwinds.",
-    "tag": "bad",
-    "title": "Trump signals skepticism on chip export bill in WSJ interview",
-    "why": "New export restrictions limit sales markets."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/",
-    "plain": "Congress passed stricter export rules for artificial intelligence chips, leading to a drop in chip stocks.",
-    "source": "Motley Fool",
-    "summary": "Lawmakers tightened AI chip export controls while S&P Global cut the rating, leaving investors weighing China exposure, today, Dec. 22, 2026.",
-    "tag": "bad",
-    "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
-    "why": "Selling chips to international buyers becomes harder."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214502324.html",
-    "plain": "AMD stock closed at $475.64, falling by 5.8 percent in a single trading session.",
-    "source": "Zacks",
-    "summary": "Advanced Micro Devices (AMD) closed the most recent trading day at $475.64, moving 5.8% from the previous trading session.",
-    "tag": "neutral",
-    "title": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights",
-    "why": "This is a price change without business news."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html",
-    "plain": "Wall Street analysts discussed how new limits on technology exports to China will impact technology companies.",
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
+    "plain": "",
     "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance's Julie Hyman and Brooke DiPalma take investors through the closing bell, breaking down the market fallout from the House's passage of the Export Controls Modernization Act and what tighter restrictions on US technology exports to China could mean for the tech sector.",
+    "summary": "Host Brian Sozzi and his panel of experts weigh in on whether ultra-low P/E ratios in chip stocks signal bargains or warning signs.\n\nToday's panel includes Jessica Inskip, StockBrokers.com Director of Investor Research; Tiernan Ray, The Technology Letter Editor; Jacob Sonenshine, Barron's Reporter; and Matt Cerminaro, Ritholtz Wealth Management Research Associate and Exhibit A co-founder.",
     "tag": "bad",
-    "title": "Wall Street weighs the fallout from new AI chip restrictions",
-    "why": "Restricted access to the Chinese market reduces revenue potential."
+    "title": "Which cheap chip stocks are winning out",
+    "why": ""
    },
    {
-    "date": "2026-12-22",
-    "link": "https://www.kiplinger.com/investing/stocks/nasdaq-dragged-by-new-us-curbs-on-ai-chips-stock-market-today",
-    "plain": "New United States government rules on artificial intelligence chips caused the Nasdaq market index to drop.",
-    "source": "Kiplinger",
-    "summary": "We were never going to jingle all the way into 2027 on an extended Santa Claus rally. Perhaps today's price action is a refreshing pause.",
+    "date": "2026-12-23",
+    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "On Dec. 23, 2026, Nvidia shares climbed as easing export-ban worries and fresh AI-chip demand headlines lifted the stock.",
+    "tag": "mixed",
+    "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+    "why": ""
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/technology/ai/articles/spacex-eyes-250-billion-nvidia-211814304.html",
+    "plain": "",
+    "source": "GuruFocus.com",
+    "summary": "Elon Musk's company deepens its reliance on Nvidia.",
+    "tag": "neutral",
+    "title": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
+    "why": ""
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/economy/policy/articles/trump-warns-chip-export-bill-211559057.html",
+    "plain": "",
+    "source": "GuruFocus.com",
+    "summary": "AMD and other chipmakers face fresh uncertainty over China.",
     "tag": "bad",
-    "title": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today",
-    "why": "Broader market declines reflect regulatory pressure on the sector."
+    "title": "Trump Warns Chip Export Bill Could Trigger Major Trade War",
+    "why": ""
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/technology/articles/elon-musk-powers-stunning-250-210901716.html",
+    "plain": "",
+    "source": "GuruFocus.com",
+    "summary": "Nvidia Stock Has a Powerful Musk Connection Worth Watching",
+    "tag": "neutral",
+    "title": "Elon Musk Powers Stunning $250 Billion SpaceX Bet on Nvidia Chips",
+    "why": ""
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/technology/articles/mizuho-picks-amd-stock-over-200347622.html",
+    "plain": "",
+    "source": "GuruFocus.com",
+    "summary": "AMD shares edged 0.19% lower to $474.76 on Wednesday morning after a 5.8% drop on Tuesday tied to the chip export bill.",
+    "tag": "bad",
+    "title": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value",
+    "why": ""
    }
   ],
-  "overview": "AMD shares dropped as the government passed tighter rules on selling artificial intelligence chips to foreign countries. These new export controls affect chipmakers across the technology sector."
+  "overview": null
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 2.573,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 31000.0,
-  "forward_pe": 28.623678,
+  "forward_pe": 27.641853,
   "high_52w": 658.52,
   "industry": "Semiconductors",
   "long_name": "Advanced Micro Devices, Inc.",
   "low_52w": 188.22,
-  "market_cap": 835708846080.0,
-  "pe": 107.893166,
+  "market_cap": 807043072000.0,
+  "pe": 104.192314,
   "profit_margin": 0.16769,
   "quote_type": "EQUITY",
   "revenue": 45435998208.0,

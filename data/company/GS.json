@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-22",
-   "link": "https://www.thestreet.com/investing/goldman-sachs-sends-strong-signal-to-the-oil-market-ahead-of-2027",
-   "source": "TheStreet",
-   "summary": "The outlook for crude is becoming harder to read, and the next move may catch the market off guard.",
-   "title": "Goldman Sachs sends strong signal to the oil market ahead of 2027"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-group-gs-worth-190833226.html",
-   "source": "Simply Wall St.",
-   "summary": "Goldman Sachs Group has delivered a 5 year share price gain that has rewarded patient holders, which raises a straightforward question for anyone looking at the stock today. Is the current valuation properly anchored in the returns the bank actually earns on the capital it puts to work. Over the past 5 years, Goldman Sachs Group has returned 138.9%, which makes the current price a live test of how durable its capital returns really are. Recent moves to trim junior banker hiring while leaning...",
-   "title": "Is Goldman Sachs Group (GS) Worth More If AI Lifts Returns?"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://247wallst.com/investing/2026/12/22/target-stock-just-fell-4-6-with-no-news-is-the-big-run-over/",
-   "source": "24/7 Wall St.",
-   "summary": "Target has erased most of a monster rally in weeks, and the last time investors loved it this much, the stock lost more than half its value. Thirteen earlier dips this year all healed, but this one carries a different warning.",
-   "title": "Target Stock Just Fell 4.6% With No News. Is the Big Run Over?"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-top-branded-consumer-180142012.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- Goldman Sachs has identified its top stock picks in the Americas branded consumer goods sector heading into 2027, flagging a mixed but navigable outlook for apparel and softlines. The firm sees modest consumer demand growth but warns of near-term profit headwinds in the first half of the year. Challenges include tough sales comparisons, tariff pressures, rising raw material and freight costs, and a slow start to the holiday season. Goldman expects conditions to improve in the se",
-   "title": "Goldman Sachs\u2019 Top Branded Consumer Goods Picks for 2027"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/energy/articles/goldman-sachs-sees-oil-prices-163303775.html",
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-flags-hidden-opportunity-211300761.html",
    "source": "GuruFocus.com",
-   "summary": "Fresh supply data could complicate Wall Street's 2027 forecasts.",
-   "title": "Goldman Sachs Sees Oil Prices Defying Wall Street"
+   "summary": "Wall Street may be overlooking an indirect AI beneficiary.",
+   "title": "Goldman Sachs Flags a Hidden Opportunity in Steel Stocks"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://247wallst.com/investing/2026/12/22/anthropics-17-billion-nvidia-financing-talks-make-the-stock-a-risky-chase-above-135/",
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/technology/ai/articles/clickhouse-500m-series-e-broad-183732097.html",
+   "source": "Forkast News",
+   "summary": "ClickHouse disclosed a $500 million Series E and broad platform investment plans, but did not specify an agent-focused allocation or link the financing to agent demand.",
+   "title": "ClickHouse\u2019s $500M Series E: Broad Platform Plans, No Agent Budget Disclosed"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://www.marketbeat.com/articles/2-new-tailwinds-could-help-anthropic-stock-after-its-nasdaq-100-sell-off/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "source": "MarketBeat",
+   "summary": "Anthropic's Nasdaq-100 inclusion and a possible $17 billion NVIDIA chip financing deal offer tailwinds, even as its $900.9 billion in spending commitments stoke financial concerns.",
+   "title": "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://247wallst.com/investing/2026/12/23/all-6-big-bank-stocks-are-losing-in-a-winning-year-for-the-sp-500/",
    "source": "24/7 Wall St.",
-   "summary": "Nvidia trades at a single-digit forward multiple on booming earnings, yet a reported Anthropic loan hints at a deeper problem. Who is really funding the AI chip boom, and what happens if the lenders blink?",
-   "title": "Anthropic\u2019s $17 Billion Nvidia Financing Talks Make the Stock a Risky Chase Above $135"
+   "summary": "Profits grew at every one of the six biggest U.S. banks, yet their shares keep sinking. Something in the bond market has investors spooked, and a January test could show whether they're right or just early.",
+   "title": "All 6 Big Bank Stocks Are Losing in a Winning Year for the S&P 500"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/economy/policy/articles/much-ai-adding-u-inflation-124132926.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- Goldman Sachs economists estimate that AI-related price pressures are adding about 0.5 percentage point to U.S. core PCE inflation, as demand from data centers for computer memory and other inputs has \"spilled over to consumer prices.\"",
+   "title": "How much is AI adding to U.S. inflation? Goldman Sachs weighs in"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://www.tikr.com/blog/general-motors-just-gained-10-in-a-week-on-goldman-sachs-and-its-nasdaq-100-debut-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-jr33jxvv",
+   "source": "TIKR",
+   "summary": "Key TakeawaysGeneral Motors (GM) gained 10. 4% in the week through Dec.",
+   "title": "General Motors Just Gained 10% in a Week on Goldman Sachs and Its Nasdaq-100 Debut. Take Profits, or Buy More?"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "d9c1b71b7b87",
+  "by": "gemini",
+  "digest": "bf3f406eb298",
   "items": [
    {
-    "date": "2026-12-22",
-    "link": "https://www.thestreet.com/investing/goldman-sachs-sends-strong-signal-to-the-oil-market-ahead-of-2027",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "The outlook for crude is becoming harder to read, and the next move may catch the market off guard.",
-    "tag": "good",
-    "title": "Goldman Sachs sends strong signal to the oil market ahead of 2027",
-    "why": ""
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-group-gs-worth-190833226.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Goldman Sachs Group has delivered a 5 year share price gain that has rewarded patient holders, which raises a straightforward question for anyone looking at the stock today. Is the current valuation properly anchored in the returns the bank actually earns on the capital it puts to work. Over the past 5 years, Goldman Sachs Group has returned 138.9%, which makes the current price a live test of how durable its capital returns really are. Recent moves to trim junior banker hiring while leaning...",
-    "tag": "good",
-    "title": "Is Goldman Sachs Group (GS) Worth More If AI Lifts Returns?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://247wallst.com/investing/2026/12/22/target-stock-just-fell-4-6-with-no-news-is-the-big-run-over/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Target has erased most of a monster rally in weeks, and the last time investors loved it this much, the stock lost more than half its value. Thirteen earlier dips this year all healed, but this one carries a different warning.",
-    "tag": "good",
-    "title": "Target Stock Just Fell 4.6% With No News. Is the Big Run Over?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-top-branded-consumer-180142012.html",
-    "plain": "",
-    "source": "Investing.com",
-    "summary": "Investing.com -- Goldman Sachs has identified its top stock picks in the Americas branded consumer goods sector heading into 2027, flagging a mixed but navigable outlook for apparel and softlines. The firm sees modest consumer demand growth but warns of near-term profit headwinds in the first half of the year. Challenges include tough sales comparisons, tariff pressures, rising raw material and freight costs, and a slow start to the holiday season. Goldman expects conditions to improve in the se",
-    "tag": "neutral",
-    "title": "Goldman Sachs\u2019 Top Branded Consumer Goods Picks for 2027",
-    "why": ""
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/energy/articles/goldman-sachs-sees-oil-prices-163303775.html",
-    "plain": "",
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-flags-hidden-opportunity-211300761.html",
+    "plain": "Goldman Sachs pointed out that steel stocks might benefit indirectly from artificial intelligence technology.",
     "source": "GuruFocus.com",
-    "summary": "Fresh supply data could complicate Wall Street's 2027 forecasts.",
+    "summary": "Wall Street may be overlooking an indirect AI beneficiary.",
     "tag": "neutral",
-    "title": "Goldman Sachs Sees Oil Prices Defying Wall Street",
-    "why": ""
+    "title": "Goldman Sachs Flags a Hidden Opportunity in Steel Stocks",
+    "why": "It shares market research without affecting direct business earnings."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://247wallst.com/investing/2026/12/22/anthropics-17-billion-nvidia-financing-talks-make-the-stock-a-risky-chase-above-135/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Nvidia trades at a single-digit forward multiple on booming earnings, yet a reported Anthropic loan hints at a deeper problem. Who is really funding the AI chip boom, and what happens if the lenders blink?",
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/technology/ai/articles/clickhouse-500m-series-e-broad-183732097.html",
+    "plain": "ClickHouse raised five hundred million dollars in funding for new platform plans.",
+    "source": "Forkast News",
+    "summary": "ClickHouse disclosed a $500 million Series E and broad platform investment plans, but did not specify an agent-focused allocation or link the financing to agent demand.",
     "tag": "neutral",
-    "title": "Anthropic\u2019s $17 Billion Nvidia Financing Talks Make the Stock a Risky Chase Above $135",
-    "why": ""
+    "title": "ClickHouse\u2019s $500M Series E: Broad Platform Plans, No Agent Budget Disclosed",
+    "why": "It reports another company raising money, not Goldman Sachs itself."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://www.marketbeat.com/articles/2-new-tailwinds-could-help-anthropic-stock-after-its-nasdaq-100-sell-off/?utm_source=yahoofinance&utm_medium=yahoofinance",
+    "plain": "Anthropic faced financial concerns despite potential new funding and stock market inclusion.",
+    "source": "MarketBeat",
+    "summary": "Anthropic's Nasdaq-100 inclusion and a possible $17 billion NVIDIA chip financing deal offer tailwinds, even as its $900.9 billion in spending commitments stoke financial concerns.",
+    "tag": "neutral",
+    "title": "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off",
+    "why": "It discusses a different company's market events."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://247wallst.com/investing/2026/12/23/all-6-big-bank-stocks-are-losing-in-a-winning-year-for-the-sp-500/",
+    "plain": "Profits grew at the six biggest American banks, but investor worries caused stock prices to drop.",
+    "source": "24/7 Wall St.",
+    "summary": "Profits grew at every one of the six biggest U.S. banks, yet their shares keep sinking. Something in the bond market has investors spooked, and a January test could show whether they're right or just early.",
+    "tag": "good",
+    "title": "All 6 Big Bank Stocks Are Losing in a Winning Year for the S&P 500",
+    "why": "Growing profits show the underlying banking business is healthy."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/economy/policy/articles/much-ai-adding-u-inflation-124132926.html",
+    "plain": "Goldman Sachs economists estimated that artificial intelligence demand is driving up general consumer prices.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- Goldman Sachs economists estimate that AI-related price pressures are adding about 0.5 percentage point to U.S. core PCE inflation, as demand from data centers for computer memory and other inputs has \"spilled over to consumer prices.\"",
+    "tag": "neutral",
+    "title": "How much is AI adding to U.S. inflation? Goldman Sachs weighs in",
+    "why": "It provides economic analysis rather than direct business income."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://www.tikr.com/blog/general-motors-just-gained-10-in-a-week-on-goldman-sachs-and-its-nasdaq-100-debut-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-jr33jxvv",
+    "plain": "General Motors gained value after a market debut and mention by Goldman Sachs.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysGeneral Motors (GM) gained 10. 4% in the week through Dec.",
+    "tag": "neutral",
+    "title": "General Motors Just Gained 10% in a Week on Goldman Sachs and Its Nasdaq-100 Debut. Take Profits, or Buy More?",
+    "why": "It tracks another company's stock market performance."
    }
   ],
-  "overview": null
+  "overview": "Goldman Sachs recently found hidden potential in steel stocks, shared economic views on artificial intelligence, and was mentioned in reports about big banks and General Motors."
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 1.285,
   "city": "New York",
   "country": "United States",
   "employees": 47500.0,
-  "forward_pe": 11.063586,
+  "forward_pe": 10.994969,
   "high_52w": 1153.99,
   "industry": "Capital Markets",
   "long_name": "The Goldman Sachs Group, Inc.",
   "low_52w": 770.09,
-  "market_cap": 236718276608.0,
-  "pe": 11.800143,
+  "market_cap": 235250139136.0,
+  "pe": 11.726958,
   "profit_margin": 0.31208,
   "quote_type": "EQUITY",
   "revenue": 71036002304.0,

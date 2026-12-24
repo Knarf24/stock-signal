@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html",
+   "date": "2026-12-24",
+   "link": "https://www.thestreet.com/technology/intel-wants-nvidia-china-spot",
+   "source": "TheStreet",
+   "summary": "Intel already has big buyers interested. One production figure shows how hard the job could be to fill.",
+   "title": "Nvidia stumbled in China; now Intel wants its spot"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/",
+   "source": "Motley Fool",
+   "summary": "Nvidia's business could triple to quadruple if its projection is right.",
+   "title": "Here's Where Nvidia Will Be by 2030"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.fool.com/investing/2026/12/23/why-united-states-antimony-stock-wilted-on-wedensday/",
+   "source": "Motley Fool",
+   "summary": "The stock moved along with developments in the latest U.S. and China trade discussions.",
+   "title": "Why United States Antimony Stock Wilted on Wedensday"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.fool.com/investing/2026/12/23/spacex-just-recovered-an-entire-starship-for-the-first-time-here-s-what-i-think-it-s-worth-to-the-stock/",
+   "source": "Motley Fool",
+   "summary": "The biggest payoff from reusing Starship may ultimately come from how often SpaceX can fly it.",
+   "title": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock."
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html",
    "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance's Julie Hyman and Brooke DiPalma take investors through the closing bell, breaking down the market fallout from the House's passage of the Export Controls Modernization Act and what tighter restrictions on US technology exports to China could mean for the tech sector.",
-   "title": "Wall Street weighs the fallout from new AI chip restrictions"
+   "summary": "Yahoo Finance's Executive Editor Brian Sozzi and today's Market Hang panel discuss Nvidia (NVDA) CEO Jensen Huang's apology tour and whether it will lead to meaningful change at the company and restore investor confidence. Today's Market Hang panel includes  StockBrokers.com Director of Investor Research Jessica Inskip,  The Technology Letter Editor Tiernan Ray, Barron\u2019s Reporter Jacob Sonenshine, and Ritholtz Wealth Management Research Associate and Exhibit A Co-Founder Matt Cerminaro.",
+   "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/article/2026-laid-bare-the-race-between-the-us-and-china-for-ai-dominance-193731617.html",
-   "source": "Yahoo Finance",
-   "summary": "2026 laid bare the race between the world's two largest economies to control the future of AI.",
-   "title": "2026 laid bare the race between the US and China for AI dominance"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/video/market-sell-off-us-chip-export-controls-spark-backlash-ai-build-out-peaks-and-valleys-184017539.html",
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
    "source": "Yahoo Finance Video",
-   "summary": "After consecutive days of gains, technology stocks are back under pressure as Washington moves to tighten AI chip export restrictions. Yahoo Finance's Pras Subramanian welcomes Global X ETFs Senior Investment Strategist Seana Smith, Siebert Financial CIO Mark Malek, and Payne Capital Management President and \"Payne Points of Wealth\" podcast host Ryan Payne to \"Market Hang\" to discuss whether the latest sell-off is simply profit-taking or a sign of deeper concerns surrounding the AI trade.",
-   "title": "Market sell-off, US Chip export controls spark backlash, AI build-out peaks and valleys"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/article/mohamed-el-erian-has-a-warning-for-jensen-huang-as-the-nvidia-ceo-returns-to-the-spotlight-182704642.html",
-   "source": "Yahoo Finance",
-   "summary": "Nvidia CEO Jensen Huang has a long road ahead to repair his credibility with a lot of parties.",
-   "title": "Mohamed El-Erian has a warning for Jensen Huang as the Nvidia CEO returns to the spotlight"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html",
-   "source": "Yahoo Finance",
-   "summary": "Nvidia CEO Jensen Huang says the company's new business for regional neoclouds could become one of the biggest recurring models in the world.",
-   "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/video/why-the-tech-sell-off-may-be-nothing-more-than-profit-taking-175133327.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Tech stocks are back under pressure following consecutive days of gains as Washington moves to tighten AI chip export restrictions.\n\nYahoo Finance's Pras Subramanian welcomes Global X ETFs Senior Investment Strategist Seana Smith, Siebert Financial CIO Mark Malek, and Payne Capital Management President and \"Payne Points of Wealth\" podcast host Ryan Payne to \"Market Hang\" to discuss whether the latest sell-off is simply profit-taking or a sign of deeper concerns surrounding the AI trade.",
-   "title": "Why the Tech sell-off may be nothing more than profit-taking"
+   "summary": "Host Brian Sozzi and his panel of experts weigh in on whether ultra-low P/E ratios in chip stocks signal bargains or warning signs.\n\nToday's panel includes Jessica Inskip, StockBrokers.com Director of Investor Research; Tiernan Ray, The Technology Letter Editor; Jacob Sonenshine, Barron's Reporter; and Matt Cerminaro, Ritholtz Wealth Management Research Associate and Exhibit A co-founder.",
+   "title": "Which cheap chip stocks are winning out"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "1baa700d84f6",
+  "by": "gemini",
+  "digest": "709c32ceeace",
   "items": [
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance's Julie Hyman and Brooke DiPalma take investors through the closing bell, breaking down the market fallout from the House's passage of the Export Controls Modernization Act and what tighter restrictions on US technology exports to China could mean for the tech sector.",
-    "tag": "neutral",
-    "title": "Wall Street weighs the fallout from new AI chip restrictions",
-    "why": ""
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/article/2026-laid-bare-the-race-between-the-us-and-china-for-ai-dominance-193731617.html",
-    "plain": "",
-    "source": "Yahoo Finance",
-    "summary": "2026 laid bare the race between the world's two largest economies to control the future of AI.",
-    "tag": "neutral",
-    "title": "2026 laid bare the race between the US and China for AI dominance",
-    "why": ""
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/video/market-sell-off-us-chip-export-controls-spark-backlash-ai-build-out-peaks-and-valleys-184017539.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "After consecutive days of gains, technology stocks are back under pressure as Washington moves to tighten AI chip export restrictions. Yahoo Finance's Pras Subramanian welcomes Global X ETFs Senior Investment Strategist Seana Smith, Siebert Financial CIO Mark Malek, and Payne Capital Management President and \"Payne Points of Wealth\" podcast host Ryan Payne to \"Market Hang\" to discuss whether the latest sell-off is simply profit-taking or a sign of deeper concerns surrounding the AI trade.",
-    "tag": "good",
-    "title": "Market sell-off, US Chip export controls spark backlash, AI build-out peaks and valleys",
-    "why": ""
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/article/mohamed-el-erian-has-a-warning-for-jensen-huang-as-the-nvidia-ceo-returns-to-the-spotlight-182704642.html",
-    "plain": "",
-    "source": "Yahoo Finance",
-    "summary": "Nvidia CEO Jensen Huang has a long road ahead to repair his credibility with a lot of parties.",
+    "date": "2026-12-24",
+    "link": "https://www.thestreet.com/technology/intel-wants-nvidia-china-spot",
+    "plain": "Nvidia had trouble selling in China, and now Intel wants to take its place.",
+    "source": "TheStreet",
+    "summary": "Intel already has big buyers interested. One production figure shows how hard the job could be to fill.",
     "tag": "bad",
-    "title": "Mohamed El-Erian has a warning for Jensen Huang as the Nvidia CEO returns to the spotlight",
-    "why": ""
+    "title": "Nvidia stumbled in China; now Intel wants its spot",
+    "why": "A rival company is trying to take market share away."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html",
+    "date": "2026-12-24",
+    "link": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/",
+    "plain": "Nvidia estimates its business could grow three to four times bigger by the year 2030.",
+    "source": "Motley Fool",
+    "summary": "Nvidia's business could triple to quadruple if its projection is right.",
+    "tag": "good",
+    "title": "Here's Where Nvidia Will Be by 2030",
+    "why": "The company expects significant future business growth."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.fool.com/investing/2026/12/23/why-united-states-antimony-stock-wilted-on-wedensday/",
     "plain": "",
-    "source": "Yahoo Finance",
-    "summary": "Nvidia CEO Jensen Huang says the company's new business for regional neoclouds could become one of the biggest recurring models in the world.",
+    "source": "Motley Fool",
+    "summary": "The stock moved along with developments in the latest U.S. and China trade discussions.",
     "tag": "neutral",
-    "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
+    "title": "Why United States Antimony Stock Wilted on Wedensday",
     "why": ""
    },
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/video/why-the-tech-sell-off-may-be-nothing-more-than-profit-taking-175133327.html",
+    "date": "2026-12-24",
+    "link": "https://www.fool.com/investing/2026/12/23/spacex-just-recovered-an-entire-starship-for-the-first-time-here-s-what-i-think-it-s-worth-to-the-stock/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "The biggest payoff from reusing Starship may ultimately come from how often SpaceX can fly it.",
+    "tag": "neutral",
+    "title": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.",
+    "why": ""
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html",
+    "plain": "Nvidia's leader went on an apology tour while experts discussed fixing problems and restoring trust.",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance's Executive Editor Brian Sozzi and today's Market Hang panel discuss Nvidia (NVDA) CEO Jensen Huang's apology tour and whether it will lead to meaningful change at the company and restore investor confidence. Today's Market Hang panel includes  StockBrokers.com Director of Investor Research Jessica Inskip,  The Technology Letter Editor Tiernan Ray, Barron\u2019s Reporter Jacob Sonenshine, and Ritholtz Wealth Management Research Associate and Exhibit A Co-Founder Matt Cerminaro.",
+    "tag": "mixed",
+    "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
+    "why": "Public apologies address company problems but highlight past troubles."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
     "plain": "",
     "source": "Yahoo Finance Video",
-    "summary": "Tech stocks are back under pressure following consecutive days of gains as Washington moves to tighten AI chip export restrictions.\n\nYahoo Finance's Pras Subramanian welcomes Global X ETFs Senior Investment Strategist Seana Smith, Siebert Financial CIO Mark Malek, and Payne Capital Management President and \"Payne Points of Wealth\" podcast host Ryan Payne to \"Market Hang\" to discuss whether the latest sell-off is simply profit-taking or a sign of deeper concerns surrounding the AI trade.",
-    "tag": "good",
-    "title": "Why the Tech sell-off may be nothing more than profit-taking",
+    "summary": "Host Brian Sozzi and his panel of experts weigh in on whether ultra-low P/E ratios in chip stocks signal bargains or warning signs.\n\nToday's panel includes Jessica Inskip, StockBrokers.com Director of Investor Research; Tiernan Ray, The Technology Letter Editor; Jacob Sonenshine, Barron's Reporter; and Matt Cerminaro, Ritholtz Wealth Management Research Associate and Exhibit A co-founder.",
+    "tag": "neutral",
+    "title": "Which cheap chip stocks are winning out",
     "why": ""
    }
   ],
-  "overview": null
+  "overview": "Nvidia faces competition in China from Intel and internal questions about its leadership, while experts discuss its future growth potential."
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 2.318,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 42000.0,
-  "forward_pe": 8.508985,
+  "forward_pe": 8.471084,
   "high_52w": 243.37,
   "industry": "Semiconductors",
   "long_name": "NVIDIA Corporation",
   "low_52w": 118.25,
-  "market_cap": 3394560065536.0,
-  "pe": 14.825996,
+  "market_cap": 3379439861760.0,
+  "pe": 15.856981,
   "profit_margin": 0.62535,
   "quote_type": "EQUITY",
   "revenue": 361808003072.0,

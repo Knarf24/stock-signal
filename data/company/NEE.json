@@ -101,6 +101,13 @@
  },
  "news": [
   {
+   "date": "2026-12-23",
+   "link": "https://247wallst.com/investing/2026/12/23/nextera-energy-and-xcel-energy-both-yield-3-but-one-has-grown-its-dividend-nearly-twice-as-fast/",
+   "source": "24/7 Wall St.",
+   "summary": "Two utilities, one 3% yield, and very different paths to a bigger paycheck. One faces interest rate bets, the other wildfire lawsuits. Which risk should a retiree chasing dividend growth actually be willing to live with?",
+   "title": "NextEra Energy and Xcel Energy Both Yield 3% but One Has Grown Its Dividend Nearly Twice as Fast"
+  },
+  {
    "date": "2026-12-22",
    "link": "https://www.fool.com/investing/2026/12/22/my-3-favorite-utility-stocks-to-buy-for-2027/",
    "source": "Motley Fool",
@@ -134,95 +141,88 @@
    "source": "Motley Fool",
    "summary": "Congress could introduce new restrictions on artificial intelligence and data centers in 2027. However, not every company capitalizing on the AI boom faces the same level of risk.",
    "title": "Congress Could Slam the Brakes on the AI Boom in 2027. Here's What That Means for These 3 Stocks."
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/southern-investors-looking-closer-drawing-161045689.html",
-   "source": "Simply Wall St.",
-   "summary": "A fresh research note grouped Southern (SO) with NextEra Energy and Duke Energy as three utility stocks to watch, highlighting differing mixes of income potential and risk for investors comparing options in the sector. Southern trades at US$92.14 after a modest 8.21% 90 day share price return, while its 11.03% 1 year total shareholder return and 64.81% 5 year total shareholder return point to steadier long run compounding than the recent short term movements suggest. Scan beyond Southern and...",
-   "title": "Southern (SO) Has Investors Looking Closer, What Is Drawing The Attention?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "a88503e2b5b6",
+  "digest": "ba5263d89bc1",
   "items": [
+   {
+    "date": "2026-12-23",
+    "link": "https://247wallst.com/investing/2026/12/23/nextera-energy-and-xcel-energy-both-yield-3-but-one-has-grown-its-dividend-nearly-twice-as-fast/",
+    "plain": "NextEra Energy and another power company both offer a three percent cash reward to investors, but one has grown its payments much faster.",
+    "source": "24/7 Wall St.",
+    "summary": "Two utilities, one 3% yield, and very different paths to a bigger paycheck. One faces interest rate bets, the other wildfire lawsuits. Which risk should a retiree chasing dividend growth actually be willing to live with?",
+    "tag": "neutral",
+    "title": "NextEra Energy and Xcel Energy Both Yield 3% but One Has Grown Its Dividend Nearly Twice as Fast",
+    "why": "It compares financial rewards between different utility companies."
+   },
    {
     "date": "2026-12-22",
     "link": "https://www.fool.com/investing/2026/12/22/my-3-favorite-utility-stocks-to-buy-for-2027/",
-    "plain": "An article named NextEra Energy as one of three favorite utility stocks for the long term.",
+    "plain": "An investment writer picked NextEra Energy as one of three utility companies they believe will win over the long term.",
     "source": "Motley Fool",
     "summary": "There are different ways to play the utility space as the new year approaches; here are three that I think are long-term winners.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "My 3 Favorite Utility Stocks to Buy for 2027",
-    "why": "It is an opinion piece about stock choices, not direct business operations."
+    "why": "Positive public opinion helps attract potential business investors."
    },
    {
     "date": "2026-12-22",
     "link": "https://www.tikr.com/blog/how-many-shares-of-public-service-enterprise-aep-or-nextera-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261222-w27mqwwc",
-    "plain": "Reports showed that buying 4,820 shares of NextEra Energy, costing about $400,300, would pay $1,000 a month in dividends, which are cash rewards paid to shareholders from company profits.",
+    "plain": "It takes over four thousand shares of NextEra Energy, costing about four hundred thousand dollars total, to make one thousand dollars a month.",
     "source": "TIKR",
     "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 4,478 shares of Public Service Enterprise Group (about $332,600), 3,093 shares of American Electric Power (about $386,000) or 4,820 shares of NextEra Energy (about $400,300). All three pay out between 61% and 63% of their fiscal 2025 normalized earnings, so none of the checks looks stretched.",
     "tag": "neutral",
     "title": "How Many Shares of Public Service Enterprise, AEP or NextEra Energy Pay $1,000 a Month in Dividends?",
-    "why": "It describes existing dividend math rather than a change in business operations."
+    "why": "It only calculates the share cost for a specific cash return."
    },
    {
     "date": "2026-12-22",
     "link": "https://247wallst.com/investing/2026/12/22/five-years-of-dividends-and-a-double-digit-gain-in-2026-have-left-1000-in-dominion-energy-worth-less-than-1150/",
-    "plain": "",
+    "plain": "Dominion Energy sold parts of its business, stopped raising its cash rewards, and grew during a boom in data centers.",
     "source": "24/7 Wall St.",
     "summary": "Dominion Energy sold assets, froze its dividend, and rode a data center boom to a big 2026 rally. Yet a five-year holder is barely ahead, and a pending merger ruling could decide whether the wait finally pays off.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Five Years of Dividends and a Double-Digit Gain in 2026 Have Left $1,000 in Dominion Energy Worth Less Than $1,150",
-    "why": ""
+    "why": "This news is about Dominion Energy, not NextEra Energy."
    },
    {
     "date": "2026-12-22",
     "link": "https://www.trefis.com/stock/vst/articles/637589/what-will-decide-vistra-stock-over-the-next-six-months/2026-12-22",
-    "plain": "",
+    "plain": "Power producer Vistra saw its share price rise and signed a long-term business deal with Amazon for a nuclear plant.",
     "source": "Trefis",
     "summary": "Vistra stock closed at about $149 on Monday, about 20% higher than a month earlier but still about 10% lower than a year ago, counting dividends. The power producer has already put a range on what it expects to earn in 2027, and on Monday it announced a long-term deal with Amazon for one of its nuclear plants. Below are the events most likely to move Vistra stock over the next six months, and when you will know how each turns out.",
     "tag": "neutral",
     "title": "What Will Decide Vistra Stock Over The Next Six Months?",
-    "why": ""
+    "why": "This news is about Vistra, not NextEra Energy."
    },
    {
     "date": "2026-12-22",
     "link": "https://www.fool.com/investing/2026/12/22/congress-could-slam-the-brakes-on-the-ai-boom-in-2027-here-s-what-that-means-for-these-3-stocks/",
-    "plain": "",
+    "plain": "Lawmakers might put new limits on artificial intelligence and data centers next year, affecting companies tied to the technology boom.",
     "source": "Motley Fool",
     "summary": "Congress could introduce new restrictions on artificial intelligence and data centers in 2027. However, not every company capitalizing on the AI boom faces the same level of risk.",
     "tag": "neutral",
     "title": "Congress Could Slam the Brakes on the AI Boom in 2027. Here's What That Means for These 3 Stocks.",
-    "why": ""
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/southern-investors-looking-closer-drawing-161045689.html",
-    "plain": "A research note grouped NextEra Energy with other utility companies to watch, comparing their risks and income potentials for investors.",
-    "source": "Simply Wall St.",
-    "summary": "A fresh research note grouped Southern (SO) with NextEra Energy and Duke Energy as three utility stocks to watch, highlighting differing mixes of income potential and risk for investors comparing options in the sector. Southern trades at US$92.14 after a modest 8.21% 90 day share price return, while its 11.03% 1 year total shareholder return and 64.81% 5 year total shareholder return point to steadier long run compounding than the recent short term movements suggest. Scan beyond Southern and...",
-    "tag": "neutral",
-    "title": "Southern (SO) Has Investors Looking Closer, What Is Drawing The Attention?",
-    "why": "It compares investor options rather than reporting a direct business event."
+    "why": "It discusses general government rules without naming NextEra specifically."
    }
   ],
-  "overview": "Recent news discusses NextEra Energy's share price, dividend payouts, and how it compares to other utility companies in the energy sector."
+  "overview": "Recent news highlights NextEra Energy among utility companies that pay regular cash shares of company profits to their investors. Articles also discuss how the company compares to others in paying these rewards."
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 0.588,
   "city": "Juno Beach",
   "country": "United States",
   "employees": 17400.0,
-  "forward_pe": 18.812973,
+  "forward_pe": 19.110392,
   "high_52w": 98.75,
   "industry": "Utilities - Regulated Electric",
   "long_name": "NextEra Energy, Inc.",
   "low_52w": 74.41,
-  "market_cap": 172461490176.0,
-  "pe": 14.89674,
+  "market_cap": 175187984384.0,
+  "pe": 15.132246,
   "profit_margin": 0.40370998,
   "quote_type": "EQUITY",
   "revenue": 28824999936.0,

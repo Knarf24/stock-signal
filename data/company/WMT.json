@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/video/pfizer-six-percent-dividend-pays-222130775.html",
-   "source": " TheStreet",
-   "summary": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
-   "title": "Pfizer\u2019s Six Percent Dividend Pays Investors To Wait"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://www.thestreet.com/retail/costco-shares-big-expansion-plans-as-competition-heats-up",
-   "source": "TheStreet",
-   "summary": "The warehouse club giant has no intention of slowing down.",
-   "title": "Costco shares big expansion plans as competition heats up"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://stocktwits.com/news-articles/markets/equity/amzn-cost-wmt-tgt-in-focus-us-holiday-sales-clock-strongest-year-since-2022-mastercard-data-shows/cNdhVWsRaII",
-   "source": "Stocktwits",
-   "summary": "U.S. holiday retail spending expanded by roughly 5% to 5.7% in 2026 as digital shopping surged and tech demand offset stubborn price pressures.",
-   "title": "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://247wallst.com/investing/2026/12/22/retirees-who-put-1000-in-walmart-20-years-ago-have-watched-it-multiply-heres-how-much/",
+   "date": "2026-12-23",
+   "link": "https://247wallst.com/personal-finance/2026/12/23/shell-sell-half-her-120000-of-walmart-stock-on-december-31-and-the-other-half-on-january-4-those-few-days-will-cut-a-71-year-olds-federal-tax-by-about-5600/",
    "source": "24/7 Wall St.",
-   "summary": "Walmart rewarded patient shareholders for two decades, but its recent run owes less to groceries than to a bet on digital profits. At today's price, can the next 20 years deliver anything close?",
-   "title": "Retirees Who Put $1,000 in Walmart 20 Years Ago Have Watched It Multiply. Here\u2019s How Much"
+   "summary": "A widowed retiree holds decades of Walmart stock and fears a big IRS bill. Two hidden traps, one tied to her Social Security and one to Medicare, wait for her if she sells in a single day, and a holiday weekend changes everything.",
+   "title": "She\u2019ll Sell Half Her $120,000 of Walmart Stock on December 31 and the Other Half on January 4. Those Few Days Will Cut a 71-Year-Old\u2019s Federal Tax by About $5,600"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-stocks-ai-marketing-141116513.html",
-   "source": "Simply Wall St.",
-   "summary": "Procter & Gamble recently reported steady organic sales growth, ongoing use of AI driven marketing tools like Brand OS, and continued dividend increases, reinforcing its focus on brand strength, productivity and long term shareholder returns. The combination of AI enabled advertising experiments with retailers such as Walmart and a multi decade record of dividend growth highlights how Procter & Gamble is trying to balance digital reinvention with the stability of a mature consumer products...",
-   "title": "What Procter & Gamble Stock's AI Marketing Push Means For Shareholders"
+   "date": "2026-12-23",
+   "link": "https://www.fool.com/investing/2026/12/23/is-walmart-wmt-stock-a-buy-before-2027/",
+   "source": "Motley Fool",
+   "summary": "Walmart is huge, but its business is growing -- on multiple fronts.",
+   "title": "Is Walmart (WMT) Stock a Buy Before 2027?"
   },
   {
-   "date": "2026-12-22",
-   "link": "https://www.thestreet.com/retail/walmart-using-stores-to-fulfill-online-delivery-orders-take-business-from-amazon",
-   "source": "TheStreet",
-   "summary": "The company is upping its delivery game in a serious way.",
-   "title": "Walmart makes big change to take business from Amazon"
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/christmas-toy-prices-jump-8-170913843.html",
+   "source": "GuruFocus.com",
+   "summary": "A decades-long pricing trend is undergoing a dramatic reversal.",
+   "title": "Christmas Toy Prices Jump 8.7%, but There's a Bigger Twist"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://www.trefis.com/stock/ebay/articles/637882/can-ebay-stock-bounce-back-40-from-here/2026-12-23",
+   "source": "Trefis",
+   "summary": "eBay stock closed at about $101 on Tuesday, December 22, about 14% below its highest close of the past month. When a stock you know falls that fast, it's tempting to buy before it bounces. So how much have eBay shares recovered after drops like this, and does today's business support the same.",
+   "title": "Can eBay Stock Bounce Back 40% From Here?"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://www.trefis.com/stock/wmt/articles/637959/should-one-number-scare-you-about-walmart-stock/2026-12-23",
+   "source": "Trefis",
+   "summary": "The number that should worry a Walmart holder is its free cash flow, the cash left after the company pays for its stores, warehouses and technology. Over the twelve months to October it came to about $13 billion, down from $17 billion two years earlier, even though profit rose. That matters because the share price likely assumes a business that keeps getting stronger.",
+   "title": "Should One Number Scare You About Walmart Stock?"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-vs-amazon-retail-stock-152400815.html",
+   "source": "Zacks",
+   "summary": "WMT and AMZN are battling for retail dominance through digital expansion, advertising and memberships. Which stock offers better value for 2027?",
+   "title": "Walmart vs. Amazon: Which Retail Stock Offers Better Value for 2027?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "74bb08777fb8",
+  "digest": "b305447271bd",
   "items": [
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/video/pfizer-six-percent-dividend-pays-222130775.html",
-    "plain": "",
-    "source": " TheStreet",
-    "summary": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
-    "tag": "neutral",
-    "title": "Pfizer\u2019s Six Percent Dividend Pays Investors To Wait",
-    "why": ""
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://www.thestreet.com/retail/costco-shares-big-expansion-plans-as-competition-heats-up",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "The warehouse club giant has no intention of slowing down.",
-    "tag": "neutral",
-    "title": "Costco shares big expansion plans as competition heats up",
-    "why": ""
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://stocktwits.com/news-articles/markets/equity/amzn-cost-wmt-tgt-in-focus-us-holiday-sales-clock-strongest-year-since-2022-mastercard-data-shows/cNdhVWsRaII",
-    "plain": "Holiday spending in the United States grew by about five percent, with strong digital shopping and tech demand.",
-    "source": "Stocktwits",
-    "summary": "U.S. holiday retail spending expanded by roughly 5% to 5.7% in 2026 as digital shopping surged and tech demand offset stubborn price pressures.",
-    "tag": "good",
-    "title": "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows",
-    "why": "More spending means higher sales for the business."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://247wallst.com/investing/2026/12/22/retirees-who-put-1000-in-walmart-20-years-ago-have-watched-it-multiply-heres-how-much/",
-    "plain": "",
+    "date": "2026-12-23",
+    "link": "https://247wallst.com/personal-finance/2026/12/23/shell-sell-half-her-120000-of-walmart-stock-on-december-31-and-the-other-half-on-january-4-those-few-days-will-cut-a-71-year-olds-federal-tax-by-about-5600/",
+    "plain": "A retired woman is selling her Walmart stock over two days to lower her taxes.",
     "source": "24/7 Wall St.",
-    "summary": "Walmart rewarded patient shareholders for two decades, but its recent run owes less to groceries than to a bet on digital profits. At today's price, can the next 20 years deliver anything close?",
+    "summary": "A widowed retiree holds decades of Walmart stock and fears a big IRS bill. Two hidden traps, one tied to her Social Security and one to Medicare, wait for her if she sells in a single day, and a holiday weekend changes everything.",
     "tag": "neutral",
-    "title": "Retirees Who Put $1,000 in Walmart 20 Years Ago Have Watched It Multiply. Here\u2019s How Much",
-    "why": ""
+    "title": "She\u2019ll Sell Half Her $120,000 of Walmart Stock on December 31 and the Other Half on January 4. Those Few Days Will Cut a 71-Year-Old\u2019s Federal Tax by About $5,600",
+    "why": "This is a personal tax decision by an individual."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-stocks-ai-marketing-141116513.html",
-    "plain": "Procter and Gamble is using artificial intelligence marketing tools with retailers like Walmart.",
-    "source": "Simply Wall St.",
-    "summary": "Procter & Gamble recently reported steady organic sales growth, ongoing use of AI driven marketing tools like Brand OS, and continued dividend increases, reinforcing its focus on brand strength, productivity and long term shareholder returns. The combination of AI enabled advertising experiments with retailers such as Walmart and a multi decade record of dividend growth highlights how Procter & Gamble is trying to balance digital reinvention with the stability of a mature consumer products...",
+    "date": "2026-12-23",
+    "link": "https://www.fool.com/investing/2026/12/23/is-walmart-wmt-stock-a-buy-before-2027/",
+    "plain": "Walmart is very large and its business keeps growing in several areas.",
+    "source": "Motley Fool",
+    "summary": "Walmart is huge, but its business is growing -- on multiple fronts.",
     "tag": "good",
-    "title": "What Procter & Gamble Stock's AI Marketing Push Means For Shareholders",
-    "why": "New marketing tools can help boost sales."
+    "title": "Is Walmart (WMT) Stock a Buy Before 2027?",
+    "why": "Growth across multiple areas helps expand the business."
    },
    {
-    "date": "2026-12-22",
-    "link": "https://www.thestreet.com/retail/walmart-using-stores-to-fulfill-online-delivery-orders-take-business-from-amazon",
-    "plain": "Walmart is making a big change to improve its delivery service and compete directly with Amazon.",
-    "source": "TheStreet",
-    "summary": "The company is upping its delivery game in a serious way.",
-    "tag": "good",
-    "title": "Walmart makes big change to take business from Amazon",
-    "why": "Better delivery can attract more shoppers."
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/christmas-toy-prices-jump-8-170913843.html",
+    "plain": "Christmas toy prices went up by nearly nine percent, and a long pricing trend is changing.",
+    "source": "GuruFocus.com",
+    "summary": "A decades-long pricing trend is undergoing a dramatic reversal.",
+    "tag": "neutral",
+    "title": "Christmas Toy Prices Jump 8.7%, but There's a Bigger Twist",
+    "why": "Price changes affect shoppers, but the direct impact on Walmart is not stated."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://www.trefis.com/stock/ebay/articles/637882/can-ebay-stock-bounce-back-40-from-here/2026-12-23",
+    "plain": "This news is about eBay, a different company, and its recent stock price drop.",
+    "source": "Trefis",
+    "summary": "eBay stock closed at about $101 on Tuesday, December 22, about 14% below its highest close of the past month. When a stock you know falls that fast, it's tempting to buy before it bounces. So how much have eBay shares recovered after drops like this, and does today's business support the same.",
+    "tag": "neutral",
+    "title": "Can eBay Stock Bounce Back 40% From Here?",
+    "why": "The headline and text discuss eBay instead of Walmart."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://www.trefis.com/stock/wmt/articles/637959/should-one-number-scare-you-about-walmart-stock/2026-12-23",
+    "plain": "Walmart's cash left over after paying for stores and technology dropped to thirteen billion dollars.",
+    "source": "Trefis",
+    "summary": "The number that should worry a Walmart holder is its free cash flow, the cash left after the company pays for its stores, warehouses and technology. Over the twelve months to October it came to about $13 billion, down from $17 billion two years earlier, even though profit rose. That matters because the share price likely assumes a business that keeps getting stronger.",
+    "tag": "bad",
+    "title": "Should One Number Scare You About Walmart Stock?",
+    "why": "Lower cash left over can worry people about future strength."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-vs-amazon-retail-stock-152400815.html",
+    "plain": "Walmart and Amazon are competing hard through online shopping, ads, and memberships.",
+    "source": "Zacks",
+    "summary": "WMT and AMZN are battling for retail dominance through digital expansion, advertising and memberships. Which stock offers better value for 2027?",
+    "tag": "mixed",
+    "title": "Walmart vs. Amazon: Which Retail Stock Offers Better Value for 2027?",
+    "why": "Competition brings growth but also fights for customers."
    }
   ],
-  "overview": "Walmart had a strong holiday season and is speeding up deliveries to compete with Amazon. It is also teaming up with Procter and Gamble to use artificial intelligence in marketing."
+  "overview": "Walmart is growing its business on multiple fronts while facing shifting toy prices and debates over cash left after expenses."
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 0.508,
   "city": "Bentonville",
   "country": "United States",
   "employees": 2100000.0,
-  "forward_pe": 37.70439,
+  "forward_pe": 38.228146,
   "high_52w": 135.16,
   "industry": "Discount Stores",
   "long_name": "Walmart Inc.",
   "low_52w": 102.15,
-  "market_cap": 963361112064.0,
-  "pe": 46.258556,
+  "market_cap": 976743301120.0,
+  "pe": 46.90114,
   "profit_margin": 0.02802,
   "quote_type": "EQUITY",
   "revenue": 745178988544.0,

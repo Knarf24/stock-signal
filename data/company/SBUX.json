@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-22",
-   "link": "https://www.nrn.com/quick-service/church-s-texas-chicken-names-former-starbucks-executive-as-cfo",
-   "source": "Nation's Restaurant News",
-   "summary": "Marc Munson joins the chicken chain as it targets more international growth.",
-   "title": "Church\u2019s Texas Chicken names former Starbucks executive as CFO"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://www.customerexperiencedive.com/news/5-companies-using-cx-fuel-their-turnarounds/886447/",
-   "source": "CX Dive",
-   "summary": "From the financial strength of Starbucks and Target to the early signs of success for Kohl\u2019s and Macy\u2019s, recent turnaround efforts provide a blueprint of how CX can be put to work.",
-   "title": "How 5 companies are using CX to fuel their turnarounds"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://www.thestreet.com/restaurants/macys-gong-cha-starbucks-partnership",
+   "date": "2026-12-23",
+   "link": "https://www.thestreet.com/restaurants/starbucks-christmas-eve-gift-card-shopping-2026",
    "source": "TheStreet",
-   "summary": "The company is jumping on a growing trend that could give customers a new reason to visit.",
-   "title": "Macy's brings a surprising new partner to its stores"
+   "summary": "The coffee giant expects millions of shoppers to turn to a familiar last-minute gift as it celebrates a milestone 25 years in the making.",
+   "title": "Starbucks reveals a major holiday shopping trend ahead of Christmas Eve"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://www.restaurantdive.com/news/churchs-texas-chicken-hires-marc-munson-cfo/886449/",
-   "source": "Restaurant Dive",
-   "summary": "Marc Munson, who spent nearly 20 years at the coffee chain, will guide the chain\u2019s financial strategy, business planning and investment as it returns to growth mode.",
-   "title": "Church\u2019s Texas Chicken hires Starbucks vet as CFO"
-  },
-  {
-   "date": "2026-12-21",
-   "link": "https://247wallst.com/investing/2026/12/21/this-dividend-king-giant-struggled-in-2026-now-it-looks-poised-to-outperform-in-2027/",
+   "date": "2026-12-23",
+   "link": "https://247wallst.com/investing/2026/12/23/luckin-coffee-is-awful-no-us-challenge-for-starbucks/",
    "source": "24/7 Wall St.",
-   "summary": "McDonald's spent 2026 watching the market pull ahead, and a slump in U.S. guest counts did most of the damage. A September turnaround and a national value push hint at a comeback, but one swing factor could still undo it.",
-   "title": "This Dividend King Giant Struggled in 2026: Now It Looks Poised to Outperform in 2027"
+   "summary": "With 37,000 stores in China, Luckin Coffee just landed in New York with big ambitions. Two visits revealed what the app-first chain gets wrong, and why Starbucks may be quietly strengthening the very thing Luckin ignores.",
+   "title": "Luckin Coffee Is Awful, No US Challenge For Starbucks"
   },
   {
-   "date": "2026-12-21",
-   "link": "https://www.restaurantdive.com/news/restaurant-merchandise-building-customer-loyalty/876871/",
-   "source": "Restaurant Dive",
-   "summary": "From McDonald\u2019s to Burger King and Wendy\u2019s, chains are turning to non-food items to drive traffic and enhance the guest experience.",
-   "title": "Merch madness: Why restaurants are hawking hats, cups and toys to build loyalty"
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/dutch-bros-matcha-reset-strengthen-143600980.html",
+   "source": "Zacks",
+   "summary": "BROS is betting on a revamped matcha offering to turn strong initial customer interest into repeat purchases and drive sales growth in 2027.",
+   "title": "Can Dutch Bros' Matcha Reset Strengthen Same-Shop Sales in 2027?"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-quarter-pounder-innovation-drive-143200751.html",
+   "source": "Zacks",
+   "summary": "MCD eyes Quarter Pounder innovation across more markets in 2027, building on Australia's strong product performance to unlock additional sales.",
+   "title": "Can McDonald's Quarter Pounder Innovation Drive More Sales in 2027?"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://www.trefis.com/stock/sbux/articles/637927/which-dates-could-move-starbucks-stock-most/2026-12-23",
+   "source": "Trefis",
+   "summary": "Starbucks shares returned about 21% with dividends over the past year, against about 8% for the S&P 500. At about 47 times the past year's earnings, what the shares really cost is a bet that management keeps its word. In October it said it expects a wider profit margin in fiscal 2027 even as revenue slips. Below are the events most likely to move the stock.",
+   "title": "Which Dates Could Move Starbucks Stock Most?"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-priced-remodel-growth-051054007.html",
+   "source": "Simply Wall St.",
+   "summary": "Starbucks has enjoyed a strong share price run, and with the coffee chain leaning into a refreshed store footprint and new product pipeline, the real question for you is whether the current tag on the stock lines up with the cash it can produce over time. The stock has returned 27.9% over the past year, which puts more weight on whether that move matches the strength and durability of Starbucks' future cash flows. The \"Back to Starbucks\" store refresh, smaller-format caf\u00e9s, and pricing...",
+   "title": "Is Starbucks (SBUX) Priced For Its Remodel And Growth Plan?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "b688a1d85c2a",
+  "digest": "c5a6cf2310de",
   "items": [
    {
-    "date": "2026-12-22",
-    "link": "https://www.nrn.com/quick-service/church-s-texas-chicken-names-former-starbucks-executive-as-cfo",
-    "plain": "A long-time Starbucks executive left to become the financial officer at Church's Texas Chicken.",
-    "source": "Nation's Restaurant News",
-    "summary": "Marc Munson joins the chicken chain as it targets more international growth.",
-    "tag": "neutral",
-    "title": "Church\u2019s Texas Chicken names former Starbucks executive as CFO",
-    "why": "Losing an experienced executive does not directly change day-to-day operations."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://www.customerexperiencedive.com/news/5-companies-using-cx-fuel-their-turnarounds/886447/",
-    "plain": "Reports noted that Starbucks uses strong customer service to help fuel its business turnaround.",
-    "source": "CX Dive",
-    "summary": "From the financial strength of Starbucks and Target to the early signs of success for Kohl\u2019s and Macy\u2019s, recent turnaround efforts provide a blueprint of how CX can be put to work.",
-    "tag": "good",
-    "title": "How 5 companies are using CX to fuel their turnarounds",
-    "why": "Shows the company has strong financial health and good customer service."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://www.thestreet.com/restaurants/macys-gong-cha-starbucks-partnership",
-    "plain": "Macy's is bringing in a new partner to its stores to give customers a new reason to visit.",
+    "date": "2026-12-23",
+    "link": "https://www.thestreet.com/restaurants/starbucks-christmas-eve-gift-card-shopping-2026",
+    "plain": "Starbucks expects millions of shoppers to buy last-minute gift cards as it celebrates twenty five years of the gift card.",
     "source": "TheStreet",
-    "summary": "The company is jumping on a growing trend that could give customers a new reason to visit.",
-    "tag": "neutral",
-    "title": "Macy's brings a surprising new partner to its stores",
-    "why": "This news is about Macy's, not Starbucks."
+    "summary": "The coffee giant expects millions of shoppers to turn to a familiar last-minute gift as it celebrates a milestone 25 years in the making.",
+    "tag": "good",
+    "title": "Starbucks reveals a major holiday shopping trend ahead of Christmas Eve",
+    "why": "Gift cards bring in money before customers buy items."
    },
    {
-    "date": "2026-12-21",
-    "link": "https://www.restaurantdive.com/news/churchs-texas-chicken-hires-marc-munson-cfo/886449/",
-    "plain": "Marc Munson, who worked at Starbucks for nearly 20 years, was hired by Church's Texas Chicken.",
-    "source": "Restaurant Dive",
-    "summary": "Marc Munson, who spent nearly 20 years at the coffee chain, will guide the chain\u2019s financial strategy, business planning and investment as it returns to growth mode.",
-    "tag": "neutral",
-    "title": "Church\u2019s Texas Chicken hires Starbucks vet as CFO",
-    "why": "Staff changes at another company do not impact Starbucks business."
-   },
-   {
-    "date": "2026-12-21",
-    "link": "https://247wallst.com/investing/2026/12/21/this-dividend-king-giant-struggled-in-2026-now-it-looks-poised-to-outperform-in-2027/",
-    "plain": "McDonald's faced struggles in the market and a drop in U.S. customer visits during the year.",
+    "date": "2026-12-23",
+    "link": "https://247wallst.com/investing/2026/12/23/luckin-coffee-is-awful-no-us-challenge-for-starbucks/",
+    "plain": "A rival coffee chain from China opened in New York, but early reviews point out flaws that may protect Starbucks.",
     "source": "24/7 Wall St.",
-    "summary": "McDonald's spent 2026 watching the market pull ahead, and a slump in U.S. guest counts did most of the damage. A September turnaround and a national value push hint at a comeback, but one swing factor could still undo it.",
-    "tag": "neutral",
-    "title": "This Dividend King Giant Struggled in 2026: Now It Looks Poised to Outperform in 2027",
-    "why": "This article discusses McDonald's, not Starbucks."
+    "summary": "With 37,000 stores in China, Luckin Coffee just landed in New York with big ambitions. Two visits revealed what the app-first chain gets wrong, and why Starbucks may be quietly strengthening the very thing Luckin ignores.",
+    "tag": "good",
+    "title": "Luckin Coffee Is Awful, No US Challenge For Starbucks",
+    "why": "Weak competition helps Starbucks keep its customer base."
    },
    {
-    "date": "2026-12-21",
-    "link": "https://www.restaurantdive.com/news/restaurant-merchandise-building-customer-loyalty/876871/",
-    "plain": "Restaurants are selling items like hats, cups, and toys to help build customer loyalty.",
-    "source": "Restaurant Dive",
-    "summary": "From McDonald\u2019s to Burger King and Wendy\u2019s, chains are turning to non-food items to drive traffic and enhance the guest experience.",
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/dutch-bros-matcha-reset-strengthen-143600980.html",
+    "plain": "Rival Dutch Bros is changing its matcha drinks to try to get customers to return more often.",
+    "source": "Zacks",
+    "summary": "BROS is betting on a revamped matcha offering to turn strong initial customer interest into repeat purchases and drive sales growth in 2027.",
     "tag": "neutral",
-    "title": "Merch madness: Why restaurants are hawking hats, cups and toys to build loyalty",
-    "why": "Mentions industry trends for other chains without affecting Starbucks directly."
+    "title": "Can Dutch Bros' Matcha Reset Strengthen Same-Shop Sales in 2027?",
+    "why": "This is news about a competitor, not Starbucks directly."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-quarter-pounder-innovation-drive-143200751.html",
+    "plain": "McDonalds plans to sell more new Quarter Pounders in more places after a successful run in Australia.",
+    "source": "Zacks",
+    "summary": "MCD eyes Quarter Pounder innovation across more markets in 2027, building on Australia's strong product performance to unlock additional sales.",
+    "tag": "neutral",
+    "title": "Can McDonald's Quarter Pounder Innovation Drive More Sales in 2027?",
+    "why": "This is about a competitor updating food items."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://www.trefis.com/stock/sbux/articles/637927/which-dates-could-move-starbucks-stock-most/2026-12-23",
+    "plain": "Starbucks stock rose over the past year, and leaders expect a higher profit margin next year even if sales drop.",
+    "source": "Trefis",
+    "summary": "Starbucks shares returned about 21% with dividends over the past year, against about 8% for the S&P 500. At about 47 times the past year's earnings, what the shares really cost is a bet that management keeps its word. In October it said it expects a wider profit margin in fiscal 2027 even as revenue slips. Below are the events most likely to move the stock.",
+    "tag": "good",
+    "title": "Which Dates Could Move Starbucks Stock Most?",
+    "why": "Higher profit margins mean keeping more money from sales."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-priced-remodel-growth-051054007.html",
+    "plain": "Starbucks is updating its stores and adding new products while its stock price has gone up over the past year.",
+    "source": "Simply Wall St.",
+    "summary": "Starbucks has enjoyed a strong share price run, and with the coffee chain leaning into a refreshed store footprint and new product pipeline, the real question for you is whether the current tag on the stock lines up with the cash it can produce over time. The stock has returned 27.9% over the past year, which puts more weight on whether that move matches the strength and durability of Starbucks' future cash flows. The \"Back to Starbucks\" store refresh, smaller-format caf\u00e9s, and pricing...",
+    "tag": "good",
+    "title": "Is Starbucks (SBUX) Priced For Its Remodel And Growth Plan?",
+    "why": "New products and refreshed stores can attract more buyers."
    }
   ],
-  "overview": "Recent news highlights Starbucks leaders moving to other companies and highlights the coffee chain's strong financial health used as an example for business turnarounds."
+  "overview": "Recent news highlights Starbucks hitting a gift card milestone, facing overseas rivals, planning store updates, and focusing on profit margins."
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 0.981,
   "city": "Seattle",
   "country": "United States",
   "employees": 306000.0,
-  "forward_pe": 27.754227,
+  "forward_pe": 28.280119,
   "high_52w": 112.12,
   "industry": "Restaurants",
   "long_name": "Starbucks Corporation",
   "low_52w": 83.02,
-  "market_cap": 117931941888.0,
-  "pe": 45.769913,
+  "market_cap": 120166539264.0,
+  "pe": 46.63717,
   "profit_margin": 0.06665,
   "quote_type": "EQUITY",
   "revenue": 37910601728.0,

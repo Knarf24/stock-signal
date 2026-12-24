@@ -101,128 +101,128 @@
  },
  "news": [
   {
+   "date": "2026-12-23",
+   "link": "https://247wallst.com/personal-finance/2026/12/23/two-retirees-each-collect-6000-a-month-in-dividends-one-owes-the-irs-about-10000-a-year-the-other-owes-nothing-because-hers-come-out-of-a-roth/",
+   "source": "24/7 Wall St.",
+   "summary": "Two 66-year-old retirees pull identical dividend income and identical Social Security checks, yet only one of them sees her benefits get taxed. The culprit is a hidden formula, and it quietly reshapes the whole retirement plan.",
+   "title": "Two Retirees Each Collect $6,000 a Month in Dividends. One Owes the IRS About $10,000 a Year. The Other Owes Nothing, Because Hers Come Out of a Roth"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://www.trefis.com/stock/xom/articles/637899/are-you-overpaying-for-exxonmobil-stock-versus-its-rivals/2026-12-23",
+   "source": "Trefis",
+   "summary": "ExxonMobil stock has slipped since its late-October high, yet among six oil and fuel companies it still costs the most for its earnings. On sales growth and profit margin, though, Exxon sits in the bottom half of that group. So what are you getting for the extra money.",
+   "title": "Are You Overpaying For ExxonMobil Stock Versus Its Rivals?"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://247wallst.com/investing/2026/12/23/vix-today-what-wall-streets-fear-gauge-is-telling-investors-today/",
+   "source": "24/7 Wall St.",
+   "summary": "Fear drained out of the market in a matter of days, but a hot inflation print, a Fed statement at 2 p.m., and a shaky chip giant could change that fast. Why does a calm VIX deserve suspicion right now?",
+   "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://247wallst.com/investing/2026/12/23/we-told-you-to-sell-exxon-the-stock-kept-climbing-buy-sell-or-hold-now/",
+   "source": "24/7 Wall St.",
+   "summary": "Our Sell call on Exxon ran into a Strait of Hormuz shock that nobody priced in, and the stock rewarded everyone who ignored us. Now crude is sliding and analysts are trimming forecasts, so what should investors do next?",
+   "title": "We Told You to Sell Exxon. The Stock Kept Climbing. Buy, Sell or Hold Now?"
+  },
+  {
+   "date": "2026-12-23",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-corporation-xom-attracting-130005753.html",
+   "source": "Zacks",
+   "summary": "Recently, Zacks.com users have been paying close attention to Exxon (XOM). This makes it worthwhile to examine what the stock has in store.",
+   "title": "ExxonMobil Holdings Corporation (XOM) is Attracting Investor Attention: Here is What You Should Know"
+  },
+  {
    "date": "2026-12-22",
    "link": "https://finance.yahoo.com/energy/articles/investors-reacting-exxonmobil-stock-papua-200805106.html",
    "source": "Simply Wall St.",
    "summary": "ExxonMobil approved the Papua LNG project in Papua New Guinea, adding about 6 million tonnes per year of LNG capacity from 2031 through three trains tied into existing PNG LNG facilities. The final investment decision deepens ExxonMobil\u2019s role as operator and largest equity holder in Papua LNG, linking long-life gas output to a period of currently elevated crude prices and tight LNG supply chains. We will look at how ExxonMobil\u2019s investment narrative is shaped by the Papua LNG decision and...",
    "title": "How Investors Are Reacting To ExxonMobil Stock Papua LNG Approval"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://247wallst.com/investing/etf/2026/12/22/your-2026-rmd-is-due-dec-31-and-missing-it-costs-25-these-2-etfs-are-where-the-money-goes-after-it-lands/",
-   "source": "24/7 Wall St.",
-   "summary": "The IRS forces your retirement money out of the account by year-end, but it never says where it has to go. Two very different funds can give that cash a job, and a missed deadline can cost you far more than you think.",
-   "title": "Your 2026 RMD Is Due Dec. 31 and Missing It Costs 25%. These 2 ETFs Are Where the Money Goes After It Lands"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/energy/articles/goldman-sachs-sees-oil-prices-163303775.html",
-   "source": "GuruFocus.com",
-   "summary": "Fresh supply data could complicate Wall Street's 2027 forecasts.",
-   "title": "Goldman Sachs Sees Oil Prices Defying Wall Street"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/energy/articles/exxonmobils-papua-lng-project-boost-154800643.html",
-   "source": "Zacks",
-   "summary": "XOM advances its LNG expansion with a final investment decision on Papua LNG, with the project expected to add a new global supply source in 2031.",
-   "title": "Will ExxonMobil's Papua LNG Project Boost Its Long-Term LNG Growth?"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://www.trefis.com/stock/xom/articles/631687/where-does-your-gas-money-go/2026-12-22",
-   "source": "Trefis",
-   "summary": "Most of your gas money buys crude oil. A gallon of regular gas averaged $3.82 in November 2026, and about $2.13 of that was crude. The rest paid for the refinery, the pipeline, the gas station and taxes.",
-   "title": "Where Does Your Gas Money Go?"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/energy/articles/high-oil-prices-persist-bps-143400395.html",
-   "source": "Zacks",
-   "summary": "With WTI crude above $80 a barrel, BP's upstream outlook draws support from high oil prices and major discoveries. Can its shares gain momentum?",
-   "title": "High Oil Prices Persist: Will BP's Energy Business Gain?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c8b1b903fc8b",
+  "digest": "f908b3d243c8",
   "items": [
+   {
+    "date": "2026-12-23",
+    "link": "https://247wallst.com/personal-finance/2026/12/23/two-retirees-each-collect-6000-a-month-in-dividends-one-owes-the-irs-about-10000-a-year-the-other-owes-nothing-because-hers-come-out-of-a-roth/",
+    "plain": "Retirees earn money from stocks through dividends, which are regular cash payments companies share with their owners.",
+    "source": "24/7 Wall St.",
+    "summary": "Two 66-year-old retirees pull identical dividend income and identical Social Security checks, yet only one of them sees her benefits get taxed. The culprit is a hidden formula, and it quietly reshapes the whole retirement plan.",
+    "tag": "neutral",
+    "title": "Two Retirees Each Collect $6,000 a Month in Dividends. One Owes the IRS About $10,000 a Year. The Other Owes Nothing, Because Hers Come Out of a Roth",
+    "why": "This article discusses personal retirement taxes rather than the company's business."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://www.trefis.com/stock/xom/articles/637899/are-you-overpaying-for-exxonmobil-stock-versus-its-rivals/2026-12-23",
+    "plain": "Exxon's stock price dropped from its peak, but it still costs more than most of its rival oil companies.",
+    "source": "Trefis",
+    "summary": "ExxonMobil stock has slipped since its late-October high, yet among six oil and fuel companies it still costs the most for its earnings. On sales growth and profit margin, though, Exxon sits in the bottom half of that group. So what are you getting for the extra money.",
+    "tag": "neutral",
+    "title": "Are You Overpaying For ExxonMobil Stock Versus Its Rivals?",
+    "why": "Stock prices and market valuations do not directly change day-to-day operations."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://247wallst.com/investing/2026/12/23/vix-today-what-wall-streets-fear-gauge-is-telling-investors-today/",
+    "plain": "The stock market is calm, but new inflation reports and economic events could change market conditions quickly.",
+    "source": "24/7 Wall St.",
+    "summary": "Fear drained out of the market in a matter of days, but a hot inflation print, a Fed statement at 2 p.m., and a shaky chip giant could change that fast. Why does a calm VIX deserve suspicion right now?",
+    "tag": "neutral",
+    "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
+    "why": "This general market overview does not involve Exxon's business operations."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://247wallst.com/investing/2026/12/23/we-told-you-to-sell-exxon-the-stock-kept-climbing-buy-sell-or-hold-now/",
+    "plain": "Analysts discuss whether to buy or sell Exxon stock as oil prices slide and profit forecasts decrease.",
+    "source": "24/7 Wall St.",
+    "summary": "Our Sell call on Exxon ran into a Strait of Hormuz shock that nobody priced in, and the stock rewarded everyone who ignored us. Now crude is sliding and analysts are trimming forecasts, so what should investors do next?",
+    "tag": "neutral",
+    "title": "We Told You to Sell Exxon. The Stock Kept Climbing. Buy, Sell or Hold Now?",
+    "why": "Financial opinions about stock trading do not affect the underlying business."
+   },
+   {
+    "date": "2026-12-23",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-corporation-xom-attracting-130005753.html",
+    "plain": "More online users are looking at Exxon stock information recently, prompting a review of its future outlook.",
+    "source": "Zacks",
+    "summary": "Recently, Zacks.com users have been paying close attention to Exxon (XOM). This makes it worthwhile to examine what the stock has in store.",
+    "tag": "neutral",
+    "title": "ExxonMobil Holdings Corporation (XOM) is Attracting Investor Attention: Here is What You Should Know",
+    "why": "Online attention from users does not change the company's actual business."
+   },
    {
     "date": "2026-12-22",
     "link": "https://finance.yahoo.com/energy/articles/investors-reacting-exxonmobil-stock-papua-200805106.html",
-    "plain": "ExxonMobil approved the Papua LNG project to produce more gas starting in 2031.",
+    "plain": "Exxon approved a large natural gas project in Papua New Guinea to boost future fuel supplies.",
     "source": "Simply Wall St.",
     "summary": "ExxonMobil approved the Papua LNG project in Papua New Guinea, adding about 6 million tonnes per year of LNG capacity from 2031 through three trains tied into existing PNG LNG facilities. The final investment decision deepens ExxonMobil\u2019s role as operator and largest equity holder in Papua LNG, linking long-life gas output to a period of currently elevated crude prices and tight LNG supply chains. We will look at how ExxonMobil\u2019s investment narrative is shaped by the Papua LNG decision and...",
     "tag": "good",
     "title": "How Investors Are Reacting To ExxonMobil Stock Papua LNG Approval",
-    "why": "It expands future energy production and strengthens the company's role."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://247wallst.com/investing/etf/2026/12/22/your-2026-rmd-is-due-dec-31-and-missing-it-costs-25-these-2-etfs-are-where-the-money-goes-after-it-lands/",
-    "plain": "Retirement account rules require withdrawing money by December 31, or facing a penalty.",
-    "source": "24/7 Wall St.",
-    "summary": "The IRS forces your retirement money out of the account by year-end, but it never says where it has to go. Two very different funds can give that cash a job, and a missed deadline can cost you far more than you think.",
-    "tag": "neutral",
-    "title": "Your 2026 RMD Is Due Dec. 31 and Missing It Costs 25%. These 2 ETFs Are Where the Money Goes After It Lands",
-    "why": "This is a general tax rule not specific to ExxonMobil."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/energy/articles/goldman-sachs-sees-oil-prices-163303775.html",
-    "plain": "Goldman Sachs noted that new supply data might change future oil price predictions.",
-    "source": "GuruFocus.com",
-    "summary": "Fresh supply data could complicate Wall Street's 2027 forecasts.",
-    "tag": "neutral",
-    "title": "Goldman Sachs Sees Oil Prices Defying Wall Street",
-    "why": "It discusses general market forecasts rather than specific company actions."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/energy/articles/exxonmobils-papua-lng-project-boost-154800643.html",
-    "plain": "ExxonMobil moved forward with the Papua LNG project, adding a new global supply source in 2031.",
-    "source": "Zacks",
-    "summary": "XOM advances its LNG expansion with a final investment decision on Papua LNG, with the project expected to add a new global supply source in 2031.",
-    "tag": "good",
-    "title": "Will ExxonMobil's Papua LNG Project Boost Its Long-Term LNG Growth?",
-    "why": "It grows the company's liquefied natural gas operations."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://www.trefis.com/stock/xom/articles/631687/where-does-your-gas-money-go/2026-12-22",
-    "plain": "Most of the cost of a gallon of gas goes toward buying crude oil.",
-    "source": "Trefis",
-    "summary": "Most of your gas money buys crude oil. A gallon of regular gas averaged $3.82 in November 2026, and about $2.13 of that was crude. The rest paid for the refinery, the pipeline, the gas station and taxes.",
-    "tag": "neutral",
-    "title": "Where Does Your Gas Money Go?",
-    "why": "It explains general gas pricing rather than ExxonMobil's business."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/energy/articles/high-oil-prices-persist-bps-143400395.html",
-    "plain": "High oil prices above eighty dollars a barrel are supporting BP's energy business.",
-    "source": "Zacks",
-    "summary": "With WTI crude above $80 a barrel, BP's upstream outlook draws support from high oil prices and major discoveries. Can its shares gain momentum?",
-    "tag": "neutral",
-    "title": "High Oil Prices Persist: Will BP's Energy Business Gain?",
-    "why": "This headline focuses on a competitor, BP, rather than ExxonMobil."
+    "why": "Expanding energy projects and production helps grow the company's future business."
    }
   ],
-  "overview": "ExxonMobil approved a major gas project in Papua New Guinea to expand its future energy supply, while analysts discussed general oil market trends and gas prices."
+  "overview": "Recent news focuses on Exxon's stock price and market valuation, alongside the approval of a major gas project in Papua New Guinea."
  },
- "news_fetched": "2026-12-23",
+ "news_fetched": "2026-12-24",
  "profile": {
   "beta": 0.193,
   "city": "Spring",
   "country": "United States",
   "employees": 57900.0,
-  "forward_pe": 12.797506,
+  "forward_pe": 13.066754,
   "high_52w": 188.5,
   "industry": "Oil & Gas Integrated",
   "long_name": "ExxonMobil Holdings Corporation",
-  "low_52w": 117.34,
-  "market_cap": 635950792704.0,
-  "pe": 15.605605,
+  "low_52w": 118.27,
+  "market_cap": 649330622464.0,
+  "pe": 16.095045,
   "profit_margin": 0.10463,
   "quote_type": "EQUITY",
   "revenue": 388231987200.0,
