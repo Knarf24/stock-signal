@@ -69,128 +69,128 @@
  },
  "news": [
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html",
-   "source": "Yahoo Finance",
-   "summary": "Several big tech trends could power your portfolio in 2027.",
-   "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in"
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi lays out three things that the Magnificent Seven needs in 2027 to turn it around after badly lagging the equal-weight S&amp;P 500 in the fourth quarter.",
+   "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://www.trefis.com/stock/igm/articles/638058/ishares-tech-etf-igm-15-below-its-high-sell-now/2026-12-23",
-   "source": "Trefis",
-   "summary": "The iShares Expanded Tech Sector ETF (IGM), a fund of mostly US tech companies, still sits more than 15% below its high of early October. Owners with a big part of their savings in it are asking whether to sell before it drops further. The fund's own record gives no clear signal either way. What fits you depends on what you paid and when you need the money.",
-   "title": "Sell iShares Tech ETF (IGM) 15% Below Its High?"
+   "date": "2026-12-24",
+   "link": "https://247wallst.com/investing/2026/12/24/shopify-stock-is-74-cents-from-a-record-at-109-times-earnings-time-to-take-profits/",
+   "source": "24/7 Wall St.",
+   "summary": "Shopify's quarterly numbers look strong, yet the stock has already sprinted past most analyst targets. One looming AI threat and one checkout screen could decide whether the rally holds or the market reprices it hard.",
+   "title": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://www.fool.com/investing/2026/12/23/meta-stock-what-the-eu-s-tiktok-addictive-design-fine-means-for-meta-platforms/",
-   "source": "Motley Fool",
-   "summary": "Europe just put a price on one app\u2019s endless scrolling, and a bigger social media company could be next.",
-   "title": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
    "source": "Reuters",
-   "summary": "By Saeed Azhar, Purvi Agarwal and Anjana Jayakrishnan Nair NEW YORK, Dec 23 (Reuters) - Wall Street's main indexes ended higher on Wednesday, fueled by gains in chipmakers led by Nvidia, but the",
-   "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution"
+   "summary": "By Saeed Azhar, Avinash P and Anjana Jayakrishnan Nair NEW YORK, Dec 24 (Reuters) - Wall Street ended higher on Thursday, with the main indexes posting weekly gains after a shortened Christmas Eve",
+   "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/technology/ai/articles/meta-faces-competition-review-over-202711797.html",
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Apple (AAPL) is back at the top as the most valuable company in the world, as its market cap nears $5 trillion.\n\nYahoo Finance Executive Editor Brian Sozzi assesses the tech giant's latest stock moves and performance.",
+   "title": "Apple reclaims title as most valuable company, re-approaches $5T"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html",
    "source": "GuruFocus.com",
-   "summary": "Meta shares edged 0.05% lower to $731.70 on Wednesday morning as India's competition commission reviewed a complaint about rival AI agents on WhatsApp.",
-   "title": "Meta Faces a Competition Review Over WhatsApp AI Access in a 500 Million-User Market"
+   "summary": "Google's custom chips are becoming a business in their own right.",
+   "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://www.trefis.com/stock/vox/articles/638067/vox-etf-almost-half-is-meta-and-alphabet/2026-12-23",
-   "source": "Trefis",
-   "summary": "The Vanguard Communication Services ETF (VOX) rose almost 8% in the week to December 22, against about 6% for an S&P 500 fund, which holds the 500 largest US companies. Its two largest holdings today are Meta Platforms, which runs social media apps, and Alphabet, which runs an internet search engine and a video site. So a big VOX holding is really a bet on two companies that make most of their money selling ads. Whether to spread that bet depends on how much of your savings it is.",
-   "title": "VOX ETF: Almost Half Is Meta and Alphabet"
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html",
+   "source": "GuruFocus.com",
+   "summary": "Google's custom AI chips are becoming a business themselves.",
+   "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9fdc39b32715",
+  "digest": "cfd276022c64",
   "items": [
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html",
-    "plain": "An analyst report says personal software agents could bring large financial gains to major technology companies like Meta by the year 2027.",
-    "source": "Yahoo Finance",
-    "summary": "Several big tech trends could power your portfolio in 2027.",
-    "tag": "good",
-    "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
-    "why": "New software tools could create major new revenue sources."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.trefis.com/stock/igm/articles/638058/ishares-tech-etf-igm-15-below-its-high-sell-now/2026-12-23",
-    "plain": "A technology sector investment fund remains well below its previous peak price from earlier in the year.",
-    "source": "Trefis",
-    "summary": "The iShares Expanded Tech Sector ETF (IGM), a fund of mostly US tech companies, still sits more than 15% below its high of early October. Owners with a big part of their savings in it are asking whether to sell before it drops further. The fund's own record gives no clear signal either way. What fits you depends on what you paid and when you need the money.",
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html",
+    "plain": "An editor discussed what seven major tech companies need to happen in the future to improve their market performance.",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi lays out three things that the Magnificent Seven needs in 2027 to turn it around after badly lagging the equal-weight S&amp;P 500 in the fourth quarter.",
     "tag": "neutral",
-    "title": "Sell iShares Tech ETF (IGM) 15% Below Its High?",
-    "why": "This is a broad market fund update not specific to Meta."
+    "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+    "why": "It is a general market commentary without specific company business events."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://www.fool.com/investing/2026/12/23/meta-stock-what-the-eu-s-tiktok-addictive-design-fine-means-for-meta-platforms/",
-    "plain": "Europe penalized another social media company for addictive design features, raising concerns that similar rules might target Meta next.",
-    "source": "Motley Fool",
-    "summary": "Europe just put a price on one app\u2019s endless scrolling, and a bigger social media company could be next.",
-    "tag": "bad",
-    "title": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms",
-    "why": "Potential future fines or forced design changes in Europe."
+    "date": "2026-12-24",
+    "link": "https://247wallst.com/investing/2026/12/24/shopify-stock-is-74-cents-from-a-record-at-109-times-earnings-time-to-take-profits/",
+    "plain": "Shopify reported strong quarterly numbers while facing questions about artificial intelligence threats.",
+    "source": "24/7 Wall St.",
+    "summary": "Shopify's quarterly numbers look strong, yet the stock has already sprinted past most analyst targets. One looming AI threat and one checkout screen could decide whether the rally holds or the market reprices it hard.",
+    "tag": "neutral",
+    "title": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
+    "why": "This news is about Shopify, not Meta Platforms."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
-    "plain": "Stock market indexes finished higher overall, led by chipmaking companies while other stocks experienced cautious trading due to inflation data.",
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
+    "plain": "Wall Street stock indexes finished the day higher on Christmas Eve due to trade optimism and gains by large companies.",
     "source": "Reuters",
-    "summary": "By Saeed Azhar, Purvi Agarwal and Anjana Jayakrishnan Nair NEW YORK, Dec 23 (Reuters) - Wall Street's main indexes ended higher on Wednesday, fueled by gains in chipmakers led by Nvidia, but the",
+    "summary": "By Saeed Azhar, Avinash P and Anjana Jayakrishnan Nair NEW YORK, Dec 24 (Reuters) - Wall Street ended higher on Thursday, with the main indexes posting weekly gains after a shortened Christmas Eve",
     "tag": "neutral",
-    "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-    "why": "General market movement without specific impact on Meta."
+    "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+    "why": "It describes overall market movement rather than Meta's direct business."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/technology/ai/articles/meta-faces-competition-review-over-202711797.html",
-    "plain": "India's competition commission is reviewing a complaint regarding rival artificial intelligence tools having access to the WhatsApp messaging service.",
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
+    "plain": "Apple became the most valuable company again as its total market value approached five trillion dollars.",
+    "source": "Yahoo Finance Video",
+    "summary": "Apple (AAPL) is back at the top as the most valuable company in the world, as its market cap nears $5 trillion.\n\nYahoo Finance Executive Editor Brian Sozzi assesses the tech giant's latest stock moves and performance.",
+    "tag": "neutral",
+    "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+    "why": "This news is about Apple, not Meta."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html",
+    "plain": "An analyst predicted higher stock value for Google due to growth in artificial intelligence chips.",
     "source": "GuruFocus.com",
-    "summary": "Meta shares edged 0.05% lower to $731.70 on Wednesday morning as India's competition commission reviewed a complaint about rival AI agents on WhatsApp.",
-    "tag": "bad",
-    "title": "Meta Faces a Competition Review Over WhatsApp AI Access in a 500 Million-User Market",
-    "why": "Regulatory investigations can lead to restrictions or legal costs."
+    "summary": "Google's custom chips are becoming a business in their own right.",
+    "tag": "neutral",
+    "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
+    "why": "This news is about Google, not Meta."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://www.trefis.com/stock/vox/articles/638067/vox-etf-almost-half-is-meta-and-alphabet/2026-12-23",
-    "plain": "A major communication sector fund holds large positions in Meta and Alphabet, making up almost half of its total value.",
-    "source": "Trefis",
-    "summary": "The Vanguard Communication Services ETF (VOX) rose almost 8% in the week to December 22, against about 6% for an S&P 500 fund, which holds the 500 largest US companies. Its two largest holdings today are Meta Platforms, which runs social media apps, and Alphabet, which runs an internet search engine and a video site. So a big VOX holding is really a bet on two companies that make most of their money selling ads. Whether to spread that bet depends on how much of your savings it is.",
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html",
+    "plain": "Google's custom artificial intelligence chips are growing into a standalone business.",
+    "source": "GuruFocus.com",
+    "summary": "Google's custom AI chips are becoming a business themselves.",
     "tag": "neutral",
-    "title": "VOX ETF: Almost Half Is Meta and Alphabet",
-    "why": "This describes fund ownership rather than direct business operations."
+    "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
+    "why": "This news is about Google, not Meta."
    }
   ],
-  "overview": "Recent news covers Meta facing regulatory scrutiny in India over WhatsApp artificial intelligence features, alongside broader market trends and analyst expectations for future technology."
+  "overview": "Recent news focuses on broad stock market trends, market values, and updates for other technology companies."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 1.258,
   "city": "Menlo Park",
   "country": "United States",
   "employees": 66775.0,
-  "forward_pe": 20.536037,
+  "forward_pe": 20.72362,
   "high_52w": 779.82,
   "industry": "Internet Content & Information",
   "long_name": "Meta Platforms, Inc.",
   "low_52w": 520.26,
-  "market_cap": 1866618372096.0,
-  "pe": 24.913681,
+  "market_cap": 1883668611072.0,
+  "pe": 25.14125,
   "profit_margin": 0.31145,
   "quote_type": "EQUITY",
   "revenue": 241605001216.0,

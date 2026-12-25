@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-exceeds-market-220003055.html",
+   "source": "Zacks",
+   "summary": "United Parcel Service (UPS) closed the most recent trading day at $115.13, moving +1.01% from the previous trading session.",
+   "title": "United Parcel Service (UPS) Exceeds Market Returns: Some Facts to Consider"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.fool.com/investing/2026/12/24/is-ups-stock-a-better-buy-than-a-1-year-treasury-for-2027/",
+   "source": "Motley Fool",
+   "summary": "The package delivery company's dividend should be easier to afford next year, but its yield gives the stock only a slight edge over a Treasury.",
+   "title": "Is UPS Stock a Better Buy Than a 1-Year Treasury for 2027?"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-starbucks-vs-ups?ref=yahoofinancedividend&tlnk=yf-261224-c244x6pr",
+   "source": "TIKR",
+   "summary": "Key TakeawaysStarbucks raised its quarterly dividend to $0. 63 a share in late October, while UPS kept its own at $1.",
+   "title": "Better Dividend Stock for Retirees: Starbucks vs. UPS"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ups-ups-stock-could-undervalued-031234009.html",
+   "source": "Simply Wall St.",
+   "summary": "United Parcel Service has climbed this year, with the stock up 20.4% over the past 12 months, and that rebound puts a spotlight on a simple question. At around recent prices near US$113.98, are the cash flows that UPS can generate over time enough to justify where the share price sits today. Over 5 years the stock has fallen 32.1%, which makes the current recovery an important test of whether UPS's long term cash generation story still supports the valuation. The decision to order 20 Boeing...",
+   "title": "UPS (UPS) Stock Could Be Undervalued After Cash Flow Rebound"
+  },
+  {
    "date": "2026-12-23",
    "link": "https://www.tikr.com/blog/a-400000-portfolio-in-americold-realty-trust-ups-and-first-interstate-bancsystem-pays-24065-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261223-564fggpg",
    "source": "TIKR",
@@ -113,116 +141,88 @@
    "source": "Simply Wall St.",
    "summary": "Boeing has climbed over the past week yet remains well below where it traded a few years ago, which puts fresh focus on whether the current share price is in line with what its earnings can support. With the stock closing at US$161.02 and investors digesting a mix of large aircraft orders and ongoing program delays, the key issue is how those headlines translate into sustainable profits. The share price has fallen 38.7% over the past 3 years, so anyone looking at Boeing today is effectively...",
    "title": "Boeing (BA) Stock Looks Undervalued After A 39% Three Year Fall"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/air-fleet-expansion-might-change-141216507.html",
-   "source": "Simply Wall St.",
-   "summary": "UPS has committed to expanding its air cargo network by adding eight Boeing 777 Freighters and 12 777-8F aircraft, plus options for eight more, to extend long-range capacity for sectors like healthcare, technology, manufacturing and automotive. This fleet build-out signals that UPS is willing to put significant capital into long-haul capacity, which directly ties into its focus on higher-yield, time-sensitive international freight for premium customers. We will now look at how UPS's large...",
-   "title": "Air Fleet Expansion Might Change The Case For Investing In UPS Stock"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/economy/policy/articles/ups-fedex-win-additional-hong-131709046.html",
-   "source": "FreightWaves",
-   "summary": "U.S. regulators have given FedEx and UPS flying rights from Hong Kong to Asian destinations after another carrier abdicated the award. The post UPS and FedEx win additional Hong Kong air traffic rights appeared first on FreightWaves.",
-   "title": "UPS and FedEx win additional Hong Kong air traffic rights"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-fairly-valued-121009181.html",
-   "source": "Simply Wall St.",
-   "summary": "United Parcel Service (UPS) just laid out a long runway for its air and warehouse operations, committing to new Boeing 777 freighters and hundreds of unloading robots that reshape its global logistics footprint. Against that backdrop, United Parcel Service has seen momentum pick up, with a 90-day share price return of 18.13% and a 1-year total shareholder return of 20.09%, even though the 3-year and 5-year total shareholder returns remain weaker, indicating recent optimism is still rebuilding...",
-   "title": "Is United Parcel Service (UPS) Fairly Valued Following Its Boeing And Automation Push?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.tikr.com/blog/a-65-year-old-with-1000000-in-omega-healthcare-edison-international-and-ups-collects-4819-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261223-cqxq9xpj",
-   "source": "TIKR",
-   "summary": "Key TakeawaysA hypothetical $1,000,000 split evenly across Omega Healthcare Investors, Edison International and UPS pays about $57,300 a year in dividends, a 5. 7% yield.",
-   "title": "A 65-Year-Old With $1,000,000 in Omega Healthcare, Edison International and UPS Collects $4,778 a Month in Dividends. How Safe Is Each Check?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "8e9521da53d9",
+  "digest": "010cb8819664",
   "items": [
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-exceeds-market-220003055.html",
+    "plain": "The price of a share of UPS stock went up by a small amount to reach $115.13.",
+    "source": "Zacks",
+    "summary": "United Parcel Service (UPS) closed the most recent trading day at $115.13, moving +1.01% from the previous trading session.",
+    "tag": "neutral",
+    "title": "United Parcel Service (UPS) Exceeds Market Returns: Some Facts to Consider",
+    "why": "Stock price changes do not change daily business operations."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.fool.com/investing/2026/12/24/is-ups-stock-a-better-buy-than-a-1-year-treasury-for-2027/",
+    "plain": "The company expects its regular cash payments to shareholders to be easier to afford next year.",
+    "source": "Motley Fool",
+    "summary": "The package delivery company's dividend should be easier to afford next year, but its yield gives the stock only a slight edge over a Treasury.",
+    "tag": "good",
+    "title": "Is UPS Stock a Better Buy Than a 1-Year Treasury for 2027?",
+    "why": "Easier to afford payments mean healthier business cash levels."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-starbucks-vs-ups?ref=yahoofinancedividend&tlnk=yf-261224-c244x6pr",
+    "plain": "UPS kept its regular cash payment to shareholders at $1 per share.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysStarbucks raised its quarterly dividend to $0. 63 a share in late October, while UPS kept its own at $1.",
+    "tag": "neutral",
+    "title": "Better Dividend Stock for Retirees: Starbucks vs. UPS",
+    "why": "Keeping payments the same shows no change in cash policy."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ups-ups-stock-could-undervalued-031234009.html",
+    "plain": "The cash coming into the company has bounced back, causing the stock price to climb over the past year.",
+    "source": "Simply Wall St.",
+    "summary": "United Parcel Service has climbed this year, with the stock up 20.4% over the past 12 months, and that rebound puts a spotlight on a simple question. At around recent prices near US$113.98, are the cash flows that UPS can generate over time enough to justify where the share price sits today. Over 5 years the stock has fallen 32.1%, which makes the current recovery an important test of whether UPS's long term cash generation story still supports the valuation. The decision to order 20 Boeing...",
+    "tag": "good",
+    "title": "UPS (UPS) Stock Could Be Undervalued After Cash Flow Rebound",
+    "why": "Better cash flow helps fund daily business needs."
+   },
    {
     "date": "2026-12-23",
     "link": "https://www.tikr.com/blog/a-400000-portfolio-in-americold-realty-trust-ups-and-first-interstate-bancsystem-pays-24065-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261223-564fggpg",
-    "plain": "A sample investment portfolio includes UPS and pays dividends, which are cash payments made to company owners from profits.",
+    "plain": "UPS uses 85 percent of its leftover cash from operations to pay shareholders.",
     "source": "TIKR",
     "summary": "Key TakeawaysA hypothetical $400,000 portfolio split evenly across Americold Realty Trust, UPS and First Interstate BancSystem pays about $23,500 a year in dividends at today\u2019s prices, or about $1,960 a month. UPS\u2019s dividend is the least covered of the three, at 85% of free cash flow over the last twelve months, against 64% of AFFO at Americold and 64% of normalized EPS at First Interstate.",
     "tag": "neutral",
     "title": "A $400,000 Portfolio in Americold Realty Trust, UPS and First Interstate BancSystem Pays $23,480 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-    "why": "It is a hypothetical portfolio example rather than direct company news."
+    "why": "Paying out cash leaves less money for internal business use."
    },
    {
     "date": "2026-12-23",
     "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-stock-looks-undervalued-200742389.html",
-    "plain": "Boeing stock has fallen over three years while dealing with aircraft orders and delays.",
+    "plain": "This news talks about Boeing, a different company, and its stock price and aircraft orders.",
     "source": "Simply Wall St.",
     "summary": "Boeing has climbed over the past week yet remains well below where it traded a few years ago, which puts fresh focus on whether the current share price is in line with what its earnings can support. With the stock closing at US$161.02 and investors digesting a mix of large aircraft orders and ongoing program delays, the key issue is how those headlines translate into sustainable profits. The share price has fallen 38.7% over the past 3 years, so anyone looking at Boeing today is effectively...",
     "tag": "neutral",
     "title": "Boeing (BA) Stock Looks Undervalued After A 39% Three Year Fall",
-    "why": "This headline focuses on Boeing rather than the business operations of UPS."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/air-fleet-expansion-might-change-141216507.html",
-    "plain": "UPS is buying twenty new Boeing cargo airplanes to expand its long distance shipping capacity for healthcare and technology.",
-    "source": "Simply Wall St.",
-    "summary": "UPS has committed to expanding its air cargo network by adding eight Boeing 777 Freighters and 12 777-8F aircraft, plus options for eight more, to extend long-range capacity for sectors like healthcare, technology, manufacturing and automotive. This fleet build-out signals that UPS is willing to put significant capital into long-haul capacity, which directly ties into its focus on higher-yield, time-sensitive international freight for premium customers. We will now look at how UPS's large...",
-    "tag": "good",
-    "title": "Air Fleet Expansion Might Change The Case For Investing In UPS Stock",
-    "why": "New cargo planes help UPS grow its long-haul shipping capacity."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/economy/policy/articles/ups-fedex-win-additional-hong-131709046.html",
-    "plain": "Regulators granted UPS new flying rights from Hong Kong to other parts of Asia.",
-    "source": "FreightWaves",
-    "summary": "U.S. regulators have given FedEx and UPS flying rights from Hong Kong to Asian destinations after another carrier abdicated the award. The post UPS and FedEx win additional Hong Kong air traffic rights appeared first on FreightWaves.",
-    "tag": "good",
-    "title": "UPS and FedEx win additional Hong Kong air traffic rights",
-    "why": "New traffic rights allow UPS to expand its cargo flight routes."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-fairly-valued-121009181.html",
-    "plain": "UPS is investing in new cargo airplanes and warehouse unloading robots to update its global logistics network.",
-    "source": "Simply Wall St.",
-    "summary": "United Parcel Service (UPS) just laid out a long runway for its air and warehouse operations, committing to new Boeing 777 freighters and hundreds of unloading robots that reshape its global logistics footprint. Against that backdrop, United Parcel Service has seen momentum pick up, with a 90-day share price return of 18.13% and a 1-year total shareholder return of 20.09%, even though the 3-year and 5-year total shareholder returns remain weaker, indicating recent optimism is still rebuilding...",
-    "tag": "good",
-    "title": "Is United Parcel Service (UPS) Fairly Valued Following Its Boeing And Automation Push?",
-    "why": "Robots and planes improve warehouse efficiency and delivery operations."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.tikr.com/blog/a-65-year-old-with-1000000-in-omega-healthcare-edison-international-and-ups-collects-4819-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261223-cqxq9xpj",
-    "plain": "A sample retirement portfolio splits one million dollars across three companies including UPS to collect monthly cash dividends.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysA hypothetical $1,000,000 split evenly across Omega Healthcare Investors, Edison International and UPS pays about $57,300 a year in dividends, a 5. 7% yield.",
-    "tag": "neutral",
-    "title": "A 65-Year-Old With $1,000,000 in Omega Healthcare, Edison International and UPS Collects $4,778 a Month in Dividends. How Safe Is Each Check?",
-    "why": "It discusses a hypothetical portfolio rather than direct company news."
+    "why": "This news is about Boeing, not UPS."
    }
   ],
-  "overview": "UPS is expanding its airplane fleet and warehouse automation while winning new flying rights, though analysts note its dividend payments take up a large share of its cash."
+  "overview": "Recent news focuses on UPS stock price movements, cash flow recovery, and its regular cash payments to shareholders."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 0.917,
   "city": "Atlanta",
   "country": "United States",
   "employees": 460000.0,
-  "forward_pe": 14.105685,
+  "forward_pe": 14.248004,
   "high_52w": 122.41,
   "industry": "Integrated Freight & Logistics",
   "long_name": "United Parcel Service, Inc.",
   "low_52w": 91.56,
-  "market_cap": 97050484736.0,
-  "pe": 21.793499,
+  "market_cap": 98029666304.0,
+  "pe": 22.013384,
   "profit_margin": 0.0484,
   "quote_type": "EQUITY",
   "revenue": 91367997440.0,

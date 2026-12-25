@@ -1,10 +1,6 @@
 {
  "dividends": [
   [
-   "2021-12-20",
-   0.491
-  ],
-  [
    "2022-03-21",
    0.434
   ],
@@ -107,123 +103,123 @@
  },
  "news": [
   {
-   "date": "2026-12-23",
-   "link": "https://www.marketbeat.com/articles/2-new-tailwinds-could-help-anthropic-stock-after-its-nasdaq-100-sell-off/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "source": "MarketBeat",
-   "summary": "Anthropic's Nasdaq-100 inclusion and a possible $17 billion NVIDIA chip financing deal offer tailwinds, even as its $900.9 billion in spending commitments stoke financial concerns.",
-   "title": "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181130720.html",
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html",
    "source": "MT Newswires",
    "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
-   "title": "Exchange-Traded Funds Higher as US Equities Rise After Midday"
+   "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://www.etf.com/sections/podcasts/earned-interest-gen-z-knows-what-its-time-worth?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
+   "date": "2026-12-24",
+   "link": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24",
+   "source": "Trefis",
+   "summary": "You may be in your sixties, or close, with much of your savings in the Nasdaq-100 fund, QQQ. It holds the largest companies listed on the Nasdaq stock exchange. Once the paychecks stop, the question is whether it can pay your bills, and whether one fund should carry your whole retirement.",
+   "title": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.etf.com/sections/advisor-center/cliff-cornell-and-truth-about-zoomer-wealth?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
    "source": "etf.com",
-   "summary": "<p>Don't underestimate your younger investors as Gen Z may be more money-savvy and transparent than their predecessors, according to Cliff Cornell on the latest episode of <em>Earned Interest</em>.\u00a0</p>",
-   "title": "Earned Interest: Gen Z Knows What Its Time Is Worth"
+   "summary": "<p>Five takeaways from Cliff Cornell, a 27-year-old advisor whose clients are 20-something professionals with big dreams and minimal assets.</p>",
+   "title": "Cliff Cornell and the Truth About Zoomer Wealth"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://247wallst.com/investing/2026/12/23/sp-500-today-what-investors-need-to-know-as-rate-hike-fears-grow/",
+   "date": "2026-12-24",
+   "link": "https://247wallst.com/investing/2026/12/24/nasdaq-composite-today-trade-truce-spurs-tech-before-the-opening-bell/",
    "source": "24/7 Wall St.",
-   "summary": "A scorching inflation reading, a chip rout and a market priced for calm are colliding just as the Santa Claus rally window opens. One more surprise could decide whether Wall Street's year-end run survives.",
-   "title": "S&P 500 Today: What Investors Need to Know as Rate Hike Fears Grow"
+   "summary": "Chip stocks are surging on a fresh US-China deal, but a bond market warning and a pending presidential signature could undo the rally. Which one threatens tech's 2026 lead before the holiday break ends?",
+   "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/economy/articles/big-morning-economic-data-pre-144300633.html",
-   "source": "Zacks",
-   "summary": "GDP growth remained strong, Jobless Claims reached new multi-year lows and PCE inflation proves sticky.",
-   "title": "Big Morning for Economic Data, Pre-Markets Mixed"
+   "date": "2026-12-24",
+   "link": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
+   "source": "24/7 Wall St.",
+   "summary": "A last-minute trade deal has futures climbing before a short Christmas Eve session, yet the so-called Santa rally has fizzled three years running. What is lurking in the bond market that could spoil the party for tech?",
+   "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140653432.html",
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132645997.html",
    "source": "MT Newswires",
-   "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.2% and the actively trad",
-   "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release"
+   "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.3% and the actively trad",
+   "title": "Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c9bff482e488",
+  "digest": "63cea8a3759b",
   "items": [
    {
-    "date": "2026-12-23",
-    "link": "https://www.marketbeat.com/articles/2-new-tailwinds-could-help-anthropic-stock-after-its-nasdaq-100-sell-off/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "Anthropic faces financial worries from high spending, but its inclusion in the Nasdaq-100 index and a potential chip deal could help.",
-    "source": "MarketBeat",
-    "summary": "Anthropic's Nasdaq-100 inclusion and a possible $17 billion NVIDIA chip financing deal offer tailwinds, even as its $900.9 billion in spending commitments stoke financial concerns.",
-    "tag": "mixed",
-    "title": "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off",
-    "why": "High spending worries the business, but new index inclusion and deals help."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181130720.html",
-    "plain": "Exchange-traded funds, which are baskets of investments, went higher as United States stocks rose after midday.",
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html",
+    "plain": "Exchange-traded funds went up as United States stock markets rose before a holiday weekend.",
     "source": "MT Newswires",
     "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
-    "tag": "good",
-    "title": "Exchange-Traded Funds Higher as US Equities Rise After Midday",
-    "why": "Rising stock values increase overall fund performance."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.etf.com/sections/podcasts/earned-interest-gen-z-knows-what-its-time-worth?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
-    "plain": "Younger investors in Gen Z are showing they are money-savvy and understand the value of their time.",
-    "source": "etf.com",
-    "summary": "<p>Don't underestimate your younger investors as Gen Z may be more money-savvy and transparent than their predecessors, according to Cliff Cornell on the latest episode of <em>Earned Interest</em>.\u00a0</p>",
     "tag": "neutral",
-    "title": "Earned Interest: Gen Z Knows What Its Time Is Worth",
-    "why": "This is general demographic commentary with no direct impact on business operations."
+    "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
+    "why": "General market rises do not change core business operations."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://247wallst.com/investing/2026/12/23/sp-500-today-what-investors-need-to-know-as-rate-hike-fears-grow/",
-    "plain": "Fears of rate hikes grow as high inflation and market events collide during the year-end period.",
+    "date": "2026-12-24",
+    "link": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24",
+    "plain": "Articles discuss whether people can rely solely on the Nasdaq-100 fund to pay bills in retirement.",
+    "source": "Trefis",
+    "summary": "You may be in your sixties, or close, with much of your savings in the Nasdaq-100 fund, QQQ. It holds the largest companies listed on the Nasdaq stock exchange. Once the paychecks stop, the question is whether it can pay your bills, and whether one fund should carry your whole retirement.",
+    "tag": "neutral",
+    "title": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?",
+    "why": "This is a retirement planning question rather than a business event."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.etf.com/sections/advisor-center/cliff-cornell-and-truth-about-zoomer-wealth?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
+    "plain": "A young advisor shared five takeaways about helping young professionals manage their money.",
+    "source": "etf.com",
+    "summary": "<p>Five takeaways from Cliff Cornell, a 27-year-old advisor whose clients are 20-something professionals with big dreams and minimal assets.</p>",
+    "tag": "neutral",
+    "title": "Cliff Cornell and the Truth About Zoomer Wealth",
+    "why": "Advising young clients does not impact the fund's business."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://247wallst.com/investing/2026/12/24/nasdaq-composite-today-trade-truce-spurs-tech-before-the-opening-bell/",
+    "plain": "Chip stocks are surging due to a trade deal between the United States and China.",
     "source": "24/7 Wall St.",
-    "summary": "A scorching inflation reading, a chip rout and a market priced for calm are colliding just as the Santa Claus rally window opens. One more surprise could decide whether Wall Street's year-end run survives.",
-    "tag": "bad",
-    "title": "S&P 500 Today: What Investors Need to Know as Rate Hike Fears Grow",
-    "why": "Inflation and rate hike fears create market uncertainty."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/economy/articles/big-morning-economic-data-pre-144300633.html",
-    "plain": "Economic data showed strong economic growth, lower jobless claims, and sticky inflation.",
-    "source": "Zacks",
-    "summary": "GDP growth remained strong, Jobless Claims reached new multi-year lows and PCE inflation proves sticky.",
-    "tag": "mixed",
-    "title": "Big Morning for Economic Data, Pre-Markets Mixed",
-    "why": "Strong growth is positive, but sticky inflation raises concerns."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140653432.html",
-    "plain": "Exchange-traded funds and equity futures moved higher before the bell following new inflation data.",
-    "source": "MT Newswires",
-    "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.2% and the actively trad",
+    "summary": "Chip stocks are surging on a fresh US-China deal, but a bond market warning and a pending presidential signature could undo the rally. Which one threatens tech's 2026 lead before the holiday break ends?",
     "tag": "good",
-    "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
-    "why": "Pre-market gains show positive short-term market momentum."
+    "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
+    "why": "Better trade conditions help technology companies grow."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
+    "plain": "Future stock values climbed due to a trade deal ahead of a short Christmas Eve session.",
+    "source": "24/7 Wall St.",
+    "summary": "A last-minute trade deal has futures climbing before a short Christmas Eve session, yet the so-called Santa rally has fizzled three years running. What is lurking in the bond market that could spoil the party for tech?",
+    "tag": "good",
+    "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
+    "why": "Trade agreements support stronger market activity."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132645997.html",
+    "plain": "Specific broad market exchange-traded funds edged higher during a short holiday week.",
+    "source": "MT Newswires",
+    "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.3% and the actively trad",
+    "tag": "neutral",
+    "title": "Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week",
+    "why": "Short-term market price shifts are normal trading updates."
    }
   ],
-  "overview": "Recent news covers broad stock market movements, economic data releases, and discussions around technology companies and younger investors."
+  "overview": "Recent news discusses market movements, retirement planning using the Nasdaq-100 fund, young adult wealth advisors, and trade agreements impacting technology stocks."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "expense_ratio": 0.18,
   "fund_assets": 462439645184.0,
   "high_52w": 762.86,
   "long_name": "Invesco QQQ Trust",
   "low_52w": 555.6,
-  "pe": 25.437326,
+  "pe": 25.57179,
   "quote_type": "ETF",
   "summary": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index\u00ae, the adviser adjusts the securities from time to time to conform to periodic changes in the identity and/or relative weights of index securities. The composition and weighting of the securities portion of a portfolio deposit are also adjusted to conform to changes in the index."
  }

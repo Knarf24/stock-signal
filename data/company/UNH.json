@@ -101,6 +101,20 @@
  },
  "news": [
   {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-outperforms-broader-214504884.html",
+   "source": "Zacks",
+   "summary": "UnitedHealth Group (UNH) concluded the recent trading session at $350.35, signifying a +1.17% move from its prior day's close.",
+   "title": "UnitedHealth Group (UNH) Outperforms Broader Market: What You Need to Know"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-vs-cvs-health-stock-152700494.html",
+   "source": "Zacks",
+   "summary": "UNH stands out against CVS as improving medical costs, Optum's growth opportunities and stronger projected EPS growth support its earnings recovery.",
+   "title": "UnitedHealth vs. CVS Health: Which Stock Is the Better Bet Now?"
+  },
+  {
    "date": "2026-12-23",
    "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-unh-lost-17-hedge-233227648.html",
    "source": "Insider Monkey",
@@ -127,102 +141,88 @@
    "source": "TIKR",
    "summary": "Key TakeawaysRaymond James cut its UnitedHealth price target to $430 from $450 on Dec. 22 and kept its Strong Buy rating.",
    "title": "25% Upside for UnitedHealth? Raymond James Thinks So, and Here\u2019s How"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-registers-bigger-215004012.html",
-   "source": "Zacks",
-   "summary": "UnitedHealth Group (UNH) closed the most recent trading day at $344.11, moving 1.32% from the previous trading session.",
-   "title": "UnitedHealth Group (UNH) Registers a Bigger Fall Than the Market: Important Facts to Note"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/healthcare/articles/does-membership-cuts-change-bull-181118941.html",
-   "source": "Simply Wall St.",
-   "summary": "UnitedHealth Group has been intentionally shrinking its Medicare Advantage and broader membership base to restore profitability, while twice raising full-year adjusted earnings guidance in 2026 despite ongoing pressure in Medicaid margins and elevated medical costs. The company is choosing margin over scale, signaling confidence that pricing discipline, cost control and value-based programs can support earnings even as membership contracts. We will look at how UnitedHealth Group\u2019s focus on...",
-   "title": "Does Membership Cuts Change The Bull Case For UnitedHealth Group Stock (UNH)?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "939b65abef97",
+  "digest": "60241089661d",
   "items": [
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-outperforms-broader-214504884.html",
+    "plain": "The company's stock price went up by a little over one percent in a single day.",
+    "source": "Zacks",
+    "summary": "UnitedHealth Group (UNH) concluded the recent trading session at $350.35, signifying a +1.17% move from its prior day's close.",
+    "tag": "neutral",
+    "title": "UnitedHealth Group (UNH) Outperforms Broader Market: What You Need to Know",
+    "why": "Daily stock price changes do not change core business operations."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-vs-cvs-health-stock-152700494.html",
+    "plain": "UnitedHealth is showing an earnings recovery because medical costs are improving and its Optum division is growing.",
+    "source": "Zacks",
+    "summary": "UNH stands out against CVS as improving medical costs, Optum's growth opportunities and stronger projected EPS growth support its earnings recovery.",
+    "tag": "good",
+    "title": "UnitedHealth vs. CVS Health: Which Stock Is the Better Bet Now?",
+    "why": "Lower costs and growing business divisions help increase profits."
+   },
    {
     "date": "2026-12-23",
     "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-unh-lost-17-hedge-233227648.html",
-    "plain": "Seventeen large investment funds stopped holding the company's stock, while one fund increased its shares significantly.",
+    "plain": "Seventeen professional investment funds sold all their shares, while one fund bought a lot more.",
     "source": "Insider Monkey",
     "summary": "UnitedHealth Group Incorporated (NYSE:UNH) ranks seventh on our list of 10 stocks held by more hedge funds than a $1.49 trillion electric carmaker. A hedge fund can buy another million shares of a stock it already owns without moving the holder count at all. Take the ride-hailing company in third place. One fund held $2.35 [\u2026]",
     "tag": "neutral",
     "title": "UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold",
-    "why": "Fund ownership changes do not directly impact daily operations."
+    "why": "Investor trading activity does not directly change how the company operates."
    },
    {
     "date": "2026-12-23",
     "link": "https://247wallst.com/investing/2026/12/23/3-health-care-dividend-stocks-that-could-pay-investors-to-wait-for-a-recovery/",
-    "plain": "Health care giants faced dropped profit margins and expired patents, but continued to send cash payments to investors.",
+    "plain": "The health care sector faces falling profit margins and expiring patents, but some giants keep paying cash to investors.",
     "source": "24/7 Wall St.",
     "summary": "Margins collapsed, pipelines stalled, and patents are expiring, yet three health care giants never stopped sending checks. Which one offers the widest safety cushion, and which payout deserves a second look before you count on it?",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "3 Health Care Dividend Stocks That Could Pay Investors to Wait for a Recovery",
-    "why": "General industry conditions do not directly report on company operations."
+    "why": "Ongoing profit pressures hurt the industry, but dividend payments continue."
    },
    {
     "date": "2026-12-23",
     "link": "https://finance.yahoo.com/healthcare/articles/mark-cuban-says-hospitals-being-123004073.html",
-    "plain": "Mark Cuban stated that the insurance system forces hospitals to act as lenders to collect unpaid patient deductibles.",
+    "plain": "A business leader argues that high patient deductibles force hospitals to act as lenders for people who cannot pay.",
     "source": "Benzinga",
     "summary": "Quick Read Mark Cuban argues that America\u2019s health insurance system is effectively turning hospitals and doctors into lenders by forcing them to collect deductibles and out-of-pocket costs from patients who may not have the money to pay. Cuban says providers...",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "Mark Cuban Says Hospitals are Being Turned Into \u2018Subprime Lenders\u2019 by America\u2019s Health Insurance System: \u2018If Someone Can\u2019t Afford Their Deductible\u2019",
-    "why": "Criticism of the insurance system can hurt the company's public reputation."
+    "why": "This is a general industry comment rather than direct news about the company."
    },
    {
     "date": "2026-12-23",
     "link": "https://www.tikr.com/blog/25-upside-for-unitedhealth-raymond-james-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261223-qgf6367j",
-    "plain": "Financial analysts lowered their target price for the company stock while keeping a strong buy rating.",
+    "plain": "An investment firm lowered its future price target for the company stock while keeping a positive rating.",
     "source": "TIKR",
     "summary": "Key TakeawaysRaymond James cut its UnitedHealth price target to $430 from $450 on Dec. 22 and kept its Strong Buy rating.",
     "tag": "neutral",
     "title": "25% Upside for UnitedHealth? Raymond James Thinks So, and Here\u2019s How",
-    "why": "Analyst ratings focus on stock prices, not business operations."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-registers-bigger-215004012.html",
-    "plain": "The company's stock price dropped by 1.32 percent during the most recent trading day.",
-    "source": "Zacks",
-    "summary": "UnitedHealth Group (UNH) closed the most recent trading day at $344.11, moving 1.32% from the previous trading session.",
-    "tag": "neutral",
-    "title": "UnitedHealth Group (UNH) Registers a Bigger Fall Than the Market: Important Facts to Note",
-    "why": "Daily stock price movements do not reflect business operations."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/healthcare/articles/does-membership-cuts-change-bull-181118941.html",
-    "plain": "The company is intentionally shrinking its membership base to restore profit margins and raised its earnings guidance twice in 2026.",
-    "source": "Simply Wall St.",
-    "summary": "UnitedHealth Group has been intentionally shrinking its Medicare Advantage and broader membership base to restore profitability, while twice raising full-year adjusted earnings guidance in 2026 despite ongoing pressure in Medicaid margins and elevated medical costs. The company is choosing margin over scale, signaling confidence that pricing discipline, cost control and value-based programs can support earnings even as membership contracts. We will look at how UnitedHealth Group\u2019s focus on...",
-    "tag": "good",
-    "title": "Does Membership Cuts Change The Bull Case For UnitedHealth Group Stock (UNH)?",
-    "why": "Higher earnings guidance and disciplined pricing improve overall business profitability."
+    "why": "Analyst price targets reflect stock market expectations, not direct business changes."
    }
   ],
-  "overview": "UnitedHealth is shrinking some memberships to protect profits, while facing industry criticism over patient costs and shifting interest from large private investment funds."
+  "overview": "Recent news covers UnitedHealth's market performance, earnings recovery supported by Optum, shifting investments by hedge funds, and broader discussions on health insurance costs."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 0.557,
   "city": "Eden Prairie",
   "country": "United States",
   "employees": 390000.0,
-  "forward_pe": 14.65293,
+  "forward_pe": 14.82387,
   "high_52w": 461.62,
   "industry": "Healthcare Plans",
   "long_name": "UnitedHealth Group Incorporated",
   "low_52w": 255.97,
-  "market_cap": 310301589504.0,
-  "pe": 20.029495,
+  "market_cap": 313921536000.0,
+  "pe": 19.997147,
   "profit_margin": 0.03529,
   "quote_type": "EQUITY",
   "revenue": 450059010048.0,

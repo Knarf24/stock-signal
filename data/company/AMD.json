@@ -20,128 +20,128 @@
  },
  "news": [
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Host Brian Sozzi and his panel of experts weigh in on whether ultra-low P/E ratios in chip stocks signal bargains or warning signs.\n\nToday's panel includes Jessica Inskip, StockBrokers.com Director of Investor Research; Tiernan Ray, The Technology Letter Editor; Jacob Sonenshine, Barron's Reporter; and Matt Cerminaro, Ritholtz Wealth Management Research Associate and Exhibit A co-founder.",
-   "title": "Which cheap chip stocks are winning out"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/",
+   "date": "2026-12-24",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
    "source": "Motley Fool",
-   "summary": "On Dec. 23, 2026, Nvidia shares climbed as easing export-ban worries and fresh AI-chip demand headlines lifted the stock.",
-   "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order"
+   "summary": "A report of potentially massive AI chip purchases by SpaceX has put Nvidia back in the spotlight as investors weigh surging demand against ongoing trade uncertainty.",
+   "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/technology/ai/articles/spacex-eyes-250-billion-nvidia-211814304.html",
-   "source": "GuruFocus.com",
-   "summary": "Elon Musk's company deepens its reliance on Nvidia.",
-   "title": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027"
+   "date": "2026-12-24",
+   "link": "https://www.thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning",
+   "source": "TheStreet",
+   "summary": "One green session did not erase deeper doubts.",
+   "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/economy/policy/articles/trump-warns-chip-export-bill-211559057.html",
-   "source": "GuruFocus.com",
-   "summary": "AMD and other chipmakers face fresh uncertainty over China.",
-   "title": "Trump Warns Chip Export Bill Could Trigger Major Trade War"
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html",
+   "source": "Reuters",
+   "summary": "By Courtney Rozen Dec 24 (Reuters) - US President Donald Trump said he will\u00a0approve a crackdown on Chinese access to sensitive American chip technology and sign into law a sweeping overhaul of US",
+   "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/technology/articles/elon-musk-powers-stunning-250-210901716.html",
-   "source": "GuruFocus.com",
-   "summary": "Nvidia Stock Has a Powerful Musk Connection Worth Watching",
-   "title": "Elon Musk Powers Stunning $250 Billion SpaceX Bet on Nvidia Chips"
+   "date": "2026-12-24",
+   "link": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA",
+   "source": "Stocktwits",
+   "summary": "\u201cI\u2019m not going to do a veto,\u201d President Trump told NBC News.",
+   "title": "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/technology/articles/mizuho-picks-amd-stock-over-200347622.html",
-   "source": "GuruFocus.com",
-   "summary": "AMD shares edged 0.19% lower to $474.76 on Wednesday morning after a 5.8% drop on Tuesday tied to the chip export bill.",
-   "title": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value"
+   "date": "2026-12-24",
+   "link": "https://www.tikr.com/blog/nvidia-reportedly-gave-spacex-bigger-rebates-in-some-quarters-than-all-other-customers-combined-so-whats-left-for-nvidias-margins?ref=yahoofinance&tlnk=yf-261224-fc69w7w4",
+   "source": "TIKR",
+   "summary": "Key TakeawaysNvidia (NVDA) reportedly gave SpaceX (SPCX) larger rebates in some recent quarters than all its other customers combined. SpaceX is reportedly on track to purchase approximately $250 billion of Nvidia chips in 2027, equivalent to roughly 34% of Nvidia\u2019s projected annual revenue.",
+   "title": "Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What\u2019s Left for Nvidia\u2019s Margins?"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Constellation Research founder and principal analyst R \"Ray\" Wang sits down with Yahoo Finance Executive Editor Brian Sozzi to look ahead to 2027 and whether Nvidia (NVDA) will maintain its growth narrative in the new year despite the recent scandals surrounding CEO Jensen Huang.",
+   "title": "Will Nvidia be able to hold on to its growth narrative in 2027?"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "bb7c25a1087d",
+  "by": "gemini",
+  "digest": "39ee80b1e8b2",
   "items": [
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "Host Brian Sozzi and his panel of experts weigh in on whether ultra-low P/E ratios in chip stocks signal bargains or warning signs.\n\nToday's panel includes Jessica Inskip, StockBrokers.com Director of Investor Research; Tiernan Ray, The Technology Letter Editor; Jacob Sonenshine, Barron's Reporter; and Matt Cerminaro, Ritholtz Wealth Management Research Associate and Exhibit A co-founder.",
-    "tag": "bad",
-    "title": "Which cheap chip stocks are winning out",
-    "why": ""
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/",
-    "plain": "",
+    "date": "2026-12-24",
+    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
+    "plain": "SpaceX is reportedly planning to spend a huge amount of money on artificial intelligence chips, putting a major focus on rival Nvidia.",
     "source": "Motley Fool",
-    "summary": "On Dec. 23, 2026, Nvidia shares climbed as easing export-ban worries and fresh AI-chip demand headlines lifted the stock.",
+    "summary": "A report of potentially massive AI chip purchases by SpaceX has put Nvidia back in the spotlight as investors weigh surging demand against ongoing trade uncertainty.",
+    "tag": "neutral",
+    "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+    "why": "It mainly highlights competitor activity rather than direct company actions."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning",
+    "plain": "A television commentator issued a blunt warning separating Nvidia and AMD while doubts remain in the market.",
+    "source": "TheStreet",
+    "summary": "One green session did not erase deeper doubts.",
     "tag": "mixed",
-    "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
-    "why": ""
+    "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
+    "why": "Warnings and market doubts create uncertainty for business growth."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/technology/ai/articles/spacex-eyes-250-billion-nvidia-211814304.html",
-    "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "Elon Musk's company deepens its reliance on Nvidia.",
-    "tag": "neutral",
-    "title": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
-    "why": ""
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/economy/policy/articles/trump-warns-chip-export-bill-211559057.html",
-    "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "AMD and other chipmakers face fresh uncertainty over China.",
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html",
+    "plain": "The US president announced he will sign a bill to crack down on Chinese access to sensitive American chip technology.",
+    "source": "Reuters",
+    "summary": "By Courtney Rozen Dec 24 (Reuters) - US President Donald Trump said he will\u00a0approve a crackdown on Chinese access to sensitive American chip technology and sign into law a sweeping overhaul of US",
     "tag": "bad",
-    "title": "Trump Warns Chip Export Bill Could Trigger Major Trade War",
-    "why": ""
+    "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
+    "why": "Stricter government rules can limit sales to international customers."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/technology/articles/elon-musk-powers-stunning-250-210901716.html",
-    "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "Nvidia Stock Has a Powerful Musk Connection Worth Watching",
+    "date": "2026-12-24",
+    "link": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA",
+    "plain": "The president decided not to veto a sweeping chip export bill after all, helping rare-earth stocks bounce back.",
+    "source": "Stocktwits",
+    "summary": "\u201cI\u2019m not going to do a veto,\u201d President Trump told NBC News.",
     "tag": "neutral",
-    "title": "Elon Musk Powers Stunning $250 Billion SpaceX Bet on Nvidia Chips",
-    "why": ""
+    "title": "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
+    "why": "It confirms rules are moving forward without direct company detail."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/technology/articles/mizuho-picks-amd-stock-over-200347622.html",
-    "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "AMD shares edged 0.19% lower to $474.76 on Wednesday morning after a 5.8% drop on Tuesday tied to the chip export bill.",
-    "tag": "bad",
-    "title": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value",
-    "why": ""
+    "date": "2026-12-24",
+    "link": "https://www.tikr.com/blog/nvidia-reportedly-gave-spacex-bigger-rebates-in-some-quarters-than-all-other-customers-combined-so-whats-left-for-nvidias-margins?ref=yahoofinance&tlnk=yf-261224-fc69w7w4",
+    "plain": "Competitor Nvidia reportedly gave large rebates to a major customer while tracking huge future chip sales.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysNvidia (NVDA) reportedly gave SpaceX (SPCX) larger rebates in some recent quarters than all its other customers combined. SpaceX is reportedly on track to purchase approximately $250 billion of Nvidia chips in 2027, equivalent to roughly 34% of Nvidia\u2019s projected annual revenue.",
+    "tag": "neutral",
+    "title": "Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What\u2019s Left for Nvidia\u2019s Margins?",
+    "why": "The report focuses entirely on a rival business arrangement."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
+    "plain": "Analysts discussed whether a top competitor can maintain its growth narrative into the new year amidst recent scandals.",
+    "source": "Yahoo Finance Video",
+    "summary": "Constellation Research founder and principal analyst R \"Ray\" Wang sits down with Yahoo Finance Executive Editor Brian Sozzi to look ahead to 2027 and whether Nvidia (NVDA) will maintain its growth narrative in the new year despite the recent scandals surrounding CEO Jensen Huang.",
+    "tag": "neutral",
+    "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+    "why": "The discussion centers on a competitor rather than this company."
    }
   ],
-  "overview": null
+  "overview": "Recent news focuses heavily on competitor Nvidia, sweeping chip export rules involving China, and broader market doubts affecting chip companies."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 2.573,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 31000.0,
-  "forward_pe": 27.641853,
+  "forward_pe": 27.32568,
   "high_52w": 658.52,
   "industry": "Semiconductors",
   "long_name": "Advanced Micro Devices, Inc.",
   "low_52w": 188.22,
-  "market_cap": 807043072000.0,
-  "pe": 104.192314,
+  "market_cap": 796252045312.0,
+  "pe": 102.79915,
   "profit_margin": 0.16769,
   "quote_type": "EQUITY",
   "revenue": 45435998208.0,

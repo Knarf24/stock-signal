@@ -21,128 +21,128 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html",
+   "source": "Insider Monkey",
+   "summary": "Wall Street anticipates further gains in US equities in 2027. However, Goldman Sachs Research predicts that earnings will contribute more than rising share prices to drive performance, with earnings growth slowing to a still respectable 11% from over 30% in 2026. Slowing data centre expenditure will also contribute to a slowdown in earnings growth, according [\u2026]",
+   "title": "5 Stocks That Will Make You Rich Over the Next 5 Years"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot",
+   "source": "TheStreet",
+   "summary": "A new law could end the endless loop of unhelpful AI customer service.",
+   "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls"
+  },
+  {
    "date": "2026-12-24",
-   "link": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
-   "source": "Motley Fool",
-   "summary": "Amazon and Alphabet both benefit from AI demand, but their cloud growth and valuations suggest one stock has more room to run over the next year.",
-   "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/article/mamdanis-win-over-amazon-could-spark-a-broader-big-tech-battle-uber-veteran-says-172744030.html",
-   "source": "Yahoo Finance",
-   "summary": "It's Mamdani vs. Big Tech in 2027.",
-   "title": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html",
-   "source": "Yahoo Finance",
-   "summary": "Several big tech trends could power your portfolio in 2027.",
-   "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/video/nyc-mayor-mamdani-takes-on-big-tech-battling-both-waymo-and-amazon-153537515.html",
+   "link": "https://finance.yahoo.com/video/why-amazon-ultimately-had-to-drop-artificial-the-sam-altman-biopic-142756442.html",
    "source": "Yahoo Finance Video",
-   "summary": "Tusk Ventures Founder and CEO Bradley Tusk joins Yahoo Finance Executive Editor Brian Sozzi on Sozzi Unleashed to discuss New York City Mayor Zohran Mamdani's pushback against Waymo and Amazon (AMZN) and what it could mean for the future of business and technological innovation in the city.",
-   "title": "NYC Mayor Mamdani takes on Big Tech, battling both Waymo and Amazon"
+   "summary": "From director Luca Guadagnino, \"Artificial\" is a biopic about OpenAI (OPAI.PVT) CEO Sam Altman's 2023 boardroom struggle.\n\nBarron's associate editor Al Root joins The 8:30 team to discuss Wall Street Journal reporting on why Amazon (AMZN) ultimately had to drop the film as its distributor.",
+   "title": "Why Amazon ultimately had to drop 'Artificial,' the Sam Altman biopic"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
-   "source": "Yahoo Finance",
-   "summary": "Everyone is talking about Big Tech.",
-   "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year"
+   "date": "2026-12-24",
+   "link": "https://www.thestreet.com/crypto/retail/beloved-toy-retailers-comeback-draws-cheers-from-billionaire-twins",
+   "source": "TheStreet",
+   "summary": "Winklevoss twins cheer on as a once-bankrupt toy retailer stages comeback.",
+   "title": "Beloved toy retailer's comeback draws cheers from billionaire twins"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://247wallst.com/investing/2026/12/23/jim-cramers-5-stocks-to-gift-a-child-for-the-next-10-to-20-years/",
-   "source": "24/7 Wall St.",
-   "summary": "Jim Cramer says to split a child's gift evenly across five stocks, but two of them have never turned a profit and one just stumbled on day one. Which picks carry the real risk for the next two decades?",
-   "title": "Jim Cramer\u2019s 5 Stocks to Gift a Child for the Next 10 to 20 Years"
+   "date": "2026-12-24",
+   "link": "https://www.fool.com/investing/2026/12/24/if-you-invest-usd1-000-in-amazon-stock-right-now-here-s-what-it-could-be-worth-in-2036/",
+   "source": "Motley Fool",
+   "summary": "Amazon's massive investments could help it generate significantly more cash and shareholder wealth over the next decade.",
+   "title": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036."
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Constellation Research founder and principal analyst R \"Ray\" Wang sits down with Yahoo Finance Executive Editor Brian Sozzi to look ahead to 2027 and whether Nvidia (NVDA) will maintain its growth narrative in the new year despite the recent scandals surrounding CEO Jensen Huang.",
+   "title": "Will Nvidia be able to hold on to its growth narrative in 2027?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "d68206e1a426",
+  "digest": "f685794163c0",
   "items": [
    {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html",
+    "plain": "Experts predict a slowdown in profit growth for US companies next year due to lower spending on data centers.",
+    "source": "Insider Monkey",
+    "summary": "Wall Street anticipates further gains in US equities in 2027. However, Goldman Sachs Research predicts that earnings will contribute more than rising share prices to drive performance, with earnings growth slowing to a still respectable 11% from over 30% in 2026. Slowing data centre expenditure will also contribute to a slowdown in earnings growth, according [\u2026]",
+    "tag": "mixed",
+    "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
+    "why": "Profits may grow slower than before."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot",
+    "plain": "A new law might force Amazon and other companies to stop using unhelpful artificial intelligence phone calls.",
+    "source": "TheStreet",
+    "summary": "A new law could end the endless loop of unhelpful AI customer service.",
+    "tag": "neutral",
+    "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
+    "why": "It changes customer service rules without hurting core retail sales."
+   },
+   {
     "date": "2026-12-24",
-    "link": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
-    "plain": "Analysts discuss stock price predictions and cloud growth for Amazon and Alphabet.",
-    "source": "Motley Fool",
-    "summary": "Amazon and Alphabet both benefit from AI demand, but their cloud growth and valuations suggest one stock has more room to run over the next year.",
-    "tag": "neutral",
-    "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-    "why": "It is an opinion about stock prices, not business operations."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/article/mamdanis-win-over-amazon-could-spark-a-broader-big-tech-battle-uber-veteran-says-172744030.html",
-    "plain": "A political win by Mamdani over Amazon could start a wider fight with big technology companies.",
-    "source": "Yahoo Finance",
-    "summary": "It's Mamdani vs. Big Tech in 2027.",
-    "tag": "bad",
-    "title": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
-    "why": "Political battles can create regulatory hurdles for business operations."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html",
-    "plain": "Citigroup says personal assistants powered by artificial intelligence could help Amazon make more money in 2027.",
-    "source": "Yahoo Finance",
-    "summary": "Several big tech trends could power your portfolio in 2027.",
-    "tag": "good",
-    "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
-    "why": "New technology trends create opportunities to increase sales."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/video/nyc-mayor-mamdani-takes-on-big-tech-battling-both-waymo-and-amazon-153537515.html",
-    "plain": "New York City Mayor Zohran Mamdani is pushing back against Amazon and Waymo, affecting local business plans.",
+    "link": "https://finance.yahoo.com/video/why-amazon-ultimately-had-to-drop-artificial-the-sam-altman-biopic-142756442.html",
+    "plain": "Amazon decided not to release a movie about the head of OpenAI after all.",
     "source": "Yahoo Finance Video",
-    "summary": "Tusk Ventures Founder and CEO Bradley Tusk joins Yahoo Finance Executive Editor Brian Sozzi on Sozzi Unleashed to discuss New York City Mayor Zohran Mamdani's pushback against Waymo and Amazon (AMZN) and what it could mean for the future of business and technological innovation in the city.",
-    "tag": "bad",
-    "title": "NYC Mayor Mamdani takes on Big Tech, battling both Waymo and Amazon",
-    "why": "Local government opposition can disrupt business plans and growth."
+    "summary": "From director Luca Guadagnino, \"Artificial\" is a biopic about OpenAI (OPAI.PVT) CEO Sam Altman's 2023 boardroom struggle.\n\nBarron's associate editor Al Root joins The 8:30 team to discuss Wall Street Journal reporting on why Amazon (AMZN) ultimately had to drop the film as its distributor.",
+    "tag": "neutral",
+    "title": "Why Amazon ultimately had to drop 'Artificial,' the Sam Altman biopic",
+    "why": "Dropping a single film project has little impact on the whole company."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
-    "plain": "Amazon was among the companies that other businesses talked about the most this year.",
-    "source": "Yahoo Finance",
-    "summary": "Everyone is talking about Big Tech.",
+    "date": "2026-12-24",
+    "link": "https://www.thestreet.com/crypto/retail/beloved-toy-retailers-comeback-draws-cheers-from-billionaire-twins",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "Winklevoss twins cheer on as a once-bankrupt toy retailer stages comeback.",
     "tag": "neutral",
-    "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
-    "why": "Being discussed a lot does not directly change the business results."
+    "title": "Beloved toy retailer's comeback draws cheers from billionaire twins",
+    "why": ""
    },
    {
-    "date": "2026-12-23",
-    "link": "https://247wallst.com/investing/2026/12/23/jim-cramers-5-stocks-to-gift-a-child-for-the-next-10-to-20-years/",
-    "plain": "A television commentator shared a list of five stocks to gift a child.",
-    "source": "24/7 Wall St.",
-    "summary": "Jim Cramer says to split a child's gift evenly across five stocks, but two of them have never turned a profit and one just stumbled on day one. Which picks carry the real risk for the next two decades?",
-    "tag": "neutral",
-    "title": "Jim Cramer\u2019s 5 Stocks to Gift a Child for the Next 10 to 20 Years",
-    "why": "It is an opinion on gift ideas rather than company news."
+    "date": "2026-12-24",
+    "link": "https://www.fool.com/investing/2026/12/24/if-you-invest-usd1-000-in-amazon-stock-right-now-here-s-what-it-could-be-worth-in-2036/",
+    "plain": "Analysts say Amazon spending money now could help it make much more cash over the next ten years.",
+    "source": "Motley Fool",
+    "summary": "Amazon's massive investments could help it generate significantly more cash and shareholder wealth over the next decade.",
+    "tag": "good",
+    "title": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
+    "why": "Higher cash generation helps the business grow stronger over time."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Constellation Research founder and principal analyst R \"Ray\" Wang sits down with Yahoo Finance Executive Editor Brian Sozzi to look ahead to 2027 and whether Nvidia (NVDA) will maintain its growth narrative in the new year despite the recent scandals surrounding CEO Jensen Huang.",
+    "tag": "good",
+    "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+    "why": ""
    }
   ],
-  "overview": "Recent news focuses on predictions for Amazon and Alphabet, a political battle with New York City's mayor, and trends in artificial intelligence."
+  "overview": "Recent news about Amazon covers predictions for future earnings, new rules affecting customer service robots, and the company dropping a movie project."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 1.46,
   "city": "Seattle",
   "country": "United States",
   "employees": 1638000.0,
-  "forward_pe": 24.995996,
+  "forward_pe": 25.084734,
   "high_52w": 287.2,
   "industry": "Internet Retail",
   "long_name": "Amazon.com, Inc.",
   "low_52w": 196.0,
-  "market_cap": 2954581770240.0,
-  "pe": 22.088924,
+  "market_cap": 2965070413824.0,
+  "pe": 22.203238,
   "profit_margin": 0.16900998,
   "quote_type": "EQUITY",
   "revenue": 797455024128.0,

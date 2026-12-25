@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/energy/articles/sector-energy-182923363.html",
-   "source": "MT Newswires",
-   "summary": "Energy stocks edged higher Wednesday afternoon, with the NYSE Energy Sector Index and the State Stre",
-   "title": "Sector Update: Energy"
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-could-50-undervalued-001144319.html",
+   "source": "Simply Wall St.",
+   "summary": "Chevron (CVX) is back in focus after agreeing to join Shell, Sinopec, CNOOC and KazMunayGas in a new gas exploration consortium in Kazakhstan\u2019s Caspian Sea basin, expanding its upstream footprint. Recent momentum has been strong, with Chevron\u2019s share price delivering a 6.6% gain over the past week and a 34.5% share price return year to date, while total shareholder return over five years has reached 117.5% and signals investors rewarding both price gains and income. The Kazakhstan consortium...",
+   "title": "Chevron (CVX) Could Be 50% Undervalued On Kazakhstan Gas Deal News"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-gain-oil-prices-171842034.html",
-   "source": "MT Newswires",
-   "summary": "European stock markets closed higher in Wednesday trading with the Stoxx 600 climbing 1%, Germany's",
-   "title": "European Equities Gain as Oil Prices Fall; Shell, Chevron, China Firms Sign Gas Deal With Kazakhstan"
+   "date": "2026-12-24",
+   "link": "https://www.tikr.com/blog/newell-brands-or-chevron-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261224-24jph2wv",
+   "source": "TIKR",
+   "summary": "Key TakeawaysNewell Brands yields 5. 2% and Chevron 3.",
+   "title": "Newell Brands or Chevron: The One Dividend Stock I\u2019d Hold for the Next 20 Years"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://www.trefis.com/stock/xom/articles/637899/are-you-overpaying-for-exxonmobil-stock-versus-its-rivals/2026-12-23",
+   "date": "2026-12-24",
+   "link": "https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/",
+   "source": "24/7 Wall St.",
+   "summary": "Halliburton has rallied seven straight sessions, and Wall Street sees plenty of room to run. But the stock's history of brutal collapses, plus a CEO handoff at a delicate moment, raises a harder question about what that gap is really worth.",
+   "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/energy/articles/trumps-iran-decision-reveals-trouble-170832477.html",
+   "source": "GuruFocus.com",
+   "summary": "A deeper market imbalance could complicate oil's 2027 outlook.",
+   "title": "Trump's Iran Decision Reveals Trouble for Energy Stocks"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.trefis.com/stock/feny/articles/638369/does-the-feny-energy-etf-protect-you-when-stocks-fall/2026-12-24",
    "source": "Trefis",
-   "summary": "ExxonMobil stock has slipped since its late-October high, yet among six oil and fuel companies it still costs the most for its earnings. On sales growth and profit margin, though, Exxon sits in the bottom half of that group. So what are you getting for the extra money.",
-   "title": "Are You Overpaying For ExxonMobil Stock Versus Its Rivals?"
+   "summary": "The Fidelity MSCI Energy Index ETF (FENY), a fund of US oil and gas companies, rose about 8% in the five trading days to December 23. An S&P 500 fund, which holds the 500 largest US companies, rose about 6%. If you are thinking of buying FENY to steady a portfolio of stocks, its record says it can help but cannot be counted on. It barely moved with the market over the past year. Yet it fell further than the market in two of the four big falls since it began trading in October 2013.",
+   "title": "Does Energy ETF FENY Protect You When Stocks Fall?"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi discusses S&amp;P Global (SPGI) cutting Nvidia's  (NVDA) credit rating from AA to AA- with a negative outlook, citing management oversight, internal controls, and unresolved investigations. Tusk Ventures Founder and CEO, Bradley Tusk, joins the show to discuss Nvidia as well as market predictions for the tech space for 2027.",
-   "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/energy/articles/3-natural-gas-stocks-2027-133400004.html",
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/energy/articles/why-exxonmobils-low-debt-matters-141400776.html",
    "source": "Zacks",
-   "summary": "As U.S. LNG exports climb, lower production costs and healthy cash flow put AR, EQT and CVX in focus for investors seeking natural gas exposure in 2027.",
-   "title": "3 Natural Gas Stocks for 2027 as LNG Export Capacity Expands Further"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-climbs-premarket-chevron-exxonmobil-125621638.html",
-   "source": "Investing.com",
-   "summary": "Investing.com - U.S. stock futures steadied on Wednesday, with investors gearing up for the release of key U.S. inflation data, while the prospect of new chip-export controls clouded hopes for a year-end equity rally.",
-   "title": "Anthropic climbs premarket; Chevron, ExxonMobil tick lower"
+   "summary": "ExxonMobil's low debt supports financial flexibility in volatile energy markets, but its valuation remains above the industry average.",
+   "title": "Why ExxonMobil's Low Debt Matters in a Volatile Energy Market"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "fa65eebe7ef5",
+  "digest": "edfbb9964158",
   "items": [
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/energy/articles/sector-energy-182923363.html",
-    "plain": "Energy stocks went up a little bit on Wednesday afternoon.",
-    "source": "MT Newswires",
-    "summary": "Energy stocks edged higher Wednesday afternoon, with the NYSE Energy Sector Index and the State Stre",
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-could-50-undervalued-001144319.html",
+    "plain": "Chevron agreed to join other companies in a new gas exploration group in the Caspian Sea basin in Kazakhstan.",
+    "source": "Simply Wall St.",
+    "summary": "Chevron (CVX) is back in focus after agreeing to join Shell, Sinopec, CNOOC and KazMunayGas in a new gas exploration consortium in Kazakhstan\u2019s Caspian Sea basin, expanding its upstream footprint. Recent momentum has been strong, with Chevron\u2019s share price delivering a 6.6% gain over the past week and a 34.5% share price return year to date, while total shareholder return over five years has reached 117.5% and signals investors rewarding both price gains and income. The Kazakhstan consortium...",
     "tag": "good",
-    "title": "Sector Update: Energy",
-    "why": "Higher sector values generally reflect positively on industry health."
+    "title": "Chevron (CVX) Could Be 50% Undervalued On Kazakhstan Gas Deal News",
+    "why": "Expands the company footprint and searches for more resources."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-gain-oil-prices-171842034.html",
-    "plain": "Chevron and other companies signed a natural gas deal with Kazakhstan.",
-    "source": "MT Newswires",
-    "summary": "European stock markets closed higher in Wednesday trading with the Stoxx 600 climbing 1%, Germany's",
-    "tag": "good",
-    "title": "European Equities Gain as Oil Prices Fall; Shell, Chevron, China Firms Sign Gas Deal With Kazakhstan",
-    "why": "New business agreements expand operations and future revenue streams."
+    "date": "2026-12-24",
+    "link": "https://www.tikr.com/blog/newell-brands-or-chevron-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261224-24jph2wv",
+    "plain": "An opinion article compares dividend payouts from Chevron and Newell Brands.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysNewell Brands yields 5. 2% and Chevron 3.",
+    "tag": "neutral",
+    "title": "Newell Brands or Chevron: The One Dividend Stock I\u2019d Hold for the Next 20 Years",
+    "why": "An opinion piece with no direct business impact."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://www.trefis.com/stock/xom/articles/637899/are-you-overpaying-for-exxonmobil-stock-versus-its-rivals/2026-12-23",
-    "plain": "An article discussed how ExxonMobil's share price compares to its industry rivals.",
+    "date": "2026-12-24",
+    "link": "https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/",
+    "plain": "A news article discusses Halliburton stock performance and its chief executive officer handoff.",
+    "source": "24/7 Wall St.",
+    "summary": "Halliburton has rallied seven straight sessions, and Wall Street sees plenty of room to run. But the stock's history of brutal collapses, plus a CEO handoff at a delicate moment, raises a harder question about what that gap is really worth.",
+    "tag": "neutral",
+    "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
+    "why": "Discusses a different company."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/energy/articles/trumps-iran-decision-reveals-trouble-170832477.html",
+    "plain": "A political decision regarding Iran points to potential market imbalances affecting future oil outlooks.",
+    "source": "GuruFocus.com",
+    "summary": "A deeper market imbalance could complicate oil's 2027 outlook.",
+    "tag": "mixed",
+    "title": "Trump's Iran Decision Reveals Trouble for Energy Stocks",
+    "why": "Broader market imbalances create uncertainty for future oil conditions."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.trefis.com/stock/feny/articles/638369/does-the-feny-energy-etf-protect-you-when-stocks-fall/2026-12-24",
+    "plain": "An energy exchange traded fund, which is a basket of oil and gas stocks, rose in value recently.",
     "source": "Trefis",
-    "summary": "ExxonMobil stock has slipped since its late-October high, yet among six oil and fuel companies it still costs the most for its earnings. On sales growth and profit margin, though, Exxon sits in the bottom half of that group. So what are you getting for the extra money.",
+    "summary": "The Fidelity MSCI Energy Index ETF (FENY), a fund of US oil and gas companies, rose about 8% in the five trading days to December 23. An S&P 500 fund, which holds the 500 largest US companies, rose about 6%. If you are thinking of buying FENY to steady a portfolio of stocks, its record says it can help but cannot be counted on. It barely moved with the market over the past year. Yet it fell further than the market in two of the four big falls since it began trading in October 2013.",
     "tag": "neutral",
-    "title": "Are You Overpaying For ExxonMobil Stock Versus Its Rivals?",
-    "why": "This is a general market comparison about another company."
+    "title": "Does Energy ETF FENY Protect You When Stocks Fall?",
+    "why": "Reports on general fund price movements rather than company operations."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html",
-    "plain": "A news program discussed credit ratings, market predictions, and tech stocks.",
-    "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi discusses S&amp;P Global (SPGI) cutting Nvidia's  (NVDA) credit rating from AA to AA- with a negative outlook, citing management oversight, internal controls, and unresolved investigations. Tusk Ventures Founder and CEO, Bradley Tusk, joins the show to discuss Nvidia as well as market predictions for the tech space for 2027.",
-    "tag": "neutral",
-    "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
-    "why": "The news focuses on other companies and broad financial markets."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/energy/articles/3-natural-gas-stocks-2027-133400004.html",
-    "plain": "Chevron was highlighted as a natural gas stock to watch due to lower production costs and rising exports.",
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/energy/articles/why-exxonmobils-low-debt-matters-141400776.html",
+    "plain": "ExxonMobil maintains low debt to help its finances stay flexible during volatile energy markets.",
     "source": "Zacks",
-    "summary": "As U.S. LNG exports climb, lower production costs and healthy cash flow put AR, EQT and CVX in focus for investors seeking natural gas exposure in 2027.",
-    "tag": "good",
-    "title": "3 Natural Gas Stocks for 2027 as LNG Export Capacity Expands Further",
-    "why": "Low production costs and strong exports improve business profitability."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-climbs-premarket-chevron-exxonmobil-125621638.html",
-    "plain": "Chevron stock prices ticked slightly lower while investors awaited inflation data.",
-    "source": "Investing.com",
-    "summary": "Investing.com - U.S. stock futures steadied on Wednesday, with investors gearing up for the release of key U.S. inflation data, while the prospect of new chip-export controls clouded hopes for a year-end equity rally.",
+    "summary": "ExxonMobil's low debt supports financial flexibility in volatile energy markets, but its valuation remains above the industry average.",
     "tag": "neutral",
-    "title": "Anthropic climbs premarket; Chevron, ExxonMobil tick lower",
-    "why": "Stock price movements alone do not change underlying business operations."
+    "title": "Why ExxonMobil's Low Debt Matters in a Volatile Energy Market",
+    "why": "Discusses a competitor company instead of Chevron."
    }
   ],
-  "overview": "Recent news highlights Chevron signing a gas deal in Kazakhstan, being noted for its natural gas strength, and experiencing slight stock price dips."
+  "overview": "Chevron joined a new gas exploration group in Kazakhstan, growing its search for oil and gas."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 0.486,
   "city": "Houston",
   "country": "United States",
   "employees": 43039.0,
-  "forward_pe": 12.828481,
+  "forward_pe": 12.904166,
   "high_52w": 236.48,
   "industry": "Oil & Gas Integrated",
   "long_name": "Chevron Corporation",
   "low_52w": 149.65,
-  "market_cap": 406836379648.0,
-  "pe": 15.308371,
+  "market_cap": 409236406272.0,
+  "pe": 15.099351,
   "profit_margin": 0.11873999,
   "quote_type": "EQUITY",
   "revenue": 227179003904.0,

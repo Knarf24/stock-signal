@@ -66,127 +66,127 @@
  "news": [
   {
    "date": "2026-12-24",
-   "link": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/",
-   "source": "24/7 Wall St.",
-   "summary": "At 4:05 PM on Nov. 18, Palo Alto Networks reported earnings. Within ten minutes six other stocks were rising, and three of its largest competitors were not. A list in its annual report separates them, and an investor who had read it could have made money by morning.",
-   "title": "Any Investor Could Have Made Money on Palo Alto\u2019s Earnings, If They Looked"
+   "link": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi lays out three things that the Magnificent Seven needs in 2027 to turn it around after badly lagging the equal-weight S&amp;P 500 in the fourth quarter.",
+   "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back"
   },
   {
    "date": "2026-12-24",
-   "link": "https://247wallst.com/personal-finance/social-security/2026/12/23/he-leases-his-ranch-near-cheyenne-for-70-years-at-64-as-data-center-builders-bid-up-pasture-then-sells-the-herd-one-line-on-his-tax-return-decides-whether-social-security-keeps-paying/",
-   "source": "24/7 Wall St.",
-   "summary": "A Wyoming rancher sells his herd for a $300,000 profit, then files for Social Security a month later. Data center money is reshaping his land, but a quirky rule about how the government counts his months of retirement could save or sink his first-year checks.",
-   "title": "He Leases His Ranch Near Cheyenne for 70 Years at 64 as Data Center Builders Bid Up Pasture, Then Sells the Herd. One Line on His Tax Return Decides Whether Social Security Keeps Paying"
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
+   "source": "Motley Fool",
+   "summary": "Anthropic's remarkable run on Wall Street continued Thursday, with shares reaching fresh highs as investors weighed the company's rapid rise and extraordinary valuation.",
+   "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus"
   },
   {
    "date": "2026-12-24",
-   "link": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
+   "link": "https://www.fool.com/investing/2026/12/24/big-tech-is-dragging-the-market-lower-heres-why-that-matters-for-your-etf-portfolio/",
    "source": "Motley Fool",
-   "summary": "Amazon and Alphabet both benefit from AI demand, but their cloud growth and valuations suggest one stock has more room to run over the next year.",
-   "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)"
+   "summary": "Are you putting too many eggs in the tech stock basket without realizing it?",
+   "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio."
   },
   {
-   "date": "2026-12-23",
-   "link": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P",
-   "source": "Stocktwits",
-   "summary": "Ark\u2019s research suggests inexpensive robotaxi service could double vehicle miles traveled on U.S. urban roads by 2040.",
-   "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk\u2019s Boring Company Tunnels: Says Traffic Will Worsen Before Improving"
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-exceeds-market-214505246.html",
+   "source": "Zacks",
+   "summary": "Alphabet Inc. (GOOG) closed at $289.2 in the latest trading session, marking a +1.3% move from the prior day.",
+   "title": "Alphabet Inc. (GOOG) Exceeds Market Returns: Some Facts to Consider"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/",
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html",
+   "source": "Zacks",
+   "summary": "Alphabet (GOOGL) closed at $292.91 in the latest trading session, marking a +1.21% move from the prior day.",
+   "title": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
    "source": "Motley Fool",
-   "summary": "Dan Ives was among the analysts backing Anthropic as the shares gained ground in the session, today, Dec. 23, 2026.",
-   "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.trefis.com/stock/fslr/articles/637961/one-number-that-makes-fslr-a-buy/2026-12-23",
-   "source": "Trefis",
-   "summary": "First Solar is selling a higher share of panels made in its U.S. factories, and that has lifted its gross margin, the share of sales left after production costs, to about 58% in the three months to September. Yet the stock has lost about 46% over the past year, and sales fell 23% in that quarter. So how solid is that margin gain.",
-   "title": "How Solid Is First Solar's 58% Margin?"
+   "summary": "All the leading players work with this powerhouse tech stock.",
+   "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "fe464a02c7c2",
+  "digest": "19cc22ff5183",
   "items": [
    {
     "date": "2026-12-24",
-    "link": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/",
-    "plain": "A financial report mentions Palo Alto Networks and how other stocks reacted to its earnings.",
-    "source": "24/7 Wall St.",
-    "summary": "At 4:05 PM on Nov. 18, Palo Alto Networks reported earnings. Within ten minutes six other stocks were rising, and three of its largest competitors were not. A list in its annual report separates them, and an investor who had read it could have made money by morning.",
+    "link": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html",
+    "plain": "An editor explains what big technology companies need to happen in the year 2027 to improve their stock performance.",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi lays out three things that the Magnificent Seven needs in 2027 to turn it around after badly lagging the equal-weight S&amp;P 500 in the fourth quarter.",
     "tag": "neutral",
-    "title": "Any Investor Could Have Made Money on Palo Alto\u2019s Earnings, If They Looked",
-    "why": "The article is about another company, not Alphabet."
+    "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+    "why": "It is just market commentary and predictions."
    },
    {
     "date": "2026-12-24",
-    "link": "https://247wallst.com/personal-finance/social-security/2026/12/23/he-leases-his-ranch-near-cheyenne-for-70-years-at-64-as-data-center-builders-bid-up-pasture-then-sells-the-herd-one-line-on-his-tax-return-decides-whether-social-security-keeps-paying/",
-    "plain": "A Wyoming rancher sells his cattle for a profit while data centers change local land use.",
-    "source": "24/7 Wall St.",
-    "summary": "A Wyoming rancher sells his herd for a $300,000 profit, then files for Social Security a month later. Data center money is reshaping his land, but a quirky rule about how the government counts his months of retirement could save or sink his first-year checks.",
+    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
+    "plain": "A competitor company named Anthropic reached a record high stock value.",
+    "source": "Motley Fool",
+    "summary": "Anthropic's remarkable run on Wall Street continued Thursday, with shares reaching fresh highs as investors weighed the company's rapid rise and extraordinary valuation.",
     "tag": "neutral",
-    "title": "He Leases His Ranch Near Cheyenne for 70 Years at 64 as Data Center Builders Bid Up Pasture, Then Sells the Herd. One Line on His Tax Return Decides Whether Social Security Keeps Paying",
-    "why": "Alphabet is not mentioned in the rancher story."
+    "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+    "why": "It talks about another company, not Alphabet's business operations."
    },
    {
     "date": "2026-12-24",
-    "link": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
-    "plain": "Alphabet and Amazon both benefit from demand for artificial intelligence.",
+    "link": "https://www.fool.com/investing/2026/12/24/big-tech-is-dragging-the-market-lower-heres-why-that-matters-for-your-etf-portfolio/",
+    "plain": "Large technology stocks are pulling the overall market lower, affecting funds that hold many stocks.",
     "source": "Motley Fool",
-    "summary": "Amazon and Alphabet both benefit from AI demand, but their cloud growth and valuations suggest one stock has more room to run over the next year.",
-    "tag": "good",
-    "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-    "why": "Growing demand for artificial intelligence helps Alphabet's business."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P",
-    "plain": "Research suggests cheaper robotaxi services could increase city traffic by 2040.",
-    "source": "Stocktwits",
-    "summary": "Ark\u2019s research suggests inexpensive robotaxi service could double vehicle miles traveled on U.S. urban roads by 2040.",
+    "summary": "Are you putting too many eggs in the tech stock basket without realizing it?",
     "tag": "neutral",
-    "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk\u2019s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
-    "why": "This is about Tesla and traffic, not Alphabet."
+    "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
+    "why": "It discusses general stock market movements."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/",
-    "plain": "Wall Street analysts shared positive views on Anthropic as its shares gained ground.",
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-exceeds-market-214505246.html",
+    "plain": "Alphabet's stock price went up slightly by one point three percent in a trading session.",
+    "source": "Zacks",
+    "summary": "Alphabet Inc. (GOOG) closed at $289.2 in the latest trading session, marking a +1.3% move from the prior day.",
+    "tag": "neutral",
+    "title": "Alphabet Inc. (GOOG) Exceeds Market Returns: Some Facts to Consider",
+    "why": "Stock price changes do not change the core business."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html",
+    "plain": "Alphabet's stock price rose by one point two percent in the latest trading session.",
+    "source": "Zacks",
+    "summary": "Alphabet (GOOGL) closed at $292.91 in the latest trading session, marking a +1.21% move from the prior day.",
+    "tag": "neutral",
+    "title": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know",
+    "why": "Stock price movement is separate from business operations."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
+    "plain": "A powerhouse tech stock makes money from all major players involved in artificial intelligence chips.",
     "source": "Motley Fool",
-    "summary": "Dan Ives was among the analysts backing Anthropic as the shares gained ground in the session, today, Dec. 23, 2026.",
+    "summary": "All the leading players work with this powerhouse tech stock.",
     "tag": "neutral",
-    "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
-    "why": "This news is about Anthropic, not Alphabet."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.trefis.com/stock/fslr/articles/637961/one-number-that-makes-fslr-a-buy/2026-12-23",
-    "plain": "First Solar increased the share of panels made in U.S. factories, raising its profit margin.",
-    "source": "Trefis",
-    "summary": "First Solar is selling a higher share of panels made in its U.S. factories, and that has lifted its gross margin, the share of sales left after production costs, to about 58% in the three months to September. Yet the stock has lost about 46% over the past year, and sales fell 23% in that quarter. So how solid is that margin gain.",
-    "tag": "neutral",
-    "title": "How Solid Is First Solar's 58% Margin?",
-    "why": "The story is about First Solar, not Alphabet."
+    "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+    "why": "Alphabet is not explicitly named in this headline."
    }
   ],
-  "overview": "Recent news discusses Alphabet benefiting from demand for artificial intelligence, though it is primarily focused on other companies and stock predictions."
+  "overview": "Recent news discusses Alphabet alongside other large technology companies, noting stock price movements and market trends."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 1.197,
   "city": "Mountain View",
   "country": "United States",
   "employees": 204757.0,
-  "forward_pe": 18.712835,
+  "forward_pe": 19.02212,
   "high_52w": 408.61,
   "industry": "Internet Content & Information",
   "long_name": "Alphabet Inc.",
   "low_52w": 259.0,
-  "market_cap": 3558129532928.0,
-  "pe": 15.129118,
+  "market_cap": 3601035427840.0,
+  "pe": 15.153131,
   "profit_margin": 0.50031,
   "quote_type": "EQUITY",
   "revenue": 471097999360.0,

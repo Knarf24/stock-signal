@@ -21,6 +21,27 @@
  },
  "news": [
   {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html",
+   "source": "Simply Wall St.",
+   "summary": "Adobe recently rolled out new AI tools inside Adobe CX Enterprise that let brands recognize personal AI agents, understand shopping intent and streamline agent-led transactions across discovery, checkout and post-purchase journeys. The new Personal Agent Optimization, Experience Manager Sites Optimizer and Commerce Business Agent tools target a growing blind spot where AI agents generate high-intent traffic but often hit errors that block purchases, directly tying Adobe\u2019s AI push to real...",
+   "title": "AI Commerce Tools Could Be A Game Changer For Adobe (ADBE)"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.trefis.com/stock/crm/articles/638394/is-salesforce-stock-still-worth-holding/2026-12-24",
+   "source": "Trefis",
+   "summary": "You may have held Salesforce for many years, and sticking with it has been hard lately. The stock closed at about $154 on Wednesday, more than 40% below its best close of the past year in late December 2025. We think the business is still sound, so the stock can be worth holding. The harder question is how much of your money it should be once you live on it.",
+   "title": "Is Salesforce Stock Still Worth Holding?"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.tikr.com/blog/servicenow-is-down-46-5-in-2026-while-revenue-grew-20-5-its-gross-margin-explains-why?ref=yahoofinance&tlnk=yf-261224-vw4v692c",
+   "source": "TIKR",
+   "summary": "Key TakeawaysServiceNow stock is down 46. 5% in 2026, a deeper slide than Salesforce or Adobe, even though third-quarter revenue grew 20.",
+   "title": "ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why"
+  },
+  {
    "date": "2026-12-23",
    "link": "https://www.fool.com/coverage/better-buy/2026/12/23/adobe-vs-okta-which-stock-is-a-better-buy-for-2027/",
    "source": "Motley Fool",
@@ -40,108 +61,87 @@
    "source": "Fortune",
    "summary": "Businesses should pay attention to agentic commerce.",
    "title": "My personal AI assistant booked a Thanksgiving morning tee time, and I will never book one myself again"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.tikr.com/blog/microsofts-copilot-seat-growth-slowed-to-about-15-last-quarter-it-has-halted-per-dan-nathan-can-ai-payback-survive?ref=yahoofinance&tlnk=yf-261223-rw5v7crm",
-   "source": "TIKR",
-   "summary": "Key TakeawaysThe Information reported that Microsoft had about 38 million paid Microsoft 365 Copilot seats at the end of September, up about 15% in the quarter. Dan Nathan says Copilot\u2019s growth \u201chas halted.",
-   "title": "Microsoft\u2019s Copilot Seat Growth Slowed to About 15% Last Quarter. It \u201cHas Halted,\u201d per Dan Nathan. Can AI Payback Survive?"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://www.cnn.com/2026/12/22/business/video/cyber-monday-deals-bid-vod-hrzn?cid=external-feeds_iluminar_yahoo",
-   "source": "CNN Business",
-   "summary": "CNN Senior Business Reporter David Goldman and CNN Business Reporter Rachel Siegel explain how chatbots built into shopping apps helped drive record-level spending during peak hours on Cyber Monday. Go to cnn.com/BreaksItDown to watch.",
-   "title": "How AI supercharged Cyber Monday"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://wwd.com/business-news/retail/mastercard-adobe-issue-positive-holiday-sales-reports-1239509443/",
-   "source": "WWD",
-   "summary": "Sales during the November to December stretch suggest that decent levels of consumer spending should continue into next year.",
-   "title": "Mastercard, Adobe Bullish on Holiday Sales Trends"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "342c233d6ca9",
+  "digest": "3ab277a7ea47",
   "items": [
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html",
+    "plain": "Adobe launched new artificial intelligence tools to help brands manage shopping and transactions handled by personal AI agents.",
+    "source": "Simply Wall St.",
+    "summary": "Adobe recently rolled out new AI tools inside Adobe CX Enterprise that let brands recognize personal AI agents, understand shopping intent and streamline agent-led transactions across discovery, checkout and post-purchase journeys. The new Personal Agent Optimization, Experience Manager Sites Optimizer and Commerce Business Agent tools target a growing blind spot where AI agents generate high-intent traffic but often hit errors that block purchases, directly tying Adobe\u2019s AI push to real...",
+    "tag": "good",
+    "title": "AI Commerce Tools Could Be A Game Changer For Adobe (ADBE)",
+    "why": "New tools targeting AI shopping can help grow business revenue."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.trefis.com/stock/crm/articles/638394/is-salesforce-stock-still-worth-holding/2026-12-24",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "You may have held Salesforce for many years, and sticking with it has been hard lately. The stock closed at about $154 on Wednesday, more than 40% below its best close of the past year in late December 2025. We think the business is still sound, so the stock can be worth holding. The harder question is how much of your money it should be once you live on it.",
+    "tag": "neutral",
+    "title": "Is Salesforce Stock Still Worth Holding?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.tikr.com/blog/servicenow-is-down-46-5-in-2026-while-revenue-grew-20-5-its-gross-margin-explains-why?ref=yahoofinance&tlnk=yf-261224-vw4v692c",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysServiceNow stock is down 46. 5% in 2026, a deeper slide than Salesforce or Adobe, even though third-quarter revenue grew 20.",
+    "tag": "neutral",
+    "title": "ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why",
+    "why": ""
+   },
    {
     "date": "2026-12-23",
     "link": "https://www.fool.com/coverage/better-buy/2026/12/23/adobe-vs-okta-which-stock-is-a-better-buy-for-2027/",
-    "plain": "Adobe has over one billion monthly active users for its digital tools.",
+    "plain": "Adobe serves over one billion monthly active users on its platform.",
     "source": "Motley Fool",
     "summary": "Adobe serves over 1 billion monthly active users, while Okta secures more than 20,000 customers with cloud-based identity software.",
     "tag": "good",
     "title": "Adobe vs. Okta: Which Stock Is a Better Buy for 2027?",
-    "why": "Having a massive active user base helps drive steady business revenue."
+    "why": "A large active user base shows strong customer reach."
    },
    {
     "date": "2026-12-23",
     "link": "https://247wallst.com/investing/2026/12/23/figma-stock-went-from-122-to-14-in-under-17-months/",
-    "plain": "A report discussed the price changes and financial status of Figma, a design company.",
+    "plain": "",
     "source": "24/7 Wall St.",
     "summary": "Revenue is climbing, free cash flow is positive, and analysts still see big upside. So why does the market keep punishing Figma, and what would it take for the next earnings report to change the story?",
     "tag": "neutral",
     "title": "Figma Stock Went From $122 to $14 in Under 17 Months",
-    "why": "This is general market information about another company."
+    "why": ""
    },
    {
     "date": "2026-12-23",
     "link": "https://finance.yahoo.com/technology/ai/articles/personal-ai-assistant-booked-thanksgiving-120000870.html",
-    "plain": "An article discussed how personal digital assistants can now book appointments and handle shopping tasks.",
+    "plain": "",
     "source": "Fortune",
     "summary": "Businesses should pay attention to agentic commerce.",
     "tag": "neutral",
     "title": "My personal AI assistant booked a Thanksgiving morning tee time, and I will never book one myself again",
-    "why": "It is a general trend in technology rather than direct business news."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.tikr.com/blog/microsofts-copilot-seat-growth-slowed-to-about-15-last-quarter-it-has-halted-per-dan-nathan-can-ai-payback-survive?ref=yahoofinance&tlnk=yf-261223-rw5v7crm",
-    "plain": "A report noted that growth for Microsoft's artificial intelligence assistant slowed down recently.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysThe Information reported that Microsoft had about 38 million paid Microsoft 365 Copilot seats at the end of September, up about 15% in the quarter. Dan Nathan says Copilot\u2019s growth \u201chas halted.",
-    "tag": "neutral",
-    "title": "Microsoft\u2019s Copilot Seat Growth Slowed to About 15% Last Quarter. It \u201cHas Halted,\u201d per Dan Nathan. Can AI Payback Survive?",
-    "why": "The news focuses on a competitor rather than Adobe's direct operations."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://www.cnn.com/2026/12/22/business/video/cyber-monday-deals-bid-vod-hrzn?cid=external-feeds_iluminar_yahoo",
-    "plain": "Chatbots built into shopping apps helped drive record spending during Cyber Monday.",
-    "source": "CNN Business",
-    "summary": "CNN Senior Business Reporter David Goldman and CNN Business Reporter Rachel Siegel explain how chatbots built into shopping apps helped drive record-level spending during peak hours on Cyber Monday. Go to cnn.com/BreaksItDown to watch.",
-    "tag": "good",
-    "title": "How AI supercharged Cyber Monday",
-    "why": "Strong digital commerce helps support companies that build online shopping software."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://wwd.com/business-news/retail/mastercard-adobe-issue-positive-holiday-sales-reports-1239509443/",
-    "plain": "Adobe and Mastercard feel positive about holiday sales trends based on recent shopping data.",
-    "source": "WWD",
-    "summary": "Sales during the November to December stretch suggest that decent levels of consumer spending should continue into next year.",
-    "tag": "good",
-    "title": "Mastercard, Adobe Bullish on Holiday Sales Trends",
-    "why": "Healthy holiday spending indicates strong customer demand for digital services."
+    "why": ""
    }
   ],
-  "overview": "Recent news highlights Adobe's large user base, its connection to broader digital sales trends, and discussions around artificial intelligence and competing software tools."
+  "overview": "Adobe recently launched new artificial intelligence tools to help businesses handle shopping and transactions managed by AI agents."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 1.394,
   "city": "San Jose",
   "country": "United States",
-  "forward_pe": 6.6565495,
+  "forward_pe": 6.794186,
   "high_52w": 356.68,
   "industry": "Software - Application",
   "long_name": "Adobe Inc.",
   "low_52w": 190.12,
-  "market_cap": 79809347584.0,
-  "pe": 11.0425415,
+  "market_cap": 81459560448.0,
+  "pe": 11.455938,
   "profit_margin": 0.27374,
   "quote_type": "EQUITY",
   "revenue": 26641999872.0,

@@ -101,11 +101,39 @@
  },
  "news": [
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/video/why-lower-income-shoppers-are-driving-holiday-spending-144001689.html",
+   "date": "2026-12-24",
+   "link": "https://www.fool.com/investing/2026/12/24/american-express-stock-are-credit-card-delinquencies-rising/",
+   "source": "Motley Fool",
+   "summary": "One credit metric is getting worse, but a more telling one suggests that cardholders are in good shape.",
+   "title": "American Express Stock: Are Credit Card Delinquencies Rising?"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/video/cryptocurrency-wasnt-supposed-did-2026-180000233.html",
    "source": "Yahoo Finance Video",
-   "summary": "New data from Mastercard (MA) and Visa (V) suggest consumers are opening their wallets this holiday season, with in-store and online retail sales climbing 5.7% and 5%, respectively.\n\n\"The 8:30\" hosts, Jake Conley, Julie Hyman, and Pras Subramanian, break down the latest spending data and explore why spending growth among lower-income consumers appears to be outpacing that of higher earners.",
-   "title": "Why lower-income shoppers are driving holiday spending"
+   "summary": "Scott Melker discusses seven of the biggest trends seen across the crypto space in 2026, including the success and growth of stablecoins.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
+   "title": "The cryptocurrency that wasn't supposed to go up \u2014 but did in 2026"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/visa-inc-v-trending-stock-130008613.html",
+   "source": "Zacks",
+   "summary": "Recently, Zacks.com users have been paying close attention to Visa (V). This makes it worthwhile to examine what the stock has in store.",
+   "title": "Visa Inc. (V) Is a Trending Stock: Facts to Know Before Betting on It"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/visa-sees-canadian-e-commerce-112600115.html",
+   "source": "Zacks",
+   "summary": "V's holiday spending data reveals accelerating digital shopping across North America, with Canadian online growth outpacing the United States.",
+   "title": "Visa Sees Canadian E-Commerce Growth Outpace U.S.: A Growth Catalyst?"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/small-business/articles/ai-supposed-slow-hiring-visa-080000706.html",
+   "source": "Fortune",
+   "summary": "While the fear about AI and small business has been that one person with a chatbot would no longer need to hire anyone, Visa's data suggests the firms spending the most on AI are doing the opposite.",
+   "title": "AI was supposed to slow hiring. But Visa\u2019s heaviest AI users are spending 29 times more on employment and freelancers"
   },
   {
    "date": "2026-12-23",
@@ -113,116 +141,88 @@
    "source": "Trefis",
    "summary": "Many people who run their own money hold a lot of the iShares MSCI USA Quality GARP ETF, and \"quality\" makes it feel like the calm part of their savings. GARP stands for growth at a reasonable price, meaning US companies that grow fast and earn well but don't cost too much. This past week it rose about 7.5%, ahead of the 6% gain of an S&P 500 fund, which holds about 500 large US companies. Its record shows it rises more than the market and falls more, so it carries more stock market risk than th",
    "title": "Is The GARP ETF Riskier Than The S&P 500?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/strengthens-visa-v-durable-competitive-182253813.html",
-   "source": "Insider Monkey",
-   "summary": "Brown Brothers Harriman, an investment management firm, released its Q3 2026 institutional quarterly strategy update for the BBH U.S. Large Cap Equity \u2013 Core Select Institutional Strategy. The letter can be downloaded here. During the quarter, the Strategy generated a gross total return of 0.19%, compared to the S&P 500 Index\u2019s 2.3% return. Year-to-date, the [\u2026]",
-   "title": "Here\u2019s What Strengthens Visa\u2019s (V) Durable Competitive Position"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-may-fully-180934382.html",
-   "source": "Simply Wall St.",
-   "summary": "Visa has delivered a powerful run for shareholders over the past few years, so the live question is whether that kind of share price strength is matched by the returns the business earns on its capital. With the stock now trading at a higher level, the issue for you is whether those internal economics justify paying today\u2019s price. Visa has returned 109.0% over the past 5 years, which puts a lot of weight on the quality and durability of the returns it earns on every dollar invested in the...",
-   "title": "Visa (V) Stock May Be Fully Priced On Fresh AI Commerce News"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://247wallst.com/investing/2026/12/23/two-billionaire-founded-hedge-funds-made-opposite-moves-on-this-payments-giant-with-more-than-2-million-shares-at-stake/",
-   "source": "24/7 Wall St.",
-   "summary": "One hedge fund piled into Visa while another dumped millions of shares, and both filings landed in the same quarter. Before copying either bet, retirement investors should see what the numbers and a looming renewal cycle actually reveal.",
-   "title": "Two Billionaire-Founded Hedge Funds Made Opposite Moves on This Payments Giant, With More Than 2 Million Shares at Stake"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.cryptoprowl.com/releases/moonpay-launches-stablecoin-visa-card-for-businesses-8514",
-   "source": "CryptoProwl",
-   "summary": "Financial technology company MoonPay has launched a new stablecoin card in partnership with Visa (NYSE: $V) that is...",
-   "title": "MoonPay Launches Stablecoin Visa Card For Businesses"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "0299374371d7",
+  "digest": "4ae8c46e366b",
   "items": [
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/video/why-lower-income-shoppers-are-driving-holiday-spending-144001689.html",
-    "plain": "Shoppers spent more money this holiday season, with retail sales rising by over five percent.",
+    "date": "2026-12-24",
+    "link": "https://www.fool.com/investing/2026/12/24/american-express-stock-are-credit-card-delinquencies-rising/",
+    "plain": "Reports on credit card repayment trends show that cardholders are generally in good financial shape despite some mixed data.",
+    "source": "Motley Fool",
+    "summary": "One credit metric is getting worse, but a more telling one suggests that cardholders are in good shape.",
+    "tag": "neutral",
+    "title": "American Express Stock: Are Credit Card Delinquencies Rising?",
+    "why": "It shows cardholders can still pay their bills on time."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/video/cryptocurrency-wasnt-supposed-did-2026-180000233.html",
+    "plain": "A cryptocurrency video discussed the ongoing growth and success of digital currencies known as stablecoins.",
     "source": "Yahoo Finance Video",
-    "summary": "New data from Mastercard (MA) and Visa (V) suggest consumers are opening their wallets this holiday season, with in-store and online retail sales climbing 5.7% and 5%, respectively.\n\n\"The 8:30\" hosts, Jake Conley, Julie Hyman, and Pras Subramanian, break down the latest spending data and explore why spending growth among lower-income consumers appears to be outpacing that of higher earners.",
+    "summary": "Scott Melker discusses seven of the biggest trends seen across the crypto space in 2026, including the success and growth of stablecoins.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
+    "tag": "neutral",
+    "title": "The cryptocurrency that wasn't supposed to go up \u2014 but did in 2026",
+    "why": "It highlights digital money trends without changing Visa's business."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-inc-v-trending-stock-130008613.html",
+    "plain": "Many online users are paying close attention to Visa and looking at what is ahead for the company.",
+    "source": "Zacks",
+    "summary": "Recently, Zacks.com users have been paying close attention to Visa (V). This makes it worthwhile to examine what the stock has in store.",
+    "tag": "neutral",
+    "title": "Visa Inc. (V) Is a Trending Stock: Facts to Know Before Betting on It",
+    "why": "Public attention alone does not change business operations."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-sees-canadian-e-commerce-112600115.html",
+    "plain": "Holiday spending data shows that online shopping is growing quickly across North America, with Canada growing faster than the United States.",
+    "source": "Zacks",
+    "summary": "V's holiday spending data reveals accelerating digital shopping across North America, with Canadian online growth outpacing the United States.",
     "tag": "good",
-    "title": "Why lower-income shoppers are driving holiday spending",
-    "why": "More spending means more transaction fees for Visa."
+    "title": "Visa Sees Canadian E-Commerce Growth Outpace U.S.: A Growth Catalyst?",
+    "why": "More online shopping means more fees collected by Visa."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/small-business/articles/ai-supposed-slow-hiring-visa-080000706.html",
+    "plain": "Visa data shows that small businesses using artificial intelligence the most are spending much more money hiring workers and freelancers.",
+    "source": "Fortune",
+    "summary": "While the fear about AI and small business has been that one person with a chatbot would no longer need to hire anyone, Visa's data suggests the firms spending the most on AI are doing the opposite.",
+    "tag": "good",
+    "title": "AI was supposed to slow hiring. But Visa\u2019s heaviest AI users are spending 29 times more on employment and freelancers",
+    "why": "Higher spending by small businesses increases Visa transaction volumes."
    },
    {
     "date": "2026-12-23",
     "link": "https://www.trefis.com/stock/garp/articles/638110/is-the-ishares-garp-etf-riskier-than-the-s-p-500/2026-12-23",
-    "plain": "A specific investment fund that holds many large companies rose in value.",
+    "plain": "A financial article discussed an exchange-traded fund that holds fast-growing companies and how its recent returns compared to the broader market.",
     "source": "Trefis",
     "summary": "Many people who run their own money hold a lot of the iShares MSCI USA Quality GARP ETF, and \"quality\" makes it feel like the calm part of their savings. GARP stands for growth at a reasonable price, meaning US companies that grow fast and earn well but don't cost too much. This past week it rose about 7.5%, ahead of the 6% gain of an S&P 500 fund, which holds about 500 large US companies. Its record shows it rises more than the market and falls more, so it carries more stock market risk than th",
     "tag": "neutral",
     "title": "Is The GARP ETF Riskier Than The S&P 500?",
-    "why": "This is general stock market news, not about Visa's business operations."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/strengthens-visa-v-durable-competitive-182253813.html",
-    "plain": "An investment firm shared its quarterly update mentioning a large company strategy.",
-    "source": "Insider Monkey",
-    "summary": "Brown Brothers Harriman, an investment management firm, released its Q3 2026 institutional quarterly strategy update for the BBH U.S. Large Cap Equity \u2013 Core Select Institutional Strategy. The letter can be downloaded here. During the quarter, the Strategy generated a gross total return of 0.19%, compared to the S&P 500 Index\u2019s 2.3% return. Year-to-date, the [\u2026]",
-    "tag": "neutral",
-    "title": "Here\u2019s What Strengthens Visa\u2019s (V) Durable Competitive Position",
-    "why": "It discusses general portfolio performance rather than direct company news."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-may-fully-180934382.html",
-    "plain": "Financial writers discuss whether Visa's strong stock performance matches its actual business returns.",
-    "source": "Simply Wall St.",
-    "summary": "Visa has delivered a powerful run for shareholders over the past few years, so the live question is whether that kind of share price strength is matched by the returns the business earns on its capital. With the stock now trading at a higher level, the issue for you is whether those internal economics justify paying today\u2019s price. Visa has returned 109.0% over the past 5 years, which puts a lot of weight on the quality and durability of the returns it earns on every dollar invested in the...",
-    "tag": "neutral",
-    "title": "Visa (V) Stock May Be Fully Priced On Fresh AI Commerce News",
-    "why": "It focuses on share prices rather than operational business changes."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://247wallst.com/investing/2026/12/23/two-billionaire-founded-hedge-funds-made-opposite-moves-on-this-payments-giant-with-more-than-2-million-shares-at-stake/",
-    "plain": "Two large private investment funds made opposite buying and selling decisions regarding Visa shares.",
-    "source": "24/7 Wall St.",
-    "summary": "One hedge fund piled into Visa while another dumped millions of shares, and both filings landed in the same quarter. Before copying either bet, retirement investors should see what the numbers and a looming renewal cycle actually reveal.",
-    "tag": "neutral",
-    "title": "Two Billionaire-Founded Hedge Funds Made Opposite Moves on This Payments Giant, With More Than 2 Million Shares at Stake",
-    "why": "Investor trades do not change how the company operates."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.cryptoprowl.com/releases/moonpay-launches-stablecoin-visa-card-for-businesses-8514",
-    "plain": "MoonPay partnered with Visa to launch a new payment card for businesses using digital currency.",
-    "source": "CryptoProwl",
-    "summary": "Financial technology company MoonPay has launched a new stablecoin card in partnership with Visa (NYSE: $V) that is...",
-    "tag": "good",
-    "title": "MoonPay Launches Stablecoin Visa Card For Businesses",
-    "why": "New partnerships can expand Visa's payment network usage."
+    "why": "It discusses general market funds rather than Visa's operations."
    }
   ],
-  "overview": "Recent news shows Visa benefiting from strong holiday shopping and new business partnerships, alongside routine fund management activity."
+  "overview": "Recent news shows Visa benefiting from strong online shopping growth and small businesses using artificial intelligence to hire more workers, while overall credit health remains stable."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 0.768,
   "city": "San Francisco",
   "country": "United States",
   "employees": 34800.0,
-  "forward_pe": 25.726423,
-  "high_52w": 442.23,
+  "forward_pe": 26.087059,
+  "high_52w": 447.45,
   "industry": "Credit Services",
   "long_name": "Visa Inc.",
   "low_52w": 293.89,
-  "market_cap": 821708521472.0,
-  "pe": 35.775974,
+  "market_cap": 834106097664.0,
+  "pe": 35.936546,
   "profit_margin": 0.51203996,
   "quote_type": "EQUITY",
   "revenue": 45902999552.0,

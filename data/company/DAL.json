@@ -77,6 +77,20 @@
  },
  "news": [
   {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-stock-130833503.html",
+   "source": "Simply Wall St.",
+   "summary": "Delta Air Lines has delivered a powerful run over the past few years, which puts fresh attention on one basic issue for anyone looking at the stock today. With the share price now reflecting a long stretch of gains and renewed interest from large institutional holders, the open question is whether that price still lines up with the airline's earnings power. Over the past 5 years, Delta Air Lines has returned 121.8%, which makes it crucial to ask if the current valuation is still grounded in...",
+   "title": "Delta Air Lines (DAL) Stock May Be Undervalued As A Big Investor Lifts Its Stake"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.thestreet.com/travel/airasia-starts-charging-travelers-fuel-fee",
+   "source": "TheStreet",
+   "summary": "AirAsia\u2019s surcharge applies to international flights departing on or after Jan. 15.",
+   "title": "Another airline starts charging travelers a fuel fee"
+  },
+  {
    "date": "2026-12-23",
    "link": "https://www.fool.com/investing/2026/12/23/tesla-boeing-and-3-under-the-radar-stocks-set-to-soar-in-2027/",
    "source": "Motley Fool",
@@ -103,102 +117,88 @@
    "source": "Motley Fool",
    "summary": "The conglomerate\u2019s latest purchase could reveal more about its new leader\u2019s price discipline than about the quality of the business.",
    "title": "Greg Abel's Berkshire Spent $308.4 Million on Delta in 3 Days and Now Owns More Than 10% of the Airline"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.thestreet.com/investing/stocks/dal-delta-air-lines-jim-cramer-calls-delta-best-airline-says-he-would-buy-own-stock",
-   "source": "TheStreet",
-   "summary": "Cramer delivers a strong Delta Air Lines endorsement as investors weigh the airline\u2019s growth prospects.",
-   "title": "Jim Cramer makes emphatic buy call on major airline stock"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://www.trefis.com/stock/dal/articles/637476/should-you-buy-delta-stock-at-this-price/2026-12-22",
-   "source": "Trefis",
-   "summary": "Delta Air Lines stock sells for about 16 times its earnings over the past year, while the typical company in the S&P 500 sells for about 21 times. That is a discount of roughly a quarter for an airline whose sales are still growing. Is Delta a good business on sale at this price, or a fair price for one whose profits are under strain.",
-   "title": "Should You Buy Delta Stock At This Price?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9076ee913b0a",
+  "digest": "9690d3a39f65",
   "items": [
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-stock-130833503.html",
+    "plain": "A big investor increased its ownership stake in Delta Air Lines, raising questions about whether the stock price matches the company earnings.",
+    "source": "Simply Wall St.",
+    "summary": "Delta Air Lines has delivered a powerful run over the past few years, which puts fresh attention on one basic issue for anyone looking at the stock today. With the share price now reflecting a long stretch of gains and renewed interest from large institutional holders, the open question is whether that price still lines up with the airline's earnings power. Over the past 5 years, Delta Air Lines has returned 121.8%, which makes it crucial to ask if the current valuation is still grounded in...",
+    "tag": "neutral",
+    "title": "Delta Air Lines (DAL) Stock May Be Undervalued As A Big Investor Lifts Its Stake",
+    "why": "Investor buying shows interest but does not directly change business operations."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.thestreet.com/travel/airasia-starts-charging-travelers-fuel-fee",
+    "plain": "AirAsia started charging travelers an extra fuel fee for international flights.",
+    "source": "TheStreet",
+    "summary": "AirAsia\u2019s surcharge applies to international flights departing on or after Jan. 15.",
+    "tag": "neutral",
+    "title": "Another airline starts charging travelers a fuel fee",
+    "why": "This news is about another airline, not Delta."
+   },
    {
     "date": "2026-12-23",
     "link": "https://www.fool.com/investing/2026/12/23/tesla-boeing-and-3-under-the-radar-stocks-set-to-soar-in-2027/",
-    "plain": "",
+    "plain": "An article listed stocks that might do well in the future, mentioning falling jet fuel prices as a helpful factor.",
     "source": "Motley Fool",
     "summary": "A mix of catalysts, including robotaxis, contrarian value, the likelihood of falling jet fuel prices, tighter data center regulation, and an expanding addressable market, makes these five stocks excellent buys for 2027.",
     "tag": "good",
     "title": "Tesla, Boeing, and 3 Under-the-Radar Stocks Set to Soar in 2027",
-    "why": ""
+    "why": "Lower fuel costs reduce airline operating expenses."
    },
    {
     "date": "2026-12-23",
     "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-expands-community-outreach-152000574.html",
-    "plain": "",
+    "plain": "American Airlines expanded community outreach while dealing with rising fuel costs and weakening earnings estimates.",
     "source": "Zacks",
     "summary": "AAL's community outreach and revenue growth offer support, but rising fuel costs and weakening earnings estimates cloud its investment outlook.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "American Airlines Expands Community Outreach: Is AAL Stock a Hold Now?",
-    "why": ""
+    "why": "This news is about American Airlines, not Delta."
    },
    {
     "date": "2026-12-23",
     "link": "https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html",
-    "plain": "",
+    "plain": "A holiday financial guide discussed major market topics, Nvidia, and general money matters.",
     "source": "Yahoo Finance",
     "summary": "The Yahoo Finance guide to the holidays' key financial topics.",
     "tag": "neutral",
     "title": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more",
-    "why": ""
+    "why": "It is a general market guide that does not mention Delta."
    },
    {
     "date": "2026-12-23",
     "link": "https://www.fool.com/investing/2026/12/23/greg-abel-s-berkshire-spent-usd308-4-million-on-delta-in-3-days-and-now-owns-more-than-10-of-the-airline/",
-    "plain": "An investment company spent more than 300 million dollars to buy Delta shares over three days, owning over 10 percent now.",
+    "plain": "Berkshire Hathaway spent over 300 million dollars on Delta shares in three days, now owning more than ten percent of the airline.",
     "source": "Motley Fool",
     "summary": "The conglomerate\u2019s latest purchase could reveal more about its new leader\u2019s price discipline than about the quality of the business.",
     "tag": "good",
     "title": "Greg Abel's Berkshire Spent $308.4 Million on Delta in 3 Days and Now Owns More Than 10% of the Airline",
-    "why": "A massive investment shows strong outside confidence in the airline."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.thestreet.com/investing/stocks/dal-delta-air-lines-jim-cramer-calls-delta-best-airline-says-he-would-buy-own-stock",
-    "plain": "A well-known financial commentator strongly recommended Delta stock to the public.",
-    "source": "TheStreet",
-    "summary": "Cramer delivers a strong Delta Air Lines endorsement as investors weigh the airline\u2019s growth prospects.",
-    "tag": "good",
-    "title": "Jim Cramer makes emphatic buy call on major airline stock",
-    "why": "Positive public endorsement can bring more attention to the company."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://www.trefis.com/stock/dal/articles/637476/should-you-buy-delta-stock-at-this-price/2026-12-22",
-    "plain": "Delta shares sell for a lower price compared to typical companies, while its sales continue to grow.",
-    "source": "Trefis",
-    "summary": "Delta Air Lines stock sells for about 16 times its earnings over the past year, while the typical company in the S&P 500 sells for about 21 times. That is a discount of roughly a quarter for an airline whose sales are still growing. Is Delta a good business on sale at this price, or a fair price for one whose profits are under strain.",
-    "tag": "mixed",
-    "title": "Should You Buy Delta Stock At This Price?",
-    "why": "Growing sales are positive, but profits face some strain."
+    "why": "Major investment shows strong confidence from a large financial buyer."
    }
   ],
-  "overview": "Recent news shows a large company buying a major stake in Delta, while analysts discuss the airline's price and business value."
+  "overview": "Recent news focuses on big investors buying more shares of Delta Air Lines and discussions about airline costs and market trends."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 1.393,
   "city": "Atlanta",
   "country": "United States",
   "employees": 100000.0,
-  "forward_pe": 11.23455,
+  "forward_pe": 11.278628,
   "high_52w": 95.68,
   "industry": "Airlines",
   "long_name": "Delta Air Lines, Inc.",
   "low_52w": 55.28,
-  "market_cap": 55001473024.0,
-  "pe": 16.360077,
+  "market_cap": 55429120000.0,
+  "pe": 16.816366,
   "profit_margin": 0.04581,
   "quote_type": "EQUITY",
   "revenue": 71799996416.0,

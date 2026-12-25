@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-flags-hidden-opportunity-211300761.html",
-   "source": "GuruFocus.com",
-   "summary": "Wall Street may be overlooking an indirect AI beneficiary.",
-   "title": "Goldman Sachs Flags a Hidden Opportunity in Steel Stocks"
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-faces-dealmaking-021737879.html",
+   "source": "Insider Monkey",
+   "summary": "The Goldman Sachs Group, Inc. (NYSE:GS) ranked sixth in our article, Bank Stocks Just Entered a Bear Market\u2014Here\u2019s Why Hedge Funds Are Betting on These 10 Stocks. Bank stocks have had a tough few months, pushing the whole sector now into a bear market. According to investment manager Potomac, the benchmark index designed to track [\u2026]",
+   "title": "Goldman Sachs (GS) Faces a Dealmaking Slowdown as Hedge Fund Ownership Rises"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/technology/ai/articles/clickhouse-500m-series-e-broad-183732097.html",
-   "source": "Forkast News",
-   "summary": "ClickHouse disclosed a $500 million Series E and broad platform investment plans, but did not specify an agent-focused allocation or link the financing to agent demand.",
-   "title": "ClickHouse\u2019s $500M Series E: Broad Platform Plans, No Agent Budget Disclosed"
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Former CFTC Chairman J. Christopher Giancarlo breaks down to Yahoo Finance Executive Editor Brian Sozzi why the Binance hack doesn't scare him, how the Jensen Huang saga will become a political football for both parties, and why lawmakers trading stocks is \"outrageous.\"",
+   "title": "Former CFTC Chair: Nothing you do with money is private anymore"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://www.marketbeat.com/articles/2-new-tailwinds-could-help-anthropic-stock-after-its-nasdaq-100-sell-off/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "source": "MarketBeat",
-   "summary": "Anthropic's Nasdaq-100 inclusion and a possible $17 billion NVIDIA chip financing deal offer tailwinds, even as its $900.9 billion in spending commitments stoke financial concerns.",
-   "title": "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off"
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-leads-2026-m-boom-142900724.html",
+   "source": "Zacks",
+   "summary": "GS' $1.9T in advised M&A deals so far in 2026 and rising advisory fees set up the question of whether momentum can continue in 2027.",
+   "title": "Goldman Leads 2026 M&A Boom: Will Advisory Fees Grow in 2027?"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://247wallst.com/investing/2026/12/23/all-6-big-bank-stocks-are-losing-in-a-winning-year-for-the-sp-500/",
+   "date": "2026-12-24",
+   "link": "https://247wallst.com/investing/2026/12/24/dow-jones-today-china-trade-truce-lifts-tech-but-chip-bill-could-sink-stocks/",
    "source": "24/7 Wall St.",
-   "summary": "Profits grew at every one of the six biggest U.S. banks, yet their shares keep sinking. Something in the bond market has investors spooked, and a January test could show whether they're right or just early.",
-   "title": "All 6 Big Bank Stocks Are Losing in a Winning Year for the S&P 500"
+   "summary": "The Dow reclaimed a milestone on a trade truce, yet a quiet holiday week, 5% Treasury yields, and one pending presidential signature could undo the rally. Here is what retail investors should watch before the early close.",
+   "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/economy/policy/articles/much-ai-adding-u-inflation-124132926.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- Goldman Sachs economists estimate that AI-related price pressures are adding about 0.5 percentage point to U.S. core PCE inflation, as demand from data centers for computer memory and other inputs has \"spilled over to consumer prices.\"",
-   "title": "How much is AI adding to U.S. inflation? Goldman Sachs weighs in"
+   "date": "2026-12-24",
+   "link": "https://247wallst.com/investing/etf/2026/12/24/what-holders-of-this-enhanced-dividend-income-etf-should-watch-before-counting-on-the-next-monthly-check/",
+   "source": "24/7 Wall St.",
+   "summary": "DIVO's headline yield looks generous, but a one-time payout is flattering the number while safe Treasuries close in. Two signals, one in rates and one in the fund's option book, will reveal how secure your monthly check really is.",
+   "title": "What Holders of This Enhanced Dividend Income ETF Should Watch Before Counting on the Next Monthly Check"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://www.tikr.com/blog/general-motors-just-gained-10-in-a-week-on-goldman-sachs-and-its-nasdaq-100-debut-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-jr33jxvv",
-   "source": "TIKR",
-   "summary": "Key TakeawaysGeneral Motors (GM) gained 10. 4% in the week through Dec.",
-   "title": "General Motors Just Gained 10% in a Week on Goldman Sachs and Its Nasdaq-100 Debut. Take Profits, or Buy More?"
+   "date": "2026-12-24",
+   "link": "https://247wallst.com/investing/2026/12/24/ibm-on-track-to-rejoin-the-dogs-of-the-dow-is-its-dividend-worth-buying-for/",
+   "source": "24/7 Wall St.",
+   "summary": "IBM's slump handed it a spot among the Dow's highest yielders, but the stock's recent rally could snatch it away before the year closes. What does that mean for income investors counting on a century-old payout?",
+   "title": "IBM on Track to Rejoin the Dogs of the Dow. Is Its Dividend Worth Buying For?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "bf3f406eb298",
+  "digest": "7a2de10adb85",
   "items": [
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-flags-hidden-opportunity-211300761.html",
-    "plain": "Goldman Sachs pointed out that steel stocks might benefit indirectly from artificial intelligence technology.",
-    "source": "GuruFocus.com",
-    "summary": "Wall Street may be overlooking an indirect AI beneficiary.",
-    "tag": "neutral",
-    "title": "Goldman Sachs Flags a Hidden Opportunity in Steel Stocks",
-    "why": "It shares market research without affecting direct business earnings."
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-faces-dealmaking-021737879.html",
+    "plain": "Goldman Sachs is dealing with a slow period for making company deals while outside funds buy more bank shares.",
+    "source": "Insider Monkey",
+    "summary": "The Goldman Sachs Group, Inc. (NYSE:GS) ranked sixth in our article, Bank Stocks Just Entered a Bear Market\u2014Here\u2019s Why Hedge Funds Are Betting on These 10 Stocks. Bank stocks have had a tough few months, pushing the whole sector now into a bear market. According to investment manager Potomac, the benchmark index designed to track [\u2026]",
+    "tag": "bad",
+    "title": "Goldman Sachs (GS) Faces a Dealmaking Slowdown as Hedge Fund Ownership Rises",
+    "why": "Fewer deals mean less fee money for the bank."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/technology/ai/articles/clickhouse-500m-series-e-broad-183732097.html",
-    "plain": "ClickHouse raised five hundred million dollars in funding for new platform plans.",
-    "source": "Forkast News",
-    "summary": "ClickHouse disclosed a $500 million Series E and broad platform investment plans, but did not specify an agent-focused allocation or link the financing to agent demand.",
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html",
+    "plain": "A former financial official discussed money privacy, crypto hacks, and politicians trading stocks in a video interview.",
+    "source": "Yahoo Finance Video",
+    "summary": "Former CFTC Chairman J. Christopher Giancarlo breaks down to Yahoo Finance Executive Editor Brian Sozzi why the Binance hack doesn't scare him, how the Jensen Huang saga will become a political football for both parties, and why lawmakers trading stocks is \"outrageous.\"",
     "tag": "neutral",
-    "title": "ClickHouse\u2019s $500M Series E: Broad Platform Plans, No Agent Budget Disclosed",
-    "why": "It reports another company raising money, not Goldman Sachs itself."
+    "title": "Former CFTC Chair: Nothing you do with money is private anymore",
+    "why": "The interview discusses general financial topics without affecting the bank directly."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://www.marketbeat.com/articles/2-new-tailwinds-could-help-anthropic-stock-after-its-nasdaq-100-sell-off/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "Anthropic faced financial concerns despite potential new funding and stock market inclusion.",
-    "source": "MarketBeat",
-    "summary": "Anthropic's Nasdaq-100 inclusion and a possible $17 billion NVIDIA chip financing deal offer tailwinds, even as its $900.9 billion in spending commitments stoke financial concerns.",
-    "tag": "neutral",
-    "title": "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off",
-    "why": "It discusses a different company's market events."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://247wallst.com/investing/2026/12/23/all-6-big-bank-stocks-are-losing-in-a-winning-year-for-the-sp-500/",
-    "plain": "Profits grew at the six biggest American banks, but investor worries caused stock prices to drop.",
-    "source": "24/7 Wall St.",
-    "summary": "Profits grew at every one of the six biggest U.S. banks, yet their shares keep sinking. Something in the bond market has investors spooked, and a January test could show whether they're right or just early.",
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-leads-2026-m-boom-142900724.html",
+    "plain": "Goldman led a huge wave of company mergers and acquisitions worth trillions of dollars, raising advisory fees.",
+    "source": "Zacks",
+    "summary": "GS' $1.9T in advised M&A deals so far in 2026 and rising advisory fees set up the question of whether momentum can continue in 2027.",
     "tag": "good",
-    "title": "All 6 Big Bank Stocks Are Losing in a Winning Year for the S&P 500",
-    "why": "Growing profits show the underlying banking business is healthy."
+    "title": "Goldman Leads 2026 M&A Boom: Will Advisory Fees Grow in 2027?",
+    "why": "Advising on large mergers brings in higher fee revenue."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/economy/policy/articles/much-ai-adding-u-inflation-124132926.html",
-    "plain": "Goldman Sachs economists estimated that artificial intelligence demand is driving up general consumer prices.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- Goldman Sachs economists estimate that AI-related price pressures are adding about 0.5 percentage point to U.S. core PCE inflation, as demand from data centers for computer memory and other inputs has \"spilled over to consumer prices.\"",
+    "date": "2026-12-24",
+    "link": "https://247wallst.com/investing/2026/12/24/dow-jones-today-china-trade-truce-lifts-tech-but-chip-bill-could-sink-stocks/",
+    "plain": "The stock market went up due to a trade agreement with China, though new laws and high bond yields pose risks.",
+    "source": "24/7 Wall St.",
+    "summary": "The Dow reclaimed a milestone on a trade truce, yet a quiet holiday week, 5% Treasury yields, and one pending presidential signature could undo the rally. Here is what retail investors should watch before the early close.",
     "tag": "neutral",
-    "title": "How much is AI adding to U.S. inflation? Goldman Sachs weighs in",
-    "why": "It provides economic analysis rather than direct business income."
+    "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks",
+    "why": "This is general market news about stock indexes."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://www.tikr.com/blog/general-motors-just-gained-10-in-a-week-on-goldman-sachs-and-its-nasdaq-100-debut-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-jr33jxvv",
-    "plain": "General Motors gained value after a market debut and mention by Goldman Sachs.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysGeneral Motors (GM) gained 10. 4% in the week through Dec.",
+    "date": "2026-12-24",
+    "link": "https://247wallst.com/investing/etf/2026/12/24/what-holders-of-this-enhanced-dividend-income-etf-should-watch-before-counting-on-the-next-monthly-check/",
+    "plain": "An investment fund with monthly payouts faces questions about whether its high payments will last.",
+    "source": "24/7 Wall St.",
+    "summary": "DIVO's headline yield looks generous, but a one-time payout is flattering the number while safe Treasuries close in. Two signals, one in rates and one in the fund's option book, will reveal how secure your monthly check really is.",
     "tag": "neutral",
-    "title": "General Motors Just Gained 10% in a Week on Goldman Sachs and Its Nasdaq-100 Debut. Take Profits, or Buy More?",
-    "why": "It tracks another company's stock market performance."
+    "title": "What Holders of This Enhanced Dividend Income ETF Should Watch Before Counting on the Next Monthly Check",
+    "why": "This report focuses on a specific dividend fund, not Goldman."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://247wallst.com/investing/2026/12/24/ibm-on-track-to-rejoin-the-dogs-of-the-dow-is-its-dividend-worth-buying-for/",
+    "plain": "IBM is heading toward a list of high-yielding stocks in a major market index due to a price drop.",
+    "source": "24/7 Wall St.",
+    "summary": "IBM's slump handed it a spot among the Dow's highest yielders, but the stock's recent rally could snatch it away before the year closes. What does that mean for income investors counting on a century-old payout?",
+    "tag": "neutral",
+    "title": "IBM on Track to Rejoin the Dogs of the Dow. Is Its Dividend Worth Buying For?",
+    "why": "This news is strictly about IBM stock performance."
    }
   ],
-  "overview": "Goldman Sachs recently found hidden potential in steel stocks, shared economic views on artificial intelligence, and was mentioned in reports about big banks and General Motors."
+  "overview": "Goldman Sachs faces a slower deal market even as it leads major business mergers, while broader financial news covers trading rules and market trends."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 1.285,
   "city": "New York",
   "country": "United States",
   "employees": 47500.0,
-  "forward_pe": 10.994969,
+  "forward_pe": 11.017062,
   "high_52w": 1153.99,
   "industry": "Capital Markets",
   "long_name": "The Goldman Sachs Group, Inc.",
   "low_52w": 770.09,
-  "market_cap": 235250139136.0,
-  "pe": 11.726958,
+  "market_cap": 236282740736.0,
+  "pe": 11.778432,
   "profit_margin": 0.31208,
   "quote_type": "EQUITY",
   "revenue": 71036002304.0,

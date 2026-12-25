@@ -101,11 +101,39 @@
  },
  "news": [
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/video/why-lower-income-shoppers-are-driving-holiday-spending-144001689.html",
+   "date": "2026-12-24",
+   "link": "https://www.fool.com/investing/2026/12/24/american-express-stock-are-credit-card-delinquencies-rising/",
+   "source": "Motley Fool",
+   "summary": "One credit metric is getting worse, but a more telling one suggests that cardholders are in good shape.",
+   "title": "American Express Stock: Are Credit Card Delinquencies Rising?"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-surpasses-market-returns-214503455.html",
+   "source": "Zacks",
+   "summary": "MasterCard (MA) concluded the recent trading session at $685.49, signifying a +1.8% move from its prior day's close.",
+   "title": "MasterCard (MA) Surpasses Market Returns: Some Facts Worth Knowing"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/video/cryptocurrency-wasnt-supposed-did-2026-180000233.html",
    "source": "Yahoo Finance Video",
-   "summary": "New data from Mastercard (MA) and Visa (V) suggest consumers are opening their wallets this holiday season, with in-store and online retail sales climbing 5.7% and 5%, respectively.\n\n\"The 8:30\" hosts, Jake Conley, Julie Hyman, and Pras Subramanian, break down the latest spending data and explore why spending growth among lower-income consumers appears to be outpacing that of higher earners.",
-   "title": "Why lower-income shoppers are driving holiday spending"
+   "summary": "Scott Melker discusses seven of the biggest trends seen across the crypto space in 2026, including the success and growth of stablecoins.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
+   "title": "The cryptocurrency that wasn't supposed to go up \u2014 but did in 2026"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.trefis.com/stock/qual/articles/638343/what-100-000-in-qual-quality-etf-became-over-10-years/2026-12-24",
+   "source": "Trefis",
+   "summary": "The iShares MSCI USA Quality Factor ETF (QUAL) holds large US companies that its index rates as high quality. That name suggests two jobs, growing the money and falling less than the market when things go wrong. Over ten years it did the first, though it trailed a plain S&P 500 fund, which holds the largest US companies. On the second, it fell just as hard as the market in its worst weeks.",
+   "title": "What $100,000 In QUAL Quality ETF Became Over 10 Years"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/visa-sees-canadian-e-commerce-112600115.html",
+   "source": "Zacks",
+   "summary": "V's holiday spending data reveals accelerating digital shopping across North America, with Canadian online growth outpacing the United States.",
+   "title": "Visa Sees Canadian E-Commerce Growth Outpace U.S.: A Growth Catalyst?"
   },
   {
    "date": "2026-12-23",
@@ -113,116 +141,88 @@
    "source": "Insider Monkey",
    "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks [\u2026]",
    "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.thestreet.com/restaurants/starbucks-christmas-eve-gift-card-shopping-2026",
-   "source": "TheStreet",
-   "summary": "The coffee giant expects millions of shoppers to turn to a familiar last-minute gift as it celebrates a milestone 25 years in the making.",
-   "title": "Starbucks reveals a major holiday shopping trend ahead of Christmas Eve"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/stronger-online-spending-support-visas-141900474.html",
-   "source": "Zacks",
-   "summary": "V enters 2027 with stronger holiday spending, rising online sales and AI-assisted shopping offering potential support for its payments business.",
-   "title": "Can Stronger Online Spending Support Visa's Growth in 2027?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/u-holiday-sales-jump-5-112700461.html",
-   "source": "Zacks",
-   "summary": "MA's holiday spending data reveals strong consumer demand, fueled by technology purchases and online shopping.",
-   "title": "U.S. Holiday Sales Jump 5.7%: Is Mastercard Positioned to Gain?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.retail-insight-network.com/news/us-holiday-retail-sales-rise-5-7-mastercard/",
-   "source": "Retail Insight Network",
-   "summary": "Electronics and software emerged as the fastest-growing sector, with spending jumping 18.4% compared with the same period a year earlier.",
-   "title": "US holiday retail sales rise 5.7%, says Mastercard SpendingPulse"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "602e07db4407",
+  "digest": "ee0d8a268fcb",
   "items": [
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/video/why-lower-income-shoppers-are-driving-holiday-spending-144001689.html",
-    "plain": "Mastercard data shows holiday sales grew 5.7 percent in stores and 5 percent online, with lower-income shoppers spending more.",
+    "date": "2026-12-24",
+    "link": "https://www.fool.com/investing/2026/12/24/american-express-stock-are-credit-card-delinquencies-rising/",
+    "plain": "A report on credit cards shows that while one money measure is worse, another shows people using cards are doing well.",
+    "source": "Motley Fool",
+    "summary": "One credit metric is getting worse, but a more telling one suggests that cardholders are in good shape.",
+    "tag": "neutral",
+    "title": "American Express Stock: Are Credit Card Delinquencies Rising?",
+    "why": "It shows mixed signs about whether people can pay their bills."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-surpasses-market-returns-214503455.html",
+    "plain": "Mastercard stock ended its last trading day at $685.49, which is up 1.8 percent from the day before.",
+    "source": "Zacks",
+    "summary": "MasterCard (MA) concluded the recent trading session at $685.49, signifying a +1.8% move from its prior day's close.",
+    "tag": "neutral",
+    "title": "MasterCard (MA) Surpasses Market Returns: Some Facts Worth Knowing",
+    "why": "Daily stock price changes do not change core business operations."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/video/cryptocurrency-wasnt-supposed-did-2026-180000233.html",
+    "plain": "A video discussed crypto trends in 2026, including the growth and success of digital currencies pegged to stable values.",
     "source": "Yahoo Finance Video",
-    "summary": "New data from Mastercard (MA) and Visa (V) suggest consumers are opening their wallets this holiday season, with in-store and online retail sales climbing 5.7% and 5%, respectively.\n\n\"The 8:30\" hosts, Jake Conley, Julie Hyman, and Pras Subramanian, break down the latest spending data and explore why spending growth among lower-income consumers appears to be outpacing that of higher earners.",
+    "summary": "Scott Melker discusses seven of the biggest trends seen across the crypto space in 2026, including the success and growth of stablecoins.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
+    "tag": "neutral",
+    "title": "The cryptocurrency that wasn't supposed to go up \u2014 but did in 2026",
+    "why": "It is a general industry discussion about digital money trends."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.trefis.com/stock/qual/articles/638343/what-100-000-in-qual-quality-etf-became-over-10-years/2026-12-24",
+    "plain": "An investment fund that holds large, high quality companies grew over ten years but fell as hard as the market during bad weeks.",
+    "source": "Trefis",
+    "summary": "The iShares MSCI USA Quality Factor ETF (QUAL) holds large US companies that its index rates as high quality. That name suggests two jobs, growing the money and falling less than the market when things go wrong. Over ten years it did the first, though it trailed a plain S&P 500 fund, which holds the largest US companies. On the second, it fell just as hard as the market in its worst weeks.",
+    "tag": "neutral",
+    "title": "What $100,000 In QUAL Quality ETF Became Over 10 Years",
+    "why": "It describes past results for a specific investment fund."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-sees-canadian-e-commerce-112600115.html",
+    "plain": "Holiday data shows fast digital shopping growth across North America, with online shopping in Canada growing faster than in the United States.",
+    "source": "Zacks",
+    "summary": "V's holiday spending data reveals accelerating digital shopping across North America, with Canadian online growth outpacing the United States.",
     "tag": "good",
-    "title": "Why lower-income shoppers are driving holiday spending",
-    "why": "More shopping means more transaction fees for Mastercard."
+    "title": "Visa Sees Canadian E-Commerce Growth Outpace U.S.: A Growth Catalyst?",
+    "why": "More online shopping means more transactions processed for payment networks."
    },
    {
     "date": "2026-12-23",
     "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
-    "plain": "Hedge funds invest money in various companies, ranking electric car and ride-hailing stocks by popularity.",
+    "plain": "A report lists stocks that are more popular than Tesla among professional money managers heading into the year 2027.",
     "source": "Insider Monkey",
     "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks [\u2026]",
     "tag": "neutral",
     "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
-    "why": "This is general investment news not about Mastercard."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.thestreet.com/restaurants/starbucks-christmas-eve-gift-card-shopping-2026",
-    "plain": "Starbucks expects shoppers to buy many last-minute gifts as it celebrates a milestone anniversary.",
-    "source": "TheStreet",
-    "summary": "The coffee giant expects millions of shoppers to turn to a familiar last-minute gift as it celebrates a milestone 25 years in the making.",
-    "tag": "neutral",
-    "title": "Starbucks reveals a major holiday shopping trend ahead of Christmas Eve",
-    "why": "This focuses on Starbucks rather than Mastercard's business."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/stronger-online-spending-support-visas-141900474.html",
-    "plain": "Stronger holiday spending and online shopping offer potential support for digital payment businesses entering the new year.",
-    "source": "Zacks",
-    "summary": "V enters 2027 with stronger holiday spending, rising online sales and AI-assisted shopping offering potential support for its payments business.",
-    "tag": "good",
-    "title": "Can Stronger Online Spending Support Visa's Growth in 2027?",
-    "why": "Increased digital spending boosts payment processing activity."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/u-holiday-sales-jump-5-112700461.html",
-    "plain": "Mastercard spending data reveals strong consumer demand supported by technology purchases and online shopping.",
-    "source": "Zacks",
-    "summary": "MA's holiday spending data reveals strong consumer demand, fueled by technology purchases and online shopping.",
-    "tag": "good",
-    "title": "U.S. Holiday Sales Jump 5.7%: Is Mastercard Positioned to Gain?",
-    "why": "Higher consumer demand creates more card transactions."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.retail-insight-network.com/news/us-holiday-retail-sales-rise-5-7-mastercard/",
-    "plain": "Mastercard SpendingPulse reports that U.S. holiday retail sales rose 5.7 percent, led by electronics and software.",
-    "source": "Retail Insight Network",
-    "summary": "Electronics and software emerged as the fastest-growing sector, with spending jumping 18.4% compared with the same period a year earlier.",
-    "tag": "good",
-    "title": "US holiday retail sales rise 5.7%, says Mastercard SpendingPulse",
-    "why": "Growth in retail sales increases Mastercard's transaction volume."
+    "why": "It reports on portfolio choices made by large investment funds."
    }
   ],
-  "overview": "Recent news shows that holiday retail spending grew by 5.7 percent, driven by strong online purchases and electronics, which Mastercard tracks through its data reports."
+  "overview": "Recent news covers credit card health, stock market prices, cryptocurrency trends, investment funds, holiday shopping data, and popular stocks among large investors."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 0.752,
   "city": "Purchase",
   "country": "United States",
   "employees": 39800.0,
-  "forward_pe": 29.03994,
-  "high_52w": 682.16,
+  "forward_pe": 29.562632,
+  "high_52w": 685.49,
   "industry": "Credit Services",
   "long_name": "Mastercard Incorporated",
   "low_52w": 464.52,
-  "market_cap": 586623877120.0,
-  "pe": 35.236523,
+  "market_cap": 597182513152.0,
+  "pe": 35.870747,
   "profit_margin": 0.46732,
   "quote_type": "EQUITY",
   "revenue": 36288000000.0,

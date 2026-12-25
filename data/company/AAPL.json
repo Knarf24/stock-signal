@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-23",
-   "link": "https://247wallst.com/investing/2026/12/23/jim-cramers-5-stocks-to-gift-a-child-for-the-next-10-to-20-years/",
-   "source": "24/7 Wall St.",
-   "summary": "Jim Cramer says to split a child's gift evenly across five stocks, but two of them have never turned a profit and one just stumbled on day one. Which picks carry the real risk for the next two decades?",
-   "title": "Jim Cramer\u2019s 5 Stocks to Gift a Child for the Next 10 to 20 Years"
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Apple (AAPL) is back at the top as the most valuable company in the world, as its market cap nears $5 trillion.\n\nYahoo Finance Executive Editor Brian Sozzi assesses the tech giant's latest stock moves and performance.",
+   "title": "Apple reclaims title as most valuable company, re-approaches $5T"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
-   "source": "Reuters",
-   "summary": "By Saeed Azhar, Purvi Agarwal and Anjana Jayakrishnan Nair NEW YORK, Dec 23 (Reuters) - Wall Street's main indexes ended higher on Wednesday, fueled by gains in chipmakers led by Nvidia, but the",
-   "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution"
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi breaks down what the market may be trying to tell investors as indexes continue to defy the odds. Plus, Nvidia (NVDA) CEO Jensen Huang returns to the public eye after taking interviews and appearing on podcasts; Sozzi weighs in on what the embattled AI leader should be doing as he works to regain public trust.\n\nSozzi sits down with Beacon Holdings CEO Nilam Ganenthiran about how his company helps smaller businesses adopt and integrate AI platforms into their workflows.",
+   "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St."
   },
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html",
-   "source": "GuruFocus.com",
-   "summary": "Yorkville Ives sees a powerful AI opportunity for Apple that is not yet reflected in how the company is valued",
-   "title": "AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos"
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi lays out three things that the Magnificent Seven needs in 2027 to turn it around after badly lagging the equal-weight S&amp;P 500 in the fourth quarter.",
+   "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://stocktwits.com/news-articles/markets/equity/asml-reportedly-lobbying-congress-to-soften-match-act-enforcement-after-chip-bill-passes/cNdKv7SRa7G",
-   "source": "Stocktwits",
-   "summary": "A 150-day window would open for Washington, the Netherlands and Japan to align on enforcement, once President Donald Trump approves the package.",
-   "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes"
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html",
+   "source": "Yahoo Finance",
+   "summary": "Apple is about to log another big win.",
+   "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/fueled-apple-aapl-outperformance-q3-183100989.html",
-   "source": "Insider Monkey",
-   "summary": "Brown Brothers Harriman, an investment management firm, released its Q3 2026 institutional quarterly strategy update for the BBH U.S. Large Cap Equity \u2013 Core Select Institutional Strategy. The letter can be downloaded here. During the quarter, the Strategy generated a gross total return of 0.19%, compared to the S&P 500 Index\u2019s 2.3% return. Year-to-date, the [\u2026]",
-   "title": "Here\u2019s What Fueled Apple\u2019s (AAPL) Outperformance in Q3"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.fool.com/investing/2026/12/23/1-unstoppable-stock-to-buy-before-it-joins-nvidia-alphabet-in-the-3-trillion-club/",
+   "date": "2026-12-24",
+   "link": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/",
    "source": "Motley Fool",
-   "summary": "This company could grow well beyond the $3 trillion club over the next few years.",
-   "title": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club"
+   "summary": "Apple has enjoyed a fantastic year.",
+   "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
+   "source": "Motley Fool",
+   "summary": "All the leading players work with this powerhouse tech stock.",
+   "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9b767a268453",
+  "digest": "f711bfbc69da",
   "items": [
    {
-    "date": "2026-12-23",
-    "link": "https://247wallst.com/investing/2026/12/23/jim-cramers-5-stocks-to-gift-a-child-for-the-next-10-to-20-years/",
-    "plain": "A television commentator named Jim Cramer suggested Apple as a gift stock for children.",
-    "source": "24/7 Wall St.",
-    "summary": "Jim Cramer says to split a child's gift evenly across five stocks, but two of them have never turned a profit and one just stumbled on day one. Which picks carry the real risk for the next two decades?",
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
+    "plain": "Apple is once again the most valuable company in the world as its total market value nears five trillion dollars.",
+    "source": "Yahoo Finance Video",
+    "summary": "Apple (AAPL) is back at the top as the most valuable company in the world, as its market cap nears $5 trillion.\n\nYahoo Finance Executive Editor Brian Sozzi assesses the tech giant's latest stock moves and performance.",
     "tag": "good",
-    "title": "Jim Cramer\u2019s 5 Stocks to Gift a Child for the Next 10 to 20 Years",
-    "why": "It brings positive attention and long term supporters."
+    "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+    "why": "It shows the company is worth more than any other."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
-    "plain": "The stock market went up overall, led by chip companies like Nvidia.",
-    "source": "Reuters",
-    "summary": "By Saeed Azhar, Purvi Agarwal and Anjana Jayakrishnan Nair NEW YORK, Dec 23 (Reuters) - Wall Street's main indexes ended higher on Wednesday, fueled by gains in chipmakers led by Nvidia, but the",
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi breaks down what the market may be trying to tell investors as indexes continue to defy the odds. Plus, Nvidia (NVDA) CEO Jensen Huang returns to the public eye after taking interviews and appearing on podcasts; Sozzi weighs in on what the embattled AI leader should be doing as he works to regain public trust.\n\nSozzi sits down with Beacon Holdings CEO Nilam Ganenthiran about how his company helps smaller businesses adopt and integrate AI platforms into their workflows.",
     "tag": "neutral",
-    "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-    "why": "This is general market news, not directly about Apple."
+    "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
+    "why": ""
    },
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html",
-    "plain": "A bank predicts Apple will sell ten million special phone sets due to new artificial intelligence features.",
-    "source": "GuruFocus.com",
-    "summary": "Yorkville Ives sees a powerful AI opportunity for Apple that is not yet reflected in how the company is valued",
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi lays out three things that the Magnificent Seven needs in 2027 to turn it around after badly lagging the equal-weight S&amp;P 500 in the fourth quarter.",
+    "tag": "neutral",
+    "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+    "why": ""
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html",
+    "plain": "Apple keeps making large amounts of profit while outperforming other tech leaders.",
+    "source": "Yahoo Finance",
+    "summary": "Apple is about to log another big win.",
     "tag": "good",
-    "title": "AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos",
-    "why": "Higher phone sales bring in more money."
+    "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
+    "why": "Consistent high profits help the business grow stronger."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://stocktwits.com/news-articles/markets/equity/asml-reportedly-lobbying-congress-to-soften-match-act-enforcement-after-chip-bill-passes/cNdKv7SRa7G",
-    "plain": "A company named ASML is lobbying Congress about enforcement rules after a chip bill passed.",
-    "source": "Stocktwits",
-    "summary": "A 150-day window would open for Washington, the Netherlands and Japan to align on enforcement, once President Donald Trump approves the package.",
-    "tag": "neutral",
-    "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
-    "why": "This is about another company, not Apple's business."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/fueled-apple-aapl-outperformance-q3-183100989.html",
-    "plain": "An investment firm discussed its quarterly strategy and mentioned Apple's performance.",
-    "source": "Insider Monkey",
-    "summary": "Brown Brothers Harriman, an investment management firm, released its Q3 2026 institutional quarterly strategy update for the BBH U.S. Large Cap Equity \u2013 Core Select Institutional Strategy. The letter can be downloaded here. During the quarter, the Strategy generated a gross total return of 0.19%, compared to the S&P 500 Index\u2019s 2.3% return. Year-to-date, the [\u2026]",
-    "tag": "neutral",
-    "title": "Here\u2019s What Fueled Apple\u2019s (AAPL) Outperformance in Q3",
-    "why": "It shares past investment results without new business updates."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.fool.com/investing/2026/12/23/1-unstoppable-stock-to-buy-before-it-joins-nvidia-alphabet-in-the-3-trillion-club/",
-    "plain": "An article noted that Apple is already part of the massive three trillion dollar value club.",
+    "date": "2026-12-24",
+    "link": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/",
+    "plain": "Apple has experienced a very strong and successful year in business.",
     "source": "Motley Fool",
-    "summary": "This company could grow well beyond the $3 trillion club over the next few years.",
+    "summary": "Apple has enjoyed a fantastic year.",
     "tag": "good",
-    "title": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club",
-    "why": "It shows Apple's huge overall market value."
+    "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
+    "why": "A great year means strong product sales and success."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "All the leading players work with this powerhouse tech stock.",
+    "tag": "neutral",
+    "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+    "why": ""
    }
   ],
-  "overview": "Recent news mentions Apple in lists of top stocks, highlights its potential in artificial intelligence with strong expected phone sales, and notes its massive size."
+  "overview": "Apple is doing very well financially and has become the most valuable company again as its business keeps making a lot of money."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 1.071,
   "city": "Cupertino",
   "country": "United States",
   "employees": 167000.0,
-  "forward_pe": 32.387398,
+  "forward_pe": 32.69384,
   "high_52w": 360.83,
   "industry": "Consumer Electronics",
   "long_name": "Apple Inc.",
   "low_52w": 243.42,
-  "market_cap": 4976254910464.0,
-  "pe": 38.175026,
+  "market_cap": 5023339642880.0,
+  "pe": 38.49332,
   "profit_margin": 0.27604,
   "quote_type": "EQUITY",
   "revenue": 478833999872.0,

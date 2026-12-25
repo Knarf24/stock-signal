@@ -102,6 +102,13 @@
  },
  "news": [
   {
+   "date": "2026-12-24",
+   "link": "https://247wallst.com/investing/2026/12/24/dow-jones-today-china-trade-truce-lifts-tech-but-chip-bill-could-sink-stocks/",
+   "source": "24/7 Wall St.",
+   "summary": "The Dow reclaimed a milestone on a trade truce, yet a quiet holiday week, 5% Treasury yields, and one pending presidential signature could undo the rally. Here is what retail investors should watch before the early close.",
+   "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks"
+  },
+  {
    "date": "2026-12-23",
    "link": "https://247wallst.com/investing/2026/12/23/this-dividend-king-lagged-the-market-in-2026-heres-why-2027-could-be-different/",
    "source": "24/7 Wall St.",
@@ -135,58 +142,61 @@
    "source": "Motley Fool",
    "summary": "A $1 trillion recovery might be easier than you think.",
    "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go?"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://247wallst.com/investing/2026/12/22/heres-what-100000-in-home-depot-pays-retirees-every-year-even-as-the-stock-goes-nowhere/",
-   "source": "24/7 Wall St.",
-   "summary": "Home Depot shares have gone nowhere for five years, yet the quarterly checks keep landing and keep growing. The catch is that the raises are shrinking, and one housing statistic may decide whether they ever speed up again.",
-   "title": "Here\u2019s What $100,000 in Home Depot Pays Retirees Every Year, Even as the Stock Goes Nowhere"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "804e5e6d9ac0",
+  "digest": "381aea11b84e",
   "items": [
+   {
+    "date": "2026-12-24",
+    "link": "https://247wallst.com/investing/2026/12/24/dow-jones-today-china-trade-truce-lifts-tech-but-chip-bill-could-sink-stocks/",
+    "plain": "Stock markets face potential changes due to a trade truce and upcoming government decisions.",
+    "source": "24/7 Wall St.",
+    "summary": "The Dow reclaimed a milestone on a trade truce, yet a quiet holiday week, 5% Treasury yields, and one pending presidential signature could undo the rally. Here is what retail investors should watch before the early close.",
+    "tag": "neutral",
+    "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks",
+    "why": "General market news does not directly affect Home Depot's daily business operations."
+   },
    {
     "date": "2026-12-23",
     "link": "https://247wallst.com/investing/2026/12/23/this-dividend-king-lagged-the-market-in-2026-heres-why-2027-could-be-different/",
-    "plain": "Lowe's raised its regular cash payment to owners for over 60 years while its share price dropped.",
+    "plain": "Competitor Lowe's increased its cash payout to shareholders for over 60 years while facing a frozen housing market.",
     "source": "24/7 Wall St.",
     "summary": "Lowe's raised its dividend for the 60th-plus year while its shares sank, and a frozen housing market is only part of the story. Three catalysts could change the picture, but one number threatens to stall them all.",
-    "tag": "mixed",
+    "tag": "neutral",
     "title": "This Dividend King Lagged the Market in 2026. Here\u2019s Why 2027 Could Be Different",
-    "why": "A frozen housing market hurts business, but long payment streaks attract owners."
+    "why": "This news is about a rival company, not Home Depot."
    },
    {
     "date": "2026-12-23",
     "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-home-depot-130006965.html",
-    "plain": "Many online users are paying close attention to Home Depot recently.",
+    "plain": "Many online users are paying close attention to Home Depot lately.",
     "source": "Zacks",
     "summary": "Recently, Zacks.com users have been paying close attention to Home Depot (HD). This makes it worthwhile to examine what the stock has in store.",
     "tag": "neutral",
     "title": "Here is What to Know Beyond Why The Home Depot, Inc. (HD) is a Trending Stock",
-    "why": "High online interest shows attention, not actual business results."
+    "why": "Increased online attention shows people are curious about the company."
    },
    {
     "date": "2026-12-23",
     "link": "https://www.trefis.com/stock/hd/articles/637983/why-did-home-depot-go-quiet-on-this-issue/2026-12-23",
-    "plain": "Home Depot shares cost about 23 times its past earnings, and leaders talked about fast delivery and artificial intelligence.",
+    "plain": "Home Depot discussed fast delivery, online sales, and artificial intelligence while staying quiet on global sourcing.",
     "source": "Trefis",
     "summary": "If you own Home Depot, you are paying about 23 times its earnings over the past year, a little more than the roughly 21 times for the S&P 500. At that price, you want to know what you are buying. In May 2025, management spoke about efforts to \"further diversify our global supply chain\". On its November 2026 call, it talked up express delivery, online sales and AI. So is the quiet on sourcing a reason to worry.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Why Did Home Depot Go Quiet On This Issue?",
-    "why": "Discussing new technology and supply chains does not change sales today."
+    "why": "Focusing on delivery and online sales helps attract more customers."
    },
    {
     "date": "2026-12-23",
     "link": "https://247wallst.com/investing/2026/12/23/the-home-depot-opportunity-wall-street-may-be-overlooking/",
-    "plain": "Home sales are dropping and mortgage rates are near seven percent, yet Home Depot raised its sales forecast.",
+    "plain": "Home Depot raised its sales expectations even though home sales are sliding and mortgage rates are high.",
     "source": "24/7 Wall St.",
     "summary": "Existing home sales are sliding, mortgage rates sit near 7%, and analysts keep cutting estimates, yet Home Depot just raised its sales outlook. One gap between the housing data and the company's results may explain why the stock looks mispriced.",
     "tag": "good",
     "title": "The Home Depot Opportunity Wall Street May Be Overlooking",
-    "why": "Higher sales forecasts show the business is growing despite tough housing conditions."
+    "why": "Higher sales expectations show the business is growing despite a tough housing market."
    },
    {
     "date": "2026-12-22",
@@ -196,34 +206,24 @@
     "summary": "A $1 trillion recovery might be easier than you think.",
     "tag": "neutral",
     "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go?",
-    "why": "This news is about Nvidia, not Home Depot."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://247wallst.com/investing/2026/12/22/heres-what-100000-in-home-depot-pays-retirees-every-year-even-as-the-stock-goes-nowhere/",
-    "plain": "Home Depot shares have not grown much in five years, but the quarterly cash payments keep getting bigger.",
-    "source": "24/7 Wall St.",
-    "summary": "Home Depot shares have gone nowhere for five years, yet the quarterly checks keep landing and keep growing. The catch is that the raises are shrinking, and one housing statistic may decide whether they ever speed up again.",
-    "tag": "good",
-    "title": "Here\u2019s What $100,000 in Home Depot Pays Retirees Every Year, Even as the Stock Goes Nowhere",
-    "why": "Growing cash payments reward owners even when share prices stay flat."
+    "why": "This news is about a technology company, not Home Depot."
    }
   ],
-  "overview": "Home Depot faces a slow housing market with high mortgage rates, but the company keeps raising its sales outlook and growing its regular cash payments to shareholders."
+  "overview": "Recent news focuses on Home Depot gaining high interest from online users, raising its sales outlook despite a slow housing market, and shifting its focus toward online sales, express delivery, and artificial intelligence."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 0.907,
   "city": "Atlanta",
   "country": "United States",
   "employees": 470000.0,
-  "forward_pe": 21.156107,
+  "forward_pe": 21.193045,
   "high_52w": 397.63,
   "industry": "Home Improvement Retail",
   "long_name": "The Home Depot, Inc.",
   "low_52w": 277.15,
-  "market_cap": 330698194944.0,
-  "pe": 23.014584,
+  "market_cap": 331686084608.0,
+  "pe": 23.326315,
   "profit_margin": 0.08375,
   "quote_type": "EQUITY",
   "revenue": 171222007808.0,

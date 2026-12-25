@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-24",
+   "link": "https://www.tikr.com/blog/a-300000-portfolio-in-pfizer-plains-all-american-and-kraft-heinz-pays-20337-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261224-h6jqrvq9",
+   "source": "TIKR",
+   "summary": "Key TakeawaysA hypothetical $300,000 portfolio split evenly across Pfizer, Plains All American and Kraft Heinz pays about $19,700 a year in dividends at today\u2019s prices, or about $1,640 a month. Plains All American and Kraft Heinz cover their payouts comfortably, but Pfizer\u2019s dividends took 89% of its free cash flow over the 12 months to June 2026.",
+   "title": "A $300,000 Portfolio in Pfizer, Plains All American and Kraft Heinz Pays $19,730 a Year in Dividends. Here\u2019s What Happens if One Cuts"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.trefis.com/stock/sphd/articles/638349/does-invesco-s-sphd-etf-really-protect-a-stock-portfolio/2026-12-24",
+   "source": "Trefis",
+   "summary": "This week the Invesco S&P 500 High Dividend Low Volatility ETF (SPHD) went its own way again. Over the past five trading days it rose about 3%, while the S&P 500 fund, which holds the 500 largest US companies, gained almost 6%. If it is the calm part of your stocks, the question is whether it really softens a fall, and at what cost. It held up better in big falls except the worst one, and it has given up a lot of growth.",
+   "title": "Does Invesco's SPHD ETF Really Protect A Stock Portfolio?"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://247wallst.com/investing/2026/12/24/5-forever-income-dividend-stocks-yielding-over-4-that-keep-paying-retirees-every-quarter/",
+   "source": "24/7 Wall St.",
+   "summary": "Telecom, tobacco, pipelines, pharma and insurance all promise a quarterly check, but only some of them back it with real cash. One payout leans on cost cuts landing before a patent cliff hits. Which one should make retirees nervous?",
+   "title": "5 \u201cForever Income\u201d Dividend Stocks Yielding Over 4% That Keep Paying Retirees Every Quarter"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://247wallst.com/investing/2026/12/24/5-dividend-stocks-yielding-over-5-that-roth-ira-investors-can-count-on-next-year/",
+   "source": "24/7 Wall St.",
+   "summary": "The same five high-yield stocks can leave you with very different paychecks depending on which account holds them. One tax quirk quietly drains thousands every year, and one of these picks carries a hidden catch even inside a Roth.",
+   "title": "5 Dividend Stocks Yielding Over 5% That Roth IRA Investors Can Count On Next Year"
+  },
+  {
    "date": "2026-12-23",
    "link": "https://247wallst.com/investing/etf/2026/12/23/vym-yields-about-2-4-this-invesco-etf-yields-about-4-8-pays-monthly-and-owns-only-the-sp-500s-calmest-dividend-stocks/",
    "source": "24/7 Wall St.",
@@ -113,40 +141,52 @@
    "source": "Simply Wall St.",
    "summary": "You can own Pfizer outright or hold it through a fund that owns Pfizer alongside other businesses. Holding a single stock means living with its specific issues on their own, like Simply Wall St highlighting that profit margins are lower than last year and that the dividend is not well covered by earnings. An exchange traded fund spreads your Pfizer exposure across many holdings, so those company level swings matter less, and any big wins matter less too. The fresh news is a research deal...",
    "title": "Which ETFs Hold Pfizer While Changing The Risks You Take?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/healthcare/articles/mrk-vs-pfe-drugmaker-holds-133700944.html",
-   "source": "Zacks",
-   "summary": "Merck and Pfizer face looming patent cliffs, but new products, pipeline progress and acquisitions could give one drugmaker an edge.",
-   "title": "MRK vs. PFE: Which Drugmaker Holds an Edge Amid Soft 2027 Outlook?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.trefis.com/stock/gild/articles/637870/gilead-gild-stock-can-zenddmya-challenge-carvykti/2026-12-23",
-   "source": "Trefis",
-   "summary": "The FDA granted accelerated approval to Zenddmya (anito-cel), Gilead Sciences' (GILD) single-infusion, BCMA-directed CAR-T therapy, for adults with relapsed or refractory multiple myeloma after three or more prior lines of treatment. GILD shares rose nearly 3.8% to $161.51 on Tuesday, December 22, extending a roughly 34% year-to-date rally.",
-   "title": "Gilead (GILD) Stock: Can Zenddmya Challenge Carvykti?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.trefis.com/stock/bmy/articles/637896/should-you-buy-cheap-bmy-stock-at-this-price/2026-12-23",
-   "source": "Trefis",
-   "summary": "Bristol Myers Squibb stock costs about 12 times the company's earnings over the past year, while the median S&P 500 company costs about 21 times. The shares have also lost about 7% since late September, counting dividends, more than the S&P 500's drop of about 5%. Is this a sound drug business on sale, or a fair price for a company whose growth has run out.",
-   "title": "Should You Buy Cheap BMY Stock At This Price?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/pfizer-pfe-stock-looks-despite-120908651.html",
-   "source": "Simply Wall St.",
-   "summary": "Pfizer has delivered a mixed share price story in recent years, and the question for you now is whether the current valuation is properly backed by the drug maker's earnings power. With the stock at US$26.27 after a modest year of recovery, the issue is how that price lines up against what the business actually earns. The share price has declined 40.7% over 5 years, which puts fresh focus on whether earnings today and over time can justify even this lower level. New oncology data for...",
-   "title": "Pfizer (PFE) Stock Looks About Right Despite ELREXFIO Trial Progress"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "ba84e0d82706",
+  "digest": "6c95b80d0989",
   "items": [
+   {
+    "date": "2026-12-24",
+    "link": "https://www.tikr.com/blog/a-300000-portfolio-in-pfizer-plains-all-american-and-kraft-heinz-pays-20337-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261224-h6jqrvq9",
+    "plain": "Pfizer paid out 89 percent of its free cash flow as dividends over the 12 months leading up to June 2026.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysA hypothetical $300,000 portfolio split evenly across Pfizer, Plains All American and Kraft Heinz pays about $19,700 a year in dividends at today\u2019s prices, or about $1,640 a month. Plains All American and Kraft Heinz cover their payouts comfortably, but Pfizer\u2019s dividends took 89% of its free cash flow over the 12 months to June 2026.",
+    "tag": "bad",
+    "title": "A $300,000 Portfolio in Pfizer, Plains All American and Kraft Heinz Pays $19,730 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+    "why": "It uses up most of the available cash."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.trefis.com/stock/sphd/articles/638349/does-invesco-s-sphd-etf-really-protect-a-stock-portfolio/2026-12-24",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "This week the Invesco S&P 500 High Dividend Low Volatility ETF (SPHD) went its own way again. Over the past five trading days it rose about 3%, while the S&P 500 fund, which holds the 500 largest US companies, gained almost 6%. If it is the calm part of your stocks, the question is whether it really softens a fall, and at what cost. It held up better in big falls except the worst one, and it has given up a lot of growth.",
+    "tag": "neutral",
+    "title": "Does Invesco's SPHD ETF Really Protect A Stock Portfolio?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://247wallst.com/investing/2026/12/24/5-forever-income-dividend-stocks-yielding-over-4-that-keep-paying-retirees-every-quarter/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Telecom, tobacco, pipelines, pharma and insurance all promise a quarterly check, but only some of them back it with real cash. One payout leans on cost cuts landing before a patent cliff hits. Which one should make retirees nervous?",
+    "tag": "neutral",
+    "title": "5 \u201cForever Income\u201d Dividend Stocks Yielding Over 4% That Keep Paying Retirees Every Quarter",
+    "why": ""
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://247wallst.com/investing/2026/12/24/5-dividend-stocks-yielding-over-5-that-roth-ira-investors-can-count-on-next-year/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "The same five high-yield stocks can leave you with very different paychecks depending on which account holds them. One tax quirk quietly drains thousands every year, and one of these picks carries a hidden catch even inside a Roth.",
+    "tag": "neutral",
+    "title": "5 Dividend Stocks Yielding Over 5% That Roth IRA Investors Can Count On Next Year",
+    "why": ""
+   },
    {
     "date": "2026-12-23",
     "link": "https://247wallst.com/investing/etf/2026/12/23/vym-yields-about-2-4-this-invesco-etf-yields-about-4-8-pays-monthly-and-owns-only-the-sp-500s-calmest-dividend-stocks/",
@@ -160,69 +200,29 @@
    {
     "date": "2026-12-23",
     "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-hold-pfizer-while-changing-141213859.html",
-    "plain": "Reports note that Pfizer's profit margins are lower than last year and earnings do not fully cover its dividend payments.",
+    "plain": "Profit margins are lower than last year and earnings do not fully cover the company's dividend payments.",
     "source": "Simply Wall St.",
     "summary": "You can own Pfizer outright or hold it through a fund that owns Pfizer alongside other businesses. Holding a single stock means living with its specific issues on their own, like Simply Wall St highlighting that profit margins are lower than last year and that the dividend is not well covered by earnings. An exchange traded fund spreads your Pfizer exposure across many holdings, so those company level swings matter less, and any big wins matter less too. The fresh news is a research deal...",
     "tag": "bad",
     "title": "Which ETFs Hold Pfizer While Changing The Risks You Take?",
-    "why": "Lower profits and weak dividend coverage hurt business stability."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/healthcare/articles/mrk-vs-pfe-drugmaker-holds-133700944.html",
-    "plain": "Pfizer and another drugmaker face looming patent cliffs, though new products and acquisitions could help.",
-    "source": "Zacks",
-    "summary": "Merck and Pfizer face looming patent cliffs, but new products, pipeline progress and acquisitions could give one drugmaker an edge.",
-    "tag": "mixed",
-    "title": "MRK vs. PFE: Which Drugmaker Holds an Edge Amid Soft 2027 Outlook?",
-    "why": "Patent losses threaten sales, but new products might offset them."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.trefis.com/stock/gild/articles/637870/gilead-gild-stock-can-zenddmya-challenge-carvykti/2026-12-23",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "The FDA granted accelerated approval to Zenddmya (anito-cel), Gilead Sciences' (GILD) single-infusion, BCMA-directed CAR-T therapy, for adults with relapsed or refractory multiple myeloma after three or more prior lines of treatment. GILD shares rose nearly 3.8% to $161.51 on Tuesday, December 22, extending a roughly 34% year-to-date rally.",
-    "tag": "neutral",
-    "title": "Gilead (GILD) Stock: Can Zenddmya Challenge Carvykti?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.trefis.com/stock/bmy/articles/637896/should-you-buy-cheap-bmy-stock-at-this-price/2026-12-23",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "Bristol Myers Squibb stock costs about 12 times the company's earnings over the past year, while the median S&P 500 company costs about 21 times. The shares have also lost about 7% since late September, counting dividends, more than the S&P 500's drop of about 5%. Is this a sound drug business on sale, or a fair price for a company whose growth has run out.",
-    "tag": "neutral",
-    "title": "Should You Buy Cheap BMY Stock At This Price?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/pfizer-pfe-stock-looks-despite-120908651.html",
-    "plain": "Pfizer has made progress in its medical trials, while questions remain about its overall earnings power.",
-    "source": "Simply Wall St.",
-    "summary": "Pfizer has delivered a mixed share price story in recent years, and the question for you now is whether the current valuation is properly backed by the drug maker's earnings power. With the stock at US$26.27 after a modest year of recovery, the issue is how that price lines up against what the business actually earns. The share price has declined 40.7% over 5 years, which puts fresh focus on whether earnings today and over time can justify even this lower level. New oncology data for...",
-    "tag": "neutral",
-    "title": "Pfizer (PFE) Stock Looks About Right Despite ELREXFIO Trial Progress",
-    "why": "Trial progress helps future products, but earnings questions persist."
+    "why": "Lower earnings and tight dividend coverage strain finances."
    }
   ],
-  "overview": "Pfizer faces lower profit earnings and upcoming patent cliffs while working on new products and trial progress."
+  "overview": "Recent news focuses on Pfizer paying a dividend that uses up a large portion of its cash, raising questions about how well the payments are covered."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 0.312,
   "city": "New York",
   "country": "United States",
   "employees": 75000.0,
-  "forward_pe": 9.186293,
+  "forward_pe": 9.071766,
   "high_52w": 31.44,
   "industry": "Drug Manufacturers - General",
   "long_name": "Pfizer Inc.",
   "low_52w": 23.62,
-  "market_cap": 150761144320.0,
-  "pe": 37.785717,
+  "market_cap": 152243093504.0,
+  "pe": 38.710144,
   "profit_margin": 0.06339,
   "quote_type": "EQUITY",
   "revenue": 63623999488.0,

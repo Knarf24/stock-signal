@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2026-12-24",
+   "link": "https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/",
+   "source": "24/7 Wall St.",
+   "summary": "Halliburton has rallied seven straight sessions, and Wall Street sees plenty of room to run. But the stock's history of brutal collapses, plus a CEO handoff at a delicate moment, raises a harder question about what that gap is really worth.",
+   "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/energy/articles/why-exxonmobils-low-debt-matters-141400776.html",
+   "source": "Zacks",
+   "summary": "ExxonMobil's low debt supports financial flexibility in volatile energy markets, but its valuation remains above the industry average.",
+   "title": "Why ExxonMobil's Low Debt Matters in a Volatile Energy Market"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/energy/articles/4-integrated-energy-stocks-backed-132600454.html",
+   "source": "Zacks",
+   "summary": "Solid oil prices, a stable integrated business model and robust midstream operations make the Zacks Oil and Gas Integrated International industry's outlook bright. XOM, CVX, BP & SHEL will make the most of the favorable business scenario.",
+   "title": "4 Integrated Energy Stocks Backed by Favorable Industry Trends"
+  },
+  {
    "date": "2026-12-23",
    "link": "https://247wallst.com/personal-finance/2026/12/23/two-retirees-each-collect-6000-a-month-in-dividends-one-owes-the-irs-about-10000-a-year-the-other-owes-nothing-because-hers-come-out-of-a-roth/",
    "source": "24/7 Wall St.",
@@ -120,109 +141,88 @@
    "source": "24/7 Wall St.",
    "summary": "Fear drained out of the market in a matter of days, but a hot inflation print, a Fed statement at 2 p.m., and a shaky chip giant could change that fast. Why does a calm VIX deserve suspicion right now?",
    "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://247wallst.com/investing/2026/12/23/we-told-you-to-sell-exxon-the-stock-kept-climbing-buy-sell-or-hold-now/",
-   "source": "24/7 Wall St.",
-   "summary": "Our Sell call on Exxon ran into a Strait of Hormuz shock that nobody priced in, and the stock rewarded everyone who ignored us. Now crude is sliding and analysts are trimming forecasts, so what should investors do next?",
-   "title": "We Told You to Sell Exxon. The Stock Kept Climbing. Buy, Sell or Hold Now?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-corporation-xom-attracting-130005753.html",
-   "source": "Zacks",
-   "summary": "Recently, Zacks.com users have been paying close attention to Exxon (XOM). This makes it worthwhile to examine what the stock has in store.",
-   "title": "ExxonMobil Holdings Corporation (XOM) is Attracting Investor Attention: Here is What You Should Know"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://finance.yahoo.com/energy/articles/investors-reacting-exxonmobil-stock-papua-200805106.html",
-   "source": "Simply Wall St.",
-   "summary": "ExxonMobil approved the Papua LNG project in Papua New Guinea, adding about 6 million tonnes per year of LNG capacity from 2031 through three trains tied into existing PNG LNG facilities. The final investment decision deepens ExxonMobil\u2019s role as operator and largest equity holder in Papua LNG, linking long-life gas output to a period of currently elevated crude prices and tight LNG supply chains. We will look at how ExxonMobil\u2019s investment narrative is shaped by the Papua LNG decision and...",
-   "title": "How Investors Are Reacting To ExxonMobil Stock Papua LNG Approval"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "f908b3d243c8",
+  "digest": "ee45be46e948",
   "items": [
+   {
+    "date": "2026-12-24",
+    "link": "https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Halliburton has rallied seven straight sessions, and Wall Street sees plenty of room to run. But the stock's history of brutal collapses, plus a CEO handoff at a delicate moment, raises a harder question about what that gap is really worth.",
+    "tag": "neutral",
+    "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/energy/articles/why-exxonmobils-low-debt-matters-141400776.html",
+    "plain": "ExxonMobil keeps its debt low, which helps the company stay flexible when energy markets change rapidly.",
+    "source": "Zacks",
+    "summary": "ExxonMobil's low debt supports financial flexibility in volatile energy markets, but its valuation remains above the industry average.",
+    "tag": "good",
+    "title": "Why ExxonMobil's Low Debt Matters in a Volatile Energy Market",
+    "why": "Low debt provides financial flexibility during volatile market changes."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/energy/articles/4-integrated-energy-stocks-backed-132600454.html",
+    "plain": "Steady oil prices and strong business operations create a bright outlook for major energy companies like ExxonMobil.",
+    "source": "Zacks",
+    "summary": "Solid oil prices, a stable integrated business model and robust midstream operations make the Zacks Oil and Gas Integrated International industry's outlook bright. XOM, CVX, BP & SHEL will make the most of the favorable business scenario.",
+    "tag": "good",
+    "title": "4 Integrated Energy Stocks Backed by Favorable Industry Trends",
+    "why": "Favorable industry trends help the business earn more."
+   },
    {
     "date": "2026-12-23",
     "link": "https://247wallst.com/personal-finance/2026/12/23/two-retirees-each-collect-6000-a-month-in-dividends-one-owes-the-irs-about-10000-a-year-the-other-owes-nothing-because-hers-come-out-of-a-roth/",
-    "plain": "Retirees earn money from stocks through dividends, which are regular cash payments companies share with their owners.",
+    "plain": "",
     "source": "24/7 Wall St.",
     "summary": "Two 66-year-old retirees pull identical dividend income and identical Social Security checks, yet only one of them sees her benefits get taxed. The culprit is a hidden formula, and it quietly reshapes the whole retirement plan.",
     "tag": "neutral",
     "title": "Two Retirees Each Collect $6,000 a Month in Dividends. One Owes the IRS About $10,000 a Year. The Other Owes Nothing, Because Hers Come Out of a Roth",
-    "why": "This article discusses personal retirement taxes rather than the company's business."
+    "why": ""
    },
    {
     "date": "2026-12-23",
     "link": "https://www.trefis.com/stock/xom/articles/637899/are-you-overpaying-for-exxonmobil-stock-versus-its-rivals/2026-12-23",
-    "plain": "Exxon's stock price dropped from its peak, but it still costs more than most of its rival oil companies.",
+    "plain": "ExxonMobil costs more than many rivals for what it earns, while its sales growth and profit margins sit lower in the group.",
     "source": "Trefis",
     "summary": "ExxonMobil stock has slipped since its late-October high, yet among six oil and fuel companies it still costs the most for its earnings. On sales growth and profit margin, though, Exxon sits in the bottom half of that group. So what are you getting for the extra money.",
-    "tag": "neutral",
+    "tag": "bad",
     "title": "Are You Overpaying For ExxonMobil Stock Versus Its Rivals?",
-    "why": "Stock prices and market valuations do not directly change day-to-day operations."
+    "why": "High costs compared to slower growth create a disadvantage."
    },
    {
     "date": "2026-12-23",
     "link": "https://247wallst.com/investing/2026/12/23/vix-today-what-wall-streets-fear-gauge-is-telling-investors-today/",
-    "plain": "The stock market is calm, but new inflation reports and economic events could change market conditions quickly.",
+    "plain": "",
     "source": "24/7 Wall St.",
     "summary": "Fear drained out of the market in a matter of days, but a hot inflation print, a Fed statement at 2 p.m., and a shaky chip giant could change that fast. Why does a calm VIX deserve suspicion right now?",
     "tag": "neutral",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
-    "why": "This general market overview does not involve Exxon's business operations."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://247wallst.com/investing/2026/12/23/we-told-you-to-sell-exxon-the-stock-kept-climbing-buy-sell-or-hold-now/",
-    "plain": "Analysts discuss whether to buy or sell Exxon stock as oil prices slide and profit forecasts decrease.",
-    "source": "24/7 Wall St.",
-    "summary": "Our Sell call on Exxon ran into a Strait of Hormuz shock that nobody priced in, and the stock rewarded everyone who ignored us. Now crude is sliding and analysts are trimming forecasts, so what should investors do next?",
-    "tag": "neutral",
-    "title": "We Told You to Sell Exxon. The Stock Kept Climbing. Buy, Sell or Hold Now?",
-    "why": "Financial opinions about stock trading do not affect the underlying business."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-corporation-xom-attracting-130005753.html",
-    "plain": "More online users are looking at Exxon stock information recently, prompting a review of its future outlook.",
-    "source": "Zacks",
-    "summary": "Recently, Zacks.com users have been paying close attention to Exxon (XOM). This makes it worthwhile to examine what the stock has in store.",
-    "tag": "neutral",
-    "title": "ExxonMobil Holdings Corporation (XOM) is Attracting Investor Attention: Here is What You Should Know",
-    "why": "Online attention from users does not change the company's actual business."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://finance.yahoo.com/energy/articles/investors-reacting-exxonmobil-stock-papua-200805106.html",
-    "plain": "Exxon approved a large natural gas project in Papua New Guinea to boost future fuel supplies.",
-    "source": "Simply Wall St.",
-    "summary": "ExxonMobil approved the Papua LNG project in Papua New Guinea, adding about 6 million tonnes per year of LNG capacity from 2031 through three trains tied into existing PNG LNG facilities. The final investment decision deepens ExxonMobil\u2019s role as operator and largest equity holder in Papua LNG, linking long-life gas output to a period of currently elevated crude prices and tight LNG supply chains. We will look at how ExxonMobil\u2019s investment narrative is shaped by the Papua LNG decision and...",
-    "tag": "good",
-    "title": "How Investors Are Reacting To ExxonMobil Stock Papua LNG Approval",
-    "why": "Expanding energy projects and production helps grow the company's future business."
+    "why": ""
    }
   ],
-  "overview": "Recent news focuses on Exxon's stock price and market valuation, alongside the approval of a major gas project in Papua New Guinea."
+  "overview": "Recent news highlights ExxonMobil's strong financial position and favorable energy industry trends, though questions remain about its high valuation compared to rivals."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 0.193,
   "city": "Spring",
   "country": "United States",
   "employees": 57900.0,
-  "forward_pe": 13.066754,
+  "forward_pe": 13.147202,
   "high_52w": 188.5,
   "industry": "Oil & Gas Integrated",
   "long_name": "ExxonMobil Holdings Corporation",
   "low_52w": 118.27,
-  "market_cap": 649330622464.0,
-  "pe": 16.095045,
+  "market_cap": 653328318464.0,
+  "pe": 16.194136,
   "profit_margin": 0.10463,
   "quote_type": "EQUITY",
   "revenue": 388231987200.0,

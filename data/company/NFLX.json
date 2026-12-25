@@ -22,128 +22,128 @@
  },
  "news": [
   {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/media-advertising/articles/netflix-stock-gets-fresh-revenue-201700555.html",
-   "source": "GuruFocus.com",
-   "summary": "Netflix Borrows Disney Frozen Magic to Keep KPop Fans Hooked",
-   "title": "Netflix Stock Gets a Fresh Revenue Play Beyond Streaming"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/media-advertising/articles/netflix-eyes-bigger-share-99-184618216.html",
-   "source": "GuruFocus.com",
-   "summary": "Netflix looks to replicate the merchandising success of Disney.",
-   "title": "Netflix Eyes Bigger Share of $99 Billion Merchandise Market"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://247wallst.com/investing/2026/12/23/prediction-netflix-could-be-the-next-big-stock-market-winner-in-2027/",
-   "source": "24/7 Wall St.",
-   "summary": "Netflix has lost nearly a third of its value this year, yet a rebound is quietly taking shape. Ads, live sports, and record buybacks could rewrite the stock's story, but one big question hangs over the math.",
-   "title": "Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://247wallst.com/investing/2026/12/23/the-next-big-stock-market-winner-may-not-be-who-you-think/",
-   "source": "24/7 Wall St.",
-   "summary": "Revenue is surging past 40% a year, yet the stock has shed a quarter of its value and Wall Street keeps trimming earnings estimates. One Latin American giant is spending its margins to build something big, and the payoff has a deadline.",
-   "title": "The Next Big Stock Market Winner May Not Be Who You Think"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/disney-vs-netflix-streaming-stock-133800309.html",
-   "source": "Zacks",
-   "summary": "DIS gains an edge over NFLX with improving streaming profitability, diversified growth drivers, clearer earnings visibility and a lower valuation.",
-   "title": "Disney vs. Netflix: Which Streaming Stock Has a Better Edge Right Now?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.fool.com/investing/2026/12/23/netflix-stock-has-lost-about-a-third-of-its-value-in-2026-here-s-where-i-think-it-finishes-2027/",
+   "date": "2026-12-25",
+   "link": "https://www.fool.com/investing/2026/12/24/netflix-stock-fell-33-in-2026-is-it-finally-a-buy/",
    "source": "Motley Fool",
-   "summary": "The streaming giant could grow earnings at an impressive rate next year (excluding a one-time gain in 2026) and still recoup only a fraction of this year's losses.",
-   "title": "Netflix Stock Has Lost About a Third of Its Value in 2026. Here's Where I Think It Finishes 2027."
+   "summary": "Netflix's challenges have created a much cheaper valuation.",
+   "title": "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/article/everything-thats-gone-wrong-for-netflix-this-year-165103693.html",
+   "source": "Yahoo Finance",
+   "summary": "Netflix stock lost more than 30% in 2026 as hits, talent, and viewers headed for the exits.",
+   "title": "Everything that's gone wrong for Netflix this year"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.fool.com/investing/2026/12/24/is-netflix-stock-cheap-right-now/",
+   "source": "Motley Fool",
+   "summary": "Netflix has tumbled more than 50% from its June 2025 peak, pushing shares below 20 times forward earnings for the first time ever. Here is why Wall Street's gloom may have opened a rare buying window.",
+   "title": "Is Netflix Stock Cheap Right Now?"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.thestreet.com/entertainment/netflix-world-cup-paywall-backlash-washington",
+   "source": "TheStreet",
+   "summary": "Netflix already has a plan for fans who don\u2019t subscribe. Lawmakers want something far more valuable.",
+   "title": "Netflix World Cup deal sparks 'paywall' backlash in Washington"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://www.trefis.com/stock/nflx/articles/638429/what-can-make-netflix-stock-a-buy/2026-12-24",
+   "source": "Trefis",
+   "summary": "You may still think of Netflix as a subscription business whose fastest growth is behind it. The stock lost about 30% over the past year, while the S&P 500 gained about 9%, both counting dividends. Yet the ads Netflix shows on its ad-supported plan are growing far faster than the rest of the company, and that could matter for the shares if the growth keeps up and starts to show in total sales. So how fast are the ads growing.",
+   "title": "What Can Make Netflix Stock A Buy?"
+  },
+  {
+   "date": "2026-12-24",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-vs-wall-street-125410113.html",
+   "source": "Insider Monkey",
+   "summary": "The recent sell-off in the US stock market has exposed differences in how investors view corporate earnings, artificial intelligence spending, and stock valuations heading into 2027. While some see the decline as an opportunity to invest in companies at more attractive prices, others believe that earnings expectations have yet to fully reflect the challenges facing [\u2026]",
+   "title": "Jim Cramer vs. Wall Street: 5 Stocks They Disagree On"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "924af486dda4",
+  "digest": "24d77a48a34c",
   "items": [
    {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/media-advertising/articles/netflix-stock-gets-fresh-revenue-201700555.html",
-    "plain": "Netflix is using popular themes like KPop and Disney style magic to keep fans interested.",
-    "source": "GuruFocus.com",
-    "summary": "Netflix Borrows Disney Frozen Magic to Keep KPop Fans Hooked",
-    "tag": "good",
-    "title": "Netflix Stock Gets a Fresh Revenue Play Beyond Streaming",
-    "why": "It helps keep fans engaged with shows longer."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/media-advertising/articles/netflix-eyes-bigger-share-99-184618216.html",
-    "plain": "Netflix wants to sell more toys and products, copying the success of Disney.",
-    "source": "GuruFocus.com",
-    "summary": "Netflix looks to replicate the merchandising success of Disney.",
-    "tag": "good",
-    "title": "Netflix Eyes Bigger Share of $99 Billion Merchandise Market",
-    "why": "It creates a new way to make money."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://247wallst.com/investing/2026/12/23/prediction-netflix-could-be-the-next-big-stock-market-winner-in-2027/",
-    "plain": "Netflix added ads and live sports while watching its share value drop.",
-    "source": "24/7 Wall St.",
-    "summary": "Netflix has lost nearly a third of its value this year, yet a rebound is quietly taking shape. Ads, live sports, and record buybacks could rewrite the stock's story, but one big question hangs over the math.",
-    "tag": "mixed",
-    "title": "Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027",
-    "why": "New money sources are growing despite challenges."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://247wallst.com/investing/2026/12/23/the-next-big-stock-market-winner-may-not-be-who-you-think/",
-    "plain": "A Latin American company is spending money to build a large project by a deadline.",
-    "source": "24/7 Wall St.",
-    "summary": "Revenue is surging past 40% a year, yet the stock has shed a quarter of its value and Wall Street keeps trimming earnings estimates. One Latin American giant is spending its margins to build something big, and the payoff has a deadline.",
-    "tag": "neutral",
-    "title": "The Next Big Stock Market Winner May Not Be Who You Think",
-    "why": "The headline does not focus directly on Netflix."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/disney-vs-netflix-streaming-stock-133800309.html",
-    "plain": "Disney is currently performing better in streaming profits and diverse growth compared to Netflix.",
-    "source": "Zacks",
-    "summary": "DIS gains an edge over NFLX with improving streaming profitability, diversified growth drivers, clearer earnings visibility and a lower valuation.",
-    "tag": "bad",
-    "title": "Disney vs. Netflix: Which Streaming Stock Has a Better Edge Right Now?",
-    "why": "A main competitor is showing stronger business results."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.fool.com/investing/2026/12/23/netflix-stock-has-lost-about-a-third-of-its-value-in-2026-here-s-where-i-think-it-finishes-2027/",
-    "plain": "Netflix is expected to grow its profit earnings next year despite losing value this year.",
+    "date": "2026-12-25",
+    "link": "https://www.fool.com/investing/2026/12/24/netflix-stock-fell-33-in-2026-is-it-finally-a-buy/",
+    "plain": "Netflix shares dropped 33 percent over the year.",
     "source": "Motley Fool",
-    "summary": "The streaming giant could grow earnings at an impressive rate next year (excluding a one-time gain in 2026) and still recoup only a fraction of this year's losses.",
+    "summary": "Netflix's challenges have created a much cheaper valuation.",
+    "tag": "bad",
+    "title": "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?",
+    "why": "Lower share prices mean investors are less confident in the business."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/article/everything-thats-gone-wrong-for-netflix-this-year-165103693.html",
+    "plain": "Popular shows, creative talent, and viewers left Netflix.",
+    "source": "Yahoo Finance",
+    "summary": "Netflix stock lost more than 30% in 2026 as hits, talent, and viewers headed for the exits.",
+    "tag": "bad",
+    "title": "Everything that's gone wrong for Netflix this year",
+    "why": "Losing viewers and top talent hurts future streaming revenue."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.fool.com/investing/2026/12/24/is-netflix-stock-cheap-right-now/",
+    "plain": "The share price dropped by more than half since June 2025.",
+    "source": "Motley Fool",
+    "summary": "Netflix has tumbled more than 50% from its June 2025 peak, pushing shares below 20 times forward earnings for the first time ever. Here is why Wall Street's gloom may have opened a rare buying window.",
+    "tag": "bad",
+    "title": "Is Netflix Stock Cheap Right Now?",
+    "why": "Falling values reflect growing gloom among market analysts."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.thestreet.com/entertainment/netflix-world-cup-paywall-backlash-washington",
+    "plain": "Politicians in Washington complained about the Netflix World Cup plan.",
+    "source": "TheStreet",
+    "summary": "Netflix already has a plan for fans who don\u2019t subscribe. Lawmakers want something far more valuable.",
+    "tag": "bad",
+    "title": "Netflix World Cup deal sparks 'paywall' backlash in Washington",
+    "why": "Regulatory backlash can create costly political problems."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://www.trefis.com/stock/nflx/articles/638429/what-can-make-netflix-stock-a-buy/2026-12-24",
+    "plain": "Ads on the ad-supported plan are growing faster than other areas.",
+    "source": "Trefis",
+    "summary": "You may still think of Netflix as a subscription business whose fastest growth is behind it. The stock lost about 30% over the past year, while the S&P 500 gained about 9%, both counting dividends. Yet the ads Netflix shows on its ad-supported plan are growing far faster than the rest of the company, and that could matter for the shares if the growth keeps up and starts to show in total sales. So how fast are the ads growing.",
     "tag": "good",
-    "title": "Netflix Stock Has Lost About a Third of Its Value in 2026. Here's Where I Think It Finishes 2027.",
-    "why": "Growing profit earnings helps the underlying business."
+    "title": "What Can Make Netflix Stock A Buy?",
+    "why": "Fast-growing advertising sales create a new revenue stream."
+   },
+   {
+    "date": "2026-12-24",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-vs-wall-street-125410113.html",
+    "plain": "Market experts disagreed on corporate earnings and valuations.",
+    "source": "Insider Monkey",
+    "summary": "The recent sell-off in the US stock market has exposed differences in how investors view corporate earnings, artificial intelligence spending, and stock valuations heading into 2027. While some see the decline as an opportunity to invest in companies at more attractive prices, others believe that earnings expectations have yet to fully reflect the challenges facing [\u2026]",
+    "tag": "neutral",
+    "title": "Jim Cramer vs. Wall Street: 5 Stocks They Disagree On",
+    "why": "General market debates do not directly change business operations."
    }
   ],
-  "overview": "Netflix is expanding beyond video streaming into selling physical merchandise and adding new entertainment features like live sports and ads to grow its business."
+  "overview": "Netflix faced a tough year with falling stock prices, lost viewers, and political backlash over a World Cup deal, though its advertising business continues to grow."
  },
- "news_fetched": "2026-12-24",
+ "news_fetched": "2026-12-25",
  "profile": {
   "beta": 1.59,
   "city": "Los Gatos",
   "country": "United States",
   "employees": 16000.0,
-  "forward_pe": 17.228075,
+  "forward_pe": 17.451574,
   "high_52w": 108.95,
   "industry": "Entertainment",
   "long_name": "Netflix, Inc.",
   "low_52w": 56.56,
-  "market_cap": 265884614656.0,
-  "pe": 18.659943,
+  "market_cap": 269333905408.0,
+  "pe": 18.956646,
   "profit_margin": 0.29691,
   "quote_type": "EQUITY",
   "revenue": 49734631424.0,
