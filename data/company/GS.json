@@ -103,17 +103,24 @@
  "news": [
   {
    "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-equal-weight-u-102002716.html",
+   "source": "Zacks",
+   "summary": "Smart Beta ETF report for GSEW",
+   "title": "Is Goldman Sachs Equal Weight U.S. Large Cap Equity ETF (GSEW) a Strong ETF Right Now?"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/petco-woof-stock-fair-value-090917331.html",
+   "source": "Simply Wall St.",
+   "summary": "The fair value estimate for Petco Health and Wellness Company has been cut from about US$2.95 to about US$2.61, an 11.7% move that brings the modeled price target lower. This reset lines up with more cautious Street commentary that focuses on softer same-store sales, weaker traffic, and a slower path to better margins after the Q3 update. As you read on, you will see what is driving this evolving narrative and how to monitor the key signposts from here. Analyst Price Targets don't always...",
+   "title": "Petco (WOOF) Stock Fair Value Moves Lower After Cautious Analyst Target Cuts"
+  },
+  {
+   "date": "2026-12-25",
    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-faces-dealmaking-021737879.html",
    "source": "Insider Monkey",
    "summary": "The Goldman Sachs Group, Inc. (NYSE:GS) ranked sixth in our article, Bank Stocks Just Entered a Bear Market\u2014Here\u2019s Why Hedge Funds Are Betting on These 10 Stocks. Bank stocks have had a tough few months, pushing the whole sector now into a bear market. According to investment manager Potomac, the benchmark index designed to track [\u2026]",
    "title": "Goldman Sachs (GS) Faces a Dealmaking Slowdown as Hedge Fund Ownership Rises"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Former CFTC Chairman J. Christopher Giancarlo breaks down to Yahoo Finance Executive Editor Brian Sozzi why the Binance hack doesn't scare him, how the Jensen Huang saga will become a political football for both parties, and why lawmakers trading stocks is \"outrageous.\"",
-   "title": "Former CFTC Chair: Nothing you do with money is private anymore"
   },
   {
    "date": "2026-12-24",
@@ -135,23 +142,36 @@
    "source": "24/7 Wall St.",
    "summary": "DIVO's headline yield looks generous, but a one-time payout is flattering the number while safe Treasuries close in. Two signals, one in rates and one in the fund's option book, will reveal how secure your monthly check really is.",
    "title": "What Holders of This Enhanced Dividend Income ETF Should Watch Before Counting on the Next Monthly Check"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://247wallst.com/investing/2026/12/24/ibm-on-track-to-rejoin-the-dogs-of-the-dow-is-its-dividend-worth-buying-for/",
-   "source": "24/7 Wall St.",
-   "summary": "IBM's slump handed it a spot among the Dow's highest yielders, but the stock's recent rally could snatch it away before the year closes. What does that mean for income investors counting on a century-old payout?",
-   "title": "IBM on Track to Rejoin the Dogs of the Dow. Is Its Dividend Worth Buying For?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "7a2de10adb85",
+  "digest": "7a4c6e1b2a56",
   "items": [
    {
     "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-equal-weight-u-102002716.html",
+    "plain": "An investment fund run by Goldman Sachs, known as an exchange-traded fund, is getting public attention and review.",
+    "source": "Zacks",
+    "summary": "Smart Beta ETF report for GSEW",
+    "tag": "neutral",
+    "title": "Is Goldman Sachs Equal Weight U.S. Large Cap Equity ETF (GSEW) a Strong ETF Right Now?",
+    "why": "It is just a routine report on fund performance."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/petco-woof-stock-fair-value-090917331.html",
+    "plain": "Petco stock value estimates were lowered by analysts following weaker sales and slower profit growth.",
+    "source": "Simply Wall St.",
+    "summary": "The fair value estimate for Petco Health and Wellness Company has been cut from about US$2.95 to about US$2.61, an 11.7% move that brings the modeled price target lower. This reset lines up with more cautious Street commentary that focuses on softer same-store sales, weaker traffic, and a slower path to better margins after the Q3 update. As you read on, you will see what is driving this evolving narrative and how to monitor the key signposts from here. Analyst Price Targets don't always...",
+    "tag": "neutral",
+    "title": "Petco (WOOF) Stock Fair Value Moves Lower After Cautious Analyst Target Cuts",
+    "why": "This is news about Petco, not Goldman Sachs."
+   },
+   {
+    "date": "2026-12-25",
     "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-faces-dealmaking-021737879.html",
-    "plain": "Goldman Sachs is dealing with a slow period for making company deals while outside funds buy more bank shares.",
+    "plain": "Goldman Sachs is dealing with a slowdown in closing deals while large investment funds buy more of its stock.",
     "source": "Insider Monkey",
     "summary": "The Goldman Sachs Group, Inc. (NYSE:GS) ranked sixth in our article, Bank Stocks Just Entered a Bear Market\u2014Here\u2019s Why Hedge Funds Are Betting on These 10 Stocks. Bank stocks have had a tough few months, pushing the whole sector now into a bear market. According to investment manager Potomac, the benchmark index designed to track [\u2026]",
     "tag": "bad",
@@ -160,58 +180,38 @@
    },
    {
     "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html",
-    "plain": "A former financial official discussed money privacy, crypto hacks, and politicians trading stocks in a video interview.",
-    "source": "Yahoo Finance Video",
-    "summary": "Former CFTC Chairman J. Christopher Giancarlo breaks down to Yahoo Finance Executive Editor Brian Sozzi why the Binance hack doesn't scare him, how the Jensen Huang saga will become a political football for both parties, and why lawmakers trading stocks is \"outrageous.\"",
-    "tag": "neutral",
-    "title": "Former CFTC Chair: Nothing you do with money is private anymore",
-    "why": "The interview discusses general financial topics without affecting the bank directly."
-   },
-   {
-    "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-leads-2026-m-boom-142900724.html",
-    "plain": "Goldman led a huge wave of company mergers and acquisitions worth trillions of dollars, raising advisory fees.",
+    "plain": "Goldman Sachs led a massive wave of company mergers this year, bringing in high fees from advisory work.",
     "source": "Zacks",
     "summary": "GS' $1.9T in advised M&A deals so far in 2026 and rising advisory fees set up the question of whether momentum can continue in 2027.",
     "tag": "good",
     "title": "Goldman Leads 2026 M&A Boom: Will Advisory Fees Grow in 2027?",
-    "why": "Advising on large mergers brings in higher fee revenue."
+    "why": "Advisory fees make money for the bank's business."
    },
    {
     "date": "2026-12-24",
     "link": "https://247wallst.com/investing/2026/12/24/dow-jones-today-china-trade-truce-lifts-tech-but-chip-bill-could-sink-stocks/",
-    "plain": "The stock market went up due to a trade agreement with China, though new laws and high bond yields pose risks.",
+    "plain": "The stock market went up after a trade truce, but high interest rates and pending laws could change things.",
     "source": "24/7 Wall St.",
     "summary": "The Dow reclaimed a milestone on a trade truce, yet a quiet holiday week, 5% Treasury yields, and one pending presidential signature could undo the rally. Here is what retail investors should watch before the early close.",
     "tag": "neutral",
     "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks",
-    "why": "This is general market news about stock indexes."
+    "why": "General market news does not directly target Goldman."
    },
    {
     "date": "2026-12-24",
     "link": "https://247wallst.com/investing/etf/2026/12/24/what-holders-of-this-enhanced-dividend-income-etf-should-watch-before-counting-on-the-next-monthly-check/",
-    "plain": "An investment fund with monthly payouts faces questions about whether its high payments will last.",
+    "plain": "A dividend income fund has a high payout, but safe government bonds are offering rising returns as competition.",
     "source": "24/7 Wall St.",
     "summary": "DIVO's headline yield looks generous, but a one-time payout is flattering the number while safe Treasuries close in. Two signals, one in rates and one in the fund's option book, will reveal how secure your monthly check really is.",
     "tag": "neutral",
     "title": "What Holders of This Enhanced Dividend Income ETF Should Watch Before Counting on the Next Monthly Check",
-    "why": "This report focuses on a specific dividend fund, not Goldman."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://247wallst.com/investing/2026/12/24/ibm-on-track-to-rejoin-the-dogs-of-the-dow-is-its-dividend-worth-buying-for/",
-    "plain": "IBM is heading toward a list of high-yielding stocks in a major market index due to a price drop.",
-    "source": "24/7 Wall St.",
-    "summary": "IBM's slump handed it a spot among the Dow's highest yielders, but the stock's recent rally could snatch it away before the year closes. What does that mean for income investors counting on a century-old payout?",
-    "tag": "neutral",
-    "title": "IBM on Track to Rejoin the Dogs of the Dow. Is Its Dividend Worth Buying For?",
-    "why": "This news is strictly about IBM stock performance."
+    "why": "This is news about a specific dividend fund."
    }
   ],
-  "overview": "Goldman Sachs faces a slower deal market even as it leads major business mergers, while broader financial news covers trading rules and market trends."
+  "overview": "Goldman Sachs is seeing strong results in dealmaking this year, even as the wider banking sector faces a tough market."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 1.285,
   "city": "New York",

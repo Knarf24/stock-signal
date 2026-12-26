@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/paypal-stock-at-11-times-earnings-below-a-rejected-buyout-price-is-it-a-bargain/",
+   "source": "24/7 Wall St.",
+   "summary": "PayPal's board reportedly turned down a buyout, and the stock now sits below the rejected price at a rock-bottom multiple. Before you call it a gift, look at what the market sees in the numbers and who is quietly propping them up.",
+   "title": "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain?"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.tikr.com/blog/a-12-billion-fund-has-22-of-its-stock-portfolio-in-mastercard-shares-have-climbed-19-since-sept-30?ref=yahoofinance&tlnk=yf-261225-83q46mhh",
+   "source": "TIKR",
+   "summary": "Key TakeawaysA $12 billion fund had 22% of its US stock holdings in Mastercard at Sept. 30, making it the fund\u2019s biggest holding by far.",
+   "title": "A $12 Billion Fund Has 22% of Its Stock Portfolio in Mastercard. Shares Have Climbed 24% Since Sept. 30"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/visa-and-mastercard-stocks-just-hit-records-in-a-quarter-when-the-sp-500-is-down/",
+   "source": "24/7 Wall St.",
+   "summary": "Two payment giants are outrunning the market by the widest margin in over a decade, yet one of them carries hidden pressures that could slow its next chapter. Which record-setting stock still deserves your money?",
+   "title": "Visa and Mastercard Stocks Just Hit Records in a Quarter When the S&P 500 Is Down"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://www.fool.com/investing/2026/12/24/american-express-stock-are-credit-card-delinquencies-rising/",
    "source": "Motley Fool",
@@ -120,97 +141,76 @@
    "source": "Yahoo Finance Video",
    "summary": "Scott Melker discusses seven of the biggest trends seen across the crypto space in 2026, including the success and growth of stablecoins.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
    "title": "The cryptocurrency that wasn't supposed to go up \u2014 but did in 2026"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.trefis.com/stock/qual/articles/638343/what-100-000-in-qual-quality-etf-became-over-10-years/2026-12-24",
-   "source": "Trefis",
-   "summary": "The iShares MSCI USA Quality Factor ETF (QUAL) holds large US companies that its index rates as high quality. That name suggests two jobs, growing the money and falling less than the market when things go wrong. Over ten years it did the first, though it trailed a plain S&P 500 fund, which holds the largest US companies. On the second, it fell just as hard as the market in its worst weeks.",
-   "title": "What $100,000 In QUAL Quality ETF Became Over 10 Years"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/visa-sees-canadian-e-commerce-112600115.html",
-   "source": "Zacks",
-   "summary": "V's holiday spending data reveals accelerating digital shopping across North America, with Canadian online growth outpacing the United States.",
-   "title": "Visa Sees Canadian E-Commerce Growth Outpace U.S.: A Growth Catalyst?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
-   "source": "Insider Monkey",
-   "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks [\u2026]",
-   "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "ee0d8a268fcb",
+  "digest": "67fd906ed4af",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/paypal-stock-at-11-times-earnings-below-a-rejected-buyout-price-is-it-a-bargain/",
+    "plain": "PayPal turned down a buyout offer and its stock price is now trading below that rejected price.",
+    "source": "24/7 Wall St.",
+    "summary": "PayPal's board reportedly turned down a buyout, and the stock now sits below the rejected price at a rock-bottom multiple. Before you call it a gift, look at what the market sees in the numbers and who is quietly propping them up.",
+    "tag": "neutral",
+    "title": "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain?",
+    "why": "This news discusses PayPal, not Mastercard."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.tikr.com/blog/a-12-billion-fund-has-22-of-its-stock-portfolio-in-mastercard-shares-have-climbed-19-since-sept-30?ref=yahoofinance&tlnk=yf-261225-83q46mhh",
+    "plain": "A large investment fund keeps nearly a quarter of its money in Mastercard shares.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysA $12 billion fund had 22% of its US stock holdings in Mastercard at Sept. 30, making it the fund\u2019s biggest holding by far.",
+    "tag": "good",
+    "title": "A $12 Billion Fund Has 22% of Its Stock Portfolio in Mastercard. Shares Have Climbed 24% Since Sept. 30",
+    "why": "Strong backing from large funds shows major investor confidence."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/visa-and-mastercard-stocks-just-hit-records-in-a-quarter-when-the-sp-500-is-down/",
+    "plain": "Mastercard stock reached a record high during a quarter when the wider market fell.",
+    "source": "24/7 Wall St.",
+    "summary": "Two payment giants are outrunning the market by the widest margin in over a decade, yet one of them carries hidden pressures that could slow its next chapter. Which record-setting stock still deserves your money?",
+    "tag": "good",
+    "title": "Visa and Mastercard Stocks Just Hit Records in a Quarter When the S&P 500 Is Down",
+    "why": "Higher stock records reflect strong business performance and demand."
+   },
    {
     "date": "2026-12-24",
     "link": "https://www.fool.com/investing/2026/12/24/american-express-stock-are-credit-card-delinquencies-rising/",
-    "plain": "A report on credit cards shows that while one money measure is worse, another shows people using cards are doing well.",
+    "plain": "One credit metric worsened for American Express, while another showed cardholders are doing fine.",
     "source": "Motley Fool",
     "summary": "One credit metric is getting worse, but a more telling one suggests that cardholders are in good shape.",
     "tag": "neutral",
     "title": "American Express Stock: Are Credit Card Delinquencies Rising?",
-    "why": "It shows mixed signs about whether people can pay their bills."
+    "why": "This report focuses on American Express."
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-surpasses-market-returns-214503455.html",
-    "plain": "Mastercard stock ended its last trading day at $685.49, which is up 1.8 percent from the day before.",
+    "plain": "Mastercard stock price increased by nearly two percent in the latest trading session.",
     "source": "Zacks",
     "summary": "MasterCard (MA) concluded the recent trading session at $685.49, signifying a +1.8% move from its prior day's close.",
     "tag": "neutral",
     "title": "MasterCard (MA) Surpasses Market Returns: Some Facts Worth Knowing",
-    "why": "Daily stock price changes do not change core business operations."
+    "why": "Daily stock price changes do not directly impact core business operations."
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/video/cryptocurrency-wasnt-supposed-did-2026-180000233.html",
-    "plain": "A video discussed crypto trends in 2026, including the growth and success of digital currencies pegged to stable values.",
+    "plain": "Analysts discussed market trends for cryptocurrencies and the growth of stablecoins in 2026.",
     "source": "Yahoo Finance Video",
     "summary": "Scott Melker discusses seven of the biggest trends seen across the crypto space in 2026, including the success and growth of stablecoins.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
     "tag": "neutral",
     "title": "The cryptocurrency that wasn't supposed to go up \u2014 but did in 2026",
-    "why": "It is a general industry discussion about digital money trends."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.trefis.com/stock/qual/articles/638343/what-100-000-in-qual-quality-etf-became-over-10-years/2026-12-24",
-    "plain": "An investment fund that holds large, high quality companies grew over ten years but fell as hard as the market during bad weeks.",
-    "source": "Trefis",
-    "summary": "The iShares MSCI USA Quality Factor ETF (QUAL) holds large US companies that its index rates as high quality. That name suggests two jobs, growing the money and falling less than the market when things go wrong. Over ten years it did the first, though it trailed a plain S&P 500 fund, which holds the largest US companies. On the second, it fell just as hard as the market in its worst weeks.",
-    "tag": "neutral",
-    "title": "What $100,000 In QUAL Quality ETF Became Over 10 Years",
-    "why": "It describes past results for a specific investment fund."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-sees-canadian-e-commerce-112600115.html",
-    "plain": "Holiday data shows fast digital shopping growth across North America, with online shopping in Canada growing faster than in the United States.",
-    "source": "Zacks",
-    "summary": "V's holiday spending data reveals accelerating digital shopping across North America, with Canadian online growth outpacing the United States.",
-    "tag": "good",
-    "title": "Visa Sees Canadian E-Commerce Growth Outpace U.S.: A Growth Catalyst?",
-    "why": "More online shopping means more transactions processed for payment networks."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
-    "plain": "A report lists stocks that are more popular than Tesla among professional money managers heading into the year 2027.",
-    "source": "Insider Monkey",
-    "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks [\u2026]",
-    "tag": "neutral",
-    "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
-    "why": "It reports on portfolio choices made by large investment funds."
+    "why": "This is general crypto news without specific impact on Mastercard."
    }
   ],
-  "overview": "Recent news covers credit card health, stock market prices, cryptocurrency trends, investment funds, holiday shopping data, and popular stocks among large investors."
+  "overview": "Recent news shows Mastercard hitting record stock values while a major fund holds a large stake in the company."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.752,
   "city": "Purchase",

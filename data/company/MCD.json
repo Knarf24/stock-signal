@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/starbucks-is-about-to-beat-mcdonalds-stock-for-the-first-time-since-2020/",
+   "source": "24/7 Wall St.",
+   "summary": "Five straight years of trailing the Golden Arches have left Starbucks far behind, yet 2026 has flipped the script. Before you call it a comeback, check what each chain's guidance and valuation say about whether the lead can last.",
+   "title": "Starbucks Is About to Beat McDonald\u2019s Stock for the First Time Since 2020"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.tikr.com/blog/chipotle-bought-back-2-1-billion-of-stock-in-2026-now-it-wants-1-3-billion-more?ref=yahoofinance&tlnk=yf-261225-77f86457",
+   "source": "TIKR",
+   "summary": "Key TakeawaysChipotle\u2019s board added $1. 3 billion to its buyback on Dec.",
+   "title": "Chipotle Bought Back $2.1 Billion of Stock in 2026. Now It Wants $1.3 Billion More"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.fool.com/investing/2026/12/25/here-s-how-much-mcdonald-s-stock-you-would-need-to-collect-usd1-200-in-dividends-in-2027/",
+   "source": "Motley Fool",
+   "summary": "The stock\u2019s been a subpar performer so far this year, but its ability to dish out reliable dividend payments hasn\u2019t changed.",
+   "title": "Here's How Much McDonald's Stock You Would Need to Collect $1,200 in Dividends in 2027"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://www.thestreet.com/restaurants/mcdonalds-christmas-2026-open-home-alone-meal",
    "source": "TheStreet",
@@ -120,97 +141,76 @@
    "source": "TheStreet",
    "summary": "The world\u2019s richest man says a McDonald\u2019s burger is \u201cbasically a salad,\u201d and in the same interview he told Bitcoin holders to stop panicking.",
    "title": "Elon Musk has a new take on McDonald's burgers"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/dutch-bros-matcha-reset-strengthen-143600980.html",
-   "source": "Zacks",
-   "summary": "BROS is betting on a revamped matcha offering to turn strong initial customer interest into repeat purchases and drive sales growth in 2027.",
-   "title": "Can Dutch Bros' Matcha Reset Strengthen Same-Shop Sales in 2027?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-quarter-pounder-innovation-drive-143200751.html",
-   "source": "Zacks",
-   "summary": "MCD eyes Quarter Pounder innovation across more markets in 2027, building on Australia's strong product performance to unlock additional sales.",
-   "title": "Can McDonald's Quarter Pounder Innovation Drive More Sales in 2027?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.trefis.com/stock/sbux/articles/637927/which-dates-could-move-starbucks-stock-most/2026-12-23",
-   "source": "Trefis",
-   "summary": "Starbucks shares returned about 21% with dividends over the past year, against about 8% for the S&P 500. At about 47 times the past year's earnings, what the shares really cost is a bet that management keeps its word. In October it said it expects a wider profit margin in fiscal 2027 even as revenue slips. Below are the events most likely to move the stock.",
-   "title": "Which Dates Could Move Starbucks Stock Most?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "bc469a1917d1",
+  "digest": "3c4827d2591b",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/starbucks-is-about-to-beat-mcdonalds-stock-for-the-first-time-since-2020/",
+    "plain": "Starbucks stock is performing better than McDonald's stock for the first time in several years.",
+    "source": "24/7 Wall St.",
+    "summary": "Five straight years of trailing the Golden Arches have left Starbucks far behind, yet 2026 has flipped the script. Before you call it a comeback, check what each chain's guidance and valuation say about whether the lead can last.",
+    "tag": "neutral",
+    "title": "Starbucks Is About to Beat McDonald\u2019s Stock for the First Time Since 2020",
+    "why": "Stock market performance does not change daily restaurant operations."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.tikr.com/blog/chipotle-bought-back-2-1-billion-of-stock-in-2026-now-it-wants-1-3-billion-more?ref=yahoofinance&tlnk=yf-261225-77f86457",
+    "plain": "Chipotle bought back billions of dollars of its own shares and plans to buy more.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysChipotle\u2019s board added $1. 3 billion to its buyback on Dec.",
+    "tag": "neutral",
+    "title": "Chipotle Bought Back $2.1 Billion of Stock in 2026. Now It Wants $1.3 Billion More",
+    "why": "This news is about a competitor and does not involve McDonald's."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.fool.com/investing/2026/12/25/here-s-how-much-mcdonald-s-stock-you-would-need-to-collect-usd1-200-in-dividends-in-2027/",
+    "plain": "McDonald's continues to pay regular cash rewards to its shareholders called dividends.",
+    "source": "Motley Fool",
+    "summary": "The stock\u2019s been a subpar performer so far this year, but its ability to dish out reliable dividend payments hasn\u2019t changed.",
+    "tag": "neutral",
+    "title": "Here's How Much McDonald's Stock You Would Need to Collect $1,200 in Dividends in 2027",
+    "why": "Sharing profits with owners is a standard financial practice."
+   },
    {
     "date": "2026-12-24",
     "link": "https://www.thestreet.com/restaurants/mcdonalds-christmas-2026-open-home-alone-meal",
-    "plain": "Customers are wondering if McDonald's will stay open on Christmas Eve and Christmas Day in 2026.",
+    "plain": "McDonald's announced its holiday hours for Christmas Eve and Christmas Day.",
     "source": "TheStreet",
     "summary": "Customers may be wondering whether it will be business as usual at McDonald\u2019s on Christmas Eve and Christmas Day 2026.",
     "tag": "neutral",
     "title": "McDonald's answers major question for Christmas 2026",
-    "why": "It only asks about holiday hours without giving details."
+    "why": "Informing customers about holiday hours keeps daily operations running normally."
    },
    {
     "date": "2026-12-23",
     "link": "https://www.trefis.com/stock/cmg/articles/637985/is-chipotle-stock-overvalued/2026-12-23",
-    "plain": "This article discusses the stock price and profits of Chipotle Mexican Grill, not McDonald's.",
+    "plain": "Financial analysts are debating whether Chipotle's share price is too high based on its profit.",
     "source": "Trefis",
     "summary": "Chipotle Mexican Grill stock closed at about $37 on Tuesday, about 34 times its profit over the past year. That is a high price for one year of profit, but the price looks different once you set it against the profit expected next year. So are you overpaying, or does the growth ahead cover it.",
     "tag": "neutral",
     "title": "Is Chipotle Stock Overvalued?",
-    "why": "The news is about a different restaurant company."
+    "why": "This is about a competitor's share value, not McDonald's business."
    },
    {
     "date": "2026-12-23",
     "link": "https://www.thestreet.com/crypto/markets/elon-musk-has-a-new-take-on-mcdonalds-burgers",
-    "plain": "Elon Musk stated in an interview that a McDonald's burger is basically a salad.",
+    "plain": "Elon Musk publicly stated in an interview that a McDonald's burger is basically a salad.",
     "source": "TheStreet",
     "summary": "The world\u2019s richest man says a McDonald\u2019s burger is \u201cbasically a salad,\u201d and in the same interview he told Bitcoin holders to stop panicking.",
     "tag": "neutral",
     "title": "Elon Musk has a new take on McDonald's burgers",
-    "why": "It is an opinion shared by a prominent individual."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/dutch-bros-matcha-reset-strengthen-143600980.html",
-    "plain": "Dutch Bros is relying on a new matcha drink to help increase its sales in 2027.",
-    "source": "Zacks",
-    "summary": "BROS is betting on a revamped matcha offering to turn strong initial customer interest into repeat purchases and drive sales growth in 2027.",
-    "tag": "neutral",
-    "title": "Can Dutch Bros' Matcha Reset Strengthen Same-Shop Sales in 2027?",
-    "why": "This news is about a different beverage company."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-quarter-pounder-innovation-drive-143200751.html",
-    "plain": "McDonald's plans to bring new Quarter Pounder ideas to more markets in 2027 following success in Australia.",
-    "source": "Zacks",
-    "summary": "MCD eyes Quarter Pounder innovation across more markets in 2027, building on Australia's strong product performance to unlock additional sales.",
-    "tag": "good",
-    "title": "Can McDonald's Quarter Pounder Innovation Drive More Sales in 2027?",
-    "why": "New menu items can help increase overall sales."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.trefis.com/stock/sbux/articles/637927/which-dates-could-move-starbucks-stock-most/2026-12-23",
-    "plain": "This report covers the past performance and expected profit margins of Starbucks, not McDonald's.",
-    "source": "Trefis",
-    "summary": "Starbucks shares returned about 21% with dividends over the past year, against about 8% for the S&P 500. At about 47 times the past year's earnings, what the shares really cost is a bet that management keeps its word. In October it said it expects a wider profit margin in fiscal 2027 even as revenue slips. Below are the events most likely to move the stock.",
-    "tag": "neutral",
-    "title": "Which Dates Could Move Starbucks Stock Most?",
-    "why": "The article is entirely about a different company."
+    "why": "A celebrity's food opinion does not change how the restaurants operate."
    }
   ],
-  "overview": "Recent news about McDonald's highlights plans to expand popular burger options into new markets to boost future sales."
+  "overview": "Recent news covers McDonald's market position compared to competitors, holiday operating hours, and public commentary about its food."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.399,
   "city": "Chicago",

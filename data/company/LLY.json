@@ -103,6 +103,20 @@
  "news": [
   {
    "date": "2026-12-25",
+   "link": "https://www.fool.com/investing/2026/12/25/not-eli-lilly-not-novo-nordisk-this-could-be-the-biggest-winner-of-the-next-wave-of-obesity-drugs/",
+   "source": "Motley Fool",
+   "summary": "This small biotech has a weight-loss candidate that could disrupt the market.",
+   "title": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/this-1-stock-hasnt-had-a-down-year-since-2008/",
+   "source": "24/7 Wall St.",
+   "summary": "A humble uniform rental giant has outlasted recessions, a pandemic, and a bear market without a losing year. Now a pricey valuation and a federal lawsuit threaten the run, and the clock ticks down to Dec. 31.",
+   "title": "This 1 Stock Hasn\u2019t Had a Down Year Since 2008"
+  },
+  {
+   "date": "2026-12-25",
    "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html",
    "source": "Insider Monkey",
    "summary": "Wall Street anticipates further gains in US equities in 2027. However, Goldman Sachs Research predicts that earnings will contribute more than rising share prices to drive performance, with earnings growth slowing to a still respectable 11% from over 30% in 2026. Slowing data centre expenditure will also contribute to a slowdown in earnings growth, according [\u2026]",
@@ -128,90 +142,76 @@
    "source": "24/7 Wall St.",
    "summary": "A sector left for dead in June now sits ahead of tech by a margin thinner than a single trading day. With a week of trading left, one stock's move could flip the leaderboard again, and the reasons might surprise you.",
    "title": "Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://stocktwits.com/news-articles/markets/equity/beyond-obesity-how-eli-lilly-30-b-plus-acquisition-spree-is-reshaping-its-drug-pipeline/cNdlRLzRaJ8",
-   "source": "Stocktwits",
-   "summary": "Eli Lilly has invested roughly $34 billion in acquisitions in 2026 as sales from its primary GLP-1-based therapies continue to grow",
-   "title": "Beyond Obesity: How Eli Lilly\u2019s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/healthcare/articles/ubs-names-5-top-pharma-173818838.html",
-   "source": "GuruFocus.com",
-   "summary": "New drug launches and expanding treatment markets could drive growth next year.",
-   "title": "UBS Names 5 Top Pharma and Biotech Stocks for 2027"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "b9f18a039e5e",
+  "digest": "2675c01e60c2",
   "items": [
    {
     "date": "2026-12-25",
+    "link": "https://www.fool.com/investing/2026/12/25/not-eli-lilly-not-novo-nordisk-this-could-be-the-biggest-winner-of-the-next-wave-of-obesity-drugs/",
+    "plain": "A small biotech company is developing a weight-loss drug that might disrupt the market dominated by Eli Lilly.",
+    "source": "Motley Fool",
+    "summary": "This small biotech has a weight-loss candidate that could disrupt the market.",
+    "tag": "bad",
+    "title": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs",
+    "why": "New competition could take market share away from Eli Lilly."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/this-1-stock-hasnt-had-a-down-year-since-2008/",
+    "plain": "A uniform rental company faces legal and valuation challenges, unrelated to Eli Lilly.",
+    "source": "24/7 Wall St.",
+    "summary": "A humble uniform rental giant has outlasted recessions, a pandemic, and a bear market without a losing year. Now a pricey valuation and a federal lawsuit threaten the run, and the clock ticks down to Dec. 31.",
+    "tag": "neutral",
+    "title": "This 1 Stock Hasn\u2019t Had a Down Year Since 2008",
+    "why": "This news is about an entirely different company."
+   },
+   {
+    "date": "2026-12-25",
     "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html",
-    "plain": "",
+    "plain": "Analysts discuss general stock market gains and slowing profit growth for the future.",
     "source": "Insider Monkey",
     "summary": "Wall Street anticipates further gains in US equities in 2027. However, Goldman Sachs Research predicts that earnings will contribute more than rising share prices to drive performance, with earnings growth slowing to a still respectable 11% from over 30% in 2026. Slowing data centre expenditure will also contribute to a slowdown in earnings growth, according [\u2026]",
     "tag": "neutral",
     "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
-    "why": ""
+    "why": "It discusses general market trends rather than Eli Lilly."
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/healthcare/articles/hims-stock-needs-rebound-2027-221918015.html",
-    "plain": "",
+    "plain": "A telehealth provider named Hims and Hers expanded into weight-loss care, affecting its profits.",
     "source": "TipRanks",
     "summary": "For Hims & Hers Health (HIMS) stock to rebound in 2027, I think the telehealth provider needs to turn rising sales per subscriber into higher profits. According to Hims\u2019 Q3 results, monthly revenue per average subscriber climbed from $81 to $105 year-over-year, yet the company swung to a loss. What makes me cautiously Bullish on HIMS is that the same expansion into weight-loss care that squeezed margins could probably help Hims retain customers. With more treatments to choose from, patients can",
     "tag": "neutral",
     "title": "What HIMS Stock Needs to Rebound in 2027",
-    "why": ""
+    "why": "This describes a competitor in the weight-loss space, not Eli Lilly directly."
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-surpasses-market-214506871.html",
-    "plain": "Eli Lilly's share price increased by 1.55 percent to close at one dollar.",
+    "plain": "Eli Lilly shares saw a small positive move of one point five five percent at the end of the trading day.",
     "source": "Zacks",
     "summary": "Eli Lilly (LLY) concluded the recent trading session at $1, signifying a +1.55% move from its prior day's close.",
     "tag": "neutral",
     "title": "Eli Lilly (LLY) Surpasses Market Returns: Some Facts Worth Knowing",
-    "why": "Daily share price changes do not change the underlying business operations."
+    "why": "Daily share price changes do not change core business operations."
    },
    {
     "date": "2026-12-24",
     "link": "https://247wallst.com/investing/2026/12/24/healthcare-stocks-are-beating-tech-in-2026-after-trailing-by-43-points-in-june/",
-    "plain": "",
+    "plain": "Healthcare stocks have performed very well overall in the year 2026, catching up to technology stocks.",
     "source": "24/7 Wall St.",
     "summary": "A sector left for dead in June now sits ahead of tech by a margin thinner than a single trading day. With a week of trading left, one stock's move could flip the leaderboard again, and the reasons might surprise you.",
-    "tag": "neutral",
-    "title": "Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June",
-    "why": ""
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://stocktwits.com/news-articles/markets/equity/beyond-obesity-how-eli-lilly-30-b-plus-acquisition-spree-is-reshaping-its-drug-pipeline/cNdlRLzRaJ8",
-    "plain": "Eli Lilly spent about 34 billion dollars buying other companies in 2026 while its main weight loss drug sales grew.",
-    "source": "Stocktwits",
-    "summary": "Eli Lilly has invested roughly $34 billion in acquisitions in 2026 as sales from its primary GLP-1-based therapies continue to grow",
     "tag": "good",
-    "title": "Beyond Obesity: How Eli Lilly\u2019s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline",
-    "why": "Growing sales and new acquisitions expand the company's future treatment options."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/healthcare/articles/ubs-names-5-top-pharma-173818838.html",
-    "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "New drug launches and expanding treatment markets could drive growth next year.",
-    "tag": "neutral",
-    "title": "UBS Names 5 Top Pharma and Biotech Stocks for 2027",
-    "why": ""
+    "title": "Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June",
+    "why": "Strong overall sector performance benefits healthcare companies like Eli Lilly."
    }
   ],
-  "overview": "Eli Lilly is growing its product lineup by spending billions of dollars on other companies while its current weight loss drugs continue to sell well."
+  "overview": "Recent news covers Eli Lilly's daily trading movement alongside general market reports about healthcare stocks and competitors."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.402,
   "city": "Indianapolis",

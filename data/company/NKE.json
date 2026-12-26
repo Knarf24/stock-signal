@@ -101,11 +101,18 @@
  },
  "news": [
   {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi breaks down what the market may be trying to tell investors as indexes continue to defy the odds. Plus, Nvidia (NVDA) CEO Jensen Huang returns to the public eye after taking interviews and appearing on podcasts; Sozzi weighs in on what the embattled AI leader should be doing as he works to regain public trust.\n\nSozzi sits down with Beacon Holdings CEO Nilam Ganenthiran about how his company helps smaller businesses adopt and integrate AI platforms into their workflows.",
-   "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St."
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-still-looks-131019794.html",
+   "source": "Simply Wall St.",
+   "summary": "NIKE has shed a large chunk of its market value in recent years, and the stock is now trading near levels that prompt a fresh look at what investors are really paying for in terms of cash generation. With sentiment pulled around by high profile endorsement changes and cost cuts, the open question is how closely the current share price lines up with the cash flows that NIKE\u2019s business can support over time. Over the past 5 years the share price has fallen 78%, which puts the focus squarely on...",
+   "title": "Nike (NKE) Stock Still Looks Undervalued As Cash Flow Recovers"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/nikes-epic-47-2026-downturn-continues-this-respected-wall-street-desk-predicts-80-gains-from-here/",
+   "source": "24/7 Wall St.",
+   "summary": "Nike's shares have lost nearly half their value, yet one Wall Street desk still sees a path to a dramatically higher price while the crowd barely budges. Who is right, and what would the bulls need to see first?",
+   "title": "NIKE\u2019s Epic 47% 2026 Downturn Continues: This Respected Wall Street Desk Predicts 80% Gains From Here"
   },
   {
    "date": "2026-12-24",
@@ -130,87 +137,80 @@
   },
   {
    "date": "2026-12-24",
-   "link": "https://www.fool.com/investing/2026/12/24/nike-is-the-dows-biggest-loser-of-2026-is-it-a-buy-before-2027/",
-   "source": "Motley Fool",
-   "summary": "The stock has lost more than half of its value this year.",
-   "title": "Nike Is the Dow's Biggest Loser of 2026. Is It a Buy Before 2027?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-analysts-favor-spacex-broadcom-dollar-general-nike-nebius-coinbase-downgrade/cNdkpI5RaJc",
-   "source": "Stocktwits",
-   "summary": "Analysts lean toward AI growth and discount retail but flag weaker execution and capacity constraints.",
-   "title": "Wall Street Wrap \u2013 Analysts Favor SPCX, AVGO, DG, While NKE, NBIS And COIN Lose Confidence"
+   "link": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi breaks down what the market may be trying to tell investors as indexes continue to defy the odds. Plus, Nvidia (NVDA) CEO Jensen Huang returns to the public eye after taking interviews and appearing on podcasts; Sozzi weighs in on what the embattled AI leader should be doing as he works to regain public trust.\n\nSozzi sits down with Beacon Holdings CEO Nilam Ganenthiran about how his company helps smaller businesses adopt and integrate AI platforms into their workflows.",
+   "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St."
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "cc7517973b15",
+  "by": "rules",
+  "digest": "abb8ca4cb36d",
   "items": [
    {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html",
-    "plain": "A finance show discussed the stock market reaching new heights and Nvidia's leader returning to the public eye.",
-    "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi breaks down what the market may be trying to tell investors as indexes continue to defy the odds. Plus, Nvidia (NVDA) CEO Jensen Huang returns to the public eye after taking interviews and appearing on podcasts; Sozzi weighs in on what the embattled AI leader should be doing as he works to regain public trust.\n\nSozzi sits down with Beacon Holdings CEO Nilam Ganenthiran about how his company helps smaller businesses adopt and integrate AI platforms into their workflows.",
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-still-looks-131019794.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "NIKE has shed a large chunk of its market value in recent years, and the stock is now trading near levels that prompt a fresh look at what investors are really paying for in terms of cash generation. With sentiment pulled around by high profile endorsement changes and cost cuts, the open question is how closely the current share price lines up with the cash flows that NIKE\u2019s business can support over time. Over the past 5 years the share price has fallen 78%, which puts the focus squarely on...",
     "tag": "neutral",
-    "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
-    "why": "This is general market news about another company."
+    "title": "Nike (NKE) Stock Still Looks Undervalued As Cash Flow Recovers",
+    "why": ""
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/nikes-epic-47-2026-downturn-continues-this-respected-wall-street-desk-predicts-80-gains-from-here/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Nike's shares have lost nearly half their value, yet one Wall Street desk still sees a path to a dramatically higher price while the crowd barely budges. Who is right, and what would the bulls need to see first?",
+    "tag": "good",
+    "title": "NIKE\u2019s Epic 47% 2026 Downturn Continues: This Respected Wall Street Desk Predicts 80% Gains From Here",
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/media-advertising/articles/lebron-james-sticks-nike-kevin-173737342.html",
-    "plain": "Basketball star LeBron James decided to stay with Nike and keep his lifetime partnership deal.",
+    "plain": "",
     "source": "GuruFocus.com",
     "summary": "The basketball star reaffirmed his commitment to his lifetime endorsement deal.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "LeBron James Sticks With Nike After Kevin Durant's Exit",
-    "why": "Keeps a major star promoting Nike products."
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-higher-afternoon-171522584.html",
-    "plain": "Stocks for companies that sell everyday goods rose during afternoon trading.",
+    "plain": "",
     "source": "MT Newswires",
     "summary": "Consumer stocks rose Thursday afternoon with the State Street Consumer Staples Select Sector SPDR ET",
     "tag": "neutral",
     "title": "Sector Update: Consumer Stocks Higher in Afternoon Trading",
-    "why": "Reports general industry trading without specific company details."
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://www.trefis.com/stock/nke/articles/638427/how-does-nike-stock-do-in-a-market-crash/2026-12-24",
-    "plain": "An investment report looked at how Nike shares lose value during past market crashes.",
+    "plain": "",
     "source": "Trefis",
     "summary": "If you own Nike shares you bought years ago or earned at work, this has been a hard year to watch. $100,000 in Nike a year ago is worth about $60,000 today, counting dividends, as every figure here does. So how does it hold up when the whole market crashes, and what does that mean once you live on this money.",
     "tag": "neutral",
     "title": "How Does Nike Stock Do In A Market Crash?",
-    "why": "Discusses past share value rather than business operations."
+    "why": ""
    },
    {
     "date": "2026-12-24",
-    "link": "https://www.fool.com/investing/2026/12/24/nike-is-the-dows-biggest-loser-of-2026-is-it-a-buy-before-2027/",
-    "plain": "Reports noted that Nike shares lost more than half of their value over the year 2026.",
-    "source": "Motley Fool",
-    "summary": "The stock has lost more than half of its value this year.",
-    "tag": "bad",
-    "title": "Nike Is the Dow's Biggest Loser of 2026. Is It a Buy Before 2027?",
-    "why": "Reflects a major drop in market value."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-analysts-favor-spacex-broadcom-dollar-general-nike-nebius-coinbase-downgrade/cNdkpI5RaJc",
-    "plain": "Financial analysts lost confidence in Nike due to weaker execution and capacity constraints.",
-    "source": "Stocktwits",
-    "summary": "Analysts lean toward AI growth and discount retail but flag weaker execution and capacity constraints.",
-    "tag": "bad",
-    "title": "Wall Street Wrap \u2013 Analysts Favor SPCX, AVGO, DG, While NKE, NBIS And COIN Lose Confidence",
-    "why": "Signals trouble with company operations and planning."
+    "link": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi breaks down what the market may be trying to tell investors as indexes continue to defy the odds. Plus, Nvidia (NVDA) CEO Jensen Huang returns to the public eye after taking interviews and appearing on podcasts; Sozzi weighs in on what the embattled AI leader should be doing as he works to regain public trust.\n\nSozzi sits down with Beacon Holdings CEO Nilam Ganenthiran about how his company helps smaller businesses adopt and integrate AI platforms into their workflows.",
+    "tag": "neutral",
+    "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
+    "why": ""
    }
   ],
-  "overview": "Nike recently kept a major athlete endorsement and faced a challenging year with falling shares and weaker analyst confidence."
+  "overview": null
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 1.031,
   "city": "Beaverton",

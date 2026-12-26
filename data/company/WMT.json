@@ -102,6 +102,34 @@
  "news": [
   {
    "date": "2026-12-25",
+   "link": "https://www.thestreet.com/retail/walmart-ftc-personalized-pricing-inquiry",
+   "source": "TheStreet",
+   "summary": "Two shoppers, same aisle, different totals at checkout.",
+   "title": "Walmart\u2019s pricing controversy is now under federal scrutiny"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/maksy-vs-wmt-stock-better-154003411.html",
+   "source": "Zacks",
+   "summary": "MAKSY vs. WMT: Which Stock Is the Better Value Option?",
+   "title": "MAKSY vs. WMT: Which Stock Is the Better Value Option?"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.thestreet.com/retail/stores-open-closed-christmas-2026",
+   "source": "TheStreet",
+   "summary": "Shopping options are limited on Christmas Day, but drugstores, convenience stores, and a few grocery stores can help with last-minute needs.",
+   "title": "Most major retailers are closed on Christmas, but not these"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97",
+   "source": "TIKR",
+   "summary": "Key TakeawaysMichael Burry has disclosed short positions in Costco, Apple and Coca-Cola, three of the widely owned stocks he calls the market\u2019s \u201cGenerals. \u201dCostco trades at 46x forward earnings, about 22% above its 10-year average, while analysts expect revenue growth of about 9% in fiscal 2027.",
+   "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem"
+  },
+  {
+   "date": "2026-12-25",
    "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-stock-trades-001232559.html",
    "source": "Simply Wall St.",
    "summary": "Procter & Gamble has delivered a strong share price run in recent years, which puts a sharper spotlight on whether the cash it can generate justifies today\u2019s valuation. With the stock recently closing at US$176.49, the question for investors is how that market price lines up with what the company\u2019s cash flows suggest the business is worth. Over the past 3 years, Procter & Gamble has returned 31.1%, which raises the stakes on whether the recent performance is supported by the cash the...",
@@ -113,104 +141,76 @@
    "source": "TheStreet",
    "summary": "A new law could end the endless loop of unhelpful AI customer service.",
    "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.thestreet.com/crypto/retail/beloved-toy-retailers-comeback-draws-cheers-from-billionaire-twins",
-   "source": "TheStreet",
-   "summary": "Winklevoss twins cheer on as a once-bankrupt toy retailer stages comeback.",
-   "title": "Beloved toy retailer's comeback draws cheers from billionaire twins"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://247wallst.com/investing/2026/12/24/shareholder-lawsuit-alleges-jeff-bezos-sold-nearly-37-billion-of-amazon-stock-at-prices-inflated-by-prime-dark-patterns/",
-   "source": "24/7 Wall St.",
-   "summary": "An anonymous investor wants Delaware's Court of Chancery to open Amazon's internal files, and the target is Bezos's stock sales. The records demand revisits a $2.5 billion Prime settlement and asks what executives knew while the shares kept selling.",
-   "title": "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime \u201cDark Patterns\u201d"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/economy/articles/christmas-shopping-costing-americans-more-110005694.html",
-   "source": "Benzinga",
-   "summary": "Americans are on track to spend more this Christmas season while taking home fewer items, a warning sign that many households are paying higher prices without the income to back it up, according to University of South Florida finance professor Leo Chen. Spending More for Fewer Items \u201cSpending more for less usually means households are stretching rather than earning their way there,\u201d Chen told Benzinga in an email on Monday. He blames tariffs and persistent inflation, which raise dollar totals wi",
-   "title": "Christmas Shopping Is Costing Americans More This Year, but They\u2019re Bringing Home Less: Professor Calls It a \u2018Warning Sign\u2019"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/24/amazon-vs-walmart-the-holiday-shopping-boom-is-heating-up-which-stock-wins-in-2027/",
-   "source": "Motley Fool",
-   "summary": "As holiday shopping accelerates, Amazon and Walmart are competing for consumer spending, but their contrasting growth strategies and valuations present investors with an intriguing choice for 2027.",
-   "title": "Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "4b3399d31e10",
+  "digest": "e363b4b6a771",
   "items": [
    {
     "date": "2026-12-25",
+    "link": "https://www.thestreet.com/retail/walmart-ftc-personalized-pricing-inquiry",
+    "plain": "Walmart is facing an investigation by the federal government over a pricing controversy.",
+    "source": "TheStreet",
+    "summary": "Two shoppers, same aisle, different totals at checkout.",
+    "tag": "bad",
+    "title": "Walmart\u2019s pricing controversy is now under federal scrutiny",
+    "why": "Government investigations can lead to fines and harm customer trust."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/maksy-vs-wmt-stock-better-154003411.html",
+    "plain": "An article compares Walmart stock to another company to see which is a better value option.",
+    "source": "Zacks",
+    "summary": "MAKSY vs. WMT: Which Stock Is the Better Value Option?",
+    "tag": "neutral",
+    "title": "MAKSY vs. WMT: Which Stock Is the Better Value Option?",
+    "why": "This is a general comparison about stocks and does not affect store operations."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.thestreet.com/retail/stores-open-closed-christmas-2026",
+    "plain": "Most major retailers are closed on Christmas Day, leaving shopping options limited.",
+    "source": "TheStreet",
+    "summary": "Shopping options are limited on Christmas Day, but drugstores, convenience stores, and a few grocery stores can help with last-minute needs.",
+    "tag": "neutral",
+    "title": "Most major retailers are closed on Christmas, but not these",
+    "why": "This describes holiday closures across the retail industry."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97",
+    "plain": "An investor named Michael Burry has taken positions betting against other large companies like Costco and Apple.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysMichael Burry has disclosed short positions in Costco, Apple and Coca-Cola, three of the widely owned stocks he calls the market\u2019s \u201cGenerals. \u201dCostco trades at 46x forward earnings, about 22% above its 10-year average, while analysts expect revenue growth of about 9% in fiscal 2027.",
+    "tag": "neutral",
+    "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem",
+    "why": "This news is about other companies, not Walmart."
+   },
+   {
+    "date": "2026-12-25",
     "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-stock-trades-001232559.html",
-    "plain": "",
+    "plain": "Procter and Gamble stock trades at a discount compared to the cash the company brings in.",
     "source": "Simply Wall St.",
     "summary": "Procter & Gamble has delivered a strong share price run in recent years, which puts a sharper spotlight on whether the cash it can generate justifies today\u2019s valuation. With the stock recently closing at US$176.49, the question for investors is how that market price lines up with what the company\u2019s cash flows suggest the business is worth. Over the past 3 years, Procter & Gamble has returned 31.1%, which raises the stakes on whether the recent performance is supported by the cash the...",
     "tag": "neutral",
     "title": "Procter & Gamble (PG) Stock Trades At A Discount To Cash Flow",
-    "why": ""
+    "why": "This report is about a different company."
    },
    {
     "date": "2026-12-25",
     "link": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot",
-    "plain": "A new law may force Walmart and other companies to stop using unhelpful artificial intelligence phone calls for customer service.",
+    "plain": "A new law forces Walmart and other companies to stop using certain artificial intelligence customer service calls.",
     "source": "TheStreet",
     "summary": "A new law could end the endless loop of unhelpful AI customer service.",
     "tag": "neutral",
     "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
-    "why": "It changes customer service rules without directly changing sales."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.thestreet.com/crypto/retail/beloved-toy-retailers-comeback-draws-cheers-from-billionaire-twins",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "Winklevoss twins cheer on as a once-bankrupt toy retailer stages comeback.",
-    "tag": "neutral",
-    "title": "Beloved toy retailer's comeback draws cheers from billionaire twins",
-    "why": ""
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://247wallst.com/investing/2026/12/24/shareholder-lawsuit-alleges-jeff-bezos-sold-nearly-37-billion-of-amazon-stock-at-prices-inflated-by-prime-dark-patterns/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "An anonymous investor wants Delaware's Court of Chancery to open Amazon's internal files, and the target is Bezos's stock sales. The records demand revisits a $2.5 billion Prime settlement and asks what executives knew while the shares kept selling.",
-    "tag": "bad",
-    "title": "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime \u201cDark Patterns\u201d",
-    "why": ""
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/economy/articles/christmas-shopping-costing-americans-more-110005694.html",
-    "plain": "",
-    "source": "Benzinga",
-    "summary": "Americans are on track to spend more this Christmas season while taking home fewer items, a warning sign that many households are paying higher prices without the income to back it up, according to University of South Florida finance professor Leo Chen. Spending More for Fewer Items \u201cSpending more for less usually means households are stretching rather than earning their way there,\u201d Chen told Benzinga in an email on Monday. He blames tariffs and persistent inflation, which raise dollar totals wi",
-    "tag": "bad",
-    "title": "Christmas Shopping Is Costing Americans More This Year, but They\u2019re Bringing Home Less: Professor Calls It a \u2018Warning Sign\u2019",
-    "why": ""
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/24/amazon-vs-walmart-the-holiday-shopping-boom-is-heating-up-which-stock-wins-in-2027/",
-    "plain": "Walmart and Amazon are competing hard for holiday shoppers as the year ends.",
-    "source": "Motley Fool",
-    "summary": "As holiday shopping accelerates, Amazon and Walmart are competing for consumer spending, but their contrasting growth strategies and valuations present investors with an intriguing choice for 2027.",
-    "tag": "good",
-    "title": "Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027?",
-    "why": "Strong holiday shopping helps boost retail sales and revenue."
+    "why": "It changes how customer service is handled without a clear business impact."
    }
   ],
-  "overview": "Recent news covers Walmart competing with other retailers during the holiday shopping season and facing new rules on customer service technology."
+  "overview": "Walmart faces federal scrutiny over pricing issues and must stop using certain artificial intelligence customer service calls under a new law."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.508,
   "city": "Bentonville",

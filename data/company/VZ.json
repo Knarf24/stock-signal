@@ -102,6 +102,13 @@
  "news": [
   {
    "date": "2026-12-25",
+   "link": "https://www.tikr.com/blog/ast-spacemobile-is-up-18-in-a-month-is-att-t-mobile-and-verizons-satellite-pick-really-that-good?ref=yahoofinance&tlnk=yf-261225-w946r67m",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAST SpaceMobile is up 18% in the past month. Over that stretch, a joint venture of AT&T, T-Mobile and Verizon agreed in principle to make it the venture\u2019s first satellite partner.",
+   "title": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon\u2019s Satellite Pick Really That Good?"
+  },
+  {
+   "date": "2026-12-25",
    "link": "https://www.fool.com/investing/2026/12/24/verizon-has-rarely-had-a-year-this-good-history-says-what-its-stock-tends-to-do-next/",
    "source": "Motley Fool",
    "summary": "Even the three times the wireless giant's stock slipped the year after a big gain, dividends left shareholders slightly ahead.",
@@ -134,83 +141,76 @@
    "source": "Trefis",
    "summary": "This week the Invesco S&P 500 High Dividend Low Volatility ETF (SPHD) went its own way again. Over the past five trading days it rose about 3%, while the S&P 500 fund, which holds the 500 largest US companies, gained almost 6%. If it is the calm part of your stocks, the question is whether it really softens a fall, and at what cost. It held up better in big falls except the worst one, and it has given up a lot of growth.",
    "title": "Does Invesco's SPHD ETF Really Protect A Stock Portfolio?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.tikr.com/blog/starlink-mobile-v2-promises-softbank-users-native-calls-high-speed-apps-streaming-will-verizon-and-att-have-to-sign-up-too?ref=yahoofinance&tlnk=yf-261224-7mmh6875",
-   "source": "TIKR",
-   "summary": "Key TakeawaysSoftBank Corp. signed a contract on Dec.",
-   "title": "Starlink Mobile V2 Promises SoftBank Users \u201cNative Calls, High-Speed Apps, Streaming.\u201d Will Verizon and AT&T Have to Sign Up Too?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "5eecac1c2198",
+  "digest": "002ab1d05463",
   "items": [
    {
     "date": "2026-12-25",
+    "link": "https://www.tikr.com/blog/ast-spacemobile-is-up-18-in-a-month-is-att-t-mobile-and-verizons-satellite-pick-really-that-good?ref=yahoofinance&tlnk=yf-261225-w946r67m",
+    "plain": "Verizon, AT&T, and T-Mobile agreed to use AST SpaceMobile as their first satellite partner.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAST SpaceMobile is up 18% in the past month. Over that stretch, a joint venture of AT&T, T-Mobile and Verizon agreed in principle to make it the venture\u2019s first satellite partner.",
+    "tag": "good",
+    "title": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon\u2019s Satellite Pick Really That Good?",
+    "why": "It brings satellite service to customers."
+   },
+   {
+    "date": "2026-12-25",
     "link": "https://www.fool.com/investing/2026/12/24/verizon-has-rarely-had-a-year-this-good-history-says-what-its-stock-tends-to-do-next/",
-    "plain": "Verizon experienced a very strong year, with dividends keeping shareholders ahead even when the stock slipped slightly in the past.",
+    "plain": "Verizon is having a very strong year, with regular cash payouts to shareholders keeping returns positive.",
     "source": "Motley Fool",
     "summary": "Even the three times the wireless giant's stock slipped the year after a big gain, dividends left shareholders slightly ahead.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Verizon Has Rarely Had a Year This Good. History Says What Its Stock Tends to Do Next.",
-    "why": "It reviews past stock performance without changing current operations."
+    "why": "It shows stable financial health."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.tikr.com/blog/a-67-year-old-with-350000-in-t-rowe-price-verizon-and-realty-income-collects-1630-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261224-68h7j8qx",
-    "plain": "A hypothetical investor splits money across companies including Verizon and collects regular cash payments called dividends.",
+    "plain": "An example investor splits money across different companies, including Verizon, to collect regular cash payments.",
     "source": "TIKR",
     "summary": "Key TakeawaysA hypothetical 67-year-old who splits $350,000 evenly across T. Rowe Price, Verizon and Realty Income collects about $19,200 a year in dividends, a 5.",
     "tag": "neutral",
     "title": "A 67-Year-Old With $350,000 in T. Rowe Price, Verizon and Realty Income Collects $1,596 a Month in Dividends. How Safe Is Each Check?",
-    "why": "It is an example of an investor earning dividends."
+    "why": "This is an example of an investor portfolio, not company news."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.tikr.com/blog/starlinks-next-gen-phone-satellites-promise-100x-the-data-density-thats-a-big-problem-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261224-9979fh28",
-    "plain": "Verizon, AT&T, and T-Mobile agreed to make a satellite company their first satellite partner.",
+    "plain": "A competitor partnered with SoftBank for a new satellite network that promises much more data.",
     "source": "TIKR",
     "summary": "Key TakeawaysSpaceX signed SoftBank for its next-gen Starlink V2 phone network, which Starlink says brings 100x the data density of V1, with native calls and streaming. That puts Starlink in AST SpaceMobile\u2019s business, days after a venture of AT&T, Verizon and T-Mobile agreed in principle to make AST its first satellite partner.",
-    "tag": "good",
+    "tag": "mixed",
     "title": "Starlink\u2019s Next-Gen Phone Satellites Promise \u201c100x the Data Density.\u201d That\u2019s a Big Problem for AST SpaceMobile",
-    "why": "Partnerships with satellite companies can improve wireless network coverage."
+    "why": "Stronger competitor technology creates tougher market competition."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.trefis.com/stock/vz/articles/638396/is-it-too-late-to-buy-verizon-stock/2026-12-24",
-    "plain": "Verizon had a very good year and its stock price closed just under its highest close of the past year.",
+    "plain": "Verizon's stock price sits close to its highest point over the past year.",
     "source": "Trefis",
     "summary": "Verizon Communications has had a very good year, and owners may wonder whether it is too late to buy more. The stock closed at $50.86, just under its highest close of the past year. Nobody knows where the price goes next, so the more useful question is when you will need the money.",
     "tag": "neutral",
     "title": "Is It Too Late To Buy Verizon Stock?",
-    "why": "It describes market price history rather than business operations."
+    "why": "Stock price levels do not directly change daily business operations."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.trefis.com/stock/sphd/articles/638349/does-invesco-s-sphd-etf-really-protect-a-stock-portfolio/2026-12-24",
-    "plain": "An exchange-traded fund that holds high dividend stocks rose less than the broader market over five trading days.",
+    "plain": "A specific investment fund that holds Verizon shares moved differently than the wider market.",
     "source": "Trefis",
     "summary": "This week the Invesco S&P 500 High Dividend Low Volatility ETF (SPHD) went its own way again. Over the past five trading days it rose about 3%, while the S&P 500 fund, which holds the 500 largest US companies, gained almost 6%. If it is the calm part of your stocks, the question is whether it really softens a fall, and at what cost. It held up better in big falls except the worst one, and it has given up a lot of growth.",
     "tag": "neutral",
     "title": "Does Invesco's SPHD ETF Really Protect A Stock Portfolio?",
-    "why": "It discusses general fund movements rather than Verizon directly."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.tikr.com/blog/starlink-mobile-v2-promises-softbank-users-native-calls-high-speed-apps-streaming-will-verizon-and-att-have-to-sign-up-too?ref=yahoofinance&tlnk=yf-261224-7mmh6875",
-    "plain": "Starlink announced a new mobile network with high-speed streaming capabilities for SoftBank users.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysSoftBank Corp. signed a contract on Dec.",
-    "tag": "neutral",
-    "title": "Starlink Mobile V2 Promises SoftBank Users \u201cNative Calls, High-Speed Apps, Streaming.\u201d Will Verizon and AT&T Have to Sign Up Too?",
-    "why": "It focuses on a competitor's new contract with another company."
+    "why": "It discusses a fund's market movement rather than Verizon's business."
    }
   ],
-  "overview": "Recent news focuses on Verizon's strong stock performance, dividend payments to shareholders, and its new partnership with a satellite company."
+  "overview": "Recent news focuses on Verizon joining other major carriers to partner with a satellite company, while competitors pursue alternative satellite options."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.238,
   "city": "New York",

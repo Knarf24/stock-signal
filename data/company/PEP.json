@@ -102,6 +102,13 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://www.tikr.com/blog/better-dividend-stock-mccormick-vs-pepsico?ref=yahoofinancedividend&tlnk=yf-261225-x64f7mxj",
+   "source": "TIKR",
+   "summary": "Key TakeawaysMcCormick raised its quarterly dividend to $0. 51 a share in November, and after a 29% drop in its stock this year, it yields 4.",
+   "title": "Better Dividend Stock: McCormick vs. PepsiCo"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-laps-stock-market-214503133.html",
    "source": "Zacks",
@@ -135,83 +142,76 @@
    "source": "Motley Fool",
    "summary": "Even if dividend growth remains lower than average, PepsiCo\u2019s dividend could increase substantially over the next nine years.",
    "title": "Prediction: Here's What $10,000 in PepsiCo Could Pay You in Dividends by 2036"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/23/pepsico-vs-starbucks-which-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "PepsiCo's revenue reached approximately $98.2 billion in the 12 months ended Sept. 5, 2026, while Starbucks' reported approximately $37.9 billion.",
-   "title": "PepsiCo vs. Starbucks: Which Stock Is a Better Buy for 2027?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "975dd7c9e160",
+  "digest": "2d9dd97c99ac",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://www.tikr.com/blog/better-dividend-stock-mccormick-vs-pepsico?ref=yahoofinancedividend&tlnk=yf-261225-x64f7mxj",
+    "plain": "An article compares PepsiCo with McCormick as a dividend stock choice.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysMcCormick raised its quarterly dividend to $0. 51 a share in November, and after a 29% drop in its stock this year, it yields 4.",
+    "tag": "neutral",
+    "title": "Better Dividend Stock: McCormick vs. PepsiCo",
+    "why": "It is a comparison article without company specific business updates."
+   },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-laps-stock-market-214503133.html",
-    "plain": "PepsiCo shares rose by one and a half percent to reach about one hundred forty-one dollars.",
+    "plain": "PepsiCo stock price moved up by 1.6 percent on the trading day to reach $141.93.",
     "source": "Zacks",
     "summary": "In the closing of the recent trading day, PepsiCo (PEP) stood at $141.93, denoting a +1.6% move from the preceding trading day.",
     "tag": "neutral",
     "title": "PepsiCo (PEP) Laps the Stock Market: Here's Why",
-    "why": "Daily share price changes do not change daily business operations."
+    "why": "Daily stock price changes do not change underlying business operations."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.tikr.com/blog/a-400000-portfolio-in-pepsico-franklin-templeton-and-stag-industrial-yields-4-3-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261224-5hg3v9vw",
-    "plain": "A mixed group of investments including PepsiCo paid out yearly cash rewards called dividends to share.",
+    "plain": "A test portfolio containing PepsiCo pays out yearly cash rewards called dividends to investors.",
     "source": "TIKR",
     "summary": "Key TakeawaysA hypothetical $400,000 portfolio split evenly across PepsiCo, Franklin Templeton and STAG Industrial pays about $16,600 a year in dividends, or about $1,380 a month. STAG Industrial\u2019s dividend has the most room, at 69% of its fiscal 2025 AFFO, but it grew just 0.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "A $400,000 Portfolio in PepsiCo, Franklin Templeton and STAG Industrial Yields 4.2% in Dividends. Here\u2019s What Happens if One Cuts",
-    "why": "Dividends give cash rewards back to people who own shares."
+    "why": "It discusses hypothetical portfolio income rather than business performance."
    },
    {
     "date": "2026-12-24",
     "link": "https://247wallst.com/investing/2026/12/24/want-2000-a-month-in-passive-income-heres-how-much-att-stock-it-takes/",
-    "plain": "Another company named AT and T pays dividends too, but carries heavy debt and cut payouts before.",
+    "plain": "An article discusses AT&T dividend payouts and alternative investment choices.",
     "source": "24/7 Wall St.",
     "summary": "AT&T's fat dividend looks like a shortcut to a retirement paycheck, but it cut that payout once before and still carries heavy debt. Before you build around it, see what cheaper and pricier alternatives reveal about the real cost of steady income.",
     "tag": "neutral",
     "title": "Want $2,000 a Month In Passive Income? Here\u2019s How Much AT&T Stock It Takes",
-    "why": "This news talks about AT and T, not PepsiCo."
+    "why": "This is about AT&T and does not involve PepsiCo's business."
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/hersheys-salty-snacks-expansion-drive-111100973.html",
-    "plain": "Hershey saw salty snack sales grow in recent months, though supply problems stayed.",
+    "plain": "Hershey is expanding its salty snacks sales while facing supply limits.",
     "source": "Zacks",
     "summary": "Hershey's salty snacks sales surge in Q3 2026, but supply constraints persist. Can new production capacity unlock stronger organic growth in 2027?",
     "tag": "neutral",
     "title": "Can Hershey's Salty Snacks Expansion Drive Growth in 2027?",
-    "why": "This is news about Hershey, not PepsiCo."
+    "why": "This news is about Hershey, not PepsiCo."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.fool.com/investing/2026/12/24/predict-what-10000-pepsico-stock-pay-you-dividends-by-2036/",
-    "plain": "Reports say PepsiCo could pay out much higher cash rewards called dividends over the next nine years.",
+    "plain": "A report predicts that PepsiCo's dividend payments could grow over the next nine years.",
     "source": "Motley Fool",
     "summary": "Even if dividend growth remains lower than average, PepsiCo\u2019s dividend could increase substantially over the next nine years.",
     "tag": "good",
     "title": "Prediction: Here's What $10,000 in PepsiCo Could Pay You in Dividends by 2036",
-    "why": "Higher dividend payments mean more cash rewards for owners."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/23/pepsico-vs-starbucks-which-stock-is-a-better-buy-for-2027/",
-    "plain": "Over twelve months ending in September 2026, PepsiCo made about ninety-eight billion dollars in total revenue.",
-    "source": "Motley Fool",
-    "summary": "PepsiCo's revenue reached approximately $98.2 billion in the 12 months ended Sept. 5, 2026, while Starbucks' reported approximately $37.9 billion.",
-    "tag": "neutral",
-    "title": "PepsiCo vs. Starbucks: Which Stock Is a Better Buy for 2027?",
-    "why": "Revenue figures just state total money taken in by the business."
+    "why": "Growing payouts show steady financial returns for shareholders."
    }
   ],
-  "overview": "Recent news focuses on PepsiCo's stock price changes, dividend payouts shared with other companies, and its total yearly revenue compared to Starbucks."
+  "overview": "Recent news focuses on PepsiCo as part of dividend portfolios and compares its share price movements and payouts with other companies."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.305,
   "city": "Purchase",

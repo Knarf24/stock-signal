@@ -109,6 +109,20 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://www.thestreet.com/retail/stores-open-closed-christmas-2026",
+   "source": "TheStreet",
+   "summary": "Shopping options are limited on Christmas Day, but drugstores, convenience stores, and a few grocery stores can help with last-minute needs.",
+   "title": "Most major retailers are closed on Christmas, but not these"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97",
+   "source": "TIKR",
+   "summary": "Key TakeawaysMichael Burry has disclosed short positions in Costco, Apple and Coca-Cola, three of the widely owned stocks he calls the market\u2019s \u201cGenerals. \u201dCostco trades at 46x forward earnings, about 22% above its 10-year average, while analysts expect revenue growth of about 9% in fiscal 2027.",
+   "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://www.thestreet.com/retail/costco-adds-doordash-uber-eats-partners-reshapes-member-experience",
    "source": "TheStreet",
@@ -135,90 +149,76 @@
    "source": "MarketBeat",
    "summary": "Costco, JPMorgan Chase, and Caterpillar enter 2027 with strong earnings growth, solid backlogs, and member or client gains, positioning them as attractive investment candidates despite mixed 2026 share performance.",
    "title": "3 Stocks That Deserve a Spot on Wall Street\u2019s Nice List"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://247wallst.com/investing/2026/12/24/shareholder-lawsuit-alleges-jeff-bezos-sold-nearly-37-billion-of-amazon-stock-at-prices-inflated-by-prime-dark-patterns/",
-   "source": "24/7 Wall St.",
-   "summary": "An anonymous investor wants Delaware's Court of Chancery to open Amazon's internal files, and the target is Bezos's stock sales. The records demand revisits a $2.5 billion Prime settlement and asks what executives knew while the shares kept selling.",
-   "title": "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime \u201cDark Patterns\u201d"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/costco-vs-target-retail-stock-111400598.html",
-   "source": "Zacks",
-   "summary": "Costco and Target offer contrasting growth prospects for 2027. Stronger earnings momentum, valuation and stock performance are likely to determine which stock wins.",
-   "title": "Costco vs. Target: Which Retail Stock Is the Better Bet for 2027?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "fe6cc46247af",
+  "digest": "b12813d00e77",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://www.thestreet.com/retail/stores-open-closed-christmas-2026",
+    "plain": "Most major stores are closed on Christmas Day, but some drugstores, convenience stores, and grocery stores remain open.",
+    "source": "TheStreet",
+    "summary": "Shopping options are limited on Christmas Day, but drugstores, convenience stores, and a few grocery stores can help with last-minute needs.",
+    "tag": "neutral",
+    "title": "Most major retailers are closed on Christmas, but not these",
+    "why": "It does not mention Costco opening on Christmas."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97",
+    "plain": "An investor named Michael Burry bet that the prices of Costco and other major stocks will fall because he thinks they cost too much.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysMichael Burry has disclosed short positions in Costco, Apple and Coca-Cola, three of the widely owned stocks he calls the market\u2019s \u201cGenerals. \u201dCostco trades at 46x forward earnings, about 22% above its 10-year average, while analysts expect revenue growth of about 9% in fiscal 2027.",
+    "tag": "neutral",
+    "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem",
+    "why": "An investor betting against the stock does not change store operations."
+   },
    {
     "date": "2026-12-24",
     "link": "https://www.thestreet.com/retail/costco-adds-doordash-uber-eats-partners-reshapes-member-experience",
-    "plain": "Costco changed how it operates after running stores the same way for decades.",
+    "plain": "Costco changed the way it operates after running stores the same way for decades.",
     "source": "TheStreet",
     "summary": "The warehouse club operated one way for decades, and now it has made a significant change.",
     "tag": "neutral",
     "title": "Costco gives members a whole new way to shop",
-    "why": "The report only mentions a change without saying if it helps or hurts sales."
+    "why": "The text does not explain how the new shopping method works."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.trefis.com/stock/iusv/articles/638338/ishares-value-etf-iusv-over-10-years-what-100-000-became/2026-12-24",
-    "plain": "",
+    "plain": "A value investment fund grew significantly over the past ten years, beating safe Treasury bills.",
     "source": "Trefis",
     "summary": "The iShares Core S&P U.S. Value ETF (IUSV) is a value fund, meant to own US companies priced cheaply against their profits and assets. Over the past decade, $100,000 in it became about $284,000 with every dividend reinvested. That beat safe Treasury bills easily, but an S&P 500 fund, which holds the largest US companies, did better, and owners sat through a sharp fall on the way.",
     "tag": "neutral",
     "title": "Value ETF IUSV Nearly Tripled $100,000 In 10 Years",
-    "why": ""
+    "why": "This is about a general fund, not Costco's business operations."
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-tree-stock-rises-30-132100924.html",
-    "plain": "",
+    "plain": "Dollar Tree stock rose thirty percent over three months due to better sales.",
     "source": "Zacks",
     "summary": "DLTR's shares gain nearly 30% in three months, fueled by improving sales and multi-price expansion. Can attractive valuation support further upside?",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Dollar Tree Stock Rises 30% in 3 Months: What's Next for Investors?",
-    "why": ""
+    "why": "This news is about Dollar Tree, not Costco."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.marketbeat.com/articles/3-stocks-that-deserve-a-spot-on-wall-streets-nice-list/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "Costco starts the new year with strong earnings and more members joining.",
+    "plain": "Costco enters the new year with strong earnings growth and member gains.",
     "source": "MarketBeat",
     "summary": "Costco, JPMorgan Chase, and Caterpillar enter 2027 with strong earnings growth, solid backlogs, and member or client gains, positioning them as attractive investment candidates despite mixed 2026 share performance.",
     "tag": "good",
     "title": "3 Stocks That Deserve a Spot on Wall Street\u2019s Nice List",
-    "why": "More members and higher earnings mean more money coming into the business."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://247wallst.com/investing/2026/12/24/shareholder-lawsuit-alleges-jeff-bezos-sold-nearly-37-billion-of-amazon-stock-at-prices-inflated-by-prime-dark-patterns/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "An anonymous investor wants Delaware's Court of Chancery to open Amazon's internal files, and the target is Bezos's stock sales. The records demand revisits a $2.5 billion Prime settlement and asks what executives knew while the shares kept selling.",
-    "tag": "bad",
-    "title": "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime \u201cDark Patterns\u201d",
-    "why": ""
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-vs-target-retail-stock-111400598.html",
-    "plain": "Reports compare Costco and Target to see which store offers better growth prospects.",
-    "source": "Zacks",
-    "summary": "Costco and Target offer contrasting growth prospects for 2027. Stronger earnings momentum, valuation and stock performance are likely to determine which stock wins.",
-    "tag": "neutral",
-    "title": "Costco vs. Target: Which Retail Stock Is the Better Bet for 2027?",
-    "why": "It compares two companies without reporting any actual business events for Costco."
+    "why": "Growing members and earnings helps the business make more money."
    }
   ],
-  "overview": "Recent news highlights Costco making big changes to how it operates and entering the new year with strong profits and membership growth."
+  "overview": "Recent news highlights Costco entering the new year with strong earnings growth and member gains, alongside debates over its high stock price valuation."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.823,
   "city": "Issaquah",

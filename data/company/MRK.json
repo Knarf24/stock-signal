@@ -101,6 +101,20 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://www.marketbeat.com/articles/the-biggest-ai-opportunity-since-2023-may-be-in-healthcare-3-stocks-to-watch-now/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "source": "MarketBeat",
+   "summary": "Tempus AI, Hinge Health and HeartFlow pair AI-driven growth with healthcare's steady demand, as Matt McCall sees healthcare AI where chip stocks stood in 2023.",
+   "title": "The Biggest AI Opportunity Since 2023 May Be in Healthcare: 3 Stocks to Watch Now"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.tikr.com/blog/the-fda-gives-modernas-cancer-vaccine-priority-review-after-the-sp-500s-best-run-of-2026-is-it-priced-in?ref=yahoofinance&tlnk=yf-261225-m847qfmj",
+   "source": "TIKR",
+   "summary": "Key TakeawaysThe FDA accepted Merck and Moderna\u2019s filing for their personalized melanoma vaccine with priority review, with a decision due by June 28, 2027. If approved, the vaccine would compete with Bristol Myers Squibb\u2019s Opdivo for patients whose melanoma has been surgically removed.",
+   "title": "The FDA Gives Moderna\u2019s Cancer Vaccine Priority Review. After the S&P 500\u2019s Best Run of 2026, Is It Priced In?"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://www.fool.com/investing/2026/12/24/2-fantastic-dividend-stocks-to-buy-ahead-of-2027-and-hold-forever/",
    "source": "Motley Fool",
@@ -127,90 +141,76 @@
    "source": "TIKR",
    "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about 3,410 Merck shares (about $470,200), 1,137 Amgen shares (about $538,800) or 3,659 Gilead Sciences shares (about $592,600). Merck is the cheapest route, but its dividend took 66% of free cash flow over the twelve months to Sept.",
    "title": "How Many Shares of Merck, Gilead Sciences or Amgen Pay $1,000 a Month in Dividends?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-mrna-717-story-isnt-101037731.html",
-   "source": "Simply Wall St.",
-   "summary": "If Moderna was on your watchlist rather than in your portfolio, the return may sting. Investors who held Moderna from the start of the year are up 717.0%, including dividends. That move now looks tied to the market waking up to its oncology ambitions, especially personalized mRNA cancer vaccines with Merck. The harder question is what, on 1 January 2026, might have helped you judge whether the big bet on mRNA cancer medicine was credible enough to back. The easy part of this move is behind...",
-   "title": "Moderna (MRNA) Is Up 717%, But The Story Isn't Finished"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-mrna-justify-premium-future-031339958.html",
-   "source": "Simply Wall St.",
-   "summary": "Moderna has surged back into focus after a very strong year, and the question now is whether the current share price lines up with the cash the business is expected to generate over time. With the spotlight on cancer vaccines and new mRNA programs, the issue for you as an investor is how that story translates into hard cash flows that can justify the valuation. The stock is up about 7x year to date, which puts a lot of weight on whether Moderna's future cash flows can support such a rapid...",
-   "title": "Can Moderna (MRNA) Justify A Premium On Future Cash Flow?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "fbec0cbba835",
+  "digest": "2e0384ef5183",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://www.marketbeat.com/articles/the-biggest-ai-opportunity-since-2023-may-be-in-healthcare-3-stocks-to-watch-now/?utm_source=yahoofinance&utm_medium=yahoofinance",
+    "plain": "",
+    "source": "MarketBeat",
+    "summary": "Tempus AI, Hinge Health and HeartFlow pair AI-driven growth with healthcare's steady demand, as Matt McCall sees healthcare AI where chip stocks stood in 2023.",
+    "tag": "neutral",
+    "title": "The Biggest AI Opportunity Since 2023 May Be in Healthcare: 3 Stocks to Watch Now",
+    "why": ""
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.tikr.com/blog/the-fda-gives-modernas-cancer-vaccine-priority-review-after-the-sp-500s-best-run-of-2026-is-it-priced-in?ref=yahoofinance&tlnk=yf-261225-m847qfmj",
+    "plain": "The health agency gave Merck and Moderna fast review status for their skin cancer vaccine, with a final decision expected by June 2027.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysThe FDA accepted Merck and Moderna\u2019s filing for their personalized melanoma vaccine with priority review, with a decision due by June 28, 2027. If approved, the vaccine would compete with Bristol Myers Squibb\u2019s Opdivo for patients whose melanoma has been surgically removed.",
+    "tag": "good",
+    "title": "The FDA Gives Moderna\u2019s Cancer Vaccine Priority Review. After the S&P 500\u2019s Best Run of 2026, Is It Priced In?",
+    "why": "A new approved product can bring in more sales."
+   },
    {
     "date": "2026-12-24",
     "link": "https://www.fool.com/investing/2026/12/24/2-fantastic-dividend-stocks-to-buy-ahead-of-2027-and-hold-forever/",
-    "plain": "An article names Merck as a strong business with a long history of sharing profits with its owners.",
+    "plain": "",
     "source": "Motley Fool",
     "summary": "These two healthcare giants boast strong businesses and long dividend streaks.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "2 Fantastic Dividend Stocks to Buy Ahead of 2027 and Hold Forever",
-    "why": "Shows the company has a strong and steady business."
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://www.tikr.com/blog/jefferies-raises-its-merck-target-to-181-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261224-8vgjqpp8",
-    "plain": "An investment firm raised its expected future price for Merck shares and kept a positive rating.",
+    "plain": "A financial firm raised its expected price for Merck stock to $181 and kept a positive rating on it.",
     "source": "TIKR",
     "summary": "Key TakeawaysJefferies raised its Merck price target to $181 from $178 and kept its Buy rating. The new target is 31% above the stock\u2019s last close.",
     "tag": "neutral",
     "title": "Jefferies Raises Its Merck Target to $181. Is It Still Too Low?",
-    "why": "Analyst predictions do not change the underlying business operations."
+    "why": "Analyst opinions do not directly change everyday business operations."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.trefis.com/stock/lly/articles/638263/what-could-still-lift-eli-lilly-stock/2026-12-24",
-    "plain": "A report discusses how patient demand for weight loss and diabetes treatments could help a competing company.",
+    "plain": "",
     "source": "Trefis",
     "summary": "The biggest thing that could still lift Eli Lilly stock is how many people have yet to start its weight-loss and diabetes drugs. Lilly already leads that market in the US, and its shares closed on Wednesday not far below their highest close of the past year. So how many patients are still out there.",
     "tag": "neutral",
     "title": "What Could Still Lift Eli Lilly Stock?",
-    "why": "This news is about a competitor, not Merck."
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://www.tikr.com/blog/how-many-shares-of-merck-gilead-sciences-or-amgen-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261224-gfh2h964",
-    "plain": "Calculations show how many Merck shares are needed to earn regular cash payments, noting payouts use much of the cash flow.",
+    "plain": "An article calculated how many shares someone needs to buy to get regular cash payouts, noting Merck paid out most of its leftover cash last year.",
     "source": "TIKR",
     "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about 3,410 Merck shares (about $470,200), 1,137 Amgen shares (about $538,800) or 3,659 Gilead Sciences shares (about $592,600). Merck is the cheapest route, but its dividend took 66% of free cash flow over the twelve months to Sept.",
-    "tag": "mixed",
-    "title": "How Many Shares of Merck, Gilead Sciences or Amgen Pay $1,000 a Month in Dividends?",
-    "why": "High cash payouts leave less money for other business uses."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-mrna-717-story-isnt-101037731.html",
-    "plain": "Moderna shares rose significantly, driven in part by its work with Merck on personal cancer vaccines.",
-    "source": "Simply Wall St.",
-    "summary": "If Moderna was on your watchlist rather than in your portfolio, the return may sting. Investors who held Moderna from the start of the year are up 717.0%, including dividends. That move now looks tied to the market waking up to its oncology ambitions, especially personalized mRNA cancer vaccines with Merck. The harder question is what, on 1 January 2026, might have helped you judge whether the big bet on mRNA cancer medicine was credible enough to back. The easy part of this move is behind...",
-    "tag": "good",
-    "title": "Moderna (MRNA) Is Up 717%, But The Story Isn't Finished",
-    "why": "Progress on cancer vaccines supports future medical products."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-mrna-justify-premium-future-031339958.html",
-    "plain": "A review questions whether Moderna can turn its recent share price gains and cancer vaccine story into actual cash.",
-    "source": "Simply Wall St.",
-    "summary": "Moderna has surged back into focus after a very strong year, and the question now is whether the current share price lines up with the cash the business is expected to generate over time. With the spotlight on cancer vaccines and new mRNA programs, the issue for you as an investor is how that story translates into hard cash flows that can justify the valuation. The stock is up about 7x year to date, which puts a lot of weight on whether Moderna's future cash flows can support such a rapid...",
     "tag": "neutral",
-    "title": "Can Moderna (MRNA) Justify A Premium On Future Cash Flow?",
-    "why": "Focuses on market valuation rather than Merck itself."
+    "title": "How Many Shares of Merck, Gilead Sciences or Amgen Pay $1,000 a Month in Dividends?",
+    "why": "It is just math about share counts and historical payouts."
    }
   ],
-  "overview": "Recent news highlights Merck for its steady cash payouts to shareholders, an increased price target by analysts, and ongoing collaboration with Moderna on cancer vaccines."
+  "overview": "Recent news about Merck highlights priority review for its new cancer vaccine with partner Moderna and discusses its share prices and dividend payments."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.14,
   "city": "Rahway",

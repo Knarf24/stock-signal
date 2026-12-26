@@ -102,6 +102,27 @@
  "news": [
   {
    "date": "2026-12-25",
+   "link": "https://www.tikr.com/blog/how-many-shares-of-bank-of-america-or-wells-fargo-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261225-j263pvc7",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAt today\u2019s prices, collecting $1,000 a month takes about 9,375 shares of Bank of America (about $444,800) or about 6,000 shares of Wells Fargo (about $479,000). Both banks raised their dividends this year, Bank of America by 14% and Wells Fargo by 11%, and both pay out under 30% of their normalized earnings.",
+   "title": "How Many Shares of Bank of America or Wells Fargo Pay $1,000 a Month in Dividends?"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/fidelitys-jurrien-timmer-says-bitcoin-is-missing-two-tailwinds-what-are-they/",
+   "source": "24/7 Wall St.",
+   "summary": "Bitcoin just bounced on a burst of holiday ETF buying, but a Fidelity strategist says two forces that normally power big rallies are nowhere in sight. Can a couple of quiet trading days change that, or is the relief a mirage?",
+   "title": "Fidelity\u2019s Jurrien Timmer Says Bitcoin Is Missing Two Tailwinds. What Are They?"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-stock-2-banks-051421628.html",
+   "source": "Simply Wall St.",
+   "summary": "Rates are back in the spotlight as Core PCE inflation sits at 3.4% and the Federal Reserve weighs more tightening, and that mix of sticky prices, rate hike odds, and fragile spending patterns is quietly reshaping which US financial stocks carry the most risk and reward. Investors who ignore these crosscurrents may miss chances or hold the wrong exposure. This article profiles three rate sensitive financials and brokerages that the recent data touches most directly, and sets out how the same...",
+   "title": "Bank of America Stock And 2 Banks to Watch as Fed Rate Pressure Builds"
+  },
+  {
+   "date": "2026-12-25",
    "link": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-just-entered-bear-021652793.html",
    "source": "Insider Monkey",
    "summary": "Bank stocks have had a tough few months, pushing the whole sector now into a bear market. According to investment manager Potomac, the benchmark index designed to track the performance of the leading publicly traded banks and thrifts has fallen 24.6% from its August high. The Fed\u2019s decision to raise interest rates by 25 basis [\u2026]",
@@ -120,42 +141,51 @@
    "source": "TIKR",
    "summary": "Key TakeawaysBank of America raised its quarterly dividend 14% in July, and Cohen & Steers held its dividend at $0. 67 a share in October.",
    "title": "Better Dividend Stock for Retirees: Bank of America vs. Cohen & Steers"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.fool.com/investing/2026/12/24/wall-street-keeps-cutting-nvidia-s-price-target-so-why-are-analysts-still-recommending-the-stock/",
-   "source": "Motley Fool",
-   "summary": "Even if its share of the AI chip market shrinks, Nvidia's sales could grow tremendously.",
-   "title": "Wall Street Keeps Cutting Nvidia's Price Target. So Why Are Analysts Still Recommending the Stock?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bacs-cybersecurity-costs-rise-200m-142700479.html",
-   "source": "Zacks",
-   "summary": "Bank of America's $200M rise in quarterly cybersecurity spending could strain operating margins in 2027, even as revenue growth offers some cushion.",
-   "title": "BAC's Cybersecurity Costs Rise $200M: Will Profitability Suffer?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://247wallst.com/investing/2026/12/24/berkshire-hathaway-puts-60-of-its-stock-portfolio-in-just-4-companies-heres-what-100000-in-each-did-over-10-years/",
-   "source": "24/7 Wall St.",
-   "summary": "Berkshire bets big on a handful of names, but a decade-old $100,000 stake in each produced wildly different outcomes. One holding is Warren Buffett's newest, and it is lagging in 2026 even as our model sees the biggest upside there.",
-   "title": "Berkshire Hathaway Puts 60% of Its Stock Portfolio in Just 4 Companies. Here\u2019s What $100,000 in Each Did Over 10 Years"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "226960226ab3",
+  "digest": "a577d15a5e47",
   "items": [
    {
     "date": "2026-12-25",
+    "link": "https://www.tikr.com/blog/how-many-shares-of-bank-of-america-or-wells-fargo-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261225-j263pvc7",
+    "plain": "Bank of America raised its dividend payments by 14 percent this year.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAt today\u2019s prices, collecting $1,000 a month takes about 9,375 shares of Bank of America (about $444,800) or about 6,000 shares of Wells Fargo (about $479,000). Both banks raised their dividends this year, Bank of America by 14% and Wells Fargo by 11%, and both pay out under 30% of their normalized earnings.",
+    "tag": "good",
+    "title": "How Many Shares of Bank of America or Wells Fargo Pay $1,000 a Month in Dividends?",
+    "why": "It shows the bank is making enough money to reward its shareholders."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/fidelitys-jurrien-timmer-says-bitcoin-is-missing-two-tailwinds-what-are-they/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Bitcoin just bounced on a burst of holiday ETF buying, but a Fidelity strategist says two forces that normally power big rallies are nowhere in sight. Can a couple of quiet trading days change that, or is the relief a mirage?",
+    "tag": "neutral",
+    "title": "Fidelity\u2019s Jurrien Timmer Says Bitcoin Is Missing Two Tailwinds. What Are They?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-stock-2-banks-051421628.html",
+    "plain": "Inflation and potential interest rate changes by the Federal Reserve are creating risks and rewards for bank stocks.",
+    "source": "Simply Wall St.",
+    "summary": "Rates are back in the spotlight as Core PCE inflation sits at 3.4% and the Federal Reserve weighs more tightening, and that mix of sticky prices, rate hike odds, and fragile spending patterns is quietly reshaping which US financial stocks carry the most risk and reward. Investors who ignore these crosscurrents may miss chances or hold the wrong exposure. This article profiles three rate sensitive financials and brokerages that the recent data touches most directly, and sets out how the same...",
+    "tag": "mixed",
+    "title": "Bank of America Stock And 2 Banks to Watch as Fed Rate Pressure Builds",
+    "why": "Changing interest rates directly impact how much profit banks can make."
+   },
+   {
+    "date": "2026-12-25",
     "link": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-just-entered-bear-021652793.html",
-    "plain": "Bank stocks dropped sharply from their August high, falling 24.6% and entering what experts call a bear market.",
+    "plain": "Bank stocks dropped significantly from their August high, entering a bear market after recent interest rate hikes.",
     "source": "Insider Monkey",
     "summary": "Bank stocks have had a tough few months, pushing the whole sector now into a bear market. According to investment manager Potomac, the benchmark index designed to track the performance of the leading publicly traded banks and thrifts has fallen 24.6% from its August high. The Fed\u2019s decision to raise interest rates by 25 basis [\u2026]",
     "tag": "bad",
     "title": "Bank Stocks Just Entered a Bear Market\u2014Here\u2019s Why Hedge Funds Are Betting on These 5 Stocks",
-    "why": "Falling sector value creates a difficult business environment for big banks."
+    "why": "A falling sector puts pressure on the overall financial health of banks."
    },
    {
     "date": "2026-12-25",
@@ -170,47 +200,17 @@
    {
     "date": "2026-12-24",
     "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-bank-of-america-vs-cohen-steers?ref=yahoofinancedividend&tlnk=yf-261224-63gg5hw9",
-    "plain": "Bank of America increased the regular cash payout it gives to its shareholders by 14% in July.",
+    "plain": "Bank of America increased its quarterly dividend payment to investors by 14 percent in July.",
     "source": "TIKR",
     "summary": "Key TakeawaysBank of America raised its quarterly dividend 14% in July, and Cohen & Steers held its dividend at $0. 67 a share in October.",
     "tag": "good",
     "title": "Better Dividend Stock for Retirees: Bank of America vs. Cohen & Steers",
-    "why": "Shows the bank has enough money to return more cash to investors."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.fool.com/investing/2026/12/24/wall-street-keeps-cutting-nvidia-s-price-target-so-why-are-analysts-still-recommending-the-stock/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Even if its share of the AI chip market shrinks, Nvidia's sales could grow tremendously.",
-    "tag": "neutral",
-    "title": "Wall Street Keeps Cutting Nvidia's Price Target. So Why Are Analysts Still Recommending the Stock?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bacs-cybersecurity-costs-rise-200m-142700479.html",
-    "plain": "Bank of America saw its quarterly spending on cybersecurity increase by 200 million dollars.",
-    "source": "Zacks",
-    "summary": "Bank of America's $200M rise in quarterly cybersecurity spending could strain operating margins in 2027, even as revenue growth offers some cushion.",
-    "tag": "bad",
-    "title": "BAC's Cybersecurity Costs Rise $200M: Will Profitability Suffer?",
-    "why": "Higher operating costs can put extra pressure on company profits."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://247wallst.com/investing/2026/12/24/berkshire-hathaway-puts-60-of-its-stock-portfolio-in-just-4-companies-heres-what-100000-in-each-did-over-10-years/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Berkshire bets big on a handful of names, but a decade-old $100,000 stake in each produced wildly different outcomes. One holding is Warren Buffett's newest, and it is lagging in 2026 even as our model sees the biggest upside there.",
-    "tag": "neutral",
-    "title": "Berkshire Hathaway Puts 60% of Its Stock Portfolio in Just 4 Companies. Here\u2019s What $100,000 in Each Did Over 10 Years",
-    "why": ""
+    "why": "Higher payouts reflect strong financial performance and steady cash flow."
    }
   ],
-  "overview": "Recent news about Bank of America covers broader banking market drops, higher dividend payouts, and rising cybersecurity costs."
+  "overview": "Recent news about Bank of America focuses on its dividend payments to shareholders, its response to rising interest rates, and how bank stocks are performing in a tough market."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 1.187,
   "city": "Charlotte",

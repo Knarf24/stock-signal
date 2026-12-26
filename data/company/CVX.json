@@ -103,6 +103,13 @@
  "news": [
   {
    "date": "2026-12-25",
+   "link": "https://investorshub.advfn.com/market-news/article/42228/oil-majors-face-growing-investor-interest-in-new-projects-as-combined-cash-holdings-reach-138-6-billion",
+   "source": "InvestorsHub",
+   "summary": "The world\u2019s five largest integrated oil companies are facing increased investor interest in expanding oil and gas production and refining capacity after higher energy prices supported profit growth, debt reduction and shareholder distributions. ExxonMobil (NYSE:XOM), Shell (LSE:SHEL), Chevron (NYSE:CVX), BP (LSE:BP.",
+   "title": "Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion"
+  },
+  {
+   "date": "2026-12-25",
    "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-could-50-undervalued-001144319.html",
    "source": "Simply Wall St.",
    "summary": "Chevron (CVX) is back in focus after agreeing to join Shell, Sinopec, CNOOC and KazMunayGas in a new gas exploration consortium in Kazakhstan\u2019s Caspian Sea basin, expanding its upstream footprint. Recent momentum has been strong, with Chevron\u2019s share price delivering a 6.6% gain over the past week and a 34.5% share price return year to date, while total shareholder return over five years has reached 117.5% and signals investors rewarding both price gains and income. The Kazakhstan consortium...",
@@ -135,83 +142,76 @@
    "source": "Trefis",
    "summary": "The Fidelity MSCI Energy Index ETF (FENY), a fund of US oil and gas companies, rose about 8% in the five trading days to December 23. An S&P 500 fund, which holds the 500 largest US companies, rose about 6%. If you are thinking of buying FENY to steady a portfolio of stocks, its record says it can help but cannot be counted on. It barely moved with the market over the past year. Yet it fell further than the market in two of the four big falls since it began trading in October 2013.",
    "title": "Does Energy ETF FENY Protect You When Stocks Fall?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/energy/articles/why-exxonmobils-low-debt-matters-141400776.html",
-   "source": "Zacks",
-   "summary": "ExxonMobil's low debt supports financial flexibility in volatile energy markets, but its valuation remains above the industry average.",
-   "title": "Why ExxonMobil's Low Debt Matters in a Volatile Energy Market"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "edfbb9964158",
+  "digest": "1e048d9cd110",
   "items": [
    {
     "date": "2026-12-25",
+    "link": "https://investorshub.advfn.com/market-news/article/42228/oil-majors-face-growing-investor-interest-in-new-projects-as-combined-cash-holdings-reach-138-6-billion",
+    "plain": "Big oil companies have massive cash savings, leading investors to want more spending on new oil and gas projects.",
+    "source": "InvestorsHub",
+    "summary": "The world\u2019s five largest integrated oil companies are facing increased investor interest in expanding oil and gas production and refining capacity after higher energy prices supported profit growth, debt reduction and shareholder distributions. ExxonMobil (NYSE:XOM), Shell (LSE:SHEL), Chevron (NYSE:CVX), BP (LSE:BP.",
+    "tag": "good",
+    "title": "Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion",
+    "why": "Extra cash helps fund future business growth."
+   },
+   {
+    "date": "2026-12-25",
     "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-could-50-undervalued-001144319.html",
-    "plain": "Chevron agreed to join other companies in a new gas exploration group in the Caspian Sea basin in Kazakhstan.",
+    "plain": "Chevron joined a group of companies to explore for natural gas in the Caspian Sea basin in Kazakhstan.",
     "source": "Simply Wall St.",
     "summary": "Chevron (CVX) is back in focus after agreeing to join Shell, Sinopec, CNOOC and KazMunayGas in a new gas exploration consortium in Kazakhstan\u2019s Caspian Sea basin, expanding its upstream footprint. Recent momentum has been strong, with Chevron\u2019s share price delivering a 6.6% gain over the past week and a 34.5% share price return year to date, while total shareholder return over five years has reached 117.5% and signals investors rewarding both price gains and income. The Kazakhstan consortium...",
     "tag": "good",
     "title": "Chevron (CVX) Could Be 50% Undervalued On Kazakhstan Gas Deal News",
-    "why": "Expands the company footprint and searches for more resources."
+    "why": "It expands the company's oil and gas finding business."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.tikr.com/blog/newell-brands-or-chevron-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261224-24jph2wv",
-    "plain": "An opinion article compares dividend payouts from Chevron and Newell Brands.",
+    "plain": "",
     "source": "TIKR",
     "summary": "Key TakeawaysNewell Brands yields 5. 2% and Chevron 3.",
     "tag": "neutral",
     "title": "Newell Brands or Chevron: The One Dividend Stock I\u2019d Hold for the Next 20 Years",
-    "why": "An opinion piece with no direct business impact."
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/",
-    "plain": "A news article discusses Halliburton stock performance and its chief executive officer handoff.",
+    "plain": "",
     "source": "24/7 Wall St.",
     "summary": "Halliburton has rallied seven straight sessions, and Wall Street sees plenty of room to run. But the stock's history of brutal collapses, plus a CEO handoff at a delicate moment, raises a harder question about what that gap is really worth.",
     "tag": "neutral",
     "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
-    "why": "Discusses a different company."
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/energy/articles/trumps-iran-decision-reveals-trouble-170832477.html",
-    "plain": "A political decision regarding Iran points to potential market imbalances affecting future oil outlooks.",
+    "plain": "",
     "source": "GuruFocus.com",
     "summary": "A deeper market imbalance could complicate oil's 2027 outlook.",
-    "tag": "mixed",
+    "tag": "neutral",
     "title": "Trump's Iran Decision Reveals Trouble for Energy Stocks",
-    "why": "Broader market imbalances create uncertainty for future oil conditions."
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://www.trefis.com/stock/feny/articles/638369/does-the-feny-energy-etf-protect-you-when-stocks-fall/2026-12-24",
-    "plain": "An energy exchange traded fund, which is a basket of oil and gas stocks, rose in value recently.",
+    "plain": "",
     "source": "Trefis",
     "summary": "The Fidelity MSCI Energy Index ETF (FENY), a fund of US oil and gas companies, rose about 8% in the five trading days to December 23. An S&P 500 fund, which holds the 500 largest US companies, rose about 6%. If you are thinking of buying FENY to steady a portfolio of stocks, its record says it can help but cannot be counted on. It barely moved with the market over the past year. Yet it fell further than the market in two of the four big falls since it began trading in October 2013.",
-    "tag": "neutral",
+    "tag": "bad",
     "title": "Does Energy ETF FENY Protect You When Stocks Fall?",
-    "why": "Reports on general fund price movements rather than company operations."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/energy/articles/why-exxonmobils-low-debt-matters-141400776.html",
-    "plain": "ExxonMobil maintains low debt to help its finances stay flexible during volatile energy markets.",
-    "source": "Zacks",
-    "summary": "ExxonMobil's low debt supports financial flexibility in volatile energy markets, but its valuation remains above the industry average.",
-    "tag": "neutral",
-    "title": "Why ExxonMobil's Low Debt Matters in a Volatile Energy Market",
-    "why": "Discusses a competitor company instead of Chevron."
+    "why": ""
    }
   ],
-  "overview": "Chevron joined a new gas exploration group in Kazakhstan, growing its search for oil and gas."
+  "overview": "Recent news shows Chevron joining a new gas project in Kazakhstan and benefiting from strong cash reserves, while the broader energy sector navigates market changes."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.486,
   "city": "Houston",

@@ -77,6 +77,34 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://www.barchart.com/story/news/9439263/berkshires-stake-in-delta-air-lines-crosses-10-how-to-play-dal-stock-now",
+   "source": "Barchart",
+   "summary": "The conglomerate now owns about 70 million shares of the airline company.",
+   "title": "Berkshire\u2019s Stake In Delta Air Lines Crosses 10%. How to Play DAL Stock Now."
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/personal-finance/2026/12/25/some-loyalty-programs-will-hand-a-late-parents-airline-miles-to-the-family-with-a-death-certificate-others-erase-them-so-the-terms-are-worth-reading-now/",
+   "source": "24/7 Wall St.",
+   "summary": "A parent's frequent-flyer balance can look like an inheritance, but the airline's contract may treat it as nothing at all. One careless login or a missed one-year deadline could cost the family everything before anyone reads the fine print.",
+   "title": "Some Loyalty Programs Will Hand a Late Parent\u2019s Airline Miles to the Family With a Death Certificate. Others Erase Them, So the Terms Are Worth Reading Now"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/economy/articles/united-delta-american-slashing-economy-110000179.html",
+   "source": "Moneywise",
+   "summary": "Airlines are cutting back on economy seats as more Americans struggle to afford a basic flight. But how long can they count on wealthy travelers to keep splurging?",
+   "title": "United, Delta, and American are slashing economy seats as wealthy flyers now generate half of airline revenue"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.thestreet.com/investing/delta-air-lines-holiday-flight-cancellations-travel-credits",
+   "source": "TheStreet",
+   "summary": "Thousands of flights have been disrupted, but one decision passengers make could determine whether they get their money back.",
+   "title": "Delta makes a timely move as Christmas travel unravels"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-stock-130833503.html",
    "source": "Simply Wall St.",
@@ -89,104 +117,76 @@
    "source": "TheStreet",
    "summary": "AirAsia\u2019s surcharge applies to international flights departing on or after Jan. 15.",
    "title": "Another airline starts charging travelers a fuel fee"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.fool.com/investing/2026/12/23/tesla-boeing-and-3-under-the-radar-stocks-set-to-soar-in-2027/",
-   "source": "Motley Fool",
-   "summary": "A mix of catalysts, including robotaxis, contrarian value, the likelihood of falling jet fuel prices, tighter data center regulation, and an expanding addressable market, makes these five stocks excellent buys for 2027.",
-   "title": "Tesla, Boeing, and 3 Under-the-Radar Stocks Set to Soar in 2027"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-expands-community-outreach-152000574.html",
-   "source": "Zacks",
-   "summary": "AAL's community outreach and revenue growth offer support, but rising fuel costs and weakening earnings estimates cloud its investment outlook.",
-   "title": "American Airlines Expands Community Outreach: Is AAL Stock a Hold Now?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html",
-   "source": "Yahoo Finance",
-   "summary": "The Yahoo Finance guide to the holidays' key financial topics.",
-   "title": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.fool.com/investing/2026/12/23/greg-abel-s-berkshire-spent-usd308-4-million-on-delta-in-3-days-and-now-owns-more-than-10-of-the-airline/",
-   "source": "Motley Fool",
-   "summary": "The conglomerate\u2019s latest purchase could reveal more about its new leader\u2019s price discipline than about the quality of the business.",
-   "title": "Greg Abel's Berkshire Spent $308.4 Million on Delta in 3 Days and Now Owns More Than 10% of the Airline"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9690d3a39f65",
+  "digest": "ac812f965ec0",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://www.barchart.com/story/news/9439263/berkshires-stake-in-delta-air-lines-crosses-10-how-to-play-dal-stock-now",
+    "plain": "A large investment group named Berkshire now owns over ten percent of Delta, totaling about seventy million shares.",
+    "source": "Barchart",
+    "summary": "The conglomerate now owns about 70 million shares of the airline company.",
+    "tag": "good",
+    "title": "Berkshire\u2019s Stake In Delta Air Lines Crosses 10%. How to Play DAL Stock Now.",
+    "why": "Shows strong financial backing from a major investor."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/personal-finance/2026/12/25/some-loyalty-programs-will-hand-a-late-parents-airline-miles-to-the-family-with-a-death-certificate-others-erase-them-so-the-terms-are-worth-reading-now/",
+    "plain": "Airlines have different rules about whether a deceased person's frequent-flyer miles go to their family or get erased.",
+    "source": "24/7 Wall St.",
+    "summary": "A parent's frequent-flyer balance can look like an inheritance, but the airline's contract may treat it as nothing at all. One careless login or a missed one-year deadline could cost the family everything before anyone reads the fine print.",
+    "tag": "neutral",
+    "title": "Some Loyalty Programs Will Hand a Late Parent\u2019s Airline Miles to the Family With a Death Certificate. Others Erase Them, So the Terms Are Worth Reading Now",
+    "why": "Standard policy detail with no direct business impact."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/economy/articles/united-delta-american-slashing-economy-110000179.html",
+    "plain": "Delta and other airlines are reducing economy seats because wealthy flyers now generate half of their revenue.",
+    "source": "Moneywise",
+    "summary": "Airlines are cutting back on economy seats as more Americans struggle to afford a basic flight. But how long can they count on wealthy travelers to keep splurging?",
+    "tag": "good",
+    "title": "United, Delta, and American are slashing economy seats as wealthy flyers now generate half of airline revenue",
+    "why": "Focuses on higher spending customers to boost revenue."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.thestreet.com/investing/delta-air-lines-holiday-flight-cancellations-travel-credits",
+    "plain": "Delta made a timely move as thousands of flights faced disruptions during the Christmas travel period.",
+    "source": "TheStreet",
+    "summary": "Thousands of flights have been disrupted, but one decision passengers make could determine whether they get their money back.",
+    "tag": "neutral",
+    "title": "Delta makes a timely move as Christmas travel unravels",
+    "why": "Describes ongoing travel issues without a clear business outcome."
+   },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-stock-130833503.html",
-    "plain": "A big investor increased its ownership stake in Delta Air Lines, raising questions about whether the stock price matches the company earnings.",
+    "plain": "Delta has grown strongly over the past few years, drawing new attention from large investors.",
     "source": "Simply Wall St.",
     "summary": "Delta Air Lines has delivered a powerful run over the past few years, which puts fresh attention on one basic issue for anyone looking at the stock today. With the share price now reflecting a long stretch of gains and renewed interest from large institutional holders, the open question is whether that price still lines up with the airline's earnings power. Over the past 5 years, Delta Air Lines has returned 121.8%, which makes it crucial to ask if the current valuation is still grounded in...",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Delta Air Lines (DAL) Stock May Be Undervalued As A Big Investor Lifts Its Stake",
-    "why": "Investor buying shows interest but does not directly change business operations."
+    "why": "Highlights steady business growth and investor confidence."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.thestreet.com/travel/airasia-starts-charging-travelers-fuel-fee",
-    "plain": "AirAsia started charging travelers an extra fuel fee for international flights.",
+    "plain": "AirAsia started charging travelers a fuel fee for international flights starting in January.",
     "source": "TheStreet",
     "summary": "AirAsia\u2019s surcharge applies to international flights departing on or after Jan. 15.",
     "tag": "neutral",
     "title": "Another airline starts charging travelers a fuel fee",
-    "why": "This news is about another airline, not Delta."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.fool.com/investing/2026/12/23/tesla-boeing-and-3-under-the-radar-stocks-set-to-soar-in-2027/",
-    "plain": "An article listed stocks that might do well in the future, mentioning falling jet fuel prices as a helpful factor.",
-    "source": "Motley Fool",
-    "summary": "A mix of catalysts, including robotaxis, contrarian value, the likelihood of falling jet fuel prices, tighter data center regulation, and an expanding addressable market, makes these five stocks excellent buys for 2027.",
-    "tag": "good",
-    "title": "Tesla, Boeing, and 3 Under-the-Radar Stocks Set to Soar in 2027",
-    "why": "Lower fuel costs reduce airline operating expenses."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-expands-community-outreach-152000574.html",
-    "plain": "American Airlines expanded community outreach while dealing with rising fuel costs and weakening earnings estimates.",
-    "source": "Zacks",
-    "summary": "AAL's community outreach and revenue growth offer support, but rising fuel costs and weakening earnings estimates cloud its investment outlook.",
-    "tag": "neutral",
-    "title": "American Airlines Expands Community Outreach: Is AAL Stock a Hold Now?",
-    "why": "This news is about American Airlines, not Delta."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html",
-    "plain": "A holiday financial guide discussed major market topics, Nvidia, and general money matters.",
-    "source": "Yahoo Finance",
-    "summary": "The Yahoo Finance guide to the holidays' key financial topics.",
-    "tag": "neutral",
-    "title": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more",
-    "why": "It is a general market guide that does not mention Delta."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.fool.com/investing/2026/12/23/greg-abel-s-berkshire-spent-usd308-4-million-on-delta-in-3-days-and-now-owns-more-than-10-of-the-airline/",
-    "plain": "Berkshire Hathaway spent over 300 million dollars on Delta shares in three days, now owning more than ten percent of the airline.",
-    "source": "Motley Fool",
-    "summary": "The conglomerate\u2019s latest purchase could reveal more about its new leader\u2019s price discipline than about the quality of the business.",
-    "tag": "good",
-    "title": "Greg Abel's Berkshire Spent $308.4 Million on Delta in 3 Days and Now Owns More Than 10% of the Airline",
-    "why": "Major investment shows strong confidence from a large financial buyer."
+    "why": "This news is about a different airline company."
    }
   ],
-  "overview": "Recent news focuses on big investors buying more shares of Delta Air Lines and discussions about airline costs and market trends."
+  "overview": "Delta is seeing a major investor buy a larger share of the company while airlines focus more on wealthy travelers and adjust to holiday travel disruptions."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 1.393,
   "city": "Atlanta",

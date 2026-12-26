@@ -20,6 +20,13 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/personal-finance/2026/12/25/some-loyalty-programs-will-hand-a-late-parents-airline-miles-to-the-family-with-a-death-certificate-others-erase-them-so-the-terms-are-worth-reading-now/",
+   "source": "24/7 Wall St.",
+   "summary": "A parent's frequent-flyer balance can look like an inheritance, but the airline's contract may treat it as nothing at all. One careless login or a missed one-year deadline could cost the family everything before anyone reads the fine print.",
+   "title": "Some Loyalty Programs Will Hand a Late Parent\u2019s Airline Miles to the Family With a Death Certificate. Others Erase Them, So the Terms Are Worth Reading Now"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://finance.yahoo.com/markets/stocks/articles/aal-celebrates-aadvantage-silverbird-status-142800088.html",
    "source": "Zacks",
@@ -53,83 +60,76 @@
    "source": "Yahoo Finance",
    "summary": "Why did Berkshire Hathaway buy over 3 million shares of the airline last week?",
    "title": "Berkshire Hathaway now owns 10% of Delta Air Lines"
-  },
-  {
-   "date": "2026-12-19",
-   "link": "https://finance.yahoo.com/small-business/articles/american-airlines-gave-widower-443-101500442.html",
-   "source": "Moneywise",
-   "summary": "An American Airlines passenger submitted death certificate to request a refund, yet the airline issued a travel credit in her name. He got his money back after a local TV station intervened.",
-   "title": "American Airlines gave a widower a $443.97 travel credit instead of a refund \u2014 it took a TV station to fix it"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "8fa05ff235b2",
+  "digest": "bba12bab2959",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/personal-finance/2026/12/25/some-loyalty-programs-will-hand-a-late-parents-airline-miles-to-the-family-with-a-death-certificate-others-erase-them-so-the-terms-are-worth-reading-now/",
+    "plain": "Some airlines let families keep a dead parent's flight miles with a death certificate, but others erase them completely.",
+    "source": "24/7 Wall St.",
+    "summary": "A parent's frequent-flyer balance can look like an inheritance, but the airline's contract may treat it as nothing at all. One careless login or a missed one-year deadline could cost the family everything before anyone reads the fine print.",
+    "tag": "neutral",
+    "title": "Some Loyalty Programs Will Hand a Late Parent\u2019s Airline Miles to the Family With a Death Certificate. Others Erase Them, So the Terms Are Worth Reading Now",
+    "why": "It highlights different airline rules without changing business operations."
+   },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/aal-celebrates-aadvantage-silverbird-status-142800088.html",
-    "plain": "American Airlines celebrated its new Silverbird status tier with a surprise flight to make its loyalty program more engaging.",
+    "plain": "American Airlines celebrated a new loyalty program status tier with a surprise flight to engage customers.",
     "source": "Zacks",
     "summary": "American Airlines celebrates its upcoming Silverbird status tier with a surprise flight, aiming to make its loyalty program more accessible and engaging.",
     "tag": "good",
     "title": "AAL Celebrates New AAdvantage Silverbird Status With Surprise Flight",
-    "why": "It brings more people into the loyalty program."
+    "why": "It helps attract and keep loyal customers."
    },
    {
     "date": "2026-12-23",
     "link": "https://www.trefis.com/stock/aal/articles/637997/can-american-airlines-stock-jump-50-2/2026-12-23",
-    "plain": "American Airlines makes much of its money from premium seats, but higher fuel and other costs offset sales gains.",
+    "plain": "American Airlines makes much of its money from premium seats, but higher fuel costs hurt profits.",
     "source": "Trefis",
     "summary": "American Airlines stock would have to rise about 50% to reach $18. That is a rise it has made before, from one closing price to a later one within the same calendar year, in six of the last ten years. You may still think of American as an economy-class airline, yet much of its money now comes from premium seats. But higher fuel and other costs have more than offset its sales gains, and the stock has lost about a quarter of its value over the past year. So how big has premium become, and is it st",
     "tag": "bad",
     "title": "Can American Airlines Stock Jump 50%?",
-    "why": "Rising costs hurt the money the airline makes."
+    "why": "Higher expenses reduce profit margins."
    },
    {
     "date": "2026-12-23",
     "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-expands-community-outreach-152000574.html",
-    "plain": "American Airlines expanded its community outreach and grew its revenue, though rising fuel costs cloud its outlook.",
+    "plain": "American Airlines is expanding its community outreach while growing its sales, but rising fuel costs hurt earnings.",
     "source": "Zacks",
     "summary": "AAL's community outreach and revenue growth offer support, but rising fuel costs and weakening earnings estimates cloud its investment outlook.",
     "tag": "mixed",
     "title": "American Airlines Expands Community Outreach: Is AAL Stock a Hold Now?",
-    "why": "Higher sales help, but rising fuel costs hurt profits."
+    "why": "Growing sales help, but rising costs hurt the business."
    },
    {
     "date": "2026-12-21",
     "link": "https://www.trefis.com/stock/luv/articles/636967/a-christmas-travel-storm-is-due-the-last-one-cost-southwest-1-3-billion/2026-12-21",
-    "plain": "A major storm cost another airline billions, and reports note American has a thin financial cushion for such events.",
+    "plain": "A major winter storm cost Southwest billions, and American has the smallest financial cushion for such a disaster.",
     "source": "Trefis",
     "summary": "Southwest\u2019s 2022 Christmas meltdown cost it about $1.3 billion before tax, about 93% of its operating profit over the last 12 months. Its stock fell 12.0% in the storm week but was down only 1.8% by January 31, 2023, while Delta and United flew through the same storm. Today American has the thinnest cushion: a bill that size would be 124% of its last-12-month operating profit.",
     "tag": "bad",
     "title": "Southwest's Last Christmas Storm Cost About $1.3 Billion",
-    "why": "A big storm could cause severe financial damage."
+    "why": "A big storm could cause severe financial trouble for American."
    },
    {
     "date": "2026-12-21",
     "link": "https://finance.yahoo.com/markets/stocks/article/berkshire-hathaway-now-owns-10-of-delta-air-lines-151627573.html",
-    "plain": "An investment firm bought shares of Delta Air Lines.",
+    "plain": "Berkshire Hathaway bought a large ownership stake in Delta Air Lines.",
     "source": "Yahoo Finance",
     "summary": "Why did Berkshire Hathaway buy over 3 million shares of the airline last week?",
     "tag": "neutral",
     "title": "Berkshire Hathaway now owns 10% of Delta Air Lines",
-    "why": "This news is about a different airline company."
-   },
-   {
-    "date": "2026-12-19",
-    "link": "https://finance.yahoo.com/small-business/articles/american-airlines-gave-widower-443-101500442.html",
-    "plain": "American Airlines gave a travel credit instead of a refund after a death, but paid the money back after a TV station intervened.",
-    "source": "Moneywise",
-    "summary": "An American Airlines passenger submitted death certificate to request a refund, yet the airline issued a travel credit in her name. He got his money back after a local TV station intervened.",
-    "tag": "bad",
-    "title": "American Airlines gave a widower a $443.97 travel credit instead of a refund \u2014 it took a TV station to fix it",
-    "why": "Bad customer service can hurt the company's reputation."
+    "why": "This news is about a competitor, not American Airlines directly."
    }
   ],
-  "overview": "Recent news covers American Airlines launching loyalty program updates and community work, while facing challenges like rising fuel costs and customer service issues."
+  "overview": "Recent news covers American Airlines loyalty program rules, new status tiers, community events, and financial challenges compared to other airlines."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 1.422,
   "city": "Fort Worth",

@@ -102,6 +102,27 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-stock-looks-190759794.html",
+   "source": "Simply Wall St.",
+   "summary": "Home Depot has drifted lower over the past five years, with the share price down 7.7%, even as the business continues to lean on a long record of profitability and dividends. That gap between a softer share performance and a resilient cash generating franchise raises a simple question for investors who hold or watch the stock today, whether the current valuation lines up with the cash it can realistically produce. The 5 year share price decline of 7.7% puts the spotlight on whether the...",
+   "title": "Home Depot (HD) Stock Looks Fully Valued Following Its 8% Five Year Slide"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.fool.com/investing/2026/12/25/home-depot-vs-lowes-which-dividend-stock-better-buy-for-next-decade/",
+   "source": "Motley Fool",
+   "summary": "Both home improvement giants boast long histories of success. However, being on a higher floor gives one of these two an edge moving forward.",
+   "title": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.tikr.com/blog/opinion-mortgage-rates-will-stay-above-7-in-2027-home-depots-housing-rebound-will-have-to-wait?ref=yahoofinance&tlnk=yf-261225-4x8qx5vv",
+   "source": "TIKR",
+   "summary": "Key TakeawaysMorgan Stanley\u2019s base case keeps mortgage rates above 7% in 2027, which would keep home sales and the big remodels that follow them stuck. Analysts still expect Home Depot\u2019s earnings growth to more than double in fiscal 2027, a pickup that looks likely to slip.",
+   "title": "Opinion: Mortgage Rates Will \u201cStay Above 7% in 2027.\u201d Home Depot\u2019s Housing Rebound Will Have to Wait"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://247wallst.com/investing/2026/12/24/dow-jones-today-china-trade-truce-lifts-tech-but-chip-bill-could-sink-stocks/",
    "source": "24/7 Wall St.",
@@ -121,97 +142,76 @@
    "source": "Zacks",
    "summary": "Recently, Zacks.com users have been paying close attention to Home Depot (HD). This makes it worthwhile to examine what the stock has in store.",
    "title": "Here is What to Know Beyond Why The Home Depot, Inc. (HD) is a Trending Stock"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.trefis.com/stock/hd/articles/637983/why-did-home-depot-go-quiet-on-this-issue/2026-12-23",
-   "source": "Trefis",
-   "summary": "If you own Home Depot, you are paying about 23 times its earnings over the past year, a little more than the roughly 21 times for the S&P 500. At that price, you want to know what you are buying. In May 2025, management spoke about efforts to \"further diversify our global supply chain\". On its November 2026 call, it talked up express delivery, online sales and AI. So is the quiet on sourcing a reason to worry.",
-   "title": "Why Did Home Depot Go Quiet On This Issue?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://247wallst.com/investing/2026/12/23/the-home-depot-opportunity-wall-street-may-be-overlooking/",
-   "source": "24/7 Wall St.",
-   "summary": "Existing home sales are sliding, mortgage rates sit near 7%, and analysts keep cutting estimates, yet Home Depot just raised its sales outlook. One gap between the housing data and the company's results may explain why the stock looks mispriced.",
-   "title": "The Home Depot Opportunity Wall Street May Be Overlooking"
-  },
-  {
-   "date": "2026-12-22",
-   "link": "https://www.fool.com/investing/2026/12/22/nvidia-just-gained-usd349-billion-in-a-single-day-how-much-higher-could-the-stock-realistically-go/",
-   "source": "Motley Fool",
-   "summary": "A $1 trillion recovery might be easier than you think.",
-   "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "381aea11b84e",
+  "digest": "0cc6906f0a9b",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-stock-looks-190759794.html",
+    "plain": "Home Depot shares fell slightly over five years while the company kept making steady profits and paying cash rewards to shareholders.",
+    "source": "Simply Wall St.",
+    "summary": "Home Depot has drifted lower over the past five years, with the share price down 7.7%, even as the business continues to lean on a long record of profitability and dividends. That gap between a softer share performance and a resilient cash generating franchise raises a simple question for investors who hold or watch the stock today, whether the current valuation lines up with the cash it can realistically produce. The 5 year share price decline of 7.7% puts the spotlight on whether the...",
+    "tag": "neutral",
+    "title": "Home Depot (HD) Stock Looks Fully Valued Following Its 8% Five Year Slide",
+    "why": "Profitability continues, but share performance has drifted lower over time."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.fool.com/investing/2026/12/25/home-depot-vs-lowes-which-dividend-stock-better-buy-for-next-decade/",
+    "plain": "Financial writers compared Home Depot and its competitor Lowe's to see which business has a better outlook for future decades.",
+    "source": "Motley Fool",
+    "summary": "Both home improvement giants boast long histories of success. However, being on a higher floor gives one of these two an edge moving forward.",
+    "tag": "neutral",
+    "title": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
+    "why": "This is a comparison article with no direct impact on operations."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.tikr.com/blog/opinion-mortgage-rates-will-stay-above-7-in-2027-home-depots-housing-rebound-will-have-to-wait?ref=yahoofinance&tlnk=yf-261225-4x8qx5vv",
+    "plain": "High mortgage rates are expected to stay above seven percent, which keeps home sales low and delays big home remodeling projects.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysMorgan Stanley\u2019s base case keeps mortgage rates above 7% in 2027, which would keep home sales and the big remodels that follow them stuck. Analysts still expect Home Depot\u2019s earnings growth to more than double in fiscal 2027, a pickup that looks likely to slip.",
+    "tag": "bad",
+    "title": "Opinion: Mortgage Rates Will \u201cStay Above 7% in 2027.\u201d Home Depot\u2019s Housing Rebound Will Have to Wait",
+    "why": "Fewer home sales mean fewer large remodels and lower store sales."
+   },
    {
     "date": "2026-12-24",
     "link": "https://247wallst.com/investing/2026/12/24/dow-jones-today-china-trade-truce-lifts-tech-but-chip-bill-could-sink-stocks/",
-    "plain": "Stock markets face potential changes due to a trade truce and upcoming government decisions.",
+    "plain": "The stock market went up due to a trade agreement, but high bond yields and pending laws could create trouble.",
     "source": "24/7 Wall St.",
     "summary": "The Dow reclaimed a milestone on a trade truce, yet a quiet holiday week, 5% Treasury yields, and one pending presidential signature could undo the rally. Here is what retail investors should watch before the early close.",
     "tag": "neutral",
     "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks",
-    "why": "General market news does not directly affect Home Depot's daily business operations."
+    "why": "General market news does not directly change retail business operations."
    },
    {
     "date": "2026-12-23",
     "link": "https://247wallst.com/investing/2026/12/23/this-dividend-king-lagged-the-market-in-2026-heres-why-2027-could-be-different/",
-    "plain": "Competitor Lowe's increased its cash payout to shareholders for over 60 years while facing a frozen housing market.",
+    "plain": "Competitor Lowe's raised its cash rewards to shareholders for over sixty years despite a frozen housing market.",
     "source": "24/7 Wall St.",
     "summary": "Lowe's raised its dividend for the 60th-plus year while its shares sank, and a frozen housing market is only part of the story. Three catalysts could change the picture, but one number threatens to stall them all.",
     "tag": "neutral",
     "title": "This Dividend King Lagged the Market in 2026. Here\u2019s Why 2027 Could Be Different",
-    "why": "This news is about a rival company, not Home Depot."
+    "why": "This news is about a rival company, not Home Depot directly."
    },
    {
     "date": "2026-12-23",
     "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-home-depot-130006965.html",
-    "plain": "Many online users are paying close attention to Home Depot lately.",
+    "plain": "Many people online started searching for information about Home Depot stock to see what might happen next.",
     "source": "Zacks",
     "summary": "Recently, Zacks.com users have been paying close attention to Home Depot (HD). This makes it worthwhile to examine what the stock has in store.",
     "tag": "neutral",
     "title": "Here is What to Know Beyond Why The Home Depot, Inc. (HD) is a Trending Stock",
-    "why": "Increased online attention shows people are curious about the company."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.trefis.com/stock/hd/articles/637983/why-did-home-depot-go-quiet-on-this-issue/2026-12-23",
-    "plain": "Home Depot discussed fast delivery, online sales, and artificial intelligence while staying quiet on global sourcing.",
-    "source": "Trefis",
-    "summary": "If you own Home Depot, you are paying about 23 times its earnings over the past year, a little more than the roughly 21 times for the S&P 500. At that price, you want to know what you are buying. In May 2025, management spoke about efforts to \"further diversify our global supply chain\". On its November 2026 call, it talked up express delivery, online sales and AI. So is the quiet on sourcing a reason to worry.",
-    "tag": "good",
-    "title": "Why Did Home Depot Go Quiet On This Issue?",
-    "why": "Focusing on delivery and online sales helps attract more customers."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://247wallst.com/investing/2026/12/23/the-home-depot-opportunity-wall-street-may-be-overlooking/",
-    "plain": "Home Depot raised its sales expectations even though home sales are sliding and mortgage rates are high.",
-    "source": "24/7 Wall St.",
-    "summary": "Existing home sales are sliding, mortgage rates sit near 7%, and analysts keep cutting estimates, yet Home Depot just raised its sales outlook. One gap between the housing data and the company's results may explain why the stock looks mispriced.",
-    "tag": "good",
-    "title": "The Home Depot Opportunity Wall Street May Be Overlooking",
-    "why": "Higher sales expectations show the business is growing despite a tough housing market."
-   },
-   {
-    "date": "2026-12-22",
-    "link": "https://www.fool.com/investing/2026/12/22/nvidia-just-gained-usd349-billion-in-a-single-day-how-much-higher-could-the-stock-realistically-go/",
-    "plain": "Nvidia gained a huge amount of value in a single day.",
-    "source": "Motley Fool",
-    "summary": "A $1 trillion recovery might be easier than you think.",
-    "tag": "neutral",
-    "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go?",
-    "why": "This news is about a technology company, not Home Depot."
+    "why": "Online interest shows public attention rather than a business change."
    }
   ],
-  "overview": "Recent news focuses on Home Depot gaining high interest from online users, raising its sales outlook despite a slow housing market, and shifting its focus toward online sales, express delivery, and artificial intelligence."
+  "overview": "Home Depot faces a slow housing market and high mortgage rates that delay large home remodels, though the business remains profitable."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.907,
   "city": "Atlanta",

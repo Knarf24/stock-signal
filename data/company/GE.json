@@ -97,6 +97,20 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://www.tikr.com/blog/a-50-billion-hedge-fund-holds-10-stocks-but-65-is-in-3-visa-is-up-20-since-sept-30?ref=yahoofinance&tlnk=yf-261225-jw6wc29q",
+   "source": "TIKR",
+   "summary": "Key TakeawaysA $50 billion hedge fund had 65% of its US stock portfolio in GE Aerospace, Visa and Moody\u2019s at Sept. 30, and it held the same number of shares of each as at June 30.",
+   "title": "A $50 Billion Hedge Fund Holds 10 Stocks, but 65% Is in 3. Visa Is Up 24% Since Sept. 30"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-ge-aerospace-130006475.html",
+   "source": "Zacks",
+   "summary": "GE (GE) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
+   "title": "Investors Heavily Search GE Aerospace (GE): Here is What You Need to Know"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://247wallst.com/investing/2026/12/24/boeing-stock-is-down-26-in-2026-despite-another-dreamliner-win/",
    "source": "24/7 Wall St.",
@@ -123,90 +137,76 @@
    "source": "Zacks",
    "summary": "Here is how General Dynamics (GD) and GE Aerospace (GE) have performed compared to their sector so far this year.",
    "title": "Are Aerospace Stocks Lagging  General Dynamics (GD) This Year?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.tikr.com/blog/a-10-billion-hedge-fund-has-49-of-its-stock-portfolio-in-ge-aerospace-its-up-12-since-sept-30?ref=yahoofinance&tlnk=yf-261224-fm38f25m",
-   "source": "TIKR",
-   "summary": "Key TakeawaysTrian Fund Management\u2019s 13F for the quarter ended Sept. 30 shows 48.",
-   "title": "A $10 Billion Hedge Fund Has 49% of Its Stock Portfolio in GE Aerospace. It\u2019s Up 14% Since Sept. 30"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-aerospace-defense-stocks-capitalizing-115900421.html",
-   "source": "Zacks",
-   "summary": "GE, RTX and LMT target rising defense demand as aerospace supply bottlenecks challenge deliveries.",
-   "title": "3 Aerospace-Defense Stocks Capitalizing on Growing Defense Spending"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "6eab71684879",
+  "by": "rules",
+  "digest": "56b55e89c212",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://www.tikr.com/blog/a-50-billion-hedge-fund-holds-10-stocks-but-65-is-in-3-visa-is-up-20-since-sept-30?ref=yahoofinance&tlnk=yf-261225-jw6wc29q",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysA $50 billion hedge fund had 65% of its US stock portfolio in GE Aerospace, Visa and Moody\u2019s at Sept. 30, and it held the same number of shares of each as at June 30.",
+    "tag": "neutral",
+    "title": "A $50 Billion Hedge Fund Holds 10 Stocks, but 65% Is in 3. Visa Is Up 24% Since Sept. 30",
+    "why": ""
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-ge-aerospace-130006475.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "GE (GE) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
+    "tag": "neutral",
+    "title": "Investors Heavily Search GE Aerospace (GE): Here is What You Need to Know",
+    "why": ""
+   },
    {
     "date": "2026-12-24",
     "link": "https://247wallst.com/investing/2026/12/24/boeing-stock-is-down-26-in-2026-despite-another-dreamliner-win/",
-    "plain": "Boeing faces a tough year with falling stock prices, engine fix delays, and dropped targets, despite continuing to receive new plane orders.",
+    "plain": "",
     "source": "24/7 Wall St.",
     "summary": "Orders keep pouring in and Wall Street still sees a bargain, yet two brutal selloffs and a stalled engine fix have shaken Boeing's year. Why are analysts cutting earnings faster than they cut targets, and what must go right in 2027?",
     "tag": "mixed",
     "title": "Boeing Stock Is Down 26% in 2026 Despite Another Dreamliner Win",
-    "why": "Boeing problems can affect engine suppliers, but order wins help."
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://www.trefis.com/stock/ge/articles/638298/has-ge-aerospace-stock-changed-what-you-own/2026-12-24",
-    "plain": "GE Aerospace trades at a high price compared to its past profits, and leaders warn that taxes on imports will increase costs.",
+    "plain": "",
     "source": "Trefis",
     "summary": "If you own GE Aerospace, the jet-engine maker, you are paying about 40 times its earnings over the past year at Wednesday's close, against about 21 times for the S&P 500. At that price, you want to know what the business is focused on. On its call in April 2025, management warned that tariffs would add costs for the company and its suppliers. On its October 2026 call, it talked up orders and the capacity to meet them. So what happened to the tariff worry.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "Has GE Aerospace Stock Changed What You Own?",
-    "why": "Higher costs for parts and materials reduce business profits."
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/ge-vs-txt-aerospace-defense-141500479.html",
-    "plain": "GE Aerospace and Textron both benefit from strong demand for airplanes and defense equipment, though their growth forecasts differ.",
+    "plain": "",
     "source": "Zacks",
     "summary": "GE Aerospace and Textron benefit from aerospace and defense demand, but contrasting growth forecasts, estimate revisions and valuations set them apart.",
     "tag": "good",
     "title": "GE vs. TXT: Which Aerospace & Defense Player Holds More Potential?",
-    "why": "High market demand for aerospace and defense helps business growth."
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/aerospace-stocks-lagging-general-dynamics-134004387.html",
-    "plain": "Reports compare how General Dynamics and GE Aerospace have performed against the broader industry sector this year.",
+    "plain": "",
     "source": "Zacks",
     "summary": "Here is how General Dynamics (GD) and GE Aerospace (GE) have performed compared to their sector so far this year.",
     "tag": "neutral",
     "title": "Are Aerospace Stocks Lagging  General Dynamics (GD) This Year?",
-    "why": "Comparing stock performance does not directly change business operations."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.tikr.com/blog/a-10-billion-hedge-fund-has-49-of-its-stock-portfolio-in-ge-aerospace-its-up-12-since-sept-30?ref=yahoofinance&tlnk=yf-261224-fm38f25m",
-    "plain": "A large investment fund holds nearly half of its stock portfolio in GE Aerospace, and its value has risen recently.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysTrian Fund Management\u2019s 13F for the quarter ended Sept. 30 shows 48.",
-    "tag": "neutral",
-    "title": "A $10 Billion Hedge Fund Has 49% of Its Stock Portfolio in GE Aerospace. It\u2019s Up 14% Since Sept. 30",
-    "why": "Fund ownership reflects investor interest rather than direct business changes."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/3-aerospace-defense-stocks-capitalizing-115900421.html",
-    "plain": "GE Aerospace, RTX, and Lockheed Martin are working to capture rising defense spending, though delays in supply chains make deliveries difficult.",
-    "source": "Zacks",
-    "summary": "GE, RTX and LMT target rising defense demand as aerospace supply bottlenecks challenge deliveries.",
-    "tag": "mixed",
-    "title": "3 Aerospace-Defense Stocks Capitalizing on Growing Defense Spending",
-    "why": "Higher defense demand helps sales, but delivery delays slow business."
+    "why": ""
    }
   ],
-  "overview": "GE Aerospace is dealing with supply chain challenges and rising costs from tariffs, while benefiting from strong demand in aviation and defense."
+  "overview": null
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 1.365,
   "city": "Evendale",

@@ -103,6 +103,20 @@
  "news": [
   {
    "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-struggled-accelerate-150126289.html",
+   "source": "Insider Monkey",
+   "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the \u201cParnassus Core Equity Fund.\u201d A copy of the letter can be downloaded here. During the quarter, the S&P 500 advanced modestly amid resilient U.S. economic growth, strong corporate earnings, rising oil prices, and persistent inflation. The Federal Reserve raised interest rates, [\u2026]",
+   "title": "Procter & Gamble (PG) Struggled to Accelerate Sales Despite Price Increases"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/4-dividend-stocks-that-have-paid-retirees-through-every-recession-since-2000/",
+   "source": "24/7 Wall St.",
+   "summary": "When layoffs spike and boards slash payouts, a few companies still send the check. Four businesses from four unlikely sectors never cut through three downturns, but one risk in each could test that streak next.",
+   "title": "4 Dividend Stocks That Have Paid Retirees Through Every Recession Since 2000"
+  },
+  {
+   "date": "2026-12-25",
    "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-stock-trades-001232559.html",
    "source": "Simply Wall St.",
    "summary": "Procter & Gamble has delivered a strong share price run in recent years, which puts a sharper spotlight on whether the cash it can generate justifies today\u2019s valuation. With the stock recently closing at US$176.49, the question for investors is how that market price lines up with what the company\u2019s cash flows suggest the business is worth. Over the past 3 years, Procter & Gamble has returned 31.1%, which raises the stakes on whether the recent performance is supported by the cash the...",
@@ -128,90 +142,76 @@
    "source": "Zacks",
    "summary": "The PG stock jumps nearly 20% in three months, fueled by improving sales and innovation. Can strong fundamentals outweigh valuation concerns?",
    "title": "Procter & Gamble Gains 20% in 3 Months: Is It Still Worth Buying?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://247wallst.com/investing/2026/12/24/procter-gamble-is-up-nearly-26-this-year-and-has-raised-its-dividend-for-70-straight-years/",
-   "source": "24/7 Wall St.",
-   "summary": "P&G keeps handing shareholders bigger checks, but each raise is smaller than the last, and oil prices are squeezing margins. Can the cash engine behind America's most reliable dividend keep up, or is the streak running on borrowed momentum?",
-   "title": "Procter & Gamble Is Up Nearly 26% This Year and Has Raised Its Dividend for 70 Straight Years"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.trefis.com/stock/kmb/articles/638161/is-kimberly-clark-stock-s-dividend-safe/2026-12-23",
-   "source": "Trefis",
-   "summary": "If you own Kimberly-Clark shares and plan to live on them once you retire, the dividend probably feels like a paycheck. A dividend is the cash a company pays its shareholders, and Kimberly-Clark's has kept rising in recent years. The shares themselves have lost value over the past five years, though. So the check has been steady, but the savings behind it have not.",
-   "title": "Is Kimberly-Clark Stock's Dividend Safe?"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "9a12919b8a35",
+  "by": "rules",
+  "digest": "d85b616f6fca",
   "items": [
    {
     "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-struggled-accelerate-150126289.html",
+    "plain": "",
+    "source": "Insider Monkey",
+    "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the \u201cParnassus Core Equity Fund.\u201d A copy of the letter can be downloaded here. During the quarter, the S&P 500 advanced modestly amid resilient U.S. economic growth, strong corporate earnings, rising oil prices, and persistent inflation. The Federal Reserve raised interest rates, [\u2026]",
+    "tag": "neutral",
+    "title": "Procter & Gamble (PG) Struggled to Accelerate Sales Despite Price Increases",
+    "why": ""
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/4-dividend-stocks-that-have-paid-retirees-through-every-recession-since-2000/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "When layoffs spike and boards slash payouts, a few companies still send the check. Four businesses from four unlikely sectors never cut through three downturns, but one risk in each could test that streak next.",
+    "tag": "bad",
+    "title": "4 Dividend Stocks That Have Paid Retirees Through Every Recession Since 2000",
+    "why": ""
+   },
+   {
+    "date": "2026-12-25",
     "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-stock-trades-001232559.html",
-    "plain": "Procter and Gamble shares traded at $176.49, prompting questions about whether the company's cash flow supports its current market value.",
+    "plain": "",
     "source": "Simply Wall St.",
     "summary": "Procter & Gamble has delivered a strong share price run in recent years, which puts a sharper spotlight on whether the cash it can generate justifies today\u2019s valuation. With the stock recently closing at US$176.49, the question for investors is how that market price lines up with what the company\u2019s cash flows suggest the business is worth. Over the past 3 years, Procter & Gamble has returned 31.1%, which raises the stakes on whether the recent performance is supported by the cash the...",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Procter & Gamble (PG) Stock Trades At A Discount To Cash Flow",
-    "why": "This is stock market analysis rather than direct business operations news."
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://www.tikr.com/blog/how-many-shares-of-procter-gamble-or-clorox-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261224-cgc6qq3g",
-    "plain": "Calculations show that collecting $1,000 a month in dividends requires owning 2,759 shares of Procter and Gamble.",
+    "plain": "",
     "source": "TIKR",
     "summary": "Key TakeawaysCollecting $1,000 a month in dividends takes 2,759 Procter & Gamble shares, about $486,900 at today\u2019s prices, or 2,400 Clorox shares, about $254,000. Clorox\u2019s 4.",
     "tag": "neutral",
     "title": "How Many Shares of Procter & Gamble or Clorox Pay $1,000 a Month in Dividends?",
-    "why": "It is a calculation of shareholder returns rather than operational news."
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/video/metr-report-finds-anthropic-struggling-to-monitor-its-ai-agents-143911291.html",
-    "plain": "A report found that artificial intelligence company Anthropic is struggling to monitor its own artificial intelligence agents.",
+    "plain": "",
     "source": "Yahoo Finance Video",
     "summary": "Barron's associate editor Al Root joins \"The 8:30\" hosts Jake Conley and Pras Subramanian to discuss METR's report, a third-party safety evaluator, on Anthropic (ANT), which says the company is struggling to monitor its own AI agents.",
     "tag": "neutral",
     "title": "METR report finds Anthropic struggling to monitor its AI agents",
-    "why": "This news is about another company, Anthropic, not Procter and Gamble."
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-gains-20-3-143900198.html",
-    "plain": "Procter and Gamble stock went up nearly 20 percent in three months, helped by better sales and new products.",
+    "plain": "",
     "source": "Zacks",
     "summary": "The PG stock jumps nearly 20% in three months, fueled by improving sales and innovation. Can strong fundamentals outweigh valuation concerns?",
     "tag": "good",
     "title": "Procter & Gamble Gains 20% in 3 Months: Is It Still Worth Buying?",
-    "why": "Better sales and innovation help the company grow its business."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://247wallst.com/investing/2026/12/24/procter-gamble-is-up-nearly-26-this-year-and-has-raised-its-dividend-for-70-straight-years/",
-    "plain": "The company raised its dividend for the 70th year in a row, though higher oil prices are squeezing profit margins.",
-    "source": "24/7 Wall St.",
-    "summary": "P&G keeps handing shareholders bigger checks, but each raise is smaller than the last, and oil prices are squeezing margins. Can the cash engine behind America's most reliable dividend keep up, or is the streak running on borrowed momentum?",
-    "tag": "mixed",
-    "title": "Procter & Gamble Is Up Nearly 26% This Year and Has Raised Its Dividend for 70 Straight Years",
-    "why": "Higher oil costs hurt profits, while long dividend streaks show reliability."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.trefis.com/stock/kmb/articles/638161/is-kimberly-clark-stock-s-dividend-safe/2026-12-23",
-    "plain": "Competitor Kimberly-Clark kept increasing its dividend payments, even though its overall share price dropped over the past five years.",
-    "source": "Trefis",
-    "summary": "If you own Kimberly-Clark shares and plan to live on them once you retire, the dividend probably feels like a paycheck. A dividend is the cash a company pays its shareholders, and Kimberly-Clark's has kept rising in recent years. The shares themselves have lost value over the past five years, though. So the check has been steady, but the savings behind it have not.",
-    "tag": "neutral",
-    "title": "Is Kimberly-Clark Stock's Dividend Safe?",
-    "why": "This news focuses on a competitor, Kimberly-Clark, not Procter and Gamble."
+    "why": ""
    }
   ],
-  "overview": "Procter and Gamble's stock price and sales have grown, though rising oil costs and smaller dividend increases create mixed pressures."
+  "overview": null
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.334,
   "city": "Cincinnati",

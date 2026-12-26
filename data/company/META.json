@@ -69,122 +69,122 @@
  },
  "news": [
   {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi lays out three things that the Magnificent Seven needs in 2027 to turn it around after badly lagging the equal-weight S&amp;P 500 in the fourth quarter.",
-   "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back"
+   "date": "2026-12-26",
+   "link": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/",
+   "source": "Motley Fool",
+   "summary": "I like Vanguard's tech fund a lot more when it's paired with an S&P 500 index fund.",
+   "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027."
   },
   {
-   "date": "2026-12-24",
-   "link": "https://247wallst.com/investing/2026/12/24/shopify-stock-is-74-cents-from-a-record-at-109-times-earnings-time-to-take-profits/",
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/",
    "source": "24/7 Wall St.",
-   "summary": "Shopify's quarterly numbers look strong, yet the stock has already sprinted past most analyst targets. One looming AI threat and one checkout screen could decide whether the rally holds or the market reprices it hard.",
-   "title": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?"
+   "summary": "Soros Fund Management quietly rebalanced two giants of the AI trade last quarter, loading up on one and trimming the other. The numbers behind the shift reveal a growth-versus-price bet, and a catch that every follower should weigh.",
+   "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%"
   },
   {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
-   "source": "Reuters",
-   "summary": "By Saeed Azhar, Avinash P and Anjana Jayakrishnan Nair NEW YORK, Dec 24 (Reuters) - Wall Street ended higher on Thursday, with the main indexes posting weekly gains after a shortened Christmas Eve",
-   "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains"
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/",
+   "source": "24/7 Wall St.",
+   "summary": "AMD's data center business is booming, yet a unanimous House vote and a Commerce Secretary's warning put its China revenue in the crosshairs. Three specific milestones could decide whether this volatile stock earns a bigger position or a hard second look.",
+   "title": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More"
   },
   {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Apple (AAPL) is back at the top as the most valuable company in the world, as its market cap nears $5 trillion.\n\nYahoo Finance Executive Editor Brian Sozzi assesses the tech giant's latest stock moves and performance.",
-   "title": "Apple reclaims title as most valuable company, re-approaches $5T"
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/prediction-this-stock-could-double-by-the-end-of-2027/",
+   "source": "24/7 Wall St.",
+   "summary": "Oracle's cloud business is growing at triple digits, yet the stock has lost more than a third of its value this year. The gap between the two raises one question: what would have to go right for investors to change their minds?",
+   "title": "Prediction: This Stock Could Double by the End of 2027"
   },
   {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html",
-   "source": "GuruFocus.com",
-   "summary": "Google's custom chips are becoming a business in their own right.",
-   "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth"
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/personal-finance/2026/12/25/dad-is-74-and-keeps-600000-in-cds-at-the-bank-down-the-street-for-less-than-2-a-10-year-treasury-pays-about-5-or-19000-more-a-year-he-says-he-sleeps-fine-is-he-wrong/",
+   "source": "24/7 Wall St.",
+   "summary": "Dad has a few good reasons for sticking with his bank, and one of them is a tax trap that could cost him on Social Security. But a bigger risk may be hiding in the account he calls safe, and a simple fix exists.",
+   "title": "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $19,000 More a Year. He Says He Sleeps Fine. Is He Wrong?"
   },
   {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html",
-   "source": "GuruFocus.com",
-   "summary": "Google's custom AI chips are becoming a business themselves.",
-   "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets"
+   "date": "2026-12-25",
+   "link": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076",
+   "source": "International Business Times",
+   "summary": "From billion-dollar personal stakes to overwhelming voting power, new research explores how executive ownership, corporate control and unexpected leadership changes could shape investors' fortunes.",
+   "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "cfd276022c64",
+  "digest": "ea37b7f4a328",
   "items": [
    {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html",
-    "plain": "An editor discussed what seven major tech companies need to happen in the future to improve their market performance.",
-    "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi lays out three things that the Magnificent Seven needs in 2027 to turn it around after badly lagging the equal-weight S&amp;P 500 in the fourth quarter.",
+    "date": "2026-12-26",
+    "link": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/",
+    "plain": "A major fund manager left out four large technology stocks, including Meta, from a specific technology fund.",
+    "source": "Motley Fool",
+    "summary": "I like Vanguard's tech fund a lot more when it's paired with an S&P 500 index fund.",
     "tag": "neutral",
-    "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
-    "why": "It is a general market commentary without specific company business events."
+    "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+    "why": "Fund managers change their stock selections regularly."
    },
    {
-    "date": "2026-12-24",
-    "link": "https://247wallst.com/investing/2026/12/24/shopify-stock-is-74-cents-from-a-record-at-109-times-earnings-time-to-take-profits/",
-    "plain": "Shopify reported strong quarterly numbers while facing questions about artificial intelligence threats.",
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/",
+    "plain": "An investment fund run by billionaire George Soros heavily increased its stake in one large tech stock while cutting another.",
     "source": "24/7 Wall St.",
-    "summary": "Shopify's quarterly numbers look strong, yet the stock has already sprinted past most analyst targets. One looming AI threat and one checkout screen could decide whether the rally holds or the market reprices it hard.",
+    "summary": "Soros Fund Management quietly rebalanced two giants of the AI trade last quarter, loading up on one and trimming the other. The numbers behind the shift reveal a growth-versus-price bet, and a catch that every follower should weigh.",
     "tag": "neutral",
-    "title": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
-    "why": "This news is about Shopify, not Meta Platforms."
+    "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+    "why": "Large investors adjust their portfolios often."
    },
    {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
-    "plain": "Wall Street stock indexes finished the day higher on Christmas Eve due to trade optimism and gains by large companies.",
-    "source": "Reuters",
-    "summary": "By Saeed Azhar, Avinash P and Anjana Jayakrishnan Nair NEW YORK, Dec 24 (Reuters) - Wall Street ended higher on Thursday, with the main indexes posting weekly gains after a shortened Christmas Eve",
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/",
+    "plain": "Chipmaker AMD is growing its data center business, but political votes and warnings threaten its sales in China.",
+    "source": "24/7 Wall St.",
+    "summary": "AMD's data center business is booming, yet a unanimous House vote and a Commerce Secretary's warning put its China revenue in the crosshairs. Three specific milestones could decide whether this volatile stock earns a bigger position or a hard second look.",
     "tag": "neutral",
-    "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-    "why": "It describes overall market movement rather than Meta's direct business."
+    "title": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More",
+    "why": "This news is about AMD, not Meta."
    },
    {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
-    "plain": "Apple became the most valuable company again as its total market value approached five trillion dollars.",
-    "source": "Yahoo Finance Video",
-    "summary": "Apple (AAPL) is back at the top as the most valuable company in the world, as its market cap nears $5 trillion.\n\nYahoo Finance Executive Editor Brian Sozzi assesses the tech giant's latest stock moves and performance.",
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/prediction-this-stock-could-double-by-the-end-of-2027/",
+    "plain": "Oracle's cloud computing business is growing quickly, but its stock value dropped significantly over the year.",
+    "source": "24/7 Wall St.",
+    "summary": "Oracle's cloud business is growing at triple digits, yet the stock has lost more than a third of its value this year. The gap between the two raises one question: what would have to go right for investors to change their minds?",
     "tag": "neutral",
-    "title": "Apple reclaims title as most valuable company, re-approaches $5T",
-    "why": "This news is about Apple, not Meta."
+    "title": "Prediction: This Stock Could Double by the End of 2027",
+    "why": "This story focuses entirely on Oracle."
    },
    {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html",
-    "plain": "An analyst predicted higher stock value for Google due to growth in artificial intelligence chips.",
-    "source": "GuruFocus.com",
-    "summary": "Google's custom chips are becoming a business in their own right.",
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/personal-finance/2026/12/25/dad-is-74-and-keeps-600000-in-cds-at-the-bank-down-the-street-for-less-than-2-a-10-year-treasury-pays-about-5-or-19000-more-a-year-he-says-he-sleeps-fine-is-he-wrong/",
+    "plain": "An elderly saver keeps his money in low-paying bank certificates of deposit instead of higher-paying government bonds.",
+    "source": "24/7 Wall St.",
+    "summary": "Dad has a few good reasons for sticking with his bank, and one of them is a tax trap that could cost him on Social Security. But a bigger risk may be hiding in the account he calls safe, and a simple fix exists.",
     "tag": "neutral",
-    "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-    "why": "This news is about Google, not Meta."
+    "title": "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $19,000 More a Year. He Says He Sleeps Fine. Is He Wrong?",
+    "why": "This is personal finance advice for an individual."
    },
    {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html",
-    "plain": "Google's custom artificial intelligence chips are growing into a standalone business.",
-    "source": "GuruFocus.com",
-    "summary": "Google's custom AI chips are becoming a business themselves.",
+    "date": "2026-12-25",
+    "link": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076",
+    "plain": "New research ranks company chief executive officers based on how much their companies rely on their leadership.",
+    "source": "International Business Times",
+    "summary": "From billion-dollar personal stakes to overwhelming voting power, new research explores how executive ownership, corporate control and unexpected leadership changes could shape investors' fortunes.",
     "tag": "neutral",
-    "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
-    "why": "This news is about Google, not Meta."
+    "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+    "why": "This is a general study about corporate leaders."
    }
   ],
-  "overview": "Recent news focuses on broad stock market trends, market values, and updates for other technology companies."
+  "overview": "Recent news discusses various technology funds, stock trades by major investors, and leadership studies, though none of the articles mention Meta Platforms directly."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 1.258,
   "city": "Menlo Park",
   "country": "United States",
   "employees": 66775.0,
-  "forward_pe": 20.72362,
+  "forward_pe": 20.723978,
   "high_52w": 779.82,
   "industry": "Internet Content & Information",
   "long_name": "Meta Platforms, Inc.",

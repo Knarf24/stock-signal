@@ -21,6 +21,13 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/salesforces-15-one-month-drop-caps-a-volatile-year-guggenheim-predicts-90-returns-in-12-months/",
+   "source": "24/7 Wall St.",
+   "summary": "Salesforce posted record earnings, beat estimates, and still hit a five-year low. Now one analyst says the market got it wrong, while the company's own CFO and a slowing backlog tell two very different stories about what comes next.",
+   "title": "Salesforce\u2019s 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 12 Months"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html",
    "source": "Simply Wall St.",
@@ -54,28 +61,31 @@
    "source": "24/7 Wall St.",
    "summary": "Revenue is climbing, free cash flow is positive, and analysts still see big upside. So why does the market keep punishing Figma, and what would it take for the next earnings report to change the story?",
    "title": "Figma Stock Went From $122 to $14 in Under 17 Months"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/technology/ai/articles/personal-ai-assistant-booked-thanksgiving-120000870.html",
-   "source": "Fortune",
-   "summary": "Businesses should pay attention to agentic commerce.",
-   "title": "My personal AI assistant booked a Thanksgiving morning tee time, and I will never book one myself again"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "3ab277a7ea47",
+  "digest": "05635d1f1147",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/salesforces-15-one-month-drop-caps-a-volatile-year-guggenheim-predicts-90-returns-in-12-months/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Salesforce posted record earnings, beat estimates, and still hit a five-year low. Now one analyst says the market got it wrong, while the company's own CFO and a slowing backlog tell two very different stories about what comes next.",
+    "tag": "bad",
+    "title": "Salesforce\u2019s 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 12 Months",
+    "why": ""
+   },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html",
-    "plain": "Adobe launched new artificial intelligence tools to help brands manage shopping and transactions handled by personal AI agents.",
+    "plain": "Adobe released new artificial intelligence tools to help brands handle shopping and transactions made by personal AI agents.",
     "source": "Simply Wall St.",
     "summary": "Adobe recently rolled out new AI tools inside Adobe CX Enterprise that let brands recognize personal AI agents, understand shopping intent and streamline agent-led transactions across discovery, checkout and post-purchase journeys. The new Personal Agent Optimization, Experience Manager Sites Optimizer and Commerce Business Agent tools target a growing blind spot where AI agents generate high-intent traffic but often hit errors that block purchases, directly tying Adobe\u2019s AI push to real...",
     "tag": "good",
     "title": "AI Commerce Tools Could Be A Game Changer For Adobe (ADBE)",
-    "why": "New tools targeting AI shopping can help grow business revenue."
+    "why": "New tools attract more business customers and boost software sales."
    },
    {
     "date": "2026-12-24",
@@ -100,12 +110,12 @@
    {
     "date": "2026-12-23",
     "link": "https://www.fool.com/coverage/better-buy/2026/12/23/adobe-vs-okta-which-stock-is-a-better-buy-for-2027/",
-    "plain": "Adobe serves over one billion monthly active users on its platform.",
+    "plain": "An analyst report noted that Adobe serves over one billion monthly active users.",
     "source": "Motley Fool",
     "summary": "Adobe serves over 1 billion monthly active users, while Okta secures more than 20,000 customers with cloud-based identity software.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Adobe vs. Okta: Which Stock Is a Better Buy for 2027?",
-    "why": "A large active user base shows strong customer reach."
+    "why": "Shows the large size of the user base without new business impact."
    },
    {
     "date": "2026-12-23",
@@ -116,21 +126,11 @@
     "tag": "neutral",
     "title": "Figma Stock Went From $122 to $14 in Under 17 Months",
     "why": ""
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/technology/ai/articles/personal-ai-assistant-booked-thanksgiving-120000870.html",
-    "plain": "",
-    "source": "Fortune",
-    "summary": "Businesses should pay attention to agentic commerce.",
-    "tag": "neutral",
-    "title": "My personal AI assistant booked a Thanksgiving morning tee time, and I will never book one myself again",
-    "why": ""
    }
   ],
-  "overview": "Adobe recently launched new artificial intelligence tools to help businesses handle shopping and transactions managed by AI agents."
+  "overview": "Recent news about Adobe highlights new artificial intelligence tools for shopping and notes its large user base compared to other technology companies."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 1.394,
   "city": "San Jose",

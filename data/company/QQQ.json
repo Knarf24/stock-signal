@@ -103,6 +103,20 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/",
+   "source": "Motley Fool",
+   "summary": "How much investors make on the fund over the next five years may depend in part on how well chipmakers hold on to their extraordinary profits.",
+   "title": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
+   "source": "International Business Times",
+   "summary": "Apple was the best-performing asset examined, while Ethereum produced the largest loss.",
+   "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks."
+  },
+  {
    "date": "2026-12-24",
    "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html",
    "source": "MT Newswires",
@@ -129,90 +143,76 @@
    "source": "24/7 Wall St.",
    "summary": "Chip stocks are surging on a fresh US-China deal, but a bond market warning and a pending presidential signature could undo the rally. Which one threatens tech's 2026 lead before the holiday break ends?",
    "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-   "source": "24/7 Wall St.",
-   "summary": "A last-minute trade deal has futures climbing before a short Christmas Eve session, yet the so-called Santa rally has fizzled three years running. What is lurking in the bond market that could spoil the party for tech?",
-   "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132645997.html",
-   "source": "MT Newswires",
-   "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.3% and the actively trad",
-   "title": "Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "63cea8a3759b",
+  "digest": "780fe9d1d472",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/",
+    "plain": "Future earnings for the fund may depend on whether chip companies can keep making very large profits.",
+    "source": "Motley Fool",
+    "summary": "How much investors make on the fund over the next five years may depend in part on how well chipmakers hold on to their extraordinary profits.",
+    "tag": "neutral",
+    "title": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
+    "why": "Chipmaker profits fluctuate based on market demand."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
+    "plain": "A simple savings account beat some big technology stocks and other assets in 2026 earnings.",
+    "source": "International Business Times",
+    "summary": "Apple was the best-performing asset examined, while Ethereum produced the largest loss.",
+    "tag": "neutral",
+    "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+    "why": "Bank savings accounts and stock funds perform differently."
+   },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html",
-    "plain": "Exchange-traded funds went up as United States stock markets rose before a holiday weekend.",
+    "plain": "Broad market funds went up in value as United States stocks rose before a holiday weekend.",
     "source": "MT Newswires",
     "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
-    "why": "General market rises do not change core business operations."
+    "why": "Higher share prices generally mean positive market activity."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24",
-    "plain": "Articles discuss whether people can rely solely on the Nasdaq-100 fund to pay bills in retirement.",
+    "plain": "The fund holds the largest companies on the Nasdaq stock exchange, raising questions about relying on it alone for retirement.",
     "source": "Trefis",
     "summary": "You may be in your sixties, or close, with much of your savings in the Nasdaq-100 fund, QQQ. It holds the largest companies listed on the Nasdaq stock exchange. Once the paychecks stop, the question is whether it can pay your bills, and whether one fund should carry your whole retirement.",
     "tag": "neutral",
     "title": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?",
-    "why": "This is a retirement planning question rather than a business event."
+    "why": "Retirement security depends on overall savings strategies."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.etf.com/sections/advisor-center/cliff-cornell-and-truth-about-zoomer-wealth?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
-    "plain": "A young advisor shared five takeaways about helping young professionals manage their money.",
+    "plain": "An advisor shared financial takeaways for young professionals who have big dreams and small savings.",
     "source": "etf.com",
     "summary": "<p>Five takeaways from Cliff Cornell, a 27-year-old advisor whose clients are 20-something professionals with big dreams and minimal assets.</p>",
     "tag": "neutral",
     "title": "Cliff Cornell and the Truth About Zoomer Wealth",
-    "why": "Advising young clients does not impact the fund's business."
+    "why": "General advisory tips do not directly impact fund operations."
    },
    {
     "date": "2026-12-24",
     "link": "https://247wallst.com/investing/2026/12/24/nasdaq-composite-today-trade-truce-spurs-tech-before-the-opening-bell/",
-    "plain": "Chip stocks are surging due to a trade deal between the United States and China.",
+    "plain": "Chip stocks rose quickly following a new trade deal between the United States and China.",
     "source": "24/7 Wall St.",
     "summary": "Chip stocks are surging on a fresh US-China deal, but a bond market warning and a pending presidential signature could undo the rally. Which one threatens tech's 2026 lead before the holiday break ends?",
     "tag": "good",
     "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
-    "why": "Better trade conditions help technology companies grow."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-    "plain": "Future stock values climbed due to a trade deal ahead of a short Christmas Eve session.",
-    "source": "24/7 Wall St.",
-    "summary": "A last-minute trade deal has futures climbing before a short Christmas Eve session, yet the so-called Santa rally has fizzled three years running. What is lurking in the bond market that could spoil the party for tech?",
-    "tag": "good",
-    "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-    "why": "Trade agreements support stronger market activity."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132645997.html",
-    "plain": "Specific broad market exchange-traded funds edged higher during a short holiday week.",
-    "source": "MT Newswires",
-    "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.3% and the actively trad",
-    "tag": "neutral",
-    "title": "Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week",
-    "why": "Short-term market price shifts are normal trading updates."
+    "why": "Trade deals can boost business for technology companies."
    }
   ],
-  "overview": "Recent news discusses market movements, retirement planning using the Nasdaq-100 fund, young adult wealth advisors, and trade agreements impacting technology stocks."
+  "overview": "Recent news discusses the performance of major tech companies, retirement planning using the QQQ fund, and market reactions to trade deals and chipmaker profits."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "expense_ratio": 0.18,
   "fund_assets": 462439645184.0,

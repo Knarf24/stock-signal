@@ -101,6 +101,13 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/economy/policy/articles/ups-stock-2-logistics-leaders-121125471.html",
+   "source": "Simply Wall St.",
+   "summary": "Global trade policy just hit a rare pause button, with the US and China agreeing to extend their truce and ease some export restrictions, and that gives investors a fresh set of winners to consider. Supply chains that once looked fragile now appear more predictable, at least for a while, which can quickly reshape sentiment toward cyclical stocks. This article unpacks three trade exposed companies that could be most affected, helping you decide whether they deserve a closer look. The stocks...",
+   "title": "UPS Stock And 2 Logistics Leaders Backed by Easier US China Trade"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-exceeds-market-220003055.html",
    "source": "Zacks",
@@ -134,83 +141,76 @@
    "source": "TIKR",
    "summary": "Key TakeawaysA hypothetical $400,000 portfolio split evenly across Americold Realty Trust, UPS and First Interstate BancSystem pays about $23,500 a year in dividends at today\u2019s prices, or about $1,960 a month. UPS\u2019s dividend is the least covered of the three, at 85% of free cash flow over the last twelve months, against 64% of AFFO at Americold and 64% of normalized EPS at First Interstate.",
    "title": "A $400,000 Portfolio in Americold Realty Trust, UPS and First Interstate BancSystem Pays $23,480 a Year in Dividends. Here\u2019s What Happens if One Cuts"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-stock-looks-undervalued-200742389.html",
-   "source": "Simply Wall St.",
-   "summary": "Boeing has climbed over the past week yet remains well below where it traded a few years ago, which puts fresh focus on whether the current share price is in line with what its earnings can support. With the stock closing at US$161.02 and investors digesting a mix of large aircraft orders and ongoing program delays, the key issue is how those headlines translate into sustainable profits. The share price has fallen 38.7% over the past 3 years, so anyone looking at Boeing today is effectively...",
-   "title": "Boeing (BA) Stock Looks Undervalued After A 39% Three Year Fall"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "010cb8819664",
+  "digest": "5977d14a98fb",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/economy/policy/articles/ups-stock-2-logistics-leaders-121125471.html",
+    "plain": "The US and China agreed to extend their trade truce and ease export restrictions, helping supply chains become more predictable.",
+    "source": "Simply Wall St.",
+    "summary": "Global trade policy just hit a rare pause button, with the US and China agreeing to extend their truce and ease some export restrictions, and that gives investors a fresh set of winners to consider. Supply chains that once looked fragile now appear more predictable, at least for a while, which can quickly reshape sentiment toward cyclical stocks. This article unpacks three trade exposed companies that could be most affected, helping you decide whether they deserve a closer look. The stocks...",
+    "tag": "good",
+    "title": "UPS Stock And 2 Logistics Leaders Backed by Easier US China Trade",
+    "why": "Easier trade rules help make global shipping networks much more predictable."
+   },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-exceeds-market-220003055.html",
-    "plain": "The price of a share of UPS stock went up by a small amount to reach $115.13.",
+    "plain": "UPS stock closed at $115.13, which was a 1.01% increase from the previous trading session.",
     "source": "Zacks",
     "summary": "United Parcel Service (UPS) closed the most recent trading day at $115.13, moving +1.01% from the previous trading session.",
     "tag": "neutral",
     "title": "United Parcel Service (UPS) Exceeds Market Returns: Some Facts to Consider",
-    "why": "Stock price changes do not change daily business operations."
+    "why": "Stock price movements do not directly change the delivery business operations."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.fool.com/investing/2026/12/24/is-ups-stock-a-better-buy-than-a-1-year-treasury-for-2027/",
-    "plain": "The company expects its regular cash payments to shareholders to be easier to afford next year.",
+    "plain": "The package delivery company should find its dividend payments easier to afford next year.",
     "source": "Motley Fool",
     "summary": "The package delivery company's dividend should be easier to afford next year, but its yield gives the stock only a slight edge over a Treasury.",
     "tag": "good",
     "title": "Is UPS Stock a Better Buy Than a 1-Year Treasury for 2027?",
-    "why": "Easier to afford payments mean healthier business cash levels."
+    "why": "It is easier for the company to afford its regular cash payouts."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-starbucks-vs-ups?ref=yahoofinancedividend&tlnk=yf-261224-c244x6pr",
-    "plain": "UPS kept its regular cash payment to shareholders at $1 per share.",
+    "plain": "UPS kept its quarterly dividend payment at the same level while competitor Starbucks raised its own.",
     "source": "TIKR",
     "summary": "Key TakeawaysStarbucks raised its quarterly dividend to $0. 63 a share in late October, while UPS kept its own at $1.",
     "tag": "neutral",
     "title": "Better Dividend Stock for Retirees: Starbucks vs. UPS",
-    "why": "Keeping payments the same shows no change in cash policy."
+    "why": "Keeping dividend payments steady does not change core shipping operations."
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/ups-ups-stock-could-undervalued-031234009.html",
-    "plain": "The cash coming into the company has bounced back, causing the stock price to climb over the past year.",
+    "plain": "The company saw a cash flow rebound and its share price went up over the past 12 months.",
     "source": "Simply Wall St.",
     "summary": "United Parcel Service has climbed this year, with the stock up 20.4% over the past 12 months, and that rebound puts a spotlight on a simple question. At around recent prices near US$113.98, are the cash flows that UPS can generate over time enough to justify where the share price sits today. Over 5 years the stock has fallen 32.1%, which makes the current recovery an important test of whether UPS's long term cash generation story still supports the valuation. The decision to order 20 Boeing...",
     "tag": "good",
     "title": "UPS (UPS) Stock Could Be Undervalued After Cash Flow Rebound",
-    "why": "Better cash flow helps fund daily business needs."
+    "why": "Higher cash flows mean more money is coming into the business."
    },
    {
     "date": "2026-12-23",
     "link": "https://www.tikr.com/blog/a-400000-portfolio-in-americold-realty-trust-ups-and-first-interstate-bancsystem-pays-24065-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261223-564fggpg",
-    "plain": "UPS uses 85 percent of its leftover cash from operations to pay shareholders.",
+    "plain": "A sample investment portfolio shows that UPS uses 85% of its free cash flow to pay dividends.",
     "source": "TIKR",
     "summary": "Key TakeawaysA hypothetical $400,000 portfolio split evenly across Americold Realty Trust, UPS and First Interstate BancSystem pays about $23,500 a year in dividends at today\u2019s prices, or about $1,960 a month. UPS\u2019s dividend is the least covered of the three, at 85% of free cash flow over the last twelve months, against 64% of AFFO at Americold and 64% of normalized EPS at First Interstate.",
     "tag": "neutral",
     "title": "A $400,000 Portfolio in Americold Realty Trust, UPS and First Interstate BancSystem Pays $23,480 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-    "why": "Paying out cash leaves less money for internal business use."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-stock-looks-undervalued-200742389.html",
-    "plain": "This news talks about Boeing, a different company, and its stock price and aircraft orders.",
-    "source": "Simply Wall St.",
-    "summary": "Boeing has climbed over the past week yet remains well below where it traded a few years ago, which puts fresh focus on whether the current share price is in line with what its earnings can support. With the stock closing at US$161.02 and investors digesting a mix of large aircraft orders and ongoing program delays, the key issue is how those headlines translate into sustainable profits. The share price has fallen 38.7% over the past 3 years, so anyone looking at Boeing today is effectively...",
-    "tag": "neutral",
-    "title": "Boeing (BA) Stock Looks Undervalued After A 39% Three Year Fall",
-    "why": "This news is about Boeing, not UPS."
+    "why": "Sharing cash flow data is purely informative for investors."
    }
   ],
-  "overview": "Recent news focuses on UPS stock price movements, cash flow recovery, and its regular cash payments to shareholders."
+  "overview": "Recent news focuses on UPS stock prices, dividend payments, and the easing of trade rules between the US and China."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.917,
   "city": "Atlanta",

@@ -65,6 +65,20 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once/",
+   "source": "24/7 Wall St.",
+   "summary": "Headlines compare a Georgia congresswoman's massive stock disclosure to Nancy Pelosi's trading, but the paperwork tells a different story. Look closer at the dates, the accounts, and who actually manages them before you accept the label.",
+   "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/the-brutal-choice-between-intel-and-broadcom-burn-20b-in-concrete-or-print-45-3b-in-cash/",
+   "source": "24/7 Wall St.",
+   "summary": "Both chipmakers just reported earnings, and both are riding the AI boom. One is flush with cash while the other can barely build fast enough to meet demand. Which strategy wins 2027, and what single event could change the verdict?",
+   "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt",
    "source": "Stocktwits",
@@ -91,26 +105,32 @@
    "source": "Simply Wall St.",
    "summary": "Credo Technology Group Holding (NasdaqGS:CRDO) appointed veteran chip executive Jeff Richardson as an independent director to its board. Richardson brings prior leadership experience from LSI Corporation, Intel and other large technology companies to Credo's governance bench. Co founder Yat Tung (Job) Lam resigned from the board and moved into a regional leadership role within the business. The board refresh through Jeff Richardson's appointment and Job Lam's exit is important, but investors...",
    "title": "Credo Technology Group Holding (CRDO) Appoints Jeff Richardson As Independent Director"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://247wallst.com/investing/2026/12/24/amd-ceo-lisa-su-sold-40000-shares-at-about-411-this-month-now-the-stock-trades-near-490-and-is-up-129-this-year/",
-   "source": "24/7 Wall St.",
-   "summary": "AMD's CEO cashed out part of her stake just before the shares kept climbing, and the chipmaker says demand outruns supply. Does the insider sale signal caution, or does the real risk lurk elsewhere in the AI trade?",
-   "title": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.fool.com/investing/2026/12/24/alphabet-has-one-of-the-cheapest-ai-valuations-in-big-tech-heres-what-the-market-is-missing/",
-   "source": "Motley Fool",
-   "summary": "Wall Street sees nearly $140 billion in added revenue next year, and the stock still trades below most of its AI peers.",
-   "title": "Alphabet Has One of the Cheapest AI Valuations in Big Tech. Here's What the Market Is Missing."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "e847a60733cd",
+  "digest": "36784a79ff72",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Headlines compare a Georgia congresswoman's massive stock disclosure to Nancy Pelosi's trading, but the paperwork tells a different story. Look closer at the dates, the accounts, and who actually manages them before you accept the label.",
+    "tag": "neutral",
+    "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+    "why": ""
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/the-brutal-choice-between-intel-and-broadcom-burn-20b-in-concrete-or-print-45-3b-in-cash/",
+    "plain": "Intel must spend huge amounts of money to build factories while trying to grow during the artificial intelligence boom.",
+    "source": "24/7 Wall St.",
+    "summary": "Both chipmakers just reported earnings, and both are riding the AI boom. One is flush with cash while the other can barely build fast enough to meet demand. Which strategy wins 2027, and what single event could change the verdict?",
+    "tag": "mixed",
+    "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
+    "why": "Heavy spending is required, but it brings massive new business opportunities."
+   },
    {
     "date": "2026-12-24",
     "link": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt",
@@ -124,12 +144,12 @@
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/technology/ai/articles/intel-22-billion-ai-chip-191748293.html",
-    "plain": "Intel has up to twenty two billion dollars in pledges for AI chips, but supplying the new Crescent Island chip may be difficult.",
+    "plain": "Intel has up to twenty-two billion dollars in promises for its artificial intelligence chips, but making them fast enough is a challenge.",
     "source": "GuruFocus.com",
     "summary": "Intel moved 0.29% lower Thursday, with supply of its new Crescent Island chip looking like the tightest limit.",
-    "tag": "mixed",
+    "tag": "good",
     "title": "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?",
-    "why": "Big orders help sales, but trouble supplying chips limits growth."
+    "why": "High customer demand brings strong potential revenue for the business."
    },
    {
     "date": "2026-12-24",
@@ -144,37 +164,17 @@
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-group-holding-crdo-160752168.html",
-    "plain": "Credo Technology appointed Jeff Richardson as a board director. He previously worked as a leader at Intel and other tech companies.",
+    "plain": "Credo Technology appointed an old Intel leader to its board of directors.",
     "source": "Simply Wall St.",
     "summary": "Credo Technology Group Holding (NasdaqGS:CRDO) appointed veteran chip executive Jeff Richardson as an independent director to its board. Richardson brings prior leadership experience from LSI Corporation, Intel and other large technology companies to Credo's governance bench. Co founder Yat Tung (Job) Lam resigned from the board and moved into a regional leadership role within the business. The board refresh through Jeff Richardson's appointment and Job Lam's exit is important, but investors...",
     "tag": "neutral",
     "title": "Credo Technology Group Holding (CRDO) Appoints Jeff Richardson As Independent Director",
-    "why": "Adding a board member is standard governance with no direct business impact."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://247wallst.com/investing/2026/12/24/amd-ceo-lisa-su-sold-40000-shares-at-about-411-this-month-now-the-stock-trades-near-490-and-is-up-129-this-year/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "AMD's CEO cashed out part of her stake just before the shares kept climbing, and the chipmaker says demand outruns supply. Does the insider sale signal caution, or does the real risk lurk elsewhere in the AI trade?",
-    "tag": "neutral",
-    "title": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year",
-    "why": ""
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.fool.com/investing/2026/12/24/alphabet-has-one-of-the-cheapest-ai-valuations-in-big-tech-heres-what-the-market-is-missing/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Wall Street sees nearly $140 billion in added revenue next year, and the stock still trades below most of its AI peers.",
-    "tag": "neutral",
-    "title": "Alphabet Has One of the Cheapest AI Valuations in Big Tech. Here's What the Market Is Missing.",
-    "why": ""
+    "why": "This is a routine leadership change at another company."
    }
   ],
-  "overview": "Recent news mentions Intel in connection with large AI chip orders and past leadership experience, while overall market coverage focuses heavily on other technology companies."
+  "overview": "Intel has billions of dollars promised for its new artificial intelligence chips, but the company must build them fast enough to meet high demand."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 2.437,
   "city": "Santa Clara",

@@ -94,6 +94,34 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/",
+   "source": "24/7 Wall St.",
+   "summary": "Tesla commands a market value about 20 times GM's, yet GM actually earned more over the past year. With four sessions left, a buyback-fueled gap and some looming 2027 cost threats raise a question about which stock the market has priced wrong.",
+   "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.tikr.com/blog/rivian-just-gained-16-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-6pf4vvc3",
+   "source": "TIKR",
+   "summary": "Key TakeawaysRivian stock is up 16% in the past month, mostly on a broad auto rally, even though its Dec. 9 Autonomy & AI Day sent shares down 9%.",
+   "title": "Rivian Just Gained 16% in a Month: Take Profits, or Buy More?"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-general-motors-honda-130950881.html",
+   "source": "Simply Wall St.",
+   "summary": "Owning General Motors directly means you feel every bump the business hits on its own, including what Simply Wall St flags as large one off items affecting results. A fund that owns General Motors alongside other companies spreads how much that kind of hit can move your portfolio, and also spreads out the upside if things go well for the car maker. Honda and General Motors are now planning to end their 25 year partnership after clashing over electric vehicle plans, including battery sourcing...",
+   "title": "3 ETFs For General Motors As Honda Split Reshapes The Choice"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.tikr.com/blog/mp-materials-sank-on-the-china-truce-trumps-pledge-to-sign-the-chip-bill-could-reverse-that?ref=yahoofinance&tlnk=yf-261225-gccwrmf2",
+   "source": "TIKR",
+   "summary": "Key TakeawaysMP Materials fell more than 5% on the morning of Dec. 24 after the US and China extended their trade truce by six months.",
+   "title": "MP Materials Sank on the China Truce. Trump\u2019s Pledge to Sign the Chip Bill Could Reverse That"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://247wallst.com/investing/2026/12/24/stellantis-stock-is-down-71-this-year-buy-the-dip/",
    "source": "24/7 Wall St.",
@@ -106,40 +134,52 @@
    "source": "Zacks",
    "summary": "With the rare earth rally losing momentum, is it time to buy, hold, or sell MP Materials stock?",
    "title": "MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://247wallst.com/investing/2026/12/24/tesla-at-392-still-my-most-annoying-unshakeable-buy/",
-   "source": "24/7 Wall St.",
-   "summary": "The stock is down for the year, the earnings multiple looks absurd, and profits are shrinking. Yet one investor keeps adding shares every pullback, and three specific receipts explain why a cheaper rival never gets his money.",
-   "title": "Tesla at $392: Still My Most Annoying, Unshakeable Buy"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.barchart.com/story/news/9428957/general-motors-outperformed-auto-stocks-this-year-what-gm-investors-can-expect-in-2027",
-   "source": "Barchart",
-   "summary": "Most auto stocks underperformed the S&P 500 this year, but GM stock is outperforming, continuing its good run while valuations remain reasonable.",
-   "title": "General Motors Outperformed Auto Stocks This Year. What GM Investors Can Expect in 2027."
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.trefis.com/stock/gm/articles/638262/is-general-motors-stock-paying-you-enough-for-the-swings/2026-12-24",
-   "source": "Trefis",
-   "summary": "If you own General Motors stock, or are weighing it after a rise of nearly 10% from December 16 to December 23, the rest of your money probably already moves with the market. GM either adds to those swings or softens them. So what does it do to your overall risk, and does it pay you for carrying it.",
-   "title": "Is General Motors Stock Paying You Enough For The Swings?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-company-gm-trending-130006987.html",
-   "source": "Zacks",
-   "summary": "Zacks.com users have recently been watching General Motors (GM) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
-   "title": "General Motors Company (GM) Is a Trending Stock: Facts to Know Before Betting on It"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "d96d41747177",
+  "digest": "f4b258266686",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/",
+    "plain": "General Motors earned more money than Tesla over the past year, even though Tesla has a much higher market value.",
+    "source": "24/7 Wall St.",
+    "summary": "Tesla commands a market value about 20 times GM's, yet GM actually earned more over the past year. With four sessions left, a buyback-fueled gap and some looming 2027 cost threats raise a question about which stock the market has priced wrong.",
+    "tag": "good",
+    "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
+    "why": "Earning more money shows strong business performance compared to a rival."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.tikr.com/blog/rivian-just-gained-16-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-6pf4vvc3",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysRivian stock is up 16% in the past month, mostly on a broad auto rally, even though its Dec. 9 Autonomy & AI Day sent shares down 9%.",
+    "tag": "neutral",
+    "title": "Rivian Just Gained 16% in a Month: Take Profits, or Buy More?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-general-motors-honda-130950881.html",
+    "plain": "Honda and General Motors are now planning to end their partnership, which changes how investors look at the company.",
+    "source": "Simply Wall St.",
+    "summary": "Owning General Motors directly means you feel every bump the business hits on its own, including what Simply Wall St flags as large one off items affecting results. A fund that owns General Motors alongside other companies spreads how much that kind of hit can move your portfolio, and also spreads out the upside if things go well for the car maker. Honda and General Motors are now planning to end their 25 year partnership after clashing over electric vehicle plans, including battery sourcing...",
+    "tag": "neutral",
+    "title": "3 ETFs For General Motors As Honda Split Reshapes The Choice",
+    "why": "Ending a partnership changes business relationships without an immediate financial impact."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.tikr.com/blog/mp-materials-sank-on-the-china-truce-trumps-pledge-to-sign-the-chip-bill-could-reverse-that?ref=yahoofinance&tlnk=yf-261225-gccwrmf2",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysMP Materials fell more than 5% on the morning of Dec. 24 after the US and China extended their trade truce by six months.",
+    "tag": "neutral",
+    "title": "MP Materials Sank on the China Truce. Trump\u2019s Pledge to Sign the Chip Bill Could Reverse That",
+    "why": ""
+   },
    {
     "date": "2026-12-24",
     "link": "https://247wallst.com/investing/2026/12/24/stellantis-stock-is-down-71-this-year-buy-the-dip/",
@@ -159,51 +199,11 @@
     "tag": "good",
     "title": "MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks?",
     "why": ""
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://247wallst.com/investing/2026/12/24/tesla-at-392-still-my-most-annoying-unshakeable-buy/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "The stock is down for the year, the earnings multiple looks absurd, and profits are shrinking. Yet one investor keeps adding shares every pullback, and three specific receipts explain why a cheaper rival never gets his money.",
-    "tag": "neutral",
-    "title": "Tesla at $392: Still My Most Annoying, Unshakeable Buy",
-    "why": ""
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.barchart.com/story/news/9428957/general-motors-outperformed-auto-stocks-this-year-what-gm-investors-can-expect-in-2027",
-    "plain": "General Motors did better than most other car stocks this year and kept up a good run.",
-    "source": "Barchart",
-    "summary": "Most auto stocks underperformed the S&P 500 this year, but GM stock is outperforming, continuing its good run while valuations remain reasonable.",
-    "tag": "good",
-    "title": "General Motors Outperformed Auto Stocks This Year. What GM Investors Can Expect in 2027.",
-    "why": "Beating other car companies shows strong business performance."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.trefis.com/stock/gm/articles/638262/is-general-motors-stock-paying-you-enough-for-the-swings/2026-12-24",
-    "plain": "General Motors shares rose nearly ten percent over a short period in December.",
-    "source": "Trefis",
-    "summary": "If you own General Motors stock, or are weighing it after a rise of nearly 10% from December 16 to December 23, the rest of your money probably already moves with the market. GM either adds to those swings or softens them. So what does it do to your overall risk, and does it pay you for carrying it.",
-    "tag": "good",
-    "title": "Is General Motors Stock Paying You Enough For The Swings?",
-    "why": "Rising share prices show strong market interest."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-company-gm-trending-130006987.html",
-    "plain": "Many people online are currently watching General Motors stock and looking at the facts.",
-    "source": "Zacks",
-    "summary": "Zacks.com users have recently been watching General Motors (GM) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
-    "tag": "neutral",
-    "title": "General Motors Company (GM) Is a Trending Stock: Facts to Know Before Betting on It",
-    "why": "Increased public attention does not directly change business operations."
    }
   ],
-  "overview": "Recent news shows General Motors doing better than most car stocks this year, while people look at how its shares move."
+  "overview": "Recent news discusses General Motors alongside competitors like Tesla, Rivian, and Stellantis, while noting that Honda and General Motors plan to end their current partnership."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 1.415,
   "city": "Detroit",

@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-jnj-signaling-blood-220709664.html",
+   "source": "Simply Wall St.",
+   "summary": "Johnson & Johnson (NYSE:JNJ) reported new clinical data in hematologic oncology across essential thrombocythemia, acute myeloid leukemia, and multiple myeloma. Pipeline updates included interim and long-term trial results for candidates such as JNJ-9968, bleximenib, and ramantamig in blood cancers and autoimmune disorders. The company received multiple regulatory designations, including FDA Breakthrough Therapy and EMA PRIME, tied to these hematology programs. These new hematologic oncology...",
+   "title": "What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data?"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.fool.com/investing/2026/12/25/if-a-stock-market-crash-is-coming-these-3-healthcare-stocks-are-the-smartest-place-to-hide/",
+   "source": "Motley Fool",
+   "summary": "Johnson & Johnson, Abbott, and AbbVie sell medicines and devices people rely on. See how each could fit a defensive portfolio and where the risks lie.",
+   "title": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/4-dividend-stocks-that-have-paid-retirees-through-every-recession-since-2000/",
+   "source": "24/7 Wall St.",
+   "summary": "When layoffs spike and boards slash payouts, a few companies still send the check. Four businesses from four unlikely sectors never cut through three downturns, but one risk in each could test that streak next.",
+   "title": "4 Dividend Stocks That Have Paid Retirees Through Every Recession Since 2000"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.tikr.com/blog/newell-brands-or-johnson-johnson-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261225-3rqc9g73",
+   "source": "TIKR",
+   "summary": "Key TakeawaysNewell Brands yields 5. 1% on a $0.",
+   "title": "Newell Brands or Johnson & Johnson: Only One Gets My Dividend Dollars for the Next 20 Years"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://www.fool.com/investing/2026/12/24/2-fantastic-dividend-stocks-to-buy-ahead-of-2027-and-hold-forever/",
    "source": "Motley Fool",
@@ -113,104 +141,76 @@
    "source": "TIKR",
    "summary": "Key TakeawaysAltria Group yields 5. 7% and Johnson & Johnson yields 2.",
    "title": "Altria vs. Johnson & Johnson: Which Dividend Stock Pays You More in 10 Years?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.trefis.com/stock/jnj/articles/638229/are-you-sure-you-understand-jnj-stock-s-risk/2026-12-24",
-   "source": "Trefis",
-   "summary": "Owning Johnson & Johnson has felt comfortable. The stock returned about 26% over the past year with dividends, and you may hold it as the steady name that holds up when riskier stocks fall. The shares now sit about 10% below their mid-November high. If the market turns, how much would J&J really fall, and how long would you be stuck.",
-   "title": "Are You Sure You Understand JNJ Stock's Risk?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://247wallst.com/investing/2026/12/24/last-shopping-day-before-christmas-4-dirt-cheap-dividend-stocks-wall-street-is-quietly-buying/",
-   "source": "24/7 Wall St.",
-   "summary": "One stock in this dividend basket has been marked down far more than the rest, and another has raised its payout for 64 straight years. Which blue chips pass the safety check before the new year?",
-   "title": "Last Shopping Day Before Christmas: 4 Dirt-Cheap Dividend Stocks Wall Street Is Quietly Buying"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://247wallst.com/investing/2026/12/24/jim-cramer-has-a-rule-for-buying-stocks-after-lawsuits-and-3m-is-putting-it-to-the-test/",
-   "source": "24/7 Wall St.",
-   "summary": "Jim Cramer says investors should ignore management and analysts when lawsuits hit, then act on one specific signal. 3M just reached that moment after years of PFAS payouts and a halved dividend, but retirees face a catch.",
-   "title": "Jim Cramer Has a Rule for Buying Stocks After Lawsuits and 3M Is Putting It to the Test"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.barchart.com/story/news/9420917/bristol-myers-squibb-stock-plunged-on-stroke-drug-results-a-high-dividend-yield-means-you-should-look-at-bmy-anyways",
-   "source": "Barchart",
-   "summary": "Bristol-Myers Squibb\u2019s latest clinical setback rattled investors, but its generous dividend and attractive valuation may offer income hunters a reason to look closer.",
-   "title": "Bristol-Myers Squibb Stock Plunged on Stroke Drug Results. A High Dividend Yield Means You Should Look at BMY Anyways."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "150ef104c79c",
+  "digest": "ddcc2ac8c813",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-jnj-signaling-blood-220709664.html",
+    "plain": "Johnson & Johnson shared new clinical trial results for blood cancer treatments and received special regulatory tags from the health agency.",
+    "source": "Simply Wall St.",
+    "summary": "Johnson & Johnson (NYSE:JNJ) reported new clinical data in hematologic oncology across essential thrombocythemia, acute myeloid leukemia, and multiple myeloma. Pipeline updates included interim and long-term trial results for candidates such as JNJ-9968, bleximenib, and ramantamig in blood cancers and autoimmune disorders. The company received multiple regulatory designations, including FDA Breakthrough Therapy and EMA PRIME, tied to these hematology programs. These new hematologic oncology...",
+    "tag": "good",
+    "title": "What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data?",
+    "why": "New medical tests and approvals help future medicine sales grow."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.fool.com/investing/2026/12/25/if-a-stock-market-crash-is-coming-these-3-healthcare-stocks-are-the-smartest-place-to-hide/",
+    "plain": "Articles suggest the company sells essential medicines and devices that people rely on during tough economic times.",
+    "source": "Motley Fool",
+    "summary": "Johnson & Johnson, Abbott, and AbbVie sell medicines and devices people rely on. See how each could fit a defensive portfolio and where the risks lie.",
+    "tag": "neutral",
+    "title": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide",
+    "why": "Essential products keep basic business steady without sudden changes."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/4-dividend-stocks-that-have-paid-retirees-through-every-recession-since-2000/",
+    "plain": "Reports note the company is among a few businesses that kept sending cash payments to retirees through past economic recessions.",
+    "source": "24/7 Wall St.",
+    "summary": "When layoffs spike and boards slash payouts, a few companies still send the check. Four businesses from four unlikely sectors never cut through three downturns, but one risk in each could test that streak next.",
+    "tag": "good",
+    "title": "4 Dividend Stocks That Have Paid Retirees Through Every Recession Since 2000",
+    "why": "Consistent cash payments show stable business operations over many years."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.tikr.com/blog/newell-brands-or-johnson-johnson-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261225-3rqc9g73",
+    "plain": "A financial writer compares dividend payouts between Johnson & Johnson and another company to decide where to put cash.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysNewell Brands yields 5. 1% on a $0.",
+    "tag": "neutral",
+    "title": "Newell Brands or Johnson & Johnson: Only One Gets My Dividend Dollars for the Next 20 Years",
+    "why": "Opinion pieces about stock choices do not change everyday operations."
+   },
    {
     "date": "2026-12-24",
     "link": "https://www.fool.com/investing/2026/12/24/2-fantastic-dividend-stocks-to-buy-ahead-of-2027-and-hold-forever/",
-    "plain": "A financial article names Johnson & Johnson as a strong business with a long history of sharing profits.",
+    "plain": "Writers highlight the healthcare giant for having a strong business and a long streak of rewarding shareholders with cash.",
     "source": "Motley Fool",
     "summary": "These two healthcare giants boast strong businesses and long dividend streaks.",
     "tag": "good",
     "title": "2 Fantastic Dividend Stocks to Buy Ahead of 2027 and Hold Forever",
-    "why": "Shows the business is stable and rewards shareholders."
+    "why": "Strong underlying business health supports steady operations."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.tikr.com/blog/altria-vs-johnson-johnson-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261224-qc9xx9jc",
-    "plain": "An article compares how much money Johnson & Johnson pays out to shareholders compared to another company.",
+    "plain": "Financial articles compare the cash payout percentages paid to shareholders by Johnson & Johnson and another large business.",
     "source": "TIKR",
     "summary": "Key TakeawaysAltria Group yields 5. 7% and Johnson & Johnson yields 2.",
     "tag": "neutral",
     "title": "Altria vs. Johnson & Johnson: Which Dividend Stock Pays You More in 10 Years?",
-    "why": "Just compares payout rates without changing business operations."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.trefis.com/stock/jnj/articles/638229/are-you-sure-you-understand-jnj-stock-s-risk/2026-12-24",
-    "plain": "Articles discuss how the company's share price moves and the risks involved for people who own shares.",
-    "source": "Trefis",
-    "summary": "Owning Johnson & Johnson has felt comfortable. The stock returned about 26% over the past year with dividends, and you may hold it as the steady name that holds up when riskier stocks fall. The shares now sit about 10% below their mid-November high. If the market turns, how much would J&J really fall, and how long would you be stuck.",
-    "tag": "neutral",
-    "title": "Are You Sure You Understand JNJ Stock's Risk?",
-    "why": "Stock market price changes do not change daily business."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://247wallst.com/investing/2026/12/24/last-shopping-day-before-christmas-4-dirt-cheap-dividend-stocks-wall-street-is-quietly-buying/",
-    "plain": "The company is noted for raising its regular cash payouts to shareholders for over sixty years.",
-    "source": "24/7 Wall St.",
-    "summary": "One stock in this dividend basket has been marked down far more than the rest, and another has raised its payout for 64 straight years. Which blue chips pass the safety check before the new year?",
-    "tag": "good",
-    "title": "Last Shopping Day Before Christmas: 4 Dirt-Cheap Dividend Stocks Wall Street Is Quietly Buying",
-    "why": "Proves the company has reliable financial health."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://247wallst.com/investing/2026/12/24/jim-cramer-has-a-rule-for-buying-stocks-after-lawsuits-and-3m-is-putting-it-to-the-test/",
-    "plain": "A commentator discusses how companies handle legal trouble and lower payouts, mentioning another firm.",
-    "source": "24/7 Wall St.",
-    "summary": "Jim Cramer says investors should ignore management and analysts when lawsuits hit, then act on one specific signal. 3M just reached that moment after years of PFAS payouts and a halved dividend, but retirees face a catch.",
-    "tag": "neutral",
-    "title": "Jim Cramer Has a Rule for Buying Stocks After Lawsuits and 3M Is Putting It to the Test",
-    "why": "Discusses general rules for lawsuits and a different company."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.barchart.com/story/news/9420917/bristol-myers-squibb-stock-plunged-on-stroke-drug-results-a-high-dividend-yield-means-you-should-look-at-bmy-anyways",
-    "plain": "A different drug maker experienced a medicine setback, but analysts still look at its payouts.",
-    "source": "Barchart",
-    "summary": "Bristol-Myers Squibb\u2019s latest clinical setback rattled investors, but its generous dividend and attractive valuation may offer income hunters a reason to look closer.",
-    "tag": "neutral",
-    "title": "Bristol-Myers Squibb Stock Plunged on Stroke Drug Results. A High Dividend Yield Means You Should Look at BMY Anyways.",
-    "why": "This news is about another company, not Johnson & Johnson."
+    "why": "Payout comparisons reflect market discussions rather than direct business changes."
    }
   ],
-  "overview": "Recent news highlights Johnson & Johnson as a steady healthcare company known for paying reliable dividends to its shareholders."
+  "overview": "Johnson & Johnson released new trial results for blood cancer and immune disease treatments. Analysts continue to discuss its long history of paying cash rewards to shareholders."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.204,
   "city": "New Brunswick",

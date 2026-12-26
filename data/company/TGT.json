@@ -103,6 +103,13 @@
  "news": [
   {
    "date": "2026-12-25",
+   "link": "https://www.thestreet.com/retail/stores-open-closed-christmas-2026",
+   "source": "TheStreet",
+   "summary": "Shopping options are limited on Christmas Day, but drugstores, convenience stores, and a few grocery stores can help with last-minute needs.",
+   "title": "Most major retailers are closed on Christmas, but not these"
+  },
+  {
+   "date": "2026-12-25",
    "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-stock-looks-reasonable-020657856.html",
    "source": "Simply Wall St.",
    "summary": "Target shares have climbed 69.3% over the past year, so the real question for you now is whether that price move lines up with the cash the retailer is expected to generate. With the stock recently closing at US$157.95, the focus naturally shifts to what its cash flows say about that valuation. The 69.3% 1 year gain has put a lot more weight on whether Target's current price can be explained by the cash the business is projected to produce. Shipt's push into faster delivery ahead of the...",
@@ -135,83 +142,76 @@
    "source": "Motley Fool",
    "summary": "Target sports a substantial retail footprint with about 2,000 U.S. stores, but Alibaba adds AI strength to its e-commerce mix.",
    "title": "Alibaba vs. Target: Which Shopping Stock Is a Better Buy for 2027?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/christmas-toy-prices-jump-8-170913843.html",
-   "source": "GuruFocus.com",
-   "summary": "A decades-long pricing trend is undergoing a dramatic reversal.",
-   "title": "Christmas Toy Prices Jump 8.7%, but There's a Bigger Twist"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "47ef3fb846d7",
+  "digest": "0911494aa1ad",
   "items": [
    {
     "date": "2026-12-25",
+    "link": "https://www.thestreet.com/retail/stores-open-closed-christmas-2026",
+    "plain": "Shopping options are very limited on Christmas Day, though some drugstores and grocery stores remain open.",
+    "source": "TheStreet",
+    "summary": "Shopping options are limited on Christmas Day, but drugstores, convenience stores, and a few grocery stores can help with last-minute needs.",
+    "tag": "neutral",
+    "title": "Most major retailers are closed on Christmas, but not these",
+    "why": "It does not mention Target being open or closed."
+   },
+   {
+    "date": "2026-12-25",
     "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-stock-looks-reasonable-020657856.html",
-    "plain": "Target shares went up a lot over the past year, making people look closely at the cash the store makes.",
+    "plain": "Target stock rose nearly 70 percent over the past year, leading to questions about whether the price matches its cash.",
     "source": "Simply Wall St.",
     "summary": "Target shares have climbed 69.3% over the past year, so the real question for you now is whether that price move lines up with the cash the retailer is expected to generate. With the stock recently closing at US$157.95, the focus naturally shifts to what its cash flows say about that valuation. The 69.3% 1 year gain has put a lot more weight on whether Target's current price can be explained by the cash the business is projected to produce. Shipt's push into faster delivery ahead of the...",
     "tag": "neutral",
     "title": "Target (TGT) Stock Looks Reasonable After a 69% Run Up",
-    "why": "Stock price changes do not change how the stores operate."
+    "why": "Stock price movement does not directly change retail business operations."
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-tree-stock-rises-30-132100924.html",
-    "plain": "A rival store named Dollar Tree saw its sales improve and its stock price rise over three months.",
+    "plain": "Dollar Tree shares gained almost 30 percent in three months due to better sales.",
     "source": "Zacks",
     "summary": "DLTR's shares gain nearly 30% in three months, fueled by improving sales and multi-price expansion. Can attractive valuation support further upside?",
     "tag": "neutral",
     "title": "Dollar Tree Stock Rises 30% in 3 Months: What's Next for Investors?",
-    "why": "This is about a different company, not Target."
+    "why": "This is news about a competitor, not Target."
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/costco-vs-target-retail-stock-111400598.html",
-    "plain": "Financial writers are comparing Target and Costco to see which one might grow more in the future.",
+    "plain": "Analysts are comparing Costco and Target to see which has better growth and earnings prospects for next year.",
     "source": "Zacks",
     "summary": "Costco and Target offer contrasting growth prospects for 2027. Stronger earnings momentum, valuation and stock performance are likely to determine which stock wins.",
     "tag": "neutral",
     "title": "Costco vs. Target: Which Retail Stock Is the Better Bet for 2027?",
-    "why": "Comparing stores does not change Target's actual business."
+    "why": "Comparisons do not directly change business operations."
    },
    {
     "date": "2026-12-24",
     "link": "https://stocktwits.com/news-articles/markets/equity/target-stock-is-up-64-percent-this-year-store-makeover-tariff-windfall-clouds-2027/cNdk8x2RaJT",
-    "plain": "Target improved its sales because store makeovers worked, but new tax costs and refunds create worries for next year.",
+    "plain": "Target sales improved after store makeovers, but new tariff costs and refunds create uncertainty for the future.",
     "source": "Stocktwits",
     "summary": "Target\u2019s sales rebound, but tariff refunds and rising costs loom.",
     "tag": "mixed",
     "title": "Target Stock Is Up 64% This Year \u2014 Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",
-    "why": "Better sales help business, but rising costs hurt profits."
+    "why": "Better sales help business, but rising costs and tariffs hurt profits."
    },
    {
     "date": "2026-12-23",
     "link": "https://www.fool.com/coverage/better-buy/2026/12/23/alibaba-vs-target-which-shopping-stock-is-a-better-buy-for-2027/",
-    "plain": "Target has about two thousand stores in the United States, while another company mixes online shopping with computer intelligence.",
+    "plain": "Target has about 2,000 stores in the United States, while Alibaba focuses on e-commerce and artificial intelligence.",
     "source": "Motley Fool",
     "summary": "Target sports a substantial retail footprint with about 2,000 U.S. stores, but Alibaba adds AI strength to its e-commerce mix.",
     "tag": "neutral",
     "title": "Alibaba vs. Target: Which Shopping Stock Is a Better Buy for 2027?",
-    "why": "Stating store counts and comparing companies does not impact operations."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/christmas-toy-prices-jump-8-170913843.html",
-    "plain": "The prices for Christmas toys increased by a significant amount during the holiday season.",
-    "source": "GuruFocus.com",
-    "summary": "A decades-long pricing trend is undergoing a dramatic reversal.",
-    "tag": "neutral",
-    "title": "Christmas Toy Prices Jump 8.7%, but There's a Bigger Twist",
-    "why": "General toy price trends do not specifically describe Target's business."
+    "why": "It simply describes the physical size of Target stores."
    }
   ],
-  "overview": "Target is seeing higher sales after remodeling its stores, while dealing with questions about future costs and taxes."
+  "overview": "Recent news highlights Target's strong store makeovers and stock price gains, while warning of future costs from tariffs and competition."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.883,
   "city": "Minneapolis",

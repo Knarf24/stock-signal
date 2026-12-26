@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/technology/articles/t-t-retiring-copper-lines-160712290.html",
+   "source": "Simply Wall St.",
+   "summary": "AT&T (NYSE:T) is accelerating retirement of its legacy copper phone network, shifting customers toward all IP and wireless voice services. The copper switch off is pushing businesses and public agencies to replace traditional POTS lines that support alarms, elevators, fax and safety systems. Vendors in the POTS line replacement segment report rising inquiries and contracts as AT&T schedules more copper shutoffs across its footprint. AT&T's copper network phase out is reshaping how essential...",
+   "title": "AT&T (T) Is Retiring Copper Lines And Resetting The POTS Replacement Market"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.tikr.com/blog/ast-spacemobile-is-up-18-in-a-month-is-att-t-mobile-and-verizons-satellite-pick-really-that-good?ref=yahoofinance&tlnk=yf-261225-w946r67m",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAST SpaceMobile is up 18% in the past month. Over that stretch, a joint venture of AT&T, T-Mobile and Verizon agreed in principle to make it the venture\u2019s first satellite partner.",
+   "title": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon\u2019s Satellite Pick Really That Good?"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/t-t-stock-looks-bargain-150827752.html",
+   "source": "Simply Wall St.",
+   "summary": "AT&T has seen its share price trace a mixed path in recent years, and that leaves a simple question for you as an investor. Is the current valuation of the stock supported by the earnings power of the business today. Over the past 5 years, AT&T has delivered a 72.9% total return, which puts real weight on whether the present share price lines up with what the company earns. Recent headlines on the FCC data breach settlement and the expanding satellite partnership with AST SpaceMobile both...",
+   "title": "AT&T (T) Stock Looks Like A Bargain On Earnings"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://www.tikr.com/blog/att-or-cummins-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261225-vqgv3h5p",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAT&T yields 4. 5% and plans to hold its dividend at $1.",
+   "title": "AT&T or Cummins: Only One Gets My Dividend Dollars for the Next 10 Years"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://www.tikr.com/blog/starlinks-next-gen-phone-satellites-promise-100x-the-data-density-thats-a-big-problem-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261224-9979fh28",
    "source": "TIKR",
@@ -113,104 +141,76 @@
    "source": "TIKR",
    "summary": "Key TakeawaysSoftBank Corp. signed a contract on Dec.",
    "title": "Starlink Mobile V2 Promises SoftBank Users \u201cNative Calls, High-Speed Apps, Streaming.\u201d Will Verizon and AT&T Have to Sign Up Too?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.trefis.com/stock/tmus/articles/638245/can-cash-rich-t-mobile-stock-jump-30/2026-12-24",
-   "source": "Trefis",
-   "summary": "T-Mobile US stock closed at $169.48 on Wednesday, about 38% below its highest close of the past two years, set in March 2025. Yet its free cash flow, the cash left after running and building the business, came to nearly 10% of its market value over the twelve months to September. That is more than twice the 4.3% of the median S&P 500 company, and still about 6% once you count its large debt.",
-   "title": "Is T-Mobile Stock's 10% Cash Yield A Value Signal Or A Warning?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.trefis.com/stock/t/articles/638417/what-is-at-t-stock-s-biggest-opportunity-now/2026-12-24",
-   "source": "Trefis",
-   "summary": "If you own AT&T, or are thinking about buying it, the thing most likely to lift the stock from here is not yet fully in its yearly results. It is something the company is still building, and the figures from the quarter that ended in September suggest it has started to work. So what is AT&T building, and how far along is it.",
-   "title": "What Is AT&T Stock's Biggest Opportunity Now?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://247wallst.com/investing/2026/12/24/want-2000-a-month-in-passive-income-heres-how-much-att-stock-it-takes/",
-   "source": "24/7 Wall St.",
-   "summary": "AT&T's fat dividend looks like a shortcut to a retirement paycheck, but it cut that payout once before and still carries heavy debt. Before you build around it, see what cheaper and pricier alternatives reveal about the real cost of steady income.",
-   "title": "Want $2,000 a Month In Passive Income? Here\u2019s How Much AT&T Stock It Takes"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.trefis.com/stock/chtr/articles/638269/could-you-have-seen-charter-stock-s-run-coming/2026-12-24",
-   "source": "Trefis",
-   "summary": "Charter Communications stock rose about 52% between September 24 and December 23, 2026, while the S&P 500 lost about 4% over the same dates and none of Comcast, Verizon or AT&T kept pace. During those months, the cable company's news was mostly about cash, as it laid out plans to spend less on its network, cut costs and pay down debt. Part of that picture was public before the shares rose, and part of it is still unsettled today.",
-   "title": "Could You Have Seen Charter Stock's Run Coming?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "84081a15da8c",
+  "digest": "bf3f51ef5437",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/technology/articles/t-t-retiring-copper-lines-160712290.html",
+    "plain": "AT&T is shutting down its old copper phone network and moving customers to newer internet and wireless voice services.",
+    "source": "Simply Wall St.",
+    "summary": "AT&T (NYSE:T) is accelerating retirement of its legacy copper phone network, shifting customers toward all IP and wireless voice services. The copper switch off is pushing businesses and public agencies to replace traditional POTS lines that support alarms, elevators, fax and safety systems. Vendors in the POTS line replacement segment report rising inquiries and contracts as AT&T schedules more copper shutoffs across its footprint. AT&T's copper network phase out is reshaping how essential...",
+    "tag": "neutral",
+    "title": "AT&T (T) Is Retiring Copper Lines And Resetting The POTS Replacement Market",
+    "why": "It modernizes the network while pushing customers to new systems."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.tikr.com/blog/ast-spacemobile-is-up-18-in-a-month-is-att-t-mobile-and-verizons-satellite-pick-really-that-good?ref=yahoofinance&tlnk=yf-261225-w946r67m",
+    "plain": "AT&T, T-Mobile, and Verizon agreed to make AST SpaceMobile their first satellite partner.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAST SpaceMobile is up 18% in the past month. Over that stretch, a joint venture of AT&T, T-Mobile and Verizon agreed in principle to make it the venture\u2019s first satellite partner.",
+    "tag": "good",
+    "title": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon\u2019s Satellite Pick Really That Good?",
+    "why": "It helps expand mobile coverage using satellites."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/t-t-stock-looks-bargain-150827752.html",
+    "plain": "Articles are discussing whether AT&T's share price matches its actual earnings over the past five years.",
+    "source": "Simply Wall St.",
+    "summary": "AT&T has seen its share price trace a mixed path in recent years, and that leaves a simple question for you as an investor. Is the current valuation of the stock supported by the earnings power of the business today. Over the past 5 years, AT&T has delivered a 72.9% total return, which puts real weight on whether the present share price lines up with what the company earns. Recent headlines on the FCC data breach settlement and the expanding satellite partnership with AST SpaceMobile both...",
+    "tag": "neutral",
+    "title": "AT&T (T) Stock Looks Like A Bargain On Earnings",
+    "why": "It discusses past financial returns without changing business operations."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://www.tikr.com/blog/att-or-cummins-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261225-vqgv3h5p",
+    "plain": "AT&T pays a 4.5 percent dividend and plans to keep it at one dollar.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAT&T yields 4. 5% and plans to hold its dividend at $1.",
+    "tag": "neutral",
+    "title": "AT&T or Cummins: Only One Gets My Dividend Dollars for the Next 10 Years",
+    "why": "It shows regular payouts to shareholders."
+   },
    {
     "date": "2026-12-24",
     "link": "https://www.tikr.com/blog/starlinks-next-gen-phone-satellites-promise-100x-the-data-density-thats-a-big-problem-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261224-9979fh28",
-    "plain": "Starlink announced a powerful new phone satellite network, joining forces with SoftBank and creating new competition for AST SpaceMobile, a partner of AT&T.",
+    "plain": "A competitor named Starlink announced new phone satellites with much more data capacity.",
     "source": "TIKR",
     "summary": "Key TakeawaysSpaceX signed SoftBank for its next-gen Starlink V2 phone network, which Starlink says brings 100x the data density of V1, with native calls and streaming. That puts Starlink in AST SpaceMobile\u2019s business, days after a venture of AT&T, Verizon and T-Mobile agreed in principle to make AST its first satellite partner.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "Starlink\u2019s Next-Gen Phone Satellites Promise \u201c100x the Data Density.\u201d That\u2019s a Big Problem for AST SpaceMobile",
-    "why": "It brings strong new competition to AT&T's satellite partner."
+    "why": "It increases competition for satellite phone technology."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.tikr.com/blog/starlink-mobile-v2-promises-softbank-users-native-calls-high-speed-apps-streaming-will-verizon-and-att-have-to-sign-up-too?ref=yahoofinance&tlnk=yf-261224-7mmh6875",
-    "plain": "Starlink's new mobile service promises high-speed streaming and calls, raising questions about whether major carriers like AT&T will need to partner with them.",
+    "plain": "Starlink signed a new contract for its satellite mobile network, raising questions about whether major carriers will also sign up.",
     "source": "TIKR",
     "summary": "Key TakeawaysSoftBank Corp. signed a contract on Dec.",
     "tag": "neutral",
     "title": "Starlink Mobile V2 Promises SoftBank Users \u201cNative Calls, High-Speed Apps, Streaming.\u201d Will Verizon and AT&T Have to Sign Up Too?",
-    "why": "It highlights industry shifts without stating AT&T's next move."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.trefis.com/stock/tmus/articles/638245/can-cash-rich-t-mobile-stock-jump-30/2026-12-24",
-    "plain": "T-Mobile stock trades below its past high while generating high cash flow compared to its total market value, despite holding heavy debt.",
-    "source": "Trefis",
-    "summary": "T-Mobile US stock closed at $169.48 on Wednesday, about 38% below its highest close of the past two years, set in March 2025. Yet its free cash flow, the cash left after running and building the business, came to nearly 10% of its market value over the twelve months to September. That is more than twice the 4.3% of the median S&P 500 company, and still about 6% once you count its large debt.",
-    "tag": "neutral",
-    "title": "Is T-Mobile Stock's 10% Cash Yield A Value Signal Or A Warning?",
-    "why": "This is about a competitor and does not directly affect AT&T."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.trefis.com/stock/t/articles/638417/what-is-at-t-stock-s-biggest-opportunity-now/2026-12-24",
-    "plain": "AT&T is building a new project that is not yet fully reflected in its yearly results, which recent quarterly figures suggest has started working.",
-    "source": "Trefis",
-    "summary": "If you own AT&T, or are thinking about buying it, the thing most likely to lift the stock from here is not yet fully in its yearly results. It is something the company is still building, and the figures from the quarter that ended in September suggest it has started to work. So what is AT&T building, and how far along is it.",
-    "tag": "good",
-    "title": "What Is AT&T Stock's Biggest Opportunity Now?",
-    "why": "New projects that start working can help the business grow."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://247wallst.com/investing/2026/12/24/want-2000-a-month-in-passive-income-heres-how-much-att-stock-it-takes/",
-    "plain": "AT&T pays regular cash rewards to its owners called dividends, though it cut this payout in the past and still carries heavy debt.",
-    "source": "24/7 Wall St.",
-    "summary": "AT&T's fat dividend looks like a shortcut to a retirement paycheck, but it cut that payout once before and still carries heavy debt. Before you build around it, see what cheaper and pricier alternatives reveal about the real cost of steady income.",
-    "tag": "mixed",
-    "title": "Want $2,000 a Month In Passive Income? Here\u2019s How Much AT&T Stock It Takes",
-    "why": "Payouts reward owners, but heavy debt poses ongoing risks."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.trefis.com/stock/chtr/articles/638269/could-you-have-seen-charter-stock-s-run-coming/2026-12-24",
-    "plain": "Charter Communications stock rose significantly while AT&T and other competitors failed to keep pace during the same period.",
-    "source": "Trefis",
-    "summary": "Charter Communications stock rose about 52% between September 24 and December 23, 2026, while the S&P 500 lost about 4% over the same dates and none of Comcast, Verizon or AT&T kept pace. During those months, the cable company's news was mostly about cash, as it laid out plans to spend less on its network, cut costs and pay down debt. Part of that picture was public before the shares rose, and part of it is still unsettled today.",
-    "tag": "neutral",
-    "title": "Could You Have Seen Charter Stock's Run Coming?",
-    "why": "It describes another company's stock rise rather than AT&T's business."
+    "why": "It highlights growing competition in satellite phone services."
    }
   ],
-  "overview": "AT&T faces new competition in satellite phone service from Starlink, while analysts weigh its debt and building projects."
+  "overview": "AT&T is moving customers away from old copper phone lines to modern networks and joining other major carriers in a satellite partnership."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.461,
   "city": "Dallas",

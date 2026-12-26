@@ -102,6 +102,13 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/",
+   "source": "24/7 Wall St.",
+   "summary": "A no-steering-wheel robotaxi just reached its first private owner, and Elon Musk is teasing an efficiency number that sounds almost too good to be true. Rivian and Ford still beat Tesla this week, so what are bulls really betting on?",
+   "title": "\u2018Tesla FSD Is Mindblowing,\u2019 Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://finance.yahoo.com/markets/stocks/articles/why-ford-motor-f-outpaced-214505144.html",
    "source": "Zacks",
@@ -135,83 +142,76 @@
    "source": "Trefis",
    "summary": "If you own General Motors stock, or are weighing it after a rise of nearly 10% from December 16 to December 23, the rest of your money probably already moves with the market. GM either adds to those swings or softens them. So what does it do to your overall risk, and does it pay you for carrying it.",
    "title": "Is General Motors Stock Paying You Enough For The Swings?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.fool.com/investing/2026/12/24/can-ford-stock-reach-an-8-profit-margin-by-2029/",
-   "source": "Motley Fool",
-   "summary": "Stopping the losses in one division could fix most of this automaker\u2019s profitability problem, but that might not reward shareholders.",
-   "title": "Can Ford Stock Reach an 8% Profit Margin by 2029?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "eb361fde8cf9",
+  "digest": "5021fefd9513",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/",
+    "plain": "Ford and Rivian both performed better than Tesla over the past week.",
+    "source": "24/7 Wall St.",
+    "summary": "A no-steering-wheel robotaxi just reached its first private owner, and Elon Musk is teasing an efficiency number that sounds almost too good to be true. Rivian and Ford still beat Tesla this week, so what are bulls really betting on?",
+    "tag": "good",
+    "title": "\u2018Tesla FSD Is Mindblowing,\u2019 Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+    "why": "It shows stronger relative performance compared to a major rival."
+   },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/why-ford-motor-f-outpaced-214505144.html",
-    "plain": "Ford stock went up by a small amount at the end of the trading day.",
+    "plain": "Ford's share price increased by about one percent by the end of the trading day.",
     "source": "Zacks",
     "summary": "In the closing of the recent trading day, Ford Motor (F) stood at $12.75, denoting a +1.27% move from the preceding trading day.",
     "tag": "neutral",
     "title": "Why Ford Motor (F) Outpaced the Stock Market Today",
-    "why": "Daily stock price changes do not change the underlying business operations."
+    "why": "Daily stock price movements do not directly change business operations."
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/ford-f-stock-could-trade-210944244.html",
-    "plain": "Ford is working on electric vehicles, software, and energy projects while facing questions about future cash generation.",
+    "plain": "Ford is adjusting its electric vehicles, software, and energy plans as policy changes occur.",
     "source": "Simply Wall St.",
     "summary": "Ford Motor shares have delivered a 22.3% gain over the past three years, and recent policy moves plus product shifts mean the real question now is whether that price makes sense against the cash the business is expected to generate. With investors weighing everything from electric vehicle resets to software and energy ambitions, the focus turns to what the current US$12.59 share price implies about Ford Motor\u2019s future cash flows. That 22.3% three year return puts real weight on whether the...",
-    "tag": "mixed",
+    "tag": "neutral",
     "title": "Ford (F) Stock Could Trade At A Premium As Import Ban Nears",
-    "why": "New product investments bring potential growth alongside heavy spending."
+    "why": "Strategic adjustments and policy shifts have mixed business impacts."
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/ford-motor-f-gets-congressional-181031803.html",
-    "plain": "Congress passed a law blocking Chinese automakers from the United States until at least 2042.",
+    "plain": "Congress passed a law blocking Chinese automakers from the United States until at least 2042, helping Ford.",
     "source": "Simply Wall St.",
     "summary": "Ford Motor (F) just received a rare kind of help from Washington, as Congress passed a law blocking Chinese automakers from the US market until at least 2042, reshaping competitive expectations around the stock. Ford Motor\u2019s recent move higher, including a 7 day share price return of 10.15% and a 30 day share price return of 8.07%, suggests fresh momentum after a year to date share price return of 5.62% decline and a 1 year total shareholder return of 1.32% decline. Recent headlines around...",
     "tag": "good",
     "title": "Ford Motor (F) Gets Congressional Cover, Is The Valuation Case Strong Enough?",
-    "why": "It removes major foreign competition from the domestic car market."
+    "why": "It reduces direct competition from Chinese car companies in the home market."
    },
    {
     "date": "2026-12-24",
     "link": "https://247wallst.com/investing/2026/12/24/a-major-breakthrough-could-change-the-future-of-tesla-stock/",
-    "plain": "Tesla is dealing with driverless cabs and large chip spending.",
+    "plain": "Tesla is dealing with driverless cars and major spending decisions.",
     "source": "24/7 Wall St.",
     "summary": "A driverless Cybercab, a collapsed SpaceX deal, and a $100 billion chip bet are pulling Tesla in opposite directions. Our model weighs the autonomy payoff against the spending, and the verdict may surprise bulls and bears alike.",
     "tag": "neutral",
     "title": "A Major Breakthrough Could Change the Future of Tesla Stock",
-    "why": "This news is entirely about a competitor rather than Ford itself."
+    "why": "This is news about a competitor rather than Ford's direct business."
    },
    {
     "date": "2026-12-24",
     "link": "https://www.trefis.com/stock/gm/articles/638262/is-general-motors-stock-paying-you-enough-for-the-swings/2026-12-24",
-    "plain": "General Motors stock has seen recent price increases and market swings.",
+    "plain": "General Motors stock is seeing price swings that affect overall risk for holders.",
     "source": "Trefis",
     "summary": "If you own General Motors stock, or are weighing it after a rise of nearly 10% from December 16 to December 23, the rest of your money probably already moves with the market. GM either adds to those swings or softens them. So what does it do to your overall risk, and does it pay you for carrying it.",
     "tag": "neutral",
     "title": "Is General Motors Stock Paying You Enough For The Swings?",
-    "why": "This news discusses a different car company instead of Ford."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.fool.com/investing/2026/12/24/can-ford-stock-reach-an-8-profit-margin-by-2029/",
-    "plain": "Stopping money losses in one of Ford's divisions could help fix its overall profit problem.",
-    "source": "Motley Fool",
-    "summary": "Stopping the losses in one division could fix most of this automaker\u2019s profitability problem, but that might not reward shareholders.",
-    "tag": "good",
-    "title": "Can Ford Stock Reach an 8% Profit Margin by 2029?",
-    "why": "Ending losses in a struggling division helps improve overall company profits."
+    "why": "This news focuses on General Motors instead of Ford."
    }
   ],
-  "overview": "Recent news about Ford covers its stock price movements, new U.S. laws blocking foreign competitors, and ongoing efforts to fix money-losing business divisions."
+  "overview": "Recent news highlights Ford facing competition from electric vehicle makers, while benefiting from a new law that blocks Chinese automakers from the United States."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 1.883,
   "city": "Dearborn",

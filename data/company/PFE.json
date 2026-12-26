@@ -101,6 +101,20 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/billionaire-prem-watsa-added-672000-shares-of-2-dividend-stocks-that-could-generate-6-8-million-a-year-for-his-company/",
+   "source": "24/7 Wall St.",
+   "summary": "One stock is defending its payout through a patent cliff. The other is paying out while beer volumes shrink and earnings fall. Fairfax bought both, and the risks behind each yield deserve a closer look before you follow.",
+   "title": "Billionaire Prem Watsa Added 672,000 Shares of 2 Dividend Stocks That Could Generate $6.8 Million a Year for His Company"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/medicus-pharma-mdcx-stock-fair-031026780.html",
+   "source": "Simply Wall St.",
+   "summary": "Medicus Pharma is back in focus after its fair value estimate was trimmed from US$32.50 to US$27.50, a reduction of about 15% that resets expectations without changing the underlying risk assumptions. The shift lines up with a more mixed analyst tone, where some firms have cut price targets and moved to a Hold stance even as they continue to highlight the Pfizer partnered ADC program as a key asset. Read on to see what is driving this updated narrative and how to follow Medicus Pharma as the...",
+   "title": "Medicus Pharma (MDCX) Stock Fair Value Falls After Mixed Analyst Target Cuts"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://www.tikr.com/blog/a-300000-portfolio-in-pfizer-plains-all-american-and-kraft-heinz-pays-20337-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261224-h6jqrvq9",
    "source": "TIKR",
@@ -127,35 +141,41 @@
    "source": "24/7 Wall St.",
    "summary": "The same five high-yield stocks can leave you with very different paychecks depending on which account holds them. One tax quirk quietly drains thousands every year, and one of these picks carries a hidden catch even inside a Roth.",
    "title": "5 Dividend Stocks Yielding Over 5% That Roth IRA Investors Can Count On Next Year"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://247wallst.com/investing/etf/2026/12/23/vym-yields-about-2-4-this-invesco-etf-yields-about-4-8-pays-monthly-and-owns-only-the-sp-500s-calmest-dividend-stocks/",
-   "source": "24/7 Wall St.",
-   "summary": "A little-known ETF pays retirees every month and holds none of VYM's top names. But its calm, defensive portfolio carries a higher fee and a five-year performance gap that every income investor should see first.",
-   "title": "VYM Yields About 2.4%. This Invesco ETF Yields About 4.8%, Pays Monthly and Owns Only the S&P 500\u2019s Calmest Dividend Stocks"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-hold-pfizer-while-changing-141213859.html",
-   "source": "Simply Wall St.",
-   "summary": "You can own Pfizer outright or hold it through a fund that owns Pfizer alongside other businesses. Holding a single stock means living with its specific issues on their own, like Simply Wall St highlighting that profit margins are lower than last year and that the dividend is not well covered by earnings. An exchange traded fund spreads your Pfizer exposure across many holdings, so those company level swings matter less, and any big wins matter less too. The fresh news is a research deal...",
-   "title": "Which ETFs Hold Pfizer While Changing The Risks You Take?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "6c95b80d0989",
+  "digest": "6ba6fc10723b",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/billionaire-prem-watsa-added-672000-shares-of-2-dividend-stocks-that-could-generate-6-8-million-a-year-for-his-company/",
+    "plain": "An investor bought shares of a dividend stock that is defending its payouts through a patent cliff.",
+    "source": "24/7 Wall St.",
+    "summary": "One stock is defending its payout through a patent cliff. The other is paying out while beer volumes shrink and earnings fall. Fairfax bought both, and the risks behind each yield deserve a closer look before you follow.",
+    "tag": "mixed",
+    "title": "Billionaire Prem Watsa Added 672,000 Shares of 2 Dividend Stocks That Could Generate $6.8 Million a Year for His Company",
+    "why": "Patent expirations threaten future revenue while current payouts continue."
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/medicus-pharma-mdcx-stock-fair-031026780.html",
+    "plain": "Analysts highlighted a partnered drug program as a key asset for Medicus Pharma.",
+    "source": "Simply Wall St.",
+    "summary": "Medicus Pharma is back in focus after its fair value estimate was trimmed from US$32.50 to US$27.50, a reduction of about 15% that resets expectations without changing the underlying risk assumptions. The shift lines up with a more mixed analyst tone, where some firms have cut price targets and moved to a Hold stance even as they continue to highlight the Pfizer partnered ADC program as a key asset. Read on to see what is driving this updated narrative and how to follow Medicus Pharma as the...",
+    "tag": "good",
+    "title": "Medicus Pharma (MDCX) Stock Fair Value Falls After Mixed Analyst Target Cuts",
+    "why": "Partnerships highlight potential value in drug development programs."
+   },
    {
     "date": "2026-12-24",
     "link": "https://www.tikr.com/blog/a-300000-portfolio-in-pfizer-plains-all-american-and-kraft-heinz-pays-20337-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261224-h6jqrvq9",
-    "plain": "Pfizer paid out 89 percent of its free cash flow as dividends over the 12 months leading up to June 2026.",
+    "plain": "Pfizer used a large portion of its cash flow to pay dividends over a twelve month period.",
     "source": "TIKR",
     "summary": "Key TakeawaysA hypothetical $300,000 portfolio split evenly across Pfizer, Plains All American and Kraft Heinz pays about $19,700 a year in dividends at today\u2019s prices, or about $1,640 a month. Plains All American and Kraft Heinz cover their payouts comfortably, but Pfizer\u2019s dividends took 89% of its free cash flow over the 12 months to June 2026.",
-    "tag": "bad",
+    "tag": "mixed",
     "title": "A $300,000 Portfolio in Pfizer, Plains All American and Kraft Heinz Pays $19,730 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-    "why": "It uses up most of the available cash."
+    "why": "High cash usage for payouts leaves less money for other business needs."
    },
    {
     "date": "2026-12-24",
@@ -170,12 +190,12 @@
    {
     "date": "2026-12-24",
     "link": "https://247wallst.com/investing/2026/12/24/5-forever-income-dividend-stocks-yielding-over-4-that-keep-paying-retirees-every-quarter/",
-    "plain": "",
+    "plain": "A report noted that a pharmaceutical company's dividend payout relies on cost cuts before patent losses.",
     "source": "24/7 Wall St.",
     "summary": "Telecom, tobacco, pipelines, pharma and insurance all promise a quarterly check, but only some of them back it with real cash. One payout leans on cost cuts landing before a patent cliff hits. Which one should make retirees nervous?",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "5 \u201cForever Income\u201d Dividend Stocks Yielding Over 4% That Keep Paying Retirees Every Quarter",
-    "why": ""
+    "why": "Cost cuts and patent losses create financial uncertainty."
    },
    {
     "date": "2026-12-24",
@@ -186,31 +206,11 @@
     "tag": "neutral",
     "title": "5 Dividend Stocks Yielding Over 5% That Roth IRA Investors Can Count On Next Year",
     "why": ""
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://247wallst.com/investing/etf/2026/12/23/vym-yields-about-2-4-this-invesco-etf-yields-about-4-8-pays-monthly-and-owns-only-the-sp-500s-calmest-dividend-stocks/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "A little-known ETF pays retirees every month and holds none of VYM's top names. But its calm, defensive portfolio carries a higher fee and a five-year performance gap that every income investor should see first.",
-    "tag": "neutral",
-    "title": "VYM Yields About 2.4%. This Invesco ETF Yields About 4.8%, Pays Monthly and Owns Only the S&P 500\u2019s Calmest Dividend Stocks",
-    "why": ""
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-hold-pfizer-while-changing-141213859.html",
-    "plain": "Profit margins are lower than last year and earnings do not fully cover the company's dividend payments.",
-    "source": "Simply Wall St.",
-    "summary": "You can own Pfizer outright or hold it through a fund that owns Pfizer alongside other businesses. Holding a single stock means living with its specific issues on their own, like Simply Wall St highlighting that profit margins are lower than last year and that the dividend is not well covered by earnings. An exchange traded fund spreads your Pfizer exposure across many holdings, so those company level swings matter less, and any big wins matter less too. The fresh news is a research deal...",
-    "tag": "bad",
-    "title": "Which ETFs Hold Pfizer While Changing The Risks You Take?",
-    "why": "Lower earnings and tight dividend coverage strain finances."
    }
   ],
-  "overview": "Recent news focuses on Pfizer paying a dividend that uses up a large portion of its cash, raising questions about how well the payments are covered."
+  "overview": "Recent news focuses on Pfizer's dividend payments, cash flow usage, and its partnered drug programs."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 0.312,
   "city": "New York",

@@ -103,6 +103,34 @@
  },
  "news": [
   {
+   "date": "2026-12-26",
+   "link": "https://finance.yahoo.com/economy/policy/articles/bernie-sanders-renews-push-10-003005874.html",
+   "source": "Benzinga",
+   "summary": "Quick Read Sen. Bernie Sanders is calling for a 10% cap on credit card interest rates, arguing that high borrowing costs are making it harder for Americans to manage debt. The proposal would limit what credit card issuers can charge,...",
+   "title": "Bernie Sanders Renews Push for 10% Credit Card Rate Cap: \u2018Would Save Americans $100 Billion a Year\u2019"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/grupo-financiero-galicia-ggal-stock-150755718.html",
+   "source": "Simply Wall St.",
+   "summary": "Grupo Financiero Galicia is back in focus after fresh price target revisions that reflect a recalibration of analyst expectations. Recent cuts from earlier levels such as US$85 to closer to the US$35 to US$45 range sit alongside mixed ratings, with some analysts still highlighting potential upside while others highlight execution and earnings risks. As you read on, you will see how these shifting targets feed into the evolving narrative around the stock and what to watch next. Analyst Price...",
+   "title": "Grupo Financiero Galicia (GGAL) Stock Gets Fair Value Trim After Analyst Target Cuts"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/hp-stock-is-up-7-straight-days-and-23-above-analysts-average-target-time-to-take-profits/",
+   "source": "24/7 Wall St.",
+   "summary": "HP has rallied for a week with no news to explain it, while Wall Street keeps saying sell. AI PCs are booming, yet memory costs are crushing margins, and a new CEO arrives in January. Which story is the market betting on?",
+   "title": "HP Stock Is Up 7 Straight Days and 23% Above Analysts\u2019 Average Target. Time to Take Profits?"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-chase-jpm-opens-kinexys-110632372.html",
+   "source": "Simply Wall St.",
+   "summary": "JPMorgan Chase (NYSE:JPM) is extending its Kinexys blockchain platform to banks in Japan for cross-border transfers. The rollout lets participating Japanese banks offer 24/7 blockchain-based payment services to their corporate clients. Kinexys expansion into Japan broadens JPMorgan's blockchain infrastructure reach beyond its direct customer base. The Kinexys move into Japanese banks matters, but investors also need to weigh JPMorgan's wider business strengths and risks. Ask Charlie whether...",
+   "title": "JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan"
+  },
+  {
    "date": "2026-12-25",
    "link": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-just-entered-bear-021652793.html",
    "source": "Insider Monkey",
@@ -111,108 +139,80 @@
   },
   {
    "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Former CFTC Chairman J. Christopher Giancarlo breaks down to Yahoo Finance Executive Editor Brian Sozzi why the Binance hack doesn't scare him, how the Jensen Huang saga will become a political football for both parties, and why lawmakers trading stocks is \"outrageous.\"",
-   "title": "Former CFTC Chair: Nothing you do with money is private anymore"
-  },
-  {
-   "date": "2026-12-24",
    "link": "https://www.marketbeat.com/articles/capital-ones-discover-deal-is-paying-off-so-why-is-the-stock-struggling/?utm_source=yahoofinance&utm_medium=yahoofinance",
    "source": "MarketBeat",
    "summary": "Capital One's card charge-offs rose in November on Discover integration costs, hitting a 52-week stock low, but analysts still see nearly 50% upside with a Moderate Buy rating.",
    "title": "Capital One\u2019s Discover Deal Is Paying Off, So Why Is the Stock Struggling?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-leads-2026-m-boom-142900724.html",
-   "source": "Zacks",
-   "summary": "GS' $1.9T in advised M&A deals so far in 2026 and rising advisory fees set up the question of whether momentum can continue in 2027.",
-   "title": "Goldman Leads 2026 M&A Boom: Will Advisory Fees Grow in 2027?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bacs-cybersecurity-costs-rise-200m-142700479.html",
-   "source": "Zacks",
-   "summary": "Bank of America's $200M rise in quarterly cybersecurity spending could strain operating margins in 2027, even as revenue growth offers some cushion.",
-   "title": "BAC's Cybersecurity Costs Rise $200M: Will Profitability Suffer?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://247wallst.com/investing/etf/2026/12/24/what-holders-of-this-enhanced-dividend-income-etf-should-watch-before-counting-on-the-next-monthly-check/",
-   "source": "24/7 Wall St.",
-   "summary": "DIVO's headline yield looks generous, but a one-time payout is flattering the number while safe Treasuries close in. Two signals, one in rates and one in the fund's option book, will reveal how secure your monthly check really is.",
-   "title": "What Holders of This Enhanced Dividend Income ETF Should Watch Before Counting on the Next Monthly Check"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "f14dfcf60ebf",
+  "digest": "a7d3b1f8d21f",
   "items": [
+   {
+    "date": "2026-12-26",
+    "link": "https://finance.yahoo.com/economy/policy/articles/bernie-sanders-renews-push-10-003005874.html",
+    "plain": "",
+    "source": "Benzinga",
+    "summary": "Quick Read Sen. Bernie Sanders is calling for a 10% cap on credit card interest rates, arguing that high borrowing costs are making it harder for Americans to manage debt. The proposal would limit what credit card issuers can charge,...",
+    "tag": "neutral",
+    "title": "Bernie Sanders Renews Push for 10% Credit Card Rate Cap: \u2018Would Save Americans $100 Billion a Year\u2019",
+    "why": ""
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/grupo-financiero-galicia-ggal-stock-150755718.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "Grupo Financiero Galicia is back in focus after fresh price target revisions that reflect a recalibration of analyst expectations. Recent cuts from earlier levels such as US$85 to closer to the US$35 to US$45 range sit alongside mixed ratings, with some analysts still highlighting potential upside while others highlight execution and earnings risks. As you read on, you will see how these shifting targets feed into the evolving narrative around the stock and what to watch next. Analyst Price...",
+    "tag": "bad",
+    "title": "Grupo Financiero Galicia (GGAL) Stock Gets Fair Value Trim After Analyst Target Cuts",
+    "why": ""
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/hp-stock-is-up-7-straight-days-and-23-above-analysts-average-target-time-to-take-profits/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "HP has rallied for a week with no news to explain it, while Wall Street keeps saying sell. AI PCs are booming, yet memory costs are crushing margins, and a new CEO arrives in January. Which story is the market betting on?",
+    "tag": "neutral",
+    "title": "HP Stock Is Up 7 Straight Days and 23% Above Analysts\u2019 Average Target. Time to Take Profits?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-chase-jpm-opens-kinexys-110632372.html",
+    "plain": "JPMorgan Chase is letting banks in Japan use its Kinexys blockchain system for sending money across borders at any time.",
+    "source": "Simply Wall St.",
+    "summary": "JPMorgan Chase (NYSE:JPM) is extending its Kinexys blockchain platform to banks in Japan for cross-border transfers. The rollout lets participating Japanese banks offer 24/7 blockchain-based payment services to their corporate clients. Kinexys expansion into Japan broadens JPMorgan's blockchain infrastructure reach beyond its direct customer base. The Kinexys move into Japanese banks matters, but investors also need to weigh JPMorgan's wider business strengths and risks. Ask Charlie whether...",
+    "tag": "good",
+    "title": "JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan",
+    "why": "It expands the bank's technology reach to new global partners."
+   },
    {
     "date": "2026-12-25",
     "link": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-just-entered-bear-021652793.html",
-    "plain": "Bank stocks fell a lot from their August high, entering a bear market after interest rates went up.",
+    "plain": "",
     "source": "Insider Monkey",
     "summary": "Bank stocks have had a tough few months, pushing the whole sector now into a bear market. According to investment manager Potomac, the benchmark index designed to track the performance of the leading publicly traded banks and thrifts has fallen 24.6% from its August high. The Fed\u2019s decision to raise interest rates by 25 basis [\u2026]",
-    "tag": "bad",
-    "title": "Bank Stocks Just Entered a Bear Market\u2014Here\u2019s Why Hedge Funds Are Betting on These 5 Stocks",
-    "why": "Falling stock indexes show a tougher environment for banks."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html",
-    "plain": "A former official discussed financial privacy, hacking, and lawmakers trading stocks.",
-    "source": "Yahoo Finance Video",
-    "summary": "Former CFTC Chairman J. Christopher Giancarlo breaks down to Yahoo Finance Executive Editor Brian Sozzi why the Binance hack doesn't scare him, how the Jensen Huang saga will become a political football for both parties, and why lawmakers trading stocks is \"outrageous.\"",
     "tag": "neutral",
-    "title": "Former CFTC Chair: Nothing you do with money is private anymore",
-    "why": "This is a general discussion about rules and security, not specific to the company."
+    "title": "Bank Stocks Just Entered a Bear Market\u2014Here\u2019s Why Hedge Funds Are Betting on These 5 Stocks",
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://www.marketbeat.com/articles/capital-ones-discover-deal-is-paying-off-so-why-is-the-stock-struggling/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "Capital One saw rising card loan losses due to integration costs for Discover.",
+    "plain": "",
     "source": "MarketBeat",
     "summary": "Capital One's card charge-offs rose in November on Discover integration costs, hitting a 52-week stock low, but analysts still see nearly 50% upside with a Moderate Buy rating.",
     "tag": "neutral",
     "title": "Capital One\u2019s Discover Deal Is Paying Off, So Why Is the Stock Struggling?",
-    "why": "This is news about a competitor, not JPMorgan Chase."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-leads-2026-m-boom-142900724.html",
-    "plain": "Goldman Sachs handled massive merger and acquisition deals, leading to rising advisory fees.",
-    "source": "Zacks",
-    "summary": "GS' $1.9T in advised M&A deals so far in 2026 and rising advisory fees set up the question of whether momentum can continue in 2027.",
-    "tag": "neutral",
-    "title": "Goldman Leads 2026 M&A Boom: Will Advisory Fees Grow in 2027?",
-    "why": "This describes a rival bank's dealmaking performance."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bacs-cybersecurity-costs-rise-200m-142700479.html",
-    "plain": "Bank of America faces higher cybersecurity spending which could strain its profit margins.",
-    "source": "Zacks",
-    "summary": "Bank of America's $200M rise in quarterly cybersecurity spending could strain operating margins in 2027, even as revenue growth offers some cushion.",
-    "tag": "neutral",
-    "title": "BAC's Cybersecurity Costs Rise $200M: Will Profitability Suffer?",
-    "why": "This is about another bank's rising technology costs."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://247wallst.com/investing/etf/2026/12/24/what-holders-of-this-enhanced-dividend-income-etf-should-watch-before-counting-on-the-next-monthly-check/",
-    "plain": "An investment fund's dividend payouts were examined to see how secure future payments are.",
-    "source": "24/7 Wall St.",
-    "summary": "DIVO's headline yield looks generous, but a one-time payout is flattering the number while safe Treasuries close in. Two signals, one in rates and one in the fund's option book, will reveal how secure your monthly check really is.",
-    "tag": "neutral",
-    "title": "What Holders of This Enhanced Dividend Income ETF Should Watch Before Counting on the Next Monthly Check",
-    "why": "This covers a specific investment fund rather than banking business."
+    "why": ""
    }
   ],
-  "overview": "Recent news focuses on broader banking sector struggles, regulatory discussions, and updates on competitors rather than direct news about JPMorgan Chase."
+  "overview": "Recent news shows JPMorgan expanding its blockchain payment technology to banks in Japan, while the broader banking sector faces a market downturn."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 1.026,
   "city": "New York",

@@ -20,6 +20,27 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "link": "https://247wallst.com/investing/2026/12/25/cathie-wood-bought-archer-aviation-four-sessions-in-a-row-heres-what-it-means-for-a-65-year-old-with-100000-in-achr/",
+   "source": "24/7 Wall St.",
+   "summary": "ARK keeps piling into a stock that has lost more than half its value, and a retiree holding the same shares faces a very different set of risks. Why the same chart can demand opposite moves from two investors.",
+   "title": "Cathie Wood Bought Archer Aviation Four Sessions in a Row. Here\u2019s What It Means for a 65-Year-Old With $100,000 in ACHR"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-boeing-company-130006057.html",
+   "source": "Zacks",
+   "summary": "Boeing (BA) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
+   "title": "Investors Heavily Search The Boeing Company (BA): Here is What You Need to Know"
+  },
+  {
+   "date": "2026-12-25",
+   "link": "https://stocktwits.com/news-articles/markets/equity/boeing-rtx-rake-up-multi-million-dollar-contracts-but-ondas-is-the-standout-pick-this-week/cNdNCDPRaJ6",
+   "source": "Stocktwits",
+   "summary": "Defense firms continued to secure long-term contracts even as a key act hit a roadblock in the U.S. Senate.",
+   "title": "Boeing, RTX Rake Up Multi-Million-Dollar Contracts \u2014 But Ondas Is The Standout Pick This Week"
+  },
+  {
    "date": "2026-12-24",
    "link": "https://247wallst.com/investing/2026/12/24/boeing-stock-is-down-26-in-2026-despite-another-dreamliner-win/",
    "source": "24/7 Wall St.",
@@ -39,97 +60,76 @@
    "source": "Trefis",
    "summary": "If you own Boeing stock, you have watched it lose about 26% over the past year while the S&P 500 gained more than 8%. On its October 27, 2026 earnings call, Boeing told investors that the range of outcomes for the business is narrowing. Yet one problem keeps coming up in management's own words, and it sits in Boeing's largest business. What is still going wrong.",
    "title": "Boeing Stock: What Could Still Go Wrong?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.trefis.com/stock/ba/articles/638344/why-boeing-s-7-7-billion-profit-isn-t-turning-into-cash/2026-12-24",
-   "source": "Trefis",
-   "summary": "If you own Boeing and are waiting for the stock to recover, the number to watch is the cash the company brings in, not the profit it reports. Over the four quarters to the end of September 2026, Boeing reported about $7.7 billion of profit. Yet its free cash flow, the cash left after running the business and paying for factories and equipment, was only about $16 million. The profit came from selling a business, and the shares, which closed at $161.19 on Wednesday, Dec 23, are still about 36% bel",
-   "title": "Why Boeing's $7.7 Billion Profit Isn't Turning Into Cash"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.fool.com/investing/2026/12/24/predict-defense-stocks-lockheed-martin-rtx-boeing-set-soar-2027/",
-   "source": "Motley Fool",
-   "summary": "The government is taking a new approach to contracts with defense companies, and that's helping reduce previous risks that threatened them.",
-   "title": "Prediction: Defense Stocks Like Lockheed Martin, RTX, and Boeing Are Set to Soar in 2027"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ch-53k-sustainment-demand-support-140200281.html",
-   "source": "Zacks",
-   "summary": "LMT's latest CH-53K support order highlights how fleet sustainment could extend Sikorsky's growth beyond helicopter deliveries.",
-   "title": "Can CH-53K Sustainment Demand Support Lockheed Martin's Growth?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "56dc2e74d7ec",
+  "digest": "f11a2b686109",
   "items": [
+   {
+    "date": "2026-12-25",
+    "link": "https://247wallst.com/investing/2026/12/25/cathie-wood-bought-archer-aviation-four-sessions-in-a-row-heres-what-it-means-for-a-65-year-old-with-100000-in-achr/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "ARK keeps piling into a stock that has lost more than half its value, and a retiree holding the same shares faces a very different set of risks. Why the same chart can demand opposite moves from two investors.",
+    "tag": "neutral",
+    "title": "Cathie Wood Bought Archer Aviation Four Sessions in a Row. Here\u2019s What It Means for a 65-Year-Old With $100,000 in ACHR",
+    "why": ""
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-boeing-company-130006057.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Boeing (BA) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
+    "tag": "neutral",
+    "title": "Investors Heavily Search The Boeing Company (BA): Here is What You Need to Know",
+    "why": ""
+   },
+   {
+    "date": "2026-12-25",
+    "link": "https://stocktwits.com/news-articles/markets/equity/boeing-rtx-rake-up-multi-million-dollar-contracts-but-ondas-is-the-standout-pick-this-week/cNdNCDPRaJ6",
+    "plain": "Boeing and another defense firm won multiple million dollar contracts despite a Senate roadblock.",
+    "source": "Stocktwits",
+    "summary": "Defense firms continued to secure long-term contracts even as a key act hit a roadblock in the U.S. Senate.",
+    "tag": "good",
+    "title": "Boeing, RTX Rake Up Multi-Million-Dollar Contracts \u2014 But Ondas Is The Standout Pick This Week",
+    "why": "New contracts bring in steady business revenue."
+   },
    {
     "date": "2026-12-24",
     "link": "https://247wallst.com/investing/2026/12/24/boeing-stock-is-down-26-in-2026-despite-another-dreamliner-win/",
-    "plain": "Boeing secured a new order for its Dreamliner airplane, but engine fix delays and selloffs hurt its business during the year.",
+    "plain": "Boeing received another Dreamliner order, though the stock fell over the year due to selloffs and engine issues.",
     "source": "24/7 Wall St.",
     "summary": "Orders keep pouring in and Wall Street still sees a bargain, yet two brutal selloffs and a stalled engine fix have shaken Boeing's year. Why are analysts cutting earnings faster than they cut targets, and what must go right in 2027?",
     "tag": "mixed",
     "title": "Boeing Stock Is Down 26% in 2026 Despite Another Dreamliner Win",
-    "why": "New plane orders help, but delayed engine fixes hurt manufacturing."
+    "why": "New plane orders help, but engine fix delays hurt operations."
    },
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sees-opportunity-beaten-173802306.html",
-    "plain": "An investor sees a growth opportunity in an air taxi company whose biggest growth may go beyond flying taxis.",
+    "plain": "",
     "source": "GuruFocus.com",
     "summary": "Archer's biggest growth opportunity may extend beyond flying taxis.",
     "tag": "neutral",
     "title": "Cathie Wood Sees Opportunity in Beaten-Down Air Taxi Stock",
-    "why": "This talks about an air taxi company, not Boeing."
+    "why": ""
    },
    {
     "date": "2026-12-24",
     "link": "https://www.trefis.com/stock/ba/articles/638252/boeing-stock-what-could-still-go-wrong/2026-12-24",
-    "plain": "Management reports that the range of business outcomes is narrowing, but a persistent problem remains in its largest division.",
+    "plain": "Boeing stock lost value over the past year while management noted ongoing problems in its largest business.",
     "source": "Trefis",
     "summary": "If you own Boeing stock, you have watched it lose about 26% over the past year while the S&P 500 gained more than 8%. On its October 27, 2026 earnings call, Boeing told investors that the range of outcomes for the business is narrowing. Yet one problem keeps coming up in management's own words, and it sits in Boeing's largest business. What is still going wrong.",
     "tag": "bad",
     "title": "Boeing Stock: What Could Still Go Wrong?",
-    "why": "Unsolved problems in the largest division hurt operations."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.trefis.com/stock/ba/articles/638344/why-boeing-s-7-7-billion-profit-isn-t-turning-into-cash/2026-12-24",
-    "plain": "Boeing reported billions in profit, but free cash flow, which is the money left after running the business, stayed very low.",
-    "source": "Trefis",
-    "summary": "If you own Boeing and are waiting for the stock to recover, the number to watch is the cash the company brings in, not the profit it reports. Over the four quarters to the end of September 2026, Boeing reported about $7.7 billion of profit. Yet its free cash flow, the cash left after running the business and paying for factories and equipment, was only about $16 million. The profit came from selling a business, and the shares, which closed at $161.19 on Wednesday, Dec 23, are still about 36% bel",
-    "tag": "bad",
-    "title": "Why Boeing's $7.7 Billion Profit Isn't Turning Into Cash",
-    "why": "Low cash left over means less money to run the business."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.fool.com/investing/2026/12/24/predict-defense-stocks-lockheed-martin-rtx-boeing-set-soar-2027/",
-    "plain": "The government is changing how it handles defense contracts, which helps lower past risks for defense companies including Boeing.",
-    "source": "Motley Fool",
-    "summary": "The government is taking a new approach to contracts with defense companies, and that's helping reduce previous risks that threatened them.",
-    "tag": "good",
-    "title": "Prediction: Defense Stocks Like Lockheed Martin, RTX, and Boeing Are Set to Soar in 2027",
-    "why": "New contract approaches reduce risks for defense work."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ch-53k-sustainment-demand-support-140200281.html",
-    "plain": "A support order for helicopters helps highlight fleet sustainment growth for another company.",
-    "source": "Zacks",
-    "summary": "LMT's latest CH-53K support order highlights how fleet sustainment could extend Sikorsky's growth beyond helicopter deliveries.",
-    "tag": "neutral",
-    "title": "Can CH-53K Sustainment Demand Support Lockheed Martin's Growth?",
-    "why": "This news focuses on Lockheed Martin instead of Boeing."
+    "why": "Persistent problems in the main business slow down growth."
    }
   ],
-  "overview": "Boeing is getting new airplane orders and reporting profit, but a stalled engine fix and very low cash left over are creating ongoing problems."
+  "overview": "Boeing secured new defense contracts and airplane orders, but faced falling annual stock value and engine fix delays."
  },
- "news_fetched": "2026-12-25",
+ "news_fetched": "2026-12-26",
  "profile": {
   "beta": 1.315,
   "city": "Arlington",
