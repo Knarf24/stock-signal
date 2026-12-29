@@ -109,128 +109,128 @@
  },
  "news": [
   {
-   "date": "2026-12-25",
-   "link": "https://www.thestreet.com/retail/stores-open-closed-christmas-2026",
-   "source": "TheStreet",
-   "summary": "Shopping options are limited on Christmas Day, but drugstores, convenience stores, and a few grocery stores can help with last-minute needs.",
-   "title": "Most major retailers are closed on Christmas, but not these"
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/markets/article/disneys-healthcare-cuts-expose-a-growing-nightmare-for-american-workers-191527667.html",
+   "source": "Yahoo Finance",
+   "summary": "Disney and other big companies could be running a big risk on cutting back healthcare.",
+   "title": "Disney's healthcare cuts expose a growing nightmare for American workers"
   },
   {
-   "date": "2026-12-25",
-   "link": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97",
-   "source": "TIKR",
-   "summary": "Key TakeawaysMichael Burry has disclosed short positions in Costco, Apple and Coca-Cola, three of the widely owned stocks he calls the market\u2019s \u201cGenerals. \u201dCostco trades at 46x forward earnings, about 22% above its 10-year average, while analysts expect revenue growth of about 9% in fiscal 2027.",
-   "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.thestreet.com/retail/costco-adds-doordash-uber-eats-partners-reshapes-member-experience",
-   "source": "TheStreet",
-   "summary": "The warehouse club operated one way for decades, and now it has made a significant change.",
-   "title": "Costco gives members a whole new way to shop"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.trefis.com/stock/iusv/articles/638338/ishares-value-etf-iusv-over-10-years-what-100-000-became/2026-12-24",
+   "date": "2026-12-28",
+   "link": "https://www.trefis.com/stock/cost/articles/639248/is-it-too-late-to-buy-costco-stock/2026-12-28",
    "source": "Trefis",
-   "summary": "The iShares Core S&P U.S. Value ETF (IUSV) is a value fund, meant to own US companies priced cheaply against their profits and assets. Over the past decade, $100,000 in it became about $284,000 with every dividend reinvested. That beat safe Treasury bills easily, but an S&P 500 fund, which holds the largest US companies, did better, and owners sat through a sharp fall on the way.",
-   "title": "Value ETF IUSV Nearly Tripled $100,000 In 10 Years"
+   "summary": "Costco Wholesale shares have gained about 17% over the past three months, dividends included, while the S&P 500 slipped. They now sit only about 6% below their highest close of the past year, set in mid-November. If you have wanted to own Costco but not at any price, that run raises a fair worry: have you already missed the better moment to buy.",
+   "title": "Is It Too Late To Buy Costco Stock?"
   },
   {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-tree-stock-rises-30-132100924.html",
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/target-beauty-studio-lift-sales-160900630.html",
    "source": "Zacks",
-   "summary": "DLTR's shares gain nearly 30% in three months, fueled by improving sales and multi-price expansion. Can attractive valuation support further upside?",
-   "title": "Dollar Tree Stock Rises 30% in 3 Months: What's Next for Investors?"
+   "summary": "Target Beauty Studio is expanding the retailer's beauty appeal with new brands and personalized service. Can strong category momentum translate into lasting sales?",
+   "title": "Will Target Beauty Studio Lift Sales Across Its 600-Plus Stores?"
   },
   {
-   "date": "2026-12-24",
-   "link": "https://www.marketbeat.com/articles/3-stocks-that-deserve-a-spot-on-wall-streets-nice-list/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "source": "MarketBeat",
-   "summary": "Costco, JPMorgan Chase, and Caterpillar enter 2027 with strong earnings growth, solid backlogs, and member or client gains, positioning them as attractive investment candidates despite mixed 2026 share performance.",
-   "title": "3 Stocks That Deserve a Spot on Wall Street\u2019s Nice List"
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/technology/ai/articles/costcos-ai-powered-digital-push-153300601.html",
+   "source": "Zacks",
+   "summary": "Costco's AI-powered shopping tools are driving digital engagement and sales, but can this momentum overcome premium valuation and earnings estimate cuts?",
+   "title": "Can Costco's AI-Powered Digital Push Unlock Its Next Growth Phase?"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://247wallst.com/investing/2026/12/28/this-dividend-king-has-raised-its-payout-for-55-straight-years-but-its-latest-raise-was-less-than-2/",
+   "source": "24/7 Wall St.",
+   "summary": "Target's payout streak looks bulletproof, yet heavy spending, a cautious shopper, and one-time tariff refunds complicate the picture for income investors. Two rivals are raising their payouts faster, so is reliability enough for retirees?",
+   "title": "This Dividend King Has Raised Its Payout for 55 Straight Years but Its Latest Raise Was Less Than 2%"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-sustain-double-digit-digital-121800273.html",
+   "source": "Zacks",
+   "summary": "Walmart's digital incremental margins top 12% in Q3 FY27. Can advertising growth and fulfillment efficiencies sustain double-digit profitability?",
+   "title": "Can Walmart Sustain Double-Digit Digital Incremental Margins in 2027?"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "b12813d00e77",
+  "by": "rules",
+  "digest": "a57ea2084db8",
   "items": [
    {
-    "date": "2026-12-25",
-    "link": "https://www.thestreet.com/retail/stores-open-closed-christmas-2026",
-    "plain": "Most major stores are closed on Christmas Day, but some drugstores, convenience stores, and grocery stores remain open.",
-    "source": "TheStreet",
-    "summary": "Shopping options are limited on Christmas Day, but drugstores, convenience stores, and a few grocery stores can help with last-minute needs.",
-    "tag": "neutral",
-    "title": "Most major retailers are closed on Christmas, but not these",
-    "why": "It does not mention Costco opening on Christmas."
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/markets/article/disneys-healthcare-cuts-expose-a-growing-nightmare-for-american-workers-191527667.html",
+    "plain": "",
+    "source": "Yahoo Finance",
+    "summary": "Disney and other big companies could be running a big risk on cutting back healthcare.",
+    "tag": "bad",
+    "title": "Disney's healthcare cuts expose a growing nightmare for American workers",
+    "why": ""
    },
    {
-    "date": "2026-12-25",
-    "link": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97",
-    "plain": "An investor named Michael Burry bet that the prices of Costco and other major stocks will fall because he thinks they cost too much.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysMichael Burry has disclosed short positions in Costco, Apple and Coca-Cola, three of the widely owned stocks he calls the market\u2019s \u201cGenerals. \u201dCostco trades at 46x forward earnings, about 22% above its 10-year average, while analysts expect revenue growth of about 9% in fiscal 2027.",
-    "tag": "neutral",
-    "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem",
-    "why": "An investor betting against the stock does not change store operations."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.thestreet.com/retail/costco-adds-doordash-uber-eats-partners-reshapes-member-experience",
-    "plain": "Costco changed the way it operates after running stores the same way for decades.",
-    "source": "TheStreet",
-    "summary": "The warehouse club operated one way for decades, and now it has made a significant change.",
-    "tag": "neutral",
-    "title": "Costco gives members a whole new way to shop",
-    "why": "The text does not explain how the new shopping method works."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.trefis.com/stock/iusv/articles/638338/ishares-value-etf-iusv-over-10-years-what-100-000-became/2026-12-24",
-    "plain": "A value investment fund grew significantly over the past ten years, beating safe Treasury bills.",
+    "date": "2026-12-28",
+    "link": "https://www.trefis.com/stock/cost/articles/639248/is-it-too-late-to-buy-costco-stock/2026-12-28",
+    "plain": "",
     "source": "Trefis",
-    "summary": "The iShares Core S&P U.S. Value ETF (IUSV) is a value fund, meant to own US companies priced cheaply against their profits and assets. Over the past decade, $100,000 in it became about $284,000 with every dividend reinvested. That beat safe Treasury bills easily, but an S&P 500 fund, which holds the largest US companies, did better, and owners sat through a sharp fall on the way.",
+    "summary": "Costco Wholesale shares have gained about 17% over the past three months, dividends included, while the S&P 500 slipped. They now sit only about 6% below their highest close of the past year, set in mid-November. If you have wanted to own Costco but not at any price, that run raises a fair worry: have you already missed the better moment to buy.",
     "tag": "neutral",
-    "title": "Value ETF IUSV Nearly Tripled $100,000 In 10 Years",
-    "why": "This is about a general fund, not Costco's business operations."
+    "title": "Is It Too Late To Buy Costco Stock?",
+    "why": ""
    },
    {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-tree-stock-rises-30-132100924.html",
-    "plain": "Dollar Tree stock rose thirty percent over three months due to better sales.",
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/target-beauty-studio-lift-sales-160900630.html",
+    "plain": "",
     "source": "Zacks",
-    "summary": "DLTR's shares gain nearly 30% in three months, fueled by improving sales and multi-price expansion. Can attractive valuation support further upside?",
-    "tag": "neutral",
-    "title": "Dollar Tree Stock Rises 30% in 3 Months: What's Next for Investors?",
-    "why": "This news is about Dollar Tree, not Costco."
+    "summary": "Target Beauty Studio is expanding the retailer's beauty appeal with new brands and personalized service. Can strong category momentum translate into lasting sales?",
+    "tag": "good",
+    "title": "Will Target Beauty Studio Lift Sales Across Its 600-Plus Stores?",
+    "why": ""
    },
    {
-    "date": "2026-12-24",
-    "link": "https://www.marketbeat.com/articles/3-stocks-that-deserve-a-spot-on-wall-streets-nice-list/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "Costco enters the new year with strong earnings growth and member gains.",
-    "source": "MarketBeat",
-    "summary": "Costco, JPMorgan Chase, and Caterpillar enter 2027 with strong earnings growth, solid backlogs, and member or client gains, positioning them as attractive investment candidates despite mixed 2026 share performance.",
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/technology/ai/articles/costcos-ai-powered-digital-push-153300601.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Costco's AI-powered shopping tools are driving digital engagement and sales, but can this momentum overcome premium valuation and earnings estimate cuts?",
+    "tag": "mixed",
+    "title": "Can Costco's AI-Powered Digital Push Unlock Its Next Growth Phase?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://247wallst.com/investing/2026/12/28/this-dividend-king-has-raised-its-payout-for-55-straight-years-but-its-latest-raise-was-less-than-2/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Target's payout streak looks bulletproof, yet heavy spending, a cautious shopper, and one-time tariff refunds complicate the picture for income investors. Two rivals are raising their payouts faster, so is reliability enough for retirees?",
+    "tag": "mixed",
+    "title": "This Dividend King Has Raised Its Payout for 55 Straight Years but Its Latest Raise Was Less Than 2%",
+    "why": ""
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-sustain-double-digit-digital-121800273.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Walmart's digital incremental margins top 12% in Q3 FY27. Can advertising growth and fulfillment efficiencies sustain double-digit profitability?",
     "tag": "good",
-    "title": "3 Stocks That Deserve a Spot on Wall Street\u2019s Nice List",
-    "why": "Growing members and earnings helps the business make more money."
+    "title": "Can Walmart Sustain Double-Digit Digital Incremental Margins in 2027?",
+    "why": ""
    }
   ],
-  "overview": "Recent news highlights Costco entering the new year with strong earnings growth and member gains, alongside debates over its high stock price valuation."
+  "overview": null
  },
- "news_fetched": "2026-12-26",
+ "news_fetched": "2026-12-29",
  "profile": {
   "beta": 0.823,
   "city": "Issaquah",
   "country": "United States",
   "employees": 355000.0,
-  "forward_pe": 41.96449,
+  "forward_pe": 42.015152,
   "high_52w": 1123.67,
   "industry": "Discount Stores",
   "long_name": "Costco Wholesale Corporation",
   "low_52w": 852.5,
-  "market_cap": 466765152256.0,
-  "pe": 47.984035,
+  "market_cap": 467328696320.0,
+  "pe": 48.04197,
   "profit_margin": 0.03125,
   "quote_type": "EQUITY",
   "revenue": 311614013440.0,

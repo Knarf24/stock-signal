@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-25",
-   "link": "https://www.fool.com/investing/2026/12/25/not-eli-lilly-not-novo-nordisk-this-could-be-the-biggest-winner-of-the-next-wave-of-obesity-drugs/",
+   "date": "2026-12-29",
+   "link": "https://www.thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai",
+   "source": "TheStreet",
+   "summary": "Cramer defers to Josh Brown on IBM, who says Big Blue is a quantum, cybersecurity, and AI implementation play.",
+   "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://www.fool.com/investing/2026/12/28/the-obesity-drug-race-just-got-reset-heres-where-lilly-novo-viking-and-pfizer-stand-heading-into-2027/",
    "source": "Motley Fool",
-   "summary": "This small biotech has a weight-loss candidate that could disrupt the market.",
-   "title": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs"
+   "summary": "After winning the most recent round of the fight for the anti-obesity drugs market, Eli Lilly is getting ready to win the next round in 2027.",
+   "title": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027"
   },
   {
-   "date": "2026-12-25",
-   "link": "https://247wallst.com/investing/2026/12/25/this-1-stock-hasnt-had-a-down-year-since-2008/",
+   "date": "2026-12-28",
+   "link": "https://www.trefis.com/stock/abbv/articles/638980/your-abbvie-shares-face-a-slow-drug-price-risk/2026-12-28",
+   "source": "Trefis",
+   "summary": "Most people who own AbbVie think of it as a drug company that has already come through its hardest stretch. Sales of its old best-seller Humira fell by about half in 2025, yet AbbVie's total sales still grew about 11% over the twelve months to September 2026. The risk that matters now is slower and easier to miss. A federal price program is reaching AbbVie's drugs one at a time, and the stock sits near its high at a price that appears to count on years of growth.",
+   "title": "Your AbbVie Shares Face A Slow Drug Price Risk"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://247wallst.com/investing/2026/12/28/hims-hers-is-down-81-from-its-high-and-27-of-the-float-is-betting-on-more-pain/",
    "source": "24/7 Wall St.",
-   "summary": "A humble uniform rental giant has outlasted recessions, a pandemic, and a bear market without a losing year. Now a pricey valuation and a federal lawsuit threaten the run, and the clock ticks down to Dec. 31.",
-   "title": "This 1 Stock Hasn\u2019t Had a Down Year Since 2008"
+   "summary": "Revenue is surging, yet three guidance cuts, a first-ever subscriber drop and a growing pile of short bets have Wall Street divided. Can Lilly and Novo drugs rescue the margins before the next earnings report lands?",
+   "title": "Hims & Hers Is Down 81% From Its High, and 27% of the Float Is Betting on More Pain"
   },
   {
-   "date": "2026-12-25",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html",
-   "source": "Insider Monkey",
-   "summary": "Wall Street anticipates further gains in US equities in 2027. However, Goldman Sachs Research predicts that earnings will contribute more than rising share prices to drive performance, with earnings growth slowing to a still respectable 11% from over 30% in 2026. Slowing data centre expenditure will also contribute to a slowdown in earnings growth, according [\u2026]",
-   "title": "5 Stocks That Will Make You Rich Over the Next 5 Years"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/healthcare/articles/hims-stock-needs-rebound-2027-221918015.html",
-   "source": "TipRanks",
-   "summary": "For Hims & Hers Health (HIMS) stock to rebound in 2027, I think the telehealth provider needs to turn rising sales per subscriber into higher profits. According to Hims\u2019 Q3 results, monthly revenue per average subscriber climbed from $81 to $105 year-over-year, yet the company swung to a loss. What makes me cautiously Bullish on HIMS is that the same expansion into weight-loss care that squeezed margins could probably help Hims retain customers. With more treatments to choose from, patients can",
-   "title": "What HIMS Stock Needs to Rebound in 2027"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-surpasses-market-214506871.html",
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/healthcare/articles/abbvs-recent-move-help-establish-150100840.html",
    "source": "Zacks",
-   "summary": "Eli Lilly (LLY) concluded the recent trading session at $1, signifying a +1.55% move from its prior day's close.",
-   "title": "Eli Lilly (LLY) Surpasses Market Returns: Some Facts Worth Knowing"
+   "summary": "AbbVie's Raynovent deal adds late-stage obesity candidates, but can less frequent dosing help it compete with established leaders?",
+   "title": "Can ABBV's Recent Move Help Establish a Foothold in the Obesity Space?"
   },
   {
-   "date": "2026-12-24",
-   "link": "https://247wallst.com/investing/2026/12/24/healthcare-stocks-are-beating-tech-in-2026-after-trailing-by-43-points-in-june/",
-   "source": "24/7 Wall St.",
-   "summary": "A sector left for dead in June now sits ahead of tech by a margin thinner than a single trading day. With a week of trading left, one stock's move could flip the leaderboard again, and the reasons might surprise you.",
-   "title": "Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June"
+   "date": "2026-12-28",
+   "link": "https://www.kiplinger.com/investing/my-annual-top-stock-picks-2027",
+   "source": "Kiplinger",
+   "summary": "James Glassman's annual stock picks for Kiplinger have had an annual return of 12.3% over the last 20 years. Here's what he recommends for 2027.",
+   "title": "My Annual Top 10 Stock Picks: 2027"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "2675c01e60c2",
+  "digest": "91b5a72113bd",
   "items": [
    {
-    "date": "2026-12-25",
-    "link": "https://www.fool.com/investing/2026/12/25/not-eli-lilly-not-novo-nordisk-this-could-be-the-biggest-winner-of-the-next-wave-of-obesity-drugs/",
-    "plain": "A small biotech company is developing a weight-loss drug that might disrupt the market dominated by Eli Lilly.",
+    "date": "2026-12-29",
+    "link": "https://www.thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "Cramer defers to Josh Brown on IBM, who says Big Blue is a quantum, cybersecurity, and AI implementation play.",
+    "tag": "neutral",
+    "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
+    "why": ""
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://www.fool.com/investing/2026/12/28/the-obesity-drug-race-just-got-reset-heres-where-lilly-novo-viking-and-pfizer-stand-heading-into-2027/",
+    "plain": "Eli Lilly won recent anti-obesity drug market rounds and is preparing to win the next round in 2027.",
     "source": "Motley Fool",
-    "summary": "This small biotech has a weight-loss candidate that could disrupt the market.",
-    "tag": "bad",
-    "title": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs",
-    "why": "New competition could take market share away from Eli Lilly."
-   },
-   {
-    "date": "2026-12-25",
-    "link": "https://247wallst.com/investing/2026/12/25/this-1-stock-hasnt-had-a-down-year-since-2008/",
-    "plain": "A uniform rental company faces legal and valuation challenges, unrelated to Eli Lilly.",
-    "source": "24/7 Wall St.",
-    "summary": "A humble uniform rental giant has outlasted recessions, a pandemic, and a bear market without a losing year. Now a pricey valuation and a federal lawsuit threaten the run, and the clock ticks down to Dec. 31.",
-    "tag": "neutral",
-    "title": "This 1 Stock Hasn\u2019t Had a Down Year Since 2008",
-    "why": "This news is about an entirely different company."
-   },
-   {
-    "date": "2026-12-25",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html",
-    "plain": "Analysts discuss general stock market gains and slowing profit growth for the future.",
-    "source": "Insider Monkey",
-    "summary": "Wall Street anticipates further gains in US equities in 2027. However, Goldman Sachs Research predicts that earnings will contribute more than rising share prices to drive performance, with earnings growth slowing to a still respectable 11% from over 30% in 2026. Slowing data centre expenditure will also contribute to a slowdown in earnings growth, according [\u2026]",
-    "tag": "neutral",
-    "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
-    "why": "It discusses general market trends rather than Eli Lilly."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/healthcare/articles/hims-stock-needs-rebound-2027-221918015.html",
-    "plain": "A telehealth provider named Hims and Hers expanded into weight-loss care, affecting its profits.",
-    "source": "TipRanks",
-    "summary": "For Hims & Hers Health (HIMS) stock to rebound in 2027, I think the telehealth provider needs to turn rising sales per subscriber into higher profits. According to Hims\u2019 Q3 results, monthly revenue per average subscriber climbed from $81 to $105 year-over-year, yet the company swung to a loss. What makes me cautiously Bullish on HIMS is that the same expansion into weight-loss care that squeezed margins could probably help Hims retain customers. With more treatments to choose from, patients can",
-    "tag": "neutral",
-    "title": "What HIMS Stock Needs to Rebound in 2027",
-    "why": "This describes a competitor in the weight-loss space, not Eli Lilly directly."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-surpasses-market-214506871.html",
-    "plain": "Eli Lilly shares saw a small positive move of one point five five percent at the end of the trading day.",
-    "source": "Zacks",
-    "summary": "Eli Lilly (LLY) concluded the recent trading session at $1, signifying a +1.55% move from its prior day's close.",
-    "tag": "neutral",
-    "title": "Eli Lilly (LLY) Surpasses Market Returns: Some Facts Worth Knowing",
-    "why": "Daily share price changes do not change core business operations."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://247wallst.com/investing/2026/12/24/healthcare-stocks-are-beating-tech-in-2026-after-trailing-by-43-points-in-june/",
-    "plain": "Healthcare stocks have performed very well overall in the year 2026, catching up to technology stocks.",
-    "source": "24/7 Wall St.",
-    "summary": "A sector left for dead in June now sits ahead of tech by a margin thinner than a single trading day. With a week of trading left, one stock's move could flip the leaderboard again, and the reasons might surprise you.",
+    "summary": "After winning the most recent round of the fight for the anti-obesity drugs market, Eli Lilly is getting ready to win the next round in 2027.",
     "tag": "good",
-    "title": "Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June",
-    "why": "Strong overall sector performance benefits healthcare companies like Eli Lilly."
+    "title": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027",
+    "why": "Winning the drug market helps company sales and growth."
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://www.trefis.com/stock/abbv/articles/638980/your-abbvie-shares-face-a-slow-drug-price-risk/2026-12-28",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Most people who own AbbVie think of it as a drug company that has already come through its hardest stretch. Sales of its old best-seller Humira fell by about half in 2025, yet AbbVie's total sales still grew about 11% over the twelve months to September 2026. The risk that matters now is slower and easier to miss. A federal price program is reaching AbbVie's drugs one at a time, and the stock sits near its high at a price that appears to count on years of growth.",
+    "tag": "neutral",
+    "title": "Your AbbVie Shares Face A Slow Drug Price Risk",
+    "why": ""
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://247wallst.com/investing/2026/12/28/hims-hers-is-down-81-from-its-high-and-27-of-the-float-is-betting-on-more-pain/",
+    "plain": "Hims and Hers asks if Lilly and Novo drugs can rescue their profit margins before the next earnings report.",
+    "source": "24/7 Wall St.",
+    "summary": "Revenue is surging, yet three guidance cuts, a first-ever subscriber drop and a growing pile of short bets have Wall Street divided. Can Lilly and Novo drugs rescue the margins before the next earnings report lands?",
+    "tag": "good",
+    "title": "Hims & Hers Is Down 81% From Its High, and 27% of the Float Is Betting on More Pain",
+    "why": "High demand for Lilly drugs can improve business partnerships."
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/healthcare/articles/abbvs-recent-move-help-establish-150100840.html",
+    "plain": "AbbVie's new deal adds obesity drug candidates to compete with established leaders like Eli Lilly.",
+    "source": "Zacks",
+    "summary": "AbbVie's Raynovent deal adds late-stage obesity candidates, but can less frequent dosing help it compete with established leaders?",
+    "tag": "mixed",
+    "title": "Can ABBV's Recent Move Help Establish a Foothold in the Obesity Space?",
+    "why": "New competitors enter the weight loss drug market."
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://www.kiplinger.com/investing/my-annual-top-stock-picks-2027",
+    "plain": "",
+    "source": "Kiplinger",
+    "summary": "James Glassman's annual stock picks for Kiplinger have had an annual return of 12.3% over the last 20 years. Here's what he recommends for 2027.",
+    "tag": "neutral",
+    "title": "My Annual Top 10 Stock Picks: 2027",
+    "why": ""
    }
   ],
-  "overview": "Recent news covers Eli Lilly's daily trading movement alongside general market reports about healthcare stocks and competitors."
+  "overview": "Eli Lilly continues to lead the market in weight loss drugs, preparing to compete with other companies in the upcoming year."
  },
- "news_fetched": "2026-12-26",
+ "news_fetched": "2026-12-29",
  "profile": {
   "beta": 0.402,
   "city": "Indianapolis",
   "country": "United States",
   "employees": 50000.0,
-  "forward_pe": 26.524265,
+  "forward_pe": 26.454113,
   "high_52w": 1475.25,
   "industry": "Drug Manufacturers - General",
   "long_name": "Eli Lilly and Company",
   "low_52w": 850.51,
-  "market_cap": 1202336563200.0,
-  "pe": 43.81078,
+  "market_cap": 1199156625408.0,
+  "pe": 43.58174,
   "profit_margin": 0.31898,
   "quote_type": "EQUITY",
   "revenue": 86461997056.0,

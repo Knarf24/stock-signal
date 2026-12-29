@@ -77,128 +77,128 @@
  },
  "news": [
   {
-   "date": "2026-12-25",
-   "link": "https://www.barchart.com/story/news/9439263/berkshires-stake-in-delta-air-lines-crosses-10-how-to-play-dal-stock-now",
+   "date": "2026-12-28",
+   "link": "https://www.barchart.com/story/news/9457725/why-carnival-stock-is-falling-today-after-the-us-struck-cuba",
    "source": "Barchart",
-   "summary": "The conglomerate now owns about 70 million shares of the airline company.",
-   "title": "Berkshire\u2019s Stake In Delta Air Lines Crosses 10%. How to Play DAL Stock Now."
+   "summary": "Carnival stock slid lower alongside other travel-related names following the U.S. military strikes against Cuba. But should you buy the dip in CCL shares? Let\u2019s find out.",
+   "title": "Why Carnival Stock Is Falling Today After the US Struck Cuba"
   },
   {
-   "date": "2026-12-25",
-   "link": "https://247wallst.com/personal-finance/2026/12/25/some-loyalty-programs-will-hand-a-late-parents-airline-miles-to-the-family-with-a-death-certificate-others-erase-them-so-the-terms-are-worth-reading-now/",
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-210212620.html",
+   "source": "MT Newswires",
+   "summary": "Consumer stocks were mixed late Monday afternoon, with the State Street Consumer Staples Select Sect",
+   "title": "Sector Update: Consumer Stocks Mixed Late Afternoon"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cuba-strike-market-jitters-likely-190909762.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- Market jitters over the U.S. strike on Cuba are likely to fade unless the conflict widens, according to deVere Group CEO Nigel Green, who warned investors against rushing to sell.",
+   "title": "Cuba strike market jitters likely to fade unless conflict widens, deVere CEO says"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-monday-185046387.html",
+   "source": "MT Newswires",
+   "summary": "Consumer stocks were mixed Monday afternoon, with the State Street Consumer Staples Select Sector SP",
+   "title": "Sector Update: Consumer Stocks Mixed Monday Afternoon"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://247wallst.com/investing/2026/12/28/30-8-of-jetblues-float-is-sold-short-and-a-noreaster-is-bearing-down-on-its-home-turf/",
    "source": "24/7 Wall St.",
-   "summary": "A parent's frequent-flyer balance can look like an inheritance, but the airline's contract may treat it as nothing at all. One careless login or a missed one-year deadline could cost the family everything before anyone reads the fine print.",
-   "title": "Some Loyalty Programs Will Hand a Late Parent\u2019s Airline Miles to the Family With a Death Certificate. Others Erase Them, So the Terms Are Worth Reading Now"
+   "summary": "Short sellers piled into JetBlue long before the first wind warning, and now a storm is targeting the New York and Boston airports that anchor its network. Can a cash-strained carrier absorb another hit at its hubs?",
+   "title": "30.8% of JetBlue\u2019s Float Is Sold Short, and a Nor\u2019easter Is Bearing Down on Its Home Turf"
   },
   {
-   "date": "2026-12-25",
-   "link": "https://finance.yahoo.com/economy/articles/united-delta-american-slashing-economy-110000179.html",
-   "source": "Moneywise",
-   "summary": "Airlines are cutting back on economy seats as more Americans struggle to afford a basic flight. But how long can they count on wealthy travelers to keep splurging?",
-   "title": "United, Delta, and American are slashing economy seats as wealthy flyers now generate half of airline revenue"
-  },
-  {
-   "date": "2026-12-25",
-   "link": "https://www.thestreet.com/investing/delta-air-lines-holiday-flight-cancellations-travel-credits",
-   "source": "TheStreet",
-   "summary": "Thousands of flights have been disrupted, but one decision passengers make could determine whether they get their money back.",
-   "title": "Delta makes a timely move as Christmas travel unravels"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-stock-130833503.html",
-   "source": "Simply Wall St.",
-   "summary": "Delta Air Lines has delivered a powerful run over the past few years, which puts fresh attention on one basic issue for anyone looking at the stock today. With the share price now reflecting a long stretch of gains and renewed interest from large institutional holders, the open question is whether that price still lines up with the airline's earnings power. Over the past 5 years, Delta Air Lines has returned 121.8%, which makes it crucial to ask if the current valuation is still grounded in...",
-   "title": "Delta Air Lines (DAL) Stock May Be Undervalued As A Big Investor Lifts Its Stake"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.thestreet.com/travel/airasia-starts-charging-travelers-fuel-fee",
-   "source": "TheStreet",
-   "summary": "AirAsia\u2019s surcharge applies to international flights departing on or after Jan. 15.",
-   "title": "Another airline starts charging travelers a fuel fee"
+   "date": "2026-12-28",
+   "link": "https://www.kiplinger.com/investing/my-annual-top-stock-picks-2027",
+   "source": "Kiplinger",
+   "summary": "James Glassman's annual stock picks for Kiplinger have had an annual return of 12.3% over the last 20 years. Here's what he recommends for 2027.",
+   "title": "My Annual Top 10 Stock Picks: 2027"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "ac812f965ec0",
+  "digest": "ed30267e09ec",
   "items": [
    {
-    "date": "2026-12-25",
-    "link": "https://www.barchart.com/story/news/9439263/berkshires-stake-in-delta-air-lines-crosses-10-how-to-play-dal-stock-now",
-    "plain": "A large investment group named Berkshire now owns over ten percent of Delta, totaling about seventy million shares.",
+    "date": "2026-12-28",
+    "link": "https://www.barchart.com/story/news/9457725/why-carnival-stock-is-falling-today-after-the-us-struck-cuba",
+    "plain": "Travel company shares fell after United States military strikes hit Cuba.",
     "source": "Barchart",
-    "summary": "The conglomerate now owns about 70 million shares of the airline company.",
-    "tag": "good",
-    "title": "Berkshire\u2019s Stake In Delta Air Lines Crosses 10%. How to Play DAL Stock Now.",
-    "why": "Shows strong financial backing from a major investor."
+    "summary": "Carnival stock slid lower alongside other travel-related names following the U.S. military strikes against Cuba. But should you buy the dip in CCL shares? Let\u2019s find out.",
+    "tag": "bad",
+    "title": "Why Carnival Stock Is Falling Today After the US Struck Cuba",
+    "why": "Military strikes on destinations can reduce customer travel demand."
    },
    {
-    "date": "2026-12-25",
-    "link": "https://247wallst.com/personal-finance/2026/12/25/some-loyalty-programs-will-hand-a-late-parents-airline-miles-to-the-family-with-a-death-certificate-others-erase-them-so-the-terms-are-worth-reading-now/",
-    "plain": "Airlines have different rules about whether a deceased person's frequent-flyer miles go to their family or get erased.",
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-210212620.html",
+    "plain": "Consumer stocks showed mixed results during late afternoon trading.",
+    "source": "MT Newswires",
+    "summary": "Consumer stocks were mixed late Monday afternoon, with the State Street Consumer Staples Select Sect",
+    "tag": "neutral",
+    "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
+    "why": "General market updates do not directly impact operations."
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cuba-strike-market-jitters-likely-190909762.html",
+    "plain": "Experts expect market fears about the Cuba strike to fade quickly.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- Market jitters over the U.S. strike on Cuba are likely to fade unless the conflict widens, according to deVere Group CEO Nigel Green, who warned investors against rushing to sell.",
+    "tag": "neutral",
+    "title": "Cuba strike market jitters likely to fade unless conflict widens, deVere CEO says",
+    "why": "Temporary fear usually does not hurt long term business."
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-monday-185046387.html",
+    "plain": "Consumer stocks experienced mixed price movements on Monday afternoon.",
+    "source": "MT Newswires",
+    "summary": "Consumer stocks were mixed Monday afternoon, with the State Street Consumer Staples Select Sector SP",
+    "tag": "neutral",
+    "title": "Sector Update: Consumer Stocks Mixed Monday Afternoon",
+    "why": "General market updates do not directly impact operations."
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://247wallst.com/investing/2026/12/28/30-8-of-jetblues-float-is-sold-short-and-a-noreaster-is-bearing-down-on-its-home-turf/",
+    "plain": "A severe storm threatens major airports used heavily by a rival airline.",
     "source": "24/7 Wall St.",
-    "summary": "A parent's frequent-flyer balance can look like an inheritance, but the airline's contract may treat it as nothing at all. One careless login or a missed one-year deadline could cost the family everything before anyone reads the fine print.",
+    "summary": "Short sellers piled into JetBlue long before the first wind warning, and now a storm is targeting the New York and Boston airports that anchor its network. Can a cash-strained carrier absorb another hit at its hubs?",
     "tag": "neutral",
-    "title": "Some Loyalty Programs Will Hand a Late Parent\u2019s Airline Miles to the Family With a Death Certificate. Others Erase Them, So the Terms Are Worth Reading Now",
-    "why": "Standard policy detail with no direct business impact."
+    "title": "30.8% of JetBlue\u2019s Float Is Sold Short, and a Nor\u2019easter Is Bearing Down on Its Home Turf",
+    "why": "Severe weather affects competitors rather than this specific company."
    },
    {
-    "date": "2026-12-25",
-    "link": "https://finance.yahoo.com/economy/articles/united-delta-american-slashing-economy-110000179.html",
-    "plain": "Delta and other airlines are reducing economy seats because wealthy flyers now generate half of their revenue.",
-    "source": "Moneywise",
-    "summary": "Airlines are cutting back on economy seats as more Americans struggle to afford a basic flight. But how long can they count on wealthy travelers to keep splurging?",
-    "tag": "good",
-    "title": "United, Delta, and American are slashing economy seats as wealthy flyers now generate half of airline revenue",
-    "why": "Focuses on higher spending customers to boost revenue."
-   },
-   {
-    "date": "2026-12-25",
-    "link": "https://www.thestreet.com/investing/delta-air-lines-holiday-flight-cancellations-travel-credits",
-    "plain": "Delta made a timely move as thousands of flights faced disruptions during the Christmas travel period.",
-    "source": "TheStreet",
-    "summary": "Thousands of flights have been disrupted, but one decision passengers make could determine whether they get their money back.",
+    "date": "2026-12-28",
+    "link": "https://www.kiplinger.com/investing/my-annual-top-stock-picks-2027",
+    "plain": "A financial publication released its list of recommended stock picks for the upcoming year.",
+    "source": "Kiplinger",
+    "summary": "James Glassman's annual stock picks for Kiplinger have had an annual return of 12.3% over the last 20 years. Here's what he recommends for 2027.",
     "tag": "neutral",
-    "title": "Delta makes a timely move as Christmas travel unravels",
-    "why": "Describes ongoing travel issues without a clear business outcome."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-stock-130833503.html",
-    "plain": "Delta has grown strongly over the past few years, drawing new attention from large investors.",
-    "source": "Simply Wall St.",
-    "summary": "Delta Air Lines has delivered a powerful run over the past few years, which puts fresh attention on one basic issue for anyone looking at the stock today. With the share price now reflecting a long stretch of gains and renewed interest from large institutional holders, the open question is whether that price still lines up with the airline's earnings power. Over the past 5 years, Delta Air Lines has returned 121.8%, which makes it crucial to ask if the current valuation is still grounded in...",
-    "tag": "good",
-    "title": "Delta Air Lines (DAL) Stock May Be Undervalued As A Big Investor Lifts Its Stake",
-    "why": "Highlights steady business growth and investor confidence."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.thestreet.com/travel/airasia-starts-charging-travelers-fuel-fee",
-    "plain": "AirAsia started charging travelers a fuel fee for international flights starting in January.",
-    "source": "TheStreet",
-    "summary": "AirAsia\u2019s surcharge applies to international flights departing on or after Jan. 15.",
-    "tag": "neutral",
-    "title": "Another airline starts charging travelers a fuel fee",
-    "why": "This news is about a different airline company."
+    "title": "My Annual Top 10 Stock Picks: 2027",
+    "why": "General investment lists do not change daily business operations."
    }
   ],
-  "overview": "Delta is seeing a major investor buy a larger share of the company while airlines focus more on wealthy travelers and adjust to holiday travel disruptions."
+  "overview": "Recent news covers travel industry drops after military action and general consumer stock market trends."
  },
- "news_fetched": "2026-12-26",
+ "news_fetched": "2026-12-29",
  "profile": {
   "beta": 1.393,
   "city": "Atlanta",
   "country": "United States",
   "employees": 100000.0,
-  "forward_pe": 11.278628,
+  "forward_pe": 11.188935,
   "high_52w": 95.68,
   "industry": "Airlines",
   "long_name": "Delta Air Lines, Inc.",
   "low_52w": 55.28,
-  "market_cap": 55429120000.0,
-  "pe": 16.816366,
+  "market_cap": 54988316672.0,
+  "pe": 16.682634,
   "profit_margin": 0.04581,
   "quote_type": "EQUITY",
   "revenue": 71799996416.0,

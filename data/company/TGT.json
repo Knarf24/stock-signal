@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-25",
-   "link": "https://www.thestreet.com/retail/stores-open-closed-christmas-2026",
-   "source": "TheStreet",
-   "summary": "Shopping options are limited on Christmas Day, but drugstores, convenience stores, and a few grocery stores can help with last-minute needs.",
-   "title": "Most major retailers are closed on Christmas, but not these"
-  },
-  {
-   "date": "2026-12-25",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-stock-looks-reasonable-020657856.html",
-   "source": "Simply Wall St.",
-   "summary": "Target shares have climbed 69.3% over the past year, so the real question for you now is whether that price move lines up with the cash the retailer is expected to generate. With the stock recently closing at US$157.95, the focus naturally shifts to what its cash flows say about that valuation. The 69.3% 1 year gain has put a lot more weight on whether Target's current price can be explained by the cash the business is projected to produce. Shipt's push into faster delivery ahead of the...",
-   "title": "Target (TGT) Stock Looks Reasonable After a 69% Run Up"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-tree-stock-rises-30-132100924.html",
-   "source": "Zacks",
-   "summary": "DLTR's shares gain nearly 30% in three months, fueled by improving sales and multi-price expansion. Can attractive valuation support further upside?",
-   "title": "Dollar Tree Stock Rises 30% in 3 Months: What's Next for Investors?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/costco-vs-target-retail-stock-111400598.html",
-   "source": "Zacks",
-   "summary": "Costco and Target offer contrasting growth prospects for 2027. Stronger earnings momentum, valuation and stock performance are likely to determine which stock wins.",
-   "title": "Costco vs. Target: Which Retail Stock Is the Better Bet for 2027?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://stocktwits.com/news-articles/markets/equity/target-stock-is-up-64-percent-this-year-store-makeover-tariff-windfall-clouds-2027/cNdk8x2RaJT",
+   "date": "2026-12-28",
+   "link": "https://stocktwits.com/news-articles/markets/equity/target-best-buy-and-kohl-s-shorts-pocket-600-m-in-december-through-christmas-eve-says-s3-partners/cNdMCcHRaaL",
    "source": "Stocktwits",
-   "summary": "Target\u2019s sales rebound, but tariff refunds and rising costs loom.",
-   "title": "Target Stock Is Up 64% This Year \u2014 Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027"
+   "summary": "Short sellers in Target, Best Buy and Kohl\u2019s booked roughly $600 million in mark-to-market profits during December through Christmas Eve, according to S3 Partners.",
+   "title": "Target, Best Buy And Kohl\u2019s Shorts Pocket $600M In December Through Christmas Eve, Says S3 Partners"
   },
   {
-   "date": "2026-12-23",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/23/alibaba-vs-target-which-shopping-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Target sports a substantial retail footprint with about 2,000 U.S. stores, but Alibaba adds AI strength to its e-commerce mix.",
-   "title": "Alibaba vs. Target: Which Shopping Stock Is a Better Buy for 2027?"
+   "date": "2026-12-28",
+   "link": "https://www.kiplinger.com/investing/stocks/stocks-end-lower-after-us-attacks-cuba-stock-market-today",
+   "source": "Kiplinger",
+   "summary": "The Santa Claus rally remains intact despite the S&P 500's modest Monday decline as investors scooped up defensive stocks.",
+   "title": "Stocks End Lower After US Attacks Cuba: Stock Market Today"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://wwd.com/footwear-news/shoe-industry-news/ai-platform-diva-wholesale-volume-inventory-brett-rose-1239466613/",
+   "source": "Footwear News",
+   "summary": "A proprietary AI platform was built to change the thinking behind wholesale volumes.",
+   "title": "How One Firm Is Using AI to Help Retailers Source Shoe Inventory"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://247wallst.com/investing/2026/12/28/target-stock-is-beating-nvidia-by-86-in-2026/",
+   "source": "24/7 Wall St.",
+   "summary": "Nvidia's sales doubled while its stock was cut in half, and a discount retailer pulled off a historic run. One boost behind Target's surge will not come around again, and it changes how the rally looks.",
+   "title": "Target Stock Is Beating Nvidia by 86% in 2026"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://www.trefis.com/stock/cost/articles/639248/is-it-too-late-to-buy-costco-stock/2026-12-28",
+   "source": "Trefis",
+   "summary": "Costco Wholesale shares have gained about 17% over the past three months, dividends included, while the S&P 500 slipped. They now sit only about 6% below their highest close of the past year, set in mid-November. If you have wanted to own Costco but not at any price, that run raises a fair worry: have you already missed the better moment to buy.",
+   "title": "Is It Too Late To Buy Costco Stock?"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/technology/ai/articles/dollar-generals-ai-investments-unlock-161500982.html",
+   "source": "Zacks",
+   "summary": "Dollar General expands AI across its operations to boost efficiency, improve inventory planning and cut costs. Can these investments deliver lasting gains?",
+   "title": "Can Dollar General's AI Investments Unlock New Productivity Gains?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "0911494aa1ad",
+  "digest": "6e8838ff56bb",
   "items": [
    {
-    "date": "2026-12-25",
-    "link": "https://www.thestreet.com/retail/stores-open-closed-christmas-2026",
-    "plain": "Shopping options are very limited on Christmas Day, though some drugstores and grocery stores remain open.",
-    "source": "TheStreet",
-    "summary": "Shopping options are limited on Christmas Day, but drugstores, convenience stores, and a few grocery stores can help with last-minute needs.",
-    "tag": "neutral",
-    "title": "Most major retailers are closed on Christmas, but not these",
-    "why": "It does not mention Target being open or closed."
-   },
-   {
-    "date": "2026-12-25",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-stock-looks-reasonable-020657856.html",
-    "plain": "Target stock rose nearly 70 percent over the past year, leading to questions about whether the price matches its cash.",
-    "source": "Simply Wall St.",
-    "summary": "Target shares have climbed 69.3% over the past year, so the real question for you now is whether that price move lines up with the cash the retailer is expected to generate. With the stock recently closing at US$157.95, the focus naturally shifts to what its cash flows say about that valuation. The 69.3% 1 year gain has put a lot more weight on whether Target's current price can be explained by the cash the business is projected to produce. Shipt's push into faster delivery ahead of the...",
-    "tag": "neutral",
-    "title": "Target (TGT) Stock Looks Reasonable After a 69% Run Up",
-    "why": "Stock price movement does not directly change retail business operations."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-tree-stock-rises-30-132100924.html",
-    "plain": "Dollar Tree shares gained almost 30 percent in three months due to better sales.",
-    "source": "Zacks",
-    "summary": "DLTR's shares gain nearly 30% in three months, fueled by improving sales and multi-price expansion. Can attractive valuation support further upside?",
-    "tag": "neutral",
-    "title": "Dollar Tree Stock Rises 30% in 3 Months: What's Next for Investors?",
-    "why": "This is news about a competitor, not Target."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-vs-target-retail-stock-111400598.html",
-    "plain": "Analysts are comparing Costco and Target to see which has better growth and earnings prospects for next year.",
-    "source": "Zacks",
-    "summary": "Costco and Target offer contrasting growth prospects for 2027. Stronger earnings momentum, valuation and stock performance are likely to determine which stock wins.",
-    "tag": "neutral",
-    "title": "Costco vs. Target: Which Retail Stock Is the Better Bet for 2027?",
-    "why": "Comparisons do not directly change business operations."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://stocktwits.com/news-articles/markets/equity/target-stock-is-up-64-percent-this-year-store-makeover-tariff-windfall-clouds-2027/cNdk8x2RaJT",
-    "plain": "Target sales improved after store makeovers, but new tariff costs and refunds create uncertainty for the future.",
+    "date": "2026-12-28",
+    "link": "https://stocktwits.com/news-articles/markets/equity/target-best-buy-and-kohl-s-shorts-pocket-600-m-in-december-through-christmas-eve-says-s3-partners/cNdMCcHRaaL",
+    "plain": "People betting against Target made money as the stock price fell during December.",
     "source": "Stocktwits",
-    "summary": "Target\u2019s sales rebound, but tariff refunds and rising costs loom.",
-    "tag": "mixed",
-    "title": "Target Stock Is Up 64% This Year \u2014 Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",
-    "why": "Better sales help business, but rising costs and tariffs hurt profits."
+    "summary": "Short sellers in Target, Best Buy and Kohl\u2019s booked roughly $600 million in mark-to-market profits during December through Christmas Eve, according to S3 Partners.",
+    "tag": "bad",
+    "title": "Target, Best Buy And Kohl\u2019s Shorts Pocket $600M In December Through Christmas Eve, Says S3 Partners",
+    "why": "Betting against the company means its business value is dropping."
    },
    {
-    "date": "2026-12-23",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/23/alibaba-vs-target-which-shopping-stock-is-a-better-buy-for-2027/",
-    "plain": "Target has about 2,000 stores in the United States, while Alibaba focuses on e-commerce and artificial intelligence.",
-    "source": "Motley Fool",
-    "summary": "Target sports a substantial retail footprint with about 2,000 U.S. stores, but Alibaba adds AI strength to its e-commerce mix.",
+    "date": "2026-12-28",
+    "link": "https://www.kiplinger.com/investing/stocks/stocks-end-lower-after-us-attacks-cuba-stock-market-today",
+    "plain": "The stock market dropped after an attack on Cuba, though safe stocks held up.",
+    "source": "Kiplinger",
+    "summary": "The Santa Claus rally remains intact despite the S&P 500's modest Monday decline as investors scooped up defensive stocks.",
     "tag": "neutral",
-    "title": "Alibaba vs. Target: Which Shopping Stock Is a Better Buy for 2027?",
-    "why": "It simply describes the physical size of Target stores."
+    "title": "Stocks End Lower After US Attacks Cuba: Stock Market Today",
+    "why": "This is general stock market news without direct business impact."
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://wwd.com/footwear-news/shoe-industry-news/ai-platform-diva-wholesale-volume-inventory-brett-rose-1239466613/",
+    "plain": "A new computer intelligence tool helps stores manage their shoe supplies better.",
+    "source": "Footwear News",
+    "summary": "A proprietary AI platform was built to change the thinking behind wholesale volumes.",
+    "tag": "neutral",
+    "title": "How One Firm Is Using AI to Help Retailers Source Shoe Inventory",
+    "why": "This describes general retail technology without mentioning Target directly."
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://247wallst.com/investing/2026/12/28/target-stock-is-beating-nvidia-by-86-in-2026/",
+    "plain": "Target had a large stock gain in 2026, though one main boost will not repeat.",
+    "source": "24/7 Wall St.",
+    "summary": "Nvidia's sales doubled while its stock was cut in half, and a discount retailer pulled off a historic run. One boost behind Target's surge will not come around again, and it changes how the rally looks.",
+    "tag": "good",
+    "title": "Target Stock Is Beating Nvidia by 86% in 2026",
+    "why": "Strong performance helps the company's financial position."
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://www.trefis.com/stock/cost/articles/639248/is-it-too-late-to-buy-costco-stock/2026-12-28",
+    "plain": "Costco shares rose over the past three months while the wider market slipped.",
+    "source": "Trefis",
+    "summary": "Costco Wholesale shares have gained about 17% over the past three months, dividends included, while the S&P 500 slipped. They now sit only about 6% below their highest close of the past year, set in mid-November. If you have wanted to own Costco but not at any price, that run raises a fair worry: have you already missed the better moment to buy.",
+    "tag": "neutral",
+    "title": "Is It Too Late To Buy Costco Stock?",
+    "why": "This article discusses a competitor instead of Target."
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/technology/ai/articles/dollar-generals-ai-investments-unlock-161500982.html",
+    "plain": "Dollar General is using computer intelligence to improve work efficiency and lower costs.",
+    "source": "Zacks",
+    "summary": "Dollar General expands AI across its operations to boost efficiency, improve inventory planning and cut costs. Can these investments deliver lasting gains?",
+    "tag": "neutral",
+    "title": "Can Dollar General's AI Investments Unlock New Productivity Gains?",
+    "why": "This describes a competitor's business actions."
    }
   ],
-  "overview": "Recent news highlights Target's strong store makeovers and stock price gains, while warning of future costs from tariffs and competition."
+  "overview": "Recent news covers financial bets against Target, broader market events, technology use in retail, and comparisons with other companies."
  },
- "news_fetched": "2026-12-26",
+ "news_fetched": "2026-12-29",
  "profile": {
   "beta": 0.883,
   "city": "Minneapolis",
   "country": "United States",
   "employees": 400000.0,
-  "forward_pe": 16.165462,
+  "forward_pe": 16.59736,
   "high_52w": 180.86,
   "industry": "Discount Stores",
   "long_name": "Target Corporation",
-  "low_52w": 96.54,
-  "market_cap": 71510622208.0,
-  "pe": 14.359091,
+  "low_52w": 97.06,
+  "market_cap": 73421193216.0,
+  "pe": 14.742727,
   "profit_margin": 0.04488,
   "quote_type": "EQUITY",
   "revenue": 109501997056.0,

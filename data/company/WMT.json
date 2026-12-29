@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-25",
-   "link": "https://www.thestreet.com/retail/walmart-ftc-personalized-pricing-inquiry",
-   "source": "TheStreet",
-   "summary": "Two shoppers, same aisle, different totals at checkout.",
-   "title": "Walmart\u2019s pricing controversy is now under federal scrutiny"
+   "date": "2026-12-28",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/28/kraft-heinz-vs-mcdonald-s-which-iconic-consumer-food-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Kraft Heinz sells Heinz, Kraft, and Philadelphia on store shelves, while McDonald's earns most of its revenue from rent and royalties on franchised restaurants.",
+   "title": "Kraft Heinz vs. McDonald's: Which Iconic Consumer Food Stock Is a Better Buy for 2027?"
   },
   {
-   "date": "2026-12-25",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/maksy-vs-wmt-stock-better-154003411.html",
+   "date": "2026-12-28",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/28/kraft-heinz-vs-monster-beverage-which-consumer-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "Kraft Heinz reported about $24.8 billion in revenue over the 12 months ended Sept. 26, while Monster Beverage reported about $9.6 billion over the 12 months ended Sept. 30, 2026.",
+   "title": "Kraft Heinz vs. Monster Beverage: Which Consumer Stock Is a Better Buy for 2027?"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://www.entrepreneur.com/building-a-business/marketing/my-customers-only-need-my-product-once-heres-how-i-keep-growing-anyway",
+   "source": "Entrepreneur",
+   "summary": "For products people buy once and in a hurry, growth depends on being the first credible answer wherever customers start looking.",
+   "title": "My Customers Only Need My Product Once. Here\u2019s How I Keep Growing Anyway."
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/technology/ai/articles/dollar-generals-ai-investments-unlock-161500982.html",
    "source": "Zacks",
-   "summary": "MAKSY vs. WMT: Which Stock Is the Better Value Option?",
-   "title": "MAKSY vs. WMT: Which Stock Is the Better Value Option?"
+   "summary": "Dollar General expands AI across its operations to boost efficiency, improve inventory planning and cut costs. Can these investments deliver lasting gains?",
+   "title": "Can Dollar General's AI Investments Unlock New Productivity Gains?"
   },
   {
-   "date": "2026-12-25",
-   "link": "https://www.thestreet.com/retail/stores-open-closed-christmas-2026",
-   "source": "TheStreet",
-   "summary": "Shopping options are limited on Christmas Day, but drugstores, convenience stores, and a few grocery stores can help with last-minute needs.",
-   "title": "Most major retailers are closed on Christmas, but not these"
-  },
-  {
-   "date": "2026-12-25",
-   "link": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97",
-   "source": "TIKR",
-   "summary": "Key TakeawaysMichael Burry has disclosed short positions in Costco, Apple and Coca-Cola, three of the widely owned stocks he calls the market\u2019s \u201cGenerals. \u201dCostco trades at 46x forward earnings, about 22% above its 10-year average, while analysts expect revenue growth of about 9% in fiscal 2027.",
-   "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem"
-  },
-  {
-   "date": "2026-12-25",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-stock-trades-001232559.html",
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-received-ftc-information-160607443.html",
    "source": "Simply Wall St.",
-   "summary": "Procter & Gamble has delivered a strong share price run in recent years, which puts a sharper spotlight on whether the cash it can generate justifies today\u2019s valuation. With the stock recently closing at US$176.49, the question for investors is how that market price lines up with what the company\u2019s cash flows suggest the business is worth. Over the past 3 years, Procter & Gamble has returned 31.1%, which raises the stakes on whether the recent performance is supported by the cash the...",
-   "title": "Procter & Gamble (PG) Stock Trades At A Discount To Cash Flow"
+   "summary": "Walmart (NasdaqGS:WMT) received formal information orders from the FTC on 27 December 2026 regarding its personalized pricing tools. The regulator is seeking details on how Walmart collects and uses shopper data when tailoring product prices across channels. Walmart has publicly defended its pricing practices and said it will cooperate with the FTC inquiry into its data use. The FTC probe into Walmart's personalized pricing technology highlights only one angle of the wider story on the...",
+   "title": "Walmart (WMT) Received FTC Information Orders Over Personalized Pricing"
   },
   {
-   "date": "2026-12-25",
-   "link": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot",
-   "source": "TheStreet",
-   "summary": "A new law could end the endless loop of unhelpful AI customer service.",
-   "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls"
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/technology/ai/articles/costcos-ai-powered-digital-push-153300601.html",
+   "source": "Zacks",
+   "summary": "Costco's AI-powered shopping tools are driving digital engagement and sales, but can this momentum overcome premium valuation and earnings estimate cuts?",
+   "title": "Can Costco's AI-Powered Digital Push Unlock Its Next Growth Phase?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "e363b4b6a771",
+  "digest": "b376fe240817",
   "items": [
    {
-    "date": "2026-12-25",
-    "link": "https://www.thestreet.com/retail/walmart-ftc-personalized-pricing-inquiry",
-    "plain": "Walmart is facing an investigation by the federal government over a pricing controversy.",
-    "source": "TheStreet",
-    "summary": "Two shoppers, same aisle, different totals at checkout.",
-    "tag": "bad",
-    "title": "Walmart\u2019s pricing controversy is now under federal scrutiny",
-    "why": "Government investigations can lead to fines and harm customer trust."
+    "date": "2026-12-28",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/28/kraft-heinz-vs-mcdonald-s-which-iconic-consumer-food-stock-is-a-better-buy-for-2027/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Kraft Heinz sells Heinz, Kraft, and Philadelphia on store shelves, while McDonald's earns most of its revenue from rent and royalties on franchised restaurants.",
+    "tag": "neutral",
+    "title": "Kraft Heinz vs. McDonald's: Which Iconic Consumer Food Stock Is a Better Buy for 2027?",
+    "why": ""
    },
    {
-    "date": "2026-12-25",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/maksy-vs-wmt-stock-better-154003411.html",
-    "plain": "An article compares Walmart stock to another company to see which is a better value option.",
+    "date": "2026-12-28",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/28/kraft-heinz-vs-monster-beverage-which-consumer-stock-is-a-better-buy-for-2027/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Kraft Heinz reported about $24.8 billion in revenue over the 12 months ended Sept. 26, while Monster Beverage reported about $9.6 billion over the 12 months ended Sept. 30, 2026.",
+    "tag": "neutral",
+    "title": "Kraft Heinz vs. Monster Beverage: Which Consumer Stock Is a Better Buy for 2027?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://www.entrepreneur.com/building-a-business/marketing/my-customers-only-need-my-product-once-heres-how-i-keep-growing-anyway",
+    "plain": "",
+    "source": "Entrepreneur",
+    "summary": "For products people buy once and in a hurry, growth depends on being the first credible answer wherever customers start looking.",
+    "tag": "neutral",
+    "title": "My Customers Only Need My Product Once. Here\u2019s How I Keep Growing Anyway.",
+    "why": ""
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/technology/ai/articles/dollar-generals-ai-investments-unlock-161500982.html",
+    "plain": "",
     "source": "Zacks",
-    "summary": "MAKSY vs. WMT: Which Stock Is the Better Value Option?",
-    "tag": "neutral",
-    "title": "MAKSY vs. WMT: Which Stock Is the Better Value Option?",
-    "why": "This is a general comparison about stocks and does not affect store operations."
+    "summary": "Dollar General expands AI across its operations to boost efficiency, improve inventory planning and cut costs. Can these investments deliver lasting gains?",
+    "tag": "good",
+    "title": "Can Dollar General's AI Investments Unlock New Productivity Gains?",
+    "why": ""
    },
    {
-    "date": "2026-12-25",
-    "link": "https://www.thestreet.com/retail/stores-open-closed-christmas-2026",
-    "plain": "Most major retailers are closed on Christmas Day, leaving shopping options limited.",
-    "source": "TheStreet",
-    "summary": "Shopping options are limited on Christmas Day, but drugstores, convenience stores, and a few grocery stores can help with last-minute needs.",
-    "tag": "neutral",
-    "title": "Most major retailers are closed on Christmas, but not these",
-    "why": "This describes holiday closures across the retail industry."
-   },
-   {
-    "date": "2026-12-25",
-    "link": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97",
-    "plain": "An investor named Michael Burry has taken positions betting against other large companies like Costco and Apple.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysMichael Burry has disclosed short positions in Costco, Apple and Coca-Cola, three of the widely owned stocks he calls the market\u2019s \u201cGenerals. \u201dCostco trades at 46x forward earnings, about 22% above its 10-year average, while analysts expect revenue growth of about 9% in fiscal 2027.",
-    "tag": "neutral",
-    "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem",
-    "why": "This news is about other companies, not Walmart."
-   },
-   {
-    "date": "2026-12-25",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-stock-trades-001232559.html",
-    "plain": "Procter and Gamble stock trades at a discount compared to the cash the company brings in.",
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-received-ftc-information-160607443.html",
+    "plain": "The FTC asked Walmart for information about how it collects and uses shopper data to set personalized prices.",
     "source": "Simply Wall St.",
-    "summary": "Procter & Gamble has delivered a strong share price run in recent years, which puts a sharper spotlight on whether the cash it can generate justifies today\u2019s valuation. With the stock recently closing at US$176.49, the question for investors is how that market price lines up with what the company\u2019s cash flows suggest the business is worth. Over the past 3 years, Procter & Gamble has returned 31.1%, which raises the stakes on whether the recent performance is supported by the cash the...",
+    "summary": "Walmart (NasdaqGS:WMT) received formal information orders from the FTC on 27 December 2026 regarding its personalized pricing tools. The regulator is seeking details on how Walmart collects and uses shopper data when tailoring product prices across channels. Walmart has publicly defended its pricing practices and said it will cooperate with the FTC inquiry into its data use. The FTC probe into Walmart's personalized pricing technology highlights only one angle of the wider story on the...",
     "tag": "neutral",
-    "title": "Procter & Gamble (PG) Stock Trades At A Discount To Cash Flow",
-    "why": "This report is about a different company."
+    "title": "Walmart (WMT) Received FTC Information Orders Over Personalized Pricing",
+    "why": "It is an information inquiry, not a finding of wrongdoing."
    },
    {
-    "date": "2026-12-25",
-    "link": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot",
-    "plain": "A new law forces Walmart and other companies to stop using certain artificial intelligence customer service calls.",
-    "source": "TheStreet",
-    "summary": "A new law could end the endless loop of unhelpful AI customer service.",
-    "tag": "neutral",
-    "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
-    "why": "It changes how customer service is handled without a clear business impact."
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/technology/ai/articles/costcos-ai-powered-digital-push-153300601.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Costco's AI-powered shopping tools are driving digital engagement and sales, but can this momentum overcome premium valuation and earnings estimate cuts?",
+    "tag": "good",
+    "title": "Can Costco's AI-Powered Digital Push Unlock Its Next Growth Phase?",
+    "why": ""
    }
   ],
-  "overview": "Walmart faces federal scrutiny over pricing issues and must stop using certain artificial intelligence customer service calls under a new law."
+  "overview": "Walmart received formal information orders from the FTC regarding its personalized pricing tools and shopper data practices, which the company is cooperating with."
  },
- "news_fetched": "2026-12-26",
+ "news_fetched": "2026-12-29",
  "profile": {
   "beta": 0.508,
   "city": "Bentonville",
   "country": "United States",
   "employees": 2100000.0,
-  "forward_pe": 38.630238,
+  "forward_pe": 38.512527,
   "high_52w": 135.16,
   "industry": "Discount Stores",
   "long_name": "Walmart Inc.",
   "low_52w": 102.15,
-  "market_cap": 987512373248.0,
-  "pe": 45.184784,
+  "market_cap": 984503418880.0,
+  "pe": 45.047104,
   "profit_margin": 0.02802,
   "quote_type": "EQUITY",
   "revenue": 745178988544.0,

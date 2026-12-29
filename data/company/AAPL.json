@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-26",
-   "link": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/",
-   "source": "Motley Fool",
-   "summary": "I like Vanguard's tech fund a lot more when it's paired with an S&P 500 index fund.",
-   "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027."
+   "date": "2026-12-29",
+   "link": "https://www.thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai",
+   "source": "TheStreet",
+   "summary": "Cramer defers to Josh Brown on IBM, who says Big Blue is a quantum, cybersecurity, and AI implementation play.",
+   "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'"
   },
   {
-   "date": "2026-12-25",
-   "link": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/",
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-app-tipsy-doubles-035430748.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- Chinese artificial intelligence startup Tipsy Chat has secured a valuation of more than $1 billion after attracting fresh venture capital, Bloomberg reported on Tuesday.",
+   "title": "Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF",
+   "source": "Stocktwits",
+   "summary": "Apple has reportedly been testing CXMT's chips for devices sold in China.",
+   "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China\u2019s Biggest DRAM Supplier From Military Blacklist"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-companion-app-barred-012623439.html",
+   "source": "Bloomberg",
+   "summary": "Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can generate revenue.",
+   "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS",
+   "source": "Stocktwits",
+   "summary": "President Donald Trump on Monday directed targeted military strikes against Cuba",
+   "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage \u2014  BE, NVDA, ASML, AAPL, IONQ In Focus"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/",
    "source": "24/7 Wall St.",
-   "summary": "Soros Fund Management quietly rebalanced two giants of the AI trade last quarter, loading up on one and trimming the other. The numbers behind the shift reveal a growth-versus-price bet, and a catch that every follower should weigh.",
-   "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%"
-  },
-  {
-   "date": "2026-12-25",
-   "link": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/",
-   "source": "24/7 Wall St.",
-   "summary": "Ten of eleven sectors are climbing, yet the index is sinking, and a handful of chip stocks hold the blame. Inside one popular tech fund, the real culprit may not be what most holders think they own.",
-   "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down"
-  },
-  {
-   "date": "2026-12-25",
-   "link": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076",
-   "source": "International Business Times",
-   "summary": "From billion-dollar personal stakes to overwhelming voting power, new research explores how executive ownership, corporate control and unexpected leadership changes could shape investors' fortunes.",
-   "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others."
-  },
-  {
-   "date": "2026-12-25",
-   "link": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html",
-   "source": "Simply Wall St.",
-   "summary": "CoreWeave, a significant player in the AI cloud sector, has partnered with Bastille to enhance its security measures by implementing wireless countersurveillance at its AI data centers. This development is aimed at protecting customer data and AI intellectual property from wireless threats that escape traditional network defenses. Bastille\u2019s passive RF sensors provide continuous monitoring to detect and locate unauthorized wireless devices, thereby increasing visibility into potential...",
-   "title": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection"
-  },
-  {
-   "date": "2026-12-25",
-   "link": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc",
-   "source": "TIKR",
-   "summary": "Key TakeawaysPiper Sandler\u2019s Craig Johnson said tech has grown to more than 40% of the investable US market, a level he says it has reached only once before, in 2000. That concentration is a real risk for index holders, and the risk is biggest for Apple.",
-   "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry"
+   "summary": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts.",
+   "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "1cc6716cec68",
+  "digest": "02383804a891",
   "items": [
    {
-    "date": "2026-12-26",
-    "link": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/",
-    "plain": "A big investment fund manager left out four major technology stocks from a specific technology fund.",
-    "source": "Motley Fool",
-    "summary": "I like Vanguard's tech fund a lot more when it's paired with an S&P 500 index fund.",
+    "date": "2026-12-29",
+    "link": "https://www.thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "Cramer defers to Josh Brown on IBM, who says Big Blue is a quantum, cybersecurity, and AI implementation play.",
     "tag": "neutral",
-    "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
-    "why": "Fund adjustments change how investors group and buy shares."
+    "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
+    "why": ""
    },
    {
-    "date": "2026-12-25",
-    "link": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/",
-    "plain": "Billionaire George Soros's fund heavily increased its shares in one major technology stock while cutting shares in another.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-app-tipsy-doubles-035430748.html",
+    "plain": "",
+    "source": "Investing.com",
+    "summary": "Investing.com -- Chinese artificial intelligence startup Tipsy Chat has secured a valuation of more than $1 billion after attracting fresh venture capital, Bloomberg reported on Tuesday.",
+    "tag": "neutral",
+    "title": "Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF",
+    "plain": "Apple is testing memory chips from a Chinese supplier for devices sold in China.",
+    "source": "Stocktwits",
+    "summary": "Apple has reportedly been testing CXMT's chips for devices sold in China.",
+    "tag": "good",
+    "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China\u2019s Biggest DRAM Supplier From Military Blacklist",
+    "why": "Using local suppliers can help lower manufacturing costs in China."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-companion-app-barred-012623439.html",
+    "plain": "A Chinese artificial intelligence companion app that was blocked by Apple reached a high financial value.",
+    "source": "Bloomberg",
+    "summary": "Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can generate revenue.",
+    "tag": "neutral",
+    "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
+    "why": "It shows growth for the app despite not being on Apple."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS",
+    "plain": "",
+    "source": "Stocktwits",
+    "summary": "President Donald Trump on Monday directed targeted military strikes against Cuba",
+    "tag": "neutral",
+    "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage \u2014  BE, NVDA, ASML, AAPL, IONQ In Focus",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/",
+    "plain": "",
     "source": "24/7 Wall St.",
-    "summary": "Soros Fund Management quietly rebalanced two giants of the AI trade last quarter, loading up on one and trimming the other. The numbers behind the shift reveal a growth-versus-price bet, and a catch that every follower should weigh.",
-    "tag": "neutral",
-    "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
-    "why": "Large investors frequently buy and sell shares to rebalance portfolios."
-   },
-   {
-    "date": "2026-12-25",
-    "link": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/",
-    "plain": "Most market sectors are rising, but the technology sector is falling and pulling the overall market down.",
-    "source": "24/7 Wall St.",
-    "summary": "Ten of eleven sectors are climbing, yet the index is sinking, and a handful of chip stocks hold the blame. Inside one popular tech fund, the real culprit may not be what most holders think they own.",
-    "tag": "neutral",
-    "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
-    "why": "Market drops across the technology sector affect overall share values."
-   },
-   {
-    "date": "2026-12-25",
-    "link": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076",
-    "plain": "New research ranks the business leaders that companies can least afford to lose based on personal stakes and control.",
-    "source": "International Business Times",
-    "summary": "From billion-dollar personal stakes to overwhelming voting power, new research explores how executive ownership, corporate control and unexpected leadership changes could shape investors' fortunes.",
-    "tag": "neutral",
-    "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
-    "why": "Executive leadership stability impacts corporate direction."
-   },
-   {
-    "date": "2026-12-25",
-    "link": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html",
-    "plain": "CoreWeave partnered with Bastille to add wireless security measures to protect its data centers.",
-    "source": "Simply Wall St.",
-    "summary": "CoreWeave, a significant player in the AI cloud sector, has partnered with Bastille to enhance its security measures by implementing wireless countersurveillance at its AI data centers. This development is aimed at protecting customer data and AI intellectual property from wireless threats that escape traditional network defenses. Bastille\u2019s passive RF sensors provide continuous monitoring to detect and locate unauthorized wireless devices, thereby increasing visibility into potential...",
-    "tag": "neutral",
-    "title": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
-    "why": "Enhanced security protects customer data and technology from wireless threats."
-   },
-   {
-    "date": "2026-12-25",
-    "link": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc",
-    "plain": "An analyst warned that technology stocks now make up over forty percent of the market, posing risks for Apple.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysPiper Sandler\u2019s Craig Johnson said tech has grown to more than 40% of the investable US market, a level he says it has reached only once before, in 2000. That concentration is a real risk for index holders, and the risk is biggest for Apple.",
-    "tag": "neutral",
-    "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
-    "why": "High market concentration creates risks if the sector drops."
+    "summary": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts.",
+    "tag": "bad",
+    "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
+    "why": ""
    }
   ],
-  "overview": "Recent news focuses on how big technology companies make up a massive share of the stock market, while investment funds shift their holdings and experts warn about market concentration."
+  "overview": "Apple is testing new computer chips for devices in China, while a Chinese artificial intelligence app that was blocked by Apple has grown in financial value."
  },
- "news_fetched": "2026-12-26",
+ "news_fetched": "2026-12-29",
  "profile": {
   "beta": 1.071,
   "city": "Cupertino",
   "country": "United States",
   "employees": 167000.0,
-  "forward_pe": 32.69384,
+  "forward_pe": 32.51319,
   "high_52w": 360.83,
   "industry": "Consumer Electronics",
   "long_name": "Apple Inc.",
   "low_52w": 243.42,
-  "market_cap": 5023339642880.0,
-  "pe": 38.49332,
+  "market_cap": 4995582787584.0,
+  "pe": 38.28063,
   "profit_margin": 0.27604,
   "quote_type": "EQUITY",
   "revenue": 478833999872.0,

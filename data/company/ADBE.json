@@ -21,6 +21,20 @@
  },
  "news": [
   {
+   "date": "2026-12-28",
+   "link": "https://www.trefis.com/stock/fig/articles/638981/figma-stock-got-much-cheaper-as-its-sales-grew/2026-12-28",
+   "source": "Trefis",
+   "summary": "When a stock loses most of its value in a year, it is natural to assume the business behind it is in trouble. Figma stock fell about 64% in the year to Thursday, December 24, while the S&P 500 returned 8.5%, yet the design software company's sales grew about 44% over the twelve months to September. What fell is the price investors pay for those sales, and the one real change in the business is that Figma's AI tools cost money to run while its growth slows.",
+   "title": "Figma Stock Got Much Cheaper As Its Sales Grew"
+  },
+  {
+   "date": "2026-12-27",
+   "link": "https://www.tikr.com/blog/apple-will-be-eventually-swallowed-by-the-digital-singularity-per-naval-ravikant-can-its-premium-survive?ref=yahoofinance&tlnk=yf-261227-m9jq89h8",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAngelList co-founder Naval Ravikant said on Christmas Eve that Apple will be \u201ceventually swallowed by the digital singularity,\u201d and that AI will wipe out apps like Adobe\u2019s Photoshop and Booking Holdings\u2019 Kayak. Apple trades at 37x forward earnings, above its 29x five-year average, though analysts expect EPS growth of about 5% in fiscal 2027.",
+   "title": "Apple Will Be \u201cEventually Swallowed by the Digital Singularity,\u201d per Naval Ravikant. Can Its Premium Survive?"
+  },
+  {
    "date": "2026-12-25",
    "link": "https://247wallst.com/investing/2026/12/25/salesforces-15-one-month-drop-caps-a-volatile-year-guggenheim-predicts-90-returns-in-12-months/",
    "source": "24/7 Wall St.",
@@ -47,26 +61,32 @@
    "source": "TIKR",
    "summary": "Key TakeawaysServiceNow stock is down 46. 5% in 2026, a deeper slide than Salesforce or Adobe, even though third-quarter revenue grew 20.",
    "title": "ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/23/adobe-vs-okta-which-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Adobe serves over 1 billion monthly active users, while Okta secures more than 20,000 customers with cloud-based identity software.",
-   "title": "Adobe vs. Okta: Which Stock Is a Better Buy for 2027?"
-  },
-  {
-   "date": "2026-12-23",
-   "link": "https://247wallst.com/investing/2026/12/23/figma-stock-went-from-122-to-14-in-under-17-months/",
-   "source": "24/7 Wall St.",
-   "summary": "Revenue is climbing, free cash flow is positive, and analysts still see big upside. So why does the market keep punishing Figma, and what would it take for the next earnings report to change the story?",
-   "title": "Figma Stock Went From $122 to $14 in Under 17 Months"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "05635d1f1147",
+  "digest": "05e541c08502",
   "items": [
+   {
+    "date": "2026-12-28",
+    "link": "https://www.trefis.com/stock/fig/articles/638981/figma-stock-got-much-cheaper-as-its-sales-grew/2026-12-28",
+    "plain": "Competitor Figma saw its stock price fall while its sales grew by 44 percent over twelve months.",
+    "source": "Trefis",
+    "summary": "When a stock loses most of its value in a year, it is natural to assume the business behind it is in trouble. Figma stock fell about 64% in the year to Thursday, December 24, while the S&P 500 returned 8.5%, yet the design software company's sales grew about 44% over the twelve months to September. What fell is the price investors pay for those sales, and the one real change in the business is that Figma's AI tools cost money to run while its growth slows.",
+    "tag": "good",
+    "title": "Figma Stock Got Much Cheaper As Its Sales Grew",
+    "why": "Strong sales growth means a competitor's business is expanding its customer base."
+   },
+   {
+    "date": "2026-12-27",
+    "link": "https://www.tikr.com/blog/apple-will-be-eventually-swallowed-by-the-digital-singularity-per-naval-ravikant-can-its-premium-survive?ref=yahoofinance&tlnk=yf-261227-m9jq89h8",
+    "plain": "An investor predicted that artificial intelligence will eventually wipe out apps like Adobe's Photoshop.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAngelList co-founder Naval Ravikant said on Christmas Eve that Apple will be \u201ceventually swallowed by the digital singularity,\u201d and that AI will wipe out apps like Adobe\u2019s Photoshop and Booking Holdings\u2019 Kayak. Apple trades at 37x forward earnings, above its 29x five-year average, though analysts expect EPS growth of about 5% in fiscal 2027.",
+    "tag": "bad",
+    "title": "Apple Will Be \u201cEventually Swallowed by the Digital Singularity,\u201d per Naval Ravikant. Can Its Premium Survive?",
+    "why": "If artificial intelligence replaces software, people might stop paying for products like Photoshop."
+   },
    {
     "date": "2026-12-25",
     "link": "https://247wallst.com/investing/2026/12/25/salesforces-15-one-month-drop-caps-a-volatile-year-guggenheim-predicts-90-returns-in-12-months/",
@@ -80,12 +100,12 @@
    {
     "date": "2026-12-24",
     "link": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html",
-    "plain": "Adobe released new artificial intelligence tools to help brands handle shopping and transactions made by personal AI agents.",
+    "plain": "Adobe launched new artificial intelligence tools to help brands manage shopping and transactions driven by personal agents.",
     "source": "Simply Wall St.",
     "summary": "Adobe recently rolled out new AI tools inside Adobe CX Enterprise that let brands recognize personal AI agents, understand shopping intent and streamline agent-led transactions across discovery, checkout and post-purchase journeys. The new Personal Agent Optimization, Experience Manager Sites Optimizer and Commerce Business Agent tools target a growing blind spot where AI agents generate high-intent traffic but often hit errors that block purchases, directly tying Adobe\u2019s AI push to real...",
     "tag": "good",
     "title": "AI Commerce Tools Could Be A Game Changer For Adobe (ADBE)",
-    "why": "New tools attract more business customers and boost software sales."
+    "why": "New products help businesses handle emerging technology trends and attract more customers."
    },
    {
     "date": "2026-12-24",
@@ -100,48 +120,28 @@
    {
     "date": "2026-12-24",
     "link": "https://www.tikr.com/blog/servicenow-is-down-46-5-in-2026-while-revenue-grew-20-5-its-gross-margin-explains-why?ref=yahoofinance&tlnk=yf-261224-vw4v692c",
-    "plain": "",
+    "plain": "ServiceNow experienced a steep stock price drop in 2026 even though its revenue grew by 20 percent.",
     "source": "TIKR",
     "summary": "Key TakeawaysServiceNow stock is down 46. 5% in 2026, a deeper slide than Salesforce or Adobe, even though third-quarter revenue grew 20.",
     "tag": "neutral",
     "title": "ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why",
-    "why": ""
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/23/adobe-vs-okta-which-stock-is-a-better-buy-for-2027/",
-    "plain": "An analyst report noted that Adobe serves over one billion monthly active users.",
-    "source": "Motley Fool",
-    "summary": "Adobe serves over 1 billion monthly active users, while Okta secures more than 20,000 customers with cloud-based identity software.",
-    "tag": "neutral",
-    "title": "Adobe vs. Okta: Which Stock Is a Better Buy for 2027?",
-    "why": "Shows the large size of the user base without new business impact."
-   },
-   {
-    "date": "2026-12-23",
-    "link": "https://247wallst.com/investing/2026/12/23/figma-stock-went-from-122-to-14-in-under-17-months/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Revenue is climbing, free cash flow is positive, and analysts still see big upside. So why does the market keep punishing Figma, and what would it take for the next earnings report to change the story?",
-    "tag": "neutral",
-    "title": "Figma Stock Went From $122 to $14 in Under 17 Months",
-    "why": ""
+    "why": "This news is about another company and does not directly affect Adobe's business operations."
    }
   ],
-  "overview": "Recent news about Adobe highlights new artificial intelligence tools for shopping and notes its large user base compared to other technology companies."
+  "overview": "Recent news discusses competitor Figma's sales growth and valuation, long term predictions that artificial intelligence might wipe out Photoshop, and new artificial intelligence commerce tools launched by Adobe."
  },
- "news_fetched": "2026-12-26",
+ "news_fetched": "2026-12-29",
  "profile": {
   "beta": 1.394,
   "city": "San Jose",
   "country": "United States",
-  "forward_pe": 6.794186,
+  "forward_pe": 6.72764,
   "high_52w": 356.68,
   "industry": "Software - Application",
   "long_name": "Adobe Inc.",
   "low_52w": 190.12,
-  "market_cap": 81459560448.0,
-  "pe": 11.455938,
+  "market_cap": 80661700608.0,
+  "pe": 11.343733,
   "profit_margin": 0.27374,
   "quote_type": "EQUITY",
   "revenue": 26641999872.0,

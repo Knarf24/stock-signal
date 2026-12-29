@@ -65,127 +65,127 @@
  },
  "news": [
   {
-   "date": "2026-12-25",
-   "link": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once/",
-   "source": "24/7 Wall St.",
-   "summary": "Headlines compare a Georgia congresswoman's massive stock disclosure to Nancy Pelosi's trading, but the paperwork tells a different story. Look closer at the dates, the accounts, and who actually manages them before you accept the label.",
-   "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once"
-  },
-  {
-   "date": "2026-12-25",
-   "link": "https://247wallst.com/investing/2026/12/25/the-brutal-choice-between-intel-and-broadcom-burn-20b-in-concrete-or-print-45-3b-in-cash/",
-   "source": "24/7 Wall St.",
-   "summary": "Both chipmakers just reported earnings, and both are riding the AI boom. One is flush with cash while the other can barely build fast enough to meet demand. Which strategy wins 2027, and what single event could change the verdict?",
-   "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt",
+   "date": "2026-12-29",
+   "link": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau",
    "source": "Stocktwits",
-   "summary": "Mizuho Securities\u2019 analyst Jordan Klein is betting on Bloom Energy for 2027's biggest upside while urging caution on major AI chipmakers amid volatile markets.",
-   "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet"
+   "summary": "TSMC's 2nm and 3nm production lines are already committed to major AI accelerator customers and leading smartphone chipmakers, Commercial Times reported.",
+   "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders"
   },
   {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/technology/ai/articles/intel-22-billion-ai-chip-191748293.html",
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings warning, and Micron (MU) and SanDisk (SNDK) surging on AI memory demand.",
+   "title": "Chip stocks are booming, but are they predictable?"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html",
+   "source": "Yahoo Finance Video",
+   "summary": "With tougher U.S. chip export restrictions to China set to take effect January 1, shares of Nvidia (NVDA), Intel (INTC), Strategy (MSTR), Coinbase (COIN), Robinhood (HOOD), Carnival (CCL), Royal Caribbean (RCL), and United Airlines (UAL) are sliding while MP Materials (MP) surges on rare earth fears \u2014 putting the year-end Santa Claus rally at risk.",
+   "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/markets/article/uncle-sams-intel-roller-coaster-52b--36b-with-a-china-chip-showdown-up-next--chart-of-the-day-132651408.html",
+   "source": "Yahoo Finance",
+   "summary": "Trump's chip-law reversal lifted Washington's rare earth stocks and hit its Intel stake.",
+   "title": "Uncle Sam's Intel roller coaster: +$52B, -$36B, with a China chip showdown up next \u2014 Chart of the Day"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
+   "source": "Yahoo Finance",
+   "summary": "Volatility has been the name of the game for chips stocks this year.",
+   "title": "Semiconductor stocks just had their wildest year since the dot-com bust"
+  },
+  {
+   "date": "2026-12-28",
+   "link": "https://finance.yahoo.com/technology/articles/intels-data-center-sales-jumped-203727171.html",
    "source": "GuruFocus.com",
-   "summary": "Intel moved 0.29% lower Thursday, with supply of its new Crescent Island chip looking like the tightest limit.",
-   "title": "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.trefis.com/stock/ionq/articles/638444/don-t-buy-ionq-stock-just-because-it-looks-cheap/2026-12-24",
-   "source": "Trefis",
-   "summary": "If you have been waiting for a better price on IonQ, it looks like you got one. The stock closed on Wednesday more than half below its late-May high, even after rising about a third over the past month. Against its sales, it now costs less than at any quarter end since 2021. But its business still loses far more than it sells, so we think a low price alone does not make now the moment.",
-   "title": "Don't Buy IonQ Stock Just Because It Looks Cheap"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-group-holding-crdo-160752168.html",
-   "source": "Simply Wall St.",
-   "summary": "Credo Technology Group Holding (NasdaqGS:CRDO) appointed veteran chip executive Jeff Richardson as an independent director to its board. Richardson brings prior leadership experience from LSI Corporation, Intel and other large technology companies to Credo's governance bench. Co founder Yat Tung (Job) Lam resigned from the board and moved into a regional leadership role within the business. The board refresh through Jeff Richardson's appointment and Job Lam's exit is important, but investors...",
-   "title": "Credo Technology Group Holding (CRDO) Appoints Jeff Richardson As Independent Director"
+   "summary": "Shares fall 2.68% to $55.54 premarket as chip companies slip ahead of new U.S. export rules.",
+   "title": "Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "36784a79ff72",
+  "digest": "860ef151cd85",
   "items": [
    {
-    "date": "2026-12-25",
-    "link": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Headlines compare a Georgia congresswoman's massive stock disclosure to Nancy Pelosi's trading, but the paperwork tells a different story. Look closer at the dates, the accounts, and who actually manages them before you accept the label.",
-    "tag": "neutral",
-    "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
-    "why": ""
-   },
-   {
-    "date": "2026-12-25",
-    "link": "https://247wallst.com/investing/2026/12/25/the-brutal-choice-between-intel-and-broadcom-burn-20b-in-concrete-or-print-45-3b-in-cash/",
-    "plain": "Intel must spend huge amounts of money to build factories while trying to grow during the artificial intelligence boom.",
-    "source": "24/7 Wall St.",
-    "summary": "Both chipmakers just reported earnings, and both are riding the AI boom. One is flush with cash while the other can barely build fast enough to meet demand. Which strategy wins 2027, and what single event could change the verdict?",
-    "tag": "mixed",
-    "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
-    "why": "Heavy spending is required, but it brings massive new business opportunities."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt",
-    "plain": "",
+    "date": "2026-12-29",
+    "link": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau",
+    "plain": "A major chip manufacturer, TSMC, is reportedly raising its prices for advanced computer chips.",
     "source": "Stocktwits",
-    "summary": "Mizuho Securities\u2019 analyst Jordan Klein is betting on Bloom Energy for 2027's biggest upside while urging caution on major AI chipmakers amid volatile markets.",
+    "summary": "TSMC's 2nm and 3nm production lines are already committed to major AI accelerator customers and leading smartphone chipmakers, Commercial Times reported.",
     "tag": "neutral",
-    "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
-    "why": ""
+    "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
+    "why": "It is about a competitor, not directly about Intel's own operations."
    },
    {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/technology/ai/articles/intel-22-billion-ai-chip-191748293.html",
-    "plain": "Intel has up to twenty-two billion dollars in promises for its artificial intelligence chips, but making them fast enough is a challenge.",
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html",
+    "plain": "Intel issued an earnings warning during a wild year of ups and downs for chip companies.",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings warning, and Micron (MU) and SanDisk (SNDK) surging on AI memory demand.",
+    "tag": "bad",
+    "title": "Chip stocks are booming, but are they predictable?",
+    "why": "Earnings warnings signal financial trouble for the business."
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html",
+    "plain": "New export rules restricting chip sales to China are causing trouble for companies like Intel.",
+    "source": "Yahoo Finance Video",
+    "summary": "With tougher U.S. chip export restrictions to China set to take effect January 1, shares of Nvidia (NVDA), Intel (INTC), Strategy (MSTR), Coinbase (COIN), Robinhood (HOOD), Carnival (CCL), Royal Caribbean (RCL), and United Airlines (UAL) are sliding while MP Materials (MP) surges on rare earth fears \u2014 putting the year-end Santa Claus rally at risk.",
+    "tag": "bad",
+    "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
+    "why": "Export limits reduce the places where Intel can sell its products."
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/markets/article/uncle-sams-intel-roller-coaster-52b--36b-with-a-china-chip-showdown-up-next--chart-of-the-day-132651408.html",
+    "plain": "A policy reversal by the government impacted the value of its financial stake in Intel.",
+    "source": "Yahoo Finance",
+    "summary": "Trump's chip-law reversal lifted Washington's rare earth stocks and hit its Intel stake.",
+    "tag": "mixed",
+    "title": "Uncle Sam's Intel roller coaster: +$52B, -$36B, with a China chip showdown up next \u2014 Chart of the Day",
+    "why": "Government policy changes create uncertainty for business funding and stability."
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
+    "plain": "Chip companies experienced extreme price swings throughout the year, unlike anything seen in decades.",
+    "source": "Yahoo Finance",
+    "summary": "Volatility has been the name of the game for chips stocks this year.",
+    "tag": "neutral",
+    "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
+    "why": "It describes overall market movement rather than direct business results."
+   },
+   {
+    "date": "2026-12-28",
+    "link": "https://finance.yahoo.com/technology/articles/intels-data-center-sales-jumped-203727171.html",
+    "plain": "Intel saw its data center sales jump significantly, but warned that future results will be lower.",
     "source": "GuruFocus.com",
-    "summary": "Intel moved 0.29% lower Thursday, with supply of its new Crescent Island chip looking like the tightest limit.",
-    "tag": "good",
-    "title": "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?",
-    "why": "High customer demand brings strong potential revenue for the business."
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.trefis.com/stock/ionq/articles/638444/don-t-buy-ionq-stock-just-because-it-looks-cheap/2026-12-24",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "If you have been waiting for a better price on IonQ, it looks like you got one. The stock closed on Wednesday more than half below its late-May high, even after rising about a third over the past month. Against its sales, it now costs less than at any quarter end since 2021. But its business still loses far more than it sells, so we think a low price alone does not make now the moment.",
-    "tag": "neutral",
-    "title": "Don't Buy IonQ Stock Just Because It Looks Cheap",
-    "why": ""
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-group-holding-crdo-160752168.html",
-    "plain": "Credo Technology appointed an old Intel leader to its board of directors.",
-    "source": "Simply Wall St.",
-    "summary": "Credo Technology Group Holding (NasdaqGS:CRDO) appointed veteran chip executive Jeff Richardson as an independent director to its board. Richardson brings prior leadership experience from LSI Corporation, Intel and other large technology companies to Credo's governance bench. Co founder Yat Tung (Job) Lam resigned from the board and moved into a regional leadership role within the business. The board refresh through Jeff Richardson's appointment and Job Lam's exit is important, but investors...",
-    "tag": "neutral",
-    "title": "Credo Technology Group Holding (CRDO) Appoints Jeff Richardson As Independent Director",
-    "why": "This is a routine leadership change at another company."
+    "summary": "Shares fall 2.68% to $55.54 premarket as chip companies slip ahead of new U.S. export rules.",
+    "tag": "mixed",
+    "title": "Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower",
+    "why": "High sales are good, but lower future forecasts suggest a slowdown."
    }
   ],
-  "overview": "Intel has billions of dollars promised for its new artificial intelligence chips, but the company must build them fast enough to meet high demand."
+  "overview": "Intel faced a volatile year with high data center sales, upcoming export restrictions to China, and shifting government support."
  },
- "news_fetched": "2026-12-26",
+ "news_fetched": "2026-12-29",
  "profile": {
   "beta": 2.437,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 81100.0,
-  "forward_pe": 31.811417,
+  "forward_pe": 32.57507,
   "high_52w": 142.35,
   "industry": "Semiconductors",
   "long_name": "Intel Corporation",
   "low_52w": 35.82,
-  "market_cap": 303327051776.0,
+  "market_cap": 310608592896.0,
   "profit_margin": -0.20089,
   "quote_type": "EQUITY",
   "revenue": 59891998720.0,
