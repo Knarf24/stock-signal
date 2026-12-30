@@ -83,23 +83,51 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include about 12 million people in Florida, plus wholesale buyers in North America.",
-  "date": "2026-11-30",
-  "makes_money": "The company makes money by selling electricity and energy services to retail and wholesale customers.",
-  "one_liner": "NextEra Energy makes and sends electricity to homes and businesses using wind, solar, and other sources.",
+  "customers": "It serves about 12 million people through roughly 6 million customer accounts in Florida, along with other wholesale customers in North America.",
+  "date": "2026-12-30",
+  "makes_money": "The company brings in money by selling electricity and energy services to retail and wholesale customers.",
+  "one_liner": "NextEra Energy makes and sends electricity to homes and businesses using clean energy and power plants.",
   "sells": [
    "Electric power",
-   "Clean energy assets",
    "Energy storage",
-   "Natural gas and oil"
+   "Transmission lines",
+   "Natural gas"
   ],
   "things_to_know": [
-   "The company operates through different segments including Florida Power and Light Company.",
-   "It produces power from a mix of renewable sources and traditional fuels."
+   "The company operates through segments including Florida Power and Light Company.",
+   "It has thousands of miles of power lines and substations across the region."
   ],
-  "what_it_does": "NextEra Energy generates, stores, and sells electricity. It uses sources like wind, solar, nuclear, and natural gas to make power. It also operates transmission lines to deliver the electricity to customers."
+  "what_it_does": "The company creates, stores, and sends electricity across North America. It uses energy sources like wind, solar, nuclear, and natural gas. It also builds and runs power lines and big batteries."
  },
  "news": [
+  {
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/d/articles/639089/dominion-energy-stock-is-now-a-growth-bet/2026-12-29",
+   "source": "Trefis",
+   "summary": "Dominion Energy is the kind of stock you own for a steady payout from a power company, not for fast growth. Yet its revenue grew about 22% over the twelve months to September 2026. We think that new pace, which Dominion has kept up for only one year, is where nearly all of the stock's upside from here would come from.",
+   "title": "Dominion Energy Stock Is Now A Growth Bet"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/trumps-permitting-law-cuts-upstream-oil-producers-value-7-1-economists-find-so-where-does-that-leave-exxon?ref=yahoofinance&tlnk=yf-261229-886fqrf5",
+   "source": "TIKR",
+   "summary": "Key TakeawaysA new study of 521 energy companies finds the permitting law Trump is touting cuts upstream oil producers\u2019 value by 7. 1%, while renewable power generators gain 4.",
+   "title": "Trump\u2019s Permitting Law Cuts Upstream Oil Producers\u2019 Value 7.1%, Economists Find. So Where Does That Leave Exxon?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/gev/articles/639695/ge-vernova-stock-s-high-cash-yield-depends-on-orders/2026-12-29",
+   "source": "Trefis",
+   "summary": "GE Vernova's free cash flow over the twelve months to September equaled 7.9% of its market value at Monday's close, against 4.2% for the median S&P 500 company. A yield that high usually means a business on sale or one the market expects to shrink. GE Vernova is growing, but its cash has run far ahead of its profit as customers pay to lock in equipment, so the yield is only as solid as the orders behind it.",
+   "title": "GE Vernova Stock's High Cash Yield Depends On Orders"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/devon-energy-vs-dominion-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261229-8jm2v598",
+   "source": "TIKR",
+   "summary": "Key TakeawaysDominion Energy yields 4. 0% on a dividend that has held at $2.",
+   "title": "Devon Energy vs. Dominion: Which Dividend Stock Pays You More in 10 Years?"
+  },
   {
    "date": "2026-12-29",
    "link": "https://www.fool.com/investing/2026/12/28/3-dividend-stocks-retirees-can-count-on-in-any-market/",
@@ -113,116 +141,88 @@
    "source": "TIKR",
    "summary": "Key TakeawaysElon Musk posted that most of China\u2019s energy growth in 2026 came from solar and coal fell below half of its power, adding that China \u201cis making a lot of smart moves. \u201dTesla\u2019s answer, a $10 billion Texas plant built for 100GW of solar a year, isn\u2019t expected to start commercial operations until early 2029.",
    "title": "Musk: \u201cChina Is Making a Lot of Smart Moves\u201d on Solar. Tesla\u2019s 100GW Factory Has to Catch Up"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/energy/articles/ppls-diversified-energy-portfolio-drive-162600224.html",
-   "source": "Zacks",
-   "summary": "PPL's diversified energy mix and expanding generation plans support its earnings growth ambitions as power demand rises.",
-   "title": "Can PPL's Diversified Energy Portfolio Drive Steady Earnings Growth?"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/investing/2026/12/28/long-term-treasuries-yield-nearly-twice-as-much-as-utility-stocks-but-theres-a-trade-off/",
-   "source": "24/7 Wall St.",
-   "summary": "A bigger yield looks like an easy win until you check which payment can be cut, which one never rises, and what your state does with each check. For retirees weighing bonds against utilities, the winner may depend on where you live.",
-   "title": "Long-Term Treasuries Yield Nearly Twice as Much as Utility Stocks but There\u2019s a Trade-Off"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-stock-looks-160551504.html",
-   "source": "Simply Wall St.",
-   "summary": "NextEra Energy has delivered a 51.0% return over the past three years, and with the stock recently closing at US$83.95, the live question is whether that price still lines up with the dividend stream that shareholders are paying for today. A 51.0% gain over three years puts meaningful expectations into the current valuation, which raises the issue of how much of that move is supported by the cash investors receive through dividends. Recent deals such as the US$1.04b XPLR Infrastructure...",
-   "title": "NextEra Energy (NEE) Stock Looks Reasonable Despite Its 51% Run"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/gev/articles/639148/how-far-can-ge-vernova-stock-fall/2026-12-28",
-   "source": "Trefis",
-   "summary": "How much could you lose in GE Vernova? Its price record goes back only to April 2024, and in that short time it has twice fallen by more than a third. Someone who put $500,000 in at its high on June 30, 2026 had lost about $208,000 by its low on December 11, 2026. The company is growing, with sales in its latest quarter up about 27% from a year earlier. But a good company can still be the wrong home for money you need soon after you retire.",
-   "title": "How Far Can GE Vernova Stock Fall?"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "b93630c635e1",
+  "by": "rules",
+  "digest": "f1fd8b435aa4",
   "items": [
    {
     "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/d/articles/639089/dominion-energy-stock-is-now-a-growth-bet/2026-12-29",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Dominion Energy is the kind of stock you own for a steady payout from a power company, not for fast growth. Yet its revenue grew about 22% over the twelve months to September 2026. We think that new pace, which Dominion has kept up for only one year, is where nearly all of the stock's upside from here would come from.",
+    "tag": "good",
+    "title": "Dominion Energy Stock Is Now A Growth Bet",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/trumps-permitting-law-cuts-upstream-oil-producers-value-7-1-economists-find-so-where-does-that-leave-exxon?ref=yahoofinance&tlnk=yf-261229-886fqrf5",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysA new study of 521 energy companies finds the permitting law Trump is touting cuts upstream oil producers\u2019 value by 7. 1%, while renewable power generators gain 4.",
+    "tag": "mixed",
+    "title": "Trump\u2019s Permitting Law Cuts Upstream Oil Producers\u2019 Value 7.1%, Economists Find. So Where Does That Leave Exxon?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/gev/articles/639695/ge-vernova-stock-s-high-cash-yield-depends-on-orders/2026-12-29",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "GE Vernova's free cash flow over the twelve months to September equaled 7.9% of its market value at Monday's close, against 4.2% for the median S&P 500 company. A yield that high usually means a business on sale or one the market expects to shrink. GE Vernova is growing, but its cash has run far ahead of its profit as customers pay to lock in equipment, so the yield is only as solid as the orders behind it.",
+    "tag": "neutral",
+    "title": "GE Vernova Stock's High Cash Yield Depends On Orders",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/devon-energy-vs-dominion-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261229-8jm2v598",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysDominion Energy yields 4. 0% on a dividend that has held at $2.",
+    "tag": "neutral",
+    "title": "Devon Energy vs. Dominion: Which Dividend Stock Pays You More in 10 Years?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
     "link": "https://www.fool.com/investing/2026/12/28/3-dividend-stocks-retirees-can-count-on-in-any-market/",
-    "plain": "An article lists NextEra Energy as a reliable company for paying dividends, which are regular cash payments made to shareholders.",
+    "plain": "",
     "source": "Motley Fool",
     "summary": "If you are looking for reliable dividend stocks, Coca-Cola, Colgate-Palmolive, and NextEra Energy could be good picks.",
     "tag": "neutral",
     "title": "3 Dividend Stocks Retirees Can Count On in Any Market",
-    "why": "It mentions the company but introduces no new business operations."
+    "why": ""
    },
    {
     "date": "2026-12-28",
     "link": "https://www.tikr.com/blog/musk-china-is-making-a-lot-of-smart-moves-on-solar-teslas-100gw-factory-has-to-catch-up?ref=yahoofinance&tlnk=yf-261228-xvx9gx3m",
-    "plain": "Elon Musk praised China for its solar energy growth and discussed Tesla building a large solar plant.",
+    "plain": "",
     "source": "TIKR",
     "summary": "Key TakeawaysElon Musk posted that most of China\u2019s energy growth in 2026 came from solar and coal fell below half of its power, adding that China \u201cis making a lot of smart moves. \u201dTesla\u2019s answer, a $10 billion Texas plant built for 100GW of solar a year, isn\u2019t expected to start commercial operations until early 2029.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Musk: \u201cChina Is Making a Lot of Smart Moves\u201d on Solar. Tesla\u2019s 100GW Factory Has to Catch Up",
-    "why": "This is about competitors and industry trends, not NextEra."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/energy/articles/ppls-diversified-energy-portfolio-drive-162600224.html",
-    "plain": "Another energy company, PPL, is growing its earnings because power demand is rising.",
-    "source": "Zacks",
-    "summary": "PPL's diversified energy mix and expanding generation plans support its earnings growth ambitions as power demand rises.",
-    "tag": "neutral",
-    "title": "Can PPL's Diversified Energy Portfolio Drive Steady Earnings Growth?",
-    "why": "This news is about a different company named PPL."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/investing/2026/12/28/long-term-treasuries-yield-nearly-twice-as-much-as-utility-stocks-but-theres-a-trade-off/",
-    "plain": "An article compares bond payouts to utility stock payouts, noting that utility payments can change.",
-    "source": "24/7 Wall St.",
-    "summary": "A bigger yield looks like an easy win until you check which payment can be cut, which one never rises, and what your state does with each check. For retirees weighing bonds against utilities, the winner may depend on where you live.",
-    "tag": "neutral",
-    "title": "Long-Term Treasuries Yield Nearly Twice as Much as Utility Stocks but There\u2019s a Trade-Off",
-    "why": "It discusses general market comparisons rather than specific company business."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-stock-looks-160551504.html",
-    "plain": "NextEra Energy gained fifty one percent over three years and closed at eighty three dollars and ninety five cents.",
-    "source": "Simply Wall St.",
-    "summary": "NextEra Energy has delivered a 51.0% return over the past three years, and with the stock recently closing at US$83.95, the live question is whether that price still lines up with the dividend stream that shareholders are paying for today. A 51.0% gain over three years puts meaningful expectations into the current valuation, which raises the issue of how much of that move is supported by the cash investors receive through dividends. Recent deals such as the US$1.04b XPLR Infrastructure...",
-    "tag": "neutral",
-    "title": "NextEra Energy (NEE) Stock Looks Reasonable Despite Its 51% Run",
-    "why": "It describes past stock performance and valuation rather than business operations."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/gev/articles/639148/how-far-can-ge-vernova-stock-fall/2026-12-28",
-    "plain": "An analysis discusses stock price drops and sales growth for a different company named GE Vernova.",
-    "source": "Trefis",
-    "summary": "How much could you lose in GE Vernova? Its price record goes back only to April 2024, and in that short time it has twice fallen by more than a third. Someone who put $500,000 in at its high on June 30, 2026 had lost about $208,000 by its low on December 11, 2026. The company is growing, with sales in its latest quarter up about 27% from a year earlier. But a good company can still be the wrong home for money you need soon after you retire.",
-    "tag": "neutral",
-    "title": "How Far Can GE Vernova Stock Fall?",
-    "why": "This article is entirely about a different company."
+    "why": ""
    }
   ],
-  "overview": "Recent news highlights NextEra Energy as a reliable choice for dividend payments, while discussing broader trends in solar energy and utility investments."
+  "overview": null
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 0.588,
   "city": "Juno Beach",
   "country": "United States",
   "employees": 17400.0,
-  "forward_pe": 19.25568,
+  "forward_pe": 19.257969,
   "high_52w": 98.75,
   "industry": "Utilities - Regulated Electric",
   "long_name": "NextEra Energy, Inc.",
   "low_52w": 74.41,
-  "market_cap": 176467329024.0,
-  "pe": 15.160359,
+  "market_cap": 176488316928.0,
+  "pe": 15.162162,
   "profit_margin": 0.40370998,
   "quote_type": "EQUITY",
   "revenue": 28824999936.0,

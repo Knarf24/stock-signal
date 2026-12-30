@@ -83,23 +83,38 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include individuals and businesses that need to send packages and freight.",
-  "date": "2026-11-30",
-  "makes_money": "It makes money by charging customers fees to transport packages, freight, and documents locally and globally.",
-  "one_liner": "United Parcel Service delivers packages and freight around the world.",
+  "customers": "Its customers include people and businesses that need to send packages and freight locally or globally.",
+  "date": "2026-12-30",
+  "makes_money": "The company makes money by charging fees to transport and deliver packages, letters, and freight for customers.",
+  "one_liner": "United Parcel Service ships letters, packages, and freight all over the world.",
   "sells": [
-   "Ground package delivery",
-   "Air shipping services",
-   "International freight forwarding",
-   "Logistics and storage solutions"
+   "Express letters and documents",
+   "Ground and air package delivery",
+   "International freight shipping",
+   "Customs brokerage and insurance",
+   "Healthcare logistics and distribution"
   ],
   "things_to_know": [
-   "The company operates in two main segments which are U.S. Domestic Package and International Package.",
-   "It was founded in 1907 and is based in Atlanta, Georgia."
+   "The company operates through two main segments named U.S. Domestic Package and International Package.",
+   "It provides services across North America, Europe, the Middle East, Africa, Latin America, and Asia."
   ],
-  "what_it_does": "United Parcel Service moves letters, documents, packages, and large freight by air and ground. It operates inside the United States and across international regions including Europe, the Middle East, Africa, Canada, Latin America, and Asia. It also helps businesses with global shipping, customs paperwork, storage, and healthcare logistics."
+  "what_it_does": "United Parcel Service is a package delivery and logistics company. It moves documents, packages, and heavy freight using air and ground services. The company operates both inside the United States and internationally."
  },
  "news": [
+  {
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/a-600000-portfolio-in-verizon-ups-and-omega-healthcare-pays-34286-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261229-7c2vq7gr",
+   "source": "TIKR",
+   "summary": "Key TakeawaysA $600,000 portfolio split evenly across Verizon, UPS and Omega Healthcare Investors pays $33,559 a year in dividends at today\u2019s prices, a 5. 6% yield.",
+   "title": "A $600,000 Portfolio in Verizon, UPS and Omega Healthcare Pays $33,559 a Year in Dividends. Here\u2019s What Happens if One Cuts"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/small-business/articles/ups-seeks-court-order-recover-155720070.html",
+   "source": "FreightWaves",
+   "summary": "UPS is asking a federal judge for permission to enter UniUni warehouses and retrieve thousands of parcels that bankrupt UniUni failed to deliver as well as damages for redelivery expenses. The post UPS wins court order to recover 170K stranded parcels from UniUni appeared first on FreightWaves.",
+   "title": "UPS wins court order to recover 170K stranded parcels from UniUni"
+  },
   {
    "date": "2026-12-28",
    "link": "https://www.tikr.com/blog/a-400000-portfolio-in-ups-altria-and-edison-international-pays-23380-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261228-p9fx5225",
@@ -127,26 +142,32 @@
    "source": "Motley Fool",
    "summary": "The more profitable of these two delivery giants may have less room to improve.",
    "title": "FedEx Stock Has Gained About Twice as Much as UPS Stock in 2026. Here's the One I Think Looks Better for 2027."
-  },
-  {
-   "date": "2026-12-26",
-   "link": "https://www.tikr.com/blog/ups-pays-5-4-billion-in-dividends-and-just-ordered-20-boeing-777s-can-its-cash-cover-both?ref=yahoofinance&tlnk=yf-261226-xcj76g5q",
-   "source": "TIKR",
-   "summary": "Key TakeawaysUPS stock is up 14% in 2026, while rival FedEx has gained 6. 3%.",
-   "title": "UPS Pays $5.4 Billion in Dividends and Just Ordered 20 Boeing 777s. Can Its Cash Cover Both?"
-  },
-  {
-   "date": "2026-12-26",
-   "link": "https://www.marketbeat.com/articles/christmas-isnt-over-for-these-3-stocks-the-business-of-holiday-returns/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "source": "MarketBeat",
-   "summary": "UPS, GXO Logistics, and FedEx stand to benefit from rising post-holiday returns, with analysts comparing each company's earnings, guidance, and stock ratings heading into 2027.",
-   "title": "Christmas Isn't Over for These 3 Stocks: The Business of Holiday Returns"
   }
  ],
  "news_ai": {
   "by": "rules",
-  "digest": "5cfee210c8cf",
+  "digest": "81ea6c99cfa6",
   "items": [
+   {
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/a-600000-portfolio-in-verizon-ups-and-omega-healthcare-pays-34286-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261229-7c2vq7gr",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysA $600,000 portfolio split evenly across Verizon, UPS and Omega Healthcare Investors pays $33,559 a year in dividends at today\u2019s prices, a 5. 6% yield.",
+    "tag": "bad",
+    "title": "A $600,000 Portfolio in Verizon, UPS and Omega Healthcare Pays $33,559 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/small-business/articles/ups-seeks-court-order-recover-155720070.html",
+    "plain": "",
+    "source": "FreightWaves",
+    "summary": "UPS is asking a federal judge for permission to enter UniUni warehouses and retrieve thousands of parcels that bankrupt UniUni failed to deliver as well as damages for redelivery expenses. The post UPS wins court order to recover 170K stranded parcels from UniUni appeared first on FreightWaves.",
+    "tag": "good",
+    "title": "UPS wins court order to recover 170K stranded parcels from UniUni",
+    "why": ""
+   },
    {
     "date": "2026-12-28",
     "link": "https://www.tikr.com/blog/a-400000-portfolio-in-ups-altria-and-edison-international-pays-23380-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261228-p9fx5225",
@@ -186,43 +207,23 @@
     "tag": "neutral",
     "title": "FedEx Stock Has Gained About Twice as Much as UPS Stock in 2026. Here's the One I Think Looks Better for 2027.",
     "why": ""
-   },
-   {
-    "date": "2026-12-26",
-    "link": "https://www.tikr.com/blog/ups-pays-5-4-billion-in-dividends-and-just-ordered-20-boeing-777s-can-its-cash-cover-both?ref=yahoofinance&tlnk=yf-261226-xcj76g5q",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysUPS stock is up 14% in 2026, while rival FedEx has gained 6. 3%.",
-    "tag": "neutral",
-    "title": "UPS Pays $5.4 Billion in Dividends and Just Ordered 20 Boeing 777s. Can Its Cash Cover Both?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-26",
-    "link": "https://www.marketbeat.com/articles/christmas-isnt-over-for-these-3-stocks-the-business-of-holiday-returns/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "plain": "",
-    "source": "MarketBeat",
-    "summary": "UPS, GXO Logistics, and FedEx stand to benefit from rising post-holiday returns, with analysts comparing each company's earnings, guidance, and stock ratings heading into 2027.",
-    "tag": "neutral",
-    "title": "Christmas Isn't Over for These 3 Stocks: The Business of Holiday Returns",
-    "why": ""
    }
   ],
   "overview": null
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 0.917,
   "city": "Atlanta",
   "country": "United States",
   "employees": 460000.0,
-  "forward_pe": 14.280181,
+  "forward_pe": 14.338346,
   "high_52w": 122.41,
   "industry": "Integrated Freight & Logistics",
   "long_name": "United Parcel Service, Inc.",
   "low_52w": 91.56,
-  "market_cap": 98251046912.0,
-  "pe": 22.23314,
+  "market_cap": 98651242496.0,
+  "pe": 22.3237,
   "profit_margin": 0.0484,
   "quote_type": "EQUITY",
   "revenue": 91367997440.0,

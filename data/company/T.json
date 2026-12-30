@@ -83,146 +83,146 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include regular people, large and small businesses, government groups, and wholesale partners.",
-  "date": "2026-11-30",
-  "makes_money": "AT&T makes money by charging customers monthly fees for phone and internet plans, and by selling phones and equipment.",
+  "customers": "Its customers include everyday people, small businesses, large companies, and government agencies.",
+  "date": "2026-12-30",
+  "makes_money": "AT&T makes money by charging customers monthly fees for phone and internet plans, and by selling phones and devices.",
   "one_liner": "AT&T provides phone, internet, and technology services to people and businesses around the world.",
   "sells": [
-   "Wireless phone service",
-   "Smartphones and devices",
-   "Home fiber internet",
-   "Business network services"
+   "Wireless voice and data",
+   "Smartphones and accessories",
+   "Fiber internet and broadband",
+   "Business communication services"
   ],
   "things_to_know": [
-   "The company operates in two main areas called Communications and Latin America.",
-   "It sells its products under several brand names like Cricket, AT&T Fiber, and Unefon."
+   "AT&T operates in two main segments which are Communications and Latin America.",
+   "The company sells its services under several brand names like Cricket and AT&T Fiber."
   ],
-  "what_it_does": "AT&T connects people through wireless networks, home internet, and business phone systems. It also sells phones, chargers, and related gear through its stores and other shops."
+  "what_it_does": "AT&T connects people through wireless networks and home internet. It also sells phones and provides communication tools for businesses and governments."
  },
  "news": [
   {
-   "date": "2026-12-28",
-   "link": "https://www.tikr.com/blog/hennessy-sees-ast-spacemobiles-government-business-alone-at-2-4-billion-to-4-4-billion-a-year-time-to-buy?ref=yahoofinance&tlnk=yf-261228-vmggr934",
-   "source": "TIKR",
-   "summary": "Key TakeawaysHennessy Funds\u2019 Focus Fund managers think AST SpaceMobile\u2019s government work alone could bring in $2. 4 billion to $4.",
-   "title": "Hennessy Sees AST SpaceMobile\u2019s Government Business Alone at $2.4 Billion to $4.4 Billion a Year. Time to Buy?"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/technology/articles/why-ast-spacemobile-asts-central-180606924.html",
+   "source": "Simply Wall St.",
+   "summary": "AST SpaceMobile (NasdaqGS:ASTS) has been selected as the first direct to device satellite partner by the AT&T, T-Mobile and Verizon joint venture targeting U.S. mobile dead zones. The three carrier venture plans to use AST SpaceMobile\u2019s BlueBird satellites to extend coverage to areas currently outside terrestrial mobile reach. AST SpaceMobile and AT&T report successful seamless handoffs between ground networks and BlueBird satellites for FirstNet public safety users. These joint venture and...",
+   "title": "Why Is AST SpaceMobile (ASTS) Central To A New Push To End Dead Zones?"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/personal-finance/2026/12/28/her-father-gave-her-6626-of-att-stock-between-1955-and-1962-she-reinvested-the-dividends-and-kept-every-spinoff-by-1999-she-had-10-stocks-worth-more-than-1-million/",
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/video/did-elon-musk-just-unlock-a-secret-weapon-for-spacex-in-the-ai-arms-race-150534994.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Elon Musk's SpaceX (SPCX) is reportedly receiving major discounts from Nvidia (NVDA) \u2014 which Musk himself denies any special pricing is taking place \u2014 as the space venture plans to spend nearly $250 billion on Nvidia chips in 2027.\n\nYahoo Finance Executive Editor Brian Sozzi dives deeper into SpaceX's relationship with Nvidia.",
+   "title": "Did Elon Musk just unlock a secret weapon for SpaceX in the AI arms race?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/real-estate/articles/dallas-fort-worth-top-office-140000927.html",
+   "source": "The Real Deal",
+   "summary": "(Illustrations by The Real Deal)Dallas-Fort Worth\u2019s largest office tenants placed major bets on the suburbs in 2026, but Y\u2019all Street kept the spotlight on Uptown. Lockheed Martin signed a record-setting lease at the former American Airlines headquarters in Fort Worth, while AT&T expanded its Richardson footprint amid plans to move its headquarters to Plano. Still, Y\u2019all Street landed one of the year\u2019s most high-profile commitments: Morgan Stanley\u2019s planned $1.2 billion, 708,0000-square-foot tow",
+   "title": "Here are Dallas-Fort Worth\u2019s top office leases of 2026"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/t-mobile-us-tmus-still-130619735.html",
+   "source": "Simply Wall St.",
+   "summary": "T-Mobile US has delivered a 58.5% gain over the past five years, yet the stock is down this year, which puts fresh focus on whether today's US$171.25 share price still lines up with what its earnings can support. Recent connectivity deals and product work put more attention on the long term profit story, rather than just near term trading swings. A 58.5% return over five years means long term holders now have meaningful gains at stake, so the key issue is whether the current valuation still...",
+   "title": "Can T-Mobile US (TMUS) Still Justify Its Price On Earnings?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://247wallst.com/investing/2026/12/29/t-mobile-only-started-paying-dividends-in-2023-and-has-already-raised-its-payout-80/",
    "source": "24/7 Wall St.",
-   "summary": "Marjorie Bradt never picked a single one of her ten winning stocks, and that is exactly what made her fortune possible. Her hidden weakness still matters if you want $60,000 a year in dividend income today.",
-   "title": "Her Father Gave Her $6,626 of AT&T Stock Between 1955 and 1962. She Reinvested the Dividends and Kept Every Spinoff. By 1999 She Had 10 Stocks Worth More Than $1 Million"
+   "summary": "T-Mobile's dividend is growing faster than almost anything in telecom, but its starting yield trails Verizon and AT&T by a wide margin. Can rapid raises really make up for a smaller paycheck today, and what could slow them down?",
+   "title": "T-Mobile Only Started Paying Dividends in 2023 and Has Already Raised Its Payout 80%"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/t/articles/639168/is-at-t-stock-stronger-than-it-looks/2026-12-28",
-   "source": "Trefis",
-   "summary": "AT&T is steadily switching off its old copper phone network, and for anyone weighing the stock, that is the change inside the company most worth a closer look. The copper business is shrinking on purpose, yet AT&T's operating margin over the past year was 21.4%, its highest at any quarter-end in ten years. You may still think of AT&T as a slow phone company weighed down by $178 billion of debt, and that debt is real. So how big is the copper shutdown.",
-   "title": "Is AT&T Stock Stronger Than It Looks?"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/investing/2026/12/28/ast-spacemobile-slides-5-despite-an-fcc-plan-that-could-open-up-to-482-mhz-more-spectrum-for-satellite-to-phone-service/",
-   "source": "24/7 Wall St.",
-   "summary": "A regulatory win should have sent AST SpaceMobile soaring. Instead, the three carriers backing it are fighting part of the FCC's plan, and a rival with no need for their blessing might benefit most.",
-   "title": "AST SpaceMobile Slides 5% Despite an FCC Plan That Could Open Up to 482 MHz More Spectrum for Satellite-to-Phone Service"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/technology/articles/5-telecom-stocks-connect-portfolio-140800232.html",
-   "source": "Zacks",
-   "summary": "TMUS, T, VZ, NOK and ERIC enter 2027 with growth opportunities as 5G upgrades, fiber expansion and AI infrastructure investments reshape telecom.",
-   "title": "5 Telecom Stocks to Connect Your Portfolio Into 2027"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/technology/articles/tmus-advanced-automotive-connectivity-solutions-140700326.html",
-   "source": "Zacks",
-   "summary": "T-Mobile helps reshape the automotive industry with 5G and IoT solutions that support connected vehicles, autonomous driving technologies and smart factories.",
-   "title": "Can TMUS' Advanced Automotive Connectivity Solutions Drive Growth?"
+   "date": "2026-12-29",
+   "link": "https://www.fool.com/investing/2026/12/29/the-3-best-telecom-stocks-to-buy-for-2027-whether-you-want-income-or-growth/",
+   "source": "Motley Fool",
+   "summary": "The wireless carrier with the lowest dividend yield arguably has the most attractive stock.",
+   "title": "The 3 Best Telecom Stocks to Buy for 2027, Whether You Want Income or Growth"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "6268302dbbc1",
+  "digest": "f28e6d79b1b4",
   "items": [
    {
-    "date": "2026-12-28",
-    "link": "https://www.tikr.com/blog/hennessy-sees-ast-spacemobiles-government-business-alone-at-2-4-billion-to-4-4-billion-a-year-time-to-buy?ref=yahoofinance&tlnk=yf-261228-vmggr934",
-    "plain": "Fund managers estimate that AST SpaceMobile could earn billions from government contracts alone.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysHennessy Funds\u2019 Focus Fund managers think AST SpaceMobile\u2019s government work alone could bring in $2. 4 billion to $4.",
-    "tag": "neutral",
-    "title": "Hennessy Sees AST SpaceMobile\u2019s Government Business Alone at $2.4 Billion to $4.4 Billion a Year. Time to Buy?",
-    "why": "It concerns an outside partner rather than AT&T directly."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/personal-finance/2026/12/28/her-father-gave-her-6626-of-att-stock-between-1955-and-1962-she-reinvested-the-dividends-and-kept-every-spinoff-by-1999-she-had-10-stocks-worth-more-than-1-million/",
-    "plain": "A long-term investor turned a small gift of AT&T shares into a fortune over decades by keeping dividends and spinoffs.",
-    "source": "24/7 Wall St.",
-    "summary": "Marjorie Bradt never picked a single one of her ten winning stocks, and that is exactly what made her fortune possible. Her hidden weakness still matters if you want $60,000 a year in dividend income today.",
-    "tag": "neutral",
-    "title": "Her Father Gave Her $6,626 of AT&T Stock Between 1955 and 1962. She Reinvested the Dividends and Kept Every Spinoff. By 1999 She Had 10 Stocks Worth More Than $1 Million",
-    "why": "This is a historical success story rather than a current business change."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/t/articles/639168/is-at-t-stock-stronger-than-it-looks/2026-12-28",
-    "plain": "AT&T is shutting down its old copper phone network on purpose, reaching its highest profit margin in ten years despite high debt.",
-    "source": "Trefis",
-    "summary": "AT&T is steadily switching off its old copper phone network, and for anyone weighing the stock, that is the change inside the company most worth a closer look. The copper business is shrinking on purpose, yet AT&T's operating margin over the past year was 21.4%, its highest at any quarter-end in ten years. You may still think of AT&T as a slow phone company weighed down by $178 billion of debt, and that debt is real. So how big is the copper shutdown.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/technology/articles/why-ast-spacemobile-asts-central-180606924.html",
+    "plain": "AT&T joined with other phone companies to use satellites for fixing areas with no mobile service.",
+    "source": "Simply Wall St.",
+    "summary": "AST SpaceMobile (NasdaqGS:ASTS) has been selected as the first direct to device satellite partner by the AT&T, T-Mobile and Verizon joint venture targeting U.S. mobile dead zones. The three carrier venture plans to use AST SpaceMobile\u2019s BlueBird satellites to extend coverage to areas currently outside terrestrial mobile reach. AST SpaceMobile and AT&T report successful seamless handoffs between ground networks and BlueBird satellites for FirstNet public safety users. These joint venture and...",
     "tag": "good",
-    "title": "Is AT&T Stock Stronger Than It Looks?",
-    "why": "Higher profit margins mean the company is keeping more money from its sales."
+    "title": "Why Is AST SpaceMobile (ASTS) Central To A New Push To End Dead Zones?",
+    "why": "It helps the company reach customers in areas with poor service."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/investing/2026/12/28/ast-spacemobile-slides-5-despite-an-fcc-plan-that-could-open-up-to-482-mhz-more-spectrum-for-satellite-to-phone-service/",
-    "plain": "Carriers backing AST SpaceMobile are fighting part of an FCC plan that could open more spectrum for satellite services.",
-    "source": "24/7 Wall St.",
-    "summary": "A regulatory win should have sent AST SpaceMobile soaring. Instead, the three carriers backing it are fighting part of the FCC's plan, and a rival with no need for their blessing might benefit most.",
-    "tag": "mixed",
-    "title": "AST SpaceMobile Slides 5% Despite an FCC Plan That Could Open Up to 482 MHz More Spectrum for Satellite-to-Phone Service",
-    "why": "Regulatory support helps satellite services, but carrier disagreements create friction."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/technology/articles/5-telecom-stocks-connect-portfolio-140800232.html",
-    "plain": "AT&T and other telecom companies enter the coming year with new growth chances from 5G, fiber, and artificial intelligence.",
-    "source": "Zacks",
-    "summary": "TMUS, T, VZ, NOK and ERIC enter 2027 with growth opportunities as 5G upgrades, fiber expansion and AI infrastructure investments reshape telecom.",
-    "tag": "good",
-    "title": "5 Telecom Stocks to Connect Your Portfolio Into 2027",
-    "why": "New upgrades and expansions open up fresh opportunities to grow."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/technology/articles/tmus-advanced-automotive-connectivity-solutions-140700326.html",
-    "plain": "T-Mobile is using advanced 5G and internet of things solutions to support connected vehicles and smart factories.",
-    "source": "Zacks",
-    "summary": "T-Mobile helps reshape the automotive industry with 5G and IoT solutions that support connected vehicles, autonomous driving technologies and smart factories.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/video/did-elon-musk-just-unlock-a-secret-weapon-for-spacex-in-the-ai-arms-race-150534994.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Elon Musk's SpaceX (SPCX) is reportedly receiving major discounts from Nvidia (NVDA) \u2014 which Musk himself denies any special pricing is taking place \u2014 as the space venture plans to spend nearly $250 billion on Nvidia chips in 2027.\n\nYahoo Finance Executive Editor Brian Sozzi dives deeper into SpaceX's relationship with Nvidia.",
     "tag": "neutral",
-    "title": "Can TMUS' Advanced Automotive Connectivity Solutions Drive Growth?",
-    "why": "This news is about a competitor rather than AT&T."
+    "title": "Did Elon Musk just unlock a secret weapon for SpaceX in the AI arms race?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/real-estate/articles/dallas-fort-worth-top-office-140000927.html",
+    "plain": "AT&T expanded its office space in Richardson while planning a headquarters move to Plano.",
+    "source": "The Real Deal",
+    "summary": "(Illustrations by The Real Deal)Dallas-Fort Worth\u2019s largest office tenants placed major bets on the suburbs in 2026, but Y\u2019all Street kept the spotlight on Uptown. Lockheed Martin signed a record-setting lease at the former American Airlines headquarters in Fort Worth, while AT&T expanded its Richardson footprint amid plans to move its headquarters to Plano. Still, Y\u2019all Street landed one of the year\u2019s most high-profile commitments: Morgan Stanley\u2019s planned $1.2 billion, 708,0000-square-foot tow",
+    "tag": "neutral",
+    "title": "Here are Dallas-Fort Worth\u2019s top office leases of 2026",
+    "why": "Office space changes do not directly change daily customer services."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/t-mobile-us-tmus-still-130619735.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "T-Mobile US has delivered a 58.5% gain over the past five years, yet the stock is down this year, which puts fresh focus on whether today's US$171.25 share price still lines up with what its earnings can support. Recent connectivity deals and product work put more attention on the long term profit story, rather than just near term trading swings. A 58.5% return over five years means long term holders now have meaningful gains at stake, so the key issue is whether the current valuation still...",
+    "tag": "neutral",
+    "title": "Can T-Mobile US (TMUS) Still Justify Its Price On Earnings?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://247wallst.com/investing/2026/12/29/t-mobile-only-started-paying-dividends-in-2023-and-has-already-raised-its-payout-80/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "T-Mobile's dividend is growing faster than almost anything in telecom, but its starting yield trails Verizon and AT&T by a wide margin. Can rapid raises really make up for a smaller paycheck today, and what could slow them down?",
+    "tag": "good",
+    "title": "T-Mobile Only Started Paying Dividends in 2023 and Has Already Raised Its Payout 80%",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.fool.com/investing/2026/12/29/the-3-best-telecom-stocks-to-buy-for-2027-whether-you-want-income-or-growth/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "The wireless carrier with the lowest dividend yield arguably has the most attractive stock.",
+    "tag": "good",
+    "title": "The 3 Best Telecom Stocks to Buy for 2027, Whether You Want Income or Growth",
+    "why": ""
    }
   ],
-  "overview": "Recent news about AT&T focuses on its transition away from old copper networks, strong profit margins, and its involvement in the telecom and satellite sectors."
+  "overview": "Recent news covers AT&T working with other carriers on satellite coverage and making real estate changes with its offices."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 0.461,
   "city": "Dallas",
   "country": "United States",
   "employees": 133030.0,
-  "forward_pe": 9.43538,
+  "forward_pe": 9.4084,
   "high_52w": 29.44,
   "industry": "Telecom Services",
   "long_name": "AT&T Inc.",
   "low_52w": 19.89,
-  "market_cap": 164908875776.0,
-  "pe": 13.090909,
+  "market_cap": 164437311488.0,
+  "pe": 13.053475,
   "profit_margin": 0.101940006,
   "quote_type": "EQUITY",
   "revenue": 128852000768.0,

@@ -2,10 +2,10 @@
  "dividends": [],
  "explain": {
   "by": "gemini",
-  "customers": "The customers are members worldwide who pay to watch streaming content.",
-  "date": "2026-11-30",
-  "makes_money": "Netflix brings in money by charging members for streaming content. Revenue is the total money brought in from these services.",
-  "one_liner": "Netflix lets you watch movies, shows, and games over the internet.",
+  "customers": "People worldwide who pay for a membership to watch streaming content.",
+  "date": "2026-12-30",
+  "makes_money": "Netflix makes money by charging members fees to stream content on their devices.",
+  "one_liner": "Netflix lets you watch shows and movies over the internet on your devices.",
   "sells": [
    "TV series",
    "Feature films",
@@ -14,136 +14,135 @@
    "Live programming"
   ],
   "things_to_know": [
-   "Netflix operates a 55-acre film and television production lot in Los Angeles.",
-   "The company was incorporated in 1997 and is headquartered in California.",
-   "Netflix has about 16,000 employees."
+   "Netflix works on many internet-connected devices like TVs and phones.",
+   "The company owns a large film and television production lot in Los Angeles."
   ],
-  "what_it_does": "Netflix provides entertainment services all over the world. It offers TV shows, documentaries, movies, games, and live programs in many languages. Members can watch this content on internet-connected devices like TVs, digital players, set-top boxes, and phones."
+  "what_it_does": "Netflix provides entertainment services around the world. It offers TV shows, movies, games, and live events."
  },
  "news": [
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/video/netflix-vs-paramount-skydance-why-content-is-still-king-for-streaming-stocks-163641860.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Sylvia Jablonski, Defiance ETFs CIO joins Yahoo Finance's Jake Conley to discuss how streaming companies like Netflix (NFLX) and Paramount Skydance (SKYD) navigate job cuts and growing AI challenges. Jablonski explains why \"content is still king\" and why Netflix's consistent output and global moat make it a standout over classic media competitors.",
-   "title": "Netflix vs. Paramount Skydance: Why 'content is still king' for streaming stocks"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-dips-more-broader-214502031.html",
+   "source": "Zacks",
+   "summary": "In the most recent trading session, Netflix (NFLX) closed at $63.02, indicating a -2.44% shift from the previous trading day.",
+   "title": "Netflix (NFLX) Dips More Than Broader Market: What You Should Know"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/nflx/articles/639249/is-netflix-stock-cheap-enough-to-buy-yet/2026-12-28",
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-netflix-could-214337605.html",
+   "source": "GuruFocus.com",
+   "summary": "The Big Short investor questions Netflix's increasingly fragile growth strategy.",
+   "title": "Michael Burry Warns Netflix Could Make a Surprising Mistake"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-vs-disney-valuation-comparison-212218582.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- Netflix Inc (NFLX) screens as the better value. Walt Disney (DIS) looks fairly valued. The two now trade at almost the same forward P/E, but Netflix is growing about twice as fast with far higher returns. Prices are as of Dec 29, 2026, 3:49 PM EST. Other metrics carry their own stamps, mostly Sep 30, 2026.",
+   "title": "Netflix vs. Disney: valuation comparison and pairs trade thesis"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/dis/articles/639726/walt-disney-stock-is-priced-ahead-of-its-profits/2026-12-29",
    "source": "Trefis",
-   "summary": "Netflix stock is still close to 40% below the high it reached in April, even after rising about 11% over the past month. At that price you can own a business still growing revenue at double digits for far less than buyers paid in the spring. So is now the moment to buy, or would you be early.",
-   "title": "Is Netflix Stock Cheap Enough To Buy Yet?"
+   "summary": "When a stock gains about 42% in six months while the S&P 500 ends roughly flat, owners tend to assume the business behind it took off. Walt Disney's business did get better over the fiscal year that ended in early October. But since then the shares have kept climbing on the same twelve months of profit. Today's price is paying in advance for growth that management has promised and not yet reported.",
+   "title": "Walt Disney Stock Is Priced Ahead Of Its Profits"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.thestreet.com/investing/michael-burry-netflix-red-flags",
-   "source": "TheStreet",
-   "summary": "Price increases have become a bigger part of the plan, and he worries about what the streaming company tries next.",
-   "title": "Michael Burry sees 2 red flags behind your Netflix bill"
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/netflix-fell-31-because-they-just-dont-have-the-shows-per-josh-brown-time-to-buy?ref=yahoofinance&tlnk=yf-261229-3qpm29fm",
+   "source": "TIKR",
+   "summary": "Key TakeawaysNetflix stock is down 31% in 2026, and Josh Brown blames a lack of hit shows and movies. Analysts still expect Netflix\u2019s revenue to grow about 11% in 2027, with price increases helping to offset slow growth in viewing.",
+   "title": "Netflix Fell 31% Because They \u201cJust Don\u2019t Have the Shows,\u201d per Josh Brown. Time to Buy?"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/media-advertising/articles/netflix-nflx-just-gave-investors-170746267.html",
-   "source": "Simply Wall St.",
-   "summary": "Netflix (NFLX) secured exclusive US English and Spanish rights to the 2030 and 2034 men's World Cups in a deal reportedly worth up to US$4b, putting long term live sports ambitions in sharper focus. Netflix shares have picked up some short term momentum, with a 1 day share price return of 1.3% and a 7 day gain of 4.0%, even though the stock is still down 27.9% year to date and the 1 year total shareholder return of 30.3% decline contrasts with a 34.7% gain over three years and a 9.8% total...",
-   "title": "Netflix (NFLX) Just Gave Investors Something To Think About"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/dis/articles/639060/can-you-live-off-disney-stock-once-the-paycheck-stops/2026-12-28",
-   "source": "Trefis",
-   "summary": "Many people who own Walt Disney stock, earned at work or bought years ago, see it as the safest thing they own. It closed Thursday at about $136, its highest price of the past 12 months, a calm moment to decide what to do with it. Once your paycheck stops, those shares become the money you live on. A stock can be a good one and still be wrong for money you need soon.",
-   "title": "Can You Live Off Disney Stock In Retirement?"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/investing/2026/12/28/spotify-crossed-300m-subs-and-got-punished-26-time-to-dump-netflixs-317b-crown-for-the-cheaper-streamer/",
+   "date": "2026-12-29",
+   "link": "https://247wallst.com/investing/2026/12/29/bill-ackman-dumped-netflix-at-22-62-in-2022-its-64-60-now-and-cheap-again/",
    "source": "24/7 Wall St.",
-   "summary": "Spotify blew past 300 million subscribers and still watched its stock sag, while Netflix widened margins and stumbled on ads. One streamer trades at half the earnings multiple of the other, so which one deserves your money?",
-   "title": "Spotify Crossed 300M Subs and Got Punished 26%\u2014Time to Dump Netflix\u2019s $317B Crown for the Cheaper Streamer"
+   "summary": "Bill Ackman bailed on Netflix after a brutal earnings shock, then quietly bought back in and keeps adding shares. What changed his mind, and why does a familiar valuation number make the stock look so tempting again?",
+   "title": "Bill Ackman Dumped Netflix at $22.62 in 2022. It\u2019s $64.60 Now, and Cheap Again"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "8363a4862e82",
+  "digest": "5cd19abd723e",
   "items": [
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/video/netflix-vs-paramount-skydance-why-content-is-still-king-for-streaming-stocks-163641860.html",
-    "plain": "An expert noted that Netflix stands out from competitors due to steady content and a global reach, despite job cuts and artificial intelligence challenges.",
-    "source": "Yahoo Finance Video",
-    "summary": "Sylvia Jablonski, Defiance ETFs CIO joins Yahoo Finance's Jake Conley to discuss how streaming companies like Netflix (NFLX) and Paramount Skydance (SKYD) navigate job cuts and growing AI challenges. Jablonski explains why \"content is still king\" and why Netflix's consistent output and global moat make it a standout over classic media competitors.",
-    "tag": "good",
-    "title": "Netflix vs. Paramount Skydance: Why 'content is still king' for streaming stocks",
-    "why": "Strong global content and steady output help beat competitors."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/nflx/articles/639249/is-netflix-stock-cheap-enough-to-buy-yet/2026-12-28",
-    "plain": "Netflix stock is priced lower than its spring high, even though the business continues to grow its money coming in at double digits.",
-    "source": "Trefis",
-    "summary": "Netflix stock is still close to 40% below the high it reached in April, even after rising about 11% over the past month. At that price you can own a business still growing revenue at double digits for far less than buyers paid in the spring. So is now the moment to buy, or would you be early.",
-    "tag": "good",
-    "title": "Is Netflix Stock Cheap Enough To Buy Yet?",
-    "why": "Revenue growth shows the underlying business remains strong."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.thestreet.com/investing/michael-burry-netflix-red-flags",
-    "plain": "An investor named Michael Burry raised concerns about how much Netflix relies on price increases for its monthly bills and what it might try next.",
-    "source": "TheStreet",
-    "summary": "Price increases have become a bigger part of the plan, and he worries about what the streaming company tries next.",
-    "tag": "mixed",
-    "title": "Michael Burry sees 2 red flags behind your Netflix bill",
-    "why": "Raising prices helps revenue but creates customer concern."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/media-advertising/articles/netflix-nflx-just-gave-investors-170746267.html",
-    "plain": "Netflix bought the United States broadcasting rights for the men's World Cups in 2030 and 2034 in a huge multi-billion dollar deal.",
-    "source": "Simply Wall St.",
-    "summary": "Netflix (NFLX) secured exclusive US English and Spanish rights to the 2030 and 2034 men's World Cups in a deal reportedly worth up to US$4b, putting long term live sports ambitions in sharper focus. Netflix shares have picked up some short term momentum, with a 1 day share price return of 1.3% and a 7 day gain of 4.0%, even though the stock is still down 27.9% year to date and the 1 year total shareholder return of 30.3% decline contrasts with a 34.7% gain over three years and a 9.8% total...",
-    "tag": "good",
-    "title": "Netflix (NFLX) Just Gave Investors Something To Think About",
-    "why": "Securing major live sports expands long term streaming options."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/dis/articles/639060/can-you-live-off-disney-stock-once-the-paycheck-stops/2026-12-28",
-    "plain": "This article discusses retirement planning and whether Walt Disney stock is safe to live on, without mentioning Netflix details.",
-    "source": "Trefis",
-    "summary": "Many people who own Walt Disney stock, earned at work or bought years ago, see it as the safest thing they own. It closed Thursday at about $136, its highest price of the past 12 months, a calm moment to decide what to do with it. Once your paycheck stops, those shares become the money you live on. A stock can be a good one and still be wrong for money you need soon.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-dips-more-broader-214502031.html",
+    "plain": "Netflix shares dropped by more than two percent in the latest trading session.",
+    "source": "Zacks",
+    "summary": "In the most recent trading session, Netflix (NFLX) closed at $63.02, indicating a -2.44% shift from the previous trading day.",
     "tag": "neutral",
-    "title": "Can You Live Off Disney Stock In Retirement?",
-    "why": "This news is about Disney and retirement, not Netflix."
+    "title": "Netflix (NFLX) Dips More Than Broader Market: What You Should Know",
+    "why": "Daily stock price changes do not change core business operations."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/investing/2026/12/28/spotify-crossed-300m-subs-and-got-punished-26-time-to-dump-netflixs-317b-crown-for-the-cheaper-streamer/",
-    "plain": "Netflix widened its profit margins and struggled with ads while another streaming platform reached a huge subscriber milestone.",
-    "source": "24/7 Wall St.",
-    "summary": "Spotify blew past 300 million subscribers and still watched its stock sag, while Netflix widened margins and stumbled on ads. One streamer trades at half the earnings multiple of the other, so which one deserves your money?",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-netflix-could-214337605.html",
+    "plain": "An investor warned that Netflix might make mistakes with its future growth plans.",
+    "source": "GuruFocus.com",
+    "summary": "The Big Short investor questions Netflix's increasingly fragile growth strategy.",
+    "tag": "bad",
+    "title": "Michael Burry Warns Netflix Could Make a Surprising Mistake",
+    "why": "Risky growth strategies can harm future business success."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-vs-disney-valuation-comparison-212218582.html",
+    "plain": "Financial analysis shows Netflix is growing much faster and earning higher returns than Disney.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- Netflix Inc (NFLX) screens as the better value. Walt Disney (DIS) looks fairly valued. The two now trade at almost the same forward P/E, but Netflix is growing about twice as fast with far higher returns. Prices are as of Dec 29, 2026, 3:49 PM EST. Other metrics carry their own stamps, mostly Sep 30, 2026.",
+    "tag": "good",
+    "title": "Netflix vs. Disney: valuation comparison and pairs trade thesis",
+    "why": "Faster growth and higher returns show a strong business."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/dis/articles/639726/walt-disney-stock-is-priced-ahead-of-its-profits/2026-12-29",
+    "plain": "Walt Disney stock prices are climbing based on promises of future growth rather than current profits.",
+    "source": "Trefis",
+    "summary": "When a stock gains about 42% in six months while the S&P 500 ends roughly flat, owners tend to assume the business behind it took off. Walt Disney's business did get better over the fiscal year that ended in early October. But since then the shares have kept climbing on the same twelve months of profit. Today's price is paying in advance for growth that management has promised and not yet reported.",
+    "tag": "neutral",
+    "title": "Walt Disney Stock Is Priced Ahead Of Its Profits",
+    "why": "This headline focuses entirely on a competitor, Disney."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/netflix-fell-31-because-they-just-dont-have-the-shows-per-josh-brown-time-to-buy?ref=yahoofinance&tlnk=yf-261229-3qpm29fm",
+    "plain": "Netflix dropped in 2026 due to fewer hits, but analysts expect revenue to grow.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysNetflix stock is down 31% in 2026, and Josh Brown blames a lack of hit shows and movies. Analysts still expect Netflix\u2019s revenue to grow about 11% in 2027, with price increases helping to offset slow growth in viewing.",
     "tag": "mixed",
-    "title": "Spotify Crossed 300M Subs and Got Punished 26%\u2014Time to Dump Netflix\u2019s $317B Crown for the Cheaper Streamer",
-    "why": "Wider profit margins help, but advertising struggles present challenges."
+    "title": "Netflix Fell 31% Because They \u201cJust Don\u2019t Have the Shows,\u201d per Josh Brown. Time to Buy?",
+    "why": "Fewer hits hurt viewing, but rising prices help bring in money."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://247wallst.com/investing/2026/12/29/bill-ackman-dumped-netflix-at-22-62-in-2022-its-64-60-now-and-cheap-again/",
+    "plain": "A well-known investor who previously sold Netflix has bought back in and continues adding shares.",
+    "source": "24/7 Wall St.",
+    "summary": "Bill Ackman bailed on Netflix after a brutal earnings shock, then quietly bought back in and keeps adding shares. What changed his mind, and why does a familiar valuation number make the stock look so tempting again?",
+    "tag": "good",
+    "title": "Bill Ackman Dumped Netflix at $22.62 in 2022. It\u2019s $64.60 Now, and Cheap Again",
+    "why": "Renewed support from a major investor shows confidence."
    }
   ],
-  "overview": "Netflix faces questions about streaming challenges and price increases, while securing major live sports rights and standing out from competitors through steady global content."
+  "overview": "Netflix faces concerns about its growth strategy and hit shows, but experts note it is growing faster than competitors."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 1.59,
   "city": "Los Gatos",
   "country": "United States",
   "employees": 16000.0,
-  "forward_pe": 17.188166,
+  "forward_pe": 16.770433,
   "high_52w": 108.95,
   "industry": "Entertainment",
   "long_name": "Netflix, Inc.",
   "low_52w": 56.56,
-  "market_cap": 265268658176.0,
-  "pe": 18.670519,
+  "market_cap": 258821718016.0,
+  "pe": 18.216763,
   "profit_margin": 0.29691,
   "quote_type": "EQUITY",
   "revenue": 49734631424.0,

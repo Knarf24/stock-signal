@@ -83,147 +83,147 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include everyday homeowners and professional workers like builders, contractors, and handymen.",
-  "date": "2026-11-30",
-  "makes_money": "The company brings in money by selling products and services to customers through its physical stores, websites, and mobile applications.",
-  "one_liner": "Home Depot is a huge store where people buy items to fix and build their houses.",
+  "customers": "Its customers are everyday homeowners and professional workers like contractors, electricians, and plumbers.",
+  "date": "2026-12-30",
+  "makes_money": "The company makes money by selling products and services to everyday homeowners and professional builders. Revenue is the total money brought in from these sales.",
+  "one_liner": "Home Depot sells tools, building materials, and home repair products.",
   "sells": [
    "Building materials",
-   "Home improvement products",
    "Lawn and garden products",
-   "Tool rentals",
+   "Home improvement products",
+   "Decor products",
    "Installation services"
   ],
   "things_to_know": [
-   "The business operates in the home improvement retail industry in the United States and internationally.",
-   "It serves both individual do-it-yourself shoppers and professional trade workers."
+   "The company operates both in the United States and internationally.",
+   "It sells goods through physical stores, websites, and mobile applications."
   ],
-  "what_it_does": "The company runs retail stores and websites that sell building materials, tools, and garden supplies. It also rents out equipment and offers installation services for items like flooring and water heaters."
+  "what_it_does": "Home Depot is a huge home improvement store. It operates physical stores and websites where people buy items to fix up or build houses. It also rents out tools and equipment."
  },
  "news": [
+  {
+   "date": "2026-12-29",
+   "link": "https://247wallst.com/investing/2026/12/29/home-depot-pays-a-bigger-dividend-but-lowes-is-growing-its-payout-more-than-twice-as-fast/",
+   "source": "24/7 Wall St.",
+   "summary": "One home improvement giant hands retirees the bigger check today, but the other quietly keeps more cash in reserve and raises its payout faster. For income investors planning the next decade, which trade-off should win?",
+   "title": "Home Depot Pays a Bigger Dividend but Lowe\u2019s Is Growing Its Payout More Than Twice as Fast"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
+   "source": "Kiplinger",
+   "summary": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
+   "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/low/articles/639799/lowe-s-is-growing-around-its-do-it-yourself-slowdown/2026-12-29",
+   "source": "Trefis",
+   "summary": "You may think of Lowe's Companies as the store homeowners visit for weekend projects, and you pay about 18 times its earnings over the past year for it, less than the S&P 500's roughly 22. On its February 2025 earnings call, management pointed to \"pressure on DIY discretionary spending\". On its November 18 call, it made its case through contractors, online sales and two acquired businesses. We think the do-it-yourself slowdown has not gone away, and Lowe's is growing around it.",
+   "title": "Lowe's Is Growing Around Its Do-It-Yourself Slowdown"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/real-estate/articles/home-depots-repair-maintenance-sales-125900286.html",
+   "source": "Zacks",
+   "summary": "HD's repair and maintenance sales gain momentum as Pro demand and digital growth offset housing-market challenges.",
+   "title": "Home Depot's Repair & Maintenance Sales Rise: Is It Sustainable?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/opinion-home-prices-stay-very-range-bound-rising-just-1-to-2-5-home-depot-cant-count-on-richer-homeowners?ref=yahoofinance&tlnk=yf-261229-xf59jm3x",
+   "source": "TIKR",
+   "summary": "Key TakeawaysMorgan Stanley\u2019s Jim Egan expects home prices to rise just 1% to 2. 5% over the next 12 to 24 months.",
+   "title": "Opinion: Home Prices Stay \u201cVery Range Bound,\u201d Rising Just 1% to 2.5%. Home Depot Can\u2019t Count on Richer Homeowners"
+  },
   {
    "date": "2026-12-28",
    "link": "https://247wallst.com/investing/2026/12/28/home-depot-or-lowes-1000-in-the-smaller-rival-came-out-more-than-300-ahead-over-the-past-decade/",
    "source": "24/7 Wall St.",
    "summary": "A decade ago, one home improvement giant looked like the clear leader while the other scrambled to keep pace. A CEO overhaul, aggressive buybacks, and a housing slump rewrote that story, and the scoreboard may surprise you.",
    "title": "Home Depot or Lowe\u2019s? $1,000 in the Smaller Rival Came Out More Than $300 Ahead Over the Past Decade"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://www.tikr.com/blog/oneok-or-home-depot-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261228-8p3xgp98",
-   "source": "TIKR",
-   "summary": "Key TakeawaysONEOK yields 4. 5% and Home Depot yields 2.",
-   "title": "ONEOK or Home Depot: I Can Only Pick One Dividend Stock for the Next 20 Years. Here\u2019s Mine"
-  },
-  {
-   "date": "2026-12-27",
-   "link": "https://www.tikr.com/blog/dorian-lpg-or-home-depot-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261227-p8cjrh2q",
-   "source": "TIKR",
-   "summary": "Key TakeawaysDorian LPG has fixed over 99% of this quarter\u2019s days at more than $116,000 a day, and its stock yields 5. 9%, more than twice Home Depot\u2019s 2.",
-   "title": "Dorian LPG or Home Depot: Only One Gets My Dividend Dollars for the Next 10 Years"
-  },
-  {
-   "date": "2026-12-26",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/26/home-depot-vs-uber-technologies-which-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Home Depot generated about $12.6 billion in free cash flow in the fiscal year ended Feb. 1, 2026, while Uber's debt-to-equity ratio sits at about 0.4x.",
-   "title": "Home Depot vs. Uber Technologies: Which Stock Is a Better Buy for 2027?"
-  },
-  {
-   "date": "2026-12-26",
-   "link": "https://www.tikr.com/blog/home-depot-or-kimberly-clark-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261226-6vq4gcfw",
-   "source": "TIKR",
-   "summary": "Key TakeawaysKimberly-Clark yields 5. 0% and Home Depot yields 2.",
-   "title": "Home Depot or Kimberly-Clark: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine"
-  },
-  {
-   "date": "2026-12-25",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-stock-looks-190759794.html",
-   "source": "Simply Wall St.",
-   "summary": "Home Depot has drifted lower over the past five years, with the share price down 7.7%, even as the business continues to lean on a long record of profitability and dividends. That gap between a softer share performance and a resilient cash generating franchise raises a simple question for investors who hold or watch the stock today, whether the current valuation lines up with the cash it can realistically produce. The 5 year share price decline of 7.7% puts the spotlight on whether the...",
-   "title": "Home Depot (HD) Stock Looks Fully Valued Following Its 8% Five Year Slide"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "e8de58ba66e6",
+  "by": "gemini",
+  "digest": "60b241b33604",
   "items": [
+   {
+    "date": "2026-12-29",
+    "link": "https://247wallst.com/investing/2026/12/29/home-depot-pays-a-bigger-dividend-but-lowes-is-growing-its-payout-more-than-twice-as-fast/",
+    "plain": "Home Depot pays a bigger cash reward to shareholders, but rival Lowe is increasing its payout at a much faster rate.",
+    "source": "24/7 Wall St.",
+    "summary": "One home improvement giant hands retirees the bigger check today, but the other quietly keeps more cash in reserve and raises its payout faster. For income investors planning the next decade, which trade-off should win?",
+    "tag": "neutral",
+    "title": "Home Depot Pays a Bigger Dividend but Lowe\u2019s Is Growing Its Payout More Than Twice as Fast",
+    "why": "It shows regular shareholder payments, but does not directly change retail sales."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
+    "plain": "A financial media article ranks all thirty stocks in a major market index with recommendations to buy, sell, or hold.",
+    "source": "Kiplinger",
+    "summary": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
+    "tag": "neutral",
+    "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
+    "why": "This is an external opinion piece about stock ratings, not business operations."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/low/articles/639799/lowe-s-is-growing-around-its-do-it-yourself-slowdown/2026-12-29",
+    "plain": "Lowe is finding ways to grow its business despite a slowdown in weekend do-it-yourself project spending by regular homeowners.",
+    "source": "Trefis",
+    "summary": "You may think of Lowe's Companies as the store homeowners visit for weekend projects, and you pay about 18 times its earnings over the past year for it, less than the S&P 500's roughly 22. On its February 2025 earnings call, management pointed to \"pressure on DIY discretionary spending\". On its November 18 call, it made its case through contractors, online sales and two acquired businesses. We think the do-it-yourself slowdown has not gone away, and Lowe's is growing around it.",
+    "tag": "neutral",
+    "title": "Lowe's Is Growing Around Its Do-It-Yourself Slowdown",
+    "why": "This news is about a direct competitor rather than Home Depot itself."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/real-estate/articles/home-depots-repair-maintenance-sales-125900286.html",
+    "plain": "Home Depot sales for home repairs and maintenance are growing as professional builders and online orders help overcome weak housing markets.",
+    "source": "Zacks",
+    "summary": "HD's repair and maintenance sales gain momentum as Pro demand and digital growth offset housing-market challenges.",
+    "tag": "good",
+    "title": "Home Depot's Repair & Maintenance Sales Rise: Is It Sustainable?",
+    "why": "Higher sales from professionals and online orders directly increase company revenue."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/opinion-home-prices-stay-very-range-bound-rising-just-1-to-2-5-home-depot-cant-count-on-richer-homeowners?ref=yahoofinance&tlnk=yf-261229-xf59jm3x",
+    "plain": "Analysts expect home prices to stay mostly flat, meaning Home Depot cannot rely on wealthier homeowners spending more on big projects.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysMorgan Stanley\u2019s Jim Egan expects home prices to rise just 1% to 2. 5% over the next 12 to 24 months.",
+    "tag": "bad",
+    "title": "Opinion: Home Prices Stay \u201cVery Range Bound,\u201d Rising Just 1% to 2.5%. Home Depot Can\u2019t Count on Richer Homeowners",
+    "why": "Slow home price growth limits spending on large home improvement projects."
+   },
    {
     "date": "2026-12-28",
     "link": "https://247wallst.com/investing/2026/12/28/home-depot-or-lowes-1000-in-the-smaller-rival-came-out-more-than-300-ahead-over-the-past-decade/",
-    "plain": "",
+    "plain": "An investment comparison over the past ten years shows that a smaller rival generated higher financial returns than Home Depot.",
     "source": "24/7 Wall St.",
     "summary": "A decade ago, one home improvement giant looked like the clear leader while the other scrambled to keep pace. A CEO overhaul, aggressive buybacks, and a housing slump rewrote that story, and the scoreboard may surprise you.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "Home Depot or Lowe\u2019s? $1,000 in the Smaller Rival Came Out More Than $300 Ahead Over the Past Decade",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.tikr.com/blog/oneok-or-home-depot-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261228-8p3xgp98",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysONEOK yields 4. 5% and Home Depot yields 2.",
-    "tag": "neutral",
-    "title": "ONEOK or Home Depot: I Can Only Pick One Dividend Stock for the Next 20 Years. Here\u2019s Mine",
-    "why": ""
-   },
-   {
-    "date": "2026-12-27",
-    "link": "https://www.tikr.com/blog/dorian-lpg-or-home-depot-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261227-p8cjrh2q",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysDorian LPG has fixed over 99% of this quarter\u2019s days at more than $116,000 a day, and its stock yields 5. 9%, more than twice Home Depot\u2019s 2.",
-    "tag": "neutral",
-    "title": "Dorian LPG or Home Depot: Only One Gets My Dividend Dollars for the Next 10 Years",
-    "why": ""
-   },
-   {
-    "date": "2026-12-26",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/26/home-depot-vs-uber-technologies-which-stock-is-a-better-buy-for-2027/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Home Depot generated about $12.6 billion in free cash flow in the fiscal year ended Feb. 1, 2026, while Uber's debt-to-equity ratio sits at about 0.4x.",
-    "tag": "neutral",
-    "title": "Home Depot vs. Uber Technologies: Which Stock Is a Better Buy for 2027?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-26",
-    "link": "https://www.tikr.com/blog/home-depot-or-kimberly-clark-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261226-6vq4gcfw",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysKimberly-Clark yields 5. 0% and Home Depot yields 2.",
-    "tag": "neutral",
-    "title": "Home Depot or Kimberly-Clark: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
-    "why": ""
-   },
-   {
-    "date": "2026-12-25",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-stock-looks-190759794.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Home Depot has drifted lower over the past five years, with the share price down 7.7%, even as the business continues to lean on a long record of profitability and dividends. That gap between a softer share performance and a resilient cash generating franchise raises a simple question for investors who hold or watch the stock today, whether the current valuation lines up with the cash it can realistically produce. The 5 year share price decline of 7.7% puts the spotlight on whether the...",
-    "tag": "good",
-    "title": "Home Depot (HD) Stock Looks Fully Valued Following Its 8% Five Year Slide",
-    "why": ""
+    "why": "This looks at past stock market performance rather than current store business."
    }
   ],
-  "overview": null
+  "overview": "Recent news covers Home Depot increasing its dividend payout to shareholders while facing growth comparisons with its rival Lowe's. The company is seeing steady sales from professional contractors and repairs, though slow housing markets and limited home price growth pose ongoing challenges."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 0.907,
   "city": "Atlanta",
   "country": "United States",
   "employees": 470000.0,
-  "forward_pe": 21.138851,
+  "forward_pe": 21.062979,
   "high_52w": 397.63,
   "industry": "Home Improvement Retail",
   "long_name": "The Home Depot, Inc.",
   "low_52w": 277.15,
-  "market_cap": 330837884928.0,
-  "pe": 23.266666,
+  "market_cap": 329650438144.0,
+  "pe": 23.183157,
   "profit_margin": 0.08375,
   "quote_type": "EQUITY",
   "revenue": 171222007808.0,

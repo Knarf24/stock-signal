@@ -2,147 +2,147 @@
  "dividends": [],
  "explain": {
   "by": "gemini",
-  "customers": "Consumers, independent sellers, developers, enterprises, content creators, and advertisers pay Amazon.",
-  "date": "2026-11-30",
-  "makes_money": "Money comes in from selling products, charging for subscriptions and ads, and providing cloud computing and data services to clients.",
+  "customers": "Its customers include everyday consumers, independent sellers, creators, developers, advertisers, and large enterprises.",
+  "date": "2026-12-30",
+  "makes_money": "Amazon brings in money by selling products and content directly to shoppers, charging fees to third-party sellers, running ads, offering subscriptions like Amazon Prime, and renting out computer and technology services.",
   "one_liner": "Amazon sells goods online and in stores, rents out computer space, and makes electronic devices.",
   "sells": [
-   "Consumer retail products",
-   "Electronic devices",
+   "Consumer products",
+   "Electronic devices like Kindle and Echo",
    "Cloud computing and data services",
    "Advertising services",
-   "Subscriptions like Amazon Prime"
+   "Amazon Prime memberships"
   ],
   "things_to_know": [
    "Amazon operates through three main segments known as North America, International, and Amazon Web Services.",
-   "The company provides platforms that let third-party sellers, authors, and creators publish and sell their own content and products."
+   "The company provides programs that allow third-party sellers and content creators to publish and sell their own items in its stores."
   ],
-  "what_it_does": "Amazon operates online and physical stores where people buy everyday merchandise and content. It also makes electronic devices like Kindle and Fire TV, creates media content, and rents out cloud computing and data services to other businesses. Additionally, it offers advertising and a membership program called Amazon Prime."
+  "what_it_does": "Amazon runs online and physical stores where people can buy many different products. It also rents out computer power and storage to other businesses through a part called Amazon Web Services. Additionally, the company makes electronic devices and creates media content."
  },
  "news": [
   {
-   "date": "2026-12-29",
-   "link": "https://www.thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai",
-   "source": "TheStreet",
-   "summary": "Cramer defers to Josh Brown on IBM, who says Big Blue is a quantum, cybersecurity, and AI implementation play.",
-   "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'"
+   "date": "2026-12-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
+   "source": "Stocktwits",
+   "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
+   "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/synopsys-snps-bargain-ansys-integration-030806885.html",
-   "source": "Simply Wall St.",
-   "summary": "Why Synopsys Is Back In Focus Synopsys (SNPS) has moved back onto investors' radar after analysts highlighted the business as a preferred way to gain exposure to AI driven chip design heading into 2027. That renewed attention comes as the stock trades roughly flat over the past month, following a 12% decline over the past year. Recent trading tells a mixed story. Momentum has faded in the short term, with the share price down 11% over the past week and lower year to date, while the 5 year...",
-   "title": "Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?"
+   "date": "2026-12-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK",
+   "source": "Stocktwits",
+   "summary": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan. 7, amid strong AI demand.",
+   "title": "AWS Raises Nvidia B200 Rental Rates By 10% \u2014 What's Driving The Hikes"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://www.fool.com/investing/2026/12/28/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-the-ai-boom/",
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html",
+   "source": "Benzinga",
+   "summary": "Quick Read Sen. Elizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were in effect. Amazon reportedly received approximately $640 million in...",
+   "title": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: \u2018Big Corporations Are Scamming You\u2019"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://www.fool.com/investing/2026/12/29/one-ai-stock-to-buy-in-2027-and-hold-for-five-years/",
    "source": "Motley Fool",
-   "summary": "Amazon\u2019s homegrown processors could help it earn more from AI workloads that don\u2019t require GPUs.",
-   "title": "Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom."
+   "summary": "This tech giant is well-positioned to leverage the AI race to reach greater heights.",
+   "title": "One AI Stock to Buy in 2027 and Hold for Five Years"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/technology/article/amazon-ai-health-assistant-flaw-could-have-exposed-patient-data-ft-reports-160309821.html",
-   "source": "Yahoo Finance",
-   "summary": "Cybersecurity researchers tricked Amazon's (AMZN) AI healthcare assistant into identifying a potential flaw in its own code that it said could have exposed patient information, including identification numbers, the Financial Times reported Monday.",
-   "title": "Amazon AI health assistant flaw could have exposed patient data, FT reports"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html",
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-stock-looks-reasonable-001208735.html",
    "source": "Simply Wall St.",
-   "summary": "Amazon.com (NasdaqGS:AMZN) is in talks with Meta and OpenAI to connect AI shopping agents to its marketplace. The discussions focus on a \"fair fee\" model that could apply when external AI agents drive purchases on Amazon. Negotiators are weighing how AI-driven product recommendations might affect Amazon's sponsored listings and related advertising income. Amazon is also debating data access and revenue sharing terms with Meta and OpenAI that could shape future AI retail partnerships. These...",
-   "title": "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?"
+   "summary": "Vistra has delivered a very large 5 year share price gain, yet the recent pullback and fresh nuclear partnerships leave a simple question hanging over the stock. Are investors now paying a price that its current and expected earnings can reasonably carry. Over the past 5 years the stock has risen about 7x, which puts a lot of weight on whether the underlying profit stream can support that kind of re rating. The new nuclear power agreements with Amazon, including the long term power purchase...",
+   "title": "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- Starting Friday, Amazon can tap a loan of up to $80 billion to help pay for the machines behind its artificial intelligence push.",
-   "title": "Risky business: Amazon\u2019s purported $80B chip loan deal with Nvidia set to open"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html",
+   "source": "Yahoo Finance",
+   "summary": "A lot of market risk is still being tied up in one area.",
+   "title": "The AI trade has swallowed the stock market. Investors are barely noticing \u2014 yet."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "b4e036f340e4",
+  "digest": "a3079f8633b2",
   "items": [
    {
-    "date": "2026-12-29",
-    "link": "https://www.thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "Cramer defers to Josh Brown on IBM, who says Big Blue is a quantum, cybersecurity, and AI implementation play.",
+    "date": "2026-12-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
+    "plain": "An investor named Chris Camillo favors Amazon over Tesla, though he still watches Tesla products closely.",
+    "source": "Stocktwits",
+    "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
     "tag": "neutral",
-    "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
-    "why": ""
+    "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+    "why": "It is an investor opinion, not a direct business change."
    },
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/synopsys-snps-bargain-ansys-integration-030806885.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Why Synopsys Is Back In Focus Synopsys (SNPS) has moved back onto investors' radar after analysts highlighted the business as a preferred way to gain exposure to AI driven chip design heading into 2027. That renewed attention comes as the stock trades roughly flat over the past month, following a 12% decline over the past year. Recent trading tells a mixed story. Momentum has faded in the short term, with the share price down 11% over the past week and lower year to date, while the 5 year...",
-    "tag": "neutral",
-    "title": "Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.fool.com/investing/2026/12/28/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-the-ai-boom/",
-    "plain": "Amazon's own computer chips could help the company make more money from artificial intelligence work that does not need graphics processors.",
-    "source": "Motley Fool",
-    "summary": "Amazon\u2019s homegrown processors could help it earn more from AI workloads that don\u2019t require GPUs.",
+    "date": "2026-12-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK",
+    "plain": "Amazon's cloud computer division is increasing the rental cost for powerful artificial intelligence chips due to high customer demand.",
+    "source": "Stocktwits",
+    "summary": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan. 7, amid strong AI demand.",
     "tag": "good",
-    "title": "Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.",
-    "why": "Custom chips can lower costs and create new revenue streams."
+    "title": "AWS Raises Nvidia B200 Rental Rates By 10% \u2014 What's Driving The Hikes",
+    "why": "Higher rental prices can bring in more revenue."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/technology/article/amazon-ai-health-assistant-flaw-could-have-exposed-patient-data-ft-reports-160309821.html",
-    "plain": "Security researchers found a potential flaw in an Amazon artificial intelligence healthcare assistant that could have exposed patient identification data.",
-    "source": "Yahoo Finance",
-    "summary": "Cybersecurity researchers tricked Amazon's (AMZN) AI healthcare assistant into identifying a potential flaw in its own code that it said could have exposed patient information, including identification numbers, the Financial Times reported Monday.",
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html",
+    "plain": "Senator Elizabeth Warren criticized Amazon for keeping tariff refunds instead of giving the savings back to shoppers.",
+    "source": "Benzinga",
+    "summary": "Quick Read Sen. Elizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were in effect. Amazon reportedly received approximately $640 million in...",
     "tag": "bad",
-    "title": "Amazon AI health assistant flaw could have exposed patient data, FT reports",
-    "why": "Security flaws can harm user trust and lead to regulatory scrutiny."
+    "title": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: \u2018Big Corporations Are Scamming You\u2019",
+    "why": "Public criticism and potential loss of consumer trust."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html",
-    "plain": "Amazon is talking with Meta and OpenAI about connecting external artificial intelligence shopping agents to its marketplace and discussing fair fees.",
+    "date": "2026-12-30",
+    "link": "https://www.fool.com/investing/2026/12/29/one-ai-stock-to-buy-in-2027-and-hold-for-five-years/",
+    "plain": "An article discusses a major technology company well-positioned to use artificial intelligence for growth.",
+    "source": "Motley Fool",
+    "summary": "This tech giant is well-positioned to leverage the AI race to reach greater heights.",
+    "tag": "neutral",
+    "title": "One AI Stock to Buy in 2027 and Hold for Five Years",
+    "why": "It is an opinion piece about future growth."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-stock-looks-reasonable-001208735.html",
+    "plain": "A power company named Vistra secured new nuclear energy deals and saw its share price grow over five years.",
     "source": "Simply Wall St.",
-    "summary": "Amazon.com (NasdaqGS:AMZN) is in talks with Meta and OpenAI to connect AI shopping agents to its marketplace. The discussions focus on a \"fair fee\" model that could apply when external AI agents drive purchases on Amazon. Negotiators are weighing how AI-driven product recommendations might affect Amazon's sponsored listings and related advertising income. Amazon is also debating data access and revenue sharing terms with Meta and OpenAI that could shape future AI retail partnerships. These...",
-    "tag": "mixed",
-    "title": "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
-    "why": "New shopping tools could bring sales but disrupt current advertising income."
+    "summary": "Vistra has delivered a very large 5 year share price gain, yet the recent pullback and fresh nuclear partnerships leave a simple question hanging over the stock. Are investors now paying a price that its current and expected earnings can reasonably carry. Over the past 5 years the stock has risen about 7x, which puts a lot of weight on whether the underlying profit stream can support that kind of re rating. The new nuclear power agreements with Amazon, including the long term power purchase...",
+    "tag": "neutral",
+    "title": "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
+    "why": "This news is about a different company, not Amazon."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html",
-    "plain": "Amazon can access a loan of up to eighty billion dollars to help pay for the hardware behind its artificial intelligence push.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- Starting Friday, Amazon can tap a loan of up to $80 billion to help pay for the machines behind its artificial intelligence push.",
-    "tag": "good",
-    "title": "Risky business: Amazon\u2019s purported $80B chip loan deal with Nvidia set to open",
-    "why": "Funding helps build necessary infrastructure for artificial intelligence growth."
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html",
+    "plain": "A news report discusses how much financial risk in the stock market is tied to artificial intelligence.",
+    "source": "Yahoo Finance",
+    "summary": "A lot of market risk is still being tied up in one area.",
+    "tag": "neutral",
+    "title": "The AI trade has swallowed the stock market. Investors are barely noticing \u2014 yet.",
+    "why": "It is general market commentary rather than company news."
    }
   ],
-  "overview": "Amazon is expanding its artificial intelligence tools and chip technology, but faces privacy concerns and negotiations over future shopping assistants."
+  "overview": "Amazon is raising prices for renting computer chips used in artificial intelligence and is facing criticism from a government official over keeping tariff refunds."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 1.46,
   "city": "Seattle",
   "country": "United States",
   "employees": 1638000.0,
-  "forward_pe": 25.069183,
+  "forward_pe": 25.064608,
   "high_52w": 287.2,
   "industry": "Internet Retail",
   "long_name": "Amazon.com, Inc.",
   "low_52w": 196.0,
-  "market_cap": 2963232522240.0,
-  "pe": 22.153599,
+  "market_cap": 2962691457024.0,
+  "pe": 22.149555,
   "profit_margin": 0.16900998,
   "quote_type": "EQUITY",
   "revenue": 797455024128.0,

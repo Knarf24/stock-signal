@@ -84,145 +84,146 @@
  "explain": {
   "by": "gemini",
   "customers": "Its customers include everyday consumers, sellers, financial institutions, and government entities.",
-  "date": "2026-11-30",
-  "makes_money": "Visa makes money by charging fees for processing payment transactions and moving funds across its network.",
+  "date": "2026-12-30",
+  "makes_money": "Visa makes money by charging fees when people use its network and products to make payments or transfer funds.",
   "one_liner": "Visa helps people and businesses send and receive money safely using cards and digital networks.",
   "sells": [
-   "Credit, debit, and prepaid cards",
-   "Tap to pay and click to pay services",
-   "Money movement platforms like Visa Direct",
-   "Risk detection and prevention solutions"
+   "Credit and debit cards",
+   "Payment processing network",
+   "Money transfer services",
+   "Risk detection tools",
+   "Consulting services"
   ],
   "things_to_know": [
-   "Visa operates internationally and is based in San Francisco, California.",
-   "The company was founded in 1958 and employs tens of thousands of people."
+   "Visa operates globally and was founded in 1958.",
+   "The company relies on its VisaNet network to handle payment transactions."
   ],
-  "what_it_does": "Visa is a technology company that runs a large payment network called VisaNet. This network handles the approval and clearing of card payments all over the world. It also provides extra tools for security, fraud prevention, and moving money between accounts."
+  "what_it_does": "Visa is a technology company that runs a large payment network called VisaNet. This network connects banks, stores, and buyers so payments can happen quickly. It also provides extra tools like fraud protection and digital wallets."
  },
  "news": [
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-apple-visa-202500132.html",
-   "source": "Zacks",
-   "summary": "Apple, Visa and Cisco benefit from AI innovation, digital payments and networking demand, despite rising costs and regulatory challenges.",
-   "title": "Top Analyst Reports for Apple, Visa & Cisco"
+   "date": "2026-12-29",
+   "link": "https://www.cryptoprowl.com/releases/polygon-tops-1-trillion-in-stablecoin-transfers-in-record-2026-8564",
+   "source": "CryptoProwl",
+   "summary": "Polygon, the blockchain network behind the POL (CRYPTO: $POL) token, moved more than $1 trillion in stablecoins in ...",
+   "title": "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/healthcare/articles/visa-v-targets-telehealth-payments-180543969.html",
-   "source": "Simply Wall St.",
-   "summary": "Visa (NYSE: V) has partnered with payments platform GIDX to build a unified payment and risk stack for telehealth providers. The collaboration targets emerging digital health markets, with tools for payments, risk management, and patient authentication delivered in one suite. GIDX plans to embed Visa services into its existing infrastructure so telehealth platforms can use card payments and security tools through a single connection. Visa's GIDX telehealth partnership is important, but...",
-   "title": "Visa (V) Targets Telehealth Payments With A New Risk And Authentication Suite"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/ma/articles/639061/half-of-2-million-in-mastercard-is-too-much/2026-12-28",
-   "source": "Trefis",
-   "summary": "If Mastercard is now a big part of your savings, it probably got there slowly. You bought shares years ago, or got them at work, and they kept climbing. At its highest close in a year, the stock feels like a reward, but it is also a risk. Once you retire and live on this money, half your savings in Mastercard is too much, and a quarter is already a lot.",
-   "title": "Half Of $2 Million In Mastercard Is Too Much"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/v/articles/639076/visa-is-strong-yet-1-million-once-fell-to-481-000/2026-12-28",
-   "source": "Trefis",
-   "summary": "Many people close to retirement hold most of their savings in Visa shares and see it as the stock they can stop worrying about. On Thursday it closed at its highest price of the past year, about $447. Yet in 2008 and 2009 it lost about half its value. Visa is a strong company, but it is not a safe place for money you need in the next few years.",
-   "title": "Is Visa Stock Safe For Money You Need Soon?"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://www.kiplinger.com/investing/my-annual-top-stock-picks-2027",
+   "date": "2026-12-29",
+   "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
    "source": "Kiplinger",
-   "summary": "James Glassman's annual stock picks for Kiplinger have had an annual return of 12.3% over the last 20 years. Here's what he recommends for 2027.",
-   "title": "My Annual Top 10 Stock Picks: 2027"
+   "summary": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
+   "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-fintech-stocks-2027-stablecoins-142500135.html",
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/v/articles/639939/own-visa-mastercard-leans-less-on-us-shoppers/2026-12-29",
+   "source": "Trefis",
+   "summary": "If you own Visa or Mastercard, it's natural to think of them as the same business with different logos, so a slowdown in American shopping should hit both the same way. They do run the same kind of card network, but they don't lean on the American shopper equally. Visa earned about 38% of its net revenue in the U.S. in its year to September 2026, while Mastercard earned about 29% in 2025. If 2027 brings a slowdown that stays in U.S. consumer spending, we think Mastercard holds up a little better",
+   "title": "Own Visa? Mastercard Leans Less On US Shoppers"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://247wallst.com/investing/2026/12/29/gta-vi-hype-vs-real-cash-flow-own-take-two-interactive-or-hide-in-visas-tollbooth/",
+   "source": "24/7 Wall St.",
+   "summary": "One company waited on a blockbuster game and posted a loss. The other collected a fee on every swipe and finished a record year. With GTA VI finally out, the market has already started picking a side, and the cash flow numbers may explain why.",
+   "title": "GTA VI Hype vs. Real Cash Flow: Own Take-Two Interactive or Hide in Visa\u2019s Tollbooth?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-125500880.html",
    "source": "Zacks",
-   "summary": "Stablecoin growth opens payment opportunities for SOFI, DLO and CRCL as adoption expands and regulatory clarity advances.",
-   "title": "3 Fintech Stocks for 2027 as Stablecoins Create Payment Opportunities"
+   "summary": "AAPL, V and CSCO benefit from AI innovation, digital payments and networking demand, while XMAX and PPIH pursue business expansion opportunities.",
+   "title": "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.electronicpaymentsinternational.com/news/halan-taps-modupay-to-roll-out-visa-prepaid-cards-in-egypt/",
+   "source": "Electronic Payments",
+   "summary": "Modupay supports the product across the full card lifecycle, from manufacturing to transaction processing.",
+   "title": "Halan taps Modupay to roll out Visa prepaid cards in Egypt"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "258d4e2925ee",
+  "digest": "4cf1b57aeef9",
   "items": [
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-apple-visa-202500132.html",
-    "plain": "Visa is benefiting from digital payments and artificial intelligence, even though it faces rising costs and new rules.",
-    "source": "Zacks",
-    "summary": "Apple, Visa and Cisco benefit from AI innovation, digital payments and networking demand, despite rising costs and regulatory challenges.",
-    "tag": "good",
-    "title": "Top Analyst Reports for Apple, Visa & Cisco",
-    "why": "Digital payments and artificial intelligence help grow their business."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/healthcare/articles/visa-v-targets-telehealth-payments-180543969.html",
-    "plain": "Visa teamed up with a platform to create payment and security tools for virtual doctor visits.",
-    "source": "Simply Wall St.",
-    "summary": "Visa (NYSE: V) has partnered with payments platform GIDX to build a unified payment and risk stack for telehealth providers. The collaboration targets emerging digital health markets, with tools for payments, risk management, and patient authentication delivered in one suite. GIDX plans to embed Visa services into its existing infrastructure so telehealth platforms can use card payments and security tools through a single connection. Visa's GIDX telehealth partnership is important, but...",
-    "tag": "good",
-    "title": "Visa (V) Targets Telehealth Payments With A New Risk And Authentication Suite",
-    "why": "It helps Visa expand into new digital health markets."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/ma/articles/639061/half-of-2-million-in-mastercard-is-too-much/2026-12-28",
-    "plain": "An article discusses how having too much of one company in your retirement savings is risky.",
-    "source": "Trefis",
-    "summary": "If Mastercard is now a big part of your savings, it probably got there slowly. You bought shares years ago, or got them at work, and they kept climbing. At its highest close in a year, the stock feels like a reward, but it is also a risk. Once you retire and live on this money, half your savings in Mastercard is too much, and a quarter is already a lot.",
+    "date": "2026-12-29",
+    "link": "https://www.cryptoprowl.com/releases/polygon-tops-1-trillion-in-stablecoin-transfers-in-record-2026-8564",
+    "plain": "Polygon reached over $1 trillion in stablecoin transfers.",
+    "source": "CryptoProwl",
+    "summary": "Polygon, the blockchain network behind the POL (CRYPTO: $POL) token, moved more than $1 trillion in stablecoins in ...",
     "tag": "neutral",
-    "title": "Half Of $2 Million In Mastercard Is Too Much",
-    "why": "This is general retirement advice rather than news about Visa."
+    "title": "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026",
+    "why": "This is general blockchain news without direct mention of Visa."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/v/articles/639076/visa-is-strong-yet-1-million-once-fell-to-481-000/2026-12-28",
-    "plain": "Visa reached a high stock price, but investments can still lose value during tough economic times.",
-    "source": "Trefis",
-    "summary": "Many people close to retirement hold most of their savings in Visa shares and see it as the stock they can stop worrying about. On Thursday it closed at its highest price of the past year, about $447. Yet in 2008 and 2009 it lost about half its value. Visa is a strong company, but it is not a safe place for money you need in the next few years.",
-    "tag": "neutral",
-    "title": "Is Visa Stock Safe For Money You Need Soon?",
-    "why": "It discusses personal savings risk rather than business operations."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.kiplinger.com/investing/my-annual-top-stock-picks-2027",
-    "plain": "A publication shared its yearly list of recommended stocks to buy for the upcoming year.",
+    "date": "2026-12-29",
+    "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
+    "plain": "An article ranked various stocks on the Dow Jones index.",
     "source": "Kiplinger",
-    "summary": "James Glassman's annual stock picks for Kiplinger have had an annual return of 12.3% over the last 20 years. Here's what he recommends for 2027.",
+    "summary": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
     "tag": "neutral",
-    "title": "My Annual Top 10 Stock Picks: 2027",
-    "why": "It is a general investment list without specific business news."
+    "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
+    "why": "It does not provide specific business news about Visa."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/3-fintech-stocks-2027-stablecoins-142500135.html",
-    "plain": "Growth in digital currencies is creating new payment opportunities for various financial technology companies.",
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/v/articles/639939/own-visa-mastercard-leans-less-on-us-shoppers/2026-12-29",
+    "plain": "Visa earns about 38 percent of its net revenue in the United States.",
+    "source": "Trefis",
+    "summary": "If you own Visa or Mastercard, it's natural to think of them as the same business with different logos, so a slowdown in American shopping should hit both the same way. They do run the same kind of card network, but they don't lean on the American shopper equally. Visa earned about 38% of its net revenue in the U.S. in its year to September 2026, while Mastercard earned about 29% in 2025. If 2027 brings a slowdown that stays in U.S. consumer spending, we think Mastercard holds up a little better",
+    "tag": "mixed",
+    "title": "Own Visa? Mastercard Leans Less On US Shoppers",
+    "why": "A slowdown in American shopping impacts Visa more than some competitors."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://247wallst.com/investing/2026/12/29/gta-vi-hype-vs-real-cash-flow-own-take-two-interactive-or-hide-in-visas-tollbooth/",
+    "plain": "Visa collected a fee on every card swipe and finished a record year.",
+    "source": "24/7 Wall St.",
+    "summary": "One company waited on a blockbuster game and posted a loss. The other collected a fee on every swipe and finished a record year. With GTA VI finally out, the market has already started picking a side, and the cash flow numbers may explain why.",
+    "tag": "good",
+    "title": "GTA VI Hype vs. Real Cash Flow: Own Take-Two Interactive or Hide in Visa\u2019s Tollbooth?",
+    "why": "Collecting transaction fees drives steady cash flow for the business."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-125500880.html",
+    "plain": "Visa benefits from rising demand for digital payments and artificial intelligence.",
     "source": "Zacks",
-    "summary": "Stablecoin growth opens payment opportunities for SOFI, DLO and CRCL as adoption expands and regulatory clarity advances.",
-    "tag": "neutral",
-    "title": "3 Fintech Stocks for 2027 as Stablecoins Create Payment Opportunities",
-    "why": "It discusses other companies and digital currencies rather than Visa."
+    "summary": "AAPL, V and CSCO benefit from AI innovation, digital payments and networking demand, while XMAX and PPIH pursue business expansion opportunities.",
+    "tag": "good",
+    "title": "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International",
+    "why": "Growing demand for digital payments increases usage of its network."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.electronicpaymentsinternational.com/news/halan-taps-modupay-to-roll-out-visa-prepaid-cards-in-egypt/",
+    "plain": "Halan partnered with Modupay to launch Visa prepaid cards in Egypt.",
+    "source": "Electronic Payments",
+    "summary": "Modupay supports the product across the full card lifecycle, from manufacturing to transaction processing.",
+    "tag": "good",
+    "title": "Halan taps Modupay to roll out Visa prepaid cards in Egypt",
+    "why": "New prepaid cards expand Visa's reach into new markets."
    }
   ],
-  "overview": "Visa benefits from digital payments and artificial intelligence, while launching new tools for telehealth payments."
+  "overview": "Recent news highlights Visa's strong fee revenue, lower reliance on U.S. shoppers compared to peers, and expansion into Egypt with prepaid cards."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 0.768,
   "city": "San Francisco",
   "country": "United States",
   "employees": 34800.0,
-  "forward_pe": 26.067816,
+  "forward_pe": 26.05674,
   "high_52w": 448.63,
   "industry": "Credit Services",
   "long_name": "Visa Inc.",
   "low_52w": 293.89,
-  "market_cap": 833490845696.0,
-  "pe": 35.910038,
+  "market_cap": 833136689152.0,
+  "pe": 35.89478,
   "profit_margin": 0.51203996,
   "quote_type": "EQUITY",
   "revenue": 45902999552.0,

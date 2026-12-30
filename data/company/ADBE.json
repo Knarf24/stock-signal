@@ -2,146 +2,145 @@
  "dividends": [],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include individuals, businesses, marketers, developers, and large enterprise organizations.",
-  "date": "2026-11-30",
-  "makes_money": "Adobe makes money by selling software licenses to customers through its website and app stores. It also earns revenue by offering subscriptions to its software-as-a-service platforms.",
-  "one_liner": "Adobe makes computer programs that help people create and share digital art, videos, and business content.",
+  "customers": "Its customers include individual creators, students, small business owners, and large corporate enterprises.",
+  "date": "2026-12-30",
+  "makes_money": "Adobe makes money by selling and licensing its software and services to customers directly through its website and app stores, as well as through various partners and distributors.",
+  "one_liner": "Adobe makes computer software that helps people create, manage, and share digital content.",
   "sells": [
-   "Digital Media products",
-   "Digital Experience platform",
-   "Publishing and Advertising solutions",
+   "Content creation tools",
+   "Customer experience platforms",
+   "Publishing and advertising solutions",
    "Consulting and training services"
   ],
   "things_to_know": [
-   "Adobe operates through three main segments: Digital Media, Digital Experience, and Publishing and Advertising.",
-   "The company distributes its products through a network of retailers, app stores, and partners, as well as directly to consumers.",
-   "Adobe has a strategic alliance with HUMAIN to develop generative artificial intelligence models and applications."
+   "The company works with a strategic partner named HUMAIN to develop artificial intelligence models and applications.",
+   "Adobe distributes its products globally through a network of retailers, software developers, and mobile app stores."
   ],
-  "what_it_does": "Adobe is a technology company that provides software and services for creating, publishing, and managing digital content. Its tools are used by creators, businesses, and large enterprises around the world. The company also offers consulting, training, and technical support."
+  "what_it_does": "Adobe is a global technology company that builds software for designing graphics, editing videos, and making documents. It also provides tools that help businesses measure and improve how they interact with customers online. Additionally, the company offers consulting, training, and support services."
  },
  "news": [
   {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/fig/articles/638981/figma-stock-got-much-cheaper-as-its-sales-grew/2026-12-28",
-   "source": "Trefis",
-   "summary": "When a stock loses most of its value in a year, it is natural to assume the business behind it is in trouble. Figma stock fell about 64% in the year to Thursday, December 24, while the S&P 500 returned 8.5%, yet the design software company's sales grew about 44% over the twelve months to September. What fell is the price investors pay for those sales, and the one real change in the business is that Figma's AI tools cost money to run while its growth slows.",
-   "title": "Figma Stock Got Much Cheaper As Its Sales Grew"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/video/the-saaspocalypse-isnt-over-its-just-gone-into-stealth-mode-214633576.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Markets and Data Editor joins Deirdre Bosa Live to break down the ongoing \"stealth SaaSpocalypse,\" which software companies are still feeling the pain, and why the sector's struggles aren't getting more attention on Wall Street.",
+   "title": "The SaaSpocalypse isn't over. It's just gone into stealth mode"
   },
   {
-   "date": "2026-12-27",
-   "link": "https://www.tikr.com/blog/apple-will-be-eventually-swallowed-by-the-digital-singularity-per-naval-ravikant-can-its-premium-survive?ref=yahoofinance&tlnk=yf-261227-m9jq89h8",
-   "source": "TIKR",
-   "summary": "Key TakeawaysAngelList co-founder Naval Ravikant said on Christmas Eve that Apple will be \u201ceventually swallowed by the digital singularity,\u201d and that AI will wipe out apps like Adobe\u2019s Photoshop and Booking Holdings\u2019 Kayak. Apple trades at 37x forward earnings, above its 29x five-year average, though analysts expect EPS growth of about 5% in fiscal 2027.",
-   "title": "Apple Will Be \u201cEventually Swallowed by the Digital Singularity,\u201d per Naval Ravikant. Can Its Premium Survive?"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
+   "source": "GuruFocus.com",
+   "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
+   "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027"
   },
   {
-   "date": "2026-12-25",
-   "link": "https://247wallst.com/investing/2026/12/25/salesforces-15-one-month-drop-caps-a-volatile-year-guggenheim-predicts-90-returns-in-12-months/",
-   "source": "24/7 Wall St.",
-   "summary": "Salesforce posted record earnings, beat estimates, and still hit a five-year low. Now one analyst says the market got it wrong, while the company's own CFO and a slowing backlog tell two very different stories about what comes next.",
-   "title": "Salesforce\u2019s 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 12 Months"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html",
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/does-adobe-adbe-trade-discount-160710058.html",
    "source": "Simply Wall St.",
-   "summary": "Adobe recently rolled out new AI tools inside Adobe CX Enterprise that let brands recognize personal AI agents, understand shopping intent and streamline agent-led transactions across discovery, checkout and post-purchase journeys. The new Personal Agent Optimization, Experience Manager Sites Optimizer and Commerce Business Agent tools target a growing blind spot where AI agents generate high-intent traffic but often hit errors that block purchases, directly tying Adobe\u2019s AI push to real...",
-   "title": "AI Commerce Tools Could Be A Game Changer For Adobe (ADBE)"
+   "summary": "Adobe has rolled out new AI driven commerce tools and the share price now reflects a long stretch of weak returns, which raises a blunt question for investors about whether the current valuation is still supported by its earnings power. Over the past 3 years, Adobe has delivered a share price decline of 65.3%, which puts the focus squarely on whether the earnings multiple now lines up with Fair Ratio. The launch of AI focused CX Enterprise tools tied to rising AI referred retail traffic can...",
+   "title": "Does Adobe (ADBE) Trade At A Discount After Its AI Push?"
   },
   {
-   "date": "2026-12-24",
-   "link": "https://www.trefis.com/stock/crm/articles/638394/is-salesforce-stock-still-worth-holding/2026-12-24",
-   "source": "Trefis",
-   "summary": "You may have held Salesforce for many years, and sticking with it has been hard lately. The stock closed at about $154 on Wednesday, more than 40% below its best close of the past year in late December 2025. We think the business is still sound, so the stock can be worth holding. The harder question is how much of your money it should be once you live on it.",
-   "title": "Is Salesforce Stock Still Worth Holding?"
+   "date": "2026-12-29",
+   "link": "https://www.barchart.com/story/news/9466066/adobe-stock-is-headed-for-220-heres-how-adbe-could-hit-that-level-by-january-15",
+   "source": "Barchart",
+   "summary": "While the math suggests that ADBE stock is clearly targeting $220, the speculation centers on the projected timeline.",
+   "title": "Adobe Stock Is Headed for $220. Here\u2019s How ADBE Could Hit That Level by January 15."
   },
   {
-   "date": "2026-12-24",
-   "link": "https://www.tikr.com/blog/servicenow-is-down-46-5-in-2026-while-revenue-grew-20-5-its-gross-margin-explains-why?ref=yahoofinance&tlnk=yf-261224-vw4v692c",
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/opinion-all-human-first-software-is-dying-per-jason-lemkin-salesforce-and-servicenow-have-to-prove-theyre-agent-first?ref=yahoofinance&tlnk=yf-261229-3j5p8x23",
    "source": "TIKR",
-   "summary": "Key TakeawaysServiceNow stock is down 46. 5% in 2026, a deeper slide than Salesforce or Adobe, even though third-quarter revenue grew 20.",
-   "title": "ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why"
+   "summary": "Key TakeawaysSaaStr founder Jason Lemkin says \u201call human-first software is dying,\u201d and that customers will buy less from older software companies even if they don\u2019t cancel. Adobe\u2019s guidance works out to about 3% growth in fiscal 2027, and HubSpot expects growth to slow to 12% this quarter.",
+   "title": "Opinion: \u201cAll Human-First Software Is Dying,\u201d per Jason Lemkin. Salesforce and ServiceNow Have to Prove They\u2019re Agent-First"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.fool.com/investing/2026/12/29/is-adobe-stock-a-value-trap-after-losing-about-40-in-2026/",
+   "source": "Motley Fool",
+   "summary": "The software company's aggressive share repurchases give investors considerable protection against a decline in profits.",
+   "title": "Is Adobe Stock a Value Trap After Losing About 40% in 2026?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "05e541c08502",
+  "digest": "0a5fce75e298",
   "items": [
    {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/fig/articles/638981/figma-stock-got-much-cheaper-as-its-sales-grew/2026-12-28",
-    "plain": "Competitor Figma saw its stock price fall while its sales grew by 44 percent over twelve months.",
-    "source": "Trefis",
-    "summary": "When a stock loses most of its value in a year, it is natural to assume the business behind it is in trouble. Figma stock fell about 64% in the year to Thursday, December 24, while the S&P 500 returned 8.5%, yet the design software company's sales grew about 44% over the twelve months to September. What fell is the price investors pay for those sales, and the one real change in the business is that Figma's AI tools cost money to run while its growth slows.",
-    "tag": "good",
-    "title": "Figma Stock Got Much Cheaper As Its Sales Grew",
-    "why": "Strong sales growth means a competitor's business is expanding its customer base."
-   },
-   {
-    "date": "2026-12-27",
-    "link": "https://www.tikr.com/blog/apple-will-be-eventually-swallowed-by-the-digital-singularity-per-naval-ravikant-can-its-premium-survive?ref=yahoofinance&tlnk=yf-261227-m9jq89h8",
-    "plain": "An investor predicted that artificial intelligence will eventually wipe out apps like Adobe's Photoshop.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysAngelList co-founder Naval Ravikant said on Christmas Eve that Apple will be \u201ceventually swallowed by the digital singularity,\u201d and that AI will wipe out apps like Adobe\u2019s Photoshop and Booking Holdings\u2019 Kayak. Apple trades at 37x forward earnings, above its 29x five-year average, though analysts expect EPS growth of about 5% in fiscal 2027.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/video/the-saaspocalypse-isnt-over-its-just-gone-into-stealth-mode-214633576.html",
+    "plain": "Software companies are still feeling ongoing struggles and pain, though the sector is not getting much attention on Wall Street.",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Markets and Data Editor joins Deirdre Bosa Live to break down the ongoing \"stealth SaaSpocalypse,\" which software companies are still feeling the pain, and why the sector's struggles aren't getting more attention on Wall Street.",
     "tag": "bad",
-    "title": "Apple Will Be \u201cEventually Swallowed by the Digital Singularity,\u201d per Naval Ravikant. Can Its Premium Survive?",
-    "why": "If artificial intelligence replaces software, people might stop paying for products like Photoshop."
+    "title": "The SaaSpocalypse isn't over. It's just gone into stealth mode",
+    "why": "Ongoing sector struggles make it harder for software companies to grow."
    },
    {
-    "date": "2026-12-25",
-    "link": "https://247wallst.com/investing/2026/12/25/salesforces-15-one-month-drop-caps-a-volatile-year-guggenheim-predicts-90-returns-in-12-months/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Salesforce posted record earnings, beat estimates, and still hit a five-year low. Now one analyst says the market got it wrong, while the company's own CFO and a slowing backlog tell two very different stories about what comes next.",
-    "tag": "bad",
-    "title": "Salesforce\u2019s 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 12 Months",
-    "why": ""
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
+    "plain": "An investment firm picked a different company as its top stock choice for the year 2027 instead of others.",
+    "source": "GuruFocus.com",
+    "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
+    "tag": "neutral",
+    "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+    "why": "This is about a different company and does not affect Adobe."
    },
    {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html",
-    "plain": "Adobe launched new artificial intelligence tools to help brands manage shopping and transactions driven by personal agents.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/does-adobe-adbe-trade-discount-160710058.html",
+    "plain": "Adobe launched new artificial intelligence tools for commerce, while its share price has declined over the past three years.",
     "source": "Simply Wall St.",
-    "summary": "Adobe recently rolled out new AI tools inside Adobe CX Enterprise that let brands recognize personal AI agents, understand shopping intent and streamline agent-led transactions across discovery, checkout and post-purchase journeys. The new Personal Agent Optimization, Experience Manager Sites Optimizer and Commerce Business Agent tools target a growing blind spot where AI agents generate high-intent traffic but often hit errors that block purchases, directly tying Adobe\u2019s AI push to real...",
-    "tag": "good",
-    "title": "AI Commerce Tools Could Be A Game Changer For Adobe (ADBE)",
-    "why": "New products help businesses handle emerging technology trends and attract more customers."
+    "summary": "Adobe has rolled out new AI driven commerce tools and the share price now reflects a long stretch of weak returns, which raises a blunt question for investors about whether the current valuation is still supported by its earnings power. Over the past 3 years, Adobe has delivered a share price decline of 65.3%, which puts the focus squarely on whether the earnings multiple now lines up with Fair Ratio. The launch of AI focused CX Enterprise tools tied to rising AI referred retail traffic can...",
+    "tag": "mixed",
+    "title": "Does Adobe (ADBE) Trade At A Discount After Its AI Push?",
+    "why": "New tools help business, but past share price drops show investor concern."
    },
    {
-    "date": "2026-12-24",
-    "link": "https://www.trefis.com/stock/crm/articles/638394/is-salesforce-stock-still-worth-holding/2026-12-24",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "You may have held Salesforce for many years, and sticking with it has been hard lately. The stock closed at about $154 on Wednesday, more than 40% below its best close of the past year in late December 2025. We think the business is still sound, so the stock can be worth holding. The harder question is how much of your money it should be once you live on it.",
+    "date": "2026-12-29",
+    "link": "https://www.barchart.com/story/news/9466066/adobe-stock-is-headed-for-220-heres-how-adbe-could-hit-that-level-by-january-15",
+    "plain": "Stock market watchers are speculating about a specific target price for Adobe stock by January 15.",
+    "source": "Barchart",
+    "summary": "While the math suggests that ADBE stock is clearly targeting $220, the speculation centers on the projected timeline.",
     "tag": "neutral",
-    "title": "Is Salesforce Stock Still Worth Holding?",
-    "why": ""
+    "title": "Adobe Stock Is Headed for $220. Here\u2019s How ADBE Could Hit That Level by January 15.",
+    "why": "Stock price targets are speculation and do not change business operations."
    },
    {
-    "date": "2026-12-24",
-    "link": "https://www.tikr.com/blog/servicenow-is-down-46-5-in-2026-while-revenue-grew-20-5-its-gross-margin-explains-why?ref=yahoofinance&tlnk=yf-261224-vw4v692c",
-    "plain": "ServiceNow experienced a steep stock price drop in 2026 even though its revenue grew by 20 percent.",
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/opinion-all-human-first-software-is-dying-per-jason-lemkin-salesforce-and-servicenow-have-to-prove-theyre-agent-first?ref=yahoofinance&tlnk=yf-261229-3j5p8x23",
+    "plain": "An industry expert says older software types are dying and customers will buy less, with Adobe expecting slow growth.",
     "source": "TIKR",
-    "summary": "Key TakeawaysServiceNow stock is down 46. 5% in 2026, a deeper slide than Salesforce or Adobe, even though third-quarter revenue grew 20.",
-    "tag": "neutral",
-    "title": "ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why",
-    "why": "This news is about another company and does not directly affect Adobe's business operations."
+    "summary": "Key TakeawaysSaaStr founder Jason Lemkin says \u201call human-first software is dying,\u201d and that customers will buy less from older software companies even if they don\u2019t cancel. Adobe\u2019s guidance works out to about 3% growth in fiscal 2027, and HubSpot expects growth to slow to 12% this quarter.",
+    "tag": "bad",
+    "title": "Opinion: \u201cAll Human-First Software Is Dying,\u201d per Jason Lemkin. Salesforce and ServiceNow Have to Prove They\u2019re Agent-First",
+    "why": "Slower sales growth means the company brings in less new money."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.fool.com/investing/2026/12/29/is-adobe-stock-a-value-trap-after-losing-about-40-in-2026/",
+    "plain": "Adobe bought back a lot of its own shares after losing value in 2026, protecting investors against profit drops.",
+    "source": "Motley Fool",
+    "summary": "The software company's aggressive share repurchases give investors considerable protection against a decline in profits.",
+    "tag": "good",
+    "title": "Is Adobe Stock a Value Trap After Losing About 40% in 2026?",
+    "why": "Buying back shares helps protect against profit declines."
    }
   ],
-  "overview": "Recent news discusses competitor Figma's sales growth and valuation, long term predictions that artificial intelligence might wipe out Photoshop, and new artificial intelligence commerce tools launched by Adobe."
+  "overview": "Adobe is facing ongoing challenges in the software industry and slower growth projections, while investors debate whether its new artificial intelligence tools make the current share price fair."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 1.394,
   "city": "San Jose",
   "country": "United States",
-  "forward_pe": 6.72764,
-  "high_52w": 356.68,
+  "forward_pe": 6.6549263,
+  "high_52w": 355.27,
   "industry": "Software - Application",
   "long_name": "Adobe Inc.",
   "low_52w": 190.12,
-  "market_cap": 80661700608.0,
-  "pe": 11.343733,
+  "market_cap": 79789891584.0,
+  "pe": 11.221127,
   "profit_margin": 0.27374,
   "quote_type": "EQUITY",
   "revenue": 26641999872.0,

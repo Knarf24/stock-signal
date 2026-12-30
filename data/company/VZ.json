@@ -83,146 +83,146 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include everyday consumers, businesses, and government agencies.",
-  "date": "2026-11-30",
-  "makes_money": "The company brings in money by selling wireless services, internet access, and electronic devices to millions of customers.",
-  "one_liner": "Verizon sells phone plans, home internet, and devices to keep people connected.",
+  "customers": "Consumers, businesses, and governmental entities worldwide pay Verizon for its products and services.",
+  "date": "2026-12-30",
+  "makes_money": "Money comes in from selling communications products, streaming services, and equipment directly to customers and businesses.",
+  "one_liner": "Verizon sells phone plans, home internet, and devices to help people and businesses talk and surf the web.",
   "sells": [
-   "Wireless phone plans",
+   "Wireless phone services",
    "Smartphones and tablets",
-   "Home internet service",
-   "Business networking tools"
+   "Home internet broadband",
+   "Business networking and security"
   ],
   "things_to_know": [
-   "The company serves customers across the United States and internationally.",
-   "It operates through both company stores and online platforms."
+   "The company operates in two main segments named Verizon Consumer Group and Verizon Business Group.",
+   "It distributes products through company stores, digital platforms, and national retailers."
   ],
-  "what_it_does": "Verizon provides communication, technology, information, and streaming services. It operates through two main groups to serve individual consumers, businesses, and government groups."
+  "what_it_does": "Verizon Communications Inc. provides communications, technology, information, and streaming services. It operates through a consumer group and a business group, offering wireless services, broadband internet, and devices. Its roots go back to its incorporation in 1983 and a name change from Bell Atlantic Corporation in June 2000."
  },
  "news": [
   {
-   "date": "2026-12-28",
-   "link": "https://www.tikr.com/blog/hennessy-sees-ast-spacemobiles-government-business-alone-at-2-4-billion-to-4-4-billion-a-year-time-to-buy?ref=yahoofinance&tlnk=yf-261228-vmggr934",
-   "source": "TIKR",
-   "summary": "Key TakeawaysHennessy Funds\u2019 Focus Fund managers think AST SpaceMobile\u2019s government work alone could bring in $2. 4 billion to $4.",
-   "title": "Hennessy Sees AST SpaceMobile\u2019s Government Business Alone at $2.4 Billion to $4.4 Billion a Year. Time to Buy?"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://www.thestreet.com/investing/stocks/verizons-stock-buyback-has-a-perk-for-dividend-investors",
+   "date": "2026-12-29",
+   "link": "https://www.thestreet.com/retail/verizon-raises-wireless-plan-prices-2027",
    "source": "TheStreet",
-   "summary": "Verizon has a plan to raise its dividend without paying out more cash in total.",
-   "title": "Verizon's stock buyback has a perk for dividend investors"
+   "summary": "Verizon is making another notable move that could test its relationship with wireless customers",
+   "title": "Verizon tests customer loyalty with another price hike for 2027"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/tmus/articles/639177/is-t-mobile-stock-ready-for-spectrum-eating-its-buybacks/2026-12-28",
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/tmus/articles/639793/why-every-t-mobile-investor-is-looking-at-this-one-number/2026-12-29",
    "source": "Trefis",
-   "summary": "T-Mobile US hands its owners a lot of cash, and most of it goes into buying back its own shares. On its October 28 call, management said more of its money would probably go to spectrum, the airwaves its network runs on, at auctions coming in 2027 and 2028. If that cash comes out of buybacks, how much of what you get as an owner is at stake.",
-   "title": "Is T-Mobile Stock Ready For Spectrum Eating Its Buybacks?"
+   "summary": "T-Mobile US is collecting more money from each customer account, as new customers sign up for its pricier plans. Yet the stock lost about 12% over the past year, counting dividends, while the S&P 500 gained about 8%. You may still think of T-Mobile as the carrier that wins by being cheapest, but the case for the stock depends on customers paying more. So how much more are they paying.",
+   "title": "Why Every T-Mobile Investor Is Looking At This One Number"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/personal-finance/2026/12/28/her-father-gave-her-6626-of-att-stock-between-1955-and-1962-she-reinvested-the-dividends-and-kept-every-spinoff-by-1999-she-had-10-stocks-worth-more-than-1-million/",
-   "source": "24/7 Wall St.",
-   "summary": "Marjorie Bradt never picked a single one of her ten winning stocks, and that is exactly what made her fortune possible. Her hidden weakness still matters if you want $60,000 a year in dividend income today.",
-   "title": "Her Father Gave Her $6,626 of AT&T Stock Between 1955 and 1962. She Reinvested the Dividends and Kept Every Spinoff. By 1999 She Had 10 Stocks Worth More Than $1 Million"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/technology/articles/why-ast-spacemobile-asts-central-180606924.html",
+   "source": "Simply Wall St.",
+   "summary": "AST SpaceMobile (NasdaqGS:ASTS) has been selected as the first direct to device satellite partner by the AT&T, T-Mobile and Verizon joint venture targeting U.S. mobile dead zones. The three carrier venture plans to use AST SpaceMobile\u2019s BlueBird satellites to extend coverage to areas currently outside terrestrial mobile reach. AST SpaceMobile and AT&T report successful seamless handoffs between ground networks and BlueBird satellites for FirstNet public safety users. These joint venture and...",
+   "title": "Why Is AST SpaceMobile (ASTS) Central To A New Push To End Dead Zones?"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/investing/2026/12/28/ast-spacemobile-slides-5-despite-an-fcc-plan-that-could-open-up-to-482-mhz-more-spectrum-for-satellite-to-phone-service/",
-   "source": "24/7 Wall St.",
-   "summary": "A regulatory win should have sent AST SpaceMobile soaring. Instead, the three carriers backing it are fighting part of the FCC's plan, and a rival with no need for their blessing might benefit most.",
-   "title": "AST SpaceMobile Slides 5% Despite an FCC Plan That Could Open Up to 482 MHz More Spectrum for Satellite-to-Phone Service"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://www.tikr.com/blog/musk-says-the-rest-of-telecom-will-lag-spacexs-growth-even-ericssons-ceo-seems-to-agree?ref=yahoofinance&tlnk=yf-261228-46fgg2pg",
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/a-600000-portfolio-in-verizon-ups-and-omega-healthcare-pays-34286-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261229-7c2vq7gr",
    "source": "TIKR",
-   "summary": "Key TakeawaysEricsson CEO Per Narvinger told the Financial Times that European carriers \u201cdo not have enough scale\u201d to compete with satellite players like SpaceX, and called for consolidation. Elon Musk says the rest of the communications industry will grow more slowly than SpaceX, and analysts\u2019 revenue estimates back him up.",
-   "title": "Musk Says the Rest of Telecom Will Lag SpaceX\u2019s Growth. Even Ericsson\u2019s CEO Seems to Agree"
+   "summary": "Key TakeawaysA $600,000 portfolio split evenly across Verizon, UPS and Omega Healthcare Investors pays $33,559 a year in dividends at today\u2019s prices, a 5. 6% yield.",
+   "title": "A $600,000 Portfolio in Verizon, UPS and Omega Healthcare Pays $33,559 a Year in Dividends. Here\u2019s What Happens if One Cuts"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://247wallst.com/investing/2026/12/29/this-low-volatility-dividend-etf-yields-nearly-5-but-treasury-bills-arent-far-behind/",
+   "source": "24/7 Wall St.",
+   "summary": "Two yields look nearly identical on paper, yet neither one tells you what a retiree will actually earn. Rate resets, dividend cuts, and a tax quirk hiding in the holdings can change which fund deserves your money.",
+   "title": "This Low-Volatility Dividend ETF Yields Nearly 5% but Treasury Bills Aren\u2019t Far Behind"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/vz-spcx-better-value-stock-154002329.html",
+   "source": "Zacks",
+   "summary": "VZ vs. SPCX: Which Stock Is the Better Value Option?",
+   "title": "VZ or SPCX: Which Is the Better Value Stock Right Now?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "1c0f83118f61",
+  "digest": "405411e7b0a4",
   "items": [
    {
-    "date": "2026-12-28",
-    "link": "https://www.tikr.com/blog/hennessy-sees-ast-spacemobiles-government-business-alone-at-2-4-billion-to-4-4-billion-a-year-time-to-buy?ref=yahoofinance&tlnk=yf-261228-vmggr934",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysHennessy Funds\u2019 Focus Fund managers think AST SpaceMobile\u2019s government work alone could bring in $2. 4 billion to $4.",
-    "tag": "neutral",
-    "title": "Hennessy Sees AST SpaceMobile\u2019s Government Business Alone at $2.4 Billion to $4.4 Billion a Year. Time to Buy?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.thestreet.com/investing/stocks/verizons-stock-buyback-has-a-perk-for-dividend-investors",
-    "plain": "Verizon has a plan to raise its regular cash payments to shareholders without spending extra money overall.",
+    "date": "2026-12-29",
+    "link": "https://www.thestreet.com/retail/verizon-raises-wireless-plan-prices-2027",
+    "plain": "Verizon is testing customer loyalty by planning another price increase for wireless services in the year 2027.",
     "source": "TheStreet",
-    "summary": "Verizon has a plan to raise its dividend without paying out more cash in total.",
+    "summary": "Verizon is making another notable move that could test its relationship with wireless customers",
     "tag": "good",
-    "title": "Verizon's stock buyback has a perk for dividend investors",
-    "why": "It rewards owners with more money while protecting the company cash."
+    "title": "Verizon tests customer loyalty with another price hike for 2027",
+    "why": "Higher prices can bring in more money from customers."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/tmus/articles/639177/is-t-mobile-stock-ready-for-spectrum-eating-its-buybacks/2026-12-28",
-    "plain": "",
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/tmus/articles/639793/why-every-t-mobile-investor-is-looking-at-this-one-number/2026-12-29",
+    "plain": "Rival carrier T-Mobile is collecting more money per customer account as people choose more expensive plans.",
     "source": "Trefis",
-    "summary": "T-Mobile US hands its owners a lot of cash, and most of it goes into buying back its own shares. On its October 28 call, management said more of its money would probably go to spectrum, the airwaves its network runs on, at auctions coming in 2027 and 2028. If that cash comes out of buybacks, how much of what you get as an owner is at stake.",
+    "summary": "T-Mobile US is collecting more money from each customer account, as new customers sign up for its pricier plans. Yet the stock lost about 12% over the past year, counting dividends, while the S&P 500 gained about 8%. You may still think of T-Mobile as the carrier that wins by being cheapest, but the case for the stock depends on customers paying more. So how much more are they paying.",
     "tag": "neutral",
-    "title": "Is T-Mobile Stock Ready For Spectrum Eating Its Buybacks?",
-    "why": ""
+    "title": "Why Every T-Mobile Investor Is Looking At This One Number",
+    "why": "This describes a competitor rather than Verizon directly."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/personal-finance/2026/12/28/her-father-gave-her-6626-of-att-stock-between-1955-and-1962-she-reinvested-the-dividends-and-kept-every-spinoff-by-1999-she-had-10-stocks-worth-more-than-1-million/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Marjorie Bradt never picked a single one of her ten winning stocks, and that is exactly what made her fortune possible. Her hidden weakness still matters if you want $60,000 a year in dividend income today.",
-    "tag": "neutral",
-    "title": "Her Father Gave Her $6,626 of AT&T Stock Between 1955 and 1962. She Reinvested the Dividends and Kept Every Spinoff. By 1999 She Had 10 Stocks Worth More Than $1 Million",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/investing/2026/12/28/ast-spacemobile-slides-5-despite-an-fcc-plan-that-could-open-up-to-482-mhz-more-spectrum-for-satellite-to-phone-service/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "A regulatory win should have sent AST SpaceMobile soaring. Instead, the three carriers backing it are fighting part of the FCC's plan, and a rival with no need for their blessing might benefit most.",
-    "tag": "neutral",
-    "title": "AST SpaceMobile Slides 5% Despite an FCC Plan That Could Open Up to 482 MHz More Spectrum for Satellite-to-Phone Service",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.tikr.com/blog/musk-says-the-rest-of-telecom-will-lag-spacexs-growth-even-ericssons-ceo-seems-to-agree?ref=yahoofinance&tlnk=yf-261228-46fgg2pg",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysEricsson CEO Per Narvinger told the Financial Times that European carriers \u201cdo not have enough scale\u201d to compete with satellite players like SpaceX, and called for consolidation. Elon Musk says the rest of the communications industry will grow more slowly than SpaceX, and analysts\u2019 revenue estimates back him up.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/technology/articles/why-ast-spacemobile-asts-central-180606924.html",
+    "plain": "Verizon, AT&T, and T-Mobile chose AST SpaceMobile to use satellites for removing mobile dead zones.",
+    "source": "Simply Wall St.",
+    "summary": "AST SpaceMobile (NasdaqGS:ASTS) has been selected as the first direct to device satellite partner by the AT&T, T-Mobile and Verizon joint venture targeting U.S. mobile dead zones. The three carrier venture plans to use AST SpaceMobile\u2019s BlueBird satellites to extend coverage to areas currently outside terrestrial mobile reach. AST SpaceMobile and AT&T report successful seamless handoffs between ground networks and BlueBird satellites for FirstNet public safety users. These joint venture and...",
     "tag": "good",
-    "title": "Musk Says the Rest of Telecom Will Lag SpaceX\u2019s Growth. Even Ericsson\u2019s CEO Seems to Agree",
-    "why": ""
+    "title": "Why Is AST SpaceMobile (ASTS) Central To A New Push To End Dead Zones?",
+    "why": "Better network coverage can attract and keep more users."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/a-600000-portfolio-in-verizon-ups-and-omega-healthcare-pays-34286-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261229-7c2vq7gr",
+    "plain": "A sample portfolio including Verizon shares pays out cash rewards to owners based on current prices.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysA $600,000 portfolio split evenly across Verizon, UPS and Omega Healthcare Investors pays $33,559 a year in dividends at today\u2019s prices, a 5. 6% yield.",
+    "tag": "neutral",
+    "title": "A $600,000 Portfolio in Verizon, UPS and Omega Healthcare Pays $33,559 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+    "why": "It is an example of portfolio math rather than company business news."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://247wallst.com/investing/2026/12/29/this-low-volatility-dividend-etf-yields-nearly-5-but-treasury-bills-arent-far-behind/",
+    "plain": "Financial reports discuss how fund payouts compare to government debt, noting various risks and tax rules.",
+    "source": "24/7 Wall St.",
+    "summary": "Two yields look nearly identical on paper, yet neither one tells you what a retiree will actually earn. Rate resets, dividend cuts, and a tax quirk hiding in the holdings can change which fund deserves your money.",
+    "tag": "neutral",
+    "title": "This Low-Volatility Dividend ETF Yields Nearly 5% but Treasury Bills Aren\u2019t Far Behind",
+    "why": "This is about funds and general investments rather than Verizon operations."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/vz-spcx-better-value-stock-154002329.html",
+    "plain": "Financial analysts compare Verizon stock with another fund to see which is a better value option.",
+    "source": "Zacks",
+    "summary": "VZ vs. SPCX: Which Stock Is the Better Value Option?",
+    "tag": "neutral",
+    "title": "VZ or SPCX: Which Is the Better Value Stock Right Now?",
+    "why": "It compares stock values rather than company business operations."
    }
   ],
-  "overview": "Recent news covers Verizon's stock plans, broader telecom industry trends involving satellite competitors, and historical investment stories."
+  "overview": "Recent news covers Verizon planning another price increase for customers and joining a satellite project to fix dead zones."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 0.238,
   "city": "New York",
   "country": "United States",
   "employees": 93300.0,
-  "forward_pe": 9.667322,
+  "forward_pe": 9.667781,
   "high_52w": 51.68,
   "industry": "Telecom Services",
   "long_name": "Verizon Communications Inc.",
   "low_52w": 38.68,
-  "market_cap": 212742242304.0,
-  "pe": 13.027919,
+  "market_cap": 213239578624.0,
+  "pe": 13.125,
   "profit_margin": 0.1178,
   "quote_type": "EQUITY",
   "revenue": 139386994688.0,

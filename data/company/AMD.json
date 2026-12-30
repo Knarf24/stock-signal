@@ -2,146 +2,146 @@
  "dividends": [],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include original equipment manufacturers, public cloud service providers, system integrators, distributors, and add-in-board manufacturers.",
-  "date": "2026-11-30",
-  "makes_money": "The company brings in money by selling its computer chips, graphics cards, and related technology hardware to businesses and manufacturers.",
-  "one_liner": "AMD builds powerful computer chips that help run computers, video games, and artificial intelligence.",
+  "customers": "Its customers include original equipment manufacturers, public cloud service providers, system integrators, and distributors.",
+  "date": "2026-12-30",
+  "makes_money": "The company brings in money by selling its computer chips and hardware products to businesses and manufacturers around the world.",
+  "one_liner": "AMD builds computer chips that power everything from personal computers to massive data centers.",
   "sells": [
-   "Computer processors",
-   "Graphics cards",
    "Artificial intelligence accelerators",
-   "Embedded processors"
+   "Microprocessors and computer chips",
+   "Graphics processing units",
+   "Server processors and data tools"
   ],
   "things_to_know": [
-   "AMD operates internationally and employs thousands of people.",
-   "The business is divided into three main segments: Data Center, Client and Gaming, and Embedded."
+   "The business relies heavily on the technology and semiconductor industry.",
+   "It operates in three main areas which are Data Center, Client and Gaming, and Embedded."
   ],
-  "what_it_does": "AMD is a technology company that designs and sells advanced microchips and processing units. These chips help power personal computers, massive data centers, video game systems, and artificial intelligence tools around the world. The company operates globally and is based in California."
+  "what_it_does": "Advanced Micro Devices is a technology company that creates microprocessors, graphics cards, and artificial intelligence hardware. These components help computers process information, render images, and handle heavy workloads. The company operates internationally and sells its products globally."
  },
  "news": [
   {
    "date": "2026-12-29",
-   "link": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau",
-   "source": "Stocktwits",
-   "summary": "TSMC's 2nm and 3nm production lines are already committed to major AI accelerator customers and leading smartphone chipmakers, Commercial Times reported.",
-   "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders"
+   "link": "https://finance.yahoo.com/video/the-biggest-stock-winners-of-2026-140932806.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Roundhill Investments chief investment strategist Drew Pettit joins Jake Conley and Brooke DiPalma on The 8:30 to discuss one of the biggest stock winners of 2026.",
+   "title": "The biggest stock winners of 2026"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?ref=yahoofinance&tlnk=yf-261228-2jvqqq87",
-   "source": "TIKR",
-   "summary": "Key TakeawaysOpenAI\u2019s fourth-quarter results reportedly fell short of its own internal targets, and Oracle, CoreWeave and Nebius fell before the open. AMD slipped with other chip stocks, a move tied mainly to a China export bill, but its deal for OpenAI to deploy up to 6 gigawatts of its GPUs makes OpenAI a key part of its 2027 growth.",
-   "title": "\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal"
+   "date": "2026-12-29",
+   "link": "https://www.fool.com/investing/2026/12/29/amd-vs-nvidia-here-s-the-deciding-factor-on-which-is-the-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "AMD is the safer pick while Nvidia has more upside potential.",
+   "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/amds-17-billion-forecast-meets-203751369.html",
-   "source": "GuruFocus.com",
-   "summary": "Shares fall 2.52% to $469.00 premarket, though AMD says its data center AI chip sales in China are immaterial.",
-   "title": "AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
+   "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.barchart.com/story/news/9457401/dear-amd-stock-fans-mark-your-calendars-for-january-1",
-   "source": "Barchart",
-   "summary": "AMD stock sinks ahead of bipartisan chip export bill becoming law on Jan. 1. Here\u2019s why AMD shares are worth buying on the dip today.",
-   "title": "Dear AMD Stock Fans, Mark Your Calendars for January 1"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-sandisk-micron-nvidia-195605630.html",
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/technology/ai/articles/baidu-bidu-stock-slides-nearly-214757290.html",
    "source": "TipRanks",
-   "summary": "Semiconductor stocks fell in Monday\u2019s premarket trading on December 28. At the time of writing, SanDisk (SNDK) dropped over 4%, Micron (MU) lost over 3%, while Nvidia (NVDA) and Advanced Micro Devices (AMD) both declined over 2%. The pullback came as investors weighed new U.S.-China trade risks. Concerns about AI spending also added pressure on chip stocks. In addition, the U.S. strike on Cuba weighed on broader market sentiment. What Is Weighing on Chip Stocks Today? 1. Trump\u2019s Chip Bill Revers",
-   "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here\u2019s Why"
+   "summary": "Baidu Inc. (BIDU) shares fell 3.96% to $60.90 on Monday, approaching their 52-week low, as investors sold Chinese technology stocks ahead of tighter U.S. restrictions on advanced AI chip exports. The sell-off followed President Donald Trump\u2019s announcement on Sunday that he would allow the Export Controls Modernization Act of 2026 to become law without his signature. The legislation, which passed unanimously in both chambers of Congress, is set to become law on January 1, 2027. The timing is far",
+   "title": "Baidu (BIDU) Stock Slides Nearly 4% as Trump\u2019s Chip Decision Puts AI Growth at Risk"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-monday-183542777.html",
-   "source": "MT Newswires",
-   "summary": "Tech stocks declined Monday afternoon, with the State Street Technology Select Sector SPDR ETF (XLK)",
-   "title": "Sector Update: Tech Stocks Fall Monday Afternoon"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
+   "source": "GuruFocus.com",
+   "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
+   "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- NVIDIA Corporation (NASDAQ:NVDA) is confronting a notable shift in its competitive landscape as major cloud and artificial intelligence customers increasingly weigh rival processors following a month of executive upheaval and political scrutiny in Washington. According to a Reuters report citing interviews with a dozen industry executives and political strategists, buyers who previously hesitated to explore alternatives out of fear of jeopardizing their chip allocations are now",
+   "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "3d94ec9991b7",
+  "by": "rules",
+  "digest": "e7172992f4ac",
   "items": [
    {
     "date": "2026-12-29",
-    "link": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau",
-    "plain": "Taiwan Semiconductor Manufacturing Company plans to raise prices for advanced computer chips.",
-    "source": "Stocktwits",
-    "summary": "TSMC's 2nm and 3nm production lines are already committed to major AI accelerator customers and leading smartphone chipmakers, Commercial Times reported.",
-    "tag": "bad",
-    "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
-    "why": "Higher manufacturing costs can reduce profit margins for AMD."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?ref=yahoofinance&tlnk=yf-261228-2jvqqq87",
-    "plain": "OpenAI missed its financial targets, which raises questions about a large future chip supply deal with AMD.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysOpenAI\u2019s fourth-quarter results reportedly fell short of its own internal targets, and Oracle, CoreWeave and Nebius fell before the open. AMD slipped with other chip stocks, a move tied mainly to a China export bill, but its deal for OpenAI to deploy up to 6 gigawatts of its GPUs makes OpenAI a key part of its 2027 growth.",
-    "tag": "mixed",
-    "title": "\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal",
-    "why": "A key partner facing financial hurdles creates uncertainty for future sales."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/amds-17-billion-forecast-meets-203751369.html",
-    "plain": "New chip export rules are starting on January 1, though AMD says its sales in China are very small.",
-    "source": "GuruFocus.com",
-    "summary": "Shares fall 2.52% to $469.00 premarket, though AMD says its data center AI chip sales in China are immaterial.",
+    "link": "https://finance.yahoo.com/video/the-biggest-stock-winners-of-2026-140932806.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Roundhill Investments chief investment strategist Drew Pettit joins Jake Conley and Brooke DiPalma on The 8:30 to discuss one of the biggest stock winners of 2026.",
     "tag": "neutral",
-    "title": "AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1",
-    "why": "The new trade rules will have little impact on current sales."
+    "title": "The biggest stock winners of 2026",
+    "why": ""
    },
    {
-    "date": "2026-12-28",
-    "link": "https://www.barchart.com/story/news/9457401/dear-amd-stock-fans-mark-your-calendars-for-january-1",
-    "plain": "A new chip export bill is becoming law on January 1.",
-    "source": "Barchart",
-    "summary": "AMD stock sinks ahead of bipartisan chip export bill becoming law on Jan. 1. Here\u2019s why AMD shares are worth buying on the dip today.",
+    "date": "2026-12-29",
+    "link": "https://www.fool.com/investing/2026/12/29/amd-vs-nvidia-here-s-the-deciding-factor-on-which-is-the-better-buy-for-2027/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "AMD is the safer pick while Nvidia has more upside potential.",
     "tag": "neutral",
-    "title": "Dear AMD Stock Fans, Mark Your Calendars for January 1",
-    "why": "Changes in government trade laws create general uncertainty."
+    "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
+    "why": ""
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-sandisk-micron-nvidia-195605630.html",
-    "plain": "Chip stocks dropped because of new trade risks between the United States and China, plus worries about artificial intelligence spending.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
+    "tag": "neutral",
+    "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/technology/ai/articles/baidu-bidu-stock-slides-nearly-214757290.html",
+    "plain": "",
     "source": "TipRanks",
-    "summary": "Semiconductor stocks fell in Monday\u2019s premarket trading on December 28. At the time of writing, SanDisk (SNDK) dropped over 4%, Micron (MU) lost over 3%, while Nvidia (NVDA) and Advanced Micro Devices (AMD) both declined over 2%. The pullback came as investors weighed new U.S.-China trade risks. Concerns about AI spending also added pressure on chip stocks. In addition, the U.S. strike on Cuba weighed on broader market sentiment. What Is Weighing on Chip Stocks Today? 1. Trump\u2019s Chip Bill Revers",
-    "tag": "bad",
-    "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here\u2019s Why",
-    "why": "Broad market pressure and trade concerns can hurt business growth."
+    "summary": "Baidu Inc. (BIDU) shares fell 3.96% to $60.90 on Monday, approaching their 52-week low, as investors sold Chinese technology stocks ahead of tighter U.S. restrictions on advanced AI chip exports. The sell-off followed President Donald Trump\u2019s announcement on Sunday that he would allow the Export Controls Modernization Act of 2026 to become law without his signature. The legislation, which passed unanimously in both chambers of Congress, is set to become law on January 1, 2027. The timing is far",
+    "tag": "good",
+    "title": "Baidu (BIDU) Stock Slides Nearly 4% as Trump\u2019s Chip Decision Puts AI Growth at Risk",
+    "why": ""
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-monday-183542777.html",
-    "plain": "Technology stocks declined generally on Monday afternoon.",
-    "source": "MT Newswires",
-    "summary": "Tech stocks declined Monday afternoon, with the State Street Technology Select Sector SPDR ETF (XLK)",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
+    "plain": "",
+    "source": "GuruFocus.com",
+    "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
     "tag": "neutral",
-    "title": "Sector Update: Tech Stocks Fall Monday Afternoon",
-    "why": "General market drops affect the entire technology sector."
+    "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
+    "plain": "",
+    "source": "Investing.com",
+    "summary": "Investing.com -- NVIDIA Corporation (NASDAQ:NVDA) is confronting a notable shift in its competitive landscape as major cloud and artificial intelligence customers increasingly weigh rival processors following a month of executive upheaval and political scrutiny in Washington. According to a Reuters report citing interviews with a dozen industry executives and political strategists, buyers who previously hesitated to explore alternatives out of fear of jeopardizing their chip allocations are now",
+    "tag": "neutral",
+    "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+    "why": ""
    }
   ],
-  "overview": "Recent news covers potential price increases from manufacturing partners, new trade rules affecting chip sales, and broader technology sector declines."
+  "overview": null
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 2.573,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 31000.0,
-  "forward_pe": 27.424988,
+  "forward_pe": 27.018255,
   "high_52w": 658.52,
   "industry": "Semiconductors",
   "long_name": "Advanced Micro Devices, Inc.",
   "low_52w": 188.22,
-  "market_cap": 801266925568.0,
-  "pe": 103.44659,
+  "market_cap": 789383544832.0,
+  "pe": 101.9124,
   "profit_margin": 0.16769,
   "quote_type": "EQUITY",
   "revenue": 45435998208.0,

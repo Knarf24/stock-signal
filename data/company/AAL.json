@@ -2,23 +2,42 @@
  "dividends": [],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers are travelers and businesses that need to move people or cargo across the United States and to other countries.",
-  "date": "2026-11-30",
-  "makes_money": "The company brings in money by selling tickets to passengers for flights and by charging to transport cargo.",
+  "customers": "Travelers and businesses needing passenger or cargo transportation pay the company.",
+  "date": "2026-12-30",
+  "makes_money": "The company brings in revenue by charging passengers and cargo customers for flights and travel services.",
   "one_liner": "American Airlines is a big company that flies people and packages all over the world.",
   "sells": [
-   "Passenger air transportation",
-   "Cargo shipping services",
-   "Scheduled flights"
+   "Scheduled air transportation for passengers",
+   "Air cargo shipping services"
   ],
   "things_to_know": [
-   "The company operates a fleet of 1,013 aircraft.",
-   "It has roots dating back to its founding in 1926.",
-   "It relies on numerous hubs and partner gateways around the world to route flights."
+   "The company operates globally through its own hubs and partner gateways.",
+   "It employs 141,100 people."
   ],
-  "what_it_does": "American Airlines operates as a network air carrier. It provides scheduled flights for passengers and cargo using a large fleet of aircraft and several major hubs."
+  "what_it_does": "American Airlines Group Inc. is an airline that flies passengers and cargo to many places. It uses a large fleet of 1,013 airplanes and has major travel hubs in cities like Chicago, Dallas, and Miami. The business was founded in 1926 and is based in Fort Worth, Texas."
  },
  "news": [
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-hold-jetblue-despite-higher-143100719.html",
+   "source": "Zacks",
+   "summary": "JBLU's premium valuation and mounting costs test investor patience, while JetForward and premium offerings support the case for holding.",
+   "title": "Should Investors Hold JetBlue Despite Its Higher Valuation?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/trumps-cuba-strikes-expose-major-131429138.html",
+   "source": "GuruFocus.com",
+   "summary": "Caribbean flight disruptions threaten JetBlue's already fragile financial recovery.",
+   "title": "Trump's Cuba Strikes Expose a Major Risk for JetBlue Stock"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/economy/policy/articles/faa-restricts-us-flights-over-094501783.html",
+   "source": "MT Newswires",
+   "summary": "(Updates with details on Delta Air Lines in the fourth paragraph.) The US Federal Aviation Admini",
+   "title": "Update: FAA Restricts US Flights Over Cuban Airspace"
+  },
   {
    "date": "2026-12-29",
    "link": "https://www.thestreet.com/travel/american-airlines-southwest-give-travelers-very-different-rebooking-windows",
@@ -39,42 +58,51 @@
    "source": "MT Newswires",
    "summary": "Consumer stocks were mixed late Monday afternoon, with the State Street Consumer Staples Select Sect",
    "title": "Sector Update: Consumer Stocks Mixed Late Afternoon"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-monday-185046387.html",
-   "source": "MT Newswires",
-   "summary": "Consumer stocks were mixed Monday afternoon, with the State Street Consumer Staples Select Sector SP",
-   "title": "Sector Update: Consumer Stocks Mixed Monday Afternoon"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/investing/2026/12/28/30-8-of-jetblues-float-is-sold-short-and-a-noreaster-is-bearing-down-on-its-home-turf/",
-   "source": "24/7 Wall St.",
-   "summary": "Short sellers piled into JetBlue long before the first wind warning, and now a storm is targeting the New York and Boston airports that anchor its network. Can a cash-strained carrier absorb another hit at its hubs?",
-   "title": "30.8% of JetBlue\u2019s Float Is Sold Short, and a Nor\u2019easter Is Bearing Down on Its Home Turf"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://stocktwits.com/news-articles/markets/equity/american-airlines-cancels-cuba-flights-after-faa-airspace-restriction-southwest-also-sees-disruptions/cNdMVDNRaab",
-   "source": "Stocktwits",
-   "summary": "The cancellations affect services between Miami and Havana, Santa Clara, Santiago de Cuba, Varadero, Holgu\u00edn and Camag\u00fcey, according to CNBC.",
-   "title": "American Airlines Cancels Cuba Flights After FAA Airspace Restriction, Southwest Also Sees Disruptions"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "97d9d0274383",
+  "by": "gemini",
+  "digest": "f3a0a3c83bbe",
   "items": [
    {
     "date": "2026-12-29",
-    "link": "https://www.thestreet.com/travel/american-airlines-southwest-give-travelers-very-different-rebooking-windows",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-hold-jetblue-despite-higher-143100719.html",
     "plain": "",
+    "source": "Zacks",
+    "summary": "JBLU's premium valuation and mounting costs test investor patience, while JetForward and premium offerings support the case for holding.",
+    "tag": "neutral",
+    "title": "Should Investors Hold JetBlue Despite Its Higher Valuation?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/trumps-cuba-strikes-expose-major-131429138.html",
+    "plain": "",
+    "source": "GuruFocus.com",
+    "summary": "Caribbean flight disruptions threaten JetBlue's already fragile financial recovery.",
+    "tag": "neutral",
+    "title": "Trump's Cuba Strikes Expose a Major Risk for JetBlue Stock",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/economy/policy/articles/faa-restricts-us-flights-over-094501783.html",
+    "plain": "",
+    "source": "MT Newswires",
+    "summary": "(Updates with details on Delta Air Lines in the fourth paragraph.) The US Federal Aviation Admini",
+    "tag": "neutral",
+    "title": "Update: FAA Restricts US Flights Over Cuban Airspace",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.thestreet.com/travel/american-airlines-southwest-give-travelers-very-different-rebooking-windows",
+    "plain": "Following a closure of Cuban airspace, American Airlines gives travelers a short window to rebook flights.",
     "source": "TheStreet",
     "summary": "After the Cuban airspace closure, American requires eligible changes on Dec. 28 for travel through Dec. 31. Southwest offers some travelers a 14-day window.",
-    "tag": "neutral",
+    "tag": "bad",
     "title": "American Airlines, Southwest give travelers very different rebooking windows",
-    "why": ""
+    "why": "Flight disruptions and short rebooking windows create operational challenges."
    },
    {
     "date": "2026-12-28",
@@ -95,52 +123,22 @@
     "tag": "neutral",
     "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
     "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-monday-185046387.html",
-    "plain": "",
-    "source": "MT Newswires",
-    "summary": "Consumer stocks were mixed Monday afternoon, with the State Street Consumer Staples Select Sector SP",
-    "tag": "neutral",
-    "title": "Sector Update: Consumer Stocks Mixed Monday Afternoon",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/investing/2026/12/28/30-8-of-jetblues-float-is-sold-short-and-a-noreaster-is-bearing-down-on-its-home-turf/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Short sellers piled into JetBlue long before the first wind warning, and now a storm is targeting the New York and Boston airports that anchor its network. Can a cash-strained carrier absorb another hit at its hubs?",
-    "tag": "bad",
-    "title": "30.8% of JetBlue\u2019s Float Is Sold Short, and a Nor\u2019easter Is Bearing Down on Its Home Turf",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://stocktwits.com/news-articles/markets/equity/american-airlines-cancels-cuba-flights-after-faa-airspace-restriction-southwest-also-sees-disruptions/cNdMVDNRaab",
-    "plain": "",
-    "source": "Stocktwits",
-    "summary": "The cancellations affect services between Miami and Havana, Santa Clara, Santiago de Cuba, Varadero, Holgu\u00edn and Camag\u00fcey, according to CNBC.",
-    "tag": "neutral",
-    "title": "American Airlines Cancels Cuba Flights After FAA Airspace Restriction, Southwest Also Sees Disruptions",
-    "why": ""
    }
   ],
-  "overview": null
+  "overview": "Recent news focuses on airspace restrictions near Cuba, which affect travel schedules and airline operations."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 1.422,
   "city": "Fort Worth",
   "country": "United States",
   "employees": 141100.0,
-  "forward_pe": 11.019358,
+  "forward_pe": 10.947394,
   "high_52w": 18.79,
   "industry": "Airlines",
   "long_name": "American Airlines Group Inc.",
   "low_52w": 10.09,
-  "market_cap": 8117075968.0,
+  "market_cap": 8064066560.0,
   "profit_margin": -0.00789,
   "quote_type": "EQUITY",
   "revenue": 60980998144.0,

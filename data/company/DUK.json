@@ -83,70 +83,120 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include homes, businesses, industrial sites, and other local utility providers.",
-  "date": "2026-11-30",
-  "makes_money": "The company brings in money by selling electricity and natural gas to everyday customers and other utility companies.",
-  "one_liner": "Duke Energy provides electricity and natural gas to millions of people in the United States.",
+  "customers": "Its customers include people in homes, businesses, factories, cities, and electric cooperatives.",
+  "date": "2026-12-30",
+  "makes_money": "The company brings in money by selling electricity and natural gas to different types of customers. Revenue means the total money brought in from selling these products.",
+  "one_liner": "Duke Energy sends electricity and natural gas to homes and businesses in the United States.",
   "sells": [
-   "Electricity to homes and businesses",
-   "Wholesale electricity to other utilities",
+   "Electricity generation and distribution",
    "Natural gas distribution",
+   "Wholesale electricity",
    "Pipeline transmission projects"
   ],
   "things_to_know": [
-   "The company operates through two main segments called Electric Utilities and Infrastructure and Gas Utilities and Infrastructure.",
-   "It generates electricity from a mix of sources including coal, hydroelectric, natural gas, oil, renewables, and nuclear fuel."
+   "The company generates electricity using coal, hydroelectric, natural gas, oil, renewables, and nuclear fuel.",
+   "It operates through two primary segments called Electric Utilities and Infrastructure and Gas Utilities and Infrastructure."
   ],
-  "what_it_does": "Duke Energy Corporation is an energy company that makes and sends power to homes and businesses. It operates in the Southeast and Midwest regions of the United States. The company creates electricity using many sources like coal, nuclear fuel, and renewables."
+  "what_it_does": "Duke Energy Corporation is an energy company that operates in the United States. It runs two main parts of its business to provide power. One part handles electricity, and the other part handles natural gas."
  },
  "news": [
+  {
+   "date": "2026-12-29",
+   "link": "https://247wallst.com/investing/2026/12/29/this-monthly-dividend-stock-could-supplement-social-security-with-24000-a-year-in-passive-income/",
+   "source": "24/7 Wall St.",
+   "summary": "A REIT that finally pays a true monthly check sounds like an easy retirement fix, but its dividend has not grown in years and a $1.4 billion debt wall looms. Is the paycheck safe, and what does a lower yield buy instead?",
+   "title": "This Monthly Dividend Stock Could Supplement Social Security With $24,000 a Year in Passive Income"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/d/articles/639089/dominion-energy-stock-is-now-a-growth-bet/2026-12-29",
+   "source": "Trefis",
+   "summary": "Dominion Energy is the kind of stock you own for a steady payout from a power company, not for fast growth. Yet its revenue grew about 22% over the twelve months to September 2026. We think that new pace, which Dominion has kept up for only one year, is where nearly all of the stock's upside from here would come from.",
+   "title": "Dominion Energy Stock Is Now A Growth Bet"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/american-water-works-awk-outperforming-134004126.html",
+   "source": "Zacks",
+   "summary": "Here is how American Water Works (AWK) and Duke Energy (DUK) have performed compared to their sector so far this year.",
+   "title": "Is American Water Works (AWK) Outperforming Other Utilities Stocks This Year?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/ceg/articles/639791/constellation-energy-stock-fell-while-its-profit-rose-43/2026-12-29",
+   "source": "Trefis",
+   "summary": "When a stock you own keeps sliding, the natural worry is that the business behind it is getting worse. With Constellation Energy, that isn't what happened. The stock closed at about $275 on Monday, Dec 28, down about 24% from a year earlier, yet the company now earns about 43% more per share than it did a year ago. The whole fall came from buyers paying less for each dollar of that profit, and that tells an owner what to watch from here.",
+   "title": "Constellation Energy Stock Fell While Its Profit Rose 43%"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/4-low-beta-defensive-stocks-123600137.html",
+   "source": "Zacks",
+   "summary": "Falling U.S. consumer confidence puts defensive stocks in focus. AEE, DUK, AWK and MO offer low-beta exposure and dividend income.",
+   "title": "4 Low-Beta Defensive Stocks to Buy as Consumer Confidence Shrinks"
+  },
   {
    "date": "2026-12-28",
    "link": "https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html",
    "source": "Yahoo Finance",
    "summary": "The S&P 500's best performer so far in 2026 isn't an AI play; it's a long-neglected biotech stock that has roared on the back of progress in cancer vaccines.",
    "title": "How Moderna stock soared 750% to become the S&P 500's top performer"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/gev-vs-duk-stock-offers-132300780.html",
-   "source": "Zacks",
-   "summary": "GE Vernova and Duke Energy offer distinct ways to tap rising power demand, with growth prospects and valuations in focus.",
-   "title": "GEV vs. DUK: Which Stock Offers a Stronger Investment Opportunity?"
-  },
-  {
-   "date": "2026-12-25",
-   "link": "https://finance.yahoo.com/energy/articles/rate-approval-could-big-deal-220705122.html",
-   "source": "Simply Wall St.",
-   "summary": "Duke Energy secured approval in North Carolina for multi year rate settlements at a 9.8% allowed return on equity and outlined plans to build four new solar facilities in Florida that are expected to save about US$250 million in fuel costs over roughly 30 years for around 2 million customers. The utility's dividend currently absorbs a large share of earnings yet remains characterized as slow growing and relatively safe, while new solar investments and regulatory outcomes together shape how...",
-   "title": "Rate Approval Could Be A Big Deal For Duke Energy Stock (DUK)"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-laps-stock-215004178.html",
-   "source": "Zacks",
-   "summary": "Duke Energy (DUK) closed at $129.14 in the latest trading session, marking a +1.21% move from the prior day.",
-   "title": "Duke Energy (DUK) Laps the Stock Market: Here's Why"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.tikr.com/blog/how-many-shares-of-southern-company-wec-energy-or-duke-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261224-v2pc7wq9",
-   "source": "TIKR",
-   "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 3,948 shares of Southern Company (about $370,800), 2,942 shares of WEC Energy Group (about $344,800) or 2,765 shares of Duke Energy (about $355,100). All three utilities paid out 67% to 68% of adjusted earnings in fiscal 2025, so each dividend is well covered.",
-   "title": "How Many Shares of Southern Company, WEC Energy or Duke Energy Pay $1,000 a Month in Dividends?"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://www.tikr.com/blog/how-many-shares-of-ameren-duke-energy-or-public-service-enterprise-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261224-7f476vh6",
-   "source": "TIKR",
-   "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about $335,900 of Public Service Enterprise Group, about $352,800 of Duke Energy or about $434,400 of Ameren. Ameren costs the most, but its dividend has grown the fastest of the three, backed by data center demand in Missouri and guidance for 8%-10% yearly EPS growth from 2027 through 2031.",
-   "title": "How Many Shares of Ameren, Duke Energy or Public Service Enterprise Pay $1,000 a Month in Dividends?"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "ab11910079f4",
+  "by": "gemini",
+  "digest": "52148a6996a4",
   "items": [
+   {
+    "date": "2026-12-29",
+    "link": "https://247wallst.com/investing/2026/12/29/this-monthly-dividend-stock-could-supplement-social-security-with-24000-a-year-in-passive-income/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A REIT that finally pays a true monthly check sounds like an easy retirement fix, but its dividend has not grown in years and a $1.4 billion debt wall looms. Is the paycheck safe, and what does a lower yield buy instead?",
+    "tag": "neutral",
+    "title": "This Monthly Dividend Stock Could Supplement Social Security With $24,000 a Year in Passive Income",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/d/articles/639089/dominion-energy-stock-is-now-a-growth-bet/2026-12-29",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Dominion Energy is the kind of stock you own for a steady payout from a power company, not for fast growth. Yet its revenue grew about 22% over the twelve months to September 2026. We think that new pace, which Dominion has kept up for only one year, is where nearly all of the stock's upside from here would come from.",
+    "tag": "good",
+    "title": "Dominion Energy Stock Is Now A Growth Bet",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/american-water-works-awk-outperforming-134004126.html",
+    "plain": "A news report compared how Duke Energy and American Water Works performed against other companies in their sector.",
+    "source": "Zacks",
+    "summary": "Here is how American Water Works (AWK) and Duke Energy (DUK) have performed compared to their sector so far this year.",
+    "tag": "neutral",
+    "title": "Is American Water Works (AWK) Outperforming Other Utilities Stocks This Year?",
+    "why": "It is just a comparison of business performance without new events."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/ceg/articles/639791/constellation-energy-stock-fell-while-its-profit-rose-43/2026-12-29",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "When a stock you own keeps sliding, the natural worry is that the business behind it is getting worse. With Constellation Energy, that isn't what happened. The stock closed at about $275 on Monday, Dec 28, down about 24% from a year earlier, yet the company now earns about 43% more per share than it did a year ago. The whole fall came from buyers paying less for each dollar of that profit, and that tells an owner what to watch from here.",
+    "tag": "neutral",
+    "title": "Constellation Energy Stock Fell While Its Profit Rose 43%",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/4-low-beta-defensive-stocks-123600137.html",
+    "plain": "As U.S. consumer confidence drops, Duke Energy is highlighted as a safe choice that offers steady dividend income.",
+    "source": "Zacks",
+    "summary": "Falling U.S. consumer confidence puts defensive stocks in focus. AEE, DUK, AWK and MO offer low-beta exposure and dividend income.",
+    "tag": "good",
+    "title": "4 Low-Beta Defensive Stocks to Buy as Consumer Confidence Shrinks",
+    "why": "Being seen as a safe choice can attract more business support."
+   },
    {
     "date": "2026-12-28",
     "link": "https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html",
@@ -156,73 +206,23 @@
     "tag": "neutral",
     "title": "How Moderna stock soared 750% to become the S&P 500's top performer",
     "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/gev-vs-duk-stock-offers-132300780.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "GE Vernova and Duke Energy offer distinct ways to tap rising power demand, with growth prospects and valuations in focus.",
-    "tag": "good",
-    "title": "GEV vs. DUK: Which Stock Offers a Stronger Investment Opportunity?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-25",
-    "link": "https://finance.yahoo.com/energy/articles/rate-approval-could-big-deal-220705122.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Duke Energy secured approval in North Carolina for multi year rate settlements at a 9.8% allowed return on equity and outlined plans to build four new solar facilities in Florida that are expected to save about US$250 million in fuel costs over roughly 30 years for around 2 million customers. The utility's dividend currently absorbs a large share of earnings yet remains characterized as slow growing and relatively safe, while new solar investments and regulatory outcomes together shape how...",
-    "tag": "good",
-    "title": "Rate Approval Could Be A Big Deal For Duke Energy Stock (DUK)",
-    "why": ""
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-laps-stock-215004178.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "Duke Energy (DUK) closed at $129.14 in the latest trading session, marking a +1.21% move from the prior day.",
-    "tag": "neutral",
-    "title": "Duke Energy (DUK) Laps the Stock Market: Here's Why",
-    "why": ""
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.tikr.com/blog/how-many-shares-of-southern-company-wec-energy-or-duke-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261224-v2pc7wq9",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 3,948 shares of Southern Company (about $370,800), 2,942 shares of WEC Energy Group (about $344,800) or 2,765 shares of Duke Energy (about $355,100). All three utilities paid out 67% to 68% of adjusted earnings in fiscal 2025, so each dividend is well covered.",
-    "tag": "neutral",
-    "title": "How Many Shares of Southern Company, WEC Energy or Duke Energy Pay $1,000 a Month in Dividends?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-24",
-    "link": "https://www.tikr.com/blog/how-many-shares-of-ameren-duke-energy-or-public-service-enterprise-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261224-7f476vh6",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about $335,900 of Public Service Enterprise Group, about $352,800 of Duke Energy or about $434,400 of Ameren. Ameren costs the most, but its dividend has grown the fastest of the three, backed by data center demand in Missouri and guidance for 8%-10% yearly EPS growth from 2027 through 2031.",
-    "tag": "neutral",
-    "title": "How Many Shares of Ameren, Duke Energy or Public Service Enterprise Pay $1,000 a Month in Dividends?",
-    "why": ""
    }
   ],
-  "overview": null
+  "overview": "Recent news places Duke Energy in the spotlight as a steady defensive stock that investors turn to when consumer confidence drops."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 0.296,
   "city": "Charlotte",
   "country": "United States",
   "employees": 26441.0,
-  "forward_pe": 17.98679,
+  "forward_pe": 17.960318,
   "high_52w": 134.49,
   "industry": "Utilities - Regulated Electric",
   "long_name": "Duke Energy Corporation",
   "low_52w": 112.4,
-  "market_cap": 100660346880.0,
-  "pe": 18.901905,
+  "market_cap": 100512194560.0,
+  "pe": 18.874086,
   "profit_margin": 0.16158001,
   "quote_type": "EQUITY",
   "revenue": 33365000192.0,

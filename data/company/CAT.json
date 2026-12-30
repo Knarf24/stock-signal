@@ -83,70 +83,120 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Their customers include construction companies, mining businesses, and governments around the world.",
-  "date": "2026-11-30",
-  "makes_money": "They make money by selling heavy machines, parts, and engines, and by offering loans and leases to help customers buy their products.",
-  "one_liner": "Caterpillar builds heavy machines and engines used for construction and mining.",
+  "customers": "The customers are businesses and industries in construction, mining, energy, and transportation around the world.",
+  "date": "2026-12-30",
+  "makes_money": "Money comes in from selling machinery, engines, parts, and technology services worldwide. The company also makes money by offering loans and leases to help customers pay for equipment.",
+  "one_liner": "Caterpillar builds giant heavy machines for construction, mining, and power generation.",
   "sells": [
    "Construction and mining equipment",
-   "Engines and turbines",
-   "Locomotives and rail products",
-   "Financial and insurance services"
+   "Engines and gas turbines",
+   "Diesel-electric locomotives",
+   "Financing and insurance products"
   ],
   "things_to_know": [
-   "The company operates globally and was incorporated in 1925.",
-   "It has several business segments, including Construction Industries, Resource Industries, and Energy and Transportation."
+   "Caterpillar was incorporated in 1925 and is headquartered in Irving, Texas.",
+   "The company has around 118,000 employees globally."
   ],
-  "what_it_does": "The company makes large machinery like tractors, excavators, and trucks. It also builds engines, turbines, and locomotives."
+  "what_it_does": "Caterpillar Inc. makes heavy equipment like excavators, loaders, and mining trucks used all over the world. The company also builds engines, turbines, and trains, and offers financing services to help customers buy its products."
  },
  "news": [
+  {
+   "date": "2026-12-29",
+   "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
+   "source": "Kiplinger",
+   "summary": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
+   "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/caterpillar-is-down-45-from-its-june-high-what-will-it-take-to-get-back-to-1050?ref=yahoofinance&tlnk=yf-261229-g5x4mxxq",
+   "source": "TIKR",
+   "summary": "Key TakeawaysCaterpillar is down 45% from its June 30 high. GE Vernova and Vertiv fell too as investors pulled back from AI-power stocks.",
+   "title": "Caterpillar Is Down 45% From Its June High. What Will It Take to Get Back to $1,050?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/video/the-stock-markets-geopolitical-blind-spot-may-cost-it-a-year-end-rally-145342596.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi makes the case for why investors shouldn't act surprised when the blowback of geopolitical events \u2014 US airstrikes on Cuba, growing trade tensions with China over chip export controls \u2014 comes back to haunt the market's year-end rally (^DJI, ^IXIC, ^GSPC).",
+   "title": "The stock market's geopolitical blind spot may cost it a year-end rally"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/cat/articles/639795/why-caterpillar-is-more-than-a-data-center-power-stock/2026-12-29",
+   "source": "Trefis",
+   "summary": "It's easy to think of Caterpillar today as a maker of power equipment for data centers, and that is what management talked up on its October 29 call. Sales of its power-generation equipment to end customers grew 75% in the September quarter, driven by turbines and large engines for data centers, management said. What management no longer emphasizes is the merchandising programs it credited in 2025 with lifting machine sales. We think that quiet change is reassuring, because Caterpillar's constru",
+   "title": "Why Caterpillar Is More Than A Data-Center Power Stock"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.barchart.com/story/news/9459078/cubesmart-just-hiked-its-dividend-by-under-2-if-you-buy-cube-stock-prepare-for-a-slow-climb-higher",
+   "source": "Barchart",
+   "summary": "CubeSmart raised its quarterly dividend by 1.9% to $0.54 per share, extending a streak of 17 consecutive annual increases.",
+   "title": "CubeSmart Just Hiked Its Dividend by Under 2%. If You Buy CUBE Stock, Prepare for a Slow Climb Higher."
+  },
   {
    "date": "2026-12-28",
    "link": "https://www.tikr.com/blog/musk-ais-limiting-factor-is-fundamentally-electric-power-thats-good-news-for-ge-vernova?ref=yahoofinance&tlnk=yf-261228-8cqcjq7h",
    "source": "TIKR",
    "summary": "Key TakeawaysSpaceX says its proposed Arizona supercomputer includes $3. 6 billion of grid improvements it will pay for, with no temporary turbines or on-site power plants.",
    "title": "Musk: AI\u2019s Limiting Factor Is \u201cFundamentally Electric Power.\u201d That\u2019s Good News for GE Vernova"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://www.fool.com/investing/2026/12/28/caterpillar-just-got-a-painful-reminder-of-the-risks-of-the-ai-boom/",
-   "source": "Motley Fool",
-   "summary": "This is a perfect example of what investors need to consider with their investing thesis.",
-   "title": "Caterpillar Just Got a Painful Reminder of the Risks of the AI Boom"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/cat/articles/638930/should-you-pick-caterpillar-stock-over-its-competitors/2026-12-28",
-   "source": "Trefis",
-   "summary": "Caterpillar keeps more of each sales dollar as operating profit than five other equipment makers, and only one of them grew sales faster. Yet its shares cost less per dollar of earnings than Deere's and trailed half the group over the past year. So is the price you pay for Caterpillar in line with what the business delivers.",
-   "title": "Should You Pick Caterpillar Stock Over Its Competitors?"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/technology/articles/caterpillar-advances-automation-sustain-growth-135000566.html",
-   "source": "Zacks",
-   "summary": "CAT is making collision-warning and mitigation systems standard on most new construction machines in 2027.",
-   "title": "Caterpillar Advances Automation: Can It Sustain Growth?"
-  },
-  {
-   "date": "2026-12-26",
-   "link": "https://247wallst.com/investing/2026/12/26/billionaire-bill-gates-foundation-saw-1-6-billion-disappear-from-a-single-stock-in-just-3-months/",
-   "source": "24/7 Wall St.",
-   "summary": "The Gates Foundation Trust never sold a single share of Caterpillar, yet its stake took a brutal hit in one quarter. The culprit involves Fed rates, AI data centers, and a lesson retirees should not ignore.",
-   "title": "Billionaire Bill Gates\u2019 Foundation Saw $1.6 Billion Disappear From a Single Stock in Just 3 Months"
-  },
-  {
-   "date": "2026-12-26",
-   "link": "https://finance.yahoo.com/technology/ai/articles/caterpillar-cat-deepens-ai-machinery-140641706.html",
-   "source": "Simply Wall St.",
-   "summary": "Caterpillar (NYSE:CAT) has expanded its collaboration with NVIDIA to develop AI-powered and autonomous construction equipment for global markets. The partnership focuses on integrating NVIDIA computing platforms into Caterpillar machinery, targeting use cases such as autonomous hauling and remote operations. Caterpillar plans to apply the AI equipment roadmap to opportunities in the UK construction equipment market, including infrastructure and energy projects. This expanded Caterpillar and...",
-   "title": "Caterpillar (CAT) Deepens Its AI Machinery Push"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "f71f6fba7d94",
+  "by": "rules",
+  "digest": "fe6927d83deb",
   "items": [
+   {
+    "date": "2026-12-29",
+    "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
+    "plain": "",
+    "source": "Kiplinger",
+    "summary": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
+    "tag": "neutral",
+    "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/caterpillar-is-down-45-from-its-june-high-what-will-it-take-to-get-back-to-1050?ref=yahoofinance&tlnk=yf-261229-g5x4mxxq",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysCaterpillar is down 45% from its June 30 high. GE Vernova and Vertiv fell too as investors pulled back from AI-power stocks.",
+    "tag": "neutral",
+    "title": "Caterpillar Is Down 45% From Its June High. What Will It Take to Get Back to $1,050?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/video/the-stock-markets-geopolitical-blind-spot-may-cost-it-a-year-end-rally-145342596.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi makes the case for why investors shouldn't act surprised when the blowback of geopolitical events \u2014 US airstrikes on Cuba, growing trade tensions with China over chip export controls \u2014 comes back to haunt the market's year-end rally (^DJI, ^IXIC, ^GSPC).",
+    "tag": "good",
+    "title": "The stock market's geopolitical blind spot may cost it a year-end rally",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/cat/articles/639795/why-caterpillar-is-more-than-a-data-center-power-stock/2026-12-29",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "It's easy to think of Caterpillar today as a maker of power equipment for data centers, and that is what management talked up on its October 29 call. Sales of its power-generation equipment to end customers grew 75% in the September quarter, driven by turbines and large engines for data centers, management said. What management no longer emphasizes is the merchandising programs it credited in 2025 with lifting machine sales. We think that quiet change is reassuring, because Caterpillar's constru",
+    "tag": "neutral",
+    "title": "Why Caterpillar Is More Than A Data-Center Power Stock",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.barchart.com/story/news/9459078/cubesmart-just-hiked-its-dividend-by-under-2-if-you-buy-cube-stock-prepare-for-a-slow-climb-higher",
+    "plain": "",
+    "source": "Barchart",
+    "summary": "CubeSmart raised its quarterly dividend by 1.9% to $0.54 per share, extending a streak of 17 consecutive annual increases.",
+    "tag": "good",
+    "title": "CubeSmart Just Hiked Its Dividend by Under 2%. If You Buy CUBE Stock, Prepare for a Slow Climb Higher.",
+    "why": ""
+   },
    {
     "date": "2026-12-28",
     "link": "https://www.tikr.com/blog/musk-ais-limiting-factor-is-fundamentally-electric-power-thats-good-news-for-ge-vernova?ref=yahoofinance&tlnk=yf-261228-8cqcjq7h",
@@ -156,73 +206,23 @@
     "tag": "neutral",
     "title": "Musk: AI\u2019s Limiting Factor Is \u201cFundamentally Electric Power.\u201d That\u2019s Good News for GE Vernova",
     "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.fool.com/investing/2026/12/28/caterpillar-just-got-a-painful-reminder-of-the-risks-of-the-ai-boom/",
-    "plain": "Caterpillar faced a reminder of the risks tied to the artificial intelligence boom.",
-    "source": "Motley Fool",
-    "summary": "This is a perfect example of what investors need to consider with their investing thesis.",
-    "tag": "mixed",
-    "title": "Caterpillar Just Got a Painful Reminder of the Risks of the AI Boom",
-    "why": "AI creates new demands and risks for equipment makers."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/cat/articles/638930/should-you-pick-caterpillar-stock-over-its-competitors/2026-12-28",
-    "plain": "Caterpillar keeps more profit from each sales dollar than several competitors.",
-    "source": "Trefis",
-    "summary": "Caterpillar keeps more of each sales dollar as operating profit than five other equipment makers, and only one of them grew sales faster. Yet its shares cost less per dollar of earnings than Deere's and trailed half the group over the past year. So is the price you pay for Caterpillar in line with what the business delivers.",
-    "tag": "good",
-    "title": "Should You Pick Caterpillar Stock Over Its Competitors?",
-    "why": "Higher profit per sale is strong for business health."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/technology/articles/caterpillar-advances-automation-sustain-growth-135000566.html",
-    "plain": "Caterpillar is making collision warning and safety systems standard on most new construction machines in 2027.",
-    "source": "Zacks",
-    "summary": "CAT is making collision-warning and mitigation systems standard on most new construction machines in 2027.",
-    "tag": "good",
-    "title": "Caterpillar Advances Automation: Can It Sustain Growth?",
-    "why": "Better safety features make products more attractive to buyers."
-   },
-   {
-    "date": "2026-12-26",
-    "link": "https://247wallst.com/investing/2026/12/26/billionaire-bill-gates-foundation-saw-1-6-billion-disappear-from-a-single-stock-in-just-3-months/",
-    "plain": "The Gates Foundation Trust lost value on its Caterpillar holdings over three months without selling any shares.",
-    "source": "24/7 Wall St.",
-    "summary": "The Gates Foundation Trust never sold a single share of Caterpillar, yet its stake took a brutal hit in one quarter. The culprit involves Fed rates, AI data centers, and a lesson retirees should not ignore.",
-    "tag": "bad",
-    "title": "Billionaire Bill Gates\u2019 Foundation Saw $1.6 Billion Disappear From a Single Stock in Just 3 Months",
-    "why": "Falling asset values reduce overall wealth reserves."
-   },
-   {
-    "date": "2026-12-26",
-    "link": "https://finance.yahoo.com/technology/ai/articles/caterpillar-cat-deepens-ai-machinery-140641706.html",
-    "plain": "Caterpillar expanded its partnership with NVIDIA to build autonomous and artificial intelligence machinery.",
-    "source": "Simply Wall St.",
-    "summary": "Caterpillar (NYSE:CAT) has expanded its collaboration with NVIDIA to develop AI-powered and autonomous construction equipment for global markets. The partnership focuses on integrating NVIDIA computing platforms into Caterpillar machinery, targeting use cases such as autonomous hauling and remote operations. Caterpillar plans to apply the AI equipment roadmap to opportunities in the UK construction equipment market, including infrastructure and energy projects. This expanded Caterpillar and...",
-    "tag": "good",
-    "title": "Caterpillar (CAT) Deepens Its AI Machinery Push",
-    "why": "New technology partnerships can open up future sales opportunities."
    }
   ],
-  "overview": "Recent news highlights Caterpillar expanding its artificial intelligence and automation technology, while facing shifts related to power needs and market valuations."
+  "overview": null
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 1.654,
   "city": "Irving",
   "country": "United States",
   "employees": 118000.0,
-  "forward_pe": 18.21412,
+  "forward_pe": 18.142359,
   "high_52w": 1073.46,
   "industry": "Farm & Heavy Construction Machinery",
   "long_name": "Caterpillar Inc.",
   "low_52w": 508.11,
-  "market_cap": 268292046848.0,
-  "pe": 23.010597,
+  "market_cap": 267235000320.0,
+  "pe": 22.919937,
   "profit_margin": 0.15212,
   "quote_type": "EQUITY",
   "revenue": 77772996608.0,

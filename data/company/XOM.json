@@ -83,146 +83,147 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Customers include people and businesses that buy fuels, chemicals, and petroleum products.",
-  "date": "2026-11-30",
-  "makes_money": "Money comes in by selling oil, gas, fuels, chemicals, and other specialty products to customers.",
-  "one_liner": "ExxonMobil finds, makes, and sells oil, gas, and chemical products around the world.",
+  "customers": "The customers include people, businesses, and industries that buy fuels, chemicals, and energy products.",
+  "date": "2026-12-30",
+  "makes_money": "The company brings in money by selling petroleum products, chemicals, and energy goods to customers globally. Revenue is the total money brought in from sales.",
+  "one_liner": "ExxonMobil finds, makes, and sells oil, gas, and chemical products all over the world.",
   "sells": [
    "Crude oil and natural gas",
    "Fuels and aviation fuel",
-   "Chemical products",
-   "Specialty lubricants"
+   "Chemical products and plastics",
+   "Lubricants and waxes"
   ],
   "things_to_know": [
    "The company operates through four main segments: Upstream, Energy Products, Chemical Products, and Specialty Products.",
-   "It sells its products under the Exxon, Esso, and Mobil brands."
+   "It sells products under the brand names Exxon, Esso, and Mobil.",
+   "It was founded in 1870 and is based in Spring, Texas."
   ],
-  "what_it_does": "The company explores for crude oil and natural gas in the ground. It then turns these resources into everyday items like fuels, chemicals, and lubricants. It also works on lower-emission projects like carbon capture and lithium."
+  "what_it_does": "The company searches for crude oil and natural gas deep in the ground. It then turns these resources into useful items like gasoline, fuels, and chemicals. It also works on lower-emission projects like carbon capture and lithium."
  },
  "news": [
   {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/xom/articles/639213/will-the-cuba-strike-raise-gas-prices-from-3-32-a-gallon/2026-12-28",
-   "source": "Trefis",
-   "summary": "The U.S. struck Cuba early on Monday, and you may be bracing for higher gas prices. On gas, you can relax a little. Cuba sells the world very little oil, and the price hardly moved. A barrel of Brent, the world oil price, was about $90 by midday Monday, little changed from $90.80 before the strike. At the pump, $1 on a barrel is about 2 cents a gallon.",
-   "title": "Will The Cuba Strike Raise Gas Prices From $3.32 A Gallon?"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/energy/articles/why-india-just-joined-trump-230000641.html",
+   "source": "Oilprice.com",
+   "summary": "Reliance, ONGC, and Repsol aim to boost production at a Venezuelan oil block from 7,000 to 210,000 bpd, aligning with U.S. efforts to counter China\u2019s influence.",
+   "title": "Why India Just Joined Trump\u2019s Secretive 100-Year Venezuela Oil Power Play"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/xom/articles/639098/is-exxonmobil-stock-a-good-long-term-investment/2026-12-28",
-   "source": "Trefis",
-   "summary": "Many ExxonMobil owners close to living on their savings see it as a stock you never have to sell. It has had a strong year, and $100,000 put in it a year ago is now about $138,000, counting dividends. Over longer stretches it grew owners' money, but it trailed an S&P 500 fund, which holds the biggest US companies, and once made owners wait most of a decade to get back to even. So it can be a good stock and still be wrong for money you will need soon.",
-   "title": "Is ExxonMobil Stock A Good Long-Term Investment?"
+   "date": "2026-12-29",
+   "link": "https://247wallst.com/investing/2026/12/29/fuelcell-energy-is-down-26-in-a-month-after-an-earnings-miss-and-an-exxonmobil-patent-fight-what-will-it-take-to-get-fcel-stock-back-to-7-50/",
+   "source": "24/7 Wall St.",
+   "summary": "A surprise demand letter from ExxonMobil's research arm landed days before FuelCell's earnings miss, and Wall Street has been rethinking the stock ever since. Three hurdles stand between the shares and a comeback, and one involves a patent family worth fighting over.",
+   "title": "FuelCell Energy Is Down 26% in a Month After an Earnings Miss and an ExxonMobil Patent Fight. What Will It Take to Get FCEL Stock Back to $7.50?"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/energy/articles/chevron-stock-other-oil-giants-120650733.html",
-   "source": "Simply Wall St.",
-   "summary": "Oil is back in the spotlight, and not just for traders staring at Brent charts. When a single barrel can swing between being a tax on consumers and a cash machine for producers, the gap between winners and laggards can widen fast. That gap is where opportunity lives. This article unpacks the current crude story and walks through 3 integrated oil and gas stocks exposed to the latest headlines. The three integrated oil and gas stocks below are just a starter pack, while the full screen surfaced...",
-   "title": "Chevron Stock And Other Oil Giants With More Ways To Profit From Crude"
+   "date": "2026-12-29",
+   "link": "https://www.barchart.com/story/news/9468912/unusual-exxonmobil-call-option-activity-today-investors-bullish-on-xom",
+   "source": "Barchart",
+   "summary": "Today's heavy call option activity in ExxonMobil call options expiring in just over two weeks shows investors are bullish on XOM. I wrote about this in a prior Barchart article.",
+   "title": "Unusual ExxonMobil Call Option Activity Today - Investors Bullish on XOM"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/energy/articles/zacks-industry-outlook-highlights-exxonmobil-061000450.html",
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/energy/articles/oil-prices-remain-high-exxonmobils-145500680.html",
    "source": "Zacks",
-   "summary": "ExxonMobil, Chevron, BP and Shell have been highlighted in this Industry Outlook article.",
-   "title": "Zacks Industry Outlook Highlights ExxonMobil, Chevron, BP and Shell"
+   "summary": "XOM's low-cost Permian and Guyana assets stand to gain from firm oil prices, but its valuation tops the industry. Will upstream strength drive further gains?",
+   "title": "Oil Prices Remain High: Will ExxonMobil's Upstream Business Gain?"
   },
   {
-   "date": "2026-12-27",
-   "link": "https://247wallst.com/investing/2026/12/27/heres-how-much-phillips-66-stock-youd-need-to-own-to-collect-2000-a-month-in-passive-income/",
+   "date": "2026-12-29",
+   "link": "https://247wallst.com/investing/2026/12/29/exxon-mobil-is-up-30-this-year-and-cnbcs-jim-lebenthal-thinks-the-energy-bull-market-is-just-beginning/",
    "source": "24/7 Wall St.",
-   "summary": "Phillips 66 has doubled this year, and that rally quietly shrank its payout to a sliver of the price. Can a refiner with swinging margins still anchor a retirement income plan, or do higher-yielding rivals win on cost?",
-   "title": "Here\u2019s How Much Phillips 66 Stock You\u2019d Need to Own to Collect $2,000 a Month in Passive Income"
+   "summary": "A Cerity Partners portfolio manager says energy has shed its boom-and-bust label, and he blames something bigger than the war with Iran. One LNG exporter shows his case at work, but price swings could still punish believers.",
+   "title": "Exxon Mobil Is Up 30% This Year and CNBC\u2019s Jim Lebenthal Thinks the Energy Bull Market Is Just Beginning"
   },
   {
-   "date": "2026-12-27",
-   "link": "https://247wallst.com/investing/2026/12/27/retirees-can-buy-a-paycheck-for-life-with-an-annuity-but-theres-an-important-trade-off/",
-   "source": "24/7 Wall St.",
-   "summary": "A contract that can never cut your check sounds unbeatable, until you see what the insurer keeps in return. Weigh a guaranteed paycheck against a dividend fund that can grow, and ask which risk you can actually live with.",
-   "title": "Retirees Can Buy a Paycheck for Life With an Annuity but There\u2019s an Important Trade-Off"
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/xom/articles/639827/what-will-decide-exxonmobil-stock-over-the-next-six-months/2026-12-29",
+   "source": "Trefis",
+   "summary": "ExxonMobil stock has returned about 39% over the past year, dividends included, yet it closed on Monday, December 28, at about $161, down from about $187 on October 30. On its October 30 earnings call, management guessed that tight fuel markets would take well through 2027 to get closer to normal. Below are the events most likely to move ExxonMobil stock over the next six months.",
+   "title": "What Will Decide ExxonMobil Stock Over The Next Six Months?"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "963b07825239",
+  "by": "rules",
+  "digest": "dc9d92e462b9",
   "items": [
    {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/xom/articles/639213/will-the-cuba-strike-raise-gas-prices-from-3-32-a-gallon/2026-12-28",
-    "plain": "A recent U.S. strike on Cuba barely changed world oil prices, keeping local gas prices stable.",
-    "source": "Trefis",
-    "summary": "The U.S. struck Cuba early on Monday, and you may be bracing for higher gas prices. On gas, you can relax a little. Cuba sells the world very little oil, and the price hardly moved. A barrel of Brent, the world oil price, was about $90 by midday Monday, little changed from $90.80 before the strike. At the pump, $1 on a barrel is about 2 cents a gallon.",
-    "tag": "neutral",
-    "title": "Will The Cuba Strike Raise Gas Prices From $3.32 A Gallon?",
-    "why": "Oil prices and pump prices did not change much."
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/energy/articles/why-india-just-joined-trump-230000641.html",
+    "plain": "",
+    "source": "Oilprice.com",
+    "summary": "Reliance, ONGC, and Repsol aim to boost production at a Venezuelan oil block from 7,000 to 210,000 bpd, aligning with U.S. efforts to counter China\u2019s influence.",
+    "tag": "good",
+    "title": "Why India Just Joined Trump\u2019s Secretive 100-Year Venezuela Oil Power Play",
+    "why": ""
    },
    {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/xom/articles/639098/is-exxonmobil-stock-a-good-long-term-investment/2026-12-28",
-    "plain": "An article discusses ExxonMobil as a long term holding that grew value over the past year.",
-    "source": "Trefis",
-    "summary": "Many ExxonMobil owners close to living on their savings see it as a stock you never have to sell. It has had a strong year, and $100,000 put in it a year ago is now about $138,000, counting dividends. Over longer stretches it grew owners' money, but it trailed an S&P 500 fund, which holds the biggest US companies, and once made owners wait most of a decade to get back to even. So it can be a good stock and still be wrong for money you will need soon.",
-    "tag": "neutral",
-    "title": "Is ExxonMobil Stock A Good Long-Term Investment?",
-    "why": "It is a general discussion of past returns without new business events."
+    "date": "2026-12-29",
+    "link": "https://247wallst.com/investing/2026/12/29/fuelcell-energy-is-down-26-in-a-month-after-an-earnings-miss-and-an-exxonmobil-patent-fight-what-will-it-take-to-get-fcel-stock-back-to-7-50/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "A surprise demand letter from ExxonMobil's research arm landed days before FuelCell's earnings miss, and Wall Street has been rethinking the stock ever since. Three hurdles stand between the shares and a comeback, and one involves a patent family worth fighting over.",
+    "tag": "bad",
+    "title": "FuelCell Energy Is Down 26% in a Month After an Earnings Miss and an ExxonMobil Patent Fight. What Will It Take to Get FCEL Stock Back to $7.50?",
+    "why": ""
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/energy/articles/chevron-stock-other-oil-giants-120650733.html",
-    "plain": "An article looks at how big oil producers make money from crude oil when prices swing.",
-    "source": "Simply Wall St.",
-    "summary": "Oil is back in the spotlight, and not just for traders staring at Brent charts. When a single barrel can swing between being a tax on consumers and a cash machine for producers, the gap between winners and laggards can widen fast. That gap is where opportunity lives. This article unpacks the current crude story and walks through 3 integrated oil and gas stocks exposed to the latest headlines. The three integrated oil and gas stocks below are just a starter pack, while the full screen surfaced...",
+    "date": "2026-12-29",
+    "link": "https://www.barchart.com/story/news/9468912/unusual-exxonmobil-call-option-activity-today-investors-bullish-on-xom",
+    "plain": "",
+    "source": "Barchart",
+    "summary": "Today's heavy call option activity in ExxonMobil call options expiring in just over two weeks shows investors are bullish on XOM. I wrote about this in a prior Barchart article.",
     "tag": "neutral",
-    "title": "Chevron Stock And Other Oil Giants With More Ways To Profit From Crude",
-    "why": "It is an industry overview rather than company news."
+    "title": "Unusual ExxonMobil Call Option Activity Today - Investors Bullish on XOM",
+    "why": ""
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/energy/articles/zacks-industry-outlook-highlights-exxonmobil-061000450.html",
-    "plain": "ExxonMobil was mentioned alongside other major energy companies in an industry outlook report.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/energy/articles/oil-prices-remain-high-exxonmobils-145500680.html",
+    "plain": "",
     "source": "Zacks",
-    "summary": "ExxonMobil, Chevron, BP and Shell have been highlighted in this Industry Outlook article.",
-    "tag": "neutral",
-    "title": "Zacks Industry Outlook Highlights ExxonMobil, Chevron, BP and Shell",
-    "why": "It is only a mention in an industry report."
+    "summary": "XOM's low-cost Permian and Guyana assets stand to gain from firm oil prices, but its valuation tops the industry. Will upstream strength drive further gains?",
+    "tag": "good",
+    "title": "Oil Prices Remain High: Will ExxonMobil's Upstream Business Gain?",
+    "why": ""
    },
    {
-    "date": "2026-12-27",
-    "link": "https://247wallst.com/investing/2026/12/27/heres-how-much-phillips-66-stock-youd-need-to-own-to-collect-2000-a-month-in-passive-income/",
-    "plain": "An article discusses how much Phillips 66 stock is needed to make a monthly income.",
+    "date": "2026-12-29",
+    "link": "https://247wallst.com/investing/2026/12/29/exxon-mobil-is-up-30-this-year-and-cnbcs-jim-lebenthal-thinks-the-energy-bull-market-is-just-beginning/",
+    "plain": "",
     "source": "24/7 Wall St.",
-    "summary": "Phillips 66 has doubled this year, and that rally quietly shrank its payout to a sliver of the price. Can a refiner with swinging margins still anchor a retirement income plan, or do higher-yielding rivals win on cost?",
+    "summary": "A Cerity Partners portfolio manager says energy has shed its boom-and-bust label, and he blames something bigger than the war with Iran. One LNG exporter shows his case at work, but price swings could still punish believers.",
     "tag": "neutral",
-    "title": "Here\u2019s How Much Phillips 66 Stock You\u2019d Need to Own to Collect $2,000 a Month in Passive Income",
-    "why": "This is about a different company."
+    "title": "Exxon Mobil Is Up 30% This Year and CNBC\u2019s Jim Lebenthal Thinks the Energy Bull Market Is Just Beginning",
+    "why": ""
    },
    {
-    "date": "2026-12-27",
-    "link": "https://247wallst.com/investing/2026/12/27/retirees-can-buy-a-paycheck-for-life-with-an-annuity-but-theres-an-important-trade-off/",
-    "plain": "An article compares annuities for retirees with dividend funds that can grow over time.",
-    "source": "24/7 Wall St.",
-    "summary": "A contract that can never cut your check sounds unbeatable, until you see what the insurer keeps in return. Weigh a guaranteed paycheck against a dividend fund that can grow, and ask which risk you can actually live with.",
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/xom/articles/639827/what-will-decide-exxonmobil-stock-over-the-next-six-months/2026-12-29",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "ExxonMobil stock has returned about 39% over the past year, dividends included, yet it closed on Monday, December 28, at about $161, down from about $187 on October 30. On its October 30 earnings call, management guessed that tight fuel markets would take well through 2027 to get closer to normal. Below are the events most likely to move ExxonMobil stock over the next six months.",
     "tag": "neutral",
-    "title": "Retirees Can Buy a Paycheck for Life With an Annuity but There\u2019s an Important Trade-Off",
-    "why": "This is general retirement advice unrelated to ExxonMobil."
+    "title": "What Will Decide ExxonMobil Stock Over The Next Six Months?",
+    "why": ""
    }
   ],
-  "overview": "Recent news discusses how global oil prices stayed steady after a U.S. strike on Cuba and highlights ExxonMobil alongside other major energy companies."
+  "overview": null
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 0.193,
   "city": "Spring",
   "country": "United States",
   "employees": 57900.0,
-  "forward_pe": 13.24899,
+  "forward_pe": 13.373344,
   "high_52w": 188.5,
   "industry": "Oil & Gas Integrated",
   "long_name": "ExxonMobil Holdings Corporation",
   "low_52w": 118.27,
-  "market_cap": 658386518016.0,
-  "pe": 16.604937,
+  "market_cap": 664260575232.0,
+  "pe": 16.753086,
   "profit_margin": 0.10463,
   "quote_type": "EQUITY",
   "revenue": 388231987200.0,

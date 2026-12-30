@@ -2,146 +2,147 @@
  "dividends": [],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include everyday drivers, businesses, power companies, and homeowners.",
-  "date": "2026-11-30",
-  "makes_money": "Tesla earns money by selling and leasing electric vehicles, solar power systems, and batteries. It also collects money from vehicle services, insurance, and regulatory credits.",
-  "one_liner": "Tesla builds electric cars, solar power systems, and battery storage products.",
+  "customers": "The customers are everyday people, businesses, and utility companies around the world.",
+  "date": "2026-12-30",
+  "makes_money": "Tesla makes money by selling and leasing vehicles and energy systems. It also earns income from maintenance services, insurance, charging, and regulatory credits.",
+  "one_liner": "Tesla builds electric cars, solar panels, and large batteries to store clean power.",
   "sells": [
    "Electric vehicles",
    "Solar panels and roofs",
-   "Battery storage products",
-   "Vehicle software and parts"
+   "Battery energy storage",
+   "Vehicle insurance and repairs",
+   "Charging network access"
   ],
   "things_to_know": [
-   "Tesla operates in two main areas which are automotive and energy generation and storage.",
-   "The company sells its products globally through its own website, stores, and partners."
+   "Tesla operates in two main segments which are automotive and energy generation and storage.",
+   "The company sells its products internationally with a large presence in the United States and China."
   ],
-  "what_it_does": "Tesla designs, builds, and sells electric vehicles and clean energy systems. It also provides car maintenance, insurance, and charging services."
+  "what_it_does": "Tesla creates electric vehicles like sedans and sport utility vehicles. It also makes systems to generate and store solar energy for homes and businesses. Customers can buy these products directly from the company."
  },
  "news": [
   {
-   "date": "2026-12-29",
-   "link": "https://www.fool.com/investing/2026/12/28/should-you-buy-tesla-stock-before-earnings/",
-   "source": "Motley Fool",
-   "summary": "Tesla is expected to report its 2026 fourth-quarter and full-year earnings results in late January.",
-   "title": "Should You Buy Tesla Stock Before Earnings?"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj",
+   "date": "2026-12-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
    "source": "Stocktwits",
-   "summary": "Waymo indicated that driverless vehicles could appear on Philadelphia streets in the coming weeks.",
-   "title": "Alphabet\u2019s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox"
+   "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
+   "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.tikr.com/blog/tesla-built-the-cybercabs-manual-controls-in-collaboration-with-first-responders-that-eases-one-robotaxi-risk?ref=yahoofinance&tlnk=yf-261228-23q9ccf8",
-   "source": "TIKR",
-   "summary": "Key TakeawaysTesla\u2019s Robotaxi account said on Dec. 23 that the Cybercab\u2019s manual controls were developed with first responders in Austin, the same day the first Cybercab reached an outside customer.",
-   "title": "Tesla Built the Cybercab\u2019s Manual Controls \u201cin Collaboration With First Responders.\u201d That Eases One Robotaxi Risk"
+   "date": "2026-12-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/toyota-could-challenge-gm-for-us-market-lead-by-2027-hyundai-eyes-ford-s-spot-says-former-ford-ceo/cNdy0UDRafh",
+   "source": "Stocktwits",
+   "summary": "Speaking on CNBC about the global auto industry, Fields said automakers with broad hybrid lineups\u2014Toyota, Honda, and Hyundai\u2014have already gained U.S. share.",
+   "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford\u2019s Spot, Says Former Ford CEO"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.thestreet.com/crypto/markets/shopify-jumps-22-places-higher-on-the-roundtable-100",
-   "source": "TheStreet",
-   "summary": "Shopify scores high on all factors except safety.",
-   "title": "Shopify jumps 22 places higher on the Roundtable 100"
+   "date": "2026-12-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/tesla-q4-deliveries-forecast-to-rise-15-yo-y-despite-slight-sequential-dip/cNdy0v5RafW",
+   "source": "Stocktwits",
+   "summary": "Twenty-eight analysts on average expect Tesla to deliver 481,871 vehicles in Q4, according to company-compiled estimates.",
+   "title": "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/",
-   "source": "Motley Fool",
-   "summary": "Rare earth producers rose as traders weighed possible Chinese retaliation to the new U.S. chip export law, today, Dec. 28, 2026.",
-   "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html",
+   "source": "Yahoo Finance",
+   "summary": "Tech CEOs spent much of 2026 explaining how artificial intelligence would cure diseases, eliminate jobs, and improve your human relationships. A few also had some explaining to do about their own relationships.",
+   "title": "Some of the wildest stuff tech CEOs said in 2026"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.tikr.com/blog/musk-china-is-making-a-lot-of-smart-moves-on-solar-teslas-100gw-factory-has-to-catch-up?ref=yahoofinance&tlnk=yf-261228-xvx9gx3m",
-   "source": "TIKR",
-   "summary": "Key TakeawaysElon Musk posted that most of China\u2019s energy growth in 2026 came from solar and coal fell below half of its power, adding that China \u201cis making a lot of smart moves. \u201dTesla\u2019s answer, a $10 billion Texas plant built for 100GW of solar a year, isn\u2019t expected to start commercial operations until early 2029.",
-   "title": "Musk: \u201cChina Is Making a Lot of Smart Moves\u201d on Solar. Tesla\u2019s 100GW Factory Has to Catch Up"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-5-models-125118836.html",
+   "source": "Yahoo Finance",
+   "summary": "US safety regulators have dramatically expanded their investigation into Tesla (TSLA)'s electronic door handles to cover 3.7 million vehicles \u2014 more than 21 times the number initially under investigation,",
+   "title": "US dramatically expands Tesla door handle investigation to include all 5 models"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-manually-driving-223005397.html",
+   "source": "Benzinga",
+   "summary": "Quick Read Elon Musk predicts fully autonomous electric vehicles will eventually account for nearly 100% of miles driven, comparing manually driving a gas-powered car to riding a horse while using a flip phone. The vision faces a significant reality gap:...",
+   "title": "Elon Musk Says Manually Driving a Gas Car Will Be \u2018Like Riding a Horse While Using a Flip Phone\u2019 as Autonomous EVs Take Over Nearly 100% of Miles"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "66244ed3e02f",
+  "digest": "c18ac73bc6ba",
   "items": [
    {
-    "date": "2026-12-29",
-    "link": "https://www.fool.com/investing/2026/12/28/should-you-buy-tesla-stock-before-earnings/",
-    "plain": "Tesla plans to share its business results for the end of the year in late January.",
-    "source": "Motley Fool",
-    "summary": "Tesla is expected to report its 2026 fourth-quarter and full-year earnings results in late January.",
-    "tag": "neutral",
-    "title": "Should You Buy Tesla Stock Before Earnings?",
-    "why": "Reporting past financial results is a normal part of business."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj",
-    "plain": "A competitor called Waymo received approval to test driverless cars in Pennsylvania before Tesla.",
+    "date": "2026-12-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
+    "plain": "Investors discuss Amazon and Tesla as top picks, noting high revenue hopes for robotaxis and humanoid robots.",
     "source": "Stocktwits",
-    "summary": "Waymo indicated that driverless vehicles could appear on Philadelphia streets in the coming weeks.",
-    "tag": "bad",
-    "title": "Alphabet\u2019s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
-    "why": "Rivals are moving faster to launch driverless taxi services."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.tikr.com/blog/tesla-built-the-cybercabs-manual-controls-in-collaboration-with-first-responders-that-eases-one-robotaxi-risk?ref=yahoofinance&tlnk=yf-261228-23q9ccf8",
-    "plain": "Tesla built manual controls for its robotaxi with help from local emergency workers.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysTesla\u2019s Robotaxi account said on Dec. 23 that the Cybercab\u2019s manual controls were developed with first responders in Austin, the same day the first Cybercab reached an outside customer.",
+    "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
     "tag": "good",
-    "title": "Tesla Built the Cybercab\u2019s Manual Controls \u201cin Collaboration With First Responders.\u201d That Eases One Robotaxi Risk",
-    "why": "Cooperating with emergency workers helps address safety concerns for driverless cars."
+    "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+    "why": "High revenue hopes for new technology help future sales."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://www.thestreet.com/crypto/markets/shopify-jumps-22-places-higher-on-the-roundtable-100",
-    "plain": "Shopify moved up twenty-two places on a list called the Roundtable 100.",
-    "source": "TheStreet",
-    "summary": "Shopify scores high on all factors except safety.",
-    "tag": "neutral",
-    "title": "Shopify jumps 22 places higher on the Roundtable 100",
-    "why": "This news is about another company, not Tesla."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/",
-    "plain": "Stock prices fell due to tensions with Cuba and new rules on exporting computer chips.",
-    "source": "Motley Fool",
-    "summary": "Rare earth producers rose as traders weighed possible Chinese retaliation to the new U.S. chip export law, today, Dec. 28, 2026.",
-    "tag": "neutral",
-    "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
-    "why": "Broader market trends do not directly change Tesla's business operations."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.tikr.com/blog/musk-china-is-making-a-lot-of-smart-moves-on-solar-teslas-100gw-factory-has-to-catch-up?ref=yahoofinance&tlnk=yf-261228-xvx9gx3m",
-    "plain": "China is growing its solar power quickly, while Tesla's large solar factory will not open until early 2029.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysElon Musk posted that most of China\u2019s energy growth in 2026 came from solar and coal fell below half of its power, adding that China \u201cis making a lot of smart moves. \u201dTesla\u2019s answer, a $10 billion Texas plant built for 100GW of solar a year, isn\u2019t expected to start commercial operations until early 2029.",
+    "date": "2026-12-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/toyota-could-challenge-gm-for-us-market-lead-by-2027-hyundai-eyes-ford-s-spot-says-former-ford-ceo/cNdy0UDRafh",
+    "plain": "Other car companies with hybrid lineups are gaining market share in the United States.",
+    "source": "Stocktwits",
+    "summary": "Speaking on CNBC about the global auto industry, Fields said automakers with broad hybrid lineups\u2014Toyota, Honda, and Hyundai\u2014have already gained U.S. share.",
     "tag": "bad",
-    "title": "Musk: \u201cChina Is Making a Lot of Smart Moves\u201d on Solar. Tesla\u2019s 100GW Factory Has to Catch Up",
-    "why": "Competitors are advancing faster in clean energy production."
+    "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford\u2019s Spot, Says Former Ford CEO",
+    "why": "Rivals gaining market share means more competition for Tesla."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/tesla-q4-deliveries-forecast-to-rise-15-yo-y-despite-slight-sequential-dip/cNdy0v5RafW",
+    "plain": "Analysts expect Tesla to deliver around 481871 vehicles in the fourth quarter.",
+    "source": "Stocktwits",
+    "summary": "Twenty-eight analysts on average expect Tesla to deliver 481,871 vehicles in Q4, according to company-compiled estimates.",
+    "tag": "good",
+    "title": "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
+    "why": "Higher vehicle deliveries mean more revenue for the company."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html",
+    "plain": "Tech leaders made big predictions about artificial intelligence in 2026.",
+    "source": "Yahoo Finance",
+    "summary": "Tech CEOs spent much of 2026 explaining how artificial intelligence would cure diseases, eliminate jobs, and improve your human relationships. A few also had some explaining to do about their own relationships.",
+    "tag": "neutral",
+    "title": "Some of the wildest stuff tech CEOs said in 2026",
+    "why": "This is a general summary of tech industry quotes without direct business impact."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-5-models-125118836.html",
+    "plain": "Safety regulators expanded an investigation into Tesla electronic door handles to cover 3.7 million vehicles.",
+    "source": "Yahoo Finance",
+    "summary": "US safety regulators have dramatically expanded their investigation into Tesla (TSLA)'s electronic door handles to cover 3.7 million vehicles \u2014 more than 21 times the number initially under investigation,",
+    "tag": "bad",
+    "title": "US dramatically expands Tesla door handle investigation to include all 5 models",
+    "why": "Regulatory investigations can lead to costly recalls or repairs."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-manually-driving-223005397.html",
+    "plain": "Elon Musk predicted that fully self-driving electric vehicles will eventually replace almost all manually driven gas cars.",
+    "source": "Benzinga",
+    "summary": "Quick Read Elon Musk predicts fully autonomous electric vehicles will eventually account for nearly 100% of miles driven, comparing manually driving a gas-powered car to riding a horse while using a flip phone. The vision faces a significant reality gap:...",
+    "tag": "good",
+    "title": "Elon Musk Says Manually Driving a Gas Car Will Be \u2018Like Riding a Horse While Using a Flip Phone\u2019 as Autonomous EVs Take Over Nearly 100% of Miles",
+    "why": "Promotes the future growth of autonomous electric vehicles."
    }
   ],
-  "overview": "Tesla is preparing its upcoming earnings report, dealing with new competition from self-driving rivals, and working to build large solar factories."
+  "overview": "Recent news about Tesla covers delivery forecasts and an expanded safety investigation into door handles."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 1.713,
   "city": "Austin",
   "country": "United States",
   "employees": 134785.0,
-  "forward_pe": 178.59937,
-  "high_52w": 469.4,
+  "forward_pe": 177.86336,
+  "high_52w": 463.12,
   "industry": "Auto Manufacturers",
   "long_name": "Tesla, Inc.",
   "low_52w": 297.38,
-  "market_cap": 1525092581376.0,
-  "pe": 423.98898,
+  "market_cap": 1518807678976.0,
+  "pe": 422.24173,
   "profit_margin": 0.031070001,
   "quote_type": "EQUITY",
   "revenue": 103569997824.0,

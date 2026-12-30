@@ -83,146 +83,147 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Their customers are commercial airlines, business aviation companies, and governments or militaries.",
-  "date": "2026-11-30",
-  "makes_money": "They make money by selling new engines and parts, and by providing repair and maintenance services for aircraft.",
-  "one_liner": "GE Aerospace builds and fixes jet engines and parts for planes.",
+  "customers": "Its customers include commercial airlines, business aviation companies, and governments or militaries.",
+  "date": "2026-12-30",
+  "makes_money": "The company makes money by selling new aircraft engines, parts, and power systems, as well as providing repair and maintenance services.",
+  "one_liner": "GE Aerospace builds engines and parts for airplanes used by airlines and militaries.",
   "sells": [
-   "Commercial jet engines",
-   "Military aircraft systems",
-   "Engine maintenance and repairs",
-   "Airplane spare parts"
+   "Commercial aircraft engines",
+   "Defense aircraft engines",
+   "Engine maintenance services",
+   "Airplane spare parts",
+   "Avionics and power systems"
   ],
   "things_to_know": [
-   "The company operates worldwide across the United States, Europe, Asia, the Americas, the Middle East, and Africa.",
-   "It works in two main areas: Commercial Engines & Services, and Defense & Propulsion Technologies."
+   "The business relies on both the commercial airline industry and government defense needs.",
+   "It operates globally across the United States, Europe, Asia, the Americas, the Middle East, and Africa."
   ],
-  "what_it_does": "The company designs and makes engines and systems for both commercial airplanes and military aircraft. It also repairs engines and sells spare parts to keep planes flying safely."
+  "what_it_does": "The company designs and makes jet engines, power systems, and aircraft parts. It also repairs engines and sells spare parts for commercial and military planes."
  },
  "news": [
   {
-   "date": "2026-12-28",
-   "link": "https://www.fool.com/investing/2026/12/28/ai-is-gobbling-up-electricity-3-power-and-utility-stocks-to-buy-for-2027/",
+   "date": "2026-12-29",
+   "link": "https://www.fool.com/investing/2026/12/29/ge-vernovas-3-businesses-ranked-by-what-each-means-to-the-company/",
    "source": "Motley Fool",
-   "summary": "GE Vernova, Vertiv, and Bloom Energy will benefit from the AI infrastructure boom.",
-   "title": "AI Is Gobbling Up Electricity. 3 Power and Utility Stocks to Buy for 2027"
+   "summary": "Its Power and Electrification businesses matter much more than its Wind business.",
+   "title": "GE Vernova\u2019s 3 Businesses, Ranked By What Each Means to the Company."
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/veteran-bank-warns-ge-aerospace-165828473.html",
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-ge-aerospace-ge-214505769.html",
+   "source": "Zacks",
+   "summary": "The latest trading day saw GE Aerospace (GE) settling at $354.47, representing a -1.33% change from its previous close.",
+   "title": "Here's Why GE Aerospace (GE) Fell More Than Broader Market"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/forget-nvidia-boeing-has-more-to-lose-from-chinas-answer-to-the-chip-law?ref=yahoofinance&tlnk=yf-261229-58f9vpqj",
+   "source": "TIKR",
+   "summary": "Key TakeawaysPresident Trump said Sunday he won\u2019t sign the chip export bill, but it\u2019s still set to become law, and China has promised countermeasures. Boeing looks more exposed than Nvidia, since Xiamen Airlines\u2019 order for 50 737-8s, worth about $7.",
+   "title": "Forget Nvidia: Boeing Has More to Lose From China\u2019s Answer to the Chip Law"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/14-46-million-reason-why-182400857.html",
    "source": "GuruFocus.com",
-   "summary": "GE Aerospace Stock Faces a Major Engine Test as GE9X Problems Put 2027 Costs in Focus",
-   "title": "Veteran Bank Warns GE Aerospace Stock Could Fall 18% With Rare 'Sell' Rating"
+   "summary": "GE Aerospace Lands New Pentagon-Funded Deal to Support F/A-18 Jets and CH-53K Helicopters",
+   "title": "A $14.46 Million Reason Why GE Aerospace Stock In Focus Tuesday"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/strength-defense-aerospace-market-drives-144500447.html",
-   "source": "Zacks",
-   "summary": "HWM's defense aerospace business is growing, backed by demand for fighter-jet spares and higher Engine Products revenues. Can that momentum continue?",
-   "title": "Strength in Defense Aerospace Market Drives Howmet: Can the Momentum Sustain?"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/ge/articles/639052/ge-aerospace-s-best-growth-is-in-engines-already-flying/2026-12-28",
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/ge/articles/639946/leaving-work-with-ge-aerospace-stock-what-to-decide-first/2026-12-29",
    "source": "Trefis",
-   "summary": "The case for GE Aerospace stock usually starts with its order book, and it is a strong start. On its October 20 call, the jet-engine maker said orders rose 49% in the quarter ended September. We think the bigger opportunity sits in engines that are already flying. GE's newest narrow-body engine still earns far less from each repair visit than its older one does, and management expects that to change as those engines age.",
-   "title": "GE Aerospace's Best Growth Is In Engines Already Flying"
+   "summary": "This is for anyone soon living on savings mostly in GE Aerospace stock, earned at work or bought. In recent years the stock has been very good to owners: $100,000 put in five years ago is worth about $615,000 today, counting dividends. But a good stock can still be wrong for money you need soon. The first choice is how much of your living money rides on one company.",
+   "title": "Retiring On GE Aerospace Stock? What To Decide First"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-aerospace-stocks-watch-aircraft-130500125.html",
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-ge-133004035.html",
    "source": "Zacks",
-   "summary": "GE, ATI and TDY offer exposure to aerospace demand as aircraft delivery hurdles support aftermarket opportunities heading into 2027.",
-   "title": "3 Aerospace Stocks to Watch as Aircraft Deliveries Face Tests in 2027"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/f100-engine-component-demand-support-125900375.html",
-   "source": "Zacks",
-   "summary": "RTX's latest F100 component order highlights how fighter fleet sustainment could support military engine demand.",
-   "title": "Can F100 Engine Component Demand Support RTX's Growth?"
+   "summary": "The average brokerage recommendation (ABR) for GE (GE) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?",
+   "title": "Wall Street Analysts Think GE (GE) Is a Good Investment: Is It?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "21911a69b18d",
+  "digest": "a90aa6087423",
   "items": [
    {
-    "date": "2026-12-28",
-    "link": "https://www.fool.com/investing/2026/12/28/ai-is-gobbling-up-electricity-3-power-and-utility-stocks-to-buy-for-2027/",
-    "plain": "GE Vernova is expected to benefit from the growing need for power linked to artificial intelligence.",
+    "date": "2026-12-29",
+    "link": "https://www.fool.com/investing/2026/12/29/ge-vernovas-3-businesses-ranked-by-what-each-means-to-the-company/",
+    "plain": "An analysis shows that the Power and Electrification parts matter more to the company than the Wind part.",
     "source": "Motley Fool",
-    "summary": "GE Vernova, Vertiv, and Bloom Energy will benefit from the AI infrastructure boom.",
-    "tag": "good",
-    "title": "AI Is Gobbling Up Electricity. 3 Power and Utility Stocks to Buy for 2027",
-    "why": "Higher demand for power equipment increases business."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/veteran-bank-warns-ge-aerospace-165828473.html",
-    "plain": "Engine problems for the GE9X are putting future costs into focus.",
-    "source": "GuruFocus.com",
-    "summary": "GE Aerospace Stock Faces a Major Engine Test as GE9X Problems Put 2027 Costs in Focus",
-    "tag": "bad",
-    "title": "Veteran Bank Warns GE Aerospace Stock Could Fall 18% With Rare 'Sell' Rating",
-    "why": "Engine issues and tests can increase company costs."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/strength-defense-aerospace-market-drives-144500447.html",
-    "plain": "Howmet Aerospace is seeing growth in its defense business due to demand for fighter jet parts.",
-    "source": "Zacks",
-    "summary": "HWM's defense aerospace business is growing, backed by demand for fighter-jet spares and higher Engine Products revenues. Can that momentum continue?",
+    "summary": "Its Power and Electrification businesses matter much more than its Wind business.",
     "tag": "neutral",
-    "title": "Strength in Defense Aerospace Market Drives Howmet: Can the Momentum Sustain?",
-    "why": "This news is about another company, Howmet."
+    "title": "GE Vernova\u2019s 3 Businesses, Ranked By What Each Means to the Company.",
+    "why": "It simply describes the importance of different business parts."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/ge/articles/639052/ge-aerospace-s-best-growth-is-in-engines-already-flying/2026-12-28",
-    "plain": "GE Aerospace reported a big jump in orders, while older engines bring in more repair money than newer ones.",
-    "source": "Trefis",
-    "summary": "The case for GE Aerospace stock usually starts with its order book, and it is a strong start. On its October 20 call, the jet-engine maker said orders rose 49% in the quarter ended September. We think the bigger opportunity sits in engines that are already flying. GE's newest narrow-body engine still earns far less from each repair visit than its older one does, and management expects that to change as those engines age.",
-    "tag": "good",
-    "title": "GE Aerospace's Best Growth Is In Engines Already Flying",
-    "why": "Strong orders and repair work boost revenue."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/3-aerospace-stocks-watch-aircraft-130500125.html",
-    "plain": "Aircraft delivery problems mean more need for repair parts, which helps companies like GE.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-ge-aerospace-ge-214505769.html",
+    "plain": "The stock price fell slightly by about one percent on the latest trading day.",
     "source": "Zacks",
-    "summary": "GE, ATI and TDY offer exposure to aerospace demand as aircraft delivery hurdles support aftermarket opportunities heading into 2027.",
+    "summary": "The latest trading day saw GE Aerospace (GE) settling at $354.47, representing a -1.33% change from its previous close.",
+    "tag": "neutral",
+    "title": "Here's Why GE Aerospace (GE) Fell More Than Broader Market",
+    "why": "Stock price changes do not change daily business operations."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/forget-nvidia-boeing-has-more-to-lose-from-chinas-answer-to-the-chip-law?ref=yahoofinance&tlnk=yf-261229-58f9vpqj",
+    "plain": "Boeing faces risks in China due to new laws and countermeasures, which could affect plane orders.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysPresident Trump said Sunday he won\u2019t sign the chip export bill, but it\u2019s still set to become law, and China has promised countermeasures. Boeing looks more exposed than Nvidia, since Xiamen Airlines\u2019 order for 50 737-8s, worth about $7.",
     "tag": "mixed",
-    "title": "3 Aerospace Stocks to Watch as Aircraft Deliveries Face Tests in 2027",
-    "why": "Delivery hurdles slow things down, but repair work grows."
+    "title": "Forget Nvidia: Boeing Has More to Lose From China\u2019s Answer to the Chip Law",
+    "why": "Boeing is a major customer for aerospace parts."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/f100-engine-component-demand-support-125900375.html",
-    "plain": "RTX received an engine component order that shows steady demand for military flight parts.",
-    "source": "Zacks",
-    "summary": "RTX's latest F100 component order highlights how fighter fleet sustainment could support military engine demand.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/14-46-million-reason-why-182400857.html",
+    "plain": "The company received a new government-funded contract worth over fourteen million dollars to support military jets and helicopters.",
+    "source": "GuruFocus.com",
+    "summary": "GE Aerospace Lands New Pentagon-Funded Deal to Support F/A-18 Jets and CH-53K Helicopters",
+    "tag": "good",
+    "title": "A $14.46 Million Reason Why GE Aerospace Stock In Focus Tuesday",
+    "why": "New paid contracts bring direct revenue to the business."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/ge/articles/639946/leaving-work-with-ge-aerospace-stock-what-to-decide-first/2026-12-29",
+    "plain": "Articles discuss how people relying on retirement savings should decide how much money rides on one company.",
+    "source": "Trefis",
+    "summary": "This is for anyone soon living on savings mostly in GE Aerospace stock, earned at work or bought. In recent years the stock has been very good to owners: $100,000 put in five years ago is worth about $615,000 today, counting dividends. But a good stock can still be wrong for money you need soon. The first choice is how much of your living money rides on one company.",
     "tag": "neutral",
-    "title": "Can F100 Engine Component Demand Support RTX's Growth?",
-    "why": "This news focuses on a different company, RTX."
+    "title": "Retiring On GE Aerospace Stock? What To Decide First",
+    "why": "It offers personal finance advice rather than business news."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-ge-133004035.html",
+    "plain": "Financial analysts give the company high ratings, though opinion pieces question if those ratings are too optimistic.",
+    "source": "Zacks",
+    "summary": "The average brokerage recommendation (ABR) for GE (GE) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?",
+    "tag": "neutral",
+    "title": "Wall Street Analysts Think GE (GE) Is a Good Investment: Is It?",
+    "why": "Analyst opinions reflect market sentiment rather than direct operations."
    }
   ],
-  "overview": "Recent news highlights strong engine orders and growth opportunities in flying engines, while noting potential engine test costs and delivery hurdles ahead."
+  "overview": "Recent news covers business unit rankings, stock price drops, trade policy risks affecting partners, military repair contracts, and retirement planning considerations for share owners."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 1.365,
   "city": "Evendale",
   "country": "United States",
   "employees": 57000.0,
-  "forward_pe": 38.443592,
+  "forward_pe": 37.934193,
   "high_52w": 388.84,
   "industry": "Aerospace & Defense",
   "long_name": "GE Aerospace",
   "low_52w": 268.91,
-  "market_cap": 371211042816.0,
-  "pe": 41.05486,
+  "market_cap": 366292271104.0,
+  "pe": 40.510857,
   "profit_margin": 0.17313999,
   "quote_type": "EQUITY",
   "revenue": 52576002048.0,

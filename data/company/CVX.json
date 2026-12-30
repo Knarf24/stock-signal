@@ -83,10 +83,10 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include people and businesses that buy fuel, lubricants, and industrial plastics.",
-  "date": "2026-11-30",
-  "makes_money": "Chevron makes money by selling oil, gas, refined fuels, and related products to customers worldwide.",
-  "one_liner": "Chevron finds, pumps, and sells oil and gas around the world.",
+  "customers": "Its customers include people and businesses that buy fuel, gas, and chemical products.",
+  "date": "2026-12-30",
+  "makes_money": "Chevron makes money by selling oil, gas, and products made from them to customers worldwide.",
+  "one_liner": "Chevron finds, moves, and turns oil and gas into useful energy products around the world.",
   "sells": [
    "Crude oil",
    "Natural gas",
@@ -95,135 +95,135 @@
    "Petrochemicals"
   ],
   "things_to_know": [
-   "Chevron operates through two main parts called Upstream and Downstream.",
-   "The company works in North America, South America, Europe, Africa, Asia, and Australia."
+   "The business operates all over the world, including North America, South America, Europe, Africa, Asia, and Australia.",
+   "Chevron was founded in 1879 and is based in Houston, Texas."
   ],
-  "what_it_does": "Chevron is an energy company that operates globally. It explores for oil and natural gas, turns them into useful products, and moves them to markets."
+  "what_it_does": "Chevron is a big energy company with two main parts. One part finds and digs up crude oil and natural gas. The other part turns that oil into fuel and makes chemicals and plastics."
  },
  "news": [
   {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/vg/articles/639132/could-you-have-seen-venture-global-stock-s-run-coming/2026-12-28",
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/technology/articles/jensen-huang-takes-own-phone-213006685.html",
+   "source": "Benzinga",
+   "summary": "Quick Read Chevron CEO Mike Wirth says the oil giant faces tens of millions of attempts to break into its computer systems every year. AI has accelerated the company\u2019s cybersecurity efforts, with recent security patch activity exceeding that of several...",
+   "title": "Jensen Huang Takes His Own Phone to China. Chevron's CEO Won't: His Devices Come Back Loaded With Unknown Software"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
+   "source": "Kiplinger",
+   "summary": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
+   "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/energy/articles/oil-prices-remain-high-exxonmobils-145500680.html",
+   "source": "Zacks",
+   "summary": "XOM's low-cost Permian and Guyana assets stand to gain from firm oil prices, but its valuation tops the industry. Will upstream strength drive further gains?",
+   "title": "Oil Prices Remain High: Will ExxonMobil's Upstream Business Gain?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/trumps-energy-secretary-sees-gas-well-below-3-a-gallon-thats-a-squeeze-on-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261229-pw3m2whw",
+   "source": "TIKR",
+   "summary": "Key TakeawaysEnergy Secretary Chris Wright says the US will expand refining capacity and gasoline could fall \u201cwell below $3 a gallon\u201d if there are fewer conflicts, and President Trump just signed a farm bill that makes E15 legal to sell all year. Both moves go after refiners\u2019 gasoline profits, and ExxonMobil\u2019s refining business earned more than its oil and gas business in the third quarter.",
+   "title": "Trump\u2019s Energy Secretary Sees Gas \u201cWell Below $3 a Gallon.\u201d That\u2019s a Squeeze on Exxon and Chevron"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/cvx/articles/639829/chevron-owners-are-watching-the-wrong-price/2026-12-29",
    "source": "Trefis",
-   "summary": "Venture Global stock returned about 66% between December 23, 2025, and December 24, 2026, far ahead of the 8.8% the S&P 500 returned over the same dates. The company produces and sells liquefied natural gas, or LNG, and the rise followed a year in which a newer export plant, Plaquemines, became its biggest business. The question is whether that change was visible before the shares moved, and whether it still is.",
-   "title": "Could You Have Seen Venture Global Stock's Run Coming?"
+   "summary": "Most people who own Chevron think of it as an oil company, so they watch the price of crude. The stock returned about 47% with dividends over the past year, against about 8% for the S&P 500. But in the three months to September, Chevron's oil and gas fields earned less while its refineries earned more, and management expects refining margins to ease in time. So we think the next six months for Chevron turn on how long those refining profits last. Below are the events most likely to move Chevron",
+   "title": "Chevron Owners Are Watching The Wrong Price"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/xom/articles/639213/will-the-cuba-strike-raise-gas-prices-from-3-32-a-gallon/2026-12-28",
-   "source": "Trefis",
-   "summary": "The U.S. struck Cuba early on Monday, and you may be bracing for higher gas prices. On gas, you can relax a little. Cuba sells the world very little oil, and the price hardly moved. A barrel of Brent, the world oil price, was about $90 by midday Monday, little changed from $90.80 before the strike. At the pump, $1 on a barrel is about 2 cents a gallon.",
-   "title": "Will The Cuba Strike Raise Gas Prices From $3.32 A Gallon?"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/energy/articles/3-funds-oil-gas-exposure-160525635.html",
-   "source": "Simply Wall St.",
-   "summary": "Oil and gas funds can look identical on your screen. Pick one on ticker alone and you might end up with a very different bet than you meant, from heavy ExxonMobil and Chevron exposure to a mix that leans more toward metals and agriculture. Fresh deals in Iraq, where ExxonMobil and Chevron have signed on to expand giant fields that could lift long term output if the projects run as planned, give you a reason to check what you really own. XLE, VDE and GNR all touch this story in different ways,...",
-   "title": "3 Funds With Oil And Gas Exposure After Iraqs 12 Million Bpd Reset"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/",
-   "source": "24/7 Wall St.",
-   "summary": "While rivals poured billions into AI data centers and watched their stocks wobble, one tech giant skipped the spending race and bet on a surprising partner. Its restraint is now winning over a nervous market.",
-   "title": "Stock Of The Year: Apple"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/xom/articles/639098/is-exxonmobil-stock-a-good-long-term-investment/2026-12-28",
-   "source": "Trefis",
-   "summary": "Many ExxonMobil owners close to living on their savings see it as a stock you never have to sell. It has had a strong year, and $100,000 put in it a year ago is now about $138,000, counting dividends. Over longer stretches it grew owners' money, but it trailed an S&P 500 fund, which holds the biggest US companies, and once made owners wait most of a decade to get back to even. So it can be a good stock and still be wrong for money you will need soon.",
-   "title": "Is ExxonMobil Stock A Good Long-Term Investment?"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/cvx/articles/639146/how-much-chevron-stock-is-too-much/2026-12-28",
-   "source": "Trefis",
-   "summary": "It usually happens slowly. You bought some Chevron years ago, or got it at work, and it grew into a big part of your savings. Over the past year, $100,000 in Chevron grew to about $144,000, counting dividends. That beat the market, while an S&P 500 fund, which holds the 500 largest US companies, grew the same money to about $108,000.",
-   "title": "How Much Chevron Stock Is Too Much?"
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/trumps-permitting-law-cuts-upstream-oil-producers-value-7-1-economists-find-so-where-does-that-leave-exxon?ref=yahoofinance&tlnk=yf-261229-886fqrf5",
+   "source": "TIKR",
+   "summary": "Key TakeawaysA new study of 521 energy companies finds the permitting law Trump is touting cuts upstream oil producers\u2019 value by 7. 1%, while renewable power generators gain 4.",
+   "title": "Trump\u2019s Permitting Law Cuts Upstream Oil Producers\u2019 Value 7.1%, Economists Find. So Where Does That Leave Exxon?"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "cb35cdd009ff",
+  "by": "gemini",
+  "digest": "3f03bae84fbc",
   "items": [
    {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/vg/articles/639132/could-you-have-seen-venture-global-stock-s-run-coming/2026-12-28",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "Venture Global stock returned about 66% between December 23, 2025, and December 24, 2026, far ahead of the 8.8% the S&P 500 returned over the same dates. The company produces and sells liquefied natural gas, or LNG, and the rise followed a year in which a newer export plant, Plaquemines, became its biggest business. The question is whether that change was visible before the shares moved, and whether it still is.",
-    "tag": "neutral",
-    "title": "Could You Have Seen Venture Global Stock's Run Coming?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/xom/articles/639213/will-the-cuba-strike-raise-gas-prices-from-3-32-a-gallon/2026-12-28",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "The U.S. struck Cuba early on Monday, and you may be bracing for higher gas prices. On gas, you can relax a little. Cuba sells the world very little oil, and the price hardly moved. A barrel of Brent, the world oil price, was about $90 by midday Monday, little changed from $90.80 before the strike. At the pump, $1 on a barrel is about 2 cents a gallon.",
-    "tag": "bad",
-    "title": "Will The Cuba Strike Raise Gas Prices From $3.32 A Gallon?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/energy/articles/3-funds-oil-gas-exposure-160525635.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Oil and gas funds can look identical on your screen. Pick one on ticker alone and you might end up with a very different bet than you meant, from heavy ExxonMobil and Chevron exposure to a mix that leans more toward metals and agriculture. Fresh deals in Iraq, where ExxonMobil and Chevron have signed on to expand giant fields that could lift long term output if the projects run as planned, give you a reason to check what you really own. XLE, VDE and GNR all touch this story in different ways,...",
-    "tag": "neutral",
-    "title": "3 Funds With Oil And Gas Exposure After Iraqs 12 Million Bpd Reset",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "While rivals poured billions into AI data centers and watched their stocks wobble, one tech giant skipped the spending race and bet on a surprising partner. Its restraint is now winning over a nervous market.",
-    "tag": "neutral",
-    "title": "Stock Of The Year: Apple",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/xom/articles/639098/is-exxonmobil-stock-a-good-long-term-investment/2026-12-28",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "Many ExxonMobil owners close to living on their savings see it as a stock you never have to sell. It has had a strong year, and $100,000 put in it a year ago is now about $138,000, counting dividends. Over longer stretches it grew owners' money, but it trailed an S&P 500 fund, which holds the biggest US companies, and once made owners wait most of a decade to get back to even. So it can be a good stock and still be wrong for money you will need soon.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/technology/articles/jensen-huang-takes-own-phone-213006685.html",
+    "plain": "Chevron deals with millions of computer hacking attempts each year and uses artificial intelligence to boost its cybersecurity.",
+    "source": "Benzinga",
+    "summary": "Quick Read Chevron CEO Mike Wirth says the oil giant faces tens of millions of attempts to break into its computer systems every year. AI has accelerated the company\u2019s cybersecurity efforts, with recent security patch activity exceeding that of several...",
     "tag": "good",
-    "title": "Is ExxonMobil Stock A Good Long-Term Investment?",
-    "why": ""
+    "title": "Jensen Huang Takes His Own Phone to China. Chevron's CEO Won't: His Devices Come Back Loaded With Unknown Software",
+    "why": "Stops hackers from disrupting company computer networks."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/cvx/articles/639146/how-much-chevron-stock-is-too-much/2026-12-28",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "It usually happens slowly. You bought some Chevron years ago, or got it at work, and it grew into a big part of your savings. Over the past year, $100,000 in Chevron grew to about $144,000, counting dividends. That beat the market, while an S&P 500 fund, which holds the 500 largest US companies, grew the same money to about $108,000.",
+    "date": "2026-12-29",
+    "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
+    "plain": "A financial publication ranked thirty stocks on the Dow Jones index to tell people which ones to buy, sell, or hold.",
+    "source": "Kiplinger",
+    "summary": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
     "tag": "neutral",
-    "title": "How Much Chevron Stock Is Too Much?",
-    "why": ""
+    "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
+    "why": "General stock market commentary without specific company news."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/energy/articles/oil-prices-remain-high-exxonmobils-145500680.html",
+    "plain": "Oil prices remain high, which helps competitor ExxonMobil gain more money from its oil and gas extraction business.",
+    "source": "Zacks",
+    "summary": "XOM's low-cost Permian and Guyana assets stand to gain from firm oil prices, but its valuation tops the industry. Will upstream strength drive further gains?",
+    "tag": "neutral",
+    "title": "Oil Prices Remain High: Will ExxonMobil's Upstream Business Gain?",
+    "why": "Discusses a competitor company rather than Chevron."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/trumps-energy-secretary-sees-gas-well-below-3-a-gallon-thats-a-squeeze-on-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261229-pw3m2whw",
+    "plain": "Government plans to expand fuel production could push gasoline prices down, which might squeeze Chevron's refining profits.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysEnergy Secretary Chris Wright says the US will expand refining capacity and gasoline could fall \u201cwell below $3 a gallon\u201d if there are fewer conflicts, and President Trump just signed a farm bill that makes E15 legal to sell all year. Both moves go after refiners\u2019 gasoline profits, and ExxonMobil\u2019s refining business earned more than its oil and gas business in the third quarter.",
+    "tag": "bad",
+    "title": "Trump\u2019s Energy Secretary Sees Gas \u201cWell Below $3 a Gallon.\u201d That\u2019s a Squeeze on Exxon and Chevron",
+    "why": "Lower gasoline prices reduce money made from refining."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/cvx/articles/639829/chevron-owners-are-watching-the-wrong-price/2026-12-29",
+    "plain": "Chevron's oil fields earned less recently while its refineries earned more, though refining profit margins are expected to ease.",
+    "source": "Trefis",
+    "summary": "Most people who own Chevron think of it as an oil company, so they watch the price of crude. The stock returned about 47% with dividends over the past year, against about 8% for the S&P 500. But in the three months to September, Chevron's oil and gas fields earned less while its refineries earned more, and management expects refining margins to ease in time. So we think the next six months for Chevron turn on how long those refining profits last. Below are the events most likely to move Chevron",
+    "tag": "mixed",
+    "title": "Chevron Owners Are Watching The Wrong Price",
+    "why": "Oil extraction profits dropped while refinery profits rose."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/trumps-permitting-law-cuts-upstream-oil-producers-value-7-1-economists-find-so-where-does-that-leave-exxon?ref=yahoofinance&tlnk=yf-261229-886fqrf5",
+    "plain": "A new permitting law signed by the president reduces the value of companies that extract oil and gas.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysA new study of 521 energy companies finds the permitting law Trump is touting cuts upstream oil producers\u2019 value by 7. 1%, while renewable power generators gain 4.",
+    "tag": "bad",
+    "title": "Trump\u2019s Permitting Law Cuts Upstream Oil Producers\u2019 Value 7.1%, Economists Find. So Where Does That Leave Exxon?",
+    "why": "Permitting laws negatively impact oil extraction value."
    }
   ],
-  "overview": null
+  "overview": "Chevron faces major cybersecurity threats and potential pressure on gasoline profits if fuel prices drop. At the same time, the company balances earnings between its oil fields and its fuel refineries."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 0.486,
   "city": "Houston",
   "country": "United States",
   "employees": 43039.0,
-  "forward_pe": 13.118283,
+  "forward_pe": 13.236416,
   "high_52w": 236.48,
   "industry": "Oil & Gas Integrated",
   "long_name": "Chevron Corporation",
-  "low_52w": 150.09,
-  "market_cap": 416026787840.0,
-  "pe": 15.349892,
+  "low_52w": 151.25,
+  "market_cap": 419773218816.0,
+  "pe": 15.488121,
   "profit_margin": 0.11873999,
   "quote_type": "EQUITY",
   "revenue": 227179003904.0,

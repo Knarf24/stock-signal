@@ -83,23 +83,37 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include banks, businesses, governments, digital partners, and individual consumers.",
-  "date": "2026-11-30",
-  "makes_money": "Mastercard makes money by charging fees for processing payments and providing various services to banks, merchants, and businesses.",
+  "customers": "Its customers include banks, businesses, governments, digital partners, and individual cardholders.",
+  "date": "2026-12-30",
+  "makes_money": "Mastercard makes money by charging fees to banks and merchants every time someone uses its network to make a payment.",
   "one_liner": "Mastercard helps people and businesses move money safely around the world using technology.",
   "sells": [
-   "Credit and debit products",
-   "Prepaid programs",
-   "Security and fraud solutions",
-   "Data analytics and consulting"
+   "Credit and debit card services",
+   "Security and fraud protection tools",
+   "Money transfer platforms",
+   "Business payment solutions"
   ],
   "things_to_know": [
-   "Mastercard operates globally and works with many different financial partners.",
-   "The company provides security and data solutions alongside its core payment services."
+   "Mastercard operates globally in the financial technology sector.",
+   "The company provides services under the Mastercard, Maestro, and Cirrus brand names."
   ],
-  "what_it_does": "Mastercard is a technology company that helps process payments. It connects banks, stores, and people so they can buy things and send money to each other safely."
+  "what_it_does": "Mastercard connects banks, stores, and shoppers so payments can happen quickly. It provides the digital networks and security tools needed to complete credit and debit card transactions. The company also offers data analytics, fraud prevention, and money-sending services."
  },
  "news": [
+  {
+   "date": "2026-12-29",
+   "link": "https://www.cryptoprowl.com/releases/polygon-tops-1-trillion-in-stablecoin-transfers-in-record-2026-8564",
+   "source": "CryptoProwl",
+   "summary": "Polygon, the blockchain network behind the POL (CRYPTO: $POL) token, moved more than $1 trillion in stablecoins in ...",
+   "title": "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/v/articles/639939/own-visa-mastercard-leans-less-on-us-shoppers/2026-12-29",
+   "source": "Trefis",
+   "summary": "If you own Visa or Mastercard, it's natural to think of them as the same business with different logos, so a slowdown in American shopping should hit both the same way. They do run the same kind of card network, but they don't lean on the American shopper equally. Visa earned about 38% of its net revenue in the U.S. in its year to September 2026, while Mastercard earned about 29% in 2025. If 2027 brings a slowdown that stays in U.S. consumer spending, we think Mastercard holds up a little better",
+   "title": "Own Visa? Mastercard Leans Less On US Shoppers"
+  },
   {
    "date": "2026-12-28",
    "link": "https://www.fool.com/coverage/better-buy/2026/12/28/sofi-technologies-vs-upstart-which-fintech-stock-is-a-better-buy-for-2027/",
@@ -127,26 +141,32 @@
    "source": "Trefis",
    "summary": "Today's big story: The AI Build-Out.",
    "title": "Should You Bet Against Anthropic Stock At $157?"
-  },
-  {
-   "date": "2026-12-27",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-stock-tops-3-high-160751369.html",
-   "source": "Simply Wall St.",
-   "summary": "Higher-for-longer interest rates, sticky inflation above 3%, and pressure on consumer and corporate budgets are reshaping which US large-cap stocks investors pay attention to. Some businesses with solid profits and healthier balance sheets may be better placed to cope with this new cost of money. This article walks through three stocks exposed to these macro crosswinds and explains how the recent Fed signals and oil shock could matter for each one. The three examples below are just a starting...",
-   "title": "Mastercard Stock Tops 3 High Quality US Large Caps Built For Higher Rates"
-  },
-  {
-   "date": "2026-12-27",
-   "link": "https://247wallst.com/investing/2026/12/27/mastercard-just-raised-its-quarterly-dividend-to-1-but-visa-is-growing-its-payout-faster/",
-   "source": "24/7 Wall St.",
-   "summary": "Mastercard's $1 quarterly payout makes the bigger splash, but a closer look at growth rates, starting yield, and payout room reveals a split decision. Which card giant better serves a retiree living off dividends?",
-   "title": "Mastercard Just Raised Its Quarterly Dividend to $1 but Visa Is Growing Its Payout Faster"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "2fdcdb9413dc",
+  "digest": "9ca1b4993156",
   "items": [
+   {
+    "date": "2026-12-29",
+    "link": "https://www.cryptoprowl.com/releases/polygon-tops-1-trillion-in-stablecoin-transfers-in-record-2026-8564",
+    "plain": "",
+    "source": "CryptoProwl",
+    "summary": "Polygon, the blockchain network behind the POL (CRYPTO: $POL) token, moved more than $1 trillion in stablecoins in ...",
+    "tag": "good",
+    "title": "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/v/articles/639939/own-visa-mastercard-leans-less-on-us-shoppers/2026-12-29",
+    "plain": "Mastercard depends less on American shoppers than Visa does, meaning a slowdown in the US affects Mastercard less.",
+    "source": "Trefis",
+    "summary": "If you own Visa or Mastercard, it's natural to think of them as the same business with different logos, so a slowdown in American shopping should hit both the same way. They do run the same kind of card network, but they don't lean on the American shopper equally. Visa earned about 38% of its net revenue in the U.S. in its year to September 2026, while Mastercard earned about 29% in 2025. If 2027 brings a slowdown that stays in U.S. consumer spending, we think Mastercard holds up a little better",
+    "tag": "good",
+    "title": "Own Visa? Mastercard Leans Less On US Shoppers",
+    "why": "Lower reliance on the US market protects revenue during domestic slowdowns."
+   },
    {
     "date": "2026-12-28",
     "link": "https://www.fool.com/coverage/better-buy/2026/12/28/sofi-technologies-vs-upstart-which-fintech-stock-is-a-better-buy-for-2027/",
@@ -160,12 +180,12 @@
    {
     "date": "2026-12-28",
     "link": "https://www.trefis.com/stock/ma/articles/639061/half-of-2-million-in-mastercard-is-too-much/2026-12-28",
-    "plain": "",
+    "plain": "Financial analysts suggest that holding too much of one company stock in retirement savings can be risky.",
     "source": "Trefis",
     "summary": "If Mastercard is now a big part of your savings, it probably got there slowly. You bought shares years ago, or got them at work, and they kept climbing. At its highest close in a year, the stock feels like a reward, but it is also a risk. Once you retire and live on this money, half your savings in Mastercard is too much, and a quarter is already a lot.",
     "tag": "neutral",
     "title": "Half Of $2 Million In Mastercard Is Too Much",
-    "why": ""
+    "why": "This is advice for personal savings, not the business itself."
    },
    {
     "date": "2026-12-28",
@@ -186,43 +206,23 @@
     "tag": "neutral",
     "title": "Should You Bet Against Anthropic Stock At $157?",
     "why": ""
-   },
-   {
-    "date": "2026-12-27",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-stock-tops-3-high-160751369.html",
-    "plain": "Mastercard is highlighted as a strong large company that is well prepared to handle high interest rates and tight consumer budgets.",
-    "source": "Simply Wall St.",
-    "summary": "Higher-for-longer interest rates, sticky inflation above 3%, and pressure on consumer and corporate budgets are reshaping which US large-cap stocks investors pay attention to. Some businesses with solid profits and healthier balance sheets may be better placed to cope with this new cost of money. This article walks through three stocks exposed to these macro crosswinds and explains how the recent Fed signals and oil shock could matter for each one. The three examples below are just a starting...",
-    "tag": "good",
-    "title": "Mastercard Stock Tops 3 High Quality US Large Caps Built For Higher Rates",
-    "why": "It shows financial strength despite difficult economic conditions."
-   },
-   {
-    "date": "2026-12-27",
-    "link": "https://247wallst.com/investing/2026/12/27/mastercard-just-raised-its-quarterly-dividend-to-1-but-visa-is-growing-its-payout-faster/",
-    "plain": "Mastercard raised its regular cash payment to shareholders to one dollar every quarter, though a competitor is growing its payments faster.",
-    "source": "24/7 Wall St.",
-    "summary": "Mastercard's $1 quarterly payout makes the bigger splash, but a closer look at growth rates, starting yield, and payout room reveals a split decision. Which card giant better serves a retiree living off dividends?",
-    "tag": "good",
-    "title": "Mastercard Just Raised Its Quarterly Dividend to $1 but Visa Is Growing Its Payout Faster",
-    "why": "Returning more money to owners shows healthy cash flow."
    }
   ],
-  "overview": "Recent news discusses Mastercard's business strength during periods of high interest rates and notes an increase in its regular cash payout to shareholders."
+  "overview": "Recent news discusses Mastercard having a smaller share of its revenue from American shoppers compared to its main rival Visa."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 0.752,
   "city": "Purchase",
   "country": "United States",
   "employees": 39800.0,
-  "forward_pe": 29.412552,
+  "forward_pe": 29.463009,
   "high_52w": 686.0,
   "industry": "Credit Services",
   "long_name": "Mastercard Incorporated",
   "low_52w": 464.52,
-  "market_cap": 594150817792.0,
-  "pe": 35.688644,
+  "market_cap": 595170099200.0,
+  "pe": 35.749866,
   "profit_margin": 0.46732,
   "quote_type": "EQUITY",
   "revenue": 36288000000.0,

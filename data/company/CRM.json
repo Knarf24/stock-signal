@@ -51,146 +51,147 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers are businesses in industries like finance, healthcare, manufacturing, and government.",
-  "date": "2026-11-30",
-  "makes_money": "Salesforce makes money by providing its software services to businesses, mostly through subscriptions.",
-  "one_liner": "Salesforce provides technology that helps companies manage relationships with their customers.",
+  "customers": "Its customers are businesses in sectors such as financial services, healthcare, manufacturing, automotive, and government.",
+  "date": "2026-12-30",
+  "makes_money": "Salesforce brings in money by providing its cloud software and technology services to businesses.",
+  "one_liner": "Salesforce makes cloud software that helps companies manage relationships with their customers.",
   "sells": [
-   "Agentforce AI tools",
-   "Slack messaging software",
-   "Customer service platforms",
-   "Data management solutions"
+   "Agentforce AI agents",
+   "Customer relationship management platforms",
+   "Data management tools",
+   "Slack communication software",
+   "Marketing and commerce services"
   ],
   "things_to_know": [
-   "Salesforce operates globally in the United States, Europe, and the Asia Pacific.",
-   "The company was incorporated in 1999."
+   "Salesforce competes in the technology software industry.",
+   "The company serves clients across the United States, Europe, and the Asia Pacific."
   ],
-  "what_it_does": "The company offers cloud software tools that connect businesses and customers. It provides platforms for sales, service, marketing, commerce, and data management, along with AI agents that help automate work."
+  "what_it_does": "Salesforce provides technology services that connect companies and customers together. It offers platforms that combine human workers with artificial intelligence agents to handle sales, service, marketing, and data management. It also provides Slack as a conversational interface for teams."
  },
  "news": [
   {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/crm/articles/639072/salesforce-stock-can-gain-without-a-valuation-rebound/2026-12-28",
-   "source": "Trefis",
-   "summary": "If you're weighing Salesforce stock after its fall, the appeal is the price. The shares have lost about 40% over the past year, dividends included, and now cost about 13 times the company's earnings. Yet the business kept growing, with sales up about 12% over the twelve months to October 2026. So the gain from here doesn't depend on that price tag climbing back. It depends on Salesforce selling more while keeping most of its recent profit margin.",
-   "title": "Salesforce Stock Can Gain Without A Valuation Rebound"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html",
+   "source": "Yahoo Finance",
+   "summary": "Tech CEOs spent much of 2026 explaining how artificial intelligence would cure diseases, eliminate jobs, and improve your human relationships. A few also had some explaining to do about their own relationships.",
+   "title": "Some of the wildest stuff tech CEOs said in 2026"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/pltr/articles/638950/buying-palantir-stock-is-a-bet-its-growth-lasts/2026-12-28",
-   "source": "Trefis",
-   "summary": "The worry about buying Palantir Technologies stock now is easy to understand, because it has climbed about 84% since late June and closed on Thursday just below its highest close of the past year. Over the full year, though, the stock returned about 7%, less than the roughly 9% of the S&P 500, while Palantir's sales over the twelve months to September grew about 87%. The business has been catching up with its share price, so the real risk for a buyer is whether that growth lasts.",
-   "title": "Buying Palantir Stock Is A Bet Its Growth Lasts"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/article/salesforce-ceo-marc-benioff-unfollows-everyone-on-x-except-elon-musk-in-dramatic-social-media-purge-125844096.html",
+   "source": "Yahoo Finance",
+   "summary": "Salesforce CEO does some year-end social media housecleaning.",
+   "title": "Salesforce CEO Marc Benioff unfollows everyone on X except Elon Musk in dramatic social media purge"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/app/articles/638204/10-best-founders-for-shareholders-applovin-s-adam-foroughi-is-first/2026-12-28",
-   "source": "Trefis",
-   "summary": "We tested big US-listed companies still run by a founder: did the stock beat the S&P 500 while the founder was in charge, and is the business behind it sound? Adam Foroughi of AppLovin and Tobi L\u00fctke of Shopify lead those who passed both tests, almost level. Two of the most famous founders missed the list: Palantir's share count grew too fast, and Nvidia's cash hasn't kept up with its profit.",
-   "title": "AppLovin And Shopify Lead Our Ranking Of Founders"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/video/the-saaspocalypse-isnt-over-its-just-gone-into-stealth-mode-214633576.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Markets and Data Editor joins Deirdre Bosa Live to break down the ongoing \"stealth SaaSpocalypse,\" which software companies are still feeling the pain, and why the sector's struggles aren't getting more attention on Wall Street.",
+   "title": "The SaaSpocalypse isn't over. It's just gone into stealth mode"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/investing/2026/12/28/salesforce-suffers-40-year-to-date-downturn-multiple-analysts-express-conviction-that-90-gains-emerge-from-here/",
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
+   "source": "GuruFocus.com",
+   "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
+   "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
+   "source": "Kiplinger",
+   "summary": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
+   "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://247wallst.com/investing/2026/12/29/salesforce-is-down-roughly-40-this-year-but-has-raised-its-dividend-twice-since-2024/",
    "source": "24/7 Wall St.",
-   "summary": "Salesforce keeps crushing earnings while its stock keeps sinking, and Wall Street's loudest bulls are refusing to blink. Either the market or the analysts have this badly wrong, and one number in the guidance explains why the debate is so heated.",
-   "title": "Salesforce Suffers 40% Year-to-Date Downturn: Multiple Analysts Express Conviction That 90% Gains Emerge From Here"
-  },
-  {
-   "date": "2026-12-27",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-stock-ai-business-model-200708877.html",
-   "source": "Simply Wall St.",
-   "summary": "Salesforce is reported to be in talks to acquire Noma Security for about US$1.6b to US$1.7b, aiming to strengthen protection for data, AI supply chains, and AI applications during development. The potential Noma Security deal would plug directly into Salesforce\u2019s push to secure AI workflows end to end, at a time when investors are questioning how AI reshapes software demand and pricing models. We will now look at how Salesforce\u2019s investment narrative is affected by tightening control over AI...",
-   "title": "What Salesforce Stock\u2019s AI Business Model Shift Means For Shareholders"
-  },
-  {
-   "date": "2026-12-27",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-prefers-191245305.html",
-   "source": "Insider Monkey",
-   "summary": "Jim Cramer has become more selective about the companies he wants to own heading into 2027. During the CNBC Investing Club\u2019s December 10 monthly meeting, he discussed some of his unsuccessful investments this year and expressed a preference for owning the best companies in their respective industries rather than pursuing additional turnaround opportunities. His Charitable [\u2026]",
-   "title": "5 Stocks Jim Cramer Prefers Over Their Rivals"
+   "summary": "Salesforce's dividend is safe, growing, and covered many times over by cash flow. So why might retirees hunting for income still walk away disappointed, and where is all that spare cash really going?",
+   "title": "Salesforce Is Down Roughly 40% This Year but Has Raised Its Dividend Twice Since 2024"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "81c60d797e83",
+  "digest": "343a722753e9",
   "items": [
    {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/crm/articles/639072/salesforce-stock-can-gain-without-a-valuation-rebound/2026-12-28",
-    "plain": "Salesforce shares fell about forty percent over the past year, while sales grew by about twelve percent.",
-    "source": "Trefis",
-    "summary": "If you're weighing Salesforce stock after its fall, the appeal is the price. The shares have lost about 40% over the past year, dividends included, and now cost about 13 times the company's earnings. Yet the business kept growing, with sales up about 12% over the twelve months to October 2026. So the gain from here doesn't depend on that price tag climbing back. It depends on Salesforce selling more while keeping most of its recent profit margin.",
-    "tag": "good",
-    "title": "Salesforce Stock Can Gain Without A Valuation Rebound",
-    "why": "Growing sales show the core business remains healthy."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/pltr/articles/638950/buying-palantir-stock-is-a-bet-its-growth-lasts/2026-12-28",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "The worry about buying Palantir Technologies stock now is easy to understand, because it has climbed about 84% since late June and closed on Thursday just below its highest close of the past year. Over the full year, though, the stock returned about 7%, less than the roughly 9% of the S&P 500, while Palantir's sales over the twelve months to September grew about 87%. The business has been catching up with its share price, so the real risk for a buyer is whether that growth lasts.",
-    "tag": "good",
-    "title": "Buying Palantir Stock Is A Bet Its Growth Lasts",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/app/articles/638204/10-best-founders-for-shareholders-applovin-s-adam-foroughi-is-first/2026-12-28",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "We tested big US-listed companies still run by a founder: did the stock beat the S&P 500 while the founder was in charge, and is the business behind it sound? Adam Foroughi of AppLovin and Tobi L\u00fctke of Shopify lead those who passed both tests, almost level. Two of the most famous founders missed the list: Palantir's share count grew too fast, and Nvidia's cash hasn't kept up with its profit.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html",
+    "plain": "Tech leaders talked about how artificial intelligence will change jobs and health care.",
+    "source": "Yahoo Finance",
+    "summary": "Tech CEOs spent much of 2026 explaining how artificial intelligence would cure diseases, eliminate jobs, and improve your human relationships. A few also had some explaining to do about their own relationships.",
     "tag": "neutral",
-    "title": "AppLovin And Shopify Lead Our Ranking Of Founders",
-    "why": ""
+    "title": "Some of the wildest stuff tech CEOs said in 2026",
+    "why": "It shows general industry trends without mentioning Salesforce directly."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/investing/2026/12/28/salesforce-suffers-40-year-to-date-downturn-multiple-analysts-express-conviction-that-90-gains-emerge-from-here/",
-    "plain": "Salesforce continues to beat profit expectations while its stock price keeps dropping.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/article/salesforce-ceo-marc-benioff-unfollows-everyone-on-x-except-elon-musk-in-dramatic-social-media-purge-125844096.html",
+    "plain": "The head of Salesforce stopped following almost everyone on social media except Elon Musk.",
+    "source": "Yahoo Finance",
+    "summary": "Salesforce CEO does some year-end social media housecleaning.",
+    "tag": "neutral",
+    "title": "Salesforce CEO Marc Benioff unfollows everyone on X except Elon Musk in dramatic social media purge",
+    "why": "Personal social media updates do not change business operations."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/video/the-saaspocalypse-isnt-over-its-just-gone-into-stealth-mode-214633576.html",
+    "plain": "Software companies continue to face quiet struggles in their markets.",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Markets and Data Editor joins Deirdre Bosa Live to break down the ongoing \"stealth SaaSpocalypse,\" which software companies are still feeling the pain, and why the sector's struggles aren't getting more attention on Wall Street.",
+    "tag": "bad",
+    "title": "The SaaSpocalypse isn't over. It's just gone into stealth mode",
+    "why": "Ongoing sector struggles can hurt software sales."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
+    "plain": "A financial firm picked a different company as its top stock choice.",
+    "source": "GuruFocus.com",
+    "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
+    "tag": "neutral",
+    "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+    "why": "The news focuses on other companies, not Salesforce."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
+    "plain": "A publication ranked various major stocks for investors.",
+    "source": "Kiplinger",
+    "summary": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
+    "tag": "neutral",
+    "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
+    "why": "It discusses general stock rankings rather than Salesforce business operations."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://247wallst.com/investing/2026/12/29/salesforce-is-down-roughly-40-this-year-but-has-raised-its-dividend-twice-since-2024/",
+    "plain": "Salesforce stock dropped in price, but the company increased its cash payout to shareholders twice.",
     "source": "24/7 Wall St.",
-    "summary": "Salesforce keeps crushing earnings while its stock keeps sinking, and Wall Street's loudest bulls are refusing to blink. Either the market or the analysts have this badly wrong, and one number in the guidance explains why the debate is so heated.",
-    "tag": "good",
-    "title": "Salesforce Suffers 40% Year-to-Date Downturn: Multiple Analysts Express Conviction That 90% Gains Emerge From Here",
-    "why": "Strong earnings prove the underlying business is successful."
-   },
-   {
-    "date": "2026-12-27",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-stock-ai-business-model-200708877.html",
-    "plain": "Salesforce is reportedly talking about buying Noma Security for up to one point seven billion dollars to protect artificial intelligence data.",
-    "source": "Simply Wall St.",
-    "summary": "Salesforce is reported to be in talks to acquire Noma Security for about US$1.6b to US$1.7b, aiming to strengthen protection for data, AI supply chains, and AI applications during development. The potential Noma Security deal would plug directly into Salesforce\u2019s push to secure AI workflows end to end, at a time when investors are questioning how AI reshapes software demand and pricing models. We will now look at how Salesforce\u2019s investment narrative is affected by tightening control over AI...",
-    "tag": "neutral",
-    "title": "What Salesforce Stock\u2019s AI Business Model Shift Means For Shareholders",
-    "why": "It aims to improve security for new technology."
-   },
-   {
-    "date": "2026-12-27",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-prefers-191245305.html",
-    "plain": "",
-    "source": "Insider Monkey",
-    "summary": "Jim Cramer has become more selective about the companies he wants to own heading into 2027. During the CNBC Investing Club\u2019s December 10 monthly meeting, he discussed some of his unsuccessful investments this year and expressed a preference for owning the best companies in their respective industries rather than pursuing additional turnaround opportunities. His Charitable [\u2026]",
-    "tag": "neutral",
-    "title": "5 Stocks Jim Cramer Prefers Over Their Rivals",
-    "why": ""
+    "summary": "Salesforce's dividend is safe, growing, and covered many times over by cash flow. So why might retirees hunting for income still walk away disappointed, and where is all that spare cash really going?",
+    "tag": "mixed",
+    "title": "Salesforce Is Down Roughly 40% This Year but Has Raised Its Dividend Twice Since 2024",
+    "why": "Strong cash flow helps pay rewards, while stock price drops show market concern."
    }
   ],
-  "overview": "Salesforce shares have dropped over the past year even as the company grew its sales and profits, and it is now in talks to buy Noma Security to strengthen its artificial intelligence tools."
+  "overview": "Salesforce leaders talked about artificial intelligence and social media, while the software industry faced ongoing business challenges."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 1.271,
   "city": "San Francisco",
   "country": "United States",
   "employees": 83334.0,
-  "forward_pe": 9.689324,
-  "high_52w": 269.11,
+  "forward_pe": 9.705469,
+  "high_52w": 268.28,
   "industry": "Software - Application",
   "long_name": "Salesforce, Inc.",
   "low_52w": 146.32,
-  "market_cap": 124199878656.0,
-  "pe": 13.906417,
+  "market_cap": 124406833152.0,
+  "pe": 13.929589,
   "profit_margin": 0.21209998,
   "quote_type": "EQUITY",
   "revenue": 45309001728.0,

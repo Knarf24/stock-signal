@@ -83,147 +83,147 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Patients and healthcare providers buy and use the company's pharmaceutical products.",
-  "date": "2026-11-30",
-  "makes_money": "The company makes money by selling its pharmaceutical products to customers around the world.",
-  "one_liner": "Eli Lilly creates and sells medicines to help people with serious health problems around the world.",
+  "customers": "Patients and healthcare systems around the world buy and use their medical products.",
+  "date": "2026-12-30",
+  "makes_money": "The company brings in money by selling its pharmaceutical products to customers globally.",
+  "one_liner": "Eli Lilly creates and sells medicines to help people heal from different illnesses.",
   "sells": [
    "Diabetes treatments",
-   "Obesity medications",
-   "Cancer drugs",
+   "Cancer medications",
+   "Obesity treatments",
    "Immunology products",
    "Migraine prevention"
   ],
   "things_to_know": [
-   "The company works with other drug makers through collaborations and license agreements to develop new medicines.",
-   "It offers treatments across several major health areas, such as diabetes, oncology, and immunology."
+   "The company works with other drug makers through collaborations and license agreements to develop new treatments.",
+   "It offers a wide variety of medicines for chronic conditions such as diabetes and cancer."
   ],
-  "what_it_does": "Eli Lilly and Company discovers, makes, and sells human medicines. The company was founded in 1876 and is based in Indianapolis, Indiana. It operates internationally, including in the United States, Europe, China, and Japan."
+  "what_it_does": "Eli Lilly and Company discovers, makes, and sells human medicines around the world. The company creates treatments for conditions like diabetes, cancer, obesity, and migraines. It operates globally with headquarters in Indiana."
  },
  "news": [
   {
    "date": "2026-12-29",
-   "link": "https://www.thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai",
-   "source": "TheStreet",
-   "summary": "Cramer defers to Josh Brown on IBM, who says Big Blue is a quantum, cybersecurity, and AI implementation play.",
-   "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'"
+   "link": "https://www.tikr.com/blog/pharmas-major-patent-cliff-puts-500-billion-of-revenue-at-risk-by-2032-expect-jj-to-go-shopping?ref=yahoofinance&tlnk=yf-261229-cf36xmjc",
+   "source": "TIKR",
+   "summary": "Key TakeawaysMore than $500 billion of worldwide drug sales could face generic competition between 2026 and 2032, according to Evaluate\u2019s forecasts. Analysts expect Pfizer\u2019s revenue to fall to $55.",
+   "title": "Pharma\u2019s \u201cMajor Patent Cliff\u201d Puts $500 Billion of Revenue at Risk by 2032. Expect J&J to Go Shopping"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.fool.com/investing/2026/12/28/the-obesity-drug-race-just-got-reset-heres-where-lilly-novo-viking-and-pfizer-stand-heading-into-2027/",
-   "source": "Motley Fool",
-   "summary": "After winning the most recent round of the fight for the anti-obesity drugs market, Eli Lilly is getting ready to win the next round in 2027.",
-   "title": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/abbv/articles/638980/your-abbvie-shares-face-a-slow-drug-price-risk/2026-12-28",
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/lly/articles/639772/what-are-eli-lilly-stock-holders-overlooking/2026-12-29",
    "source": "Trefis",
-   "summary": "Most people who own AbbVie think of it as a drug company that has already come through its hardest stretch. Sales of its old best-seller Humira fell by about half in 2025, yet AbbVie's total sales still grew about 11% over the twelve months to September 2026. The risk that matters now is slower and easier to miss. A federal price program is reaching AbbVie's drugs one at a time, and the stock sits near its high at a price that appears to count on years of growth.",
-   "title": "Your AbbVie Shares Face A Slow Drug Price Risk"
+   "summary": "The number that should worry an Eli Lilly holder is the price Lilly gets for its drugs in the US. Once a one-time adjustment to its rebate estimates is left out, those prices fell 10% in the quarter ended September. Lilly expects more of its growth to come from buyers who pay less per prescription, so the open question is how long selling more can make up for earning less on each sale.",
+   "title": "What Are Eli Lilly Stock Holders Overlooking?"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/investing/2026/12/28/hims-hers-is-down-81-from-its-high-and-27-of-the-float-is-betting-on-more-pain/",
-   "source": "24/7 Wall St.",
-   "summary": "Revenue is surging, yet three guidance cuts, a first-ever subscriber drop and a growing pile of short bets have Wall Street divided. Can Lilly and Novo drugs rescue the margins before the next earnings report lands?",
-   "title": "Hims & Hers Is Down 81% From Its High, and 27% of the Float Is Betting on More Pain"
+   "date": "2026-12-29",
+   "link": "https://www.coinage.media/2026/why-ai-could-make-picking-individual-stocks-obsolete",
+   "source": "Coinage Coop",
+   "summary": "Could AI-enabled trading become even more preferred than ETFs?",
+   "title": "Why AI Could Make Picking Individual Stocks Obsolete"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/healthcare/articles/abbvs-recent-move-help-establish-150100840.html",
-   "source": "Zacks",
-   "summary": "AbbVie's Raynovent deal adds late-stage obesity candidates, but can less frequent dosing help it compete with established leaders?",
-   "title": "Can ABBV's Recent Move Help Establish a Foothold in the Obesity Space?"
+   "date": "2026-12-29",
+   "link": "https://www.fool.com/investing/2026/12/29/great-news-for-eli-lilly-investors-heading-into-2027/",
+   "source": "Motley Fool",
+   "summary": "The company dominates the weight-loss drug space.",
+   "title": "Great News for Eli Lilly Investors Heading Into 2027"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.kiplinger.com/investing/my-annual-top-stock-picks-2027",
-   "source": "Kiplinger",
-   "summary": "James Glassman's annual stock picks for Kiplinger have had an annual return of 12.3% over the last 20 years. Here's what he recommends for 2027.",
-   "title": "My Annual Top 10 Stock Picks: 2027"
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/spy/articles/638866/only-1-in-4-adults-exercises-enough-could-ai-make-our-minds-lazy-too/2026-12-29",
+   "source": "Trefis",
+   "summary": "Machines took over the hard physical work, and many of us got out of shape. Today only about one adult in four exercises enough. Now AI is taking over some of our thinking. Could your mind go the same way.",
+   "title": "Only 1 In 4 Adults Exercises Enough. Could AI Make Our Minds Lazy Too?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/eli-lilly-is-probably-the-most-important-non-ai-stock-only-about-10-of-eligible-americans-get-obesity-care-ceo-says?ref=yahoofinance&tlnk=yf-261229-7m9cj4hf",
+   "source": "TIKR",
+   "summary": "Key TakeawaysJim Cramer said Lilly CEO Dave Ricks told him in October that only about 10% of Americans eligible for obesity care were getting it, and as little as 3% worldwide. Analysts expect Lilly\u2019s revenue to nearly double from 2025 to 2028, and its margins have widened even as it cuts prices.",
+   "title": "Eli Lilly Is Probably \u201cthe Most Important Non-AI Stock.\u201d Only About 10% of Eligible Americans Get Obesity Care, CEO Says"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "91b5a72113bd",
+  "digest": "a2a18b841d0c",
   "items": [
    {
     "date": "2026-12-29",
-    "link": "https://www.thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "Cramer defers to Josh Brown on IBM, who says Big Blue is a quantum, cybersecurity, and AI implementation play.",
-    "tag": "neutral",
-    "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
-    "why": ""
+    "link": "https://www.tikr.com/blog/pharmas-major-patent-cliff-puts-500-billion-of-revenue-at-risk-by-2032-expect-jj-to-go-shopping?ref=yahoofinance&tlnk=yf-261229-cf36xmjc",
+    "plain": "Many drug makers face a major patent cliff where old drugs lose patent protection and cheaper copies take over sales.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysMore than $500 billion of worldwide drug sales could face generic competition between 2026 and 2032, according to Evaluate\u2019s forecasts. Analysts expect Pfizer\u2019s revenue to fall to $55.",
+    "tag": "bad",
+    "title": "Pharma\u2019s \u201cMajor Patent Cliff\u201d Puts $500 Billion of Revenue at Risk by 2032. Expect J&J to Go Shopping",
+    "why": "Cheaper copies of drugs reduce sales for major pharmaceutical companies."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://www.fool.com/investing/2026/12/28/the-obesity-drug-race-just-got-reset-heres-where-lilly-novo-viking-and-pfizer-stand-heading-into-2027/",
-    "plain": "Eli Lilly won recent anti-obesity drug market rounds and is preparing to win the next round in 2027.",
-    "source": "Motley Fool",
-    "summary": "After winning the most recent round of the fight for the anti-obesity drugs market, Eli Lilly is getting ready to win the next round in 2027.",
-    "tag": "good",
-    "title": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027",
-    "why": "Winning the drug market helps company sales and growth."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/abbv/articles/638980/your-abbvie-shares-face-a-slow-drug-price-risk/2026-12-28",
-    "plain": "",
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/lly/articles/639772/what-are-eli-lilly-stock-holders-overlooking/2026-12-29",
+    "plain": "The prices Eli Lilly receives for its drugs in the United States fell by ten percent in the recent quarter.",
     "source": "Trefis",
-    "summary": "Most people who own AbbVie think of it as a drug company that has already come through its hardest stretch. Sales of its old best-seller Humira fell by about half in 2025, yet AbbVie's total sales still grew about 11% over the twelve months to September 2026. The risk that matters now is slower and easier to miss. A federal price program is reaching AbbVie's drugs one at a time, and the stock sits near its high at a price that appears to count on years of growth.",
-    "tag": "neutral",
-    "title": "Your AbbVie Shares Face A Slow Drug Price Risk",
-    "why": ""
+    "summary": "The number that should worry an Eli Lilly holder is the price Lilly gets for its drugs in the US. Once a one-time adjustment to its rebate estimates is left out, those prices fell 10% in the quarter ended September. Lilly expects more of its growth to come from buyers who pay less per prescription, so the open question is how long selling more can make up for earning less on each sale.",
+    "tag": "bad",
+    "title": "What Are Eli Lilly Stock Holders Overlooking?",
+    "why": "Lower prices mean the company earns less money on each sale."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/investing/2026/12/28/hims-hers-is-down-81-from-its-high-and-27-of-the-float-is-betting-on-more-pain/",
-    "plain": "Hims and Hers asks if Lilly and Novo drugs can rescue their profit margins before the next earnings report.",
-    "source": "24/7 Wall St.",
-    "summary": "Revenue is surging, yet three guidance cuts, a first-ever subscriber drop and a growing pile of short bets have Wall Street divided. Can Lilly and Novo drugs rescue the margins before the next earnings report lands?",
+    "date": "2026-12-29",
+    "link": "https://www.coinage.media/2026/why-ai-could-make-picking-individual-stocks-obsolete",
+    "plain": "Artificial intelligence tools might change how people trade individual stocks in the future.",
+    "source": "Coinage Coop",
+    "summary": "Could AI-enabled trading become even more preferred than ETFs?",
+    "tag": "neutral",
+    "title": "Why AI Could Make Picking Individual Stocks Obsolete",
+    "why": "This is a general technology trend not specific to Eli Lilly's business."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.fool.com/investing/2026/12/29/great-news-for-eli-lilly-investors-heading-into-2027/",
+    "plain": "Eli Lilly holds a dominant position in the market for weight-loss medicines.",
+    "source": "Motley Fool",
+    "summary": "The company dominates the weight-loss drug space.",
     "tag": "good",
-    "title": "Hims & Hers Is Down 81% From Its High, and 27% of the Float Is Betting on More Pain",
-    "why": "High demand for Lilly drugs can improve business partnerships."
+    "title": "Great News for Eli Lilly Investors Heading Into 2027",
+    "why": "Market dominance helps drive strong sales and business growth."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/healthcare/articles/abbvs-recent-move-help-establish-150100840.html",
-    "plain": "AbbVie's new deal adds obesity drug candidates to compete with established leaders like Eli Lilly.",
-    "source": "Zacks",
-    "summary": "AbbVie's Raynovent deal adds late-stage obesity candidates, but can less frequent dosing help it compete with established leaders?",
-    "tag": "mixed",
-    "title": "Can ABBV's Recent Move Help Establish a Foothold in the Obesity Space?",
-    "why": "New competitors enter the weight loss drug market."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.kiplinger.com/investing/my-annual-top-stock-picks-2027",
-    "plain": "",
-    "source": "Kiplinger",
-    "summary": "James Glassman's annual stock picks for Kiplinger have had an annual return of 12.3% over the last 20 years. Here's what he recommends for 2027.",
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/spy/articles/638866/only-1-in-4-adults-exercises-enough-could-ai-make-our-minds-lazy-too/2026-12-29",
+    "plain": "Most adults do not exercise enough, and new technology may change how people think and move.",
+    "source": "Trefis",
+    "summary": "Machines took over the hard physical work, and many of us got out of shape. Today only about one adult in four exercises enough. Now AI is taking over some of our thinking. Could your mind go the same way.",
     "tag": "neutral",
-    "title": "My Annual Top 10 Stock Picks: 2027",
-    "why": ""
+    "title": "Only 1 In 4 Adults Exercises Enough. Could AI Make Our Minds Lazy Too?",
+    "why": "This discusses general lifestyle habits rather than Eli Lilly's operations."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/eli-lilly-is-probably-the-most-important-non-ai-stock-only-about-10-of-eligible-americans-get-obesity-care-ceo-says?ref=yahoofinance&tlnk=yf-261229-7m9cj4hf",
+    "plain": "Only ten percent of Americans who qualify for obesity care actually receive treatment, leaving room for future patient growth.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysJim Cramer said Lilly CEO Dave Ricks told him in October that only about 10% of Americans eligible for obesity care were getting it, and as little as 3% worldwide. Analysts expect Lilly\u2019s revenue to nearly double from 2025 to 2028, and its margins have widened even as it cuts prices.",
+    "tag": "good",
+    "title": "Eli Lilly Is Probably \u201cthe Most Important Non-AI Stock.\u201d Only About 10% of Eligible Americans Get Obesity Care, CEO Says",
+    "why": "Low current treatment rates mean high potential for future sales."
    }
   ],
-  "overview": "Eli Lilly continues to lead the market in weight loss drugs, preparing to compete with other companies in the upcoming year."
+  "overview": "Eli Lilly dominates the weight-loss drug market and has room to grow because most people who need care are not getting it. However, the company faces lower prices for its drugs in the United States and industry-wide patent losses."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 0.402,
   "city": "Indianapolis",
   "country": "United States",
   "employees": 50000.0,
-  "forward_pe": 26.454113,
+  "forward_pe": 26.535662,
   "high_52w": 1475.25,
   "industry": "Drug Manufacturers - General",
   "long_name": "Eli Lilly and Company",
   "low_52w": 850.51,
-  "market_cap": 1199156625408.0,
-  "pe": 43.58174,
+  "market_cap": 1202853249024.0,
+  "pe": 43.8296,
   "profit_margin": 0.31898,
   "quote_type": "EQUITY",
   "revenue": 86461997056.0,

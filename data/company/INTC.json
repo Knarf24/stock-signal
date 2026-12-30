@@ -47,145 +47,146 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include companies that build computers, cloud service providers, and other manufacturers.",
-  "date": "2026-11-30",
-  "makes_money": "The company brings in money by selling its computer chips, cloud products, and manufacturing services through stores, partners, and direct sales.",
-  "one_liner": "Intel makes computer chips that power devices all over the world.",
+  "customers": "Its customers include original equipment makers, cloud service providers, and other manufacturers and service providers.",
+  "date": "2026-12-30",
+  "makes_money": "Intel makes money by selling its computer chips, hardware parts, and related services to various technology companies and partners around the world.",
+  "one_liner": "Intel builds computer chips and technology products used all over the world.",
   "sells": [
-   "Computer processor chips",
-   "Data center and AI products",
-   "Self-driving solutions",
-   "Manufacturing services"
+   "Computer processors",
+   "Graphics cards",
+   "Data center products",
+   "Semiconductor manufacturing services",
+   "Driving assistance solutions"
   ],
   "things_to_know": [
-   "Intel operates in the semiconductor industry, which involves making computer chips.",
-   "The company works with other businesses like Infosys and Altera on artificial intelligence and sensor projects."
+   "Intel sells its products globally through distributors, retailers, and direct sales.",
+   "The company works with other firms like Infosys and Altera on artificial intelligence and sensor projects."
   ],
-  "what_it_does": "Intel designs, builds, and sells computer chips and related technology. The company serves customers in the United States and many other countries."
+  "what_it_does": "Intel Corporation designs, makes, and sells computer parts like processors and graphics cards. The company also builds products for data centers, artificial intelligence, and self-driving car solutions. It operates through segments focused on client computing, data centers, and manufacturing services."
  },
  "news": [
   {
    "date": "2026-12-29",
-   "link": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau",
-   "source": "Stocktwits",
-   "summary": "TSMC's 2nm and 3nm production lines are already committed to major AI accelerator customers and leading smartphone chipmakers, Commercial Times reported.",
-   "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html",
+   "link": "https://finance.yahoo.com/video/why-intel-could-be-the-most-important-american-company-if-china-moves-on-taiwan-175846701.html",
    "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings warning, and Micron (MU) and SanDisk (SNDK) surging on AI memory demand.",
-   "title": "Chip stocks are booming, but are they predictable?"
+   "summary": "Yahoo Finance's Brian Sozzi and his panel of experts weigh in on Taiwan and the potential risks to chip supply chains and the market should a conflict with China emerge.\n\nToday's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief.",
+   "title": "Why Intel could be 'the most important American company' if China moves on Taiwan"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html",
-   "source": "Yahoo Finance Video",
-   "summary": "With tougher U.S. chip export restrictions to China set to take effect January 1, shares of Nvidia (NVDA), Intel (INTC), Strategy (MSTR), Coinbase (COIN), Robinhood (HOOD), Carnival (CCL), Royal Caribbean (RCL), and United Airlines (UAL) are sliding while MP Materials (MP) surges on rare earth fears \u2014 putting the year-end Santa Claus rally at risk.",
-   "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-suffers-larger-drop-214502949.html",
+   "source": "Zacks",
+   "summary": "Intel (INTC) reached $57.5 at the closing of the latest trading day, reflecting a -1.61% change compared to its last close.",
+   "title": "Intel (INTC) Suffers a Larger Drop Than the General Market: Key Insights"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/article/uncle-sams-intel-roller-coaster-52b--36b-with-a-china-chip-showdown-up-next--chart-of-the-day-132651408.html",
-   "source": "Yahoo Finance",
-   "summary": "Trump's chip-law reversal lifted Washington's rare earth stocks and hit its Intel stake.",
-   "title": "Uncle Sam's Intel roller coaster: +$52B, -$36B, with a China chip showdown up next \u2014 Chart of the Day"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
-   "source": "Yahoo Finance",
-   "summary": "Volatility has been the name of the game for chips stocks this year.",
-   "title": "Semiconductor stocks just had their wildest year since the dot-com bust"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/technology/articles/intels-data-center-sales-jumped-203727171.html",
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
    "source": "GuruFocus.com",
-   "summary": "Shares fall 2.68% to $55.54 premarket as chip companies slip ahead of new U.S. export rules.",
-   "title": "Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower"
+   "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
+   "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.barchart.com/story/news/9469569/dear-intel-stock-fans-mark-your-calendars-for-january-1",
+   "source": "Barchart",
+   "summary": "President Donald Trump has allowed new bipartisan chip export legislation to become law without his signature. Here\u2019s why the development matters for Intel stock.",
+   "title": "Dear Intel Stock Fans, Mark Your Calendars for January 1"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/alibaba-is-down-54-from-its-january-high-what-will-it-take-to-get-back-to-180?ref=yahoofinance&tlnk=yf-261229-2r78c9cc",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAlibaba is down 54% from its January high. AI spending turned its free cash flow negative, and US curbs cut into its access to Nvidia\u2019s chips.",
+   "title": "Alibaba Is Down 54% From Its January High. What Will It Take to Get Back to $180?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/jim-cramer-robots-cpus-amd-vs-nvidia-stock?ref=yahoofinance&tlnk=yf-261229-j9c6g7v9",
+   "source": "TIKR",
+   "summary": "Key TakeawaysJim Cramer said on CNBC on Dec. 22 that robots run on CPUs, and he backed AMD (AMD:NASDAQ) and Arm Holdings (ARM:NASDAQ) over Nvidia (NVDA:NASDAQ) on that view.",
+   "title": "Jim Cramer: \u201cRobots Use a Huge Amount of CPUs, Not GPUs.\u201d Is AMD the Robotics Winner Instead of Nvidia?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "860ef151cd85",
+  "digest": "8d9efb9ded72",
   "items": [
    {
     "date": "2026-12-29",
-    "link": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau",
-    "plain": "A major chip manufacturer, TSMC, is reportedly raising its prices for advanced computer chips.",
-    "source": "Stocktwits",
-    "summary": "TSMC's 2nm and 3nm production lines are already committed to major AI accelerator customers and leading smartphone chipmakers, Commercial Times reported.",
-    "tag": "neutral",
-    "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
-    "why": "It is about a competitor, not directly about Intel's own operations."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html",
-    "plain": "Intel issued an earnings warning during a wild year of ups and downs for chip companies.",
+    "link": "https://finance.yahoo.com/video/why-intel-could-be-the-most-important-american-company-if-china-moves-on-taiwan-175846701.html",
+    "plain": "Experts discussed how Intel could become a very important American company if a conflict happens with China over Taiwan.",
     "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings warning, and Micron (MU) and SanDisk (SNDK) surging on AI memory demand.",
-    "tag": "bad",
-    "title": "Chip stocks are booming, but are they predictable?",
-    "why": "Earnings warnings signal financial trouble for the business."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html",
-    "plain": "New export rules restricting chip sales to China are causing trouble for companies like Intel.",
-    "source": "Yahoo Finance Video",
-    "summary": "With tougher U.S. chip export restrictions to China set to take effect January 1, shares of Nvidia (NVDA), Intel (INTC), Strategy (MSTR), Coinbase (COIN), Robinhood (HOOD), Carnival (CCL), Royal Caribbean (RCL), and United Airlines (UAL) are sliding while MP Materials (MP) surges on rare earth fears \u2014 putting the year-end Santa Claus rally at risk.",
-    "tag": "bad",
-    "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
-    "why": "Export limits reduce the places where Intel can sell its products."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/article/uncle-sams-intel-roller-coaster-52b--36b-with-a-china-chip-showdown-up-next--chart-of-the-day-132651408.html",
-    "plain": "A policy reversal by the government impacted the value of its financial stake in Intel.",
-    "source": "Yahoo Finance",
-    "summary": "Trump's chip-law reversal lifted Washington's rare earth stocks and hit its Intel stake.",
-    "tag": "mixed",
-    "title": "Uncle Sam's Intel roller coaster: +$52B, -$36B, with a China chip showdown up next \u2014 Chart of the Day",
-    "why": "Government policy changes create uncertainty for business funding and stability."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
-    "plain": "Chip companies experienced extreme price swings throughout the year, unlike anything seen in decades.",
-    "source": "Yahoo Finance",
-    "summary": "Volatility has been the name of the game for chips stocks this year.",
+    "summary": "Yahoo Finance's Brian Sozzi and his panel of experts weigh in on Taiwan and the potential risks to chip supply chains and the market should a conflict with China emerge.\n\nToday's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief.",
     "tag": "neutral",
-    "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
-    "why": "It describes overall market movement rather than direct business results."
+    "title": "Why Intel could be 'the most important American company' if China moves on Taiwan",
+    "why": "It highlights potential future importance without any current business changes."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/technology/articles/intels-data-center-sales-jumped-203727171.html",
-    "plain": "Intel saw its data center sales jump significantly, but warned that future results will be lower.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-suffers-larger-drop-214502949.html",
+    "plain": "Intel's stock price dropped by one and a half percent at the end of the trading day.",
+    "source": "Zacks",
+    "summary": "Intel (INTC) reached $57.5 at the closing of the latest trading day, reflecting a -1.61% change compared to its last close.",
+    "tag": "neutral",
+    "title": "Intel (INTC) Suffers a Larger Drop Than the General Market: Key Insights",
+    "why": "Stock price changes do not directly impact the company's daily business operations."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
+    "plain": "A financial firm chose a different company as its top choice instead of mentioning Intel.",
     "source": "GuruFocus.com",
-    "summary": "Shares fall 2.68% to $55.54 premarket as chip companies slip ahead of new U.S. export rules.",
-    "tag": "mixed",
-    "title": "Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower",
-    "why": "High sales are good, but lower future forecasts suggest a slowdown."
+    "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
+    "tag": "neutral",
+    "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+    "why": "Intel is not mentioned in the choice."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.barchart.com/story/news/9469569/dear-intel-stock-fans-mark-your-calendars-for-january-1",
+    "plain": "New chip export laws became official without the President's signature, which matters for the company.",
+    "source": "Barchart",
+    "summary": "President Donald Trump has allowed new bipartisan chip export legislation to become law without his signature. Here\u2019s why the development matters for Intel stock.",
+    "tag": "neutral",
+    "title": "Dear Intel Stock Fans, Mark Your Calendars for January 1",
+    "why": "Export laws affect how chips can be sold abroad."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/alibaba-is-down-54-from-its-january-high-what-will-it-take-to-get-back-to-180?ref=yahoofinance&tlnk=yf-261229-2r78c9cc",
+    "plain": "Alibaba's stock fell as spending on artificial intelligence grew and American rules limited access to certain chips.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAlibaba is down 54% from its January high. AI spending turned its free cash flow negative, and US curbs cut into its access to Nvidia\u2019s chips.",
+    "tag": "neutral",
+    "title": "Alibaba Is Down 54% From Its January High. What Will It Take to Get Back to $180?",
+    "why": "This news is about Alibaba, not Intel's own business results."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/jim-cramer-robots-cpus-amd-vs-nvidia-stock?ref=yahoofinance&tlnk=yf-261229-j9c6g7v9",
+    "plain": "A television commentator stated that robots use regular processors instead of graphics chips, favoring other tech companies.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysJim Cramer said on CNBC on Dec. 22 that robots run on CPUs, and he backed AMD (AMD:NASDAQ) and Arm Holdings (ARM:NASDAQ) over Nvidia (NVDA:NASDAQ) on that view.",
+    "tag": "neutral",
+    "title": "Jim Cramer: \u201cRobots Use a Huge Amount of CPUs, Not GPUs.\u201d Is AMD the Robotics Winner Instead of Nvidia?",
+    "why": "This is an opinion about competitors and robotics, not Intel."
    }
   ],
-  "overview": "Intel faced a volatile year with high data center sales, upcoming export restrictions to China, and shifting government support."
+  "overview": "Recent news discusses risks to chip supply chains around Taiwan and new legislation on chip exports becoming law."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 2.437,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 81100.0,
-  "forward_pe": 32.57507,
+  "forward_pe": 32.0511,
   "high_52w": 142.35,
   "industry": "Semiconductors",
   "long_name": "Intel Corporation",
-  "low_52w": 35.82,
-  "market_cap": 310608592896.0,
+  "low_52w": 36.82,
+  "market_cap": 305612488704.0,
   "profit_margin": -0.20089,
   "quote_type": "EQUITY",
   "revenue": 59891998720.0,

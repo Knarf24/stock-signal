@@ -87,139 +87,140 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Investors who want to track the NASDAQ-100 Index buy shares in the fund.",
-  "date": "2026-11-30",
-  "makes_money": "The text does not mention how the company makes money.",
-  "one_liner": "An investment fund that copies a big group of stocks called the NASDAQ-100.",
+  "customers": "The text does not state who the customers are.",
+  "date": "2026-12-30",
+  "makes_money": "The text does not explain how the fund makes money.",
+  "one_liner": "An investment fund that matches the group of one hundred big companies on the Nasdaq stock market.",
   "sells": [
-   "Shares in the trust",
-   "Exposure to index stocks"
+   "Trust shares",
+   "Index tracking",
+   "Fund investment"
   ],
   "things_to_know": [
-   "The fund depends on periodic changes in the NASDAQ-100 Index.",
-   "The adviser adjusts the fund's securities to match index changes."
+   "The fund adjusts its holdings to match changes in the index.",
+   "It depends on the securities in the Nasdaq-100 Index."
   ],
-  "what_it_does": "This fund holds a basket of stocks to match the NASDAQ-100 Index. The fund manager adjusts the mix of stocks over time to keep it matching that index."
+  "what_it_does": "The fund holds shares of the companies that make up the Nasdaq-100 Index. An adviser adjusts the fund from time to time so it stays matched with changes in that index."
  },
  "news": [
   {
    "date": "2026-12-29",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX",
    "source": "Stocktwits",
-   "summary": "President Donald Trump on Monday directed targeted military strikes against Cuba",
-   "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage \u2014  BE, NVDA, ASML, AAPL, IONQ In Focus"
+   "summary": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes.",
+   "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google\u2019s Gemini \u2014  NVDA, GOOG, SBUX, SPCX, COIN In Focus"
   },
   {
    "date": "2026-12-29",
-   "link": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/",
-   "source": "24/7 Wall St.",
-   "summary": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts.",
-   "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/personal-finance/2026/12/28/moving-500000-from-an-sp-500-fund-into-jepq-at-the-end-of-2022-would-have-paid-about-282000-in-checks-the-cost-so-far-is-about-36000/",
-   "source": "24/7 Wall St.",
-   "summary": "A retiree swapped his S&P 500 fund for a high-yield covered-call ETF and has banked a small fortune in monthly checks. Four years later, the real scorecard tells a different story, and the tax bill could make it worse.",
-   "title": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181017020.html",
+   "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-180840526.html",
    "source": "MT Newswires",
    "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
-   "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday"
+   "title": "Exchange-Traded Funds Lower as US Equities Fall After Midday"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/ant/articles/638670/you-may-already-own-42-000-of-nvidia-and-anthropic-add-more/2026-12-28",
-   "source": "Trefis",
-   "summary": "Your neighbor bought Anthropic stock, and brings it up every time you meet. You retire in a few months. Now you want some too.",
-   "title": "Do You Already Own $42,000 Of Nvidia And Anthropic?"
+   "date": "2026-12-29",
+   "link": "https://247wallst.com/investing/2026/12/29/cathie-woods-forgotten-fund-is-crushing-the-nasdaq/",
+   "source": "24/7 Wall St.",
+   "summary": "While Cathie Wood's flagship fund sputters, a smaller genomics sibling has quietly outrun the market on the back of a few tiny AI-driven stocks. Its past, its valuation, and its biggest winners now tell a more complicated story.",
+   "title": "Cathie Wood\u2019s Forgotten Fund Is Crushing the Nasdaq"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/economy/policy/articles/u-attacks-cuba-trade-deficit-143700073.html",
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/real-estate/articles/case-shiller-moderates-notes-export-143300409.html",
    "source": "Zacks",
-   "summary": "Advanced Trade Balance reached an all-time record -$162.7 billion in November.",
-   "title": "U.S. Attacks Cuba, Trade Deficit Reaches Record -$162.7B"
+   "summary": "Headline on the Case-Shiller 20-city month-over-month report is +0.2%, a decent bounce-back from the -0.5% reported the previous week.",
+   "title": "Case-Shiller Moderates, and Notes on Export Controls Act"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://247wallst.com/investing/2026/12/29/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-14/",
+   "source": "24/7 Wall St.",
+   "summary": "Nvidia is dragging the indexes into the final week of the year, yet one sector keeps pulling in buyers while the fear gauge sleeps. Find out who is quietly winning as Washington keeps chip stocks guessing.",
+   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-134109778.html",
+   "source": "MT Newswires",
+   "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.03% and the actively t",
+   "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "74a5a44711f8",
+  "digest": "75c8d00906fb",
   "items": [
    {
     "date": "2026-12-29",
-    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS",
-    "plain": "Stock futures fell as the president ordered military strikes against Cuba.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX",
+    "plain": "The Nasdaq 100 fell after a cyberattack targeted a major technology company.",
     "source": "Stocktwits",
-    "summary": "President Donald Trump on Monday directed targeted military strikes against Cuba",
+    "summary": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes.",
     "tag": "bad",
-    "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage \u2014  BE, NVDA, ASML, AAPL, IONQ In Focus",
-    "why": "Military conflict causes uncertainty and hurts market confidence."
+    "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google\u2019s Gemini \u2014  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
+    "why": "Security issues disrupt major technology businesses within the index."
    },
    {
     "date": "2026-12-29",
-    "link": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/",
-    "plain": "An investor warned that people can lose money on artificial intelligence even if the technology succeeds.",
-    "source": "24/7 Wall St.",
-    "summary": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts.",
-    "tag": "mixed",
-    "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
-    "why": "High expectations do not always guarantee business profits."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/personal-finance/2026/12/28/moving-500000-from-an-sp-500-fund-into-jepq-at-the-end-of-2022-would-have-paid-about-282000-in-checks-the-cost-so-far-is-about-36000/",
-    "plain": "A retiree moved money into a different type of fund to get regular checks, but faced hidden costs.",
-    "source": "24/7 Wall St.",
-    "summary": "A retiree swapped his S&P 500 fund for a high-yield covered-call ETF and has banked a small fortune in monthly checks. Four years later, the real scorecard tells a different story, and the tax bill could make it worse.",
-    "tag": "neutral",
-    "title": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000",
-    "why": "This is an individual strategy choice rather than a fund business event."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181017020.html",
-    "plain": "Many exchange-traded funds dropped in value as the stock market fell.",
+    "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-180840526.html",
+    "plain": "Exchange traded funds, which are baskets of investments, went down as United States stocks fell.",
     "source": "MT Newswires",
     "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
-    "tag": "bad",
-    "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
-    "why": "Lower market prices reflect a drop in overall fund values."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/ant/articles/638670/you-may-already-own-42-000-of-nvidia-and-anthropic-add-more/2026-12-28",
-    "plain": "Many retirement accounts already hold major artificial intelligence companies through index funds.",
-    "source": "Trefis",
-    "summary": "Your neighbor bought Anthropic stock, and brings it up every time you meet. You retire in a few months. Now you want some too.",
     "tag": "neutral",
-    "title": "Do You Already Own $42,000 Of Nvidia And Anthropic?",
-    "why": "It highlights existing holdings without changing business operations."
+    "title": "Exchange-Traded Funds Lower as US Equities Fall After Midday",
+    "why": "Broad market drops reflect overall slow trading activity."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/economy/policy/articles/u-attacks-cuba-trade-deficit-143700073.html",
-    "plain": "The trade deficit reached a record high of negative 162.7 billion dollars.",
+    "date": "2026-12-29",
+    "link": "https://247wallst.com/investing/2026/12/29/cathie-woods-forgotten-fund-is-crushing-the-nasdaq/",
+    "plain": "Another lesser known fund outperformed the Nasdaq using artificial intelligence stocks.",
+    "source": "24/7 Wall St.",
+    "summary": "While Cathie Wood's flagship fund sputters, a smaller genomics sibling has quietly outrun the market on the back of a few tiny AI-driven stocks. Its past, its valuation, and its biggest winners now tell a more complicated story.",
+    "tag": "neutral",
+    "title": "Cathie Wood\u2019s Forgotten Fund Is Crushing the Nasdaq",
+    "why": "Alternative funds grew while market indexes faced downward pressure."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/real-estate/articles/case-shiller-moderates-notes-export-143300409.html",
+    "plain": "A monthly housing report showed a small bounce back in home prices.",
     "source": "Zacks",
-    "summary": "Advanced Trade Balance reached an all-time record -$162.7 billion in November.",
+    "summary": "Headline on the Case-Shiller 20-city month-over-month report is +0.2%, a decent bounce-back from the -0.5% reported the previous week.",
+    "tag": "neutral",
+    "title": "Case-Shiller Moderates, and Notes on Export Controls Act",
+    "why": "Housing data gives general economic context without directly impacting index funds."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://247wallst.com/investing/2026/12/29/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-14/",
+    "plain": "Large technology stocks like Nvidia pulled the major indexes down as the year ended.",
+    "source": "24/7 Wall St.",
+    "summary": "Nvidia is dragging the indexes into the final week of the year, yet one sector keeps pulling in buyers while the fear gauge sleeps. Find out who is quietly winning as Washington keeps chip stocks guessing.",
     "tag": "bad",
-    "title": "U.S. Attacks Cuba, Trade Deficit Reaches Record -$162.7B",
-    "why": "A growing trade deficit signals economic challenges for the country."
+    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+    "why": "Deines in top companies drag down the entire index."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-134109778.html",
+    "plain": "Stock market futures and exchange traded funds fell before the opening bell.",
+    "source": "MT Newswires",
+    "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.03% and the actively t",
+    "tag": "neutral",
+    "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
+    "why": "Pre market drops show cautious trader sentiment."
    }
   ],
-  "overview": "Recent news covers geopolitical tensions, warnings about investing in artificial intelligence, and comparisons between different funds."
+  "overview": "Recent news shows the Nasdaq 100 index fund dropping alongside other major market funds due to slow year end trading and tech sector pressures."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "expense_ratio": 0.18,
   "fund_assets": 462439645184.0,
   "high_52w": 762.86,
   "long_name": "Invesco QQQ Trust",
   "low_52w": 555.6,
-  "pe": 25.490284,
+  "pe": 25.341925,
   "quote_type": "ETF",
   "summary": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index\u00ae, the adviser adjusts the securities from time to time to conform to periodic changes in the identity and/or relative weights of index securities. The composition and weighting of the securities portion of a portfolio deposit are also adjusted to conform to changes in the index."
  }

@@ -47,146 +47,146 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "The customers are everyday consumers and businesses of all sizes around the world.",
-  "date": "2026-11-30",
-  "makes_money": "Money comes in mostly from selling ads, charging subscription fees for services and content, and providing cloud computing tools to businesses.",
+  "customers": "Its customers include everyday internet users, app buyers, and businesses of all sizes.",
+  "date": "2026-12-30",
+  "makes_money": "It earns money mostly by showing advertisements, selling subscriptions, and charging fees for cloud and app store services.",
   "one_liner": "Alphabet makes popular online tools like Google Search, YouTube, and Android.",
   "sells": [
-   "Digital advertisements",
-   "Consumer subscriptions",
-   "Cloud computing and AI tools",
-   "Hardware devices"
+   "Digital advertising",
+   "Google Play apps",
+   "YouTube subscriptions",
+   "Cloud computing and AI"
   ],
   "things_to_know": [
-   "Alphabet is divided into three main segments called Google Services, Google Cloud, and Other Bets.",
-   "It offers popular tools like Search, YouTube, Gmail, and Google Maps across the globe."
+   "It operates through three main segments named Google Services, Google Cloud, and Other Bets.",
+   "It provides enterprise services like Google Workspace for business communication and collaboration."
   ],
-  "what_it_does": "Alphabet offers many digital products and platforms used around the world. It operates through segments focused on Google services, cloud computing for businesses, and newer experimental projects."
+  "what_it_does": "Alphabet offers many digital products and platforms used around the world. It provides internet services, cloud computing for businesses, and newer experimental projects."
  },
  "news": [
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-why-getting-010648964.html",
-   "source": "Simply Wall St.",
-   "summary": "Berkshire Hathaway (BRK.A) is ending Greg Abel\u2019s first year as chief executive with investors focused on a busy 2026 that included Alphabet buys, an Occidental chemicals deal, and sizeable repurchases. Recent moves under Greg Abel, from Alphabet purchases to the Occidental chemicals agreement and renewed buybacks, sit against a firm share price backdrop, with a 90 day share price return of 17.45% and a 5 year total shareholder return of 94.76%, suggesting momentum has been building rather...",
-   "title": "Berkshire Hathaway (BRK.A), Why Is It Getting Fresh Attention Today?"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj",
+   "date": "2026-12-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
    "source": "Stocktwits",
-   "summary": "Waymo indicated that driverless vehicles could appear on Philadelphia streets in the coming weeks.",
-   "title": "Alphabet\u2019s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox"
+   "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
+   "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/ttd/articles/638955/is-trade-desk-s-cash-worth-buying-while-sales-stall/2026-12-28",
-   "source": "Trefis",
-   "summary": "Trade Desk stock closed on Thursday, December 24, about 62% below its highest close of the past year, yet the business still produces a lot of cash for that price. Its free cash flow over the past year came to about 12% of its market value, against about 4% for the median S&P 500 company. A yield that high marks either a good business on sale or one heading for smaller sales. So why does the price pay so little for Trade Desk's cash, and which kind of business is it.",
-   "title": "Is Trade Desk's Cash Worth Buying While Sales Stall?"
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-stumble-dollar-steady-013311436.html",
+   "source": "Reuters",
+   "summary": "By Rae Wee SINGAPORE, Dec 30 (Reuters) - Asian share markets fell on Wednesday, led by weakness in technology stocks as a spate of cyberattacks around the world stoked concerns over the durability of",
+   "title": "Asia shares stumble, dollar steady ahead of Fed minutes"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.fool.com/investing/2026/12/28/amazon-web-services-is-losing-market-share-but-this-expected-problem-hasn-t-shown-up-yet-and-maybe-it-never-will/",
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html",
+   "source": "Investing.com",
+   "summary": "Investing.com-- U.S. stock futures were little changed on Tuesday evening after Wall Street ended lower for a second consecutive session, while investors looked ahead to fresh signals on the Federal Reserve\u2019s interest-rate outlook.",
+   "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://www.fool.com/investing/2026/12/29/one-ai-stock-to-buy-in-2027-and-hold-for-five-years/",
    "source": "Motley Fool",
-   "summary": "If AI cloud computing profits are going to be crimped by competition and cooling demand, we\u2019re not seeing any evidence of it yet.",
-   "title": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)"
+   "summary": "This tech giant is well-positioned to leverage the AI race to reach greater heights.",
+   "title": "One AI Stock to Buy in 2027 and Hold for Five Years"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205820779.html",
-   "source": "MT Newswires",
-   "summary": "Tech stocks declined late Monday afternoon, with the State Street Technology Select Sector SPDR ETF",
-   "title": "Sector Update: Tech Stocks Fall Late Afternoon"
+   "date": "2026-12-29",
+   "link": "https://www.fool.com/investing/2026/12/29/why-fortinet-stock-is-up-today/",
+   "source": "Motley Fool",
+   "summary": "A hack at Google is giving cybersecurity stocks a lift, and Fortinet was already on a tear.",
+   "title": "Why Fortinet Stock Was Up Today"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html",
-   "source": "TipRanks",
-   "summary": "If you asked me whether Apple (AAPL) is a premium business worth a premium price, I would say yes without hesitation. However, if you asked me whether I would buy the stock at its Christmas Eve closing price of $345.67, I might need a little more time to think about it. I have always admired the iPhone maker\u2019s ability to remain relevant in an industry where technological advancements can render even the most successful products obsolete. What I find even more impressive is how the company has ma",
-   "title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price"
+   "date": "2026-12-29",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX",
+   "source": "Stocktwits",
+   "summary": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes.",
+   "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google\u2019s Gemini \u2014  NVDA, GOOG, SBUX, SPCX, COIN In Focus"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "a8b923976dbd",
+  "digest": "aa12ef02680f",
   "items": [
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-why-getting-010648964.html",
-    "plain": "Warren Buffett's company, Berkshire Hathaway, bought shares of Alphabet during a busy year under its new leader.",
-    "source": "Simply Wall St.",
-    "summary": "Berkshire Hathaway (BRK.A) is ending Greg Abel\u2019s first year as chief executive with investors focused on a busy 2026 that included Alphabet buys, an Occidental chemicals deal, and sizeable repurchases. Recent moves under Greg Abel, from Alphabet purchases to the Occidental chemicals agreement and renewed buybacks, sit against a firm share price backdrop, with a 90 day share price return of 17.45% and a 5 year total shareholder return of 94.76%, suggesting momentum has been building rather...",
-    "tag": "good",
-    "title": "Berkshire Hathaway (BRK.A), Why Is It Getting Fresh Attention Today?",
-    "why": "A famous investing firm buying shares shows strong outside confidence."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj",
-    "plain": "Alphabet's self-driving car service, Waymo, received approval to start driving on streets in Philadelphia.",
+    "date": "2026-12-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
+    "plain": "Investors discussed their top stock bets and robotaxi revenue expectations for future years.",
     "source": "Stocktwits",
-    "summary": "Waymo indicated that driverless vehicles could appear on Philadelphia streets in the coming weeks.",
-    "tag": "good",
-    "title": "Alphabet\u2019s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
-    "why": "Expansion into new cities creates potential new revenue sources."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/ttd/articles/638955/is-trade-desk-s-cash-worth-buying-while-sales-stall/2026-12-28",
-    "plain": "A report discussed the cash flow and sales of Trade Desk compared to other companies.",
-    "source": "Trefis",
-    "summary": "Trade Desk stock closed on Thursday, December 24, about 62% below its highest close of the past year, yet the business still produces a lot of cash for that price. Its free cash flow over the past year came to about 12% of its market value, against about 4% for the median S&P 500 company. A yield that high marks either a good business on sale or one heading for smaller sales. So why does the price pay so little for Trade Desk's cash, and which kind of business is it.",
+    "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
     "tag": "neutral",
-    "title": "Is Trade Desk's Cash Worth Buying While Sales Stall?",
-    "why": "This news is about another company, not Alphabet."
+    "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+    "why": "This headline does not mention Google's business."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://www.fool.com/investing/2026/12/28/amazon-web-services-is-losing-market-share-but-this-expected-problem-hasn-t-shown-up-yet-and-maybe-it-never-will/",
-    "plain": "An update on cloud computing and artificial intelligence noted that profits and demand remain strong.",
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-stumble-dollar-steady-013311436.html",
+    "plain": "Asian share markets fell because global cyberattacks raised concerns about technology stability.",
+    "source": "Reuters",
+    "summary": "By Rae Wee SINGAPORE, Dec 30 (Reuters) - Asian share markets fell on Wednesday, led by weakness in technology stocks as a spate of cyberattacks around the world stoked concerns over the durability of",
+    "tag": "neutral",
+    "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
+    "why": "It discusses general market drops rather than Google specifically."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html",
+    "plain": "U.S. stock futures stayed flat while investors waited for news on interest rates.",
+    "source": "Investing.com",
+    "summary": "Investing.com-- U.S. stock futures were little changed on Tuesday evening after Wall Street ended lower for a second consecutive session, while investors looked ahead to fresh signals on the Federal Reserve\u2019s interest-rate outlook.",
+    "tag": "neutral",
+    "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+    "why": "This is general stock market news without company details."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://www.fool.com/investing/2026/12/29/one-ai-stock-to-buy-in-2027-and-hold-for-five-years/",
+    "plain": "A report suggested a tech giant is well positioned to use the artificial intelligence race.",
     "source": "Motley Fool",
-    "summary": "If AI cloud computing profits are going to be crimped by competition and cooling demand, we\u2019re not seeing any evidence of it yet.",
+    "summary": "This tech giant is well-positioned to leverage the AI race to reach greater heights.",
     "tag": "neutral",
-    "title": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
-    "why": "It discusses the overall cloud industry rather than Alphabet specifically."
+    "title": "One AI Stock to Buy in 2027 and Hold for Five Years",
+    "why": "The headline does not name the company."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205820779.html",
-    "plain": "Technology stocks declined during late afternoon trading on Monday.",
-    "source": "MT Newswires",
-    "summary": "Tech stocks declined late Monday afternoon, with the State Street Technology Select Sector SPDR ETF",
-    "tag": "neutral",
-    "title": "Sector Update: Tech Stocks Fall Late Afternoon",
-    "why": "A general drop in tech stocks does not directly change business operations."
+    "date": "2026-12-29",
+    "link": "https://www.fool.com/investing/2026/12/29/why-fortinet-stock-is-up-today/",
+    "plain": "A hack at Google helped boost cybersecurity stocks like Fortinet.",
+    "source": "Motley Fool",
+    "summary": "A hack at Google is giving cybersecurity stocks a lift, and Fortinet was already on a tear.",
+    "tag": "bad",
+    "title": "Why Fortinet Stock Was Up Today",
+    "why": "A security hack is harmful to Google's operations."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html",
-    "plain": "An article discussed Apple's business strength and its stock price.",
-    "source": "TipRanks",
-    "summary": "If you asked me whether Apple (AAPL) is a premium business worth a premium price, I would say yes without hesitation. However, if you asked me whether I would buy the stock at its Christmas Eve closing price of $345.67, I might need a little more time to think about it. I have always admired the iPhone maker\u2019s ability to remain relevant in an industry where technological advancements can render even the most successful products obsolete. What I find even more impressive is how the company has ma",
-    "tag": "neutral",
-    "title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
-    "why": "This news is about Apple, not Alphabet."
+    "date": "2026-12-29",
+    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX",
+    "plain": "Stock indexes dropped after a cyberattack targeted Google's Gemini product.",
+    "source": "Stocktwits",
+    "summary": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes.",
+    "tag": "bad",
+    "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google\u2019s Gemini \u2014  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
+    "why": "A cyberattack on a main product harms the company."
    }
   ],
-  "overview": "Recent news shows that Berkshire Hathaway bought shares of Alphabet and Alphabet's self-driving cars received official approval to operate in Pennsylvania."
+  "overview": "Recent news focuses on broader stock market trends and a major cyberattack targeting Google's Gemini product."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 1.197,
   "city": "Mountain View",
   "country": "United States",
   "employees": 204757.0,
-  "forward_pe": 18.760681,
+  "forward_pe": 18.462614,
   "high_52w": 408.61,
   "industry": "Internet Content & Information",
   "long_name": "Alphabet Inc.",
   "low_52w": 259.0,
-  "market_cap": 3567226978304.0,
-  "pe": 15.151958,
+  "market_cap": 3510551445504.0,
+  "pe": 14.911227,
   "profit_margin": 0.50031,
   "quote_type": "EQUITY",
   "revenue": 471097999360.0,

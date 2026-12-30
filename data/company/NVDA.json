@@ -83,146 +83,146 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include cloud service providers, computer makers, car companies, and software vendors.",
-  "date": "2026-11-30",
-  "makes_money": "Nvidia brings in money by selling its computer chips, software, and networking hardware to various technology makers and businesses.",
-  "one_liner": "Nvidia makes computer chips and software for artificial intelligence, gaming, and cars.",
+  "customers": "Its customers include technology providers, car makers, system builders, and cloud service companies.",
+  "date": "2026-12-30",
+  "makes_money": "Nvidia makes money by selling its computer chips, networking platforms, and software to other businesses worldwide.",
+  "one_liner": "Nvidia builds computer chips and software that power artificial intelligence, gaming, and data centers.",
   "sells": [
-   "Accelerated computing platforms",
-   "GeForce gaming graphics cards",
-   "Artificial intelligence solutions",
-   "Automotive and vehicle software"
+   "AI infrastructure",
+   "Gaming graphics cards",
+   "Workstation graphics",
+   "Automotive platforms"
   ],
   "things_to_know": [
-   "Nvidia operates globally and works with partners like Cisco, ChipAgents, and MediaTek.",
-   "The company divides its business into Compute & Networking and Graphics segments."
+   "Nvidia operates in major global regions including the United States, Taiwan, and China.",
+   "The company works with partners like Cisco, ChipAgents, and MediaTek on technology developments."
   ],
-  "what_it_does": "Nvidia builds computer hardware and software used in data centers, personal computers, and vehicles. The company creates advanced graphics and networking platforms to help computers process heavy workloads and run artificial intelligence systems."
+  "what_it_does": "Nvidia creates special computer hardware and software to process huge amounts of data very quickly. Its technology is used for gaming, self-driving cars, and large computer centers running artificial intelligence."
  },
  "news": [
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Recursive self-denial: Deirdre Bosa breaks down why US tech controls are at a crossroads. Plus, new data suggest cybersecurity may not be fueling AI growth as we assumed. And stocks close lower as chip export controls and a US strike on Cuba weigh on sentiment, with more to digest on OpenAI's (OPAI.PVT) revenue problem.\n\nJoining the show are the CEOs of Eon.io and Axiom Math, Ramp's (RAMP.PVT) chief economist, and Navan (NAVN) CFO Aurelien Nolf.",
-   "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?"
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html",
+   "source": "Simply Wall St.",
+   "summary": "On 16 December 2026, Rapid7 announced a collaboration with NVIDIA to integrate NVIDIA garak, an open source LLM vulnerability scanner, into the Metasploit Framework to centralise AI security testing and findings within a single offensive security workflow. The move pushes Rapid7 deeper into AI security operations by bringing AI red teaming into a widely used community tool, which can influence how practitioners test and harden real world AI applications built on platforms like Langflow. We...",
+   "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Despite Taiwan becoming 'a riskier bet' for the AI boom amid tougher US chip export controls and escalating rhetoric, Wall Street is barely reacting \u2014 leaving TSMC (TSM) and Nvidia (NVDA) basically flat.",
-   "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom"
+   "date": "2026-12-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK",
+   "source": "Stocktwits",
+   "summary": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan. 7, amid strong AI demand.",
+   "title": "AWS Raises Nvidia B200 Rental Rates By 10% \u2014 What's Driving The Hikes"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
+   "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/video/new-years-investing-resolutions-openai-revenue-problems-and-disneys-healthcare-cuts-184446786.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi and his expert panel share their New Year's investing resolutions as the market heads into 2027.  Plus, the panel weighs in on Disney's (DIS) decision to cut healthcare coverage for some spouses and whether other companies should follow suit.Today's Market Hang panel consists of Futurum Group CEO Daniel Newman, Alumni Ventures Managing Partner Laura Rippy, and MarketWatch Editor-in-Chief Mark DeCambre.",
+   "title": "New Year's investing resolutions, OpenAI revenue problems, and Disney's healthcare cuts"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/video/what-should-your-new-years-investing-resolutions-be-182923186.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi and his expert panel share their New Year's investing resolutions as the market heads into 2027.\n\nToday's Market Hang panel consists of Futurum Group CEO Daniel Newman, Alumni Ventures managing partner Laura Rippy, and MarketWatch editor-in-chief Mark DeCambre.",
+   "title": "What should your New Year's investing resolutions be?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html",
    "source": "Yahoo Finance",
-   "summary": "Volatility has been the name of the game for chips stocks this year.",
-   "title": "Semiconductor stocks just had their wildest year since the dot-com bust"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/video/ai-narratives-for-2027-10-year-yields-and-gold-ignoring-cuba-strikes-183825210.html",
-   "source": "Yahoo Finance Video",
-   "summary": "StockBrokers.com Director of Investor Research Jessica Inskip,  Futurum Chief Market Strategist Shay Boloor, WOLF Financial CEO  Gav Blaxberg, join Yahoo Finance's Jake Conley to explain why Wall Street is largely shrugging off the US strikes in Cuba as a ' nothingburger,' pointing to muted moves in the Dow (DOW), falling 10-year Treasury yields, and a surprising dip in gold (GOLD) despite a 9% jump in the VIX (^VIX). \n\nPlus, which AI companies will matter in 2027, and why Anthropic (ANT) and OpenAI (OPAI.PVT) may not make the list.",
-   "title": "AI narratives for 2027, 10-year yields and gold ignoring Cuba strikes"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html",
-   "source": "Yahoo Finance Video",
-   "summary": "As Anthropic (ANT) trades near record highs and Nvidia (NVDA) stages a comeback, fresh warnings over OpenAI (OPAI.PVT)'s stalled revenue growth, Geoffrey Hinton's Chornobyl-scale disaster caution, and Microsoft (MSFT) CEO Satya Nadella's questions about AI's real-world value highlight growing risks behind the market's renewed AI euphoria.",
-   "title": "Anthropic, Nvidia soar \u2014 but OpenAI growth stalls and AI risk warnings mount"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings warning, and Micron (MU) and SanDisk (SNDK) surging on AI memory demand.",
-   "title": "Chip stocks are booming, but are they predictable?"
+   "summary": "Sit-down chains had a far better year than Nvidia, and investors are paying up for their stocks.",
+   "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9bb3e391e3a8",
+  "digest": "fa1b5791b8e5",
   "items": [
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html",
-    "plain": "New government limits on selling computer chips abroad and political events are creating uncertainty for the technology industry.",
-    "source": "Yahoo Finance Video",
-    "summary": "Recursive self-denial: Deirdre Bosa breaks down why US tech controls are at a crossroads. Plus, new data suggest cybersecurity may not be fueling AI growth as we assumed. And stocks close lower as chip export controls and a US strike on Cuba weigh on sentiment, with more to digest on OpenAI's (OPAI.PVT) revenue problem.\n\nJoining the show are the CEOs of Eon.io and Axiom Math, Ramp's (RAMP.PVT) chief economist, and Navan (NAVN) CFO Aurelien Nolf.",
-    "tag": "bad",
-    "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
-    "why": "Export limits can restrict sales and hurt global business growth."
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html",
+    "plain": "Rapid7 teamed up with Nvidia to add security testing tools for artificial intelligence into its platform.",
+    "source": "Simply Wall St.",
+    "summary": "On 16 December 2026, Rapid7 announced a collaboration with NVIDIA to integrate NVIDIA garak, an open source LLM vulnerability scanner, into the Metasploit Framework to centralise AI security testing and findings within a single offensive security workflow. The move pushes Rapid7 deeper into AI security operations by bringing AI red teaming into a widely used community tool, which can influence how practitioners test and harden real world AI applications built on platforms like Langflow. We...",
+    "tag": "good",
+    "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
+    "why": "It increases the use of Nvidia technology in security workflows."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html",
-    "plain": "Taiwan is viewed as a riskier place for making chips due to new rules, but stock prices for Nvidia and its maker did not change much.",
+    "date": "2026-12-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK",
+    "plain": "Amazon Web Services is increasing the rental price for Nvidia chips by ten percent due to high demand.",
+    "source": "Stocktwits",
+    "summary": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan. 7, amid strong AI demand.",
+    "tag": "good",
+    "title": "AWS Raises Nvidia B200 Rental Rates By 10% \u2014 What's Driving The Hikes",
+    "why": "High rental prices show strong customer demand for Nvidia chips."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
+    "plain": "Google reported that a hacker copied code from two of its artificial intelligence models.",
     "source": "Yahoo Finance Video",
-    "summary": "Despite Taiwan becoming 'a riskier bet' for the AI boom amid tougher US chip export controls and escalating rhetoric, Wall Street is barely reacting \u2014 leaving TSMC (TSM) and Nvidia (NVDA) basically flat.",
+    "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
     "tag": "neutral",
-    "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
-    "why": "No immediate financial impact even though risks are growing."
+    "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+    "why": "The security breach happened at Google, not at Nvidia."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
-    "plain": "Chip company stocks experienced massive price swings all through the year, matching levels not seen in decades.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/video/new-years-investing-resolutions-openai-revenue-problems-and-disneys-healthcare-cuts-184446786.html",
+    "plain": "Financial commentators discussed New Year goals and company healthcare cuts on a video show.",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi and his expert panel share their New Year's investing resolutions as the market heads into 2027.  Plus, the panel weighs in on Disney's (DIS) decision to cut healthcare coverage for some spouses and whether other companies should follow suit.Today's Market Hang panel consists of Futurum Group CEO Daniel Newman, Alumni Ventures Managing Partner Laura Rippy, and MarketWatch Editor-in-Chief Mark DeCambre.",
+    "tag": "neutral",
+    "title": "New Year's investing resolutions, OpenAI revenue problems, and Disney's healthcare cuts",
+    "why": "It mentions general market topics without focusing on Nvidia."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/video/what-should-your-new-years-investing-resolutions-be-182923186.html",
+    "plain": "A panel of financial editors and executives shared their investment resolutions for the new year.",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi and his expert panel share their New Year's investing resolutions as the market heads into 2027.\n\nToday's Market Hang panel consists of Futurum Group CEO Daniel Newman, Alumni Ventures managing partner Laura Rippy, and MarketWatch editor-in-chief Mark DeCambre.",
+    "tag": "neutral",
+    "title": "What should your New Year's investing resolutions be?",
+    "why": "It discusses general market resolutions rather than Nvidia business operations."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html",
+    "plain": "A report noted that restaurant chain stocks performed differently than Nvidia over the past year.",
     "source": "Yahoo Finance",
-    "summary": "Volatility has been the name of the game for chips stocks this year.",
+    "summary": "Sit-down chains had a far better year than Nvidia, and investors are paying up for their stocks.",
     "tag": "neutral",
-    "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
-    "why": "High volatility describes price movement rather than business operations."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/video/ai-narratives-for-2027-10-year-yields-and-gold-ignoring-cuba-strikes-183825210.html",
-    "plain": "Financial markets largely ignored recent military strikes, showing little reaction in major economic indicators.",
-    "source": "Yahoo Finance Video",
-    "summary": "StockBrokers.com Director of Investor Research Jessica Inskip,  Futurum Chief Market Strategist Shay Boloor, WOLF Financial CEO  Gav Blaxberg, join Yahoo Finance's Jake Conley to explain why Wall Street is largely shrugging off the US strikes in Cuba as a ' nothingburger,' pointing to muted moves in the Dow (DOW), falling 10-year Treasury yields, and a surprising dip in gold (GOLD) despite a 9% jump in the VIX (^VIX). \n\nPlus, which AI companies will matter in 2027, and why Anthropic (ANT) and OpenAI (OPAI.PVT) may not make the list.",
-    "tag": "neutral",
-    "title": "AI narratives for 2027, 10-year yields and gold ignoring Cuba strikes",
-    "why": "This event did not directly change the company's day-to-day business operations."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html",
-    "plain": "Nvidia is staging a business comeback while experts warn about rising risks and questions regarding artificial intelligence value.",
-    "source": "Yahoo Finance Video",
-    "summary": "As Anthropic (ANT) trades near record highs and Nvidia (NVDA) stages a comeback, fresh warnings over OpenAI (OPAI.PVT)'s stalled revenue growth, Geoffrey Hinton's Chornobyl-scale disaster caution, and Microsoft (MSFT) CEO Satya Nadella's questions about AI's real-world value highlight growing risks behind the market's renewed AI euphoria.",
-    "tag": "mixed",
-    "title": "Anthropic, Nvidia soar \u2014 but OpenAI growth stalls and AI risk warnings mount",
-    "why": "Strong performance is countered by growing warnings about future demand."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html",
-    "plain": "Chip stocks had a very unpredictable year with high demand for memory chips, while some competitors faced warnings.",
-    "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings warning, and Micron (MU) and SanDisk (SNDK) surging on AI memory demand.",
-    "tag": "mixed",
-    "title": "Chip stocks are booming, but are they predictable?",
-    "why": "High demand helps business, but overall unpredictability creates risks."
+    "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
+    "why": "It compares stock performance rather than discussing Nvidia business results."
    }
   ],
-  "overview": "Recent news highlights Nvidia making a comeback alongside risks like strict export rules, regional tensions in Taiwan, and questions about overall industry growth."
+  "overview": "Nvidia is expanding its security tools through a new partnership, while its computer chips continue to see high rental demand."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 2.318,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 42000.0,
-  "forward_pe": 8.524317,
+  "forward_pe": 8.419753,
   "high_52w": 243.37,
   "industry": "Semiconductors",
   "long_name": "NVIDIA Corporation",
   "low_52w": 118.25,
-  "market_cap": 3404400164864.0,
-  "pe": 15.236305,
+  "market_cap": 3362640101376.0,
+  "pe": 15.049409,
   "profit_margin": 0.62535,
   "quote_type": "EQUITY",
   "revenue": 361808003072.0,

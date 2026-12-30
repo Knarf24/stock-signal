@@ -83,148 +83,146 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include everyday consumers, small businesses, large corporations, governments, nonprofits, and wealthy individuals.",
-  "date": "2026-11-30",
-  "makes_money": "The company makes money by charging fees for its financial services and earning interest on loans and deposits.",
-  "one_liner": "JPMorgan Chase is a giant bank that helps people and big companies manage their money.",
+  "customers": "Its customers include regular consumers, small businesses, large corporations, governments, and wealthy individuals.",
+  "date": "2026-12-30",
+  "makes_money": "The company earns revenue by charging fees for services and collecting interest on loans provided to customers.",
+  "one_liner": "JPMorgan Chase is a giant global bank that keeps money safe, lends funds, and helps businesses grow.",
   "sells": [
    "Checking and savings accounts",
    "Credit cards and loans",
    "Investment management",
-   "Mortgages and home equity loans",
-   "Business cash management"
+   "Business advisory services"
   ],
   "things_to_know": [
-   "The company operates globally across many different regions and countries.",
-   "It serves a very wide variety of clients, from individual consumers to large institutions.",
-   "The business is divided into three distinct operational segments."
+   "The company operates across multiple international regions and business segments.",
+   "It faces competition from other major financial institutions and banks globally."
   ],
-  "what_it_does": "The company operates as a bank and financial holding company worldwide. It provides a wide range of financial services through three main segments: banking for everyday people and small businesses, banking for large companies and investments, and managing money for wealthy clients and institutions."
+  "what_it_does": "JPMorgan Chase operates as a bank and financial holding company across the globe. It serves everyday people, small businesses, and massive corporations through bank branches, digital apps, and ATMs."
  },
  "news": [
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-behind-fresh-220459867.html",
-   "source": "Simply Wall St.",
-   "summary": "JPMorgan Chase (JPM) has been active in the bond market, recently completing a series of fixed income offerings that stretch maturities into the 2030s and 2040s. These funding moves give equity investors fresh context. Recent headlines around JPMorgan Chase, from expense guidance for 2027 to fresh bond issuance and sector wide rate debates, have played out against a share price of $311.50 that has slipped 7.01% on a 90 day share price return but sits on a 3 year total shareholder return of...",
-   "title": "JPMorgan Chase (JPM), What Is Behind The Fresh Attention Now?"
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/banks-are-readying-for-a-post-quantum-future-by-july-of-2027-per-josh-brown-thats-great-news-for-ibm?ref=yahoofinance&tlnk=yf-261229-chqf8mg2",
+   "source": "TIKR",
+   "summary": "Key TakeawaysJPMorgan is reportedly aiming for July 1, 2027, to move parts of its business to post-quantum encryption, and Josh Brown expects other banks to follow. That\u2019s great news for IBM, which already builds post-quantum protection into its z17 mainframe and says its mainframes run at 45 of the world\u2019s 50 biggest banks.",
+   "title": "Banks Are Readying for \u201ca Post-Quantum Future by July of 2027,\u201d per Josh Brown. That\u2019s Great News for IBM"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.cryptoprowl.com/releases/bitcoin-mining-difficulty-drops-59-set-for-first-annual-decline-since-2009-8548",
-   "source": "CryptoProwl",
-   "summary": "Bitcoin (CRYPTO: $BTC) mining difficulty is on track to post its first annual decline in the network's history ...",
-   "title": "Bitcoin Mining Difficulty Drops 5.9%, Set for First Annual Decline Since 2009"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/investing/2026/12/28/mortgage-rates-hit-7-21-and-rocket-companies-stock-is-down-19-in-2026/",
-   "source": "24/7 Wall St.",
-   "summary": "Rocket's shares have bounced sharply off their October low while mortgage borrowers stay locked in and forecasters promise no rescue. Wall Street is paying for a recovery that the data does not show, and one February date could expose it.",
-   "title": "Mortgage Rates Hit 7.21%, and Rocket Companies Stock Is Down 19% in 2026"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/economy/policy/articles/pnc-expects-over-1b-nii-164400617.html",
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/best-value-stocks-buy-2027-183100675.html",
    "source": "Zacks",
-   "summary": "PNC Financial expects NII growth of $1-$1.1 billion in 2027. Can fixed-rate asset repricing, commercial loan growth and rising deposits sustain this momentum?",
-   "title": "PNC Expects Over $1B in NII Growth in 2027: What's Driving Optimism?"
+   "summary": "Today we walk investors through how to find highly ranked--Zacks Rank #1 (Strong Buy) or #2 (Buy)--value stocks to buy in 2027 as AI bubble fears ramp up.",
+   "title": "Best Value Stocks to Buy in 2027 Amid AI Growth Fears"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.trefis.com/stock/jpm/articles/638362/bank-of-america-holds-496b-of-low-paying-bonds-buy-jpmorgan-stock-instead/2026-12-28",
+   "date": "2026-12-29",
+   "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
+   "source": "Kiplinger",
+   "summary": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
+   "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/gs/articles/639937/goldman-sachs-stock-s-worst-fall-left-106-000-of-500-000/2026-12-29",
    "source": "Trefis",
-   "summary": "If you own Bank of America stock, old bonds are holding back the bank's profits. The bank keeps $496 billion of bonds that pay about 1.9% a year. A 10-year Treasury now pays about 5%. Most of that pile was built in 2020 and 2021, when rates were near zero. Its rival JPMorgan holds about $275 billion like that, and they pay more.",
-   "title": "Bank Of America's $496B Bond Problem, Explained"
+   "summary": "Many people close to living on their savings hold a big part of it in Goldman Sachs, often stock bought years ago or earned at work. Many see Goldman as the bank that comes through anything. So its drop of about 29% since its July high can look like a dip to sit through. But in the 2008 financial crisis the stock lost about 79% of its value and took nine years to get back. Goldman can be a good stock and still be the wrong place for money you need in the next few years.",
+   "title": "Goldman Sachs Stock's Worst Fall Left $106,000 Of $500,000"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/wells-fargo-eyes-stablecoin-launch-131800446.html",
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/txcps-expanding-ib-franchise-drive-140700688.html",
    "source": "Zacks",
-   "summary": "WFC's stablecoin and tokenized deposit plans could create fee opportunities, though adoption and execution remain uncertain.",
-   "title": "Wells Fargo Eyes Stablecoin Launch in 2027: Will Fee Income Benefit?"
+   "summary": "Texas Capital's record Q3'26 IB and trading revenues support a higher 2026 fee income outlook, while an improving deal pipeline bodes well for 2027.",
+   "title": "Can TXCP's Expanding IB Franchise Drive Revenue Diversification?"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://247wallst.com/investing/2026/12/29/want-over-12000-in-passive-income-invest-100000-into-these-4-unstoppable-dividend-giants/",
+   "source": "24/7 Wall St.",
+   "summary": "Retirees who stop drawing a paycheck need cash flow that survives a market slump. One drugmaker, one bank, one biopharma leader, and one monthly payer promise to deliver it, but only one carries a yield far above the rest.",
+   "title": "Want Over $12,000 in Passive Income? Invest $100,000 Into These 4 Unstoppable Dividend Giants."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "cf6587e14355",
+  "digest": "16a9115aec0c",
   "items": [
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-behind-fresh-220459867.html",
-    "plain": "JPMorgan issued new bonds that stretch far into the future, while also talking about its spending plans for 2027.",
-    "source": "Simply Wall St.",
-    "summary": "JPMorgan Chase (JPM) has been active in the bond market, recently completing a series of fixed income offerings that stretch maturities into the 2030s and 2040s. These funding moves give equity investors fresh context. Recent headlines around JPMorgan Chase, from expense guidance for 2027 to fresh bond issuance and sector wide rate debates, have played out against a share price of $311.50 that has slipped 7.01% on a 90 day share price return but sits on a 3 year total shareholder return of...",
-    "tag": "neutral",
-    "title": "JPMorgan Chase (JPM), What Is Behind The Fresh Attention Now?",
-    "why": "Borrowing money and planning expenses are standard business operations."
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/banks-are-readying-for-a-post-quantum-future-by-july-of-2027-per-josh-brown-thats-great-news-for-ibm?ref=yahoofinance&tlnk=yf-261229-chqf8mg2",
+    "plain": "JPMorgan plans to switch parts of its business to new quantum computer security by July 2027.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysJPMorgan is reportedly aiming for July 1, 2027, to move parts of its business to post-quantum encryption, and Josh Brown expects other banks to follow. That\u2019s great news for IBM, which already builds post-quantum protection into its z17 mainframe and says its mainframes run at 45 of the world\u2019s 50 biggest banks.",
+    "tag": "good",
+    "title": "Banks Are Readying for \u201ca Post-Quantum Future by July of 2027,\u201d per Josh Brown. That\u2019s Great News for IBM",
+    "why": "Upgraded security protects sensitive customer data from future cyber threats."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://www.cryptoprowl.com/releases/bitcoin-mining-difficulty-drops-59-set-for-first-annual-decline-since-2009-8548",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/best-value-stocks-buy-2027-183100675.html",
     "plain": "",
-    "source": "CryptoProwl",
-    "summary": "Bitcoin (CRYPTO: $BTC) mining difficulty is on track to post its first annual decline in the network's history ...",
-    "tag": "bad",
-    "title": "Bitcoin Mining Difficulty Drops 5.9%, Set for First Annual Decline Since 2009",
+    "source": "Zacks",
+    "summary": "Today we walk investors through how to find highly ranked--Zacks Rank #1 (Strong Buy) or #2 (Buy)--value stocks to buy in 2027 as AI bubble fears ramp up.",
+    "tag": "good",
+    "title": "Best Value Stocks to Buy in 2027 Amid AI Growth Fears",
     "why": ""
    },
    {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/investing/2026/12/28/mortgage-rates-hit-7-21-and-rocket-companies-stock-is-down-19-in-2026/",
+    "date": "2026-12-29",
+    "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
+    "plain": "",
+    "source": "Kiplinger",
+    "summary": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
+    "tag": "neutral",
+    "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/gs/articles/639937/goldman-sachs-stock-s-worst-fall-left-106-000-of-500-000/2026-12-29",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Many people close to living on their savings hold a big part of it in Goldman Sachs, often stock bought years ago or earned at work. Many see Goldman as the bank that comes through anything. So its drop of about 29% since its July high can look like a dip to sit through. But in the 2008 financial crisis the stock lost about 79% of its value and took nine years to get back. Goldman can be a good stock and still be the wrong place for money you need in the next few years.",
+    "tag": "bad",
+    "title": "Goldman Sachs Stock's Worst Fall Left $106,000 Of $500,000",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/txcps-expanding-ib-franchise-drive-140700688.html",
+    "plain": "",
+    "source": "Zacks",
+    "summary": "Texas Capital's record Q3'26 IB and trading revenues support a higher 2026 fee income outlook, while an improving deal pipeline bodes well for 2027.",
+    "tag": "neutral",
+    "title": "Can TXCP's Expanding IB Franchise Drive Revenue Diversification?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://247wallst.com/investing/2026/12/29/want-over-12000-in-passive-income-invest-100000-into-these-4-unstoppable-dividend-giants/",
     "plain": "",
     "source": "24/7 Wall St.",
-    "summary": "Rocket's shares have bounced sharply off their October low while mortgage borrowers stay locked in and forecasters promise no rescue. Wall Street is paying for a recovery that the data does not show, and one February date could expose it.",
+    "summary": "Retirees who stop drawing a paycheck need cash flow that survives a market slump. One drugmaker, one bank, one biopharma leader, and one monthly payer promise to deliver it, but only one carries a yield far above the rest.",
     "tag": "neutral",
-    "title": "Mortgage Rates Hit 7.21%, and Rocket Companies Stock Is Down 19% in 2026",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/economy/policy/articles/pnc-expects-over-1b-nii-164400617.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "PNC Financial expects NII growth of $1-$1.1 billion in 2027. Can fixed-rate asset repricing, commercial loan growth and rising deposits sustain this momentum?",
-    "tag": "good",
-    "title": "PNC Expects Over $1B in NII Growth in 2027: What's Driving Optimism?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.trefis.com/stock/jpm/articles/638362/bank-of-america-holds-496b-of-low-paying-bonds-buy-jpmorgan-stock-instead/2026-12-28",
-    "plain": "While a competitor struggles with low-paying bonds bought in the past, JPMorgan holds a similar pile of bonds that pay better.",
-    "source": "Trefis",
-    "summary": "If you own Bank of America stock, old bonds are holding back the bank's profits. The bank keeps $496 billion of bonds that pay about 1.9% a year. A 10-year Treasury now pays about 5%. Most of that pile was built in 2020 and 2021, when rates were near zero. Its rival JPMorgan holds about $275 billion like that, and they pay more.",
-    "tag": "good",
-    "title": "Bank Of America's $496B Bond Problem, Explained",
-    "why": "Earning more on investments than competitors brings in more money."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/crypto/articles/wells-fargo-eyes-stablecoin-launch-131800446.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "WFC's stablecoin and tokenized deposit plans could create fee opportunities, though adoption and execution remain uncertain.",
-    "tag": "good",
-    "title": "Wells Fargo Eyes Stablecoin Launch in 2027: Will Fee Income Benefit?",
+    "title": "Want Over $12,000 in Passive Income? Invest $100,000 Into These 4 Unstoppable Dividend Giants.",
     "why": ""
    }
   ],
-  "overview": "Recent news focuses on JPMorgan issuing long-term bonds, managing expenses, and holding a large pile of bonds that pay better returns than its rivals."
+  "overview": "Recent news mentions JPMorgan Chase planning to upgrade its computer security to advanced encryption by mid-2027."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 1.026,
   "city": "New York",
   "country": "United States",
   "employees": 322964.0,
-  "forward_pe": 12.164179,
+  "forward_pe": 12.155194,
   "high_52w": 366.5,
   "industry": "Banks - Diversified",
   "long_name": "JPMorgan Chase & Co.",
   "low_52w": 279.1,
-  "market_cap": 827009990656.0,
-  "pe": 13.057443,
+  "market_cap": 826399129600.0,
+  "pe": 13.053272,
   "profit_margin": 0.34592,
   "quote_type": "EQUITY",
   "revenue": 190732992512.0,

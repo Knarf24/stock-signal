@@ -102,6 +102,27 @@
  "news": [
   {
    "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-bofa-still-cautious-nike-164247120.html",
+   "source": "Insider Monkey",
+   "summary": "We just published a list of The 10 Worst Hedge Fund Bets of 2026 and NIKE, Inc. (NYSE:NKE) ranked 9th on this list. Even seasoned investors had their judgment tested in October. A selloff in technology stocks and political shocks abroad created a demanding market for hedge funds across different investing styles, according to Bloomberg. [\u2026]",
+   "title": "Why BofA Is Still Cautious on Nike (NKE)"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.fool.com/investing/2026/12/29/3-top-warren-buffett-stocks-to-buy-and-hold-for-the-long-haul/",
+   "source": "Motley Fool",
+   "summary": "Patience made Berkshire Hathaway a fortune, and these three businesses have the competitive advantages that reward it.",
+   "title": "3 Top Warren Buffett Stocks to Buy and Hold for the Long Haul"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.tikr.com/blog/trump-calls-the-fed-our-most-dangerous-enemy-bank-of-americas-ceo-says-spending-is-up-5-whos-right?ref=yahoofinance&tlnk=yf-261229-528f26pv",
+   "source": "TIKR",
+   "summary": "Key TakeawaysOn Sunday, President Trump called the Federal Reserve the country\u2019s \u201cbiggest and most dangerous enemy,\u201d after its second rate hike this year. Bank of America CEO Brian Moynihan says consumer spending is up 5% from a year ago, and Wells Fargo and Citigroup reported strong consumers too.",
+   "title": "Trump Calls the Fed Our \u201cMost Dangerous Enemy.\u201d Bank of America\u2019s CEO Says Spending Is Up 5%. Who\u2019s Right?"
+  },
+  {
+   "date": "2026-12-29",
    "link": "https://247wallst.com/investing/2026/12/28/warren-buffett-called-bank-of-america-to-invest-5-billion-the-employee-who-answered-didnt-believe-it-was-him/",
    "source": "24/7 Wall St.",
    "summary": "A bathtub idea, a skeptical call center, and a stock trading under $7 set up one of Buffett's best bets. Now Berkshire is quietly unloading that stake, and nobody at the company will say why.",
@@ -120,109 +141,88 @@
    "source": "Trefis",
    "summary": "If you own Bank of America stock, old bonds are holding back the bank's profits. The bank keeps $496 billion of bonds that pay about 1.9% a year. A 10-year Treasury now pays about 5%. Most of that pile was built in 2020 and 2021, when rates were near zero. Its rival JPMorgan holds about $275 billion like that, and they pay more.",
    "title": "Bank Of America's $496B Bond Problem, Explained"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/investing/2026/12/28/bitcoin-btc-usd-today-cuba-strike-drives-the-cryptocurrencys-price-lower-today/",
-   "source": "24/7 Wall St.",
-   "summary": "Gold fell right alongside Bitcoin as geopolitical shock sent traders running for something else entirely. With the year's final week underway and a quantum-resistance fix looming, one question matters: is this fear, or something crypto brought on itself?",
-   "title": "Bitcoin (BTC-USD) Today: Cuba Strike Drives the Cryptocurrency\u2019s Price Lower Today"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/investing/2026/12/28/4-sp-500-financial-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/",
-   "source": "24/7 Wall St.",
-   "summary": "While the S&P 500 climbed, four banking giants with growing dividends slid backward, each stumbling for a different reason. Each also holds a named 2027 catalyst, but only one looks like it can deliver the comeback.",
-   "title": "4 S&P 500 Financial Dividend Stocks That Struggled in 2026 and Can Rebound in 2027"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/investing/2026/12/28/jensen-huang-is-back-bofa-slashed-36-and-im-still-buying-nvidia/",
-   "source": "24/7 Wall St.",
-   "summary": "A CEO resignation, an open board investigation, and a Wall Street price target cut have not stopped one retirement-minded investor from adding shares. The numbers behind that stubborn conviction tell a story the headlines keep missing.",
-   "title": "Jensen Huang Is Back, BofA Slashed 36%, and I\u2019m Still Buying Nvidia"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "19082445f33b",
+  "by": "rules",
+  "digest": "b7b626469e35",
   "items": [
    {
     "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-bofa-still-cautious-nike-164247120.html",
+    "plain": "",
+    "source": "Insider Monkey",
+    "summary": "We just published a list of The 10 Worst Hedge Fund Bets of 2026 and NIKE, Inc. (NYSE:NKE) ranked 9th on this list. Even seasoned investors had their judgment tested in October. A selloff in technology stocks and political shocks abroad created a demanding market for hedge funds across different investing styles, according to Bloomberg. [\u2026]",
+    "tag": "neutral",
+    "title": "Why BofA Is Still Cautious on Nike (NKE)",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.fool.com/investing/2026/12/29/3-top-warren-buffett-stocks-to-buy-and-hold-for-the-long-haul/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Patience made Berkshire Hathaway a fortune, and these three businesses have the competitive advantages that reward it.",
+    "tag": "neutral",
+    "title": "3 Top Warren Buffett Stocks to Buy and Hold for the Long Haul",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.tikr.com/blog/trump-calls-the-fed-our-most-dangerous-enemy-bank-of-americas-ceo-says-spending-is-up-5-whos-right?ref=yahoofinance&tlnk=yf-261229-528f26pv",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysOn Sunday, President Trump called the Federal Reserve the country\u2019s \u201cbiggest and most dangerous enemy,\u201d after its second rate hike this year. Bank of America CEO Brian Moynihan says consumer spending is up 5% from a year ago, and Wells Fargo and Citigroup reported strong consumers too.",
+    "tag": "neutral",
+    "title": "Trump Calls the Fed Our \u201cMost Dangerous Enemy.\u201d Bank of America\u2019s CEO Says Spending Is Up 5%. Who\u2019s Right?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-29",
     "link": "https://247wallst.com/investing/2026/12/28/warren-buffett-called-bank-of-america-to-invest-5-billion-the-employee-who-answered-didnt-believe-it-was-him/",
-    "plain": "Warren Buffett invested five billion dollars in the bank years ago, and now his company is quietly selling those shares.",
+    "plain": "",
     "source": "24/7 Wall St.",
     "summary": "A bathtub idea, a skeptical call center, and a stock trading under $7 set up one of Buffett's best bets. Now Berkshire is quietly unloading that stake, and nobody at the company will say why.",
-    "tag": "mixed",
+    "tag": "neutral",
     "title": "Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn\u2019t Believe It Was Him",
-    "why": "A major investor is reducing its stake in the bank."
+    "why": ""
    },
    {
     "date": "2026-12-28",
     "link": "https://finance.yahoo.com/economy/policy/articles/pnc-expects-over-1b-nii-164400617.html",
-    "plain": "A rival bank named PNC expects its net interest income, which is money made from loans and interest, to grow in 2027.",
+    "plain": "",
     "source": "Zacks",
     "summary": "PNC Financial expects NII growth of $1-$1.1 billion in 2027. Can fixed-rate asset repricing, commercial loan growth and rising deposits sustain this momentum?",
-    "tag": "neutral",
+    "tag": "good",
     "title": "PNC Expects Over $1B in NII Growth in 2027: What's Driving Optimism?",
-    "why": "This news is about a different company."
+    "why": ""
    },
    {
     "date": "2026-12-28",
     "link": "https://www.trefis.com/stock/jpm/articles/638362/bank-of-america-holds-496b-of-low-paying-bonds-buy-jpmorgan-stock-instead/2026-12-28",
-    "plain": "The bank holds a massive amount of old bonds that pay very low interest compared to what new bonds pay today.",
+    "plain": "",
     "source": "Trefis",
     "summary": "If you own Bank of America stock, old bonds are holding back the bank's profits. The bank keeps $496 billion of bonds that pay about 1.9% a year. A 10-year Treasury now pays about 5%. Most of that pile was built in 2020 and 2021, when rates were near zero. Its rival JPMorgan holds about $275 billion like that, and they pay more.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "Bank Of America's $496B Bond Problem, Explained",
-    "why": "Low paying bonds reduce the bank's profit potential."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/investing/2026/12/28/bitcoin-btc-usd-today-cuba-strike-drives-the-cryptocurrencys-price-lower-today/",
-    "plain": "The price of bitcoin fell due to a strike in Cuba and market fear.",
-    "source": "24/7 Wall St.",
-    "summary": "Gold fell right alongside Bitcoin as geopolitical shock sent traders running for something else entirely. With the year's final week underway and a quantum-resistance fix looming, one question matters: is this fear, or something crypto brought on itself?",
-    "tag": "neutral",
-    "title": "Bitcoin (BTC-USD) Today: Cuba Strike Drives the Cryptocurrency\u2019s Price Lower Today",
-    "why": "This is about cryptocurrency prices, not the bank."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/investing/2026/12/28/4-sp-500-financial-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/",
-    "plain": "Four large banking dividend stocks struggled in value throughout 2026 despite the broader market climbing.",
-    "source": "24/7 Wall St.",
-    "summary": "While the S&P 500 climbed, four banking giants with growing dividends slid backward, each stumbling for a different reason. Each also holds a named 2027 catalyst, but only one looks like it can deliver the comeback.",
-    "tag": "bad",
-    "title": "4 S&P 500 Financial Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
-    "why": "Lower stock values can reflect underlying business struggles."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/investing/2026/12/28/jensen-huang-is-back-bofa-slashed-36-and-im-still-buying-nvidia/",
-    "plain": "Bank of America cut its target for a major technology company's stock price by thirty six percent.",
-    "source": "24/7 Wall St.",
-    "summary": "A CEO resignation, an open board investigation, and a Wall Street price target cut have not stopped one retirement-minded investor from adding shares. The numbers behind that stubborn conviction tell a story the headlines keep missing.",
-    "tag": "neutral",
-    "title": "Jensen Huang Is Back, BofA Slashed 36%, and I\u2019m Still Buying Nvidia",
-    "why": "This is an analyst prediction about another company."
+    "why": ""
    }
   ],
-  "overview": "Recent news covers Berkshire Hathaway selling some of its Bank of America shares, a large pile of old low paying bonds holding back bank profits, and various financial market updates."
+  "overview": null
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 1.187,
   "city": "Charlotte",
   "country": "United States",
   "employees": 210000.0,
-  "forward_pe": 9.168774,
+  "forward_pe": 9.161008,
   "high_52w": 65.23,
   "industry": "Banks - Diversified",
   "long_name": "Bank of America Corporation",
   "low_52w": 43.55,
-  "market_cap": 325896863744.0,
-  "pe": 11.272076,
+  "market_cap": 325620858880.0,
+  "pe": 11.262529,
   "profit_margin": 0.28064,
   "quote_type": "EQUITY",
   "revenue": 114874998784.0,

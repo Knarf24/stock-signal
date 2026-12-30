@@ -83,147 +83,147 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include individual people and businesses all over the world.",
-  "date": "2026-11-30",
-  "makes_money": "Microsoft makes money by selling products, software subscriptions, and advertising services directly to users and through partner networks.",
-  "one_liner": "Microsoft is a technology company that builds software, computers, and video games for people and businesses.",
+  "customers": "Its customers include individual consumers and businesses worldwide.",
+  "date": "2026-12-30",
+  "makes_money": "Microsoft makes money by selling software licenses, cloud services, hardware devices, subscriptions, and advertising.",
+  "one_liner": "Microsoft builds software, computer hardware, and video games for people and businesses around the world.",
   "sells": [
    "Operating systems",
    "Office and business software",
    "Video games and consoles",
-   "Cloud computing services",
-   "Computers and accessories"
+   "Cloud services",
+   "Computers and tablets"
   ],
   "things_to_know": [
-   "Microsoft operates in the technology sector and was founded in 1975.",
-   "The company sells its offerings globally through retail networks and business partners."
+   "Microsoft operates in the technology industry and sells a wide variety of products.",
+   "The company distributes its offerings through partners and retail networks."
   ],
-  "what_it_does": "Microsoft creates operating systems for computers, business software, and cloud services. They also make physical devices like tablets, gaming consoles, and accessories. Their business is split into different groups that focus on productivity tools, cloud computing, and personal computing."
+  "what_it_does": "Microsoft Corporation creates technology solutions like operating systems and office software. It also makes physical devices such as computers, tablets, and gaming consoles. The company sells its items globally through partners and retail stores."
  },
  "news": [
   {
    "date": "2026-12-29",
-   "link": "https://www.thestreet.com/technology/microsoft-ceo-satya-nadella-cools-wall-street-ai-hype",
-   "source": "TheStreet",
-   "summary": "One candid post challenges Silicon Valley\u2019s favorite narrative.",
-   "title": "Microsoft CEO pours cold water on Wall Street\u2019s biggest bet"
+   "link": "https://finance.yahoo.com/video/can-oracle-survive-its-massive-ai-bet-184309596.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance's Brian Sozzi and his panel of experts take a deep dive into Oracle's (ORCL) balance sheet to assess the company's financial health and whether it can deliver on its AI ambitions or is headed for serious financial trouble.\n\nToday's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief.",
+   "title": "Can Oracle survive its massive AI bet?"
   },
   {
    "date": "2026-12-29",
-   "link": "https://www.tikr.com/blog/renting-out-chips-to-take-advantage-of-the-shortage-ends-when-the-shortage-does-coreweave-and-nebius-should-worry?ref=yahoofinance&tlnk=yf-261228-3xh95gmr",
-   "source": "TIKR",
-   "summary": "Key TakeawaysCoreWeave (CRWV) and Nebius (NBIS) face long-term pricing risks as supplies of Nvidia (NVDA) chips expand. Taiwan Semiconductor Manufacturing (TSM) plans to spend $60 billion to $64 billion on capital expenditures in 2026, while IREN (IREN) has secured a $9.",
-   "title": "Renting Out Chips \u201cto Take Advantage of the Shortage\u201d Ends When the Shortage Does. CoreWeave and Nebius Should Worry"
+   "link": "https://finance.yahoo.com/video/ai-isnt-triggering-mass-layoffs-its-quietly-freezing-out-new-grads-142455120.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Drew Pettit, Roundhill Investments Chief Investment Strategist, joins Yahoo Finance's Brooke DiPalma and Jake Conley to discuss research from MIT and Microsoft (MSFT) suggesting AI is hurting the job market most for early-career workers, mainly through reduced hiring and stagnant or falling wages rather than sweeping layoffs.",
+   "title": "AI isn't triggering mass layoffs. It's quietly freezing out new grads."
   },
   {
    "date": "2026-12-29",
-   "link": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/",
-   "source": "24/7 Wall St.",
-   "summary": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts.",
-   "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money"
+   "link": "https://www.trefis.com/stock/panw/articles/639739/after-167-palo-alto-networks-upside-starts-small/2026-12-29",
+   "source": "Trefis",
+   "summary": "Most people who own Palo Alto Networks see a cybersecurity stock that has already had its big year, and that's fair, since the shares returned about 167% over the past year, against about 8% for the S&P 500. What could push them meaningfully higher from here is a product that is still small. We think it is real and selling, but the price appears to assume it gets big, and Palo Alto's profit hasn't kept up with its sales.",
+   "title": "After 167%, Palo Alto Networks' Upside Starts Small"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-just-delivered-a-warning-on-the-ai-spending-frenzy-131036392.html",
-   "source": "Yahoo Finance",
-   "summary": "Leave it to Satya Nadella to leave everyone thinking.",
-   "title": "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
+   "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.barchart.com/story/news/9458377/this-beaten-down-neocloud-stock-could-triple-by-2027-microsoft-and-nvidia-are-pouring-billions-into-its-ai-future",
-   "source": "Barchart",
-   "summary": "IREN is betting heavily on AI infrastructure, backed by multibillion-dollar agreements with Microsoft and Nvidia and a $20.3 billion backlog.",
-   "title": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future."
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/ionq/articles/639811/why-ionq-s-sold-out-year-doesn-t-settle-the-stock/2026-12-29",
+   "source": "Trefis",
+   "summary": "IonQ says it has sold out all the Superion 256 quantum computers it can build in 2027. That sounds like growth already locked in, and the orders are plainly coming in. What a sold-out year does not tell you is how much money it means, because management has not said how many machines that is or what 2027 revenue could be.",
+   "title": "Why IonQ's Sold-Out Year Doesn't Settle The Stock"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.fool.com/investing/2026/12/28/amazon-web-services-is-losing-market-share-but-this-expected-problem-hasn-t-shown-up-yet-and-maybe-it-never-will/",
-   "source": "Motley Fool",
-   "summary": "If AI cloud computing profits are going to be crimped by competition and cooling demand, we\u2019re not seeing any evidence of it yet.",
-   "title": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)"
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/orcl/articles/639813/oracle-stock-halved-yet-buying-now-may-be-early/2026-12-29",
+   "source": "Trefis",
+   "summary": "Oracle stock has lost more than half its value since its early June high, and it now costs about what the S&P 500 does on earnings. That looks like a chance to buy a company whose sales grew by more than a third in the quarter that ended in November. But Oracle hasn't turned that growth into cash yet, and whether buying now is too early depends on when it does.",
+   "title": "Oracle Stock Halved, Yet Buying Now May Be Early"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "f9d0f2e21fbf",
+  "digest": "d4b586d1183f",
   "items": [
    {
     "date": "2026-12-29",
-    "link": "https://www.thestreet.com/technology/microsoft-ceo-satya-nadella-cools-wall-street-ai-hype",
-    "plain": "The head of Microsoft posted a message questioning the big technology bets that Wall Street is currently making.",
-    "source": "TheStreet",
-    "summary": "One candid post challenges Silicon Valley\u2019s favorite narrative.",
+    "link": "https://finance.yahoo.com/video/can-oracle-survive-its-massive-ai-bet-184309596.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance's Brian Sozzi and his panel of experts take a deep dive into Oracle's (ORCL) balance sheet to assess the company's financial health and whether it can deliver on its AI ambitions or is headed for serious financial trouble.\n\nToday's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief.",
     "tag": "neutral",
-    "title": "Microsoft CEO pours cold water on Wall Street\u2019s biggest bet",
-    "why": "It shares leadership thoughts without changing company operations."
+    "title": "Can Oracle survive its massive AI bet?",
+    "why": ""
    },
    {
     "date": "2026-12-29",
-    "link": "https://www.tikr.com/blog/renting-out-chips-to-take-advantage-of-the-shortage-ends-when-the-shortage-does-coreweave-and-nebius-should-worry?ref=yahoofinance&tlnk=yf-261228-3xh95gmr",
-    "plain": "Smaller cloud companies might face falling prices as computer chip supplies grow, though this headline focuses on other firms.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysCoreWeave (CRWV) and Nebius (NBIS) face long-term pricing risks as supplies of Nvidia (NVDA) chips expand. Taiwan Semiconductor Manufacturing (TSM) plans to spend $60 billion to $64 billion on capital expenditures in 2026, while IREN (IREN) has secured a $9.",
+    "link": "https://finance.yahoo.com/video/ai-isnt-triggering-mass-layoffs-its-quietly-freezing-out-new-grads-142455120.html",
+    "plain": "Research from Microsoft and MIT shows artificial intelligence is hurting the job market for new workers by reducing hiring and wages.",
+    "source": "Yahoo Finance Video",
+    "summary": "Drew Pettit, Roundhill Investments Chief Investment Strategist, joins Yahoo Finance's Brooke DiPalma and Jake Conley to discuss research from MIT and Microsoft (MSFT) suggesting AI is hurting the job market most for early-career workers, mainly through reduced hiring and stagnant or falling wages rather than sweeping layoffs.",
     "tag": "neutral",
-    "title": "Renting Out Chips \u201cto Take Advantage of the Shortage\u201d Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
-    "why": "It discusses risks for other companies in the industry."
+    "title": "AI isn't triggering mass layoffs. It's quietly freezing out new grads.",
+    "why": "It studies workplace trends without directly impacting Microsoft business operations."
    },
    {
     "date": "2026-12-29",
-    "link": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/",
-    "plain": "An investor warns that people can be right about the future of artificial intelligence and still lose money.",
-    "source": "24/7 Wall St.",
-    "summary": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts.",
+    "link": "https://www.trefis.com/stock/panw/articles/639739/after-167-palo-alto-networks-upside-starts-small/2026-12-29",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Most people who own Palo Alto Networks see a cybersecurity stock that has already had its big year, and that's fair, since the shares returned about 167% over the past year, against about 8% for the S&P 500. What could push them meaningfully higher from here is a product that is still small. We think it is real and selling, but the price appears to assume it gets big, and Palo Alto's profit hasn't kept up with its sales.",
     "tag": "neutral",
-    "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
-    "why": "It offers a general market warning rather than company news."
+    "title": "After 167%, Palo Alto Networks' Upside Starts Small",
+    "why": ""
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-just-delivered-a-warning-on-the-ai-spending-frenzy-131036392.html",
-    "plain": "Microsoft's leader gave a warning about how much money companies are spending on artificial intelligence.",
-    "source": "Yahoo Finance",
-    "summary": "Leave it to Satya Nadella to leave everyone thinking.",
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
     "tag": "neutral",
-    "title": "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
-    "why": "It reflects executive caution on industry spending trends."
+    "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+    "why": ""
    },
    {
-    "date": "2026-12-28",
-    "link": "https://www.barchart.com/story/news/9458377/this-beaten-down-neocloud-stock-could-triple-by-2027-microsoft-and-nvidia-are-pouring-billions-into-its-ai-future",
-    "plain": "Microsoft and Nvidia are investing billions into a partner company called IREN for artificial intelligence projects.",
-    "source": "Barchart",
-    "summary": "IREN is betting heavily on AI infrastructure, backed by multibillion-dollar agreements with Microsoft and Nvidia and a $20.3 billion backlog.",
-    "tag": "good",
-    "title": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future.",
-    "why": "Partner investments help expand artificial intelligence infrastructure and capacity."
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/ionq/articles/639811/why-ionq-s-sold-out-year-doesn-t-settle-the-stock/2026-12-29",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "IonQ says it has sold out all the Superion 256 quantum computers it can build in 2027. That sounds like growth already locked in, and the orders are plainly coming in. What a sold-out year does not tell you is how much money it means, because management has not said how many machines that is or what 2027 revenue could be.",
+    "tag": "neutral",
+    "title": "Why IonQ's Sold-Out Year Doesn't Settle The Stock",
+    "why": ""
    },
    {
-    "date": "2026-12-28",
-    "link": "https://www.fool.com/investing/2026/12/28/amazon-web-services-is-losing-market-share-but-this-expected-problem-hasn-t-shown-up-yet-and-maybe-it-never-will/",
-    "plain": "Profits for cloud computing and artificial intelligence are not seeing any signs of slowing down or dropping yet.",
-    "source": "Motley Fool",
-    "summary": "If AI cloud computing profits are going to be crimped by competition and cooling demand, we\u2019re not seeing any evidence of it yet.",
-    "tag": "good",
-    "title": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
-    "why": "Strong cloud profits support Microsoft's main business growth."
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/orcl/articles/639813/oracle-stock-halved-yet-buying-now-may-be-early/2026-12-29",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Oracle stock has lost more than half its value since its early June high, and it now costs about what the S&P 500 does on earnings. That looks like a chance to buy a company whose sales grew by more than a third in the quarter that ended in November. But Oracle hasn't turned that growth into cash yet, and whether buying now is too early depends on when it does.",
+    "tag": "neutral",
+    "title": "Oracle Stock Halved, Yet Buying Now May Be Early",
+    "why": ""
    }
   ],
-  "overview": "Microsoft leaders are warning that the massive spending and high hopes for artificial intelligence might need a reality check."
+  "overview": "Microsoft and MIT research shows that artificial intelligence is reducing job opportunities and wage growth for new college graduates."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 1.057,
   "city": "Redmond",
   "country": "United States",
   "employees": 223000.0,
-  "forward_pe": 19.140402,
+  "forward_pe": 19.062391,
   "high_52w": 559.15,
   "industry": "Software - Infrastructure",
   "long_name": "Microsoft Corporation",
   "low_52w": 349.2,
-  "market_cap": 3443749289984.0,
-  "pe": 24.203028,
+  "market_cap": 3429713575936.0,
+  "pe": 24.104383,
   "profit_margin": 0.41169998,
   "quote_type": "EQUITY",
   "revenue": 346444988416.0,

@@ -83,147 +83,146 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers are large companies, governments, financial institutions, and individuals.",
-  "date": "2026-11-30",
-  "makes_money": "It makes money by charging fees for advice, earning interest on loans, and managing money for clients.",
-  "one_liner": "Goldman Sachs is a big money company that helps businesses, governments, and wealthy people manage their finances.",
+  "customers": "Its customers are corporations, governments, financial institutions, and individuals around the world.",
+  "date": "2026-12-30",
+  "makes_money": "It makes money by charging fees for advice, earning interest on loans, and making profits from trading financial products.",
+  "one_liner": "Goldman Sachs is a big financial company that helps businesses, governments, and wealthy people manage money.",
   "sells": [
-   "Financial advice",
+   "Financial advisory services",
    "Investment management",
-   "Loans and credit",
-   "Credit cards"
+   "Loans and credit cards",
+   "Trading and market services"
   ],
   "things_to_know": [
-   "It operates globally across the Americas, Europe, the Middle East, Africa, and Asia.",
-   "It was founded in 1869 and is based in New York.",
-   "It employs around 47,500 people."
+   "It operates in three main areas called Global Banking and Markets, Asset and Wealth Management, and Platform Solutions.",
+   "It was founded in 1869 and is based in New York City."
   ],
-  "what_it_does": "Goldman Sachs helps companies buy and sell other businesses, handles investments, and offers financial advice. It also provides everyday money services like credit cards and bank deposits."
+  "what_it_does": "The company helps big organizations buy and sell other companies, raise money, and trade financial items. It also helps rich clients grow their wealth and offers credit cards and banking tools."
  },
  "news": [
   {
    "date": "2026-12-29",
-   "link": "https://www.thestreet.com/investing/goldman-sachs-offers-clear-advice-to-gold-investors-for-2027",
+   "link": "https://www.fool.com/investing/2026/12/29/why-brink-s-stock-topped-the-market-on-tuesday/",
+   "source": "Motley Fool",
+   "summary": "An analyst at a prominent white-shoe investment bank substantially raised his price target.",
+   "title": "Why Brink's Stock Topped the Market on Tuesday"
+  },
+  {
+   "date": "2026-12-29",
+   "link": "https://www.thestreet.com/investing/goldman-sachs-ceo-delivers-a-blunt-warning-behind-closed-doors",
    "source": "TheStreet",
-   "summary": "Goldman Sachs has been rethinking gold, and 2027 is where it gets interesting.",
-   "title": "Goldman Sachs offers clear advice to gold investors for 2027"
+   "summary": "David Solomon\u2019s private dinner with Wall Street executives exposed a growing problem for an industry entrusted with billions of dollars in American retirement savings.",
+   "title": "Goldman Sachs CEO delivers a blunt warning behind closed doors"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/article/goldman-sachs-sees-ai-spending-hitting-14-trillion-in-2027-data-center-backlash-or-not-163803029.html",
-   "source": "Yahoo Finance",
-   "summary": "Goldman Sachs pushes back hard on the blue wave data center narrative.",
-   "title": "Goldman Sachs sees AI spending hitting $1.4 trillion in 2027, data center backlash or not"
+   "date": "2026-12-29",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/corpgov-review-250-executives-investors-205556427.html",
+   "source": "CorpGov.com",
+   "summary": "CorpGov is pleased to share a sample of our very best in 2026, when we interviewed more than 250 executives, investors and advisors across 8 U.S. cities. Our main events in Palm Beach, LA and Princeton gathered 97 speakers, while we talked with a combined 90 executives at ICR 2026, RSA Conference in San Francisco, [\u2026]",
+   "title": "CorpGov Year in Review: 250 Executives, Investors and Top Advisors on Camera Across 8 Cities"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/video/goldman-sachs-expects-another-500b-jump-in-ai-investment-in-2027-151657827.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi discusses Goldman Sachs's expectation that AI investment will rise another $500 billion in 2027, to an annualized $1.4 trillion by year-end, despite growing political backlash against data centers.",
-   "title": "Goldman Sachs expects another $500B jump in AI investment in 2027"
+   "date": "2026-12-29",
+   "link": "https://www.thestreet.com/fed/goldman-sachs-fed-interest-rate-curveball-2027",
+   "source": "TheStreet",
+   "summary": "One cooling trend could change the Fed path.",
+   "title": "Goldman Sachs throws a Fed interest-rate curveball for 2027"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://www.barchart.com/story/news/9457386/goldman-s-63-billion-stock-buying-forecast-has-a-catch",
-   "source": "Barchart",
-   "summary": "Wall Street\u2019s $63 billion buying forecast has nearly halved, raising questions about whether the stock market rally can survive without institutional support.",
-   "title": "Goldman's $63 Billion Stock-Buying Forecast Has a Catch"
+   "date": "2026-12-29",
+   "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
+   "source": "Kiplinger",
+   "summary": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
+   "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?"
   },
   {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-alternatives-controlling-stake-153018077.html",
-   "source": "MT Newswires",
-   "summary": "Updates with Goldman Sachs' response and additional details throughout the story and headline.)",
-   "title": "Update: Goldman Sachs Alternatives to Take Controlling Stake in Korean Navigation Service"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://247wallst.com/investing/etf/2026/12/28/these-2-etfs-offer-very-different-ways-to-play-nvidia-in-2027/",
-   "source": "24/7 Wall St.",
-   "summary": "One fund doubles Nvidia's daily swings. The other pays weekly cash but caps the upside. For anyone near retirement, one of these paths hides a trapdoor, and last year's results showed which one hit harder than the math suggests.",
-   "title": "These 2 ETFs Offer Very Different Ways to Play Nvidia in 2027"
+   "date": "2026-12-29",
+   "link": "https://www.trefis.com/stock/gs/articles/639937/goldman-sachs-stock-s-worst-fall-left-106-000-of-500-000/2026-12-29",
+   "source": "Trefis",
+   "summary": "Many people close to living on their savings hold a big part of it in Goldman Sachs, often stock bought years ago or earned at work. Many see Goldman as the bank that comes through anything. So its drop of about 29% since its July high can look like a dip to sit through. But in the 2008 financial crisis the stock lost about 79% of its value and took nine years to get back. Goldman can be a good stock and still be the wrong place for money you need in the next few years.",
+   "title": "Goldman Sachs Stock's Worst Fall Left $106,000 Of $500,000"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "e88587a8a355",
+  "by": "gemini",
+  "digest": "63e0cc398a72",
   "items": [
    {
     "date": "2026-12-29",
-    "link": "https://www.thestreet.com/investing/goldman-sachs-offers-clear-advice-to-gold-investors-for-2027",
-    "plain": "",
+    "link": "https://www.fool.com/investing/2026/12/29/why-brink-s-stock-topped-the-market-on-tuesday/",
+    "plain": "An analyst at a major investment bank significantly raised a price target for Brink's stock.",
+    "source": "Motley Fool",
+    "summary": "An analyst at a prominent white-shoe investment bank substantially raised his price target.",
+    "tag": "neutral",
+    "title": "Why Brink's Stock Topped the Market on Tuesday",
+    "why": "Analyst updates for another company do not impact Goldman's core business."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://www.thestreet.com/investing/goldman-sachs-ceo-delivers-a-blunt-warning-behind-closed-doors",
+    "plain": "Goldman Sachs CEO David Solomon gave a blunt warning about American retirement savings at a private dinner.",
     "source": "TheStreet",
-    "summary": "Goldman Sachs has been rethinking gold, and 2027 is where it gets interesting.",
+    "summary": "David Solomon\u2019s private dinner with Wall Street executives exposed a growing problem for an industry entrusted with billions of dollars in American retirement savings.",
+    "tag": "mixed",
+    "title": "Goldman Sachs CEO delivers a blunt warning behind closed doors",
+    "why": "Highlighting industry problems can damage trust in financial institutions."
+   },
+   {
+    "date": "2026-12-29",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/corpgov-review-250-executives-investors-205556427.html",
+    "plain": "A media company shared a review of interviews with executives, investors, and advisors across eight cities during 2026.",
+    "source": "CorpGov.com",
+    "summary": "CorpGov is pleased to share a sample of our very best in 2026, when we interviewed more than 250 executives, investors and advisors across 8 U.S. cities. Our main events in Palm Beach, LA and Princeton gathered 97 speakers, while we talked with a combined 90 executives at ICR 2026, RSA Conference in San Francisco, [\u2026]",
     "tag": "neutral",
-    "title": "Goldman Sachs offers clear advice to gold investors for 2027",
-    "why": ""
+    "title": "CorpGov Year in Review: 250 Executives, Investors and Top Advisors on Camera Across 8 Cities",
+    "why": "This is a general media review with no direct impact on Goldman."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/article/goldman-sachs-sees-ai-spending-hitting-14-trillion-in-2027-data-center-backlash-or-not-163803029.html",
-    "plain": "",
-    "source": "Yahoo Finance",
-    "summary": "Goldman Sachs pushes back hard on the blue wave data center narrative.",
+    "date": "2026-12-29",
+    "link": "https://www.thestreet.com/fed/goldman-sachs-fed-interest-rate-curveball-2027",
+    "plain": "Goldman Sachs shared a prediction about how a cooling economic trend might change the Federal Reserve interest rate path for 2027.",
+    "source": "TheStreet",
+    "summary": "One cooling trend could change the Fed path.",
     "tag": "neutral",
-    "title": "Goldman Sachs sees AI spending hitting $1.4 trillion in 2027, data center backlash or not",
-    "why": ""
+    "title": "Goldman Sachs throws a Fed interest-rate curveball for 2027",
+    "why": "Economic forecasts do not directly change business revenue."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/video/goldman-sachs-expects-another-500b-jump-in-ai-investment-in-2027-151657827.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi discusses Goldman Sachs's expectation that AI investment will rise another $500 billion in 2027, to an annualized $1.4 trillion by year-end, despite growing political backlash against data centers.",
-    "tag": "good",
-    "title": "Goldman Sachs expects another $500B jump in AI investment in 2027",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.barchart.com/story/news/9457386/goldman-s-63-billion-stock-buying-forecast-has-a-catch",
-    "plain": "",
-    "source": "Barchart",
-    "summary": "Wall Street\u2019s $63 billion buying forecast has nearly halved, raising questions about whether the stock market rally can survive without institutional support.",
-    "tag": "good",
-    "title": "Goldman's $63 Billion Stock-Buying Forecast Has a Catch",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-alternatives-controlling-stake-153018077.html",
-    "plain": "",
-    "source": "MT Newswires",
-    "summary": "Updates with Goldman Sachs' response and additional details throughout the story and headline.)",
+    "date": "2026-12-29",
+    "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
+    "plain": "A financial publication ranked Dow Jones stocks with buy, sell, or hold ratings, featuring companies like Amazon and Microsoft.",
+    "source": "Kiplinger",
+    "summary": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
     "tag": "neutral",
-    "title": "Update: Goldman Sachs Alternatives to Take Controlling Stake in Korean Navigation Service",
-    "why": ""
+    "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
+    "why": "General stock rankings do not affect Goldman's business operations."
    },
    {
-    "date": "2026-12-28",
-    "link": "https://247wallst.com/investing/etf/2026/12/28/these-2-etfs-offer-very-different-ways-to-play-nvidia-in-2027/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "One fund doubles Nvidia's daily swings. The other pays weekly cash but caps the upside. For anyone near retirement, one of these paths hides a trapdoor, and last year's results showed which one hit harder than the math suggests.",
+    "date": "2026-12-29",
+    "link": "https://www.trefis.com/stock/gs/articles/639937/goldman-sachs-stock-s-worst-fall-left-106-000-of-500-000/2026-12-29",
+    "plain": "Goldman Sachs stock fell about 29 percent since July, comparing to a much larger 79 percent drop during the 2008 financial crisis.",
+    "source": "Trefis",
+    "summary": "Many people close to living on their savings hold a big part of it in Goldman Sachs, often stock bought years ago or earned at work. Many see Goldman as the bank that comes through anything. So its drop of about 29% since its July high can look like a dip to sit through. But in the 2008 financial crisis the stock lost about 79% of its value and took nine years to get back. Goldman can be a good stock and still be the wrong place for money you need in the next few years.",
     "tag": "neutral",
-    "title": "These 2 ETFs Offer Very Different Ways to Play Nvidia in 2027",
-    "why": ""
+    "title": "Goldman Sachs Stock's Worst Fall Left $106,000 Of $500,000",
+    "why": "Stock price movements reflect market sentiment rather than direct business operations."
    }
   ],
-  "overview": null
+  "overview": "Recent news covers Goldman Sachs analysts raising price targets, warning about retirement savings issues, predicting interest rate paths, and reviewing historical stock price drops."
  },
- "news_fetched": "2026-12-29",
+ "news_fetched": "2026-12-30",
  "profile": {
   "beta": 1.285,
   "city": "New York",
   "country": "United States",
   "employees": 47500.0,
-  "forward_pe": 11.03176,
+  "forward_pe": 10.981148,
   "high_52w": 1153.99,
   "industry": "Capital Markets",
   "long_name": "The Goldman Sachs Group, Inc.",
   "low_52w": 770.09,
-  "market_cap": 235757780992.0,
-  "pe": 11.752264,
+  "market_cap": 234676158464.0,
+  "pe": 11.698346,
   "profit_margin": 0.31208,
   "quote_type": "EQUITY",
   "revenue": 71036002304.0,
