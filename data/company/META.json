@@ -70,128 +70,128 @@
  },
  "news": [
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html",
+   "date": "2026-12-31",
+   "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
+   "source": "TheStreet",
+   "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
+   "title": "Why AI hardware wins or loses before customers ever use it"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://finance.yahoo.com/technology/ai/articles/americans-spending-billions-ai-subscriptions-013004631.html",
+   "source": "Benzinga",
+   "summary": "Quick Read Americans are spending more on AI subscriptions, with about 15.3% of U.S. consumers paying out of pocket for AI services and subscribers maintaining an average of 1.5 plans, according to PYMNTS Intelligence. Global consumer AI spending reached an...",
+   "title": "Americans Are Spending Billions on AI Subscriptions \u2014 But Most Still Aren't Paying for ChatGPT, Gemini or Claude"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.tikr.com/blog/aggressive-hold-ai-labs-liable-for-the-rules-they-are-already-breaking-demands-bill-gurley-anthropic-is-first-up?ref=yahoofinance&tlnk=yf-261230-fpcxx9gx",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAnthropic (ANT) announced it was removing a device-data collection test from Claude Desktop following user backlash. The test ran on fewer than 10% of individual Claude Desktop accounts.",
+   "title": "Aggressive: Hold AI Labs Liable \u201cfor the Rules They Are Already Breaking,\u201d Demands Bill Gurley. Anthropic Is First Up"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/technology/article/alexandr-wang-apologizes-for-dumb-and-wrong-comments-for-meta-investors-his-ai-results-speak-louder-152118997.html",
    "source": "Yahoo Finance",
-   "summary": "A lot of market risk is still being tied up in one area.",
-   "title": "The AI trade has swallowed the stock market. Investors are barely noticing \u2014 yet."
+   "summary": "Meta's Alexandr Wang is in the hot seat again.",
+   "title": "Alexandr Wang apologizes for 'dumb and wrong' comments. For Meta investors, his AI results speak louder."
   },
   {
-   "date": "2026-12-29",
-   "link": "https://www.cryptoprowl.com/releases/polygon-tops-1-trillion-in-stablecoin-transfers-in-record-2026-8564",
-   "source": "CryptoProwl",
-   "summary": "Polygon, the blockchain network behind the POL (CRYPTO: $POL) token, moved more than $1 trillion in stablecoins in ...",
-   "title": "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/video/wall-streets-year-end-momentum-loss-cyber-risks-afoot-metas-ai-chief-in-hot-water-150510316.html",
    "source": "Yahoo Finance Video",
-   "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
-   "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?"
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi details why Wyoming has declared a state of emergency and mobilized the National Guard following a cyberattack that crippled state systems. Plus, Meta (META) Chief AI officer Alexandr Wang has found himself in hot water this week after audio of remarks from a private retreat was leaked to The New York Times, in which the executive used offensive language belittling human intelligence in favor of AI's capabilities.",
+   "title": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-registers-bigger-214504524.html",
-   "source": "Zacks",
-   "summary": "In the latest trading session, Meta Platforms (META) closed at $720.93, marking a -1.12% move from the previous day.",
-   "title": "Meta Platforms (META) Registers a Bigger Fall Than the Market: Important Facts to Note"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
-   "source": "GuruFocus.com",
-   "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
-   "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- NVIDIA Corporation (NASDAQ:NVDA) is confronting a notable shift in its competitive landscape as major cloud and artificial intelligence customers increasingly weigh rival processors following a month of executive upheaval and political scrutiny in Washington. According to a Reuters report citing interviews with a dozen industry executives and political strategists, buyers who previously hesitated to explore alternatives out of fear of jeopardizing their chip allocations are now",
-   "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters"
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/video/metas-wang-apologizes-for-remarks-on-ai-wyoming-declares-state-of-emergency-over-cyberattacks-144101864.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to unpack META (META) Chief AI Officer Alexandr Wang's remarks and discuss the broader economic implications of artificial intelligence. Plus, Wyoming Governor Mark Gordon (R) declared a state of emergency on Monday after a series of cyberattacks targeted state websites, leading to the deployment of the National Guard.",
+   "title": "Meta's Wang apologizes for remarks on AI, Wyoming declares state of emergency over cyberattacks"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "f05c634b6e3a",
+  "by": "rules",
+  "digest": "61f000d85317",
   "items": [
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html",
+    "date": "2026-12-31",
+    "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
+    "tag": "good",
+    "title": "Why AI hardware wins or loses before customers ever use it",
+    "why": ""
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://finance.yahoo.com/technology/ai/articles/americans-spending-billions-ai-subscriptions-013004631.html",
+    "plain": "",
+    "source": "Benzinga",
+    "summary": "Quick Read Americans are spending more on AI subscriptions, with about 15.3% of U.S. consumers paying out of pocket for AI services and subscribers maintaining an average of 1.5 plans, according to PYMNTS Intelligence. Global consumer AI spending reached an...",
+    "tag": "neutral",
+    "title": "Americans Are Spending Billions on AI Subscriptions \u2014 But Most Still Aren't Paying for ChatGPT, Gemini or Claude",
+    "why": ""
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.tikr.com/blog/aggressive-hold-ai-labs-liable-for-the-rules-they-are-already-breaking-demands-bill-gurley-anthropic-is-first-up?ref=yahoofinance&tlnk=yf-261230-fpcxx9gx",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAnthropic (ANT) announced it was removing a device-data collection test from Claude Desktop following user backlash. The test ran on fewer than 10% of individual Claude Desktop accounts.",
+    "tag": "neutral",
+    "title": "Aggressive: Hold AI Labs Liable \u201cfor the Rules They Are Already Breaking,\u201d Demands Bill Gurley. Anthropic Is First Up",
+    "why": ""
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/technology/article/alexandr-wang-apologizes-for-dumb-and-wrong-comments-for-meta-investors-his-ai-results-speak-louder-152118997.html",
     "plain": "",
     "source": "Yahoo Finance",
-    "summary": "A lot of market risk is still being tied up in one area.",
+    "summary": "Meta's Alexandr Wang is in the hot seat again.",
     "tag": "neutral",
-    "title": "The AI trade has swallowed the stock market. Investors are barely noticing \u2014 yet.",
+    "title": "Alexandr Wang apologizes for 'dumb and wrong' comments. For Meta investors, his AI results speak louder.",
     "why": ""
    },
    {
-    "date": "2026-12-29",
-    "link": "https://www.cryptoprowl.com/releases/polygon-tops-1-trillion-in-stablecoin-transfers-in-record-2026-8564",
-    "plain": "",
-    "source": "CryptoProwl",
-    "summary": "Polygon, the blockchain network behind the POL (CRYPTO: $POL) token, moved more than $1 trillion in stablecoins in ...",
-    "tag": "good",
-    "title": "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026",
-    "why": ""
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/video/wall-streets-year-end-momentum-loss-cyber-risks-afoot-metas-ai-chief-in-hot-water-150510316.html",
     "plain": "",
     "source": "Yahoo Finance Video",
-    "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
-    "tag": "neutral",
-    "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi details why Wyoming has declared a state of emergency and mobilized the National Guard following a cyberattack that crippled state systems. Plus, Meta (META) Chief AI officer Alexandr Wang has found himself in hot water this week after audio of remarks from a private retreat was leaked to The New York Times, in which the executive used offensive language belittling human intelligence in favor of AI's capabilities.",
+    "tag": "bad",
+    "title": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water",
     "why": ""
    },
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-registers-bigger-214504524.html",
-    "plain": "Meta shares dropped by just over one percent in the latest trading session.",
-    "source": "Zacks",
-    "summary": "In the latest trading session, Meta Platforms (META) closed at $720.93, marking a -1.12% move from the previous day.",
-    "tag": "neutral",
-    "title": "Meta Platforms (META) Registers a Bigger Fall Than the Market: Important Facts to Note",
-    "why": "Daily stock price changes do not reflect underlying business operations."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/video/metas-wang-apologizes-for-remarks-on-ai-wyoming-declares-state-of-emergency-over-cyberattacks-144101864.html",
     "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to unpack META (META) Chief AI Officer Alexandr Wang's remarks and discuss the broader economic implications of artificial intelligence. Plus, Wyoming Governor Mark Gordon (R) declared a state of emergency on Monday after a series of cyberattacks targeted state websites, leading to the deployment of the National Guard.",
     "tag": "neutral",
-    "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
-    "why": ""
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
-    "plain": "",
-    "source": "Investing.com",
-    "summary": "Investing.com -- NVIDIA Corporation (NASDAQ:NVDA) is confronting a notable shift in its competitive landscape as major cloud and artificial intelligence customers increasingly weigh rival processors following a month of executive upheaval and political scrutiny in Washington. According to a Reuters report citing interviews with a dozen industry executives and political strategists, buyers who previously hesitated to explore alternatives out of fear of jeopardizing their chip allocations are now",
-    "tag": "neutral",
-    "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+    "title": "Meta's Wang apologizes for remarks on AI, Wyoming declares state of emergency over cyberattacks",
     "why": ""
    }
   ],
-  "overview": "Recent news about Meta Platforms shows its stock price moving down slightly in the latest trading session."
+  "overview": null
  },
- "news_fetched": "2026-12-30",
+ "news_fetched": "2026-12-31",
  "profile": {
   "beta": 1.258,
   "city": "Menlo Park",
   "country": "United States",
   "employees": 66775.0,
-  "forward_pe": 20.307188,
+  "forward_pe": 19.832462,
   "high_52w": 779.82,
   "industry": "Internet Content & Information",
   "long_name": "Meta Platforms, Inc.",
   "low_52w": 520.26,
-  "market_cap": 1845785001984.0,
-  "pe": 24.63562,
+  "market_cap": 1802635706368.0,
+  "pe": 24.059708,
   "profit_margin": 0.31145,
   "quote_type": "EQUITY",
   "revenue": 241605001216.0,

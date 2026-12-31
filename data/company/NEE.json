@@ -101,6 +101,20 @@
  },
  "news": [
   {
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/billionaires-quietly-loaded-5-stocks-204205872.html",
+   "source": "Insider Monkey",
+   "summary": "On the surface, the third quarter of 2026 painted a perfect picture of the market. The stocks saw near-record highs, and the spending on AI was still growing. Then the buzz started to go down. Memory and chip stocks witnessed a sell-off that soon spread into technology and beyond. The Federal Reserve\u2019s rate hike further [\u2026]",
+   "title": "Billionaires Quietly Loaded Up on These 5 Stocks Before the Sell-Off"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://247wallst.com/investing/2026/12/30/3-utility-dividend-stocks-to-buy-in-january-including-one-yielding-nearly-4/",
+   "source": "24/7 Wall St.",
+   "summary": "Data centers are turning sleepy utilities into income plays, but one pick carries a dividend cut in its past and a pending merger that leaves regulators holding the cards. Which of three power providers deserves a retiree's money?",
+   "title": "3 Utility Dividend Stocks to Buy in January Including One Yielding Nearly 4%"
+  },
+  {
    "date": "2026-12-29",
    "link": "https://www.trefis.com/stock/d/articles/639089/dominion-energy-stock-is-now-a-growth-bet/2026-12-29",
    "source": "Trefis",
@@ -127,102 +141,88 @@
    "source": "TIKR",
    "summary": "Key TakeawaysDominion Energy yields 4. 0% on a dividend that has held at $2.",
    "title": "Devon Energy vs. Dominion: Which Dividend Stock Pays You More in 10 Years?"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.fool.com/investing/2026/12/28/3-dividend-stocks-retirees-can-count-on-in-any-market/",
-   "source": "Motley Fool",
-   "summary": "If you are looking for reliable dividend stocks, Coca-Cola, Colgate-Palmolive, and NextEra Energy could be good picks.",
-   "title": "3 Dividend Stocks Retirees Can Count On in Any Market"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://www.tikr.com/blog/musk-china-is-making-a-lot-of-smart-moves-on-solar-teslas-100gw-factory-has-to-catch-up?ref=yahoofinance&tlnk=yf-261228-xvx9gx3m",
-   "source": "TIKR",
-   "summary": "Key TakeawaysElon Musk posted that most of China\u2019s energy growth in 2026 came from solar and coal fell below half of its power, adding that China \u201cis making a lot of smart moves. \u201dTesla\u2019s answer, a $10 billion Texas plant built for 100GW of solar a year, isn\u2019t expected to start commercial operations until early 2029.",
-   "title": "Musk: \u201cChina Is Making a Lot of Smart Moves\u201d on Solar. Tesla\u2019s 100GW Factory Has to Catch Up"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "f1fd8b435aa4",
+  "by": "gemini",
+  "digest": "ef139ad9d132",
   "items": [
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/billionaires-quietly-loaded-5-stocks-204205872.html",
+    "plain": "A market sell-off started in tech and chip stocks, while the Federal Reserve raised interest rates.",
+    "source": "Insider Monkey",
+    "summary": "On the surface, the third quarter of 2026 painted a perfect picture of the market. The stocks saw near-record highs, and the spending on AI was still growing. Then the buzz started to go down. Memory and chip stocks witnessed a sell-off that soon spread into technology and beyond. The Federal Reserve\u2019s rate hike further [\u2026]",
+    "tag": "neutral",
+    "title": "Billionaires Quietly Loaded Up on These 5 Stocks Before the Sell-Off",
+    "why": "It discusses general market trends without mentioning the company directly."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://247wallst.com/investing/2026/12/30/3-utility-dividend-stocks-to-buy-in-january-including-one-yielding-nearly-4/",
+    "plain": "Data centers are turning slow power companies into popular choices for regular cash payouts to investors.",
+    "source": "24/7 Wall St.",
+    "summary": "Data centers are turning sleepy utilities into income plays, but one pick carries a dividend cut in its past and a pending merger that leaves regulators holding the cards. Which of three power providers deserves a retiree's money?",
+    "tag": "neutral",
+    "title": "3 Utility Dividend Stocks to Buy in January Including One Yielding Nearly 4%",
+    "why": "It describes industry changes in power demand."
+   },
    {
     "date": "2026-12-29",
     "link": "https://www.trefis.com/stock/d/articles/639089/dominion-energy-stock-is-now-a-growth-bet/2026-12-29",
-    "plain": "",
+    "plain": "Dominion Energy saw its revenue grow about 22 percent over twelve months.",
     "source": "Trefis",
     "summary": "Dominion Energy is the kind of stock you own for a steady payout from a power company, not for fast growth. Yet its revenue grew about 22% over the twelve months to September 2026. We think that new pace, which Dominion has kept up for only one year, is where nearly all of the stock's upside from here would come from.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Dominion Energy Stock Is Now A Growth Bet",
-    "why": ""
+    "why": "It reports on a different energy company's revenue growth."
    },
    {
     "date": "2026-12-29",
     "link": "https://www.tikr.com/blog/trumps-permitting-law-cuts-upstream-oil-producers-value-7-1-economists-find-so-where-does-that-leave-exxon?ref=yahoofinance&tlnk=yf-261229-886fqrf5",
-    "plain": "",
+    "plain": "A new law reduces oil producers' value while renewable power generators gain value.",
     "source": "TIKR",
     "summary": "Key TakeawaysA new study of 521 energy companies finds the permitting law Trump is touting cuts upstream oil producers\u2019 value by 7. 1%, while renewable power generators gain 4.",
-    "tag": "mixed",
+    "tag": "good",
     "title": "Trump\u2019s Permitting Law Cuts Upstream Oil Producers\u2019 Value 7.1%, Economists Find. So Where Does That Leave Exxon?",
-    "why": ""
+    "why": "Renewable power generators gain value under the new law."
    },
    {
     "date": "2026-12-29",
     "link": "https://www.trefis.com/stock/gev/articles/639695/ge-vernova-stock-s-high-cash-yield-depends-on-orders/2026-12-29",
-    "plain": "",
+    "plain": "GE Vernova's cash flow is high because customers are paying early to lock in equipment orders.",
     "source": "Trefis",
     "summary": "GE Vernova's free cash flow over the twelve months to September equaled 7.9% of its market value at Monday's close, against 4.2% for the median S&P 500 company. A yield that high usually means a business on sale or one the market expects to shrink. GE Vernova is growing, but its cash has run far ahead of its profit as customers pay to lock in equipment, so the yield is only as solid as the orders behind it.",
     "tag": "neutral",
     "title": "GE Vernova Stock's High Cash Yield Depends On Orders",
-    "why": ""
+    "why": "It discusses cash flow for an equipment maker, not the company."
    },
    {
     "date": "2026-12-29",
     "link": "https://www.tikr.com/blog/devon-energy-vs-dominion-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261229-8jm2v598",
-    "plain": "",
+    "plain": "Dominion Energy pays a steady dividend yield of four percent.",
     "source": "TIKR",
     "summary": "Key TakeawaysDominion Energy yields 4. 0% on a dividend that has held at $2.",
     "tag": "neutral",
     "title": "Devon Energy vs. Dominion: Which Dividend Stock Pays You More in 10 Years?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.fool.com/investing/2026/12/28/3-dividend-stocks-retirees-can-count-on-in-any-market/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "If you are looking for reliable dividend stocks, Coca-Cola, Colgate-Palmolive, and NextEra Energy could be good picks.",
-    "tag": "neutral",
-    "title": "3 Dividend Stocks Retirees Can Count On in Any Market",
-    "why": ""
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://www.tikr.com/blog/musk-china-is-making-a-lot-of-smart-moves-on-solar-teslas-100gw-factory-has-to-catch-up?ref=yahoofinance&tlnk=yf-261228-xvx9gx3m",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysElon Musk posted that most of China\u2019s energy growth in 2026 came from solar and coal fell below half of its power, adding that China \u201cis making a lot of smart moves. \u201dTesla\u2019s answer, a $10 billion Texas plant built for 100GW of solar a year, isn\u2019t expected to start commercial operations until early 2029.",
-    "tag": "good",
-    "title": "Musk: \u201cChina Is Making a Lot of Smart Moves\u201d on Solar. Tesla\u2019s 100GW Factory Has to Catch Up",
-    "why": ""
+    "why": "It details another power company's dividend payout."
    }
   ],
-  "overview": null
+  "overview": "Recent news covers broader market sell-offs, utility companies gaining attention from data centers, and new permitting laws impacting energy producers and renewable power generators differently."
  },
- "news_fetched": "2026-12-30",
+ "news_fetched": "2026-12-31",
  "profile": {
   "beta": 0.588,
   "city": "Juno Beach",
   "country": "United States",
   "employees": 17400.0,
-  "forward_pe": 19.257969,
+  "forward_pe": 19.022251,
   "high_52w": 98.75,
   "industry": "Utilities - Regulated Electric",
   "long_name": "NextEra Energy, Inc.",
   "low_52w": 74.41,
-  "market_cap": 176488316928.0,
-  "pe": 15.162162,
+  "market_cap": 174328086528.0,
+  "pe": 14.976577,
   "profit_margin": 0.40370998,
   "quote_type": "EQUITY",
   "revenue": 28824999936.0,

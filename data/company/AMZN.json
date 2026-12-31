@@ -21,128 +21,128 @@
  },
  "news": [
   {
-   "date": "2026-12-30",
-   "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
-   "source": "Stocktwits",
-   "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
-   "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi"
+   "date": "2026-12-31",
+   "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
+   "source": "TheStreet",
+   "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
+   "title": "Why AI hardware wins or loses before customers ever use it"
   },
   {
    "date": "2026-12-30",
-   "link": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK",
-   "source": "Stocktwits",
-   "summary": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan. 7, amid strong AI demand.",
-   "title": "AWS Raises Nvidia B200 Rental Rates By 10% \u2014 What's Driving The Hikes"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html",
-   "source": "Benzinga",
-   "summary": "Quick Read Sen. Elizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were in effect. Amazon reportedly received approximately $640 million in...",
-   "title": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: \u2018Big Corporations Are Scamming You\u2019"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.fool.com/investing/2026/12/29/one-ai-stock-to-buy-in-2027-and-hold-for-five-years/",
+   "link": "https://www.fool.com/investing/2026/12/30/3-great-companies-on-my-watch-list-for-2027-and-the-stock-price-i-d-want-for-each/",
    "source": "Motley Fool",
-   "summary": "This tech giant is well-positioned to leverage the AI race to reach greater heights.",
-   "title": "One AI Stock to Buy in 2027 and Hold for Five Years"
+   "summary": "One of these stocks could fall more than 20% and still command a premium valuation.",
+   "title": "3 Great Companies on My Watch List for 2027, and the Stock Price I'd Want for Each"
   },
   {
    "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-stock-looks-reasonable-001208735.html",
-   "source": "Simply Wall St.",
-   "summary": "Vistra has delivered a very large 5 year share price gain, yet the recent pullback and fresh nuclear partnerships leave a simple question hanging over the stock. Are investors now paying a price that its current and expected earnings can reasonably carry. Over the past 5 years the stock has risen about 7x, which puts a lot of weight on whether the underlying profit stream can support that kind of re rating. The new nuclear power agreements with Amazon, including the long term power purchase...",
-   "title": "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals"
+   "link": "https://www.tikr.com/blog/goldman-sees-amazons-ai-business-at-about-137-billion-in-2028-more-than-all-of-aws-in-2025?ref=yahoofinance&tlnk=yf-261230-4mrrmq65",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAmazon (AMZN) could generate $136. 9 billion in AWS AI revenue in 2028, according to Goldman Sachs, 6.",
+   "title": "Goldman Sees Amazon\u2019s AI Business at About $137 Billion in 2028, More Than All of AWS in 2025"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html",
-   "source": "Yahoo Finance",
-   "summary": "A lot of market risk is still being tied up in one area.",
-   "title": "The AI trade has swallowed the stock market. Investors are barely noticing \u2014 yet."
+   "date": "2026-12-30",
+   "link": "https://www.trefis.com/stock/spy/articles/639884/the-s-p-500-is-ending-2026-5-below-its-record-should-you-sell-before-2027/2026-12-30",
+   "source": "Trefis",
+   "summary": "You may be wondering whether to sell some stocks before the new year. The S&P 500, an index of 500 large US companies, is not ending 2026 at a high. On December 29, it was 5.4% below its October 6, 2026 record.",
+   "title": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://www.trefis.com/stock/nflx/articles/640151/netflix-stock-fell-a-third-its-business-did-not/2026-12-30",
+   "source": "Trefis",
+   "summary": "You might think of Netflix as a streaming business whose fast-growth years are behind it. The shares lost about a third of their value over the past year, the worst result among the five companies in Netflix's peer group. Yet Netflix keeps more of its sales as operating profit than any of the others except Apple, and its shares are the second cheapest of the five on earnings. We think the price treats a slowdown as a decline that Netflix's results don't show.",
+   "title": "Netflix Stock Fell A Third, Its Business Did Not"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://www.trefis.com/stock/wmt/articles/640272/is-walmart-stock-really-that-expensive/2026-12-30",
+   "source": "Trefis",
+   "summary": "At Tuesday's close, Walmart shares cost about 46 times the company's adjusted profit over the past twelve months, counting net income before unusual items. That is a high price for one year of a retailer's profit, but the price looks different once you set it against the profit expected this fiscal year and next. So is Walmart stock really as expensive as it looks.",
+   "title": "Is Walmart Stock Really That Expensive?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "a3079f8633b2",
+  "digest": "c0bfbe22f56e",
   "items": [
    {
-    "date": "2026-12-30",
-    "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
-    "plain": "An investor named Chris Camillo favors Amazon over Tesla, though he still watches Tesla products closely.",
-    "source": "Stocktwits",
-    "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
-    "tag": "neutral",
-    "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi",
-    "why": "It is an investor opinion, not a direct business change."
+    "date": "2026-12-31",
+    "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
+    "plain": "Big tech companies are spending billions on artificial intelligence gear while facing difficult quality control challenges.",
+    "source": "TheStreet",
+    "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
+    "tag": "mixed",
+    "title": "Why AI hardware wins or loses before customers ever use it",
+    "why": "High costs create challenges alongside major technology investments."
    },
    {
     "date": "2026-12-30",
-    "link": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK",
-    "plain": "Amazon's cloud computer division is increasing the rental cost for powerful artificial intelligence chips due to high customer demand.",
-    "source": "Stocktwits",
-    "summary": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan. 7, amid strong AI demand.",
-    "tag": "good",
-    "title": "AWS Raises Nvidia B200 Rental Rates By 10% \u2014 What's Driving The Hikes",
-    "why": "Higher rental prices can bring in more revenue."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html",
-    "plain": "Senator Elizabeth Warren criticized Amazon for keeping tariff refunds instead of giving the savings back to shoppers.",
-    "source": "Benzinga",
-    "summary": "Quick Read Sen. Elizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were in effect. Amazon reportedly received approximately $640 million in...",
-    "tag": "bad",
-    "title": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: \u2018Big Corporations Are Scamming You\u2019",
-    "why": "Public criticism and potential loss of consumer trust."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.fool.com/investing/2026/12/29/one-ai-stock-to-buy-in-2027-and-hold-for-five-years/",
-    "plain": "An article discusses a major technology company well-positioned to use artificial intelligence for growth.",
+    "link": "https://www.fool.com/investing/2026/12/30/3-great-companies-on-my-watch-list-for-2027-and-the-stock-price-i-d-want-for-each/",
+    "plain": "",
     "source": "Motley Fool",
-    "summary": "This tech giant is well-positioned to leverage the AI race to reach greater heights.",
+    "summary": "One of these stocks could fall more than 20% and still command a premium valuation.",
     "tag": "neutral",
-    "title": "One AI Stock to Buy in 2027 and Hold for Five Years",
-    "why": "It is an opinion piece about future growth."
+    "title": "3 Great Companies on My Watch List for 2027, and the Stock Price I'd Want for Each",
+    "why": ""
    },
    {
     "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-stock-looks-reasonable-001208735.html",
-    "plain": "A power company named Vistra secured new nuclear energy deals and saw its share price grow over five years.",
-    "source": "Simply Wall St.",
-    "summary": "Vistra has delivered a very large 5 year share price gain, yet the recent pullback and fresh nuclear partnerships leave a simple question hanging over the stock. Are investors now paying a price that its current and expected earnings can reasonably carry. Over the past 5 years the stock has risen about 7x, which puts a lot of weight on whether the underlying profit stream can support that kind of re rating. The new nuclear power agreements with Amazon, including the long term power purchase...",
-    "tag": "neutral",
-    "title": "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
-    "why": "This news is about a different company, not Amazon."
+    "link": "https://www.tikr.com/blog/goldman-sees-amazons-ai-business-at-about-137-billion-in-2028-more-than-all-of-aws-in-2025?ref=yahoofinance&tlnk=yf-261230-4mrrmq65",
+    "plain": "Goldman Sachs estimates that Amazon could make nearly 137 billion dollars from artificial intelligence cloud services in 2028.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAmazon (AMZN) could generate $136. 9 billion in AWS AI revenue in 2028, according to Goldman Sachs, 6.",
+    "tag": "good",
+    "title": "Goldman Sees Amazon\u2019s AI Business at About $137 Billion in 2028, More Than All of AWS in 2025",
+    "why": "Large projected sales show significant growth for the cloud business."
    },
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html",
-    "plain": "A news report discusses how much financial risk in the stock market is tied to artificial intelligence.",
-    "source": "Yahoo Finance",
-    "summary": "A lot of market risk is still being tied up in one area.",
+    "date": "2026-12-30",
+    "link": "https://www.trefis.com/stock/spy/articles/639884/the-s-p-500-is-ending-2026-5-below-its-record-should-you-sell-before-2027/2026-12-30",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "You may be wondering whether to sell some stocks before the new year. The S&P 500, an index of 500 large US companies, is not ending 2026 at a high. On December 29, it was 5.4% below its October 6, 2026 record.",
+    "tag": "good",
+    "title": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://www.trefis.com/stock/nflx/articles/640151/netflix-stock-fell-a-third-its-business-did-not/2026-12-30",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "You might think of Netflix as a streaming business whose fast-growth years are behind it. The shares lost about a third of their value over the past year, the worst result among the five companies in Netflix's peer group. Yet Netflix keeps more of its sales as operating profit than any of the others except Apple, and its shares are the second cheapest of the five on earnings. We think the price treats a slowdown as a decline that Netflix's results don't show.",
     "tag": "neutral",
-    "title": "The AI trade has swallowed the stock market. Investors are barely noticing \u2014 yet.",
-    "why": "It is general market commentary rather than company news."
+    "title": "Netflix Stock Fell A Third, Its Business Did Not",
+    "why": ""
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://www.trefis.com/stock/wmt/articles/640272/is-walmart-stock-really-that-expensive/2026-12-30",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "At Tuesday's close, Walmart shares cost about 46 times the company's adjusted profit over the past twelve months, counting net income before unusual items. That is a high price for one year of a retailer's profit, but the price looks different once you set it against the profit expected this fiscal year and next. So is Walmart stock really as expensive as it looks.",
+    "tag": "neutral",
+    "title": "Is Walmart Stock Really That Expensive?",
+    "why": ""
    }
   ],
-  "overview": "Amazon is raising prices for renting computer chips used in artificial intelligence and is facing criticism from a government official over keeping tariff refunds."
+  "overview": "Recent news highlights massive spending on artificial intelligence infrastructure, alongside predictions for strong future revenue growth in Amazon's cloud computing and AI division."
  },
- "news_fetched": "2026-12-30",
+ "news_fetched": "2026-12-31",
  "profile": {
   "beta": 1.46,
   "city": "Seattle",
   "country": "United States",
   "employees": 1638000.0,
-  "forward_pe": 25.064608,
+  "forward_pe": 24.867926,
   "high_52w": 287.2,
   "industry": "Internet Retail",
   "long_name": "Amazon.com, Inc.",
   "low_52w": 196.0,
-  "market_cap": 2962691457024.0,
-  "pe": 22.149555,
+  "market_cap": 2939443478528.0,
+  "pe": 21.975748,
   "profit_margin": 0.16900998,
   "quote_type": "EQUITY",
   "revenue": 797455024128.0,

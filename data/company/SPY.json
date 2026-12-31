@@ -83,139 +83,139 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Investors who want to buy a piece of the five hundred companies in the index.",
-  "date": "2026-11-30",
-  "makes_money": "The trust collects fees from investors who buy and hold its shares.",
-  "one_liner": "An investment fund that holds shares in five hundred large companies.",
+  "customers": "Everyday people and big investors who want to own a mix of many big companies.",
+  "date": "2026-12-31",
+  "makes_money": "It charges a small yearly fee as a percentage of the money you put into the fund.",
+  "one_liner": "This fund buys a small piece of five hundred big companies so you own them all at once.",
   "sells": [
-   "Index fund shares",
-   "Portfolio of common stocks"
+   "Shares of the fund",
+   "Portfolios of big stocks"
   ],
   "things_to_know": [
-   "The trust depends on the performance of the common stocks included in its index.",
-   "The value of the trust changes as the prices of the underlying stocks go up and down."
+   "Its performance depends entirely on how the stocks in the S&P five hundred index perform.",
+   "It holds many different common stocks to match the index weights."
   ],
-  "what_it_does": "The trust holds a collection of common stocks that match the companies in a specific market index. It adjusts its holdings so that each company has the same importance here as it does in that index."
+  "what_it_does": "It copies a famous list called the S&P five hundred. It buys the same stocks in the same amounts as that list."
  },
  "news": [
   {
-   "date": "2026-12-29",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX",
+   "date": "2026-12-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP",
    "source": "Stocktwits",
-   "summary": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes.",
-   "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google\u2019s Gemini \u2014  NVDA, GOOG, SBUX, SPCX, COIN In Focus"
+   "summary": "Minutes from the Federal Reserve\u2019s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
+   "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://247wallst.com/investing/2026/12/29/the-sp-500-curse-2026s-new-members-are-down-6-on-average/",
+   "date": "2026-12-30",
+   "link": "https://247wallst.com/investing/2026/12/30/baidu-stock-trades-for-less-than-its-net-cash-and-investments-buy-the-dip/",
    "source": "24/7 Wall St.",
-   "summary": "Axiom is about to join the S&P 500, and the index keeps adding stocks right after their biggest runs. Does that timing quietly cost SPY owners, or is the real damage happening somewhere investors rarely look?",
-   "title": "The S&P 500 Curse? 2026\u2019s New Members Are Down 6% on Average"
+   "summary": "Baidu's balance sheet says the market is paying nothing for its search engine, cloud business, and robotaxis. So why does the stock keep sinking, and what could keep that cash out of shareholders' hands?",
+   "title": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://247wallst.com/investing/2026/12/29/how-long-can-a-comeback-take-1000-in-harley-davidson-from-2006-is-still-worth-less-than-800-after-a-more-than-50-rally-this-year/",
-   "source": "24/7 Wall St.",
-   "summary": "Harley-Davidson survived a credit crunch, tariff fights and a bankrupt electric spinoff, and its new CEO has the stock roaring. Yet two decades of patient holders still sit underwater while the S&P 500 soared. Can the next chapter finally close the gap?",
-   "title": "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year"
+   "date": "2026-12-30",
+   "link": "https://www.trefis.com/stock/spy/articles/639884/the-s-p-500-is-ending-2026-5-below-its-record-should-you-sell-before-2027/2026-12-30",
+   "source": "Trefis",
+   "summary": "You may be wondering whether to sell some stocks before the new year. The S&P 500, an index of 500 large US companies, is not ending 2026 at a high. On December 29, it was 5.4% below its October 6, 2026 record.",
+   "title": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://247wallst.com/investing/2026/12/29/microsoft-turned-1000-into-more-than-7300-in-10-years-before-counting-dividends/",
+   "date": "2026-12-30",
+   "link": "https://247wallst.com/investing/2026/12/30/goldman-is-cutting-memory-stocks-with-one-hand-and-calling-micron-a-buy-with-the-other/",
    "source": "24/7 Wall St.",
-   "summary": "Microsoft rebuilt itself around the cloud and AI, and long-term holders cashed in. Yet the past year has punished new buyers while a $170 billion spending plan raises a nagging question about who actually profits from it.",
-   "title": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends"
+   "summary": "One Goldman unit trimmed its memory bets just as another told investors to buy Micron after a seven-day slide. Both claim to see the supply picture clearly, and only one can be right about what 2028 brings.",
+   "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://247wallst.com/investing/2026/12/29/southwest-airlines-has-gone-nowhere-in-a-decade-1000-invested-in-2016-is-still-worth-about-1000/",
-   "source": "24/7 Wall St.",
-   "summary": "Grounded jets, a pandemic, a holiday meltdown and an activist investor all hit Southwest, and now a bold new playbook is finally showing up in earnings. One thing could still undo it, and it burns at the pump.",
-   "title": "Southwest Airlines Has Gone Nowhere in a Decade. $1,000 Invested in 2016 Is Still Worth About $1,000"
+   "date": "2026-12-30",
+   "link": "https://www.trefis.com/stock/spy/articles/638875/money-mistakes-are-rarest-at-53-how-do-you-stay-sharp/2026-12-30",
+   "source": "Trefis",
+   "summary": "When are people best with loans and credit cards? At about age 53, according to a large study. After that, costly mistakes slowly creep back up.",
+   "title": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://247wallst.com/investing/2026/12/29/elliott-wanted-to-break-up-phillips-66-the-stock-has-more-than-doubled-since/",
+   "date": "2026-12-30",
+   "link": "https://247wallst.com/investing/2026/12/30/the-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors/",
    "source": "24/7 Wall St.",
-   "summary": "Elliott's push to dismantle Phillips 66 fell short, yet the stock soared anyway. Record refining margins now fuel huge buybacks, but a single geopolitical development could erase the windfall and test whether the integrated structure Elliott attacked was the smarter bet.",
-   "title": "Elliott Wanted to Break Up Phillips 66. The Stock Has More Than Doubled Since"
+   "summary": "Stocks keep climbing while Treasurys pay more than the S&P 500 earns. Morgan Stanley's Andrew Sheets says that gap leaves one thing standing between investors and a painful repricing, and retirees holding both assets should know what it is.",
+   "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "ab10d03e1a23",
+  "by": "gemini",
+  "digest": "773a0bdcceb8",
   "items": [
    {
-    "date": "2026-12-29",
-    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX",
-    "plain": "",
+    "date": "2026-12-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP",
+    "plain": "Major stock indexes fell for a third day as technology companies dropped and central bank records showed officials plan more interest rate hikes.",
     "source": "Stocktwits",
-    "summary": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes.",
+    "summary": "Minutes from the Federal Reserve\u2019s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
     "tag": "bad",
-    "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google\u2019s Gemini \u2014  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
-    "why": ""
+    "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus",
+    "why": "Higher interest rates make it harder for businesses to grow."
    },
    {
-    "date": "2026-12-29",
-    "link": "https://247wallst.com/investing/2026/12/29/the-sp-500-curse-2026s-new-members-are-down-6-on-average/",
-    "plain": "",
+    "date": "2026-12-30",
+    "link": "https://247wallst.com/investing/2026/12/30/baidu-stock-trades-for-less-than-its-net-cash-and-investments-buy-the-dip/",
+    "plain": "A news report questioned why Baidu stock trades so low compared to the cash it holds and asked if investors should buy.",
     "source": "24/7 Wall St.",
-    "summary": "Axiom is about to join the S&P 500, and the index keeps adding stocks right after their biggest runs. Does that timing quietly cost SPY owners, or is the real damage happening somewhere investors rarely look?",
+    "summary": "Baidu's balance sheet says the market is paying nothing for its search engine, cloud business, and robotaxis. So why does the stock keep sinking, and what could keep that cash out of shareholders' hands?",
     "tag": "neutral",
-    "title": "The S&P 500 Curse? 2026\u2019s New Members Are Down 6% on Average",
-    "why": ""
+    "title": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
+    "why": "It discusses stock valuation without new business operations data."
    },
    {
-    "date": "2026-12-29",
-    "link": "https://247wallst.com/investing/2026/12/29/how-long-can-a-comeback-take-1000-in-harley-davidson-from-2006-is-still-worth-less-than-800-after-a-more-than-50-rally-this-year/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Harley-Davidson survived a credit crunch, tariff fights and a bankrupt electric spinoff, and its new CEO has the stock roaring. Yet two decades of patient holders still sit underwater while the S&P 500 soared. Can the next chapter finally close the gap?",
-    "tag": "mixed",
-    "title": "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
-    "why": ""
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://247wallst.com/investing/2026/12/29/microsoft-turned-1000-into-more-than-7300-in-10-years-before-counting-dividends/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Microsoft rebuilt itself around the cloud and AI, and long-term holders cashed in. Yet the past year has punished new buyers while a $170 billion spending plan raises a nagging question about who actually profits from it.",
-    "tag": "good",
-    "title": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
-    "why": ""
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://247wallst.com/investing/2026/12/29/southwest-airlines-has-gone-nowhere-in-a-decade-1000-invested-in-2016-is-still-worth-about-1000/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Grounded jets, a pandemic, a holiday meltdown and an activist investor all hit Southwest, and now a bold new playbook is finally showing up in earnings. One thing could still undo it, and it burns at the pump.",
+    "date": "2026-12-30",
+    "link": "https://www.trefis.com/stock/spy/articles/639884/the-s-p-500-is-ending-2026-5-below-its-record-should-you-sell-before-2027/2026-12-30",
+    "plain": "The S&P 500, a group of five hundred large United States companies, finished the year slightly below its previous record price.",
+    "source": "Trefis",
+    "summary": "You may be wondering whether to sell some stocks before the new year. The S&P 500, an index of 500 large US companies, is not ending 2026 at a high. On December 29, it was 5.4% below its October 6, 2026 record.",
     "tag": "neutral",
-    "title": "Southwest Airlines Has Gone Nowhere in a Decade. $1,000 Invested in 2016 Is Still Worth About $1,000",
-    "why": ""
+    "title": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
+    "why": "It is a statement of historical market closing prices."
    },
    {
-    "date": "2026-12-29",
-    "link": "https://247wallst.com/investing/2026/12/29/elliott-wanted-to-break-up-phillips-66-the-stock-has-more-than-doubled-since/",
-    "plain": "",
+    "date": "2026-12-30",
+    "link": "https://247wallst.com/investing/2026/12/30/goldman-is-cutting-memory-stocks-with-one-hand-and-calling-micron-a-buy-with-the-other/",
+    "plain": "Investment bank units made opposing moves, with one trimming memory stock bets and another telling investors to buy Micron shares.",
     "source": "24/7 Wall St.",
-    "summary": "Elliott's push to dismantle Phillips 66 fell short, yet the stock soared anyway. Record refining margins now fuel huge buybacks, but a single geopolitical development could erase the windfall and test whether the integrated structure Elliott attacked was the smarter bet.",
-    "tag": "good",
-    "title": "Elliott Wanted to Break Up Phillips 66. The Stock Has More Than Doubled Since",
-    "why": ""
+    "summary": "One Goldman unit trimmed its memory bets just as another told investors to buy Micron after a seven-day slide. Both claim to see the supply picture clearly, and only one can be right about what 2028 brings.",
+    "tag": "neutral",
+    "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
+    "why": "This is outside financial commentary about stock trading choices."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://www.trefis.com/stock/spy/articles/638875/money-mistakes-are-rarest-at-53-how-do-you-stay-sharp/2026-12-30",
+    "plain": "A study found that people make the fewest borrowing and credit card mistakes around age fifty-three before errors slowly increase later.",
+    "source": "Trefis",
+    "summary": "When are people best with loans and credit cards? At about age 53, according to a large study. After that, costly mistakes slowly creep back up.",
+    "tag": "neutral",
+    "title": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
+    "why": "This describes general consumer behavior statistics."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://247wallst.com/investing/2026/12/30/the-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors/",
+    "plain": "Government bond yields passed five percent while Morgan Stanley warned investors that stocks are climbing despite higher bond payouts.",
+    "source": "24/7 Wall St.",
+    "summary": "Stocks keep climbing while Treasurys pay more than the S&P 500 earns. Morgan Stanley's Andrew Sheets says that gap leaves one thing standing between investors and a painful repricing, and retirees holding both assets should know what it is.",
+    "tag": "neutral",
+    "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
+    "why": "It warns of potential market shifts between stocks and bonds."
    }
   ],
-  "overview": null
+  "overview": "Recent news covers broader market drops, inflation concerns, and changing values for major stocks and government bonds."
  },
- "news_fetched": "2026-12-30",
+ "news_fetched": "2026-12-31",
  "profile": {
   "expense_ratio": 0.0945,
   "fund_assets": 783604776960.0,
   "high_52w": 781.62,
   "long_name": "State Street SPDR S&P 500 ETF Trust",
   "low_52w": 629.28,
-  "pe": 22.33534,
+  "pe": 22.133303,
   "quote_type": "ETF",
   "summary": "The trust seeks to achieve its investment objective by holding a portfolio of the common stocks that are included in the index (the \u201cPortfolio\u201d), with the weight of each stock in the Portfolio substantially corresponding to the weight of such stock in the index."
  }

@@ -20,6 +20,27 @@
  },
  "news": [
   {
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html",
+   "source": "Yahoo Finance",
+   "summary": "AI is sorting software stocks into winners and losers, and the old guard is on the wrong side.",
+   "title": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://www.trefis.com/stock/msft/articles/640204/how-far-could-microsoft-stock-fall-next-year/2026-12-30",
+   "source": "Trefis",
+   "summary": "On its October 28 earnings call, Microsoft said some outside AI computing capacity it had counted on was delayed to the second half of its fiscal year, while customer demand was still running ahead of its supply. Because new capacity sets how fast its cloud business can grow, the coming year is harder to call for the stock. So how far could Microsoft stock move on you over that year, and is that more than you signed up for.",
+   "title": "How Far Could Microsoft Stock Fall Next Year?"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/technology/articles/4-beaten-down-tech-stocks-124100268.html",
+   "source": "Zacks",
+   "summary": "SANM, TSM, ADBE and AMAT have taken a hit. Could AI infrastructure spending, advanced chips and software innovation fuel a 2027 comeback?",
+   "title": "4 Beaten-Down Tech Stocks Set to Bounce Back in 2027"
+  },
+  {
    "date": "2026-12-29",
    "link": "https://finance.yahoo.com/video/the-saaspocalypse-isnt-over-its-just-gone-into-stealth-mode-214633576.html",
    "source": "Yahoo Finance Video",
@@ -39,108 +60,87 @@
    "source": "Simply Wall St.",
    "summary": "Adobe has rolled out new AI driven commerce tools and the share price now reflects a long stretch of weak returns, which raises a blunt question for investors about whether the current valuation is still supported by its earnings power. Over the past 3 years, Adobe has delivered a share price decline of 65.3%, which puts the focus squarely on whether the earnings multiple now lines up with Fair Ratio. The launch of AI focused CX Enterprise tools tied to rising AI referred retail traffic can...",
    "title": "Does Adobe (ADBE) Trade At A Discount After Its AI Push?"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.barchart.com/story/news/9466066/adobe-stock-is-headed-for-220-heres-how-adbe-could-hit-that-level-by-january-15",
-   "source": "Barchart",
-   "summary": "While the math suggests that ADBE stock is clearly targeting $220, the speculation centers on the projected timeline.",
-   "title": "Adobe Stock Is Headed for $220. Here\u2019s How ADBE Could Hit That Level by January 15."
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.tikr.com/blog/opinion-all-human-first-software-is-dying-per-jason-lemkin-salesforce-and-servicenow-have-to-prove-theyre-agent-first?ref=yahoofinance&tlnk=yf-261229-3j5p8x23",
-   "source": "TIKR",
-   "summary": "Key TakeawaysSaaStr founder Jason Lemkin says \u201call human-first software is dying,\u201d and that customers will buy less from older software companies even if they don\u2019t cancel. Adobe\u2019s guidance works out to about 3% growth in fiscal 2027, and HubSpot expects growth to slow to 12% this quarter.",
-   "title": "Opinion: \u201cAll Human-First Software Is Dying,\u201d per Jason Lemkin. Salesforce and ServiceNow Have to Prove They\u2019re Agent-First"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.fool.com/investing/2026/12/29/is-adobe-stock-a-value-trap-after-losing-about-40-in-2026/",
-   "source": "Motley Fool",
-   "summary": "The software company's aggressive share repurchases give investors considerable protection against a decline in profits.",
-   "title": "Is Adobe Stock a Value Trap After Losing About 40% in 2026?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "0a5fce75e298",
+  "digest": "aa34ded98fb6",
   "items": [
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html",
+    "plain": "",
+    "source": "Yahoo Finance",
+    "summary": "AI is sorting software stocks into winners and losers, and the old guard is on the wrong side.",
+    "tag": "good",
+    "title": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day",
+    "why": ""
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://www.trefis.com/stock/msft/articles/640204/how-far-could-microsoft-stock-fall-next-year/2026-12-30",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "On its October 28 earnings call, Microsoft said some outside AI computing capacity it had counted on was delayed to the second half of its fiscal year, while customer demand was still running ahead of its supply. Because new capacity sets how fast its cloud business can grow, the coming year is harder to call for the stock. So how far could Microsoft stock move on you over that year, and is that more than you signed up for.",
+    "tag": "bad",
+    "title": "How Far Could Microsoft Stock Fall Next Year?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/technology/articles/4-beaten-down-tech-stocks-124100268.html",
+    "plain": "Adobe is one of four technology stocks that took a hit, raising questions about whether artificial intelligence can fuel a comeback.",
+    "source": "Zacks",
+    "summary": "SANM, TSM, ADBE and AMAT have taken a hit. Could AI infrastructure spending, advanced chips and software innovation fuel a 2027 comeback?",
+    "tag": "mixed",
+    "title": "4 Beaten-Down Tech Stocks Set to Bounce Back in 2027",
+    "why": "Past drops could reverse if new software innovation drives growth."
+   },
    {
     "date": "2026-12-29",
     "link": "https://finance.yahoo.com/video/the-saaspocalypse-isnt-over-its-just-gone-into-stealth-mode-214633576.html",
-    "plain": "Software companies are still feeling ongoing struggles and pain, though the sector is not getting much attention on Wall Street.",
+    "plain": "",
     "source": "Yahoo Finance Video",
     "summary": "Yahoo Finance Markets and Data Editor joins Deirdre Bosa Live to break down the ongoing \"stealth SaaSpocalypse,\" which software companies are still feeling the pain, and why the sector's struggles aren't getting more attention on Wall Street.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "The SaaSpocalypse isn't over. It's just gone into stealth mode",
-    "why": "Ongoing sector struggles make it harder for software companies to grow."
+    "why": ""
    },
    {
     "date": "2026-12-29",
     "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
-    "plain": "An investment firm picked a different company as its top stock choice for the year 2027 instead of others.",
+    "plain": "",
     "source": "GuruFocus.com",
     "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
     "tag": "neutral",
     "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
-    "why": "This is about a different company and does not affect Adobe."
+    "why": ""
    },
    {
     "date": "2026-12-29",
     "link": "https://finance.yahoo.com/markets/stocks/articles/does-adobe-adbe-trade-discount-160710058.html",
-    "plain": "Adobe launched new artificial intelligence tools for commerce, while its share price has declined over the past three years.",
+    "plain": "Adobe launched new artificial intelligence commerce tools while its stock price has declined over the past three years.",
     "source": "Simply Wall St.",
     "summary": "Adobe has rolled out new AI driven commerce tools and the share price now reflects a long stretch of weak returns, which raises a blunt question for investors about whether the current valuation is still supported by its earnings power. Over the past 3 years, Adobe has delivered a share price decline of 65.3%, which puts the focus squarely on whether the earnings multiple now lines up with Fair Ratio. The launch of AI focused CX Enterprise tools tied to rising AI referred retail traffic can...",
     "tag": "mixed",
     "title": "Does Adobe (ADBE) Trade At A Discount After Its AI Push?",
-    "why": "New tools help business, but past share price drops show investor concern."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.barchart.com/story/news/9466066/adobe-stock-is-headed-for-220-heres-how-adbe-could-hit-that-level-by-january-15",
-    "plain": "Stock market watchers are speculating about a specific target price for Adobe stock by January 15.",
-    "source": "Barchart",
-    "summary": "While the math suggests that ADBE stock is clearly targeting $220, the speculation centers on the projected timeline.",
-    "tag": "neutral",
-    "title": "Adobe Stock Is Headed for $220. Here\u2019s How ADBE Could Hit That Level by January 15.",
-    "why": "Stock price targets are speculation and do not change business operations."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.tikr.com/blog/opinion-all-human-first-software-is-dying-per-jason-lemkin-salesforce-and-servicenow-have-to-prove-theyre-agent-first?ref=yahoofinance&tlnk=yf-261229-3j5p8x23",
-    "plain": "An industry expert says older software types are dying and customers will buy less, with Adobe expecting slow growth.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysSaaStr founder Jason Lemkin says \u201call human-first software is dying,\u201d and that customers will buy less from older software companies even if they don\u2019t cancel. Adobe\u2019s guidance works out to about 3% growth in fiscal 2027, and HubSpot expects growth to slow to 12% this quarter.",
-    "tag": "bad",
-    "title": "Opinion: \u201cAll Human-First Software Is Dying,\u201d per Jason Lemkin. Salesforce and ServiceNow Have to Prove They\u2019re Agent-First",
-    "why": "Slower sales growth means the company brings in less new money."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.fool.com/investing/2026/12/29/is-adobe-stock-a-value-trap-after-losing-about-40-in-2026/",
-    "plain": "Adobe bought back a lot of its own shares after losing value in 2026, protecting investors against profit drops.",
-    "source": "Motley Fool",
-    "summary": "The software company's aggressive share repurchases give investors considerable protection against a decline in profits.",
-    "tag": "good",
-    "title": "Is Adobe Stock a Value Trap After Losing About 40% in 2026?",
-    "why": "Buying back shares helps protect against profit declines."
+    "why": "New tools create potential, but past returns have been weak."
    }
   ],
-  "overview": "Adobe is facing ongoing challenges in the software industry and slower growth projections, while investors debate whether its new artificial intelligence tools make the current share price fair."
+  "overview": "Adobe and other software companies face industry changes from artificial intelligence, leading some experts to watch for a comeback."
  },
- "news_fetched": "2026-12-30",
+ "news_fetched": "2026-12-31",
  "profile": {
   "beta": 1.394,
   "city": "San Jose",
   "country": "United States",
-  "forward_pe": 6.6549263,
-  "high_52w": 355.27,
+  "forward_pe": 6.5504003,
+  "high_52w": 352.88,
   "industry": "Software - Application",
   "long_name": "Adobe Inc.",
   "low_52w": 190.12,
-  "market_cap": 79789891584.0,
-  "pe": 11.221127,
+  "market_cap": 78536663040.0,
+  "pe": 11.044882,
   "profit_margin": 0.27374,
   "quote_type": "EQUITY",
   "revenue": 26641999872.0,

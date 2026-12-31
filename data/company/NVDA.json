@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html",
+   "date": "2026-12-31",
+   "link": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/",
+   "source": "Motley Fool",
+   "summary": "Both stocks have similar upside potential, according to analysts, but one company may face more challenges in 2027.",
+   "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027."
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/",
+   "source": "Motley Fool",
+   "summary": "It rode a wave of investor popularity in its sector.",
+   "title": "Why Akamai Technologies Stock Was a Winner on Wednesday"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue",
+   "source": "TheStreet",
+   "summary": "The cybersecurity company Rapid7\u2019s collaboration with Nvidia comes as it attempts to revive revenue growth.",
+   "title": "Nvidia-linked stock hits 52-week high despite declining revenue"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-ceo-jensen-huang-010924170.html",
    "source": "Simply Wall St.",
-   "summary": "On 16 December 2026, Rapid7 announced a collaboration with NVIDIA to integrate NVIDIA garak, an open source LLM vulnerability scanner, into the Metasploit Framework to centralise AI security testing and findings within a single offensive security workflow. The move pushes Rapid7 deeper into AI security operations by bringing AI red teaming into a widely used community tool, which can influence how practitioners test and harden real world AI applications built on platforms like Langflow. We...",
-   "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal"
+   "summary": "Nvidia (NasdaqGS:NVDA) CEO Jensen Huang is set to testify before Congress in a high profile hearing on artificial intelligence regulation. Huang will appear alongside several other major tech CEOs in a joint session focused on AI guardrails, cybersecurity and safety standards. Lawmakers are expected to question Nvidia on its role in AI infrastructure and how its technology aligns with emerging federal oversight of the sector. Huang's upcoming Congressional testimony on AI guardrails matters,...",
+   "title": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning",
+   "source": "TheStreet",
+   "summary": "His brief X defense skips a bigger test.",
+   "title": "Elon Musk\u2019s Nvidia post misses a big 2027 stock warning"
   },
   {
    "date": "2026-12-30",
-   "link": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK",
-   "source": "Stocktwits",
-   "summary": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan. 7, amid strong AI demand.",
-   "title": "AWS Raises Nvidia B200 Rental Rates By 10% \u2014 What's Driving The Hikes"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
+   "link": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
    "source": "Yahoo Finance Video",
-   "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
-   "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/video/new-years-investing-resolutions-openai-revenue-problems-and-disneys-healthcare-cuts-184446786.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi and his expert panel share their New Year's investing resolutions as the market heads into 2027.  Plus, the panel weighs in on Disney's (DIS) decision to cut healthcare coverage for some spouses and whether other companies should follow suit.Today's Market Hang panel consists of Futurum Group CEO Daniel Newman, Alumni Ventures Managing Partner Laura Rippy, and MarketWatch Editor-in-Chief Mark DeCambre.",
-   "title": "New Year's investing resolutions, OpenAI revenue problems, and Disney's healthcare cuts"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/video/what-should-your-new-years-investing-resolutions-be-182923186.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi and his expert panel share their New Year's investing resolutions as the market heads into 2027.\n\nToday's Market Hang panel consists of Futurum Group CEO Daniel Newman, Alumni Ventures managing partner Laura Rippy, and MarketWatch editor-in-chief Mark DeCambre.",
-   "title": "What should your New Year's investing resolutions be?"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html",
-   "source": "Yahoo Finance",
-   "summary": "Sit-down chains had a far better year than Nvidia, and investors are paying up for their stocks.",
-   "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026"
+   "summary": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
+   "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "fa1b5791b8e5",
+  "by": "rules",
+  "digest": "8c8f127cd871",
   "items": [
    {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html",
-    "plain": "Rapid7 teamed up with Nvidia to add security testing tools for artificial intelligence into its platform.",
+    "date": "2026-12-31",
+    "link": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Both stocks have similar upside potential, according to analysts, but one company may face more challenges in 2027.",
+    "tag": "neutral",
+    "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
+    "why": ""
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "It rode a wave of investor popularity in its sector.",
+    "tag": "neutral",
+    "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
+    "why": ""
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "The cybersecurity company Rapid7\u2019s collaboration with Nvidia comes as it attempts to revive revenue growth.",
+    "tag": "good",
+    "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
+    "why": ""
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-ceo-jensen-huang-010924170.html",
+    "plain": "",
     "source": "Simply Wall St.",
-    "summary": "On 16 December 2026, Rapid7 announced a collaboration with NVIDIA to integrate NVIDIA garak, an open source LLM vulnerability scanner, into the Metasploit Framework to centralise AI security testing and findings within a single offensive security workflow. The move pushes Rapid7 deeper into AI security operations by bringing AI red teaming into a widely used community tool, which can influence how practitioners test and harden real world AI applications built on platforms like Langflow. We...",
-    "tag": "good",
-    "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
-    "why": "It increases the use of Nvidia technology in security workflows."
+    "summary": "Nvidia (NasdaqGS:NVDA) CEO Jensen Huang is set to testify before Congress in a high profile hearing on artificial intelligence regulation. Huang will appear alongside several other major tech CEOs in a joint session focused on AI guardrails, cybersecurity and safety standards. Lawmakers are expected to question Nvidia on its role in AI infrastructure and how its technology aligns with emerging federal oversight of the sector. Huang's upcoming Congressional testimony on AI guardrails matters,...",
+    "tag": "neutral",
+    "title": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "His brief X defense skips a bigger test.",
+    "tag": "bad",
+    "title": "Elon Musk\u2019s Nvidia post misses a big 2027 stock warning",
+    "why": ""
    },
    {
     "date": "2026-12-30",
-    "link": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK",
-    "plain": "Amazon Web Services is increasing the rental price for Nvidia chips by ten percent due to high demand.",
-    "source": "Stocktwits",
-    "summary": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan. 7, amid strong AI demand.",
-    "tag": "good",
-    "title": "AWS Raises Nvidia B200 Rental Rates By 10% \u2014 What's Driving The Hikes",
-    "why": "High rental prices show strong customer demand for Nvidia chips."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
-    "plain": "Google reported that a hacker copied code from two of its artificial intelligence models.",
+    "link": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
+    "plain": "",
     "source": "Yahoo Finance Video",
-    "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
+    "summary": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
     "tag": "neutral",
-    "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-    "why": "The security breach happened at Google, not at Nvidia."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/video/new-years-investing-resolutions-openai-revenue-problems-and-disneys-healthcare-cuts-184446786.html",
-    "plain": "Financial commentators discussed New Year goals and company healthcare cuts on a video show.",
-    "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi and his expert panel share their New Year's investing resolutions as the market heads into 2027.  Plus, the panel weighs in on Disney's (DIS) decision to cut healthcare coverage for some spouses and whether other companies should follow suit.Today's Market Hang panel consists of Futurum Group CEO Daniel Newman, Alumni Ventures Managing Partner Laura Rippy, and MarketWatch Editor-in-Chief Mark DeCambre.",
-    "tag": "neutral",
-    "title": "New Year's investing resolutions, OpenAI revenue problems, and Disney's healthcare cuts",
-    "why": "It mentions general market topics without focusing on Nvidia."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/video/what-should-your-new-years-investing-resolutions-be-182923186.html",
-    "plain": "A panel of financial editors and executives shared their investment resolutions for the new year.",
-    "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi and his expert panel share their New Year's investing resolutions as the market heads into 2027.\n\nToday's Market Hang panel consists of Futurum Group CEO Daniel Newman, Alumni Ventures managing partner Laura Rippy, and MarketWatch editor-in-chief Mark DeCambre.",
-    "tag": "neutral",
-    "title": "What should your New Year's investing resolutions be?",
-    "why": "It discusses general market resolutions rather than Nvidia business operations."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html",
-    "plain": "A report noted that restaurant chain stocks performed differently than Nvidia over the past year.",
-    "source": "Yahoo Finance",
-    "summary": "Sit-down chains had a far better year than Nvidia, and investors are paying up for their stocks.",
-    "tag": "neutral",
-    "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
-    "why": "It compares stock performance rather than discussing Nvidia business results."
+    "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+    "why": ""
    }
   ],
-  "overview": "Nvidia is expanding its security tools through a new partnership, while its computer chips continue to see high rental demand."
+  "overview": null
  },
- "news_fetched": "2026-12-30",
+ "news_fetched": "2026-12-31",
  "profile": {
   "beta": 2.318,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 42000.0,
-  "forward_pe": 8.419753,
+  "forward_pe": 8.21303,
   "high_52w": 243.37,
   "industry": "Semiconductors",
   "long_name": "NVIDIA Corporation",
   "low_52w": 118.25,
-  "market_cap": 3362640101376.0,
-  "pe": 15.049409,
+  "market_cap": 3280079945728.0,
+  "pe": 14.6799135,
   "profit_margin": 0.62535,
   "quote_type": "EQUITY",
   "revenue": 361808003072.0,

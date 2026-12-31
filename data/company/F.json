@@ -84,145 +84,144 @@
  "explain": {
   "by": "gemini",
   "customers": "Its customers include everyday drivers, commercial businesses, rental car companies, and governments.",
-  "date": "2026-11-30",
-  "makes_money": "Ford makes money by selling vehicles, parts, and digital services. It also earns money through vehicle loans and leasing.",
-  "one_liner": "Ford builds trucks, cars, and luxury vehicles and helps people buy and finance them.",
+  "date": "2026-12-31",
+  "makes_money": "Ford makes money by selling vehicles, parts, and accessories, and by providing loans and leases for cars.",
+  "one_liner": "Ford makes and sells cars, trucks, and SUVs.",
   "sells": [
-   "Trucks and SUVs",
-   "Cars and luxury vehicles",
+   "Trucks and cars",
+   "Luxury vehicles",
    "Electric vehicles",
-   "Vehicle parts and service",
-   "Financing and loans"
+   "Vehicle financing"
   ],
   "things_to_know": [
-   "Ford operates in multiple segments including traditional vehicles, electric vehicles, commercial solutions, and financing.",
-   "The company sells its products internationally through a network of distributors and dealers."
+   "The company operates globally through different divisions focused on traditional cars, electric vehicles, commercial customers, and financing.",
+   "It relies on a network of distributors and dealers to sell its vehicles to the public."
   ],
-  "what_it_does": "Ford makes and sells cars, trucks, and SUVs under the Ford and Lincoln brands. The company also creates electric vehicles, digital software, and vehicle parts. In addition, Ford provides financing and loans to help customers and dealerships buy these vehicles."
+  "what_it_does": "Ford designs, builds, and services gas-powered, hybrid, and electric vehicles under the Ford and Lincoln brands. It also provides vehicle parts, digital services, and financing to help customers and dealers buy cars."
  },
  "news": [
   {
    "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ford-f-marks-50-years-010807237.html",
-   "source": "Simply Wall St.",
-   "summary": "Ford Motor (NYSE:F) marked 50 years of its F-Series as America's best-selling pickup truck in 2026. The automaker introduced the new Territory Platinum SUV in the Middle East, aimed at buyers seeking luxury features and modern tech. Territory Platinum launches expand Ford's product mix in a region where midsize SUVs and premium trims attract growing consumer attention. Ford's F-Series anniversary and the Territory Platinum rollout in the Middle East deserve weighing against the rest of our...",
-   "title": "Ford (F) Marks 50 Years On Top And Unveils Territory Platinum In Middle East"
+   "link": "https://www.tikr.com/blog/musk-tesla-vs-other-cars-is-like-smartphone-vs-flip-phone-near-record-sales-say-teslas-car-business-is-back?ref=yahoofinance&tlnk=yf-261230-xcgg6wr8",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAnalysts surveyed by Bloomberg expect Tesla to deliver 481,711 vehicles in the fourth quarter, which would leave 2026 just below the 2023 record of 1,808,581. Tesla\u2019s car business is growing again, and the stock\u2019s worst year since 2022 came from a falling multiple while demand recovered.",
+   "title": "Musk: Tesla vs Other Cars Is \u201cLike Smartphone vs Flip Phone.\u201d Near-Record Sales Say Tesla\u2019s Car Business Is Back"
   },
   {
    "date": "2026-12-30",
-   "link": "https://stocktwits.com/news-articles/markets/equity/toyota-could-challenge-gm-for-us-market-lead-by-2027-hyundai-eyes-ford-s-spot-says-former-ford-ceo/cNdy0UDRafh",
-   "source": "Stocktwits",
-   "summary": "Speaking on CNBC about the global auto industry, Fields said automakers with broad hybrid lineups\u2014Toyota, Honda, and Hyundai\u2014have already gained U.S. share.",
-   "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford\u2019s Spot, Says Former Ford CEO"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.thestreet.com/automotive/ford-ceo-makes-30000-electric-pickup-claim-compete-with-byd",
-   "source": "TheStreet",
-   "summary": "Jim Farley has warned about Chinese EVs for years. Now, he says, \u201cWe are ready for them.\u201d",
-   "title": "Ford CEO makes $30,000 claim, and BYD should pay attention"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/technology/articles/ford-bets-28-350-electric-210320181.html",
-   "source": "GuruFocus.com",
-   "summary": "The Detroit automaker is targeting affordability as competition in the electric vehicle market intensifies.",
-   "title": "Ford Bets on $28,350 Electric Pickup to Drive Growth in 2027"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.trefis.com/stock/f/articles/639731/what-is-the-biggest-risk-facing-ford-stock-now/2026-12-29",
-   "source": "Trefis",
-   "summary": "The biggest risk to Ford Motor stock right now sits inside its best business. The materials that go into its trucks, vans and SUVs keep getting more expensive, and in October Ford said that bill had grown again. In the three months to September, Ford as a whole kept less than 3 cents of operating profit from each dollar of sales, so even a modest rise in costs takes a real share of what is left. The question is how far that squeeze reaches.",
-   "title": "What Is The Biggest Risk Facing Ford Stock Now?"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://247wallst.com/investing/2026/12/29/im-71-and-buying-tesla-shares-because-it-is-a-car-company/",
+   "link": "https://247wallst.com/investing/2026/12/30/50-years-on-top-isnt-saving-ford-stock/",
    "source": "24/7 Wall St.",
-   "summary": "Wall Street bought the robot and AI dream, and Tesla shares lagged the market for five years. One investor says the real opportunity was parked in plain sight all along, and a looming trade barrier could decide whether it pays off.",
-   "title": "I\u2019m 71 And, Buying Tesla Shares Because It Is A Car Company"
+   "summary": "Ford just celebrated half a century of outselling every other pickup in America, yet shareholders have little to cheer. Behind the trophy sit warranty bills, an EV money pit, and a rival that turns trucks into profit faster.",
+   "title": "50 Years on Top Isn\u2019t Saving Ford Stock"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://www.fool.com/investing/2026/12/30/fords-hybrid-sales-sputtered-but-its-strategy-is-far-from-running-out-of-gas/",
+   "source": "Motley Fool",
+   "summary": "There's a big reason you can't look at Ford's headline hybrid sales decline and make strong conclusions.",
+   "title": "Ford's Hybrid Sales Sputtered, but Its Strategy Is Far From Running Out of Gas"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://247wallst.com/investing/2026/12/30/ford-yields-over-6-but-retirees-can-earn-more-than-4-without-taking-stock-market-risk/",
+   "source": "24/7 Wall St.",
+   "summary": "Ford and Kraft Heinz both pay fat dividends, and both have slashed them before. Weigh a suspension on record, a shrinking business, and a tax bill that can flip the math before you chase the bigger yield.",
+   "title": "Ford Yields Over 6% but Retirees Can Earn More Than 4% Without Taking Stock Market Risk"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://www.trefis.com/stock/tsla/articles/640071/tesla-stock-at-384-does-selling-more-cars-pay-you/2026-12-30",
+   "source": "Trefis",
+   "summary": "Say you own Tesla. Good news may be coming. It may have sold more cars in 2026 than in any year before. But it now makes about half as much profit on each car as in 2022. So how good is the news for you.",
+   "title": "Tesla Stock At $384: Does Selling More Cars Pay You?"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://www.fool.com/investing/2026/12/30/detroit-s-big-three-just-hit-an-unfortunate-milestone/",
+   "source": "Motley Fool",
+   "summary": "Detroit is finding out that having a showroom full of expensive vehicles has its drawbacks.",
+   "title": "Detroit's Big Three Just Hit an Unfortunate Milestone"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "b3d603690e4e",
+  "digest": "a65aeae100a6",
   "items": [
    {
     "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ford-f-marks-50-years-010807237.html",
-    "plain": "Ford celebrated fifty years of its top-selling pickup truck and launched a new luxury SUV in the Middle East.",
-    "source": "Simply Wall St.",
-    "summary": "Ford Motor (NYSE:F) marked 50 years of its F-Series as America's best-selling pickup truck in 2026. The automaker introduced the new Territory Platinum SUV in the Middle East, aimed at buyers seeking luxury features and modern tech. Territory Platinum launches expand Ford's product mix in a region where midsize SUVs and premium trims attract growing consumer attention. Ford's F-Series anniversary and the Territory Platinum rollout in the Middle East deserve weighing against the rest of our...",
+    "link": "https://www.tikr.com/blog/musk-tesla-vs-other-cars-is-like-smartphone-vs-flip-phone-near-record-sales-say-teslas-car-business-is-back?ref=yahoofinance&tlnk=yf-261230-xcgg6wr8",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAnalysts surveyed by Bloomberg expect Tesla to deliver 481,711 vehicles in the fourth quarter, which would leave 2026 just below the 2023 record of 1,808,581. Tesla\u2019s car business is growing again, and the stock\u2019s worst year since 2022 came from a falling multiple while demand recovered.",
     "tag": "good",
-    "title": "Ford (F) Marks 50 Years On Top And Unveils Territory Platinum In Middle East",
-    "why": "New product launches and strong sales help grow the business."
+    "title": "Musk: Tesla vs Other Cars Is \u201cLike Smartphone vs Flip Phone.\u201d Near-Record Sales Say Tesla\u2019s Car Business Is Back",
+    "why": ""
    },
    {
     "date": "2026-12-30",
-    "link": "https://stocktwits.com/news-articles/markets/equity/toyota-could-challenge-gm-for-us-market-lead-by-2027-hyundai-eyes-ford-s-spot-says-former-ford-ceo/cNdy0UDRafh",
-    "plain": "A former Ford leader said car companies with hybrid vehicles are winning more customers in the United States.",
-    "source": "Stocktwits",
-    "summary": "Speaking on CNBC about the global auto industry, Fields said automakers with broad hybrid lineups\u2014Toyota, Honda, and Hyundai\u2014have already gained U.S. share.",
-    "tag": "bad",
-    "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford\u2019s Spot, Says Former Ford CEO",
-    "why": "Competitors gaining market share creates a tough challenge."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.thestreet.com/automotive/ford-ceo-makes-30000-electric-pickup-claim-compete-with-byd",
-    "plain": "Ford's leader said the company is ready to compete with Chinese electric vehicles.",
-    "source": "TheStreet",
-    "summary": "Jim Farley has warned about Chinese EVs for years. Now, he says, \u201cWe are ready for them.\u201d",
-    "tag": "good",
-    "title": "Ford CEO makes $30,000 claim, and BYD should pay attention",
-    "why": "Being prepared for strong rivals helps protect future sales."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/technology/articles/ford-bets-28-350-electric-210320181.html",
-    "plain": "Ford is planning to sell an affordable electric pickup truck to grow its business next year.",
-    "source": "GuruFocus.com",
-    "summary": "The Detroit automaker is targeting affordability as competition in the electric vehicle market intensifies.",
-    "tag": "good",
-    "title": "Ford Bets on $28,350 Electric Pickup to Drive Growth in 2027",
-    "why": "Lower-priced electric vehicles can attract more buyers."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.trefis.com/stock/f/articles/639731/what-is-the-biggest-risk-facing-ford-stock-now/2026-12-29",
-    "plain": "The cost of raw materials for Ford trucks and SUVs keeps rising, which cuts into profit.",
-    "source": "Trefis",
-    "summary": "The biggest risk to Ford Motor stock right now sits inside its best business. The materials that go into its trucks, vans and SUVs keep getting more expensive, and in October Ford said that bill had grown again. In the three months to September, Ford as a whole kept less than 3 cents of operating profit from each dollar of sales, so even a modest rise in costs takes a real share of what is left. The question is how far that squeeze reaches.",
-    "tag": "bad",
-    "title": "What Is The Biggest Risk Facing Ford Stock Now?",
-    "why": "Higher material costs leave less money from each sale."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://247wallst.com/investing/2026/12/29/im-71-and-buying-tesla-shares-because-it-is-a-car-company/",
-    "plain": "An investor shared personal stock choices and trade rules affecting car companies.",
+    "link": "https://247wallst.com/investing/2026/12/30/50-years-on-top-isnt-saving-ford-stock/",
+    "plain": "Ford celebrated fifty years as the top-selling pickup in America, but high repair costs and electric vehicle losses hurt the business.",
     "source": "24/7 Wall St.",
-    "summary": "Wall Street bought the robot and AI dream, and Tesla shares lagged the market for five years. One investor says the real opportunity was parked in plain sight all along, and a looming trade barrier could decide whether it pays off.",
+    "summary": "Ford just celebrated half a century of outselling every other pickup in America, yet shareholders have little to cheer. Behind the trophy sit warranty bills, an EV money pit, and a rival that turns trucks into profit faster.",
+    "tag": "bad",
+    "title": "50 Years on Top Isn\u2019t Saving Ford Stock",
+    "why": "High warranty bills and unprofitable electric vehicles drain company money."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://www.fool.com/investing/2026/12/30/fords-hybrid-sales-sputtered-but-its-strategy-is-far-from-running-out-of-gas/",
+    "plain": "Ford reported a drop in hybrid vehicle sales, though experts say the overall business strategy is still moving forward.",
+    "source": "Motley Fool",
+    "summary": "There's a big reason you can't look at Ford's headline hybrid sales decline and make strong conclusions.",
+    "tag": "mixed",
+    "title": "Ford's Hybrid Sales Sputtered, but Its Strategy Is Far From Running Out of Gas",
+    "why": "Hybrid sales dropped, but the broader plan is continuing."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://247wallst.com/investing/2026/12/30/ford-yields-over-6-but-retirees-can-earn-more-than-4-without-taking-stock-market-risk/",
+    "plain": "Ford offers a high dividend payout to shareholders, but the company has cut these cash payments in the past.",
+    "source": "24/7 Wall St.",
+    "summary": "Ford and Kraft Heinz both pay fat dividends, and both have slashed them before. Weigh a suspension on record, a shrinking business, and a tax bill that can flip the math before you chase the bigger yield.",
+    "tag": "bad",
+    "title": "Ford Yields Over 6% but Retirees Can Earn More Than 4% Without Taking Stock Market Risk",
+    "why": "A shrinking business history means payments could be reduced again."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://www.trefis.com/stock/tsla/articles/640071/tesla-stock-at-384-does-selling-more-cars-pay-you/2026-12-30",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Say you own Tesla. Good news may be coming. It may have sold more cars in 2026 than in any year before. But it now makes about half as much profit on each car as in 2022. So how good is the news for you.",
     "tag": "neutral",
-    "title": "I\u2019m 71 And, Buying Tesla Shares Because It Is A Car Company",
-    "why": "This is an opinion piece about other companies rather than Ford business news."
+    "title": "Tesla Stock At $384: Does Selling More Cars Pay You?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://www.fool.com/investing/2026/12/30/detroit-s-big-three-just-hit-an-unfortunate-milestone/",
+    "plain": "Detroit carmakers like Ford are realizing that filling showrooms with high-priced vehicles has negative consequences.",
+    "source": "Motley Fool",
+    "summary": "Detroit is finding out that having a showroom full of expensive vehicles has its drawbacks.",
+    "tag": "bad",
+    "title": "Detroit's Big Three Just Hit an Unfortunate Milestone",
+    "why": "Expensive vehicles have drawbacks that hurt overall business results."
    }
   ],
-  "overview": "Ford celebrates long-running truck sales and new vehicle launches, while facing rising material costs and growing competition from hybrid and electric vehicle makers."
+  "overview": "Ford is celebrating long-running truck sales, but faces heavy warranty repair costs, money-losing electric vehicles, and slowing hybrid sales."
  },
- "news_fetched": "2026-12-30",
+ "news_fetched": "2026-12-31",
  "profile": {
   "beta": 1.883,
   "city": "Dearborn",
   "country": "United States",
   "employees": 169000.0,
-  "forward_pe": 6.7105103,
+  "forward_pe": 6.6622715,
   "high_52w": 17.78,
   "industry": "Auto Manufacturers",
   "long_name": "Ford Motor Company",
   "low_52w": 11.05,
-  "market_cap": 49995083776.0,
+  "market_cap": 49635696640.0,
   "profit_margin": -0.041690003,
   "quote_type": "EQUITY",
   "revenue": 186965000192.0,

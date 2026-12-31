@@ -102,128 +102,128 @@
  },
  "news": [
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/video/can-oracle-survive-its-massive-ai-bet-184309596.html",
+   "date": "2026-12-31",
+   "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
+   "source": "TheStreet",
+   "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
+   "title": "Why AI hardware wins or loses before customers ever use it"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-signaling-mustafa-suleyman-010955633.html",
+   "source": "Simply Wall St.",
+   "summary": "Microsoft (NasdaqGS:MSFT) AI chief Mustafa Suleyman outlined 15 predictions for artificial intelligence in 2027. His outlook includes AI systems that can outperform humans in many tasks and automate large parts of office work. Suleyman also highlighted potential medical breakthroughs powered by AI and a higher risk of cyberattacks using advanced models. Suleyman's 2027 AI forecast only captures one side of how Microsoft is thinking about artificial intelligence right now. Ask Charlie which...",
+   "title": "What Is Microsoft (MSFT) Signaling With Mustafa Suleyman\u2019s 15 AI Predictions?"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.tikr.com/blog/aggressive-hold-ai-labs-liable-for-the-rules-they-are-already-breaking-demands-bill-gurley-anthropic-is-first-up?ref=yahoofinance&tlnk=yf-261230-fpcxx9gx",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAnthropic (ANT) announced it was removing a device-data collection test from Claude Desktop following user backlash. The test ran on fewer than 10% of individual Claude Desktop accounts.",
+   "title": "Aggressive: Hold AI Labs Liable \u201cfor the Rules They Are Already Breaking,\u201d Demands Bill Gurley. Anthropic Is First Up"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://247wallst.com/investing/2026/12/30/jim-cramer-has-been-picking-stocks-for-decades-but-says-your-first-10000-belongs-in-an-index-fund/",
+   "source": "24/7 Wall St.",
+   "summary": "Cramer's rule for new investors hasn't budged since 2019, but the fund behind it has quietly reshuffled its biggest bets. What does that simple starter choice really hold, and what risk hides inside it?",
+   "title": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/video/microsofts-ai-chief-makes-15-bold-predictions-for-2027-142541753.html",
    "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance's Brian Sozzi and his panel of experts take a deep dive into Oracle's (ORCL) balance sheet to assess the company's financial health and whether it can deliver on its AI ambitions or is headed for serious financial trouble.\n\nToday's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief.",
-   "title": "Can Oracle survive its massive AI bet?"
+   "summary": "Microsoft (MSFT) AI CEO Mustafa Suleyman has unveiled his 15 Predictions for AI in 2027, forecasting a year defined by AI systems outsmarting humans, major medical breakthroughs, widespread automation of white-collar tasks, and escalating cybersecurity risks.\n\nThe 8:30 hosts, Julie Hyman and Jake Conley, welcome Interactive Brokers Chief Strategist Steve Sosnick to break down Suleyman's predictions and explore what they could mean for businesses, workers, and investors.",
+   "title": "Microsoft's AI chief makes 15 bold predictions for 2027"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/video/ai-isnt-triggering-mass-layoffs-its-quietly-freezing-out-new-grads-142455120.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Drew Pettit, Roundhill Investments Chief Investment Strategist, joins Yahoo Finance's Brooke DiPalma and Jake Conley to discuss research from MIT and Microsoft (MSFT) suggesting AI is hurting the job market most for early-career workers, mainly through reduced hiring and stagnant or falling wages rather than sweeping layoffs.",
-   "title": "AI isn't triggering mass layoffs. It's quietly freezing out new grads."
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.trefis.com/stock/panw/articles/639739/after-167-palo-alto-networks-upside-starts-small/2026-12-29",
-   "source": "Trefis",
-   "summary": "Most people who own Palo Alto Networks see a cybersecurity stock that has already had its big year, and that's fair, since the shares returned about 167% over the past year, against about 8% for the S&P 500. What could push them meaningfully higher from here is a product that is still small. We think it is real and selling, but the price appears to assume it gets big, and Palo Alto's profit hasn't kept up with its sales.",
-   "title": "After 167%, Palo Alto Networks' Upside Starts Small"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
-   "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.trefis.com/stock/ionq/articles/639811/why-ionq-s-sold-out-year-doesn-t-settle-the-stock/2026-12-29",
-   "source": "Trefis",
-   "summary": "IonQ says it has sold out all the Superion 256 quantum computers it can build in 2027. That sounds like growth already locked in, and the orders are plainly coming in. What a sold-out year does not tell you is how much money it means, because management has not said how many machines that is or what 2027 revenue could be.",
-   "title": "Why IonQ's Sold-Out Year Doesn't Settle The Stock"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.trefis.com/stock/orcl/articles/639813/oracle-stock-halved-yet-buying-now-may-be-early/2026-12-29",
-   "source": "Trefis",
-   "summary": "Oracle stock has lost more than half its value since its early June high, and it now costs about what the S&P 500 does on earnings. That looks like a chance to buy a company whose sales grew by more than a third in the quarter that ended in November. But Oracle hasn't turned that growth into cash yet, and whether buying now is too early depends on when it does.",
-   "title": "Oracle Stock Halved, Yet Buying Now May Be Early"
+   "date": "2026-12-30",
+   "link": "https://www.fool.com/investing/2026/12/30/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up/",
+   "source": "Motley Fool",
+   "summary": "Microsoft still has a strong outlook despite a weak 2026.",
+   "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "d4b586d1183f",
+  "by": "rules",
+  "digest": "ba3f6fc1caf8",
   "items": [
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/video/can-oracle-survive-its-massive-ai-bet-184309596.html",
+    "date": "2026-12-31",
+    "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
+    "tag": "good",
+    "title": "Why AI hardware wins or loses before customers ever use it",
+    "why": ""
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-signaling-mustafa-suleyman-010955633.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "Microsoft (NasdaqGS:MSFT) AI chief Mustafa Suleyman outlined 15 predictions for artificial intelligence in 2027. His outlook includes AI systems that can outperform humans in many tasks and automate large parts of office work. Suleyman also highlighted potential medical breakthroughs powered by AI and a higher risk of cyberattacks using advanced models. Suleyman's 2027 AI forecast only captures one side of how Microsoft is thinking about artificial intelligence right now. Ask Charlie which...",
+    "tag": "good",
+    "title": "What Is Microsoft (MSFT) Signaling With Mustafa Suleyman\u2019s 15 AI Predictions?",
+    "why": ""
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.tikr.com/blog/aggressive-hold-ai-labs-liable-for-the-rules-they-are-already-breaking-demands-bill-gurley-anthropic-is-first-up?ref=yahoofinance&tlnk=yf-261230-fpcxx9gx",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAnthropic (ANT) announced it was removing a device-data collection test from Claude Desktop following user backlash. The test ran on fewer than 10% of individual Claude Desktop accounts.",
+    "tag": "neutral",
+    "title": "Aggressive: Hold AI Labs Liable \u201cfor the Rules They Are Already Breaking,\u201d Demands Bill Gurley. Anthropic Is First Up",
+    "why": ""
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://247wallst.com/investing/2026/12/30/jim-cramer-has-been-picking-stocks-for-decades-but-says-your-first-10000-belongs-in-an-index-fund/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Cramer's rule for new investors hasn't budged since 2019, but the fund behind it has quietly reshuffled its biggest bets. What does that simple starter choice really hold, and what risk hides inside it?",
+    "tag": "neutral",
+    "title": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
+    "why": ""
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/video/microsofts-ai-chief-makes-15-bold-predictions-for-2027-142541753.html",
     "plain": "",
     "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance's Brian Sozzi and his panel of experts take a deep dive into Oracle's (ORCL) balance sheet to assess the company's financial health and whether it can deliver on its AI ambitions or is headed for serious financial trouble.\n\nToday's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief.",
+    "summary": "Microsoft (MSFT) AI CEO Mustafa Suleyman has unveiled his 15 Predictions for AI in 2027, forecasting a year defined by AI systems outsmarting humans, major medical breakthroughs, widespread automation of white-collar tasks, and escalating cybersecurity risks.\n\nThe 8:30 hosts, Julie Hyman and Jake Conley, welcome Interactive Brokers Chief Strategist Steve Sosnick to break down Suleyman's predictions and explore what they could mean for businesses, workers, and investors.",
     "tag": "neutral",
-    "title": "Can Oracle survive its massive AI bet?",
+    "title": "Microsoft's AI chief makes 15 bold predictions for 2027",
     "why": ""
    },
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/video/ai-isnt-triggering-mass-layoffs-its-quietly-freezing-out-new-grads-142455120.html",
-    "plain": "Research from Microsoft and MIT shows artificial intelligence is hurting the job market for new workers by reducing hiring and wages.",
-    "source": "Yahoo Finance Video",
-    "summary": "Drew Pettit, Roundhill Investments Chief Investment Strategist, joins Yahoo Finance's Brooke DiPalma and Jake Conley to discuss research from MIT and Microsoft (MSFT) suggesting AI is hurting the job market most for early-career workers, mainly through reduced hiring and stagnant or falling wages rather than sweeping layoffs.",
-    "tag": "neutral",
-    "title": "AI isn't triggering mass layoffs. It's quietly freezing out new grads.",
-    "why": "It studies workplace trends without directly impacting Microsoft business operations."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.trefis.com/stock/panw/articles/639739/after-167-palo-alto-networks-upside-starts-small/2026-12-29",
+    "date": "2026-12-30",
+    "link": "https://www.fool.com/investing/2026/12/30/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up/",
     "plain": "",
-    "source": "Trefis",
-    "summary": "Most people who own Palo Alto Networks see a cybersecurity stock that has already had its big year, and that's fair, since the shares returned about 167% over the past year, against about 8% for the S&P 500. What could push them meaningfully higher from here is a product that is still small. We think it is real and selling, but the price appears to assume it gets big, and Palo Alto's profit hasn't kept up with its sales.",
-    "tag": "neutral",
-    "title": "After 167%, Palo Alto Networks' Upside Starts Small",
-    "why": ""
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
-    "tag": "neutral",
-    "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.trefis.com/stock/ionq/articles/639811/why-ionq-s-sold-out-year-doesn-t-settle-the-stock/2026-12-29",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "IonQ says it has sold out all the Superion 256 quantum computers it can build in 2027. That sounds like growth already locked in, and the orders are plainly coming in. What a sold-out year does not tell you is how much money it means, because management has not said how many machines that is or what 2027 revenue could be.",
-    "tag": "neutral",
-    "title": "Why IonQ's Sold-Out Year Doesn't Settle The Stock",
-    "why": ""
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.trefis.com/stock/orcl/articles/639813/oracle-stock-halved-yet-buying-now-may-be-early/2026-12-29",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "Oracle stock has lost more than half its value since its early June high, and it now costs about what the S&P 500 does on earnings. That looks like a chance to buy a company whose sales grew by more than a third in the quarter that ended in November. But Oracle hasn't turned that growth into cash yet, and whether buying now is too early depends on when it does.",
-    "tag": "neutral",
-    "title": "Oracle Stock Halved, Yet Buying Now May Be Early",
+    "source": "Motley Fool",
+    "summary": "Microsoft still has a strong outlook despite a weak 2026.",
+    "tag": "mixed",
+    "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
     "why": ""
    }
   ],
-  "overview": "Microsoft and MIT research shows that artificial intelligence is reducing job opportunities and wage growth for new college graduates."
+  "overview": null
  },
- "news_fetched": "2026-12-30",
+ "news_fetched": "2026-12-31",
  "profile": {
   "beta": 1.057,
   "city": "Redmond",
   "country": "United States",
   "employees": 223000.0,
-  "forward_pe": 19.062391,
+  "forward_pe": 19.076014,
   "high_52w": 559.15,
   "industry": "Software - Infrastructure",
   "long_name": "Microsoft Corporation",
   "low_52w": 349.2,
-  "market_cap": 3429713575936.0,
-  "pe": 24.104383,
+  "market_cap": 3432164360192.0,
+  "pe": 24.121609,
   "profit_margin": 0.41169998,
   "quote_type": "EQUITY",
   "revenue": 346444988416.0,

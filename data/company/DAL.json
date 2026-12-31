@@ -59,146 +59,147 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "The customers are individual travelers, businesses, and organizations that need cargo shipped.",
-  "date": "2026-11-30",
-  "makes_money": "Money comes in when people pay for flights and vacation packages, and when other companies pay for cargo shipping and airplane repairs.",
+  "customers": "Its customers are everyday passengers, businesses shipping cargo, and other companies needing airplane repairs.",
+  "date": "2026-12-31",
+  "makes_money": "Delta brings in money by selling tickets to travelers, shipping cargo, repairing airplanes, and selling vacation packages.",
   "one_liner": "Delta Air Lines flies people and cargo all over the world.",
   "sells": [
-   "Airline tickets",
+   "Airplane tickets for passengers",
    "Cargo transport",
-   "Aircraft repair services",
+   "Airplane repair and maintenance",
    "Vacation packages"
   ],
   "things_to_know": [
-   "The company operates through two segments named Airline and Refinery.",
-   "It relies on large hubs in major cities to connect its domestic and international network."
+   "Delta operates a massive fleet of about 1,314 aircraft.",
+   "The company runs an oil refinery in addition to its airline business.",
+   "Delta relies heavily on major travel hubs in cities like Atlanta, New York, and international locations."
   ],
-  "what_it_does": "Delta flies passengers and cargo to many cities across the United States and other countries. The company also fixes airplanes for others and sells vacation packages. It operates a large fleet of about 1,314 aircraft."
+  "what_it_does": "Delta Air Lines is a big airline that flies passengers and cargo to many places in the United States and other countries. The company also runs an oil refinery, fixes airplanes for others, and sells vacation packages."
  },
  "news": [
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-climbed-210745865.html",
-   "source": "Simply Wall St.",
-   "summary": "If Delta Air Lines was on your watchlist rather than in your portfolio, the return may sting. For Delta Air Lines shareholders, the return from the start of the year was 22.3%, including dividends. That result came after analysts opened 2025 split between a premium heavy, international growth story and a harsher view that domestic cabin weakness and tariffs could squeeze margins. If you rewind to that starting line, which business assumption would you have trusted more, premium resilience or...",
-   "title": "Delta Air Lines (DAL) Climbed While Profit Fell"
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-advances-215003822.html",
+   "source": "Zacks",
+   "summary": "Delta Air Lines (DAL) closed at $84.47 in the latest trading session, marking a +1.6% move from the prior day.",
+   "title": "Delta Air Lines (DAL) Advances While Market Declines: Some Information for Investors"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://www.trefis.com/stock/ccl/articles/639825/carnival-s-2-3-billion-fuel-bill-matters-more-than-cuba/2026-12-29",
-   "source": "Trefis",
-   "summary": "When cruise stocks drop on the day the US strikes Cuba, the natural reading is that the risk sits on the map. Carnival Corporation fell about 2% on Monday while the S&P 500 fund barely moved, and cruise lines were singled out among the day's movers. Yet oil, the price that sets Carnival's fuel bill, fell that day. We think Cuba is the headline, while the bill that decides Carnival's profit is fuel, paid by a company that still owes far more than its main rival relative to its stock market value.",
-   "title": "Carnival's $2.3 Billion Fuel Bill Matters More Than Cuba"
+   "date": "2026-12-30",
+   "link": "https://www.fool.com/investing/2026/12/30/warren-buffett-s-successor-greg-abel-has-been-betting-big-on-these-3-stocks/",
+   "source": "Motley Fool",
+   "summary": "A new position, a stock that Warren Buffett initiated, and a valuation call, make up a list of three stocks Greg Abel has bet big on.",
+   "title": "Warren Buffett's Successor, Greg Abel, Has Been Betting Big on These 3 Stocks"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://www.tikr.com/blog/trump-on-80-oil-its-a-small-price-to-pay-exxons-war-premium-is-fading?ref=yahoofinance&tlnk=yf-261229-xc8f5wrw",
-   "source": "TIKR",
-   "summary": "Key TakeawaysUS crude fell 4% on Dec. 23 after President Trump ruled out immediate new action on Iran, and he called $80 oil \u201ca lot better than $121.",
-   "title": "Trump on $80 Oil: It\u2019s \u201cA Small Price to Pay.\u201d Exxon\u2019s War Premium Is Fading"
+   "date": "2026-12-30",
+   "link": "https://beincrypto.com/trump-ukraine-peace-oil-airline-stocks-bitcoin/?utm_source=yahoo&utm_medium=syndication",
+   "source": "BeInCrypto",
+   "summary": "Oil falls nearly 9%, airline stocks rally and Bitcoin crosses $49,000 as Trump hints at an end to the Ukraine war. What should investors expect next?",
+   "title": "How Stocks and Bitcoin Reacted to Trump\u2019s Ukraine Peace Signal"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-slide-cuba-110458532.html",
-   "source": "Fortune",
-   "summary": "The negativity in America contrasted with global markets. Europe was broadly up in early trading. In Asia, markets in South Korea, Japan and China all rose.",
-   "title": "U.S. stock futures slide: Cuba bombing hurts airline shares as Trump rails against lack of international support"
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-buys-308-million-112636477.html",
+   "source": "GuruFocus.com",
+   "summary": "Class B shares edged lower to $588.4 after Berkshire's airline stake passed 10%.",
+   "title": "Berkshire Hathaway Buys $308 Million of Delta, but Its Bigger Purchase Is Berkshire Stock"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/economy/policy/articles/faa-restricts-us-flights-over-094501783.html",
-   "source": "MT Newswires",
-   "summary": "(Updates with details on Delta Air Lines in the fourth paragraph.) The US Federal Aviation Admini",
-   "title": "Update: FAA Restricts US Flights Over Cuban Airspace"
+   "date": "2026-12-30",
+   "link": "https://247wallst.com/investing/2026/12/30/warren-buffett-sold-delta-near-24-in-2020-and-said-the-world-changed-for-airlines-this-month-greg-abels-berkshire-paid-81-a-share-for-308-million-more/",
+   "source": "24/7 Wall St.",
+   "summary": "Warren Buffett sold Delta near $24 a share in 2020 and said the world had changed for airlines. Berkshire paid about $81 for more in December. Here is where a saver who sold with him and one who held 1,000 shares stand today.",
+   "title": "Warren Buffett Sold Delta Near $24 in 2020 and Said \u2018the World Changed for Airlines.\u2019 This Month Greg Abel\u2019s Berkshire Paid $81 a Share for $308 Million More"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cuban-airspace-ban-require-action-070554792.html",
-   "source": "Simply Wall St.",
-   "summary": "Delta Air Lines recently faced operational disruption after U.S. military airstrikes on Cuba led the FAA to restrict U.S. carriers from Cuban airspace, pressuring routes and schedules for travel focused stocks. This airspace ban adds a fresh external shock to Delta Air Lines at a time when fuel costs and demand management already play a central role in keeping thin airline margins intact. We will now look at how Delta Air Lines' investment narrative around disciplined capacity and thin...",
-   "title": "Should Cuban Airspace Ban Require Action From Delta Stock Investors?"
+   "date": "2026-12-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/dal-rcl-crushed-travel-peers-2026-delta-airlines-royal-caribbean-outran-energy-shock/cNdyHJdRaQ4",
+   "source": "Stocktwits",
+   "summary": "Delta and Royal Caribbean outperformed travel rivals in 2026 despite soaring fuel costs, as premium customers and pricing power lifted the stocks.",
+   "title": "DAL And RCL Crushed Travel Peers In 2026 \u2013 How Delta Airlines And Royal Caribbean Outran Energy Shock"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "70f6a06b05e7",
+  "digest": "1acf7a22ed9b",
   "items": [
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-climbed-210745865.html",
-    "plain": "Delta saw its profit fall over the year.",
-    "source": "Simply Wall St.",
-    "summary": "If Delta Air Lines was on your watchlist rather than in your portfolio, the return may sting. For Delta Air Lines shareholders, the return from the start of the year was 22.3%, including dividends. That result came after analysts opened 2025 split between a premium heavy, international growth story and a harsher view that domestic cabin weakness and tariffs could squeeze margins. If you rewind to that starting line, which business assumption would you have trusted more, premium resilience or...",
-    "tag": "bad",
-    "title": "Delta Air Lines (DAL) Climbed While Profit Fell",
-    "why": "Lower profit means less money kept by the business."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.trefis.com/stock/ccl/articles/639825/carnival-s-2-3-billion-fuel-bill-matters-more-than-cuba/2026-12-29",
-    "plain": "Cruise stocks dropped after U.S. strikes on Cuba, while oil prices fell.",
-    "source": "Trefis",
-    "summary": "When cruise stocks drop on the day the US strikes Cuba, the natural reading is that the risk sits on the map. Carnival Corporation fell about 2% on Monday while the S&P 500 fund barely moved, and cruise lines were singled out among the day's movers. Yet oil, the price that sets Carnival's fuel bill, fell that day. We think Cuba is the headline, while the bill that decides Carnival's profit is fuel, paid by a company that still owes far more than its main rival relative to its stock market value.",
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-advances-215003822.html",
+    "plain": "Delta's stock price went up by 1.6 percent in the latest trading session while the overall market dropped.",
+    "source": "Zacks",
+    "summary": "Delta Air Lines (DAL) closed at $84.47 in the latest trading session, marking a +1.6% move from the prior day.",
     "tag": "neutral",
-    "title": "Carnival's $2.3 Billion Fuel Bill Matters More Than Cuba",
-    "why": "This headline focuses on a cruise company instead of Delta."
+    "title": "Delta Air Lines (DAL) Advances While Market Declines: Some Information for Investors",
+    "why": "Stock price changes do not change everyday business operations."
    },
    {
-    "date": "2026-12-29",
-    "link": "https://www.tikr.com/blog/trump-on-80-oil-its-a-small-price-to-pay-exxons-war-premium-is-fading?ref=yahoofinance&tlnk=yf-261229-xc8f5wrw",
-    "plain": "U.S. crude oil prices fell after the president ruled out new action on Iran.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysUS crude fell 4% on Dec. 23 after President Trump ruled out immediate new action on Iran, and he called $80 oil \u201ca lot better than $121.",
+    "date": "2026-12-30",
+    "link": "https://www.fool.com/investing/2026/12/30/warren-buffett-s-successor-greg-abel-has-been-betting-big-on-these-3-stocks/",
+    "plain": "Greg Abel, Warren Buffett's successor at Berkshire Hathaway, has been making large stock investments.",
+    "source": "Motley Fool",
+    "summary": "A new position, a stock that Warren Buffett initiated, and a valuation call, make up a list of three stocks Greg Abel has bet big on.",
+    "tag": "neutral",
+    "title": "Warren Buffett's Successor, Greg Abel, Has Been Betting Big on These 3 Stocks",
+    "why": "Buying shares is a financial transaction, not direct business operations."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://beincrypto.com/trump-ukraine-peace-oil-airline-stocks-bitcoin/?utm_source=yahoo&utm_medium=syndication",
+    "plain": "Airline stocks rallied after oil prices fell nearly nine percent following hints of peace in Ukraine.",
+    "source": "BeInCrypto",
+    "summary": "Oil falls nearly 9%, airline stocks rally and Bitcoin crosses $49,000 as Trump hints at an end to the Ukraine war. What should investors expect next?",
     "tag": "good",
-    "title": "Trump on $80 Oil: It\u2019s \u201cA Small Price to Pay.\u201d Exxon\u2019s War Premium Is Fading",
-    "why": "Cheaper oil lowers the fuel costs for airlines."
+    "title": "How Stocks and Bitcoin Reacted to Trump\u2019s Ukraine Peace Signal",
+    "why": "Lower oil prices reduce fuel costs for operating flights."
    },
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-slide-cuba-110458532.html",
-    "plain": "U.S. stock futures slid and airline shares were hurt following events involving Cuba.",
-    "source": "Fortune",
-    "summary": "The negativity in America contrasted with global markets. Europe was broadly up in early trading. In Asia, markets in South Korea, Japan and China all rose.",
-    "tag": "bad",
-    "title": "U.S. stock futures slide: Cuba bombing hurts airline shares as Trump rails against lack of international support",
-    "why": "Events that hurt airline shares can disrupt normal business operations."
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-buys-308-million-112636477.html",
+    "plain": "Berkshire Hathaway bought 308 million dollars worth of Delta shares, bringing its total ownership above 10 percent.",
+    "source": "GuruFocus.com",
+    "summary": "Class B shares edged lower to $588.4 after Berkshire's airline stake passed 10%.",
+    "tag": "neutral",
+    "title": "Berkshire Hathaway Buys $308 Million of Delta, but Its Bigger Purchase Is Berkshire Stock",
+    "why": "Share purchases change ownership stakes rather than company operations."
    },
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/economy/policy/articles/faa-restricts-us-flights-over-094501783.html",
-    "plain": "The aviation authority restricted U.S. flights over Cuban airspace, impacting Delta.",
-    "source": "MT Newswires",
-    "summary": "(Updates with details on Delta Air Lines in the fourth paragraph.) The US Federal Aviation Admini",
-    "tag": "bad",
-    "title": "Update: FAA Restricts US Flights Over Cuban Airspace",
-    "why": "Flight restrictions force airlines to change routes and schedules."
+    "date": "2026-12-30",
+    "link": "https://247wallst.com/investing/2026/12/30/warren-buffett-sold-delta-near-24-in-2020-and-said-the-world-changed-for-airlines-this-month-greg-abels-berkshire-paid-81-a-share-for-308-million-more/",
+    "plain": "Berkshire Hathaway bought more Delta shares at about 81 dollars each, years after selling shares during the pandemic.",
+    "source": "24/7 Wall St.",
+    "summary": "Warren Buffett sold Delta near $24 a share in 2020 and said the world had changed for airlines. Berkshire paid about $81 for more in December. Here is where a saver who sold with him and one who held 1,000 shares stand today.",
+    "tag": "neutral",
+    "title": "Warren Buffett Sold Delta Near $24 in 2020 and Said \u2018the World Changed for Airlines.\u2019 This Month Greg Abel\u2019s Berkshire Paid $81 a Share for $308 Million More",
+    "why": "Purchasing shares in the open market does not alter daily business."
    },
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/cuban-airspace-ban-require-action-070554792.html",
-    "plain": "Delta faced operational disruptions and route pressures after the Cuban airspace ban.",
-    "source": "Simply Wall St.",
-    "summary": "Delta Air Lines recently faced operational disruption after U.S. military airstrikes on Cuba led the FAA to restrict U.S. carriers from Cuban airspace, pressuring routes and schedules for travel focused stocks. This airspace ban adds a fresh external shock to Delta Air Lines at a time when fuel costs and demand management already play a central role in keeping thin airline margins intact. We will now look at how Delta Air Lines' investment narrative around disciplined capacity and thin...",
-    "tag": "bad",
-    "title": "Should Cuban Airspace Ban Require Action From Delta Stock Investors?",
-    "why": "Operational disruptions add stress to airline profit margins."
+    "date": "2026-12-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/dal-rcl-crushed-travel-peers-2026-delta-airlines-royal-caribbean-outran-energy-shock/cNdyHJdRaQ4",
+    "plain": "Delta beat travel rivals in 2026 by relying on wealthy customers and strong pricing power to handle high fuel costs.",
+    "source": "Stocktwits",
+    "summary": "Delta and Royal Caribbean outperformed travel rivals in 2026 despite soaring fuel costs, as premium customers and pricing power lifted the stocks.",
+    "tag": "good",
+    "title": "DAL And RCL Crushed Travel Peers In 2026 \u2013 How Delta Airlines And Royal Caribbean Outran Energy Shock",
+    "why": "Strong customer demand and high prices increase revenue."
    }
   ],
-  "overview": "Delta Air Lines saw profits fall while facing new route disruptions after U.S. restrictions on Cuban airspace."
+  "overview": "Delta's stock rose recently, and Berkshire Hathaway bought more shares in the airline. Delta also outperformed competitors in 2026 despite high fuel costs."
  },
- "news_fetched": "2026-12-30",
+ "news_fetched": "2026-12-31",
  "profile": {
   "beta": 1.393,
   "city": "Atlanta",
   "country": "United States",
   "employees": 100000.0,
-  "forward_pe": 11.130032,
+  "forward_pe": 11.30808,
   "high_52w": 95.68,
   "industry": "Airlines",
   "long_name": "Delta Air Lines, Inc.",
   "low_52w": 55.28,
-  "market_cap": 54698835968.0,
-  "pe": 16.594809,
+  "market_cap": 55573860352.0,
+  "pe": 16.86028,
   "profit_margin": 0.04581,
   "quote_type": "EQUITY",
   "revenue": 71799996416.0,

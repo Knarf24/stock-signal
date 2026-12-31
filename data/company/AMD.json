@@ -20,128 +20,128 @@
  },
  "news": [
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/video/the-biggest-stock-winners-of-2026-140932806.html",
+   "date": "2026-12-31",
+   "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
+   "source": "TheStreet",
+   "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
+   "title": "Why AI hardware wins or loses before customers ever use it"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/open-ai-reportedly-weighs-full-vertical-integration-as-ai-reshapes-silicon-and-data-centers/cNdzLKLRaXT",
+   "source": "Stocktwits",
+   "summary": "OpenAI hardware chief Richard Ho told Semafor that AI-driven optimization could eventually push the company to build its own chip fabrication plants.",
+   "title": "OpenAI Reportedly Weighs \u2018Full Vertical Integration\u2019 As AI Reshapes Silicon and Data Centers"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
    "source": "Yahoo Finance Video",
-   "summary": "Roundhill Investments chief investment strategist Drew Pettit joins Jake Conley and Brooke DiPalma on The 8:30 to discuss one of the biggest stock winners of 2026.",
-   "title": "The biggest stock winners of 2026"
+   "summary": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
+   "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://www.fool.com/investing/2026/12/29/amd-vs-nvidia-here-s-the-deciding-factor-on-which-is-the-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "AMD is the safer pick while Nvidia has more upside potential.",
-   "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html",
    "source": "Yahoo Finance Video",
-   "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
-   "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?"
+   "summary": "Google (GOOG) showed with Gemini 4 Neon how custom silicon can deliver an edge on cost and pricing, and now OpenAI (OPAI.PVT) wants the same with Jalape\u00f1o. Deirdre Bosa argues the chip may not fix OpenAI's (OPAI.PVT) losses before an IPO, but it could change the narrative. Daniel Newman, CEO of The Futurum Group, joins to discuss the chip race and the Big Tech balance sheets behind it.",
+   "title": "OpenAI's chip bet could change its IPO story"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/technology/ai/articles/baidu-bidu-stock-slides-nearly-214757290.html",
-   "source": "TipRanks",
-   "summary": "Baidu Inc. (BIDU) shares fell 3.96% to $60.90 on Monday, approaching their 52-week low, as investors sold Chinese technology stocks ahead of tighter U.S. restrictions on advanced AI chip exports. The sell-off followed President Donald Trump\u2019s announcement on Sunday that he would allow the Export Controls Modernization Act of 2026 to become law without his signature. The legislation, which passed unanimously in both chambers of Congress, is set to become law on January 1, 2027. The timing is far",
-   "title": "Baidu (BIDU) Stock Slides Nearly 4% as Trump\u2019s Chip Decision Puts AI Growth at Risk"
+   "date": "2026-12-30",
+   "link": "https://www.tikr.com/blog/oracle-is-done-with-the-capital-raising-for-four-years-per-jim-lebenthal-that-takes-away-the-bears-favorite-argument?ref=yahoofinance&tlnk=yf-261230-6f2g7x8m",
+   "source": "TIKR",
+   "summary": "Key TakeawaysOracle Corporation (ORCL) says its $20 billion capital raise completes funding for its planned investment cycle through fiscal 2030, excluding debt refinancing. Broadcom (AVGO) reportedly agreed to lend Oracle up to $15.",
+   "title": "Oracle Is \u201cDone With the Capital Raising\u201d for Four Years, per Jim Lebenthal. That Takes Away the Bears\u2019 Favorite Argument"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
-   "source": "GuruFocus.com",
-   "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
-   "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- NVIDIA Corporation (NASDAQ:NVDA) is confronting a notable shift in its competitive landscape as major cloud and artificial intelligence customers increasingly weigh rival processors following a month of executive upheaval and political scrutiny in Washington. According to a Reuters report citing interviews with a dozen industry executives and political strategists, buyers who previously hesitated to explore alternatives out of fear of jeopardizing their chip allocations are now",
-   "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters"
+   "date": "2026-12-30",
+   "link": "https://www.trefis.com/stock/smci/articles/640185/super-micro-stock-demand-isn-t-what-holds-it-back/2026-12-30",
+   "source": "Trefis",
+   "summary": "When an AI server maker's stock drops hard, the easy guess is that demand for its servers is fading. Super Micro Computer stock lost about 36% over the past three months, against a drop of about 4% for the S&P 500. Yet on November 3 the company raised its sales target for its fiscal year, and management said demand is not what limits it. Super Micro's upside sits mostly in orders it has already taken, waiting on its customers' data centers.",
+   "title": "Super Micro's Backlog Waits on Customer Build-Outs"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "e7172992f4ac",
+  "by": "gemini",
+  "digest": "648026ea83b4",
   "items": [
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/video/the-biggest-stock-winners-of-2026-140932806.html",
-    "plain": "",
+    "date": "2026-12-31",
+    "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
+    "plain": "As big companies spend billions on artificial intelligence gear, checking for quality before customers use it becomes a major challenge.",
+    "source": "TheStreet",
+    "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
+    "tag": "mixed",
+    "title": "Why AI hardware wins or loses before customers ever use it",
+    "why": "Testing is costly, but high quality keeps hardware sales strong."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/open-ai-reportedly-weighs-full-vertical-integration-as-ai-reshapes-silicon-and-data-centers/cNdzLKLRaXT",
+    "plain": "OpenAI is reportedly thinking about building its own chip factories to better optimize its artificial intelligence systems.",
+    "source": "Stocktwits",
+    "summary": "OpenAI hardware chief Richard Ho told Semafor that AI-driven optimization could eventually push the company to build its own chip fabrication plants.",
+    "tag": "bad",
+    "title": "OpenAI Reportedly Weighs \u2018Full Vertical Integration\u2019 As AI Reshapes Silicon and Data Centers",
+    "why": "A key customer could become a maker of its own chips."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
+    "plain": "An industry expert believes that a new custom chip from OpenAI will probably not reduce Nvidia's dominant market lead.",
     "source": "Yahoo Finance Video",
-    "summary": "Roundhill Investments chief investment strategist Drew Pettit joins Jake Conley and Brooke DiPalma on The 8:30 to discuss one of the biggest stock winners of 2026.",
+    "summary": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
     "tag": "neutral",
-    "title": "The biggest stock winners of 2026",
-    "why": ""
+    "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+    "why": "It discusses market competition without affecting sales directly."
    },
    {
-    "date": "2026-12-29",
-    "link": "https://www.fool.com/investing/2026/12/29/amd-vs-nvidia-here-s-the-deciding-factor-on-which-is-the-better-buy-for-2027/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "AMD is the safer pick while Nvidia has more upside potential.",
-    "tag": "neutral",
-    "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
-    "why": ""
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
-    "plain": "",
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html",
+    "plain": "Custom chips could change how OpenAI tells its business story, though they may not fix ongoing financial losses before going public.",
     "source": "Yahoo Finance Video",
-    "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
+    "summary": "Google (GOOG) showed with Gemini 4 Neon how custom silicon can deliver an edge on cost and pricing, and now OpenAI (OPAI.PVT) wants the same with Jalape\u00f1o. Deirdre Bosa argues the chip may not fix OpenAI's (OPAI.PVT) losses before an IPO, but it could change the narrative. Daniel Newman, CEO of The Futurum Group, joins to discuss the chip race and the Big Tech balance sheets behind it.",
     "tag": "neutral",
-    "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-    "why": ""
+    "title": "OpenAI's chip bet could change its IPO story",
+    "why": "It focuses on company storytelling rather than actual business operations."
    },
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/technology/ai/articles/baidu-bidu-stock-slides-nearly-214757290.html",
-    "plain": "",
-    "source": "TipRanks",
-    "summary": "Baidu Inc. (BIDU) shares fell 3.96% to $60.90 on Monday, approaching their 52-week low, as investors sold Chinese technology stocks ahead of tighter U.S. restrictions on advanced AI chip exports. The sell-off followed President Donald Trump\u2019s announcement on Sunday that he would allow the Export Controls Modernization Act of 2026 to become law without his signature. The legislation, which passed unanimously in both chambers of Congress, is set to become law on January 1, 2027. The timing is far",
+    "date": "2026-12-30",
+    "link": "https://www.tikr.com/blog/oracle-is-done-with-the-capital-raising-for-four-years-per-jim-lebenthal-that-takes-away-the-bears-favorite-argument?ref=yahoofinance&tlnk=yf-261230-6f2g7x8m",
+    "plain": "Oracle states it has finished raising money to fund its planned investments through the year 2030.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysOracle Corporation (ORCL) says its $20 billion capital raise completes funding for its planned investment cycle through fiscal 2030, excluding debt refinancing. Broadcom (AVGO) reportedly agreed to lend Oracle up to $15.",
+    "tag": "neutral",
+    "title": "Oracle Is \u201cDone With the Capital Raising\u201d for Four Years, per Jim Lebenthal. That Takes Away the Bears\u2019 Favorite Argument",
+    "why": "It talks about Oracle's funding plans rather than chip sales."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://www.trefis.com/stock/smci/articles/640185/super-micro-stock-demand-isn-t-what-holds-it-back/2026-12-30",
+    "plain": "A server maker saw its stock drop despite raising its sales target and confirming that high demand is not limited.",
+    "source": "Trefis",
+    "summary": "When an AI server maker's stock drops hard, the easy guess is that demand for its servers is fading. Super Micro Computer stock lost about 36% over the past three months, against a drop of about 4% for the S&P 500. Yet on November 3 the company raised its sales target for its fiscal year, and management said demand is not what limits it. Super Micro's upside sits mostly in orders it has already taken, waiting on its customers' data centers.",
     "tag": "good",
-    "title": "Baidu (BIDU) Stock Slides Nearly 4% as Trump\u2019s Chip Decision Puts AI Growth at Risk",
-    "why": ""
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
-    "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
-    "tag": "neutral",
-    "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
-    "why": ""
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
-    "plain": "",
-    "source": "Investing.com",
-    "summary": "Investing.com -- NVIDIA Corporation (NASDAQ:NVDA) is confronting a notable shift in its competitive landscape as major cloud and artificial intelligence customers increasingly weigh rival processors following a month of executive upheaval and political scrutiny in Washington. According to a Reuters report citing interviews with a dozen industry executives and political strategists, buyers who previously hesitated to explore alternatives out of fear of jeopardizing their chip allocations are now",
-    "tag": "neutral",
-    "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
-    "why": ""
+    "title": "Super Micro's Backlog Waits on Customer Build-Outs",
+    "why": "Higher sales targets mean strong ongoing demand for server equipment."
    }
   ],
-  "overview": null
+  "overview": "Recent news focuses on how artificial intelligence hardware is made, custom chips, and big tech companies spending heavily on technology infrastructure."
  },
- "news_fetched": "2026-12-30",
+ "news_fetched": "2026-12-31",
  "profile": {
   "beta": 2.573,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 31000.0,
-  "forward_pe": 27.018255,
+  "forward_pe": 26.797327,
   "high_52w": 658.52,
   "industry": "Semiconductors",
   "long_name": "Advanced Micro Devices, Inc.",
   "low_52w": 188.22,
-  "market_cap": 789383544832.0,
-  "pe": 101.9124,
+  "market_cap": 782928773120.0,
+  "pe": 101.07906,
   "profit_margin": 0.16769,
   "quote_type": "EQUITY",
   "revenue": 45435998208.0,

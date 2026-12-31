@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/energy/articles/3-utility-stocks-2027-ai-142100543.html",
+   "source": "Zacks",
+   "summary": "AI data center demand is testing the U.S. grid, putting DUK, AEE and CNP in focus for 2027.",
+   "title": "3 Utility Stocks for 2027 as AI Power Demand Tests U.S. Grid Capacity"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://247wallst.com/investing/2026/12/30/want-6600-in-passive-income-invest-100000-in-each-of-these-2-utility-stocks/",
+   "source": "24/7 Wall St.",
+   "summary": "Retirement turns a portfolio from a savings engine into a paycheck. Two Southeastern utilities promise steady quarterly cash, but the real test is whether earnings and balance sheets can keep funding massive capital plans without squeezing the payout.",
+   "title": "Want $6,600 In Passive Income? Invest $100,000 In Each of These 2 Utility Stocks"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-corporation-duk-trending-130004648.html",
+   "source": "Zacks",
+   "summary": "Recently, Zacks.com users have been paying close attention to Duke Energy (DUK). This makes it worthwhile to examine what the stock has in store.",
+   "title": "Duke Energy Corporation (DUK) Is a Trending Stock: Facts to Know Before Betting on It"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-ameren-074100305.html",
+   "source": "Zacks",
+   "summary": "Ameren, Duke Energy, American Water and Altria have been highlighted in this Screen of The Week article.",
+   "title": "Zacks.com featured highlights include Ameren, Duke Energy, American Water and Altria"
+  },
+  {
    "date": "2026-12-29",
    "link": "https://247wallst.com/investing/2026/12/29/this-monthly-dividend-stock-could-supplement-social-security-with-24000-a-year-in-passive-income/",
    "source": "24/7 Wall St.",
@@ -113,116 +141,88 @@
    "source": "Trefis",
    "summary": "Dominion Energy is the kind of stock you own for a steady payout from a power company, not for fast growth. Yet its revenue grew about 22% over the twelve months to September 2026. We think that new pace, which Dominion has kept up for only one year, is where nearly all of the stock's upside from here would come from.",
    "title": "Dominion Energy Stock Is Now A Growth Bet"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/american-water-works-awk-outperforming-134004126.html",
-   "source": "Zacks",
-   "summary": "Here is how American Water Works (AWK) and Duke Energy (DUK) have performed compared to their sector so far this year.",
-   "title": "Is American Water Works (AWK) Outperforming Other Utilities Stocks This Year?"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.trefis.com/stock/ceg/articles/639791/constellation-energy-stock-fell-while-its-profit-rose-43/2026-12-29",
-   "source": "Trefis",
-   "summary": "When a stock you own keeps sliding, the natural worry is that the business behind it is getting worse. With Constellation Energy, that isn't what happened. The stock closed at about $275 on Monday, Dec 28, down about 24% from a year earlier, yet the company now earns about 43% more per share than it did a year ago. The whole fall came from buyers paying less for each dollar of that profit, and that tells an owner what to watch from here.",
-   "title": "Constellation Energy Stock Fell While Its Profit Rose 43%"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/4-low-beta-defensive-stocks-123600137.html",
-   "source": "Zacks",
-   "summary": "Falling U.S. consumer confidence puts defensive stocks in focus. AEE, DUK, AWK and MO offer low-beta exposure and dividend income.",
-   "title": "4 Low-Beta Defensive Stocks to Buy as Consumer Confidence Shrinks"
-  },
-  {
-   "date": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html",
-   "source": "Yahoo Finance",
-   "summary": "The S&P 500's best performer so far in 2026 isn't an AI play; it's a long-neglected biotech stock that has roared on the back of progress in cancer vaccines.",
-   "title": "How Moderna stock soared 750% to become the S&P 500's top performer"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "52148a6996a4",
+  "digest": "abd22a955ecb",
   "items": [
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/energy/articles/3-utility-stocks-2027-ai-142100543.html",
+    "plain": "High power demand from artificial intelligence data centers is testing the United States power grid, putting Duke Energy in focus.",
+    "source": "Zacks",
+    "summary": "AI data center demand is testing the U.S. grid, putting DUK, AEE and CNP in focus for 2027.",
+    "tag": "good",
+    "title": "3 Utility Stocks for 2027 as AI Power Demand Tests U.S. Grid Capacity",
+    "why": "More demand for electricity can increase company business and sales."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://247wallst.com/investing/2026/12/30/want-6600-in-passive-income-invest-100000-in-each-of-these-2-utility-stocks/",
+    "plain": "Utilities provide steady cash payouts to investors, but need strong earnings to fund big spending plans without cutting payments.",
+    "source": "24/7 Wall St.",
+    "summary": "Retirement turns a portfolio from a savings engine into a paycheck. Two Southeastern utilities promise steady quarterly cash, but the real test is whether earnings and balance sheets can keep funding massive capital plans without squeezing the payout.",
+    "tag": "neutral",
+    "title": "Want $6,600 In Passive Income? Invest $100,000 In Each of These 2 Utility Stocks",
+    "why": "Big spending plans test whether earnings can support business growth and payouts."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-corporation-duk-trending-130004648.html",
+    "plain": "People online are paying close attention to Duke Energy, making it a trending topic on a finance website.",
+    "source": "Zacks",
+    "summary": "Recently, Zacks.com users have been paying close attention to Duke Energy (DUK). This makes it worthwhile to examine what the stock has in store.",
+    "tag": "neutral",
+    "title": "Duke Energy Corporation (DUK) Is a Trending Stock: Facts to Know Before Betting on It",
+    "why": "Increased public attention does not directly change everyday business operations."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-ameren-074100305.html",
+    "plain": "Duke Energy was featured as a highlight in a weekly stock screening article.",
+    "source": "Zacks",
+    "summary": "Ameren, Duke Energy, American Water and Altria have been highlighted in this Screen of The Week article.",
+    "tag": "neutral",
+    "title": "Zacks.com featured highlights include Ameren, Duke Energy, American Water and Altria",
+    "why": "Being featured in an article does not change company business operations."
+   },
    {
     "date": "2026-12-29",
     "link": "https://247wallst.com/investing/2026/12/29/this-monthly-dividend-stock-could-supplement-social-security-with-24000-a-year-in-passive-income/",
-    "plain": "",
+    "plain": "A real estate investment trust offers monthly checks for retirees, but faces large debt and flat payments.",
     "source": "24/7 Wall St.",
     "summary": "A REIT that finally pays a true monthly check sounds like an easy retirement fix, but its dividend has not grown in years and a $1.4 billion debt wall looms. Is the paycheck safe, and what does a lower yield buy instead?",
     "tag": "neutral",
     "title": "This Monthly Dividend Stock Could Supplement Social Security With $24,000 a Year in Passive Income",
-    "why": ""
+    "why": "This news talks about a different company, not Duke Energy."
    },
    {
     "date": "2026-12-29",
     "link": "https://www.trefis.com/stock/d/articles/639089/dominion-energy-stock-is-now-a-growth-bet/2026-12-29",
-    "plain": "",
+    "plain": "Dominion Energy grew its revenue by twenty-two percent over twelve months, shifting toward faster growth.",
     "source": "Trefis",
     "summary": "Dominion Energy is the kind of stock you own for a steady payout from a power company, not for fast growth. Yet its revenue grew about 22% over the twelve months to September 2026. We think that new pace, which Dominion has kept up for only one year, is where nearly all of the stock's upside from here would come from.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Dominion Energy Stock Is Now A Growth Bet",
-    "why": ""
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/american-water-works-awk-outperforming-134004126.html",
-    "plain": "A news report compared how Duke Energy and American Water Works performed against other companies in their sector.",
-    "source": "Zacks",
-    "summary": "Here is how American Water Works (AWK) and Duke Energy (DUK) have performed compared to their sector so far this year.",
-    "tag": "neutral",
-    "title": "Is American Water Works (AWK) Outperforming Other Utilities Stocks This Year?",
-    "why": "It is just a comparison of business performance without new events."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.trefis.com/stock/ceg/articles/639791/constellation-energy-stock-fell-while-its-profit-rose-43/2026-12-29",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "When a stock you own keeps sliding, the natural worry is that the business behind it is getting worse. With Constellation Energy, that isn't what happened. The stock closed at about $275 on Monday, Dec 28, down about 24% from a year earlier, yet the company now earns about 43% more per share than it did a year ago. The whole fall came from buyers paying less for each dollar of that profit, and that tells an owner what to watch from here.",
-    "tag": "neutral",
-    "title": "Constellation Energy Stock Fell While Its Profit Rose 43%",
-    "why": ""
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/4-low-beta-defensive-stocks-123600137.html",
-    "plain": "As U.S. consumer confidence drops, Duke Energy is highlighted as a safe choice that offers steady dividend income.",
-    "source": "Zacks",
-    "summary": "Falling U.S. consumer confidence puts defensive stocks in focus. AEE, DUK, AWK and MO offer low-beta exposure and dividend income.",
-    "tag": "good",
-    "title": "4 Low-Beta Defensive Stocks to Buy as Consumer Confidence Shrinks",
-    "why": "Being seen as a safe choice can attract more business support."
-   },
-   {
-    "date": "2026-12-28",
-    "link": "https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html",
-    "plain": "",
-    "source": "Yahoo Finance",
-    "summary": "The S&P 500's best performer so far in 2026 isn't an AI play; it's a long-neglected biotech stock that has roared on the back of progress in cancer vaccines.",
-    "tag": "neutral",
-    "title": "How Moderna stock soared 750% to become the S&P 500's top performer",
-    "why": ""
+    "why": "This news is about a different power company, not Duke Energy."
    }
   ],
-  "overview": "Recent news places Duke Energy in the spotlight as a steady defensive stock that investors turn to when consumer confidence drops."
+  "overview": "Duke Energy is drawing attention as rising power demand from tech centers tests the electric grid and investors look at its regular cash payments."
  },
- "news_fetched": "2026-12-30",
+ "news_fetched": "2026-12-31",
  "profile": {
   "beta": 0.296,
   "city": "Charlotte",
   "country": "United States",
   "employees": 26441.0,
-  "forward_pe": 17.960318,
+  "forward_pe": 17.832138,
   "high_52w": 134.49,
   "industry": "Utilities - Regulated Electric",
   "long_name": "Duke Energy Corporation",
   "low_52w": 112.4,
-  "market_cap": 100512194560.0,
-  "pe": 18.874086,
+  "market_cap": 99794862080.0,
+  "pe": 18.739386,
   "profit_margin": 0.16158001,
   "quote_type": "EQUITY",
   "revenue": 33365000192.0,

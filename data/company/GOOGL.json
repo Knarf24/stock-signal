@@ -65,128 +65,128 @@
  },
  "news": [
   {
-   "date": "2026-12-30",
-   "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
-   "source": "Stocktwits",
-   "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
-   "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi"
+   "date": "2026-12-31",
+   "link": "https://www.thestreet.com/investing/bank-of-america-sees-412-billion-cybersecurity-market-as-sentinelone-rallies",
+   "source": "TheStreet",
+   "summary": "The cybersecurity company has raised its financial outlook.",
+   "title": "Bank of America sees $412 billion cybersecurity market as SentinelOne rallies"
   },
   {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-stumble-dollar-steady-013311436.html",
-   "source": "Reuters",
-   "summary": "By Rae Wee SINGAPORE, Dec 30 (Reuters) - Asian share markets fell on Wednesday, led by weakness in technology stocks as a spate of cyberattacks around the world stoked concerns over the durability of",
-   "title": "Asia shares stumble, dollar steady ahead of Fed minutes"
+   "date": "2026-12-31",
+   "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
+   "source": "TheStreet",
+   "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
+   "title": "Why AI hardware wins or loses before customers ever use it"
   },
   {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html",
-   "source": "Investing.com",
-   "summary": "Investing.com-- U.S. stock futures were little changed on Tuesday evening after Wall Street ended lower for a second consecutive session, while investors looked ahead to fresh signals on the Federal Reserve\u2019s interest-rate outlook.",
-   "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.fool.com/investing/2026/12/29/one-ai-stock-to-buy-in-2027-and-hold-for-five-years/",
+   "date": "2026-12-31",
+   "link": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/",
    "source": "Motley Fool",
-   "summary": "This tech giant is well-positioned to leverage the AI race to reach greater heights.",
-   "title": "One AI Stock to Buy in 2027 and Hold for Five Years"
+   "summary": "It rode a wave of investor popularity in its sector.",
+   "title": "Why Akamai Technologies Stock Was a Winner on Wednesday"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://www.fool.com/investing/2026/12/29/why-fortinet-stock-is-up-today/",
-   "source": "Motley Fool",
-   "summary": "A hack at Google is giving cybersecurity stocks a lift, and Fortinet was already on a tear.",
-   "title": "Why Fortinet Stock Was Up Today"
+   "date": "2026-12-31",
+   "link": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue",
+   "source": "TheStreet",
+   "summary": "The cybersecurity company Rapid7\u2019s collaboration with Nvidia comes as it attempts to revive revenue growth.",
+   "title": "Nvidia-linked stock hits 52-week high despite declining revenue"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX",
-   "source": "Stocktwits",
-   "summary": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes.",
-   "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google\u2019s Gemini \u2014  NVDA, GOOG, SBUX, SPCX, COIN In Focus"
+   "date": "2026-12-31",
+   "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-avoided-being-compromised-week-013511614.html",
+   "source": "Benzinga",
+   "summary": "Anthropic PBC (NASDAQ:ANT) avoided being compromised by this week\u2019s attacks and is making security its top priority in the new year, even if it slows model development, CEO Dario Amodei said Wednesday. Anthropic Dodges Hackers In a post on X, Amodei said the company has moved some of its best capabilities staff to security over the last few months and plans to step that up further in January. \u201cAnthropic is making security its top priority in the new year,\u201d Amodei added. The company \u201cavoided bein",
+   "title": "Anthropic 'Avoided Being Compromised' This Week, Says CEO Dario Amodei: 'Making Security Its Top Priority in the New Year'"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.trefis.com/stock/frvo/articles/639911/why-fervo-energy-stock-at-17-isn-t-a-bargain/2026-12-30",
+   "source": "Trefis",
+   "summary": "When a stock falls by half, most owners start to wonder whether it has turned into a bargain. Fervo Energy closed at about $17 on Monday. That's more than 50% below where it first closed in May, even though the company said the same day that two more of its Utah power units were running ahead of their contract date. So the business is further along than it was at listing, and the stock costs far less. We think the fall has made Fervo less expensive, but it hasn't made it cheap, because the price",
+   "title": "Why Fervo Energy Stock At $17 Isn't A Bargain"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "aa12ef02680f",
+  "digest": "d0a315bc7c7e",
   "items": [
    {
-    "date": "2026-12-30",
-    "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
-    "plain": "Investors discussed their top stock bets and robotaxi revenue expectations for future years.",
-    "source": "Stocktwits",
-    "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
-    "tag": "neutral",
-    "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi",
-    "why": "This headline does not mention Google's business."
+    "date": "2026-12-31",
+    "link": "https://www.thestreet.com/investing/bank-of-america-sees-412-billion-cybersecurity-market-as-sentinelone-rallies",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "The cybersecurity company has raised its financial outlook.",
+    "tag": "good",
+    "title": "Bank of America sees $412 billion cybersecurity market as SentinelOne rallies",
+    "why": ""
    },
    {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-stumble-dollar-steady-013311436.html",
-    "plain": "Asian share markets fell because global cyberattacks raised concerns about technology stability.",
-    "source": "Reuters",
-    "summary": "By Rae Wee SINGAPORE, Dec 30 (Reuters) - Asian share markets fell on Wednesday, led by weakness in technology stocks as a spate of cyberattacks around the world stoked concerns over the durability of",
-    "tag": "neutral",
-    "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
-    "why": "It discusses general market drops rather than Google specifically."
+    "date": "2026-12-31",
+    "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
+    "plain": "Large technology companies are spending billions on artificial intelligence hardware, but face expensive quality control challenges.",
+    "source": "TheStreet",
+    "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
+    "tag": "mixed",
+    "title": "Why AI hardware wins or loses before customers ever use it",
+    "why": "Spending huge sums brings high costs while quality challenges create risks."
    },
    {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html",
-    "plain": "U.S. stock futures stayed flat while investors waited for news on interest rates.",
-    "source": "Investing.com",
-    "summary": "Investing.com-- U.S. stock futures were little changed on Tuesday evening after Wall Street ended lower for a second consecutive session, while investors looked ahead to fresh signals on the Federal Reserve\u2019s interest-rate outlook.",
-    "tag": "neutral",
-    "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-    "why": "This is general stock market news without company details."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.fool.com/investing/2026/12/29/one-ai-stock-to-buy-in-2027-and-hold-for-five-years/",
-    "plain": "A report suggested a tech giant is well positioned to use the artificial intelligence race.",
+    "date": "2026-12-31",
+    "link": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/",
+    "plain": "",
     "source": "Motley Fool",
-    "summary": "This tech giant is well-positioned to leverage the AI race to reach greater heights.",
+    "summary": "It rode a wave of investor popularity in its sector.",
     "tag": "neutral",
-    "title": "One AI Stock to Buy in 2027 and Hold for Five Years",
-    "why": "The headline does not name the company."
+    "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
+    "why": ""
    },
    {
-    "date": "2026-12-29",
-    "link": "https://www.fool.com/investing/2026/12/29/why-fortinet-stock-is-up-today/",
-    "plain": "A hack at Google helped boost cybersecurity stocks like Fortinet.",
-    "source": "Motley Fool",
-    "summary": "A hack at Google is giving cybersecurity stocks a lift, and Fortinet was already on a tear.",
-    "tag": "bad",
-    "title": "Why Fortinet Stock Was Up Today",
-    "why": "A security hack is harmful to Google's operations."
+    "date": "2026-12-31",
+    "link": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue",
+    "plain": "",
+    "source": "TheStreet",
+    "summary": "The cybersecurity company Rapid7\u2019s collaboration with Nvidia comes as it attempts to revive revenue growth.",
+    "tag": "neutral",
+    "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
+    "why": ""
    },
    {
-    "date": "2026-12-29",
-    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX",
-    "plain": "Stock indexes dropped after a cyberattack targeted Google's Gemini product.",
-    "source": "Stocktwits",
-    "summary": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes.",
-    "tag": "bad",
-    "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google\u2019s Gemini \u2014  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
-    "why": "A cyberattack on a main product harms the company."
+    "date": "2026-12-31",
+    "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-avoided-being-compromised-week-013511614.html",
+    "plain": "",
+    "source": "Benzinga",
+    "summary": "Anthropic PBC (NASDAQ:ANT) avoided being compromised by this week\u2019s attacks and is making security its top priority in the new year, even if it slows model development, CEO Dario Amodei said Wednesday. Anthropic Dodges Hackers In a post on X, Amodei said the company has moved some of its best capabilities staff to security over the last few months and plans to step that up further in January. \u201cAnthropic is making security its top priority in the new year,\u201d Amodei added. The company \u201cavoided bein",
+    "tag": "neutral",
+    "title": "Anthropic 'Avoided Being Compromised' This Week, Says CEO Dario Amodei: 'Making Security Its Top Priority in the New Year'",
+    "why": ""
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.trefis.com/stock/frvo/articles/639911/why-fervo-energy-stock-at-17-isn-t-a-bargain/2026-12-30",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "When a stock falls by half, most owners start to wonder whether it has turned into a bargain. Fervo Energy closed at about $17 on Monday. That's more than 50% below where it first closed in May, even though the company said the same day that two more of its Utah power units were running ahead of their contract date. So the business is further along than it was at listing, and the stock costs far less. We think the fall has made Fervo less expensive, but it hasn't made it cheap, because the price",
+    "tag": "neutral",
+    "title": "Why Fervo Energy Stock At $17 Isn't A Bargain",
+    "why": ""
    }
   ],
-  "overview": "Recent news focuses on broader stock market trends and a major cyberattack targeting Google's Gemini product."
+  "overview": "Recent news focuses on broader technology trends, artificial intelligence hardware challenges, and cybersecurity updates across the tech industry."
  },
- "news_fetched": "2026-12-30",
+ "news_fetched": "2026-12-31",
  "profile": {
   "beta": 1.197,
   "city": "Mountain View",
   "country": "United States",
   "employees": 204757.0,
-  "forward_pe": 18.462614,
+  "forward_pe": 18.236317,
   "high_52w": 408.61,
   "industry": "Internet Content & Information",
   "long_name": "Alphabet Inc.",
   "low_52w": 259.0,
-  "market_cap": 3510551445504.0,
-  "pe": 14.911227,
+  "market_cap": 3467522342912.0,
+  "pe": 14.728459,
   "profit_margin": 0.50031,
   "quote_type": "EQUITY",
   "revenue": 471097999360.0,

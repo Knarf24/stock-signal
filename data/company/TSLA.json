@@ -21,128 +21,128 @@
  },
  "news": [
   {
-   "date": "2026-12-30",
-   "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
-   "source": "Stocktwits",
-   "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
-   "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi"
+   "date": "2026-12-31",
+   "link": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning",
+   "source": "TheStreet",
+   "summary": "His brief X defense skips a bigger test.",
+   "title": "Elon Musk\u2019s Nvidia post misses a big 2027 stock warning"
   },
   {
    "date": "2026-12-30",
-   "link": "https://stocktwits.com/news-articles/markets/equity/toyota-could-challenge-gm-for-us-market-lead-by-2027-hyundai-eyes-ford-s-spot-says-former-ford-ceo/cNdy0UDRafh",
-   "source": "Stocktwits",
-   "summary": "Speaking on CNBC about the global auto industry, Fields said automakers with broad hybrid lineups\u2014Toyota, Honda, and Hyundai\u2014have already gained U.S. share.",
-   "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford\u2019s Spot, Says Former Ford CEO"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://stocktwits.com/news-articles/markets/equity/tesla-q4-deliveries-forecast-to-rise-15-yo-y-despite-slight-sequential-dip/cNdy0v5RafW",
-   "source": "Stocktwits",
-   "summary": "Twenty-eight analysts on average expect Tesla to deliver 481,871 vehicles in Q4, according to company-compiled estimates.",
-   "title": "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html",
+   "link": "https://finance.yahoo.com/technology/article/tesla-is-headed-for-its-biggest-annual-stock-decline-since-2022-153234891.html",
    "source": "Yahoo Finance",
-   "summary": "Tech CEOs spent much of 2026 explaining how artificial intelligence would cure diseases, eliminate jobs, and improve your human relationships. A few also had some explaining to do about their own relationships.",
-   "title": "Some of the wildest stuff tech CEOs said in 2026"
+   "summary": "Tesla (TSLA) is slated to end 2026 on a low note, with the stock down nearly 15% year to date as of yesterday's close.",
+   "title": "Tesla is headed for its biggest annual stock decline since 2022"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-5-models-125118836.html",
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/video/elon-musks-golden-rule-that-he-wants-spacex-tesla-employees-to-follow-150806293.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi breaks down Elon Musk's one major rule he lays out for employees to follow: \"work on whatever the limiting factor is\" for any kind of problem.",
+   "title": "Elon Musk's golden rule that he wants SpaceX, Tesla employees to follow"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/markets/article/elon-musk-just-revealed-what-makes-tesla-and-spacex-different-from-other-companies-134051367.html",
    "source": "Yahoo Finance",
-   "summary": "US safety regulators have dramatically expanded their investigation into Tesla (TSLA)'s electronic door handles to cover 3.7 million vehicles \u2014 more than 21 times the number initially under investigation,",
-   "title": "US dramatically expands Tesla door handle investigation to include all 5 models"
+   "summary": "A rare glimpse into how Elon Musk leads.",
+   "title": "Elon Musk just revealed what makes Tesla and SpaceX different from other companies"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-manually-driving-223005397.html",
-   "source": "Benzinga",
-   "summary": "Quick Read Elon Musk predicts fully autonomous electric vehicles will eventually account for nearly 100% of miles driven, comparing manually driving a gas-powered car to riding a horse while using a flip phone. The vision faces a significant reality gap:...",
-   "title": "Elon Musk Says Manually Driving a Gas Car Will Be \u2018Like Riding a Horse While Using a Flip Phone\u2019 as Autonomous EVs Take Over Nearly 100% of Miles"
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html",
+   "source": "Yahoo Finance",
+   "summary": "When Tesla (TSLA) reports its delivery numbers Saturday, the electric vehicle maker is expected to post its first annual sales growth in three years. It could even have its best year ever.",
+   "title": "Tesla is on the cusp of record annual sales after 2 years of declines"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/longtime-tesla-skeptic-says-years-of-underperformance-are-fueling-his-newfound-bull-case/cNdzikoRaX2",
+   "source": "Stocktwits",
+   "summary": "\u201cAs a value investor, I LIKE the fact that TSLA has performed so badly \u2013 it\u2019s one of the reasons I think it could outperform over the next year,\u201d the bear-turned-bull said in a post on X.",
+   "title": "Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c18ac73bc6ba",
+  "digest": "f4fadcaef06b",
   "items": [
    {
-    "date": "2026-12-30",
-    "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
-    "plain": "Investors discuss Amazon and Tesla as top picks, noting high revenue hopes for robotaxis and humanoid robots.",
-    "source": "Stocktwits",
-    "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
-    "tag": "good",
-    "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi",
-    "why": "High revenue hopes for new technology help future sales."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://stocktwits.com/news-articles/markets/equity/toyota-could-challenge-gm-for-us-market-lead-by-2027-hyundai-eyes-ford-s-spot-says-former-ford-ceo/cNdy0UDRafh",
-    "plain": "Other car companies with hybrid lineups are gaining market share in the United States.",
-    "source": "Stocktwits",
-    "summary": "Speaking on CNBC about the global auto industry, Fields said automakers with broad hybrid lineups\u2014Toyota, Honda, and Hyundai\u2014have already gained U.S. share.",
-    "tag": "bad",
-    "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford\u2019s Spot, Says Former Ford CEO",
-    "why": "Rivals gaining market share means more competition for Tesla."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://stocktwits.com/news-articles/markets/equity/tesla-q4-deliveries-forecast-to-rise-15-yo-y-despite-slight-sequential-dip/cNdy0v5RafW",
-    "plain": "Analysts expect Tesla to deliver around 481871 vehicles in the fourth quarter.",
-    "source": "Stocktwits",
-    "summary": "Twenty-eight analysts on average expect Tesla to deliver 481,871 vehicles in Q4, according to company-compiled estimates.",
-    "tag": "good",
-    "title": "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
-    "why": "Higher vehicle deliveries mean more revenue for the company."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html",
-    "plain": "Tech leaders made big predictions about artificial intelligence in 2026.",
-    "source": "Yahoo Finance",
-    "summary": "Tech CEOs spent much of 2026 explaining how artificial intelligence would cure diseases, eliminate jobs, and improve your human relationships. A few also had some explaining to do about their own relationships.",
+    "date": "2026-12-31",
+    "link": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning",
+    "plain": "Elon Musk posted a defense on X about Nvidia, but it missed a major warning for a future year.",
+    "source": "TheStreet",
+    "summary": "His brief X defense skips a bigger test.",
     "tag": "neutral",
-    "title": "Some of the wildest stuff tech CEOs said in 2026",
-    "why": "This is a general summary of tech industry quotes without direct business impact."
+    "title": "Elon Musk\u2019s Nvidia post misses a big 2027 stock warning",
+    "why": "It is just social media commentary without direct business impact."
    },
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-5-models-125118836.html",
-    "plain": "Safety regulators expanded an investigation into Tesla electronic door handles to cover 3.7 million vehicles.",
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/technology/article/tesla-is-headed-for-its-biggest-annual-stock-decline-since-2022-153234891.html",
+    "plain": "Tesla is heading toward its biggest drop in its stock price over a single year since 2022.",
     "source": "Yahoo Finance",
-    "summary": "US safety regulators have dramatically expanded their investigation into Tesla (TSLA)'s electronic door handles to cover 3.7 million vehicles \u2014 more than 21 times the number initially under investigation,",
+    "summary": "Tesla (TSLA) is slated to end 2026 on a low note, with the stock down nearly 15% year to date as of yesterday's close.",
     "tag": "bad",
-    "title": "US dramatically expands Tesla door handle investigation to include all 5 models",
-    "why": "Regulatory investigations can lead to costly recalls or repairs."
+    "title": "Tesla is headed for its biggest annual stock decline since 2022",
+    "why": "A falling stock price can hurt the company's public image."
    },
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-manually-driving-223005397.html",
-    "plain": "Elon Musk predicted that fully self-driving electric vehicles will eventually replace almost all manually driven gas cars.",
-    "source": "Benzinga",
-    "summary": "Quick Read Elon Musk predicts fully autonomous electric vehicles will eventually account for nearly 100% of miles driven, comparing manually driving a gas-powered car to riding a horse while using a flip phone. The vision faces a significant reality gap:...",
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/video/elon-musks-golden-rule-that-he-wants-spacex-tesla-employees-to-follow-150806293.html",
+    "plain": "Elon Musk told Tesla and SpaceX workers to always focus on solving the biggest bottleneck problem.",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi breaks down Elon Musk's one major rule he lays out for employees to follow: \"work on whatever the limiting factor is\" for any kind of problem.",
     "tag": "good",
-    "title": "Elon Musk Says Manually Driving a Gas Car Will Be \u2018Like Riding a Horse While Using a Flip Phone\u2019 as Autonomous EVs Take Over Nearly 100% of Miles",
-    "why": "Promotes the future growth of autonomous electric vehicles."
+    "title": "Elon Musk's golden rule that he wants SpaceX, Tesla employees to follow",
+    "why": "Clear worker guidance helps employees solve problems faster."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/markets/article/elon-musk-just-revealed-what-makes-tesla-and-spacex-different-from-other-companies-134051367.html",
+    "plain": "A report shared a rare look at how Elon Musk leads Tesla and SpaceX.",
+    "source": "Yahoo Finance",
+    "summary": "A rare glimpse into how Elon Musk leads.",
+    "tag": "neutral",
+    "title": "Elon Musk just revealed what makes Tesla and SpaceX different from other companies",
+    "why": "It only describes leadership style without changing business operations."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html",
+    "plain": "Tesla is close to reporting record yearly sales and its first growth in three years.",
+    "source": "Yahoo Finance",
+    "summary": "When Tesla (TSLA) reports its delivery numbers Saturday, the electric vehicle maker is expected to post its first annual sales growth in three years. It could even have its best year ever.",
+    "tag": "good",
+    "title": "Tesla is on the cusp of record annual sales after 2 years of declines",
+    "why": "Selling more cars increases company revenue."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/longtime-tesla-skeptic-says-years-of-underperformance-are-fueling-his-newfound-bull-case/cNdzikoRaX2",
+    "plain": "A former Tesla critic changed his mind and now expects the company to do well.",
+    "source": "Stocktwits",
+    "summary": "\u201cAs a value investor, I LIKE the fact that TSLA has performed so badly \u2013 it\u2019s one of the reasons I think it could outperform over the next year,\u201d the bear-turned-bull said in a post on X.",
+    "tag": "neutral",
+    "title": "Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case",
+    "why": "An outside investor changing their opinion does not change operations."
    }
   ],
-  "overview": "Recent news about Tesla covers delivery forecasts and an expanded safety investigation into door handles."
+  "overview": "Recent news covers Tesla leadership rules, stock price drops, and expected record annual sales after years of declining numbers."
  },
- "news_fetched": "2026-12-30",
+ "news_fetched": "2026-12-31",
  "profile": {
   "beta": 1.713,
   "city": "Austin",
   "country": "United States",
   "employees": 134785.0,
-  "forward_pe": 177.86336,
-  "high_52w": 463.12,
+  "forward_pe": 179.39091,
+  "high_52w": 458.34,
   "industry": "Auto Manufacturers",
   "long_name": "Tesla, Inc.",
   "low_52w": 297.38,
-  "market_cap": 1518807678976.0,
-  "pe": 422.24173,
+  "market_cap": 1531851833344.0,
+  "pe": 425.86813,
   "profit_margin": 0.031070001,
   "quote_type": "EQUITY",
   "revenue": 103569997824.0,

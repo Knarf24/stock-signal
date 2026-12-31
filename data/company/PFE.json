@@ -83,146 +83,146 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Patients and healthcare providers buy and use their medicines and vaccines.",
-  "date": "2026-11-30",
-  "makes_money": "Pfizer makes money by selling its biopharmaceutical products and medicines to customers around the world.",
-  "one_liner": "Pfizer is a huge healthcare company that invents and sells medicines and vaccines to help people.",
+  "customers": "Its customers include patients, healthcare providers, and health organizations in the United States and internationally.",
+  "date": "2026-12-31",
+  "makes_money": "Pfizer makes money by selling its biopharmaceutical products, medicines, and vaccines to customers and healthcare markets.",
+  "one_liner": "Pfizer creates and sells medicines and vaccines to help people stay healthy.",
   "sells": [
-   "Internal medicine products",
-   "Vaccines",
-   "Cancer treatments",
-   "Rare disease medicines"
+   "Medicines for heart and metabolic diseases",
+   "Vaccines to prevent illnesses",
+   "Treatments for various types of cancer",
+   "Medicines for inflammation and immunology"
   ],
   "things_to_know": [
-   "Pfizer has partnerships and collaboration agreements with several other companies, such as BioNTech and Bristol-Myers Squibb.",
-   "The company was founded all the way back in 1849 and is based in New York."
+   "Pfizer works with other companies, such as BioNTech SE and Bristol-Myers Squibb Company, through collaboration agreements.",
+   "The company operates in three main segments named Biopharma, PC1, and Pfizer Ignite."
   ],
-  "what_it_does": "Pfizer discovers, makes, and sells medicines and vaccines worldwide. The company works on treatments for many health issues, including heart diseases, rare illnesses, cancer, and infections like COVID-19. They operate through different segments, including Biopharma and Pfizer Ignite."
+  "what_it_does": "Pfizer is a large health company that discovers, makes, and sells medicines and vaccines around the world. It provides treatments for many health needs, such as heart conditions, migraines, cancer, and COVID-19. The company works in areas like internal medicine, vaccines, and rare diseases."
  },
  "news": [
+  {
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/healthcare/articles/3-dividend-pharma-stocks-2027-155400656.html",
+   "source": "Zacks",
+   "summary": "AbbVie, J&J and Pfizer pair dividend income with pipeline potential, while patent cliffs test payout durability.",
+   "title": "3 Dividend Pharma Stocks for 2027 With Income and Pipeline Potential"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://247wallst.com/personal-finance/2026/12/30/how-to-build-4000-a-month-in-dividend-income-without-selling-a-single-share-2/",
+   "source": "24/7 Wall St.",
+   "summary": "A $4,000 monthly paycheck from six well-known dividend payers sounds simple until one of them stalls. Find out which holding threatens the whole plan, and the two-path strategy that keeps you from ever having to sell.",
+   "title": "How to Build $4,000 a Month in Dividend Income Without Selling a Single Share"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://247wallst.com/investing/2026/12/30/how-a-roth-ira-could-save-retirees-4110-a-year-in-taxes-on-pfizer-and-att-dividends/",
+   "source": "24/7 Wall St.",
+   "summary": "Pfizer and AT&T look like simple income stocks, but the IRS quietly takes a cut of every payout in a taxable account. Which bracket loses the most, and which two other holdings make the bill far worse?",
+   "title": "How a Roth IRA Could Save Retirees $4,110 a Year in Taxes on Pfizer and AT&T Dividends"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://www.trefis.com/stock/abbv/articles/640363/should-you-sell-abbvie-stock-or-hold-it/2026-12-30",
+   "source": "Trefis",
+   "summary": "If you have owned AbbVie for years, the past year felt like proof you were right. $100,000 in the drug maker's stock a year ago is now worth about $132,000, counting dividends. But a stock can be a good one and still be wrong for money you need soon. Whether to sell depends less on AbbVie than on when you will spend the money.",
+   "title": "Should You Sell AbbVie Stock Or Hold It?"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://www.tikr.com/blog/summit-therapeutics-is-down-26-from-its-april-high-what-will-it-take-to-get-back-to-29?ref=yahoofinance&tlnk=yf-261230-8w9f5wc2",
+   "source": "TIKR",
+   "summary": "Key TakeawaysSummit Therapeutics is down 26% from its April intraday high of $29. 23.",
+   "title": "Summit Therapeutics Is Down 26% From Its April High. What Will It Take to Get Back to $29?"
+  },
   {
    "date": "2026-12-29",
    "link": "https://www.tikr.com/blog/pharmas-major-patent-cliff-puts-500-billion-of-revenue-at-risk-by-2032-expect-jj-to-go-shopping?ref=yahoofinance&tlnk=yf-261229-cf36xmjc",
    "source": "TIKR",
    "summary": "Key TakeawaysMore than $500 billion of worldwide drug sales could face generic competition between 2026 and 2032, according to Evaluate\u2019s forecasts. Analysts expect Pfizer\u2019s revenue to fall to $55.",
    "title": "Pharma\u2019s \u201cMajor Patent Cliff\u201d Puts $500 Billion of Revenue at Risk by 2032. Expect J&J to Go Shopping"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/healthcare/articles/expanded-cancer-drug-approval-require-191939243.html",
-   "source": "Simply Wall St.",
-   "summary": "In December 2026, Pfizer secured an expanded European Commission marketing authorization for TALZENNA plus XTANDI in HRR gene mutated metastatic hormone sensitive prostate cancer and released strong Phase 3 ELREXFIO monotherapy data in relapsed or refractory multiple myeloma. These oncology updates highlight how Pfizer is working to counter upcoming loss of exclusivity pressures by leaning on late stage cancer assets with broader approved use cases and deeper supporting data. We will look at...",
-   "title": "Should Expanded Cancer Drug Approval Require Action From Pfizer (PFE) Investors?"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.tikr.com/blog/moderna-soars-7-as-appeals-court-spares-it-1-3-billion-covid-vaccine-patent-payment?ref=yahoofinance&tlnk=yf-261229-3q4vx72h",
-   "source": "TIKR",
-   "summary": "Key TakeawaysModerna shares rose 7% after a federal appeals court ruled it doesn\u2019t owe Arbutus and Genevant an extra $1. 3 billion over COVID vaccines sold to the US government.",
-   "title": "Moderna Soars 7% as Appeals Court Spares It $1.3 Billion COVID Vaccine Patent Payment"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://247wallst.com/investing/2026/12/29/big-pharma-is-making-a-162-billion-bet-on-china-washington-may-be-about-to-pull-the-plug/",
-   "source": "24/7 Wall St.",
-   "summary": "Patent cliffs are threatening hundreds of billions in drug sales, and American pharmaceutical giants have found a fast, cheap fix overseas. Lawmakers now eye that escape route, and the fallout could hit drugmakers and the biotech startups they undercut.",
-   "title": "Big Pharma Is Making a $162 Billion Bet on China. Washington May Be About to Pull the Plug."
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.trefis.com/stock/mrk/articles/638637/merck-s-cancer-drug-loses-its-patent-in-2028-sell/2026-12-29",
-   "source": "Trefis",
-   "summary": "If you own Merck, half of your company's sales come from one cancer drug. It is called Keytruda. Its main US patent ends in December 2028, and Merck says cheaper copies could start then.",
-   "title": "Merck's Cancer Drug Loses Its Patent In 2028. Sell?"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://247wallst.com/investing/2026/12/29/this-low-volatility-dividend-etf-yields-nearly-5-but-treasury-bills-arent-far-behind/",
-   "source": "24/7 Wall St.",
-   "summary": "Two yields look nearly identical on paper, yet neither one tells you what a retiree will actually earn. Rate resets, dividend cuts, and a tax quirk hiding in the holdings can change which fund deserves your money.",
-   "title": "This Low-Volatility Dividend ETF Yields Nearly 5% but Treasury Bills Aren\u2019t Far Behind"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "14b8ac21e805",
+  "digest": "8f2372a94f09",
   "items": [
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/healthcare/articles/3-dividend-pharma-stocks-2027-155400656.html",
+    "plain": "Pfizer offers steady cash payments to shareholders while developing new medicines, though upcoming patent expirations threaten future sales.",
+    "source": "Zacks",
+    "summary": "AbbVie, J&J and Pfizer pair dividend income with pipeline potential, while patent cliffs test payout durability.",
+    "tag": "mixed",
+    "title": "3 Dividend Pharma Stocks for 2027 With Income and Pipeline Potential",
+    "why": "New drugs might not replace sales lost when old patents expire."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://247wallst.com/personal-finance/2026/12/30/how-to-build-4000-a-month-in-dividend-income-without-selling-a-single-share-2/",
+    "plain": "Articles discuss building monthly income from large companies, warning that stalling companies can threaten the entire plan.",
+    "source": "24/7 Wall St.",
+    "summary": "A $4,000 monthly paycheck from six well-known dividend payers sounds simple until one of them stalls. Find out which holding threatens the whole plan, and the two-path strategy that keeps you from ever having to sell.",
+    "tag": "neutral",
+    "title": "How to Build $4,000 a Month in Dividend Income Without Selling a Single Share",
+    "why": "General income strategy discussion without direct company impact."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://247wallst.com/investing/2026/12/30/how-a-roth-ira-could-save-retirees-4110-a-year-in-taxes-on-pfizer-and-att-dividends/",
+    "plain": "A retirement account can save retirees money on taxes when receiving cash payments from Pfizer.",
+    "source": "24/7 Wall St.",
+    "summary": "Pfizer and AT&T look like simple income stocks, but the IRS quietly takes a cut of every payout in a taxable account. Which bracket loses the most, and which two other holdings make the bill far worse?",
+    "tag": "neutral",
+    "title": "How a Roth IRA Could Save Retirees $4,110 a Year in Taxes on Pfizer and AT&T Dividends",
+    "why": "Tax accounts help investors, but do not change company business."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://www.trefis.com/stock/abbv/articles/640363/should-you-sell-abbvie-stock-or-hold-it/2026-12-30",
+    "plain": "An article discusses whether to sell another drug maker based on personal money needs.",
+    "source": "Trefis",
+    "summary": "If you have owned AbbVie for years, the past year felt like proof you were right. $100,000 in the drug maker's stock a year ago is now worth about $132,000, counting dividends. But a stock can be a good one and still be wrong for money you need soon. Whether to sell depends less on AbbVie than on when you will spend the money.",
+    "tag": "neutral",
+    "title": "Should You Sell AbbVie Stock Or Hold It?",
+    "why": "Discusses a different company entirely."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://www.tikr.com/blog/summit-therapeutics-is-down-26-from-its-april-high-what-will-it-take-to-get-back-to-29?ref=yahoofinance&tlnk=yf-261230-8w9f5wc2",
+    "plain": "Another drug maker's stock price dropped from its high earlier in the year.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysSummit Therapeutics is down 26% from its April intraday high of $29. 23.",
+    "tag": "neutral",
+    "title": "Summit Therapeutics Is Down 26% From Its April High. What Will It Take to Get Back to $29?",
+    "why": "Focuses on stock price movements of a different company."
+   },
    {
     "date": "2026-12-29",
     "link": "https://www.tikr.com/blog/pharmas-major-patent-cliff-puts-500-billion-of-revenue-at-risk-by-2032-expect-jj-to-go-shopping?ref=yahoofinance&tlnk=yf-261229-cf36xmjc",
-    "plain": "Pfizer and other drug makers face a major patent cliff where cheaper copies could replace billions in sales by 2032.",
+    "plain": "Industry experts warn that losing patent protections could put billions in sales at risk, with Pfizer's revenue expected to fall.",
     "source": "TIKR",
     "summary": "Key TakeawaysMore than $500 billion of worldwide drug sales could face generic competition between 2026 and 2032, according to Evaluate\u2019s forecasts. Analysts expect Pfizer\u2019s revenue to fall to $55.",
     "tag": "bad",
     "title": "Pharma\u2019s \u201cMajor Patent Cliff\u201d Puts $500 Billion of Revenue at Risk by 2032. Expect J&J to Go Shopping",
-    "why": "Cheaper copies of drugs reduce sales and money made."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/healthcare/articles/expanded-cancer-drug-approval-require-191939243.html",
-    "plain": "Pfizer received approval in Europe for a prostate cancer treatment combination and shared positive results for a multiple myeloma treatment.",
-    "source": "Simply Wall St.",
-    "summary": "In December 2026, Pfizer secured an expanded European Commission marketing authorization for TALZENNA plus XTANDI in HRR gene mutated metastatic hormone sensitive prostate cancer and released strong Phase 3 ELREXFIO monotherapy data in relapsed or refractory multiple myeloma. These oncology updates highlight how Pfizer is working to counter upcoming loss of exclusivity pressures by leaning on late stage cancer assets with broader approved use cases and deeper supporting data. We will look at...",
-    "tag": "good",
-    "title": "Should Expanded Cancer Drug Approval Require Action From Pfizer (PFE) Investors?",
-    "why": "New drug approvals help grow sales to replace older medicines."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.tikr.com/blog/moderna-soars-7-as-appeals-court-spares-it-1-3-billion-covid-vaccine-patent-payment?ref=yahoofinance&tlnk=yf-261229-3q4vx72h",
-    "plain": "A court ruled that Moderna does not owe a large patent payment for its COVID vaccine sales.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysModerna shares rose 7% after a federal appeals court ruled it doesn\u2019t owe Arbutus and Genevant an extra $1. 3 billion over COVID vaccines sold to the US government.",
-    "tag": "neutral",
-    "title": "Moderna Soars 7% as Appeals Court Spares It $1.3 Billion COVID Vaccine Patent Payment",
-    "why": "This news is about Moderna, not Pfizer."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://247wallst.com/investing/2026/12/29/big-pharma-is-making-a-162-billion-bet-on-china-washington-may-be-about-to-pull-the-plug/",
-    "plain": "American drug makers are investing billions in China to offset patent losses, but United States lawmakers might block this path.",
-    "source": "24/7 Wall St.",
-    "summary": "Patent cliffs are threatening hundreds of billions in drug sales, and American pharmaceutical giants have found a fast, cheap fix overseas. Lawmakers now eye that escape route, and the fallout could hit drugmakers and the biotech startups they undercut.",
-    "tag": "bad",
-    "title": "Big Pharma Is Making a $162 Billion Bet on China. Washington May Be About to Pull the Plug.",
-    "why": "Losing overseas options makes fixing patent loss problems harder."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.trefis.com/stock/mrk/articles/638637/merck-s-cancer-drug-loses-its-patent-in-2028-sell/2026-12-29",
-    "plain": "Merck faces a patent end in 2028 for its major cancer drug Keytruda, which brings in half of its sales.",
-    "source": "Trefis",
-    "summary": "If you own Merck, half of your company's sales come from one cancer drug. It is called Keytruda. Its main US patent ends in December 2028, and Merck says cheaper copies could start then.",
-    "tag": "neutral",
-    "title": "Merck's Cancer Drug Loses Its Patent In 2028. Sell?",
-    "why": "This news is about Merck, not Pfizer."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://247wallst.com/investing/2026/12/29/this-low-volatility-dividend-etf-yields-nearly-5-but-treasury-bills-arent-far-behind/",
-    "plain": "A low volatility dividend exchange traded fund yields nearly five percent, but hidden risks can change actual earnings.",
-    "source": "24/7 Wall St.",
-    "summary": "Two yields look nearly identical on paper, yet neither one tells you what a retiree will actually earn. Rate resets, dividend cuts, and a tax quirk hiding in the holdings can change which fund deserves your money.",
-    "tag": "neutral",
-    "title": "This Low-Volatility Dividend ETF Yields Nearly 5% but Treasury Bills Aren\u2019t Far Behind",
-    "why": "This is general investment information not about Pfizer."
+    "why": "Loss of patent protection leads to cheaper copycat competitors."
    }
   ],
-  "overview": "Pfizer is facing upcoming losses of patent protection that threaten its sales, but the company is trying to counter this by growing its cancer treatment business."
+  "overview": "Pfizer faces challenges from upcoming patent expirations that threaten future revenue, while continuing to be discussed as a major dividend payer."
  },
- "news_fetched": "2026-12-30",
+ "news_fetched": "2026-12-31",
  "profile": {
   "beta": 0.312,
   "city": "New York",
   "country": "United States",
   "employees": 75000.0,
-  "forward_pe": 9.058181,
+  "forward_pe": 9.017424,
   "high_52w": 31.44,
   "industry": "Drug Manufacturers - General",
   "long_name": "Pfizer Inc.",
   "low_52w": 23.62,
-  "market_cap": 152015093760.0,
-  "pe": 38.652176,
+  "market_cap": 151331110912.0,
+  "pe": 38.47826,
   "profit_margin": 0.06339,
   "quote_type": "EQUITY",
   "revenue": 63623999488.0,

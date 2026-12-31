@@ -83,147 +83,148 @@
  ],
  "explain": {
   "by": "gemini",
-  "customers": "Its customers include everyday consumers, schools, governments, and businesses of various sizes.",
-  "date": "2026-12-01",
-  "makes_money": "Money comes from selling physical devices like phones and computers, as well as charging for digital subscriptions, advertising, and cloud services.",
-  "one_liner": "Apple makes popular phones, computers, and tablets, and sells digital subscriptions and apps.",
+  "customers": "Its customers are everyday consumers, small and medium businesses, schools, large enterprises, and governments around the world.",
+  "date": "2026-12-31",
+  "makes_money": "Apple makes money by selling its physical hardware devices, charging fees for digital services and subscriptions, and offering advertising and payment platforms.",
+  "one_liner": "Apple makes popular phones, computers, and services that people use every day.",
   "sells": [
-   "iPhones and computers",
-   "Tablets and wearables",
-   "Digital subscriptions",
-   "App store downloads",
-   "Payment and cloud services"
+   "iPhones and smartphones",
+   "Mac personal computers",
+   "iPads and tablets",
+   "Wearables like Apple Watch",
+   "Digital subscriptions and services"
   ],
   "things_to_know": [
-   "Apple sells its products globally through its own stores and third-party resellers.",
-   "The company operates many subscription-based digital services alongside its hardware."
+   "Apple sells its products through its own retail stores, online stores, and through other companies and network carriers.",
+   "The company operates worldwide in North and South America, Europe, Asia, and other regions.",
+   "Apple was founded in 1976 and is based in Cupertino, California."
   ],
-  "what_it_does": "Apple designs and builds phones, computers, tablets, and smartwatches. It also runs online stores where people can download apps, games, music, and movies. Additionally, the company provides cloud storage, warranties, and payment services."
+  "what_it_does": "Apple designs and builds electronic devices like smartphones, computers, and tablets. It also runs online stores, digital content services, and payment platforms for its users."
  },
  "news": [
   {
-   "date": "2026-12-29",
-   "link": "https://www.trefis.com/stock/hpq/articles/639282/hpq-owners-should-watch-profit-per-share-not-p-e/2026-12-29",
-   "source": "Trefis",
-   "summary": "When a stock trails a rival for five years, owners tend to assume investors stopped paying up for it. HP Inc. (HPQ) shows the opposite. Over the past five years, HP stock returned about 5% with dividends counted, while Apple Inc. (AAPL), in the same hardware industry, returned nearly 97%. Yet investors pay more for each dollar of HP's profit than in 2021. HP fell behind because its profit per share shrank.",
-   "title": "HPQ Owners Should Watch Profit Per Share, Not P/E"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://247wallst.com/investing/2026/12/29/tim-cook-was-told-hed-be-a-fool-to-leave-compaq-for-apple-in-1998-apple-promised-to-buy-back-his-stock-options-for-3-million-if-he-wanted-out-he-cashed-them-in-early-and-they-would-be-worth/",
+   "date": "2026-12-31",
+   "link": "https://247wallst.com/investing/2026/12/30/jim-cramer-has-been-picking-stocks-for-decades-but-says-your-first-10000-belongs-in-an-index-fund/",
    "source": "24/7 Wall St.",
-   "summary": "A CEO told Tim Cook he would be a fool to leave Compaq for Apple in 1998. Apple's old proxy filings show the $3 million guarantee he took with the job, what he did with his first stock options, and what they would be worth now.",
-   "title": "Tim Cook Was Told He\u2019d Be \u2018a Fool\u2019 to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today"
+   "summary": "Cramer's rule for new investors hasn't budged since 2019, but the fund behind it has quietly reshuffled its biggest bets. What does that simple starter choice really hold, and what risk hides inside it?",
+   "title": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://www.tikr.com/blog/trump-almost-all-chips-are-made-in-china-taiwan-heres-the-downside-scenario-for-tsmc-and-nvidia?ref=yahoofinance&tlnk=yf-261229-ffpm33m9",
-   "source": "TIKR",
-   "summary": "Key TakeawaysPresident Trump again called Taiwan\u2019s chips made in China in a Dec. 27 post, where he also said he\u2019d let a new chip export bill become law without his signature.",
-   "title": "Trump: \u201cAlmost All Chips Are Made in China (Taiwan!).\u201d Here\u2019s the Downside Scenario for TSMC and Nvidia"
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/video/does-the-ai-risk-feel-more-existential-for-the-first-time-180845781.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance's Jake Conley and his panel of experts consider whether AI's rapid gains now suggest an \"existential\" risk for the first time, threatening jobs such as accounting, while AI-driven cyberattack risks emerge in banking.\n\nToday's panel includes Mike Rode, FAS Wealth Partners Chief Investment Strategist; Thomas DiFazio, Roundhill Investments ETF Strategist; Ethan Feller, Zacks Investment Research Stock Strategist; and Hope King, Macro Talk News Founder.",
+   "title": "Does the AI risk feel 'more existential' for the first time?"
   },
   {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html",
+   "source": "Yahoo Finance",
+   "summary": "Apple is paying up and stockpiling parts. The last time its inventory jumped like this, Micron's stock was cut in half.",
+   "title": "Apple's memory costs are surging \u2014 why that's a warning for Micron and Samsung"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/video/wall-streets-year-end-momentum-loss-cyber-risks-afoot-metas-ai-chief-in-hot-water-150510316.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi details why Wyoming has declared a state of emergency and mobilized the National Guard following a cyberattack that crippled state systems. Plus, Meta (META) Chief AI officer Alexandr Wang has found himself in hot water this week after audio of remarks from a private retreat was leaked to The New York Times, in which the executive used offensive language belittling human intelligence in favor of AI's capabilities.",
+   "title": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP",
+   "source": "Stocktwits",
+   "summary": "Minutes from the Federal Reserve\u2019s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
+   "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus"
+  },
+  {
+   "date": "2026-12-30",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/report-apple-accepts-stunning-30-231131001.html",
    "source": "GuruFocus.com",
-   "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
-   "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-sends-wake-call-nvidia-213705313.html",
-   "source": "GuruFocus.com",
-   "summary": "Mizuho favors an unexpected beneficiary of the AI spending boom.",
-   "title": "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.barchart.com/story/news/9469636/nvidia-was-the-worst-performing-mag-7-this-year-how-to-play-nvda-stock-in-2027",
-   "source": "Barchart",
-   "summary": "Nvidia is set to end 2026 as the worst-performing Mag 7 stock. It, however, remains among the best ways to play the AI story in 2027.",
-   "title": "Nvidia Was the Worst-Performing Mag 7 This Year. How to Play NVDA Stock in 2027."
+   "summary": "Report Reveals Apple Is Paying Up as Mobile Memory Crunch Bites",
+   "title": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "ebda457af2aa",
+  "digest": "aee9f3730472",
   "items": [
    {
-    "date": "2026-12-29",
-    "link": "https://www.trefis.com/stock/hpq/articles/639282/hpq-owners-should-watch-profit-per-share-not-p-e/2026-12-29",
-    "plain": "Over the past five years, Apple stock returned nearly 97 percent, while rival HP grew about 5 percent.",
-    "source": "Trefis",
-    "summary": "When a stock trails a rival for five years, owners tend to assume investors stopped paying up for it. HP Inc. (HPQ) shows the opposite. Over the past five years, HP stock returned about 5% with dividends counted, while Apple Inc. (AAPL), in the same hardware industry, returned nearly 97%. Yet investors pay more for each dollar of HP's profit than in 2021. HP fell behind because its profit per share shrank.",
-    "tag": "good",
-    "title": "HPQ Owners Should Watch Profit Per Share, Not P/E",
-    "why": "Higher stock returns show strong overall business growth compared to rivals."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://247wallst.com/investing/2026/12/29/tim-cook-was-told-hed-be-a-fool-to-leave-compaq-for-apple-in-1998-apple-promised-to-buy-back-his-stock-options-for-3-million-if-he-wanted-out-he-cashed-them-in-early-and-they-would-be-worth/",
-    "plain": "In 1998, Tim Cook took a job at Apple with a 3 million dollar stock guarantee and cashed out early.",
+    "date": "2026-12-31",
+    "link": "https://247wallst.com/investing/2026/12/30/jim-cramer-has-been-picking-stocks-for-decades-but-says-your-first-10000-belongs-in-an-index-fund/",
+    "plain": "",
     "source": "24/7 Wall St.",
-    "summary": "A CEO told Tim Cook he would be a fool to leave Compaq for Apple in 1998. Apple's old proxy filings show the $3 million guarantee he took with the job, what he did with his first stock options, and what they would be worth now.",
+    "summary": "Cramer's rule for new investors hasn't budged since 2019, but the fund behind it has quietly reshuffled its biggest bets. What does that simple starter choice really hold, and what risk hides inside it?",
     "tag": "neutral",
-    "title": "Tim Cook Was Told He\u2019d Be \u2018a Fool\u2019 to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today",
-    "why": "This is a historical look back at past hiring decisions."
+    "title": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
+    "why": ""
    },
    {
-    "date": "2026-12-29",
-    "link": "https://www.tikr.com/blog/trump-almost-all-chips-are-made-in-china-taiwan-heres-the-downside-scenario-for-tsmc-and-nvidia?ref=yahoofinance&tlnk=yf-261229-ffpm33m9",
-    "plain": "A political post discussed how most computer chips are made in Taiwan.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysPresident Trump again called Taiwan\u2019s chips made in China in a Dec. 27 post, where he also said he\u2019d let a new chip export bill become law without his signature.",
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/video/does-the-ai-risk-feel-more-existential-for-the-first-time-180845781.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance's Jake Conley and his panel of experts consider whether AI's rapid gains now suggest an \"existential\" risk for the first time, threatening jobs such as accounting, while AI-driven cyberattack risks emerge in banking.\n\nToday's panel includes Mike Rode, FAS Wealth Partners Chief Investment Strategist; Thomas DiFazio, Roundhill Investments ETF Strategist; Ethan Feller, Zacks Investment Research Stock Strategist; and Hope King, Macro Talk News Founder.",
     "tag": "neutral",
-    "title": "Trump: \u201cAlmost All Chips Are Made in China (Taiwan!).\u201d Here\u2019s the Downside Scenario for TSMC and Nvidia",
-    "why": "It is a political statement about manufacturing location without direct business impact."
+    "title": "Does the AI risk feel 'more existential' for the first time?",
+    "why": ""
    },
    {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
-    "plain": "A financial firm picked a clean energy company as its top stock for 2027 instead of other tech firms.",
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html",
+    "plain": "Apple is paying much higher prices for memory parts and buying extra supplies to store for later.",
+    "source": "Yahoo Finance",
+    "summary": "Apple is paying up and stockpiling parts. The last time its inventory jumped like this, Micron's stock was cut in half.",
+    "tag": "bad",
+    "title": "Apple's memory costs are surging \u2014 why that's a warning for Micron and Samsung",
+    "why": "Higher part costs mean Apple spends more money to build its devices."
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/video/wall-streets-year-end-momentum-loss-cyber-risks-afoot-metas-ai-chief-in-hot-water-150510316.html",
+    "plain": "",
+    "source": "Yahoo Finance Video",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi details why Wyoming has declared a state of emergency and mobilized the National Guard following a cyberattack that crippled state systems. Plus, Meta (META) Chief AI officer Alexandr Wang has found himself in hot water this week after audio of remarks from a private retreat was leaked to The New York Times, in which the executive used offensive language belittling human intelligence in favor of AI's capabilities.",
+    "tag": "bad",
+    "title": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water",
+    "why": ""
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP",
+    "plain": "",
+    "source": "Stocktwits",
+    "summary": "Minutes from the Federal Reserve\u2019s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
+    "tag": "bad",
+    "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus",
+    "why": ""
+   },
+   {
+    "date": "2026-12-30",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/report-apple-accepts-stunning-30-231131001.html",
+    "plain": "Reports show Apple agreed to pay a price increase of thirty percent for mobile memory from Samsung.",
     "source": "GuruFocus.com",
-    "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
-    "tag": "neutral",
-    "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
-    "why": "This is about other companies and does not involve Apple's business."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-sends-wake-call-nvidia-213705313.html",
-    "plain": "A financial firm named a different company as a big beneficiary of artificial intelligence spending.",
-    "source": "GuruFocus.com",
-    "summary": "Mizuho favors an unexpected beneficiary of the AI spending boom.",
-    "tag": "neutral",
-    "title": "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors",
-    "why": "This focuses on competitors and does not mention Apple."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.barchart.com/story/news/9469636/nvidia-was-the-worst-performing-mag-7-this-year-how-to-play-nvda-stock-in-2027",
-    "plain": "A report discussed Nvidia's performance as a tech stock over the past year.",
-    "source": "Barchart",
-    "summary": "Nvidia is set to end 2026 as the worst-performing Mag 7 stock. It, however, remains among the best ways to play the AI story in 2027.",
-    "tag": "neutral",
-    "title": "Nvidia Was the Worst-Performing Mag 7 This Year. How to Play NVDA Stock in 2027.",
-    "why": "This discusses a different technology company."
+    "summary": "Report Reveals Apple Is Paying Up as Mobile Memory Crunch Bites",
+    "tag": "bad",
+    "title": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
+    "why": "Paying significantly more for parts reduces the profit Apple makes on devices."
    }
   ],
-  "overview": "Recent news mentions Apple's past stock performance compared to rivals and looks back at CEO Tim Cook joining the company in 1998."
+  "overview": "Recent news shows Apple is facing much higher costs to buy computer memory parts for its devices."
  },
- "news_fetched": "2026-12-30",
+ "news_fetched": "2026-12-31",
  "profile": {
   "beta": 1.071,
   "city": "Cupertino",
   "country": "United States",
   "employees": 167000.0,
-  "forward_pe": 32.47914,
+  "forward_pe": 32.155674,
   "high_52w": 360.83,
   "industry": "Consumer Electronics",
   "long_name": "Apple Inc.",
   "low_52w": 243.42,
-  "market_cap": 4990351441920.0,
-  "pe": 38.240536,
+  "market_cap": 4940651560960.0,
+  "pe": 37.85969,
   "profit_margin": 0.27604,
   "quote_type": "EQUITY",
   "revenue": 478833999872.0,
