@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2026-12-31",
+   "link": "https://finance.yahoo.com/energy/articles/4-electric-utility-stocks-buy-133000675.html",
+   "source": "Zacks",
+   "summary": "Although grid congestion, rising interest rates and supply-chain challenges pose headwinds for the utility industry, DUK, ED, AEE and CNP are well positioned for long-term growth, supported by their strong customer base, solid TIE ratio and robust capital expenditure programs.",
+   "title": "4 Electric Utility Stocks to Buy Despite Mounting Industry Headwinds"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-getting-attention-121006727.html",
+   "source": "Simply Wall St.",
+   "summary": "Duke Energy (DUK) is back in focus after its Florida unit outlined lower 2027 customer bills, tied partly to a tax approach that avoids a scheduled base rate hike while grid investments continue. The recent Florida rate move lands at a time when Duke Energy\u2019s share price has gained 12.53% over the past 90 days and the 1-year total shareholder return is 13.01%, while the 3-year total shareholder return of 44.62% points to momentum that has been building rather than fading. Spot 40 power grid...",
+   "title": "Duke Energy (DUK) Is Getting Attention, So What Is Behind It?"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.trefis.com/stock/duk/articles/640617/duke-energy-stock-s-full-gain-needs-faster-power-sales/2026-12-31",
+   "source": "Trefis",
+   "summary": "Duke Energy is a utility stock with a steady dividend, and over the past year it returned about 13% with dividends counted. In our scenario, the gain from here comes entirely from power sales growing faster than in any of the last three years. So what could that be worth to you over three years.",
+   "title": "Duke Energy Stock's Full Gain Needs Faster Power Sales"
+  },
+  {
    "date": "2026-12-30",
    "link": "https://finance.yahoo.com/energy/articles/3-utility-stocks-2027-ai-142100543.html",
    "source": "Zacks",
@@ -120,109 +141,88 @@
    "source": "Zacks",
    "summary": "Recently, Zacks.com users have been paying close attention to Duke Energy (DUK). This makes it worthwhile to examine what the stock has in store.",
    "title": "Duke Energy Corporation (DUK) Is a Trending Stock: Facts to Know Before Betting on It"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-ameren-074100305.html",
-   "source": "Zacks",
-   "summary": "Ameren, Duke Energy, American Water and Altria have been highlighted in this Screen of The Week article.",
-   "title": "Zacks.com featured highlights include Ameren, Duke Energy, American Water and Altria"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://247wallst.com/investing/2026/12/29/this-monthly-dividend-stock-could-supplement-social-security-with-24000-a-year-in-passive-income/",
-   "source": "24/7 Wall St.",
-   "summary": "A REIT that finally pays a true monthly check sounds like an easy retirement fix, but its dividend has not grown in years and a $1.4 billion debt wall looms. Is the paycheck safe, and what does a lower yield buy instead?",
-   "title": "This Monthly Dividend Stock Could Supplement Social Security With $24,000 a Year in Passive Income"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.trefis.com/stock/d/articles/639089/dominion-energy-stock-is-now-a-growth-bet/2026-12-29",
-   "source": "Trefis",
-   "summary": "Dominion Energy is the kind of stock you own for a steady payout from a power company, not for fast growth. Yet its revenue grew about 22% over the twelve months to September 2026. We think that new pace, which Dominion has kept up for only one year, is where nearly all of the stock's upside from here would come from.",
-   "title": "Dominion Energy Stock Is Now A Growth Bet"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "abd22a955ecb",
+  "digest": "3b22bab36ce4",
   "items": [
+   {
+    "date": "2026-12-31",
+    "link": "https://finance.yahoo.com/energy/articles/4-electric-utility-stocks-buy-133000675.html",
+    "plain": "Duke Energy is well positioned for long term growth despite grid congestion, rising interest rates, and supply chain challenges.",
+    "source": "Zacks",
+    "summary": "Although grid congestion, rising interest rates and supply-chain challenges pose headwinds for the utility industry, DUK, ED, AEE and CNP are well positioned for long-term growth, supported by their strong customer base, solid TIE ratio and robust capital expenditure programs.",
+    "tag": "good",
+    "title": "4 Electric Utility Stocks to Buy Despite Mounting Industry Headwinds",
+    "why": "Strong customer base and solid financial programs support long term growth."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-getting-attention-121006727.html",
+    "plain": "Duke Energy got attention because its Florida unit outlined lower customer bills for the future using a tax approach.",
+    "source": "Simply Wall St.",
+    "summary": "Duke Energy (DUK) is back in focus after its Florida unit outlined lower 2027 customer bills, tied partly to a tax approach that avoids a scheduled base rate hike while grid investments continue. The recent Florida rate move lands at a time when Duke Energy\u2019s share price has gained 12.53% over the past 90 days and the 1-year total shareholder return is 13.01%, while the 3-year total shareholder return of 44.62% points to momentum that has been building rather than fading. Spot 40 power grid...",
+    "tag": "good",
+    "title": "Duke Energy (DUK) Is Getting Attention, So What Is Behind It?",
+    "why": "It avoids a rate hike while grid investments continue."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.trefis.com/stock/duk/articles/640617/duke-energy-stock-s-full-gain-needs-faster-power-sales/2026-12-31",
+    "plain": "Duke Energy pays a steady dividend, and future gains depend on power sales growing faster than recently.",
+    "source": "Trefis",
+    "summary": "Duke Energy is a utility stock with a steady dividend, and over the past year it returned about 13% with dividends counted. In our scenario, the gain from here comes entirely from power sales growing faster than in any of the last three years. So what could that be worth to you over three years.",
+    "tag": "neutral",
+    "title": "Duke Energy Stock's Full Gain Needs Faster Power Sales",
+    "why": "Power sales growth rate determines future gains."
+   },
    {
     "date": "2026-12-30",
     "link": "https://finance.yahoo.com/energy/articles/3-utility-stocks-2027-ai-142100543.html",
-    "plain": "High power demand from artificial intelligence data centers is testing the United States power grid, putting Duke Energy in focus.",
+    "plain": "Demand for power from artificial intelligence data centers is testing the United States electrical grid capacity.",
     "source": "Zacks",
     "summary": "AI data center demand is testing the U.S. grid, putting DUK, AEE and CNP in focus for 2027.",
     "tag": "good",
     "title": "3 Utility Stocks for 2027 as AI Power Demand Tests U.S. Grid Capacity",
-    "why": "More demand for electricity can increase company business and sales."
+    "why": "Higher power demand puts the company in focus."
    },
    {
     "date": "2026-12-30",
     "link": "https://247wallst.com/investing/2026/12/30/want-6600-in-passive-income-invest-100000-in-each-of-these-2-utility-stocks/",
-    "plain": "Utilities provide steady cash payouts to investors, but need strong earnings to fund big spending plans without cutting payments.",
+    "plain": "Utilities promise steady cash payments, but must fund massive capital plans without hurting payouts.",
     "source": "24/7 Wall St.",
     "summary": "Retirement turns a portfolio from a savings engine into a paycheck. Two Southeastern utilities promise steady quarterly cash, but the real test is whether earnings and balance sheets can keep funding massive capital plans without squeezing the payout.",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "Want $6,600 In Passive Income? Invest $100,000 In Each of These 2 Utility Stocks",
-    "why": "Big spending plans test whether earnings can support business growth and payouts."
+    "why": "Heavy capital plans could squeeze cash payouts."
    },
    {
     "date": "2026-12-30",
     "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-corporation-duk-trending-130004648.html",
-    "plain": "People online are paying close attention to Duke Energy, making it a trending topic on a finance website.",
+    "plain": "Users have been paying close attention to Duke Energy online, making it worth examining the company facts.",
     "source": "Zacks",
     "summary": "Recently, Zacks.com users have been paying close attention to Duke Energy (DUK). This makes it worthwhile to examine what the stock has in store.",
     "tag": "neutral",
     "title": "Duke Energy Corporation (DUK) Is a Trending Stock: Facts to Know Before Betting on It",
-    "why": "Increased public attention does not directly change everyday business operations."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-ameren-074100305.html",
-    "plain": "Duke Energy was featured as a highlight in a weekly stock screening article.",
-    "source": "Zacks",
-    "summary": "Ameren, Duke Energy, American Water and Altria have been highlighted in this Screen of The Week article.",
-    "tag": "neutral",
-    "title": "Zacks.com featured highlights include Ameren, Duke Energy, American Water and Altria",
-    "why": "Being featured in an article does not change company business operations."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://247wallst.com/investing/2026/12/29/this-monthly-dividend-stock-could-supplement-social-security-with-24000-a-year-in-passive-income/",
-    "plain": "A real estate investment trust offers monthly checks for retirees, but faces large debt and flat payments.",
-    "source": "24/7 Wall St.",
-    "summary": "A REIT that finally pays a true monthly check sounds like an easy retirement fix, but its dividend has not grown in years and a $1.4 billion debt wall looms. Is the paycheck safe, and what does a lower yield buy instead?",
-    "tag": "neutral",
-    "title": "This Monthly Dividend Stock Could Supplement Social Security With $24,000 a Year in Passive Income",
-    "why": "This news talks about a different company, not Duke Energy."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.trefis.com/stock/d/articles/639089/dominion-energy-stock-is-now-a-growth-bet/2026-12-29",
-    "plain": "Dominion Energy grew its revenue by twenty-two percent over twelve months, shifting toward faster growth.",
-    "source": "Trefis",
-    "summary": "Dominion Energy is the kind of stock you own for a steady payout from a power company, not for fast growth. Yet its revenue grew about 22% over the twelve months to September 2026. We think that new pace, which Dominion has kept up for only one year, is where nearly all of the stock's upside from here would come from.",
-    "tag": "neutral",
-    "title": "Dominion Energy Stock Is Now A Growth Bet",
-    "why": "This news is about a different power company, not Duke Energy."
+    "why": "Increased public attention and online searches only."
    }
   ],
-  "overview": "Duke Energy is drawing attention as rising power demand from tech centers tests the electric grid and investors look at its regular cash payments."
+  "overview": "Duke Energy faces industry challenges like grid congestion and rising interest rates, while gaining attention for steady power sales, lower customer bills in Florida, and growing power demand from artificial intelligence data centers."
  },
- "news_fetched": "2026-12-31",
+ "news_fetched": "2027-01-01",
  "profile": {
   "beta": 0.296,
   "city": "Charlotte",
   "country": "United States",
   "employees": 26441.0,
-  "forward_pe": 17.832138,
+  "forward_pe": 17.705353,
   "high_52w": 134.49,
   "industry": "Utilities - Regulated Electric",
   "long_name": "Duke Energy Corporation",
   "low_52w": 112.4,
-  "market_cap": 99794862080.0,
-  "pe": 18.739386,
+  "market_cap": 99085328384.0,
+  "pe": 18.60615,
   "profit_margin": 0.16158001,
   "quote_type": "EQUITY",
   "revenue": 33365000192.0,

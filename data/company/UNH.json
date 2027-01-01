@@ -102,6 +102,20 @@
  "news": [
   {
    "date": "2026-12-31",
+   "link": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026",
+   "source": "Kiplinger",
+   "summary": "It's time for followers of the Dogs of the Dow stock-picking strategy to rebalance their portfolios.",
+   "title": "What Are the Dogs of the Dow for 2027?"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-back-focus-070724389.html",
+   "source": "Simply Wall St.",
+   "summary": "Why UnitedHealth Group stock is back in focus UnitedHealth Group (UNH) has moved into the spotlight after making an unsolicited offer to buy Surgery Partners, offering US$28 per share in cash with potential extra payments on top. The proposal challenges Surgery Partners existing US$25 per share agreement with HealthSpan Partners and has been flagged by a special committee as reasonably likely to lead to a superior deal for its shareholders. UnitedHealth Group shares trade at US$349.50 after a...",
+   "title": "UnitedHealth Group (UNH) Is Back In Focus, What Is Catching Attention?"
+  },
+  {
+   "date": "2026-12-31",
    "link": "https://247wallst.com/investing/2026/12/30/they-would-run-away-from-this-deal-in-a-second-mark-cuban-just-wrote-of-unitedhealths-latest-takeover-bid-heres-the-math-for-a-71-year-old-retiree-on-one-of-its-medicare-plans-who-needs-both/",
    "source": "24/7 Wall St.",
    "summary": "Mark Cuban says UnitedHealth would 'run away' from its bid for Surgery Partners if it had to publish its contracts. Here is what a 71-year-old on one of its Medicare Advantage plans pays for cataract surgery at a surgery center and at a hospital.",
@@ -127,102 +141,88 @@
    "source": "Trefis",
    "summary": "If you own UnitedHealth Group, the past year gave you every reason to expect big swings. The shares fell about 20% in a single day in January, and they dropped again in November, by about 10% in a day. The options market is now pricing a little less movement for the year ahead than the stock delivered over the past one, but the range it prices still reaches below the stock's lowest close of the past year. Calmer, in this case, does not mean a gentler downside.",
    "title": "Why UnitedHealth's Calmer Year Could Still Set New Lows"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/healthcare/articles/mark-cuban-makes-10-demands-120550630.html",
-   "source": "Benzinga",
-   "summary": "Quick Read Mark Cuban outlined 10 changes he believes could fix American health care, putting a breakup of major insurance companies first. He wants insurers to separate their non-insurance businesses, comparing the move to the breakup of AT&T. His other...",
-   "title": "Mark Cuban Makes 10 Demands to Fix Healthcare and No. 1 Says Treat Insurance Giants Like AT&T: 'Break Them Up Fully'"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.thestreet.com/investing/stocks/unh-unitedhealth-group-jim-cramer-says-buy-after-44-drop-says-earnings-bar-is-low",
-   "source": "TheStreet",
-   "summary": "Cramer says UnitedHealth can beat the numbers its CEO set, and that the valuation already prices in a long recovery.",
-   "title": "Jim Cramer makes striking call on beaten-down health stock down 44%"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "16c5698f1ae0",
+  "by": "gemini",
+  "digest": "c24e4800f1ee",
   "items": [
    {
     "date": "2026-12-31",
+    "link": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026",
+    "plain": "Stock market strategy articles mention rebalancing portfolios for the upcoming year.",
+    "source": "Kiplinger",
+    "summary": "It's time for followers of the Dogs of the Dow stock-picking strategy to rebalance their portfolios.",
+    "tag": "neutral",
+    "title": "What Are the Dogs of the Dow for 2027?",
+    "why": "This is a general stock strategy with no direct business impact."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-back-focus-070724389.html",
+    "plain": "UnitedHealth made an offer to buy Surgery Partners for twenty eight dollars per share in cash.",
+    "source": "Simply Wall St.",
+    "summary": "Why UnitedHealth Group stock is back in focus UnitedHealth Group (UNH) has moved into the spotlight after making an unsolicited offer to buy Surgery Partners, offering US$28 per share in cash with potential extra payments on top. The proposal challenges Surgery Partners existing US$25 per share agreement with HealthSpan Partners and has been flagged by a special committee as reasonably likely to lead to a superior deal for its shareholders. UnitedHealth Group shares trade at US$349.50 after a...",
+    "tag": "good",
+    "title": "UnitedHealth Group (UNH) Is Back In Focus, What Is Catching Attention?",
+    "why": "Buying another company can help grow the business."
+   },
+   {
+    "date": "2026-12-31",
     "link": "https://247wallst.com/investing/2026/12/30/they-would-run-away-from-this-deal-in-a-second-mark-cuban-just-wrote-of-unitedhealths-latest-takeover-bid-heres-the-math-for-a-71-year-old-retiree-on-one-of-its-medicare-plans-who-needs-both/",
-    "plain": "",
+    "plain": "Mark Cuban criticized UnitedHealth's takeover bid and discussed costs for a retiree needing cataract surgery.",
     "source": "24/7 Wall St.",
     "summary": "Mark Cuban says UnitedHealth would 'run away' from its bid for Surgery Partners if it had to publish its contracts. Here is what a 71-year-old on one of its Medicare Advantage plans pays for cataract surgery at a surgery center and at a hospital.",
-    "tag": "neutral",
+    "tag": "bad",
     "title": "\u2018They Would Run Away From This Deal in a Second,\u2019 Mark Cuban Just Wrote of UnitedHealth\u2019s Latest Takeover Bid. Here\u2019s the Math for a 71-Year-Old Retiree on One of Its Medicare Plans Who Needs Both Cataracts Removed",
-    "why": ""
+    "why": "Public criticism of pricing and takeover bids hurts company reputation."
    },
    {
     "date": "2026-12-30",
     "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-dips-more-215005135.html",
-    "plain": "",
+    "plain": "UnitedHealth stock closed lower at three hundred forty nine dollars and fifty cents, dropping slightly more than the broader market.",
     "source": "Zacks",
     "summary": "In the most recent trading session, UnitedHealth Group (UNH) closed at $349.5, indicating a -1.23% shift from the previous trading day.",
     "tag": "neutral",
     "title": "UnitedHealth Group (UNH) Dips More Than Broader Market: What You Should Know",
-    "why": ""
+    "why": "Daily stock price changes do not directly impact daily business operations."
    },
    {
     "date": "2026-12-30",
     "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-sold-5-stocks-warren-190521671.html",
-    "plain": "",
+    "plain": "Berkshire sold five stocks after a leadership change, but the text does not mention UnitedHealth.",
     "source": "Insider Monkey",
     "summary": "Five of the 10 largest holdings sold in Greg Abel\u2019s first quarter as CEO went on to beat the company he took over from Warren Buffett. From April 1 through December 24, 2026, the company\u2019s Class B shares, the less expensive of its two types of stock, returned 22.73%. That would have turned $5,000 into [\u2026]",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Berkshire Sold These 5 Stocks After Warren Buffett Stepped Down as CEO. Each Beat Its 22.73% Return",
-    "why": ""
+    "why": "UnitedHealth is not mentioned in this news story."
    },
    {
     "date": "2026-12-30",
     "link": "https://www.trefis.com/stock/unh/articles/640199/why-unitedhealth-s-calmer-year-could-still-set-new-lows/2026-12-30",
-    "plain": "",
+    "plain": "UnitedHealth experienced big stock price drops in past months, with markets expecting continued volatility ahead.",
     "source": "Trefis",
     "summary": "If you own UnitedHealth Group, the past year gave you every reason to expect big swings. The shares fell about 20% in a single day in January, and they dropped again in November, by about 10% in a day. The options market is now pricing a little less movement for the year ahead than the stock delivered over the past one, but the range it prices still reaches below the stock's lowest close of the past year. Calmer, in this case, does not mean a gentler downside.",
     "tag": "neutral",
     "title": "Why UnitedHealth's Calmer Year Could Still Set New Lows",
-    "why": ""
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/healthcare/articles/mark-cuban-makes-10-demands-120550630.html",
-    "plain": "",
-    "source": "Benzinga",
-    "summary": "Quick Read Mark Cuban outlined 10 changes he believes could fix American health care, putting a breakup of major insurance companies first. He wants insurers to separate their non-insurance businesses, comparing the move to the breakup of AT&T. His other...",
-    "tag": "neutral",
-    "title": "Mark Cuban Makes 10 Demands to Fix Healthcare and No. 1 Says Treat Insurance Giants Like AT&T: 'Break Them Up Fully'",
-    "why": ""
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.thestreet.com/investing/stocks/unh-unitedhealth-group-jim-cramer-says-buy-after-44-drop-says-earnings-bar-is-low",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "Cramer says UnitedHealth can beat the numbers its CEO set, and that the valuation already prices in a long recovery.",
-    "tag": "good",
-    "title": "Jim Cramer makes striking call on beaten-down health stock down 44%",
-    "why": ""
+    "why": "Market price expectations do not change how the company runs its business."
    }
   ],
-  "overview": null
+  "overview": "UnitedHealth is in the news for offering to buy Surgery Partners, drawing criticism from Mark Cuban over surgery costs, and experiencing stock price shifts."
  },
- "news_fetched": "2026-12-31",
+ "news_fetched": "2027-01-01",
  "profile": {
   "beta": 0.557,
   "city": "Eden Prairie",
   "country": "United States",
   "employees": 390000.0,
-  "forward_pe": 14.787905,
+  "forward_pe": 14.813292,
   "high_52w": 461.62,
   "industry": "Healthcare Plans",
   "long_name": "UnitedHealth Group Incorporated",
   "low_52w": 255.97,
-  "market_cap": 313159909376.0,
-  "pe": 19.94863,
+  "market_cap": 313697501184.0,
+  "pe": 19.982876,
   "profit_margin": 0.03529,
   "quote_type": "EQUITY",
   "revenue": 450059010048.0,

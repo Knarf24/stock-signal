@@ -94,128 +94,128 @@
  },
  "news": [
   {
-   "date": "2026-12-30",
-   "link": "https://247wallst.com/investing/2026/12/30/50-years-on-top-isnt-saving-ford-stock/",
-   "source": "24/7 Wall St.",
-   "summary": "Ford just celebrated half a century of outselling every other pickup in America, yet shareholders have little to cheer. Behind the trophy sit warranty bills, an EV money pit, and a rival that turns trucks into profit faster.",
-   "title": "50 Years on Top Isn\u2019t Saving Ford Stock"
+   "date": "2027-01-01",
+   "link": "https://www.freep.com/story/money/cars/2026/12/31/trump-canada-auto-tariff-hike-draws-industry-democrat-criticism/93443121007/",
+   "source": "Detroit Free Press",
+   "summary": "On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong.",
+   "title": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike"
   },
   {
-   "date": "2026-12-30",
-   "link": "https://www.fool.com/investing/2026/12/30/detroit-s-big-three-just-hit-an-unfortunate-milestone/",
-   "source": "Motley Fool",
-   "summary": "Detroit is finding out that having a showroom full of expensive vehicles has its drawbacks.",
-   "title": "Detroit's Big Three Just Hit an Unfortunate Milestone"
+   "date": "2026-12-31",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html",
+   "source": "MT Newswires",
+   "summary": "Consumer stocks declined late Thursday afternoon with the State Street Consumer Staples Select Secto",
+   "title": "Sector Update: Consumer Stocks Lower in Late Afternoon Trading"
   },
   {
-   "date": "2026-12-30",
-   "link": "https://www.trefis.com/stock/goog/articles/640403/own-alphabet-watch-its-cash-not-the-gemini-breach/2026-12-30",
-   "source": "Trefis",
-   "summary": "When a hacker walks off with code from a company's AI models, most owners assume the stock takes the hit. Alphabet said on Tuesday, Dec 29, that someone had copied code from two of its Gemini models, yet its stock fell only about 1.4% that day. It had a drop at least that big on 46 days over the past year. We think the breach is the smaller of Alphabet's problems. On its own record, sharp company-only drops have been made back within weeks, and what decides whether the stock regains its May high",
-   "title": "Own Alphabet? Watch Its Cash, Not The Gemini Breach"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-gm-joins-nasdaq-070735298.html",
-   "source": "Simply Wall St.",
-   "summary": "General Motors (NasdaqGS:GM) has been added to the NASDAQ-100 Index, placing the automaker among the exchange's largest non financial companies. The index inclusion increases GM's presence in a benchmark often used by funds tracking major US technology and growth-focused stocks. Passive index products and ETFs tied to the NASDAQ-100 may now adjust their holdings to include GM alongside long standing constituents. GM's move into the NASDAQ-100 reshapes how the market may classify the...",
-   "title": "General Motors (GM) Joins The NASDAQ 100 In A Fresh Investor Milestone"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.tikr.com/blog/ford-is-down-30-from-its-may-high-what-will-it-take-to-get-back-to-17?ref=yahoofinance&tlnk=yf-261230-vww7hwhg",
-   "source": "TIKR",
-   "summary": "Key TakeawaysFord is down 30% from its May 29 high, as recalls, weaker sales and a European pullback undid a spring rally on its new Ford Energy storage business. At Ford\u2019s five-year average of 7.",
-   "title": "Ford Is Down 30% From Its May High. What Will It Take to Get Back to $17?"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://stocktwits.com/news-articles/markets/equity/toyota-could-challenge-gm-for-us-market-lead-by-2027-hyundai-eyes-ford-s-spot-says-former-ford-ceo/cNdy0UDRafh",
+   "date": "2026-12-31",
+   "link": "https://stocktwits.com/news-articles/markets/equity/ford-cut-its-recalls-in-2026-and-still-had-more-than-any-other-automaker/cN3bg8QRagj",
    "source": "Stocktwits",
-   "summary": "Speaking on CNBC about the global auto industry, Fields said automakers with broad hybrid lineups\u2014Toyota, Honda, and Hyundai\u2014have already gained U.S. share.",
-   "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford\u2019s Spot, Says Former Ford CEO"
+   "summary": "Data from NHTSA show Ford filed 101 recalls in 2026, compared to 53 by Stellantis and 29 by General Motors.",
+   "title": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://finance.yahoo.com/economy/policy/articles/top-midday-stories-trump-signs-162340324.html",
+   "source": "MT Newswires",
+   "summary": "All three major US stock indexes were down in late-morning trading on the last day of the year, whil",
+   "title": "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://247wallst.com/investing/2026/12/31/china-knows-how-to-sell-evs-the-us-doesnt/",
+   "source": "24/7 Wall St.",
+   "summary": "Washington just walled off the world's most affordable electric cars for 15 years, while Beijing is sweetening the deal for its own drivers. Who gets hurt when American buyers face sticker shock and Detroit scrambles to catch up?",
+   "title": "China Knows How To Sell EVs. The US Doesn\u2019t"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://beincrypto.com/3-us-auto-stocks-to-watch/?utm_source=yahoo&utm_medium=syndication",
+   "source": "BeInCrypto",
+   "summary": "3 US auto stocks to watch after Trump's 15-year Chinese car ban. Each gains a shielded home market but keeps China risk.",
+   "title": "3 US Auto Stocks to Watch After Trump's 15-Year Chinese Car Ban"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "1a28f29594b1",
+  "digest": "9e540cc9c2f5",
   "items": [
    {
-    "date": "2026-12-30",
-    "link": "https://247wallst.com/investing/2026/12/30/50-years-on-top-isnt-saving-ford-stock/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Ford just celebrated half a century of outselling every other pickup in America, yet shareholders have little to cheer. Behind the trophy sit warranty bills, an EV money pit, and a rival that turns trucks into profit faster.",
+    "date": "2027-01-01",
+    "link": "https://www.freep.com/story/money/cars/2026/12/31/trump-canada-auto-tariff-hike-draws-industry-democrat-criticism/93443121007/",
+    "plain": "President Trump plans to raise taxes on cars and car parts coming from Canada.",
+    "source": "Detroit Free Press",
+    "summary": "On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong.",
+    "tag": "bad",
+    "title": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike",
+    "why": "Higher taxes on imported parts increase manufacturing costs for the company."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html",
+    "plain": "Consumer stocks went down late Thursday afternoon.",
+    "source": "MT Newswires",
+    "summary": "Consumer stocks declined late Thursday afternoon with the State Street Consumer Staples Select Secto",
     "tag": "neutral",
-    "title": "50 Years on Top Isn\u2019t Saving Ford Stock",
-    "why": ""
+    "title": "Sector Update: Consumer Stocks Lower in Late Afternoon Trading",
+    "why": "This is a general market trend, not a specific event for the company."
    },
    {
-    "date": "2026-12-30",
-    "link": "https://www.fool.com/investing/2026/12/30/detroit-s-big-three-just-hit-an-unfortunate-milestone/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Detroit is finding out that having a showroom full of expensive vehicles has its drawbacks.",
-    "tag": "neutral",
-    "title": "Detroit's Big Three Just Hit an Unfortunate Milestone",
-    "why": ""
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.trefis.com/stock/goog/articles/640403/own-alphabet-watch-its-cash-not-the-gemini-breach/2026-12-30",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "When a hacker walks off with code from a company's AI models, most owners assume the stock takes the hit. Alphabet said on Tuesday, Dec 29, that someone had copied code from two of its Gemini models, yet its stock fell only about 1.4% that day. It had a drop at least that big on 46 days over the past year. We think the breach is the smaller of Alphabet's problems. On its own record, sharp company-only drops have been made back within weeks, and what decides whether the stock regains its May high",
-    "tag": "neutral",
-    "title": "Own Alphabet? Watch Its Cash, Not The Gemini Breach",
-    "why": ""
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-gm-joins-nasdaq-070735298.html",
-    "plain": "General Motors was added to the Nasdaq 100 Index, putting the automaker among the largest non-financial companies on the exchange.",
-    "source": "Simply Wall St.",
-    "summary": "General Motors (NasdaqGS:GM) has been added to the NASDAQ-100 Index, placing the automaker among the exchange's largest non financial companies. The index inclusion increases GM's presence in a benchmark often used by funds tracking major US technology and growth-focused stocks. Passive index products and ETFs tied to the NASDAQ-100 may now adjust their holdings to include GM alongside long standing constituents. GM's move into the NASDAQ-100 reshapes how the market may classify the...",
-    "tag": "good",
-    "title": "General Motors (GM) Joins The NASDAQ 100 In A Fresh Investor Milestone",
-    "why": "It increases the company presence in major stock funds."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.tikr.com/blog/ford-is-down-30-from-its-may-high-what-will-it-take-to-get-back-to-17?ref=yahoofinance&tlnk=yf-261230-vww7hwhg",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysFord is down 30% from its May 29 high, as recalls, weaker sales and a European pullback undid a spring rally on its new Ford Energy storage business. At Ford\u2019s five-year average of 7.",
-    "tag": "neutral",
-    "title": "Ford Is Down 30% From Its May High. What Will It Take to Get Back to $17?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://stocktwits.com/news-articles/markets/equity/toyota-could-challenge-gm-for-us-market-lead-by-2027-hyundai-eyes-ford-s-spot-says-former-ford-ceo/cNdy0UDRafh",
-    "plain": "A former Ford CEO said that car companies with many hybrid vehicles, like Toyota, could challenge General Motors for the US market lead by 2027.",
+    "date": "2026-12-31",
+    "link": "https://stocktwits.com/news-articles/markets/equity/ford-cut-its-recalls-in-2026-and-still-had-more-than-any-other-automaker/cN3bg8QRagj",
+    "plain": "General Motors had twenty nine official product recalls in the year 2026.",
     "source": "Stocktwits",
-    "summary": "Speaking on CNBC about the global auto industry, Fields said automakers with broad hybrid lineups\u2014Toyota, Honda, and Hyundai\u2014have already gained U.S. share.",
+    "summary": "Data from NHTSA show Ford filed 101 recalls in 2026, compared to 53 by Stellantis and 29 by General Motors.",
+    "tag": "bad",
+    "title": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker",
+    "why": "Recalls cost money to fix and can hurt the company reputation."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://finance.yahoo.com/economy/policy/articles/top-midday-stories-trump-signs-162340324.html",
+    "plain": "The president signed a ban on Chinese vehicles and put a tax on copper imports.",
+    "source": "MT Newswires",
+    "summary": "All three major US stock indexes were down in late-morning trading on the last day of the year, whil",
+    "tag": "neutral",
+    "title": "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers",
+    "why": "Stock market levels and unrelated company hacks were mentioned."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://247wallst.com/investing/2026/12/31/china-knows-how-to-sell-evs-the-us-doesnt/",
+    "plain": "Affordable electric cars from other countries are blocked for fifteen years while Detroit tries to catch up.",
+    "source": "24/7 Wall St.",
+    "summary": "Washington just walled off the world's most affordable electric cars for 15 years, while Beijing is sweetening the deal for its own drivers. Who gets hurt when American buyers face sticker shock and Detroit scrambles to catch up?",
     "tag": "mixed",
-    "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford\u2019s Spot, Says Former Ford CEO",
-    "why": "Rivals gaining popularity could threaten market leadership."
+    "title": "China Knows How To Sell EVs. The US Doesn\u2019t",
+    "why": "Blocking foreign cars reduces competition, but catching up to electric vehicle technology is hard."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://beincrypto.com/3-us-auto-stocks-to-watch/?utm_source=yahoo&utm_medium=syndication",
+    "plain": "US auto stocks are being watched after a fifteen year ban on Chinese cars.",
+    "source": "BeInCrypto",
+    "summary": "3 US auto stocks to watch after Trump's 15-year Chinese car ban. Each gains a shielded home market but keeps China risk.",
+    "tag": "good",
+    "title": "3 US Auto Stocks to Watch After Trump's 15-Year Chinese Car Ban",
+    "why": "The ban protects the home market from foreign car competition."
    }
   ],
-  "overview": "General Motors has joined a major stock market index, while competitors face challenges and warnings about market share."
+  "overview": "Recent news covers proposed tariffs on Canadian car parts, vehicle recalls, and bans on Chinese electric cars."
  },
- "news_fetched": "2026-12-31",
+ "news_fetched": "2027-01-01",
  "profile": {
   "beta": 1.415,
   "city": "Detroit",
   "country": "United States",
   "employees": 156000.0,
-  "forward_pe": 6.1337857,
+  "forward_pe": 6.1121283,
   "high_52w": 93.7,
   "industry": "Auto Manufacturers",
   "long_name": "General Motors Company",
   "low_52w": 70.43,
-  "market_cap": 76450881536.0,
-  "pe": 19.831509,
+  "market_cap": 76180946944.0,
+  "pe": 19.761486,
   "profit_margin": 0.021170001,
   "quote_type": "EQUITY",
   "revenue": 186952007680.0,

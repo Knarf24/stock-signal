@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2026-12-31",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-registers-bigger-fall-214504811.html",
+   "source": "Zacks",
+   "summary": "Starbucks (SBUX) reached $105.71 at the closing of the latest trading day, reflecting a -1.55% change compared to its last close.",
+   "title": "Starbucks (SBUX) Registers a Bigger Fall Than the Market: Important Facts to Note"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://247wallst.com/investing/2026/12/31/starbucks-and-2-other-restaurant-stocks-that-pay-investors-while-they-wait-for-growth/",
+   "source": "24/7 Wall St.",
+   "summary": "One coffee giant pays more than it earns, another is still recovering from a food-safety scare, and a third survived a pandemic dividend cut. Which restaurant payer has the cash to keep raising while its growth plan plays out?",
+   "title": "Starbucks and 2 Other Restaurant Stocks That Pay Investors While They Wait for Growth"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.trefis.com/stock/sbux/articles/640408/starbucks-owners-need-time-100-000-once-fell-to-18-000/2026-12-30",
+   "source": "Trefis",
+   "summary": "If you own Starbucks and plan to retire in the next few years, the stock is up about 29% over the past year, counting dividends. Many owners now ask whether it is too late to buy more. For money you will soon live on, the bigger question is what a fall would cost if it came just when you need to sell.",
+   "title": "Starbucks Owners Need Time: $100,000 Once Fell To $18,000"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.thestreet.com/retail/starbucks-makes-a-new-years-decision-coffee-drinkers-should-know",
+   "source": "TheStreet",
+   "summary": "Starting the new year means making resolutions, recovering from holiday celebrations, or simply getting back into a familiar routine, like grabbing Starbucks.",
+   "title": "Starbucks makes a New Year's decision coffee drinkers will want to know"
+  },
+  {
    "date": "2026-12-30",
    "link": "https://www.thestreet.com/restaurants/popular-tea-brand-closing-all-its-cafes",
    "source": "TheStreet",
@@ -113,116 +141,88 @@
    "source": "Zacks",
    "summary": "MCD's loyalty members visit 2.5 times more often within a year of joining, but sustaining momentum hinges on attractive digital offers.",
    "title": "Can McDonald's 2.5X Loyalty Visit Growth Sustain Customer Spending?"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.thestreet.com/investing/stocks/sbux-starbucks-plans-new-food-offerings-in-2027-to-grow-its-6-billion-business",
-   "source": "TheStreet",
-   "summary": "The coffee giant wants to sell more food, and it\u2019s getting creative with some of its new offerings.",
-   "title": "Starbucks plans massive menu overhaul"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-looks-grow-11-billion-133531122.html",
-   "source": "GuruFocus.com",
-   "summary": "The coffee chain is expanding its food menu to attract customers beyond the morning rush.",
-   "title": "Starbucks Looks to Grow Its $11 Billion Afternoon Business"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-corporation-sbux-trending-stock-130005882.html",
-   "source": "Zacks",
-   "summary": "Starbucks (SBUX) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-   "title": "Starbucks Corporation (SBUX) Is a Trending Stock: Facts to Know Before Betting on It"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-targets-11-billion-afternoon-093609476.html",
-   "source": "GuruFocus.com",
-   "summary": "The coffee chain wants to give customers more reasons to visit after breakfast.",
-   "title": "Starbucks Targets $11 Billion Afternoon Market With New Menu"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "a517d3480a09",
+  "by": "gemini",
+  "digest": "cc927d855407",
   "items": [
+   {
+    "date": "2026-12-31",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-registers-bigger-fall-214504811.html",
+    "plain": "The share price dropped by one and a half percent to reach one hundred five dollars and seventy-one cents.",
+    "source": "Zacks",
+    "summary": "Starbucks (SBUX) reached $105.71 at the closing of the latest trading day, reflecting a -1.55% change compared to its last close.",
+    "tag": "neutral",
+    "title": "Starbucks (SBUX) Registers a Bigger Fall Than the Market: Important Facts to Note",
+    "why": "Stock price changes do not directly affect daily store business."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://247wallst.com/investing/2026/12/31/starbucks-and-2-other-restaurant-stocks-that-pay-investors-while-they-wait-for-growth/",
+    "plain": "The company pays out more money to investors than it currently earns in profit.",
+    "source": "24/7 Wall St.",
+    "summary": "One coffee giant pays more than it earns, another is still recovering from a food-safety scare, and a third survived a pandemic dividend cut. Which restaurant payer has the cash to keep raising while its growth plan plays out?",
+    "tag": "bad",
+    "title": "Starbucks and 2 Other Restaurant Stocks That Pay Investors While They Wait for Growth",
+    "why": "Paying out more than it earns can drain cash reserves."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.trefis.com/stock/sbux/articles/640408/starbucks-owners-need-time-100-000-once-fell-to-18-000/2026-12-30",
+    "plain": "The value of investments in the company has gone up by twenty-nine percent over the past year.",
+    "source": "Trefis",
+    "summary": "If you own Starbucks and plan to retire in the next few years, the stock is up about 29% over the past year, counting dividends. Many owners now ask whether it is too late to buy more. For money you will soon live on, the bigger question is what a fall would cost if it came just when you need to sell.",
+    "tag": "neutral",
+    "title": "Starbucks Owners Need Time: $100,000 Once Fell To $18,000",
+    "why": "Past stock performance does not change daily store operations."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.thestreet.com/retail/starbucks-makes-a-new-years-decision-coffee-drinkers-should-know",
+    "plain": "People are returning to their regular routines of buying coffee after the holidays.",
+    "source": "TheStreet",
+    "summary": "Starting the new year means making resolutions, recovering from holiday celebrations, or simply getting back into a familiar routine, like grabbing Starbucks.",
+    "tag": "good",
+    "title": "Starbucks makes a New Year's decision coffee drinkers will want to know",
+    "why": "Regular customer visits bring in steady store revenue."
+   },
    {
     "date": "2026-12-30",
     "link": "https://www.thestreet.com/restaurants/popular-tea-brand-closing-all-its-cafes",
-    "plain": "",
+    "plain": "Another unspecified cafe chain closed all its locations, similar to a previous exit by Starbucks.",
     "source": "TheStreet",
     "summary": "There\u2019s a reason why Starbucks exited the same space.",
     "tag": "neutral",
     "title": "Another cafe chain shuts down all locations for one big reason",
-    "why": ""
+    "why": "It reports past business decisions without affecting current operations."
    },
    {
     "date": "2026-12-30",
     "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-2-5x-loyalty-visit-140700648.html",
-    "plain": "",
+    "plain": "A competing restaurant chain saw loyalty members visit much more often within a year.",
     "source": "Zacks",
     "summary": "MCD's loyalty members visit 2.5 times more often within a year of joining, but sustaining momentum hinges on attractive digital offers.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Can McDonald's 2.5X Loyalty Visit Growth Sustain Customer Spending?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.thestreet.com/investing/stocks/sbux-starbucks-plans-new-food-offerings-in-2027-to-grow-its-6-billion-business",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "The coffee giant wants to sell more food, and it\u2019s getting creative with some of its new offerings.",
-    "tag": "neutral",
-    "title": "Starbucks plans massive menu overhaul",
-    "why": ""
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-looks-grow-11-billion-133531122.html",
-    "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "The coffee chain is expanding its food menu to attract customers beyond the morning rush.",
-    "tag": "neutral",
-    "title": "Starbucks Looks to Grow Its $11 Billion Afternoon Business",
-    "why": ""
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-corporation-sbux-trending-stock-130005882.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "Starbucks (SBUX) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-    "tag": "neutral",
-    "title": "Starbucks Corporation (SBUX) Is a Trending Stock: Facts to Know Before Betting on It",
-    "why": ""
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-targets-11-billion-afternoon-093609476.html",
-    "plain": "",
-    "source": "GuruFocus.com",
-    "summary": "The coffee chain wants to give customers more reasons to visit after breakfast.",
-    "tag": "neutral",
-    "title": "Starbucks Targets $11 Billion Afternoon Market With New Menu",
-    "why": ""
+    "why": "This news is about a competitor, not Starbucks directly."
    }
   ],
-  "overview": null
+  "overview": "Recent news covers stock price drops, dividend payments, historical value changes, and routine coffee trends."
  },
- "news_fetched": "2026-12-31",
+ "news_fetched": "2027-01-01",
  "profile": {
   "beta": 0.981,
   "city": "Seattle",
   "country": "United States",
   "employees": 306000.0,
-  "forward_pe": 28.808695,
+  "forward_pe": 28.363295,
   "high_52w": 112.12,
   "industry": "Restaurants",
   "long_name": "Starbucks Corporation",
   "low_52w": 83.02,
-  "market_cap": 122412539904.0,
-  "pe": 48.58371,
+  "market_cap": 120519966720.0,
+  "pe": 47.832577,
   "profit_margin": 0.06665,
   "quote_type": "EQUITY",
   "revenue": 37910601728.0,

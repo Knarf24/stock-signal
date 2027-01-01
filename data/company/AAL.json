@@ -19,6 +19,27 @@
  "news": [
   {
    "date": "2026-12-31",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes-airline-margins/",
+   "source": "Motley Fool",
+   "summary": "On Dec. 31, 2026, JetBlue shares tumbled as jet fuel costs climbed, with heavy short interest adding to the volatility.",
+   "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://247wallst.com/investing/2026/12/31/cheaper-oil-is-a-gift-to-airlines-heres-how-much-united-airlines-stands-to-gain/",
+   "source": "24/7 Wall St.",
+   "summary": "Crude has slid from its spring peak, yet United's stock has barely budged. Management is still planning for expensive fuel in 2027, and that gap could matter far more to shareholders than the market seems to realize.",
+   "title": "Cheaper Oil Is a Gift to Airlines. Here\u2019s How Much United Airlines Stands to Gain."
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.trefis.com/stock/aal/articles/640751/aal-stock-hinges-on-a-1-7-billion-interest-bill/2026-12-31",
+   "source": "Trefis",
+   "summary": "If you own American Airlines stock, the obvious thing to watch is the price of oil, since a jump in oil raises what every airline pays for fuel. American's own record makes that look less frightening than it sounds: after past oil spikes, its shares slipped for about a week and were up more often than not three months later. We think the real test for owners is whether American's operating profit, which already falls short of its interest bill, climbs back above it. Oil matters mainly for how fa",
+   "title": "AAL Stock Hinges On A $1.7 Billion Interest Bill"
+  },
+  {
+   "date": "2026-12-31",
    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-american-airlines-stock-011053520.html",
    "source": "Simply Wall St.",
    "summary": "American Airlines Group recently faced operational disruption after the FAA restricted United States flights over Cuban airspace, prompting cancellations of Cuba routes and rerouted schedules. This airspace closure increases complexity and cost for American Airlines Group\u2019s network just as the carrier is working to refine capacity, fuel decisions, and premium-focused flying. We will now explore how American Airlines Group's investment narrative could be affected by the Cuba airspace...",
@@ -37,108 +58,87 @@
    "source": "Simply Wall St.",
    "summary": "American Airlines Group (AAL) is back in focus after the Federal Aviation Administration restricted United States flights over Cuban airspace, prompting flight cancellations, reroutes, and fresh questions about geopolitical risk for airline investors. At a share price of $12.17, American Airlines Group has seen short term volatility around the Cuba-related disruptions, with a 7 day share price return of 1.16% but a 30 day decline of 5.0%, while the 1 year total shareholder return is down...",
    "title": "American Airlines Group (AAL) Following Cuba Flight Curbs Faces A Valuation Test"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-group-aal-undervalued-120901450.html",
-   "source": "Simply Wall St.",
-   "summary": "American Airlines Group has seen its share price under pressure in recent years, and fresh geopolitical shocks around Cuba have added a new wrinkle for investors. With the stock last closing at US$12.17, the immediate question is whether that price can be justified by the airline's sales base. Over the past 5 years the share price has fallen 36.0%, which puts a lot of focus on whether the current valuation is now more about its revenue line than its share-price history. The recent suspension...",
-   "title": "Is American Airlines Group (AAL) Undervalued After Cuba Flight Suspensions?"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-30-2026-082800615.html",
-   "source": "Zacks",
-   "summary": "Companies In The Article Are:SPCX,FTNT,MRNA and AAL",
-   "title": "Company News for Dec 30, 2026"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-american-airlines-group-aal-070731106.html",
-   "source": "Simply Wall St.",
-   "summary": "American Airlines Group (NasdaqGS:AAL) has suspended all Cuba-bound flights after the FAA extended the U.S. airspace ban over the island. The expanded restriction, announced by the FAA following recent military activity and diplomatic strain, is forcing wide rerouting of affected routes. American Airlines now faces higher fuel usage, longer block times and added crew and scheduling complexity as flights detour around Cuban airspace. The FAA's Cuba airspace extension is only one part of the...",
-   "title": "Why Is American Airlines Group (AAL) Suspending Cuba Flights After The FAA Ban?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "b92b0593e03d",
+  "digest": "d52a6e328be7",
   "items": [
    {
     "date": "2026-12-31",
+    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes-airline-margins/",
+    "plain": "JetBlue shares fell sharply as higher oil prices made fuel more expensive.",
+    "source": "Motley Fool",
+    "summary": "On Dec. 31, 2026, JetBlue shares tumbled as jet fuel costs climbed, with heavy short interest adding to the volatility.",
+    "tag": "bad",
+    "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
+    "why": "Higher oil prices increase fuel costs for all airlines."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://247wallst.com/investing/2026/12/31/cheaper-oil-is-a-gift-to-airlines-heres-how-much-united-airlines-stands-to-gain/",
+    "plain": "Crude oil prices fell from their peak, though United Airlines is still budgeting for high fuel costs.",
+    "source": "24/7 Wall St.",
+    "summary": "Crude has slid from its spring peak, yet United's stock has barely budged. Management is still planning for expensive fuel in 2027, and that gap could matter far more to shareholders than the market seems to realize.",
+    "tag": "mixed",
+    "title": "Cheaper Oil Is a Gift to Airlines. Here\u2019s How Much United Airlines Stands to Gain.",
+    "why": "Cheaper oil helps costs, but future fuel prices remain uncertain."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.trefis.com/stock/aal/articles/640751/aal-stock-hinges-on-a-1-7-billion-interest-bill/2026-12-31",
+    "plain": "American Airlines has a large yearly interest bill of 1.7 billion dollars to pay.",
+    "source": "Trefis",
+    "summary": "If you own American Airlines stock, the obvious thing to watch is the price of oil, since a jump in oil raises what every airline pays for fuel. American's own record makes that look less frightening than it sounds: after past oil spikes, its shares slipped for about a week and were up more often than not three months later. We think the real test for owners is whether American's operating profit, which already falls short of its interest bill, climbs back above it. Oil matters mainly for how fa",
+    "tag": "bad",
+    "title": "AAL Stock Hinges On A $1.7 Billion Interest Bill",
+    "why": "Heavy debt costs require constant cash to pay off."
+   },
+   {
+    "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-american-airlines-stock-011053520.html",
-    "plain": "American Airlines had to cancel Cuba flights and change routes after U.S. airspace restrictions.",
+    "plain": "American Airlines canceled some Cuba flights and changed routes because of airspace rules.",
     "source": "Simply Wall St.",
     "summary": "American Airlines Group recently faced operational disruption after the FAA restricted United States flights over Cuban airspace, prompting cancellations of Cuba routes and rerouted schedules. This airspace closure increases complexity and cost for American Airlines Group\u2019s network just as the carrier is working to refine capacity, fuel decisions, and premium-focused flying. We will now explore how American Airlines Group's investment narrative could be affected by the Cuba airspace...",
     "tag": "bad",
     "title": "How Investors Are Reacting To American Airlines Stock After Cuba Flight Cancellations",
-    "why": "It increases flight costs and creates scheduling complexity."
+    "why": "Cancellations and detours increase operating costs and create flight delays."
    },
    {
     "date": "2026-12-30",
     "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-rises-market-221502288.html",
-    "plain": "The company's share price rose slightly to $12.37 in the latest trading session.",
+    "plain": "American Airlines shares closed higher at 12 dollars and 37 cents in the latest session.",
     "source": "Zacks",
     "summary": "American Airlines (AAL) closed at $12.37 in the latest trading session, marking a +1.64% move from the prior day.",
     "tag": "neutral",
     "title": "American Airlines (AAL) Rises As Market Takes a Dip: Key Facts",
-    "why": "Daily stock price shifts do not change daily business operations."
+    "why": "Daily price moves show market trading without operational changes."
    },
    {
     "date": "2026-12-30",
     "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-group-aal-following-140929543.html",
-    "plain": "The airline faces fresh questions and short term share price changes following Cuba flight bans.",
+    "plain": "Flight limits over Cuba caused short term price swings and raised questions for the airline.",
     "source": "Simply Wall St.",
     "summary": "American Airlines Group (AAL) is back in focus after the Federal Aviation Administration restricted United States flights over Cuban airspace, prompting flight cancellations, reroutes, and fresh questions about geopolitical risk for airline investors. At a share price of $12.17, American Airlines Group has seen short term volatility around the Cuba-related disruptions, with a 7 day share price return of 1.16% but a 30 day decline of 5.0%, while the 1 year total shareholder return is down...",
     "tag": "bad",
     "title": "American Airlines Group (AAL) Following Cuba Flight Curbs Faces A Valuation Test",
-    "why": "Flight restrictions introduce operational disruptions and geopolitical risks."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-group-aal-undervalued-120901450.html",
-    "plain": "The airline's share price fell over the past five years while dealing with fresh Cuba flight suspensions.",
-    "source": "Simply Wall St.",
-    "summary": "American Airlines Group has seen its share price under pressure in recent years, and fresh geopolitical shocks around Cuba have added a new wrinkle for investors. With the stock last closing at US$12.17, the immediate question is whether that price can be justified by the airline's sales base. Over the past 5 years the share price has fallen 36.0%, which puts a lot of focus on whether the current valuation is now more about its revenue line than its share-price history. The recent suspension...",
-    "tag": "bad",
-    "title": "Is American Airlines Group (AAL) Undervalued After Cuba Flight Suspensions?",
-    "why": "Long-term share price drops and new flight bans create business pressure."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-30-2026-082800615.html",
-    "plain": "American Airlines was listed among several companies in a daily news roundup.",
-    "source": "Zacks",
-    "summary": "Companies In The Article Are:SPCX,FTNT,MRNA and AAL",
-    "tag": "neutral",
-    "title": "Company News for Dec 30, 2026",
-    "why": "Being mentioned in a news list has no direct business impact."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-american-airlines-group-aal-070731106.html",
-    "plain": "The airline suspended all Cuba-bound flights after the U.S. extended an airspace ban over the island.",
-    "source": "Simply Wall St.",
-    "summary": "American Airlines Group (NasdaqGS:AAL) has suspended all Cuba-bound flights after the FAA extended the U.S. airspace ban over the island. The expanded restriction, announced by the FAA following recent military activity and diplomatic strain, is forcing wide rerouting of affected routes. American Airlines now faces higher fuel usage, longer block times and added crew and scheduling complexity as flights detour around Cuban airspace. The FAA's Cuba airspace extension is only one part of the...",
-    "tag": "bad",
-    "title": "Why Is American Airlines Group (AAL) Suspending Cuba Flights After The FAA Ban?",
-    "why": "It leads to higher fuel use and longer travel times."
+    "why": "Airspace restrictions create extra costs and business risks."
    }
   ],
-  "overview": "American Airlines recently had to cancel and reroute its flights to Cuba because of a U.S. airspace ban. At the same time, its stock price saw small day-to-day changes."
+  "overview": "American Airlines faces rising debt interest and disruptions from flight restrictions over Cuba, while managing changing fuel costs."
  },
- "news_fetched": "2026-12-31",
+ "news_fetched": "2027-01-01",
  "profile": {
   "beta": 1.422,
   "city": "Fort Worth",
   "country": "United States",
   "employees": 141100.0,
-  "forward_pe": 11.127302,
+  "forward_pe": 10.713514,
   "high_52w": 18.79,
   "industry": "Airlines",
   "long_name": "American Airlines Group Inc.",
   "low_52w": 10.09,
-  "market_cap": 8196590080.0,
+  "market_cap": 7891785216.0,
   "profit_margin": -0.00789,
   "quote_type": "EQUITY",
   "revenue": 60980998144.0,

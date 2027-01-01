@@ -101,128 +101,128 @@
  },
  "news": [
   {
-   "date": "2026-12-31",
-   "link": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/",
+   "date": "2027-01-01",
+   "link": "https://www.fool.com/investing/2026/12/31/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quarters-ever/",
    "source": "Motley Fool",
-   "summary": "Both stocks have similar upside potential, according to analysts, but one company may face more challenges in 2027.",
-   "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027."
+   "summary": "A look at how chip stocks fared after similarly awful quarters makes a good case for keeping a position in the fund small.",
+   "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?"
   },
   {
-   "date": "2026-12-31",
-   "link": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/",
+   "date": "2027-01-01",
+   "link": "https://www.fool.com/investing/2026/12/31/quanta-services-637-billion-backlog-explained/",
    "source": "Motley Fool",
-   "summary": "It rode a wave of investor popularity in its sector.",
-   "title": "Why Akamai Technologies Stock Was a Winner on Wednesday"
+   "summary": "This AI power play still has a bright future.",
+   "title": "Quanta Services' $63.7 Billion Backlog, Explained"
   },
   {
-   "date": "2026-12-31",
-   "link": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue",
-   "source": "TheStreet",
-   "summary": "The cybersecurity company Rapid7\u2019s collaboration with Nvidia comes as it attempts to revive revenue growth.",
-   "title": "Nvidia-linked stock hits 52-week high despite declining revenue"
+   "date": "2027-01-01",
+   "link": "https://www.fool.com/investing/2026/12/31/why-jetblue-stock-dived-by-almost-14-today/",
+   "source": "Motley Fool",
+   "summary": "The price of its No. 1 input jumped that day.",
+   "title": "Why JetBlue Stock Dived by Almost 14% Today"
   },
   {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-ceo-jensen-huang-010924170.html",
-   "source": "Simply Wall St.",
-   "summary": "Nvidia (NasdaqGS:NVDA) CEO Jensen Huang is set to testify before Congress in a high profile hearing on artificial intelligence regulation. Huang will appear alongside several other major tech CEOs in a joint session focused on AI guardrails, cybersecurity and safety standards. Lawmakers are expected to question Nvidia on its role in AI infrastructure and how its technology aligns with emerging federal oversight of the sector. Huang's upcoming Congressional testimony on AI guardrails matters,...",
-   "title": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?"
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html",
+   "source": "Benzinga",
+   "summary": "Quick Read Michael Burry warned that Nvidia and the broader AI industry could face years of losses as massive infrastructure spending, complex financing arrangements and questions about future demand expose weaknesses in the AI boom. Burry argues that AI companies...",
+   "title": "Michael Burry Thinks AI\u2019s Biggest Boom Is Already Over \u2014 Nvidia Is at the Center of His Warning"
   },
   {
-   "date": "2026-12-31",
-   "link": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning",
-   "source": "TheStreet",
-   "summary": "His brief X defense skips a bigger test.",
-   "title": "Elon Musk\u2019s Nvidia post misses a big 2027 stock warning"
+   "date": "2027-01-01",
+   "link": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/",
+   "source": "Motley Fool",
+   "summary": "Wall Street's fear gauge spiked, retreated, and jumped again. These weeks showed that trying to sell and buy back in can cause trouble.",
+   "title": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility"
   },
   {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
-   "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead"
+   "date": "2027-01-01",
+   "link": "https://www.fool.com/investing/2026/12/31/why-savara-stock-flatlined-on-thursday/",
+   "source": "Motley Fool",
+   "summary": "A regulatory decision on the biotech's leading drug candidate has been delayed.",
+   "title": "Why Savara Stock Flatlined on Thursday"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "8c8f127cd871",
+  "by": "gemini",
+  "digest": "9081ce25aaf7",
   "items": [
    {
-    "date": "2026-12-31",
-    "link": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/",
-    "plain": "",
+    "date": "2027-01-01",
+    "link": "https://www.fool.com/investing/2026/12/31/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quarters-ever/",
+    "plain": "A report looked at whether to sell a group of chip company stocks after a very bad quarter.",
     "source": "Motley Fool",
-    "summary": "Both stocks have similar upside potential, according to analysts, but one company may face more challenges in 2027.",
+    "summary": "A look at how chip stocks fared after similarly awful quarters makes a good case for keeping a position in the fund small.",
     "tag": "neutral",
-    "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
-    "why": ""
+    "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
+    "why": "It discusses general market funds rather than Nvidia's specific operations."
    },
    {
-    "date": "2026-12-31",
-    "link": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/",
-    "plain": "",
+    "date": "2027-01-01",
+    "link": "https://www.fool.com/investing/2026/12/31/quanta-services-637-billion-backlog-explained/",
+    "plain": "Quanta Services has a large amount of future work lined up, keeping its power and artificial intelligence outlook bright.",
     "source": "Motley Fool",
-    "summary": "It rode a wave of investor popularity in its sector.",
-    "tag": "neutral",
-    "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
-    "why": ""
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "The cybersecurity company Rapid7\u2019s collaboration with Nvidia comes as it attempts to revive revenue growth.",
+    "summary": "This AI power play still has a bright future.",
     "tag": "good",
-    "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
-    "why": ""
+    "title": "Quanta Services' $63.7 Billion Backlog, Explained",
+    "why": "Strong power infrastructure supports high demand for artificial intelligence data centers."
    },
    {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-ceo-jensen-huang-010924170.html",
-    "plain": "",
-    "source": "Simply Wall St.",
-    "summary": "Nvidia (NasdaqGS:NVDA) CEO Jensen Huang is set to testify before Congress in a high profile hearing on artificial intelligence regulation. Huang will appear alongside several other major tech CEOs in a joint session focused on AI guardrails, cybersecurity and safety standards. Lawmakers are expected to question Nvidia on its role in AI infrastructure and how its technology aligns with emerging federal oversight of the sector. Huang's upcoming Congressional testimony on AI guardrails matters,...",
+    "date": "2027-01-01",
+    "link": "https://www.fool.com/investing/2026/12/31/why-jetblue-stock-dived-by-almost-14-today/",
+    "plain": "JetBlue stock dropped by nearly fourteen percent because its main business cost went up.",
+    "source": "Motley Fool",
+    "summary": "The price of its No. 1 input jumped that day.",
     "tag": "neutral",
-    "title": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
-    "why": ""
+    "title": "Why JetBlue Stock Dived by Almost 14% Today",
+    "why": "This news is about an airline company and does not involve Nvidia."
    },
    {
-    "date": "2026-12-31",
-    "link": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "His brief X defense skips a bigger test.",
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html",
+    "plain": "An investor warned that Nvidia and the artificial intelligence industry might face years of losses due to high spending and uncertain demand.",
+    "source": "Benzinga",
+    "summary": "Quick Read Michael Burry warned that Nvidia and the broader AI industry could face years of losses as massive infrastructure spending, complex financing arrangements and questions about future demand expose weaknesses in the AI boom. Burry argues that AI companies...",
     "tag": "bad",
-    "title": "Elon Musk\u2019s Nvidia post misses a big 2027 stock warning",
-    "why": ""
+    "title": "Michael Burry Thinks AI\u2019s Biggest Boom Is Already Over \u2014 Nvidia Is at the Center of His Warning",
+    "why": "Warnings of dropping demand and heavy spending threaten future sales growth."
    },
    {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
+    "date": "2027-01-01",
+    "link": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/",
+    "plain": "Recent stock market swings showed that trying to time buying and selling can cause trouble.",
+    "source": "Motley Fool",
+    "summary": "Wall Street's fear gauge spiked, retreated, and jumped again. These weeks showed that trying to sell and buy back in can cause trouble.",
     "tag": "neutral",
-    "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-    "why": ""
+    "title": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
+    "why": "It offers general advice about stock market ups and downs."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.fool.com/investing/2026/12/31/why-savara-stock-flatlined-on-thursday/",
+    "plain": "A decision by regulators about a medical drug from Savara was delayed.",
+    "source": "Motley Fool",
+    "summary": "A regulatory decision on the biotech's leading drug candidate has been delayed.",
+    "tag": "neutral",
+    "title": "Why Savara Stock Flatlined on Thursday",
+    "why": "This is about a biotech company and has no connection to Nvidia."
    }
   ],
-  "overview": null
+  "overview": "Recent news discusses general chip industry trends, market volatility, and a warning that massive artificial intelligence spending might face future challenges."
  },
- "news_fetched": "2026-12-31",
+ "news_fetched": "2027-01-01",
  "profile": {
   "beta": 2.318,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 42000.0,
-  "forward_pe": 8.21303,
+  "forward_pe": 8.10366,
   "high_52w": 243.37,
   "industry": "Semiconductors",
   "long_name": "NVIDIA Corporation",
   "low_52w": 118.25,
-  "market_cap": 3280079945728.0,
-  "pe": 14.6799135,
+  "market_cap": 3236400201728.0,
+  "pe": 14.484426,
   "profit_margin": 0.62535,
   "quote_type": "EQUITY",
   "revenue": 361808003072.0,

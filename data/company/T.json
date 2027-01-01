@@ -102,6 +102,27 @@
  "news": [
   {
    "date": "2026-12-31",
+   "link": "https://www.thestreet.com/retail/att-moves-to-shut-down-copper-landline-phone-service-in-20-states",
+   "source": "TheStreet",
+   "summary": "Thousands of AT&T customers will be affected by a major network transition that puts an essential service on the clock.",
+   "title": "AT&T moves to shut down a phone service customers still value"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.tikr.com/blog/ast-spacemobile-is-down-12-in-a-week-what-will-it-take-to-get-asts-stock-back-to-28?ref=yahoofinance&tlnk=yf-261231-vcmhjw9p",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAST SpaceMobile is down 12% in the past week. It now trades below where it stood before a venture of AT&T, Verizon and T-Mobile picked it as its first satellite partner on Dec.",
+   "title": "AST SpaceMobile Is Down 12% in a Week. What Will It Take to Get ASTS Stock Back to $28?"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.tikr.com/blog/starlink-is-sucking-up-all-the-oxygen-but-carriers-need-a-hedge-per-steve-grasso-time-to-buy-ast-spacemobile?ref=yahoofinance&tlnk=yf-261231-99fmg7h6",
+   "source": "TIKR",
+   "summary": "Key TakeawaysAST SpaceMobile (ASTS) closed at $25. 19 on December 30, down 65.",
+   "title": "Starlink Is \u201cSucking Up All the Oxygen,\u201d but Carriers Need a Hedge, per Steve Grasso. Time to Buy AST SpaceMobile?"
+  },
+  {
+   "date": "2026-12-31",
    "link": "https://www.fool.com/investing/2026/12/30/is-spacex-the-best-space-stock-for-2027-not-so-fast/",
    "source": "Motley Fool",
    "summary": "Space stocks are ending 2026 with two big headlines, and neither one tells the whole story heading into 2027.",
@@ -120,109 +141,88 @@
    "source": "TIKR",
    "summary": "Key TakeawaysAT&T yields 4. 6% and Chevron 3.",
    "title": "Better Dividend Stock: AT&T vs. Chevron"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://247wallst.com/investing/2026/12/30/att-stock-needs-43-cents-by-new-years-eve-to-avoid-a-losing-year/",
-   "source": "24/7 Wall St.",
-   "summary": "Two trading sessions stand between AT&T and a rare losing year, and the stock has spent months wrestling with SpaceX fears while Verizon races ahead. Can a company with solid growth outrun a deadline that few of its recent days have beaten?",
-   "title": "AT&T Stock Needs 43 Cents by New Year\u2019s Eve to Avoid a Losing Year"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://247wallst.com/investing/2026/12/30/how-a-roth-ira-could-save-retirees-4110-a-year-in-taxes-on-pfizer-and-att-dividends/",
-   "source": "24/7 Wall St.",
-   "summary": "Pfizer and AT&T look like simple income stocks, but the IRS quietly takes a cut of every payout in a taxable account. Which bracket loses the most, and which two other holdings make the bill far worse?",
-   "title": "How a Roth IRA Could Save Retirees $4,110 a Year in Taxes on Pfizer and AT&T Dividends"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.tikr.com/blog/a-1-3-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261230-4hfj3gp4",
-   "source": "TIKR",
-   "summary": "Key TakeawaysNight Squared, a $1. 3 billion fund, opened new positions in Procter & Gamble and Coca-Cola in the third quarter and raised its AT&T stake 346%.",
-   "title": "A $1.3 Billion Fund Bought These 3 Dividend Stocks Last Quarter"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "fcf01ceb6967",
+  "digest": "810ec0e4faf8",
   "items": [
    {
     "date": "2026-12-31",
+    "link": "https://www.thestreet.com/retail/att-moves-to-shut-down-copper-landline-phone-service-in-20-states",
+    "plain": "AT&T is planning to shut down a phone service that thousands of customers still use, as the company updates its network.",
+    "source": "TheStreet",
+    "summary": "Thousands of AT&T customers will be affected by a major network transition that puts an essential service on the clock.",
+    "tag": "bad",
+    "title": "AT&T moves to shut down a phone service customers still value",
+    "why": "Angers loyal customers losing a valued service."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.tikr.com/blog/ast-spacemobile-is-down-12-in-a-week-what-will-it-take-to-get-asts-stock-back-to-28?ref=yahoofinance&tlnk=yf-261231-vcmhjw9p",
+    "plain": "A satellite partner that works with AT&T saw its stock price drop in value over the past week.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAST SpaceMobile is down 12% in the past week. It now trades below where it stood before a venture of AT&T, Verizon and T-Mobile picked it as its first satellite partner on Dec.",
+    "tag": "neutral",
+    "title": "AST SpaceMobile Is Down 12% in a Week. What Will It Take to Get ASTS Stock Back to $28?",
+    "why": "Partner stock drops do not change basic operations."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.tikr.com/blog/starlink-is-sucking-up-all-the-oxygen-but-carriers-need-a-hedge-per-steve-grasso-time-to-buy-ast-spacemobile?ref=yahoofinance&tlnk=yf-261231-99fmg7h6",
+    "plain": "Analysts discuss how satellite companies compete with Starlink while phone carriers look for backup options.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysAST SpaceMobile (ASTS) closed at $25. 19 on December 30, down 65.",
+    "tag": "neutral",
+    "title": "Starlink Is \u201cSucking Up All the Oxygen,\u201d but Carriers Need a Hedge, per Steve Grasso. Time to Buy AST SpaceMobile?",
+    "why": "Discusses general market competition and choices."
+   },
+   {
+    "date": "2026-12-31",
     "link": "https://www.fool.com/investing/2026/12/30/is-spacex-the-best-space-stock-for-2027-not-so-fast/",
-    "plain": "SpaceX is making news at the end of the year, though details do not show the full picture for the future.",
+    "plain": "Space stocks are ending the year with major news headlines that do not give the full picture for next year.",
     "source": "Motley Fool",
     "summary": "Space stocks are ending 2026 with two big headlines, and neither one tells the whole story heading into 2027.",
     "tag": "neutral",
     "title": "Is SpaceX the Best Space Stock for 2027? Not So Fast.",
-    "why": "It mentions space industry news without direct business impact."
+    "why": "General news about space stocks without company details."
    },
    {
     "date": "2026-12-30",
     "link": "https://finance.yahoo.com/markets/stocks/articles/t-t-registers-bigger-fall-214502007.html",
-    "plain": "AT&T stock dropped by one percent to close at twenty-four dollars and seventeen cents in the latest session.",
+    "plain": "AT&T shares dropped slightly in value during the most recent trading day on the stock market.",
     "source": "Zacks",
     "summary": "In the most recent trading session, AT&T (T) closed at $24.17, indicating a -1% shift from the previous trading day.",
     "tag": "neutral",
     "title": "AT&T (T) Registers a Bigger Fall Than the Market: Important Facts to Note",
-    "why": "Daily stock price changes do not change daily business operations."
+    "why": "Daily stock price changes do not affect business operations."
    },
    {
     "date": "2026-12-30",
     "link": "https://www.tikr.com/blog/better-dividend-stock-att-vs-chevron?ref=yahoofinancedividend&tlnk=yf-261230-7pwqmfv2",
-    "plain": "AT&T offers a dividend payout yield of four and six-tenths percent compared to Chevron.",
+    "plain": "A financial report compares AT&T and Chevron to see which company pays out better cash rewards to shareholders.",
     "source": "TIKR",
     "summary": "Key TakeawaysAT&T yields 4. 6% and Chevron 3.",
     "tag": "neutral",
     "title": "Better Dividend Stock: AT&T vs. Chevron",
-    "why": "Payout rates compare investment returns rather than business performance."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://247wallst.com/investing/2026/12/30/att-stock-needs-43-cents-by-new-years-eve-to-avoid-a-losing-year/",
-    "plain": "The stock faces pressure from fears related to SpaceX and competition from Verizon as the year ends.",
-    "source": "24/7 Wall St.",
-    "summary": "Two trading sessions stand between AT&T and a rare losing year, and the stock has spent months wrestling with SpaceX fears while Verizon races ahead. Can a company with solid growth outrun a deadline that few of its recent days have beaten?",
-    "tag": "bad",
-    "title": "AT&T Stock Needs 43 Cents by New Year\u2019s Eve to Avoid a Losing Year",
-    "why": "Competition and market fears can harm customer growth."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://247wallst.com/investing/2026/12/30/how-a-roth-ira-could-save-retirees-4110-a-year-in-taxes-on-pfizer-and-att-dividends/",
-    "plain": "Using a special retirement account called a Roth IRA can help retirees save money on taxes from dividend payouts.",
-    "source": "24/7 Wall St.",
-    "summary": "Pfizer and AT&T look like simple income stocks, but the IRS quietly takes a cut of every payout in a taxable account. Which bracket loses the most, and which two other holdings make the bill far worse?",
-    "tag": "neutral",
-    "title": "How a Roth IRA Could Save Retirees $4,110 a Year in Taxes on Pfizer and AT&T Dividends",
-    "why": "Tax accounts affect personal savings rather than company operations."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.tikr.com/blog/a-1-3-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261230-4hfj3gp4",
-    "plain": "An investment fund significantly increased the amount of AT&T shares it owns during the last quarter.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysNight Squared, a $1. 3 billion fund, opened new positions in Procter & Gamble and Coca-Cola in the third quarter and raised its AT&T stake 346%.",
-    "tag": "good",
-    "title": "A $1.3 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
-    "why": "Higher investor ownership shows strong confidence in the company."
+    "why": "Compares investor payouts rather than business operations."
    }
   ],
-  "overview": "Recent news focuses on stock market movements, dividend payouts, and investor interest in AT&T alongside discussions of competitor pressure."
+  "overview": "AT&T is updating its networks and working with satellite partners, while analysts discuss its stock price and dividend payouts compared to other companies."
  },
- "news_fetched": "2026-12-31",
+ "news_fetched": "2027-01-01",
  "profile": {
   "beta": 0.461,
   "city": "Dallas",
   "country": "United States",
   "employees": 133030.0,
-  "forward_pe": 9.331313,
+  "forward_pe": 9.35444,
   "high_52w": 29.44,
   "industry": "Telecom Services",
   "long_name": "AT&T Inc.",
   "low_52w": 19.89,
-  "market_cap": 163090022400.0,
-  "pe": 12.946524,
+  "market_cap": 163494215680.0,
+  "pe": 12.97861,
   "profit_margin": 0.101940006,
   "quote_type": "EQUITY",
   "revenue": 128852000768.0,

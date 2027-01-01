@@ -20,128 +20,128 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "link": "https://www.fool.com/investing/2026/12/31/intel-stock-is-up-about-50-in-2026-and-amd-s-has-more-than-doubled-my-choice-between-them-for-2027-comes-down-to-price/",
+   "source": "Motley Fool",
+   "summary": "Interestingly, the faster-growing of these two chipmakers also looks less expensive based on next year's expected earnings.",
+   "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price."
+  },
+  {
    "date": "2026-12-31",
-   "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
-   "source": "TheStreet",
-   "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
-   "title": "Why AI hardware wins or loses before customers ever use it"
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/",
+   "source": "Motley Fool",
+   "summary": "Today, Dec. 31, 2026, Nvidia shares slid as investors weighed semiconductor chip export-compliance scrutiny.",
+   "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout"
   },
   {
-   "date": "2026-12-30",
-   "link": "https://stocktwits.com/news-articles/markets/equity/open-ai-reportedly-weighs-full-vertical-integration-as-ai-reshapes-silicon-and-data-centers/cNdzLKLRaXT",
-   "source": "Stocktwits",
-   "summary": "OpenAI hardware chief Richard Ho told Semafor that AI-driven optimization could eventually push the company to build its own chip fabrication plants.",
-   "title": "OpenAI Reportedly Weighs \u2018Full Vertical Integration\u2019 As AI Reshapes Silicon and Data Centers"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
-   "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Google (GOOG) showed with Gemini 4 Neon how custom silicon can deliver an edge on cost and pricing, and now OpenAI (OPAI.PVT) wants the same with Jalape\u00f1o. Deirdre Bosa argues the chip may not fix OpenAI's (OPAI.PVT) losses before an IPO, but it could change the narrative. Daniel Newman, CEO of The Futurum Group, joins to discuss the chip race and the Big Tech balance sheets behind it.",
-   "title": "OpenAI's chip bet could change its IPO story"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.tikr.com/blog/oracle-is-done-with-the-capital-raising-for-four-years-per-jim-lebenthal-that-takes-away-the-bears-favorite-argument?ref=yahoofinance&tlnk=yf-261230-6f2g7x8m",
+   "date": "2026-12-31",
+   "link": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4",
    "source": "TIKR",
-   "summary": "Key TakeawaysOracle Corporation (ORCL) says its $20 billion capital raise completes funding for its planned investment cycle through fiscal 2030, excluding debt refinancing. Broadcom (AVGO) reportedly agreed to lend Oracle up to $15.",
-   "title": "Oracle Is \u201cDone With the Capital Raising\u201d for Four Years, per Jim Lebenthal. That Takes Away the Bears\u2019 Favorite Argument"
+   "summary": "Key TakeawaysMeta Platforms (META) Chief AI Officer Alexandr Wang apologized for his language after remarks predicting AI would outperform humans in business became public on December 29. CEO Mark Zuckerberg is scheduled to testify before Congress on February 9, 2027.",
+   "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans \u201cat Building Businesses\u201d Before Zuckerberg Testifies"
   },
   {
-   "date": "2026-12-30",
-   "link": "https://www.trefis.com/stock/smci/articles/640185/super-micro-stock-demand-isn-t-what-holds-it-back/2026-12-30",
-   "source": "Trefis",
-   "summary": "When an AI server maker's stock drops hard, the easy guess is that demand for its servers is fading. Super Micro Computer stock lost about 36% over the past three months, against a drop of about 4% for the S&P 500. Yet on November 3 the company raised its sales target for its fiscal year, and management said demand is not what limits it. Super Micro's upside sits mostly in orders it has already taken, waiting on its customers' data centers.",
-   "title": "Super Micro's Backlog Waits on Customer Build-Outs"
+   "date": "2026-12-31",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-undervalued-210747090.html",
+   "source": "Simply Wall St.",
+   "summary": "Advanced Micro Devices has delivered a huge run in recent years, and with the stock last closing at US$473.05, the immediate question for investors is whether that price can be backed up by the cash the business is expected to generate. Over the past 3 years, AMD has returned 249.6%, which puts a lot of future cash flow assumptions under the microscope for anyone buying in today. Recent AI focused partnerships, software gains on existing GPUs, and record data center demand all feed into...",
+   "title": "Is Advanced Micro Devices (AMD) Undervalued After AI Demand Surged?"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.fool.com/investing/2026/12/31/amd-vs-intel-here-s-the-1-i-d-buy-heading-into-2027/",
+   "source": "Motley Fool",
+   "summary": "AMD is beating Intel where it counts, and it is the cheaper stock, too.",
+   "title": "AMD vs. Intel: Here\u2019s the 1 I\u2019d Buy Heading Into 2027"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.tikr.com/blog/openais-own-chips-just-got-15-7-billion-of-broadcom-financing-amd-has-a-big-problem?ref=yahoofinance&tlnk=yf-261231-rhrj9pm3",
+   "source": "TIKR",
+   "summary": "Key TakeawaysBroadcom (AVGO) reportedly agreed to lend a customer up to $15. 7 billion to purchase OpenAI\u2019s custom Jalape\u00f1o chips.",
+   "title": "OpenAI\u2019s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "648026ea83b4",
+  "digest": "63fc38529b36",
   "items": [
    {
-    "date": "2026-12-31",
-    "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
-    "plain": "As big companies spend billions on artificial intelligence gear, checking for quality before customers use it becomes a major challenge.",
-    "source": "TheStreet",
-    "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
-    "tag": "mixed",
-    "title": "Why AI hardware wins or loses before customers ever use it",
-    "why": "Testing is costly, but high quality keeps hardware sales strong."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://stocktwits.com/news-articles/markets/equity/open-ai-reportedly-weighs-full-vertical-integration-as-ai-reshapes-silicon-and-data-centers/cNdzLKLRaXT",
-    "plain": "OpenAI is reportedly thinking about building its own chip factories to better optimize its artificial intelligence systems.",
-    "source": "Stocktwits",
-    "summary": "OpenAI hardware chief Richard Ho told Semafor that AI-driven optimization could eventually push the company to build its own chip fabrication plants.",
-    "tag": "bad",
-    "title": "OpenAI Reportedly Weighs \u2018Full Vertical Integration\u2019 As AI Reshapes Silicon and Data Centers",
-    "why": "A key customer could become a maker of its own chips."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
-    "plain": "An industry expert believes that a new custom chip from OpenAI will probably not reduce Nvidia's dominant market lead.",
-    "source": "Yahoo Finance Video",
-    "summary": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
-    "tag": "neutral",
-    "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-    "why": "It discusses market competition without affecting sales directly."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html",
-    "plain": "Custom chips could change how OpenAI tells its business story, though they may not fix ongoing financial losses before going public.",
-    "source": "Yahoo Finance Video",
-    "summary": "Google (GOOG) showed with Gemini 4 Neon how custom silicon can deliver an edge on cost and pricing, and now OpenAI (OPAI.PVT) wants the same with Jalape\u00f1o. Deirdre Bosa argues the chip may not fix OpenAI's (OPAI.PVT) losses before an IPO, but it could change the narrative. Daniel Newman, CEO of The Futurum Group, joins to discuss the chip race and the Big Tech balance sheets behind it.",
-    "tag": "neutral",
-    "title": "OpenAI's chip bet could change its IPO story",
-    "why": "It focuses on company storytelling rather than actual business operations."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.tikr.com/blog/oracle-is-done-with-the-capital-raising-for-four-years-per-jim-lebenthal-that-takes-away-the-bears-favorite-argument?ref=yahoofinance&tlnk=yf-261230-6f2g7x8m",
-    "plain": "Oracle states it has finished raising money to fund its planned investments through the year 2030.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysOracle Corporation (ORCL) says its $20 billion capital raise completes funding for its planned investment cycle through fiscal 2030, excluding debt refinancing. Broadcom (AVGO) reportedly agreed to lend Oracle up to $15.",
-    "tag": "neutral",
-    "title": "Oracle Is \u201cDone With the Capital Raising\u201d for Four Years, per Jim Lebenthal. That Takes Away the Bears\u2019 Favorite Argument",
-    "why": "It talks about Oracle's funding plans rather than chip sales."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.trefis.com/stock/smci/articles/640185/super-micro-stock-demand-isn-t-what-holds-it-back/2026-12-30",
-    "plain": "A server maker saw its stock drop despite raising its sales target and confirming that high demand is not limited.",
-    "source": "Trefis",
-    "summary": "When an AI server maker's stock drops hard, the easy guess is that demand for its servers is fading. Super Micro Computer stock lost about 36% over the past three months, against a drop of about 4% for the S&P 500. Yet on November 3 the company raised its sales target for its fiscal year, and management said demand is not what limits it. Super Micro's upside sits mostly in orders it has already taken, waiting on its customers' data centers.",
+    "date": "2027-01-01",
+    "link": "https://www.fool.com/investing/2026/12/31/intel-stock-is-up-about-50-in-2026-and-amd-s-has-more-than-doubled-my-choice-between-them-for-2027-comes-down-to-price/",
+    "plain": "AMD stock has more than doubled in 2026, growing faster than Intel and looking less expensive based on expected profits.",
+    "source": "Motley Fool",
+    "summary": "Interestingly, the faster-growing of these two chipmakers also looks less expensive based on next year's expected earnings.",
     "tag": "good",
-    "title": "Super Micro's Backlog Waits on Customer Build-Outs",
-    "why": "Higher sales targets mean strong ongoing demand for server equipment."
+    "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+    "why": "Higher growth and lower costs help attract business and customers."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/",
+    "plain": "Nvidia shares dropped at the end of 2026 due to worries about export rules for computer chips.",
+    "source": "Motley Fool",
+    "summary": "Today, Dec. 31, 2026, Nvidia shares slid as investors weighed semiconductor chip export-compliance scrutiny.",
+    "tag": "neutral",
+    "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+    "why": "This news is about Nvidia, not AMD directly."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4",
+    "plain": "Meta's artificial intelligence chief predicted AI will beat humans at business, and the company's CEO is scheduled to testify before Congress.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysMeta Platforms (META) Chief AI Officer Alexandr Wang apologized for his language after remarks predicting AI would outperform humans in business became public on December 29. CEO Mark Zuckerberg is scheduled to testify before Congress on February 9, 2027.",
+    "tag": "neutral",
+    "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans \u201cat Building Businesses\u201d Before Zuckerberg Testifies",
+    "why": "This news is about Meta, not AMD."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-undervalued-210747090.html",
+    "plain": "AMD shares rose significantly over the past three years, leaving experts wondering if future cash earnings will match the price.",
+    "source": "Simply Wall St.",
+    "summary": "Advanced Micro Devices has delivered a huge run in recent years, and with the stock last closing at US$473.05, the immediate question for investors is whether that price can be backed up by the cash the business is expected to generate. Over the past 3 years, AMD has returned 249.6%, which puts a lot of future cash flow assumptions under the microscope for anyone buying in today. Recent AI focused partnerships, software gains on existing GPUs, and record data center demand all feed into...",
+    "tag": "good",
+    "title": "Is Advanced Micro Devices (AMD) Undervalued After AI Demand Surged?",
+    "why": "Strong past financial returns show the company is growing."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.fool.com/investing/2026/12/31/amd-vs-intel-here-s-the-1-i-d-buy-heading-into-2027/",
+    "plain": "Reports note that AMD is beating rival Intel in key areas and offers a lower stock price.",
+    "source": "Motley Fool",
+    "summary": "AMD is beating Intel where it counts, and it is the cheaper stock, too.",
+    "tag": "good",
+    "title": "AMD vs. Intel: Here\u2019s the 1 I\u2019d Buy Heading Into 2027",
+    "why": "Outperforming a major rival strengthens market position."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.tikr.com/blog/openais-own-chips-just-got-15-7-billion-of-broadcom-financing-amd-has-a-big-problem?ref=yahoofinance&tlnk=yf-261231-rhrj9pm3",
+    "plain": "Broadcom agreed to finance billions for OpenAI chips, creating a big problem for AMD.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysBroadcom (AVGO) reportedly agreed to lend a customer up to $15. 7 billion to purchase OpenAI\u2019s custom Jalape\u00f1o chips.",
+    "tag": "bad",
+    "title": "OpenAI\u2019s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
+    "why": "New strong competition in artificial intelligence chips threatens future sales."
    }
   ],
-  "overview": "Recent news focuses on how artificial intelligence hardware is made, custom chips, and big tech companies spending heavily on technology infrastructure."
+  "overview": "Recent news shows AMD growing faster and looking cheaper than Intel, though new competition in artificial intelligence chips from OpenAI and Broadcom poses a challenge."
  },
- "news_fetched": "2026-12-31",
+ "news_fetched": "2027-01-01",
  "profile": {
   "beta": 2.573,
   "city": "Santa Clara",
   "country": "United States",
   "employees": 31000.0,
-  "forward_pe": 26.797327,
+  "forward_pe": 26.418919,
   "high_52w": 658.52,
   "industry": "Semiconductors",
   "long_name": "Advanced Micro Devices, Inc.",
   "low_52w": 188.22,
-  "market_cap": 782928773120.0,
-  "pe": 101.07906,
+  "market_cap": 771872915456.0,
+  "pe": 99.65171,
   "profit_margin": 0.16769,
   "quote_type": "EQUITY",
   "revenue": 45435998208.0,

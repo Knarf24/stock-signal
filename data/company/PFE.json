@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2026-12-31",
+   "link": "https://www.trefis.com/stock/lly/articles/640793/is-now-the-right-time-for-eli-lilly-stock/2026-12-31",
+   "source": "Trefis",
+   "summary": "Eli Lilly stock has gained about 16% in three months while the S&P 500 slipped, and on Wednesday it closed about 7% below its highest close of the past year. Today's price asks you to believe that Lilly can keep selling more of its diabetes and weight-loss medicines faster than their prices fall. So if you want to own Lilly, have you already missed the better price.",
+   "title": "Is Now The Right Time For Eli Lilly Stock?"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.fool.com/investing/2026/12/31/is-pfizers-dividend-safe-in-2027/",
+   "source": "Motley Fool",
+   "summary": "The company's going to take some hard financial blows that year.",
+   "title": "Is Pfizer's Dividend Safe in 2027?"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.tikr.com/blog/pfizer-is-up-5-in-2026-and-abbvie-27-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-grq6p9mp",
+   "source": "TIKR",
+   "summary": "Key TakeawaysPfizer stock is up 5% in 2026 and AbbVie is up 27%, which leaves AbbVie by far the pricier stock on forward earnings. Analysts expect AbbVie\u2019s revenue to grow to $79.",
+   "title": "Pfizer Is Up 5% in 2026 and AbbVie 27%: Which Is the Better Buy?"
+  },
+  {
    "date": "2026-12-30",
    "link": "https://finance.yahoo.com/healthcare/articles/3-dividend-pharma-stocks-2027-155400656.html",
    "source": "Zacks",
@@ -120,109 +141,88 @@
    "source": "24/7 Wall St.",
    "summary": "Pfizer and AT&T look like simple income stocks, but the IRS quietly takes a cut of every payout in a taxable account. Which bracket loses the most, and which two other holdings make the bill far worse?",
    "title": "How a Roth IRA Could Save Retirees $4,110 a Year in Taxes on Pfizer and AT&T Dividends"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.trefis.com/stock/abbv/articles/640363/should-you-sell-abbvie-stock-or-hold-it/2026-12-30",
-   "source": "Trefis",
-   "summary": "If you have owned AbbVie for years, the past year felt like proof you were right. $100,000 in the drug maker's stock a year ago is now worth about $132,000, counting dividends. But a stock can be a good one and still be wrong for money you need soon. Whether to sell depends less on AbbVie than on when you will spend the money.",
-   "title": "Should You Sell AbbVie Stock Or Hold It?"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.tikr.com/blog/summit-therapeutics-is-down-26-from-its-april-high-what-will-it-take-to-get-back-to-29?ref=yahoofinance&tlnk=yf-261230-8w9f5wc2",
-   "source": "TIKR",
-   "summary": "Key TakeawaysSummit Therapeutics is down 26% from its April intraday high of $29. 23.",
-   "title": "Summit Therapeutics Is Down 26% From Its April High. What Will It Take to Get Back to $29?"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.tikr.com/blog/pharmas-major-patent-cliff-puts-500-billion-of-revenue-at-risk-by-2032-expect-jj-to-go-shopping?ref=yahoofinance&tlnk=yf-261229-cf36xmjc",
-   "source": "TIKR",
-   "summary": "Key TakeawaysMore than $500 billion of worldwide drug sales could face generic competition between 2026 and 2032, according to Evaluate\u2019s forecasts. Analysts expect Pfizer\u2019s revenue to fall to $55.",
-   "title": "Pharma\u2019s \u201cMajor Patent Cliff\u201d Puts $500 Billion of Revenue at Risk by 2032. Expect J&J to Go Shopping"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "8f2372a94f09",
+  "digest": "2861e40b9f40",
   "items": [
+   {
+    "date": "2026-12-31",
+    "link": "https://www.trefis.com/stock/lly/articles/640793/is-now-the-right-time-for-eli-lilly-stock/2026-12-31",
+    "plain": "Eli Lilly stock gained sixteen percent in three months while the wider market slipped.",
+    "source": "Trefis",
+    "summary": "Eli Lilly stock has gained about 16% in three months while the S&P 500 slipped, and on Wednesday it closed about 7% below its highest close of the past year. Today's price asks you to believe that Lilly can keep selling more of its diabetes and weight-loss medicines faster than their prices fall. So if you want to own Lilly, have you already missed the better price.",
+    "tag": "neutral",
+    "title": "Is Now The Right Time For Eli Lilly Stock?",
+    "why": "This news is about a competitor, not Pfizer."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.fool.com/investing/2026/12/31/is-pfizers-dividend-safe-in-2027/",
+    "plain": "Pfizer will take some hard financial blows in the year 2027.",
+    "source": "Motley Fool",
+    "summary": "The company's going to take some hard financial blows that year.",
+    "tag": "bad",
+    "title": "Is Pfizer's Dividend Safe in 2027?",
+    "why": "Financial blows harm the company's money situation."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.tikr.com/blog/pfizer-is-up-5-in-2026-and-abbvie-27-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-grq6p9mp",
+    "plain": "Pfizer stock is up five percent in the year 2026 while AbbVie is up twenty-seven percent.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysPfizer stock is up 5% in 2026 and AbbVie is up 27%, which leaves AbbVie by far the pricier stock on forward earnings. Analysts expect AbbVie\u2019s revenue to grow to $79.",
+    "tag": "neutral",
+    "title": "Pfizer Is Up 5% in 2026 and AbbVie 27%: Which Is the Better Buy?",
+    "why": "Stock price movements do not change underlying business operations."
+   },
    {
     "date": "2026-12-30",
     "link": "https://finance.yahoo.com/healthcare/articles/3-dividend-pharma-stocks-2027-155400656.html",
-    "plain": "Pfizer offers steady cash payments to shareholders while developing new medicines, though upcoming patent expirations threaten future sales.",
+    "plain": "AbbVie, Johnson and Johnson, and Pfizer offer dividend income and pipeline potential while patent cliffs test payouts.",
     "source": "Zacks",
     "summary": "AbbVie, J&J and Pfizer pair dividend income with pipeline potential, while patent cliffs test payout durability.",
     "tag": "mixed",
     "title": "3 Dividend Pharma Stocks for 2027 With Income and Pipeline Potential",
-    "why": "New drugs might not replace sales lost when old patents expire."
+    "why": "New product pipelines help, but patent losses threaten income."
    },
    {
     "date": "2026-12-30",
     "link": "https://247wallst.com/personal-finance/2026/12/30/how-to-build-4000-a-month-in-dividend-income-without-selling-a-single-share-2/",
-    "plain": "Articles discuss building monthly income from large companies, warning that stalling companies can threaten the entire plan.",
+    "plain": "A monthly dividend income plan can stall if one holding threatens the whole strategy.",
     "source": "24/7 Wall St.",
     "summary": "A $4,000 monthly paycheck from six well-known dividend payers sounds simple until one of them stalls. Find out which holding threatens the whole plan, and the two-path strategy that keeps you from ever having to sell.",
     "tag": "neutral",
     "title": "How to Build $4,000 a Month in Dividend Income Without Selling a Single Share",
-    "why": "General income strategy discussion without direct company impact."
+    "why": "This is general advice about building income plans."
    },
    {
     "date": "2026-12-30",
     "link": "https://247wallst.com/investing/2026/12/30/how-a-roth-ira-could-save-retirees-4110-a-year-in-taxes-on-pfizer-and-att-dividends/",
-    "plain": "A retirement account can save retirees money on taxes when receiving cash payments from Pfizer.",
+    "plain": "The IRS takes a tax cut from every Pfizer and AT&T dividend payout in taxable accounts.",
     "source": "24/7 Wall St.",
     "summary": "Pfizer and AT&T look like simple income stocks, but the IRS quietly takes a cut of every payout in a taxable account. Which bracket loses the most, and which two other holdings make the bill far worse?",
     "tag": "neutral",
     "title": "How a Roth IRA Could Save Retirees $4,110 a Year in Taxes on Pfizer and AT&T Dividends",
-    "why": "Tax accounts help investors, but do not change company business."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.trefis.com/stock/abbv/articles/640363/should-you-sell-abbvie-stock-or-hold-it/2026-12-30",
-    "plain": "An article discusses whether to sell another drug maker based on personal money needs.",
-    "source": "Trefis",
-    "summary": "If you have owned AbbVie for years, the past year felt like proof you were right. $100,000 in the drug maker's stock a year ago is now worth about $132,000, counting dividends. But a stock can be a good one and still be wrong for money you need soon. Whether to sell depends less on AbbVie than on when you will spend the money.",
-    "tag": "neutral",
-    "title": "Should You Sell AbbVie Stock Or Hold It?",
-    "why": "Discusses a different company entirely."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.tikr.com/blog/summit-therapeutics-is-down-26-from-its-april-high-what-will-it-take-to-get-back-to-29?ref=yahoofinance&tlnk=yf-261230-8w9f5wc2",
-    "plain": "Another drug maker's stock price dropped from its high earlier in the year.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysSummit Therapeutics is down 26% from its April intraday high of $29. 23.",
-    "tag": "neutral",
-    "title": "Summit Therapeutics Is Down 26% From Its April High. What Will It Take to Get Back to $29?",
-    "why": "Focuses on stock price movements of a different company."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.tikr.com/blog/pharmas-major-patent-cliff-puts-500-billion-of-revenue-at-risk-by-2032-expect-jj-to-go-shopping?ref=yahoofinance&tlnk=yf-261229-cf36xmjc",
-    "plain": "Industry experts warn that losing patent protections could put billions in sales at risk, with Pfizer's revenue expected to fall.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysMore than $500 billion of worldwide drug sales could face generic competition between 2026 and 2032, according to Evaluate\u2019s forecasts. Analysts expect Pfizer\u2019s revenue to fall to $55.",
-    "tag": "bad",
-    "title": "Pharma\u2019s \u201cMajor Patent Cliff\u201d Puts $500 Billion of Revenue at Risk by 2032. Expect J&J to Go Shopping",
-    "why": "Loss of patent protection leads to cheaper copycat competitors."
+    "why": "Taxes affect shareholder accounts rather than business operations."
    }
   ],
-  "overview": "Pfizer faces challenges from upcoming patent expirations that threaten future revenue, while continuing to be discussed as a major dividend payer."
+  "overview": "Recent news discusses Pfizer's upcoming financial challenges, its dividend safety, and how taxes affect its payouts compared to other drug companies."
  },
- "news_fetched": "2026-12-31",
+ "news_fetched": "2027-01-01",
  "profile": {
   "beta": 0.312,
   "city": "New York",
   "country": "United States",
   "employees": 75000.0,
-  "forward_pe": 9.017424,
+  "forward_pe": 8.969874,
   "high_52w": 31.44,
   "industry": "Drug Manufacturers - General",
   "long_name": "Pfizer Inc.",
   "low_52w": 23.62,
-  "market_cap": 151331110912.0,
-  "pe": 38.47826,
+  "market_cap": 150533144576.0,
+  "pe": 38.275364,
   "profit_margin": 0.06339,
   "quote_type": "EQUITY",
   "revenue": 63623999488.0,

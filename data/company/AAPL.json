@@ -103,128 +103,128 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-carrying-record-14-001111132.html",
+   "source": "Simply Wall St.",
+   "summary": "Apple (NasdaqGS:AAPL) is facing surging memory procurement costs alongside a sizeable inventory build-up across recent hardware cycles. The heavier memory stocking effort is centered on key suppliers including Micron Technology and Samsung Electronics, concentrating order exposure. Supply chain data signals a rising volume of DRAM and NAND components held by Apple relative to recent shipment trends. Apple's higher memory costs and stockpiling choices matter, but they sit alongside several...",
+   "title": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory"
+  },
+  {
    "date": "2026-12-31",
-   "link": "https://247wallst.com/investing/2026/12/30/jim-cramer-has-been-picking-stocks-for-decades-but-says-your-first-10000-belongs-in-an-index-fund/",
-   "source": "24/7 Wall St.",
-   "summary": "Cramer's rule for new investors hasn't budged since 2019, but the fund behind it has quietly reshuffled its biggest bets. What does that simple starter choice really hold, and what risk hides inside it?",
-   "title": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/video/does-the-ai-risk-feel-more-existential-for-the-first-time-180845781.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance's Jake Conley and his panel of experts consider whether AI's rapid gains now suggest an \"existential\" risk for the first time, threatening jobs such as accounting, while AI-driven cyberattack risks emerge in banking.\n\nToday's panel includes Mike Rode, FAS Wealth Partners Chief Investment Strategist; Thomas DiFazio, Roundhill Investments ETF Strategist; Ethan Feller, Zacks Investment Research Stock Strategist; and Hope King, Macro Talk News Founder.",
-   "title": "Does the AI risk feel 'more existential' for the first time?"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html",
+   "link": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html",
    "source": "Yahoo Finance",
-   "summary": "Apple is paying up and stockpiling parts. The last time its inventory jumped like this, Micron's stock was cut in half.",
-   "title": "Apple's memory costs are surging \u2014 why that's a warning for Micron and Samsung"
+   "summary": "Memory stocks like Micron led the AI trade for nearly all of the year until cybersecurity names caught up with one session to go.",
+   "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade."
   },
   {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/video/wall-streets-year-end-momentum-loss-cyber-risks-afoot-metas-ai-chief-in-hot-water-150510316.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi details why Wyoming has declared a state of emergency and mobilized the National Guard following a cyberattack that crippled state systems. Plus, Meta (META) Chief AI officer Alexandr Wang has found himself in hot water this week after audio of remarks from a private retreat was leaked to The New York Times, in which the executive used offensive language belittling human intelligence in favor of AI's capabilities.",
-   "title": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water"
+   "date": "2026-12-31",
+   "link": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html",
+   "source": "Yahoo Finance",
+   "summary": "On its last earnings call, Apple talked about artificial intelligence more than it has in years. In 2027, the tech giant will have to prove it can do more than talk.",
+   "title": "What Apple needs to do \u2014 and not just say \u2014 about AI\u00a0in 2027"
   },
   {
-   "date": "2026-12-30",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP",
-   "source": "Stocktwits",
-   "summary": "Minutes from the Federal Reserve\u2019s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
-   "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus"
+   "date": "2026-12-31",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/31/mercadolibre-vs-shopify-which-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "MercadoLibre posted about $38.5 billion in revenue over the 12 months ended Sept. 30, 2026, while Shopify reported about $14.2 billion over the same span.",
+   "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?"
   },
   {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/report-apple-accepts-stunning-30-231131001.html",
-   "source": "GuruFocus.com",
-   "summary": "Report Reveals Apple Is Paying Up as Mobile Memory Crunch Bites",
-   "title": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike"
+   "date": "2026-12-31",
+   "link": "https://www.thestreet.com/investing/apple-airpods-pro3-may-cause-unexpected-iphone-storage-problem",
+   "source": "TheStreet",
+   "summary": "Some iPhone owners report losing more than 100GB of storage space after connecting their wireless earbuds.",
+   "title": "Apple\u2019s $249 AirPods may be causing an unexpected iPhone problem"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html",
+   "source": "Investing.com",
+   "summary": "Investing.com -- An investor who put $1,000 into each of the Magnificent Seven stocks at the start of 2026 would have gone into the year\u2019s final trading day with a $31 loss.",
+   "title": "How the Mag 7 became the Lag 7 in 2026"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "aee9f3730472",
+  "digest": "cd85dc4db4f3",
   "items": [
    {
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-carrying-record-14-001111132.html",
+    "plain": "Apple is holding a record amount of parts, like memory chips, bought from suppliers.",
+    "source": "Simply Wall St.",
+    "summary": "Apple (NasdaqGS:AAPL) is facing surging memory procurement costs alongside a sizeable inventory build-up across recent hardware cycles. The heavier memory stocking effort is centered on key suppliers including Micron Technology and Samsung Electronics, concentrating order exposure. Supply chain data signals a rising volume of DRAM and NAND components held by Apple relative to recent shipment trends. Apple's higher memory costs and stockpiling choices matter, but they sit alongside several...",
+    "tag": "neutral",
+    "title": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory",
+    "why": "Holding more parts means higher costs, but prepares them to build products."
+   },
+   {
     "date": "2026-12-31",
-    "link": "https://247wallst.com/investing/2026/12/30/jim-cramer-has-been-picking-stocks-for-decades-but-says-your-first-10000-belongs-in-an-index-fund/",
-    "plain": "",
-    "source": "24/7 Wall St.",
-    "summary": "Cramer's rule for new investors hasn't budged since 2019, but the fund behind it has quietly reshuffled its biggest bets. What does that simple starter choice really hold, and what risk hides inside it?",
-    "tag": "neutral",
-    "title": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
-    "why": ""
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/video/does-the-ai-risk-feel-more-existential-for-the-first-time-180845781.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance's Jake Conley and his panel of experts consider whether AI's rapid gains now suggest an \"existential\" risk for the first time, threatening jobs such as accounting, while AI-driven cyberattack risks emerge in banking.\n\nToday's panel includes Mike Rode, FAS Wealth Partners Chief Investment Strategist; Thomas DiFazio, Roundhill Investments ETF Strategist; Ethan Feller, Zacks Investment Research Stock Strategist; and Hope King, Macro Talk News Founder.",
-    "tag": "neutral",
-    "title": "Does the AI risk feel 'more existential' for the first time?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html",
-    "plain": "Apple is paying much higher prices for memory parts and buying extra supplies to store for later.",
+    "link": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html",
+    "plain": "Memory chip companies and cybersecurity companies became top trades linked to artificial intelligence.",
     "source": "Yahoo Finance",
-    "summary": "Apple is paying up and stockpiling parts. The last time its inventory jumped like this, Micron's stock was cut in half.",
-    "tag": "bad",
-    "title": "Apple's memory costs are surging \u2014 why that's a warning for Micron and Samsung",
-    "why": "Higher part costs mean Apple spends more money to build its devices."
+    "summary": "Memory stocks like Micron led the AI trade for nearly all of the year until cybersecurity names caught up with one session to go.",
+    "tag": "neutral",
+    "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
+    "why": "This is general market news about other technology sectors, not Apple directly."
    },
    {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/video/wall-streets-year-end-momentum-loss-cyber-risks-afoot-metas-ai-chief-in-hot-water-150510316.html",
-    "plain": "",
-    "source": "Yahoo Finance Video",
-    "summary": "Yahoo Finance Executive Editor Brian Sozzi details why Wyoming has declared a state of emergency and mobilized the National Guard following a cyberattack that crippled state systems. Plus, Meta (META) Chief AI officer Alexandr Wang has found himself in hot water this week after audio of remarks from a private retreat was leaked to The New York Times, in which the executive used offensive language belittling human intelligence in favor of AI's capabilities.",
-    "tag": "bad",
-    "title": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water",
-    "why": ""
+    "date": "2026-12-31",
+    "link": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html",
+    "plain": "Analysts say Apple must show real results for its artificial intelligence efforts in the coming year.",
+    "source": "Yahoo Finance",
+    "summary": "On its last earnings call, Apple talked about artificial intelligence more than it has in years. In 2027, the tech giant will have to prove it can do more than talk.",
+    "tag": "mixed",
+    "title": "What Apple needs to do \u2014 and not just say \u2014 about AI\u00a0in 2027",
+    "why": "Proving its technology works can help sales, while failing to do so may hurt."
    },
    {
-    "date": "2026-12-30",
-    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP",
-    "plain": "",
-    "source": "Stocktwits",
-    "summary": "Minutes from the Federal Reserve\u2019s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
-    "tag": "bad",
-    "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus",
-    "why": ""
+    "date": "2026-12-31",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/31/mercadolibre-vs-shopify-which-stock-is-a-better-buy-for-2027/",
+    "plain": "Two online shopping companies reported their total money taken in over a twelve month period.",
+    "source": "Motley Fool",
+    "summary": "MercadoLibre posted about $38.5 billion in revenue over the 12 months ended Sept. 30, 2026, while Shopify reported about $14.2 billion over the same span.",
+    "tag": "neutral",
+    "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
+    "why": "This story compares other businesses and does not mention Apple."
    },
    {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/report-apple-accepts-stunning-30-231131001.html",
-    "plain": "Reports show Apple agreed to pay a price increase of thirty percent for mobile memory from Samsung.",
-    "source": "GuruFocus.com",
-    "summary": "Report Reveals Apple Is Paying Up as Mobile Memory Crunch Bites",
+    "date": "2026-12-31",
+    "link": "https://www.thestreet.com/investing/apple-airpods-pro3-may-cause-unexpected-iphone-storage-problem",
+    "plain": "Some users report losing large amounts of phone storage space after connecting wireless earbuds.",
+    "source": "TheStreet",
+    "summary": "Some iPhone owners report losing more than 100GB of storage space after connecting their wireless earbuds.",
     "tag": "bad",
-    "title": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
-    "why": "Paying significantly more for parts reduces the profit Apple makes on devices."
+    "title": "Apple\u2019s $249 AirPods may be causing an unexpected iPhone problem",
+    "why": "Technical issues with accessories can frustrate customers and hurt product trust."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html",
+    "plain": "A group of seven major tech companies, including Apple, saw very small overall gains for the year.",
+    "source": "Investing.com",
+    "summary": "Investing.com -- An investor who put $1,000 into each of the Magnificent Seven stocks at the start of 2026 would have gone into the year\u2019s final trading day with a $31 loss.",
+    "tag": "neutral",
+    "title": "How the Mag 7 became the Lag 7 in 2026",
+    "why": "This describes overall stock market performance rather than Apple's core business operations."
    }
   ],
-  "overview": "Recent news shows Apple is facing much higher costs to buy computer memory parts for its devices."
+  "overview": "Apple is holding a high level of parts for its devices while facing questions about its progress in artificial intelligence."
  },
- "news_fetched": "2026-12-31",
+ "news_fetched": "2027-01-01",
  "profile": {
   "beta": 1.071,
   "city": "Cupertino",
   "country": "United States",
   "employees": 167000.0,
-  "forward_pe": 32.155674,
+  "forward_pe": 31.905031,
   "high_52w": 360.83,
   "industry": "Consumer Electronics",
   "long_name": "Apple Inc.",
   "low_52w": 243.42,
-  "market_cap": 4940651560960.0,
-  "pe": 37.85969,
+  "market_cap": 4902140510208.0,
+  "pe": 37.564587,
   "profit_margin": 0.27604,
   "quote_type": "EQUITY",
   "revenue": 478833999872.0,

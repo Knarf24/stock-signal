@@ -65,128 +65,128 @@
  },
  "news": [
   {
-   "date": "2026-12-31",
-   "link": "https://www.thestreet.com/investing/bank-of-america-sees-412-billion-cybersecurity-market-as-sentinelone-rallies",
-   "source": "TheStreet",
-   "summary": "The cybersecurity company has raised its financial outlook.",
-   "title": "Bank of America sees $412 billion cybersecurity market as SentinelOne rallies"
+   "date": "2027-01-01",
+   "link": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8",
+   "source": "TIKR",
+   "summary": "Key TakeawaysElon Musk said SpaceX\u2019s Grok 4. 8 beats Google\u2019s first Gemini 4 Neon on several benchmarks, but SpaceX probably needs its 3.",
+   "title": "Musk on Google\u2019s Gemini: \u201cWe Probably Need the 3.6T to Match Neon 2.\u201d That\u2019s a Win for Alphabet"
   },
   {
-   "date": "2026-12-31",
-   "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
-   "source": "TheStreet",
-   "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
-   "title": "Why AI hardware wins or loses before customers ever use it"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/",
+   "date": "2027-01-01",
+   "link": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/",
    "source": "Motley Fool",
-   "summary": "It rode a wave of investor popularity in its sector.",
-   "title": "Why Akamai Technologies Stock Was a Winner on Wednesday"
+   "summary": "Space Exploration Technologies is getting the chips it needs at a critical time in its AI data center infrastructure expansion.",
+   "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?"
   },
   {
    "date": "2026-12-31",
-   "link": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue",
-   "source": "TheStreet",
-   "summary": "The cybersecurity company Rapid7\u2019s collaboration with Nvidia comes as it attempts to revive revenue growth.",
-   "title": "Nvidia-linked stock hits 52-week high despite declining revenue"
+   "link": "https://finance.yahoo.com/video/hacker-stole-gemini-ai-code-120000931.html",
+   "source": "Yahoo Finance Video",
+   "summary": "Google says a hacker used an employee credential to copy code from two Gemini 4 AI models on Dec. 24 and 25, and Alphabet disclosed the breach in an SEC filing. Host Ejaaz Ahamadeen breaks down what was taken, the open question of model weights and why the hack has split AI safety and open source camps.",
+   "title": "A hacker stole Gemini AI code from Google. What comes next?"
   },
   {
    "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-avoided-being-compromised-week-013511614.html",
-   "source": "Benzinga",
-   "summary": "Anthropic PBC (NASDAQ:ANT) avoided being compromised by this week\u2019s attacks and is making security its top priority in the new year, even if it slows model development, CEO Dario Amodei said Wednesday. Anthropic Dodges Hackers In a post on X, Amodei said the company has moved some of its best capabilities staff to security over the last few months and plans to step that up further in January. \u201cAnthropic is making security its top priority in the new year,\u201d Amodei added. The company \u201cavoided bein",
-   "title": "Anthropic 'Avoided Being Compromised' This Week, Says CEO Dario Amodei: 'Making Security Its Top Priority in the New Year'"
+   "link": "https://www.tikr.com/blog/bill-ackman-warns-of-a-massive-global-cyber-security-problem-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-mgrj722c",
+   "source": "TIKR",
+   "summary": "Key TakeawaysPalo Alto Networks (PANW) closed at $514. 17 on December 31 after Bill Ackman warned that AI is intensifying cybersecurity threats.",
+   "title": "Bill Ackman Warns of \u201ca Massive Global Cyber Security Problem.\u201d That\u2019s Great News for Palo Alto"
   },
   {
    "date": "2026-12-31",
-   "link": "https://www.trefis.com/stock/frvo/articles/639911/why-fervo-energy-stock-at-17-isn-t-a-bargain/2026-12-30",
-   "source": "Trefis",
-   "summary": "When a stock falls by half, most owners start to wonder whether it has turned into a bargain. Fervo Energy closed at about $17 on Monday. That's more than 50% below where it first closed in May, even though the company said the same day that two more of its Utah power units were running ahead of their contract date. So the business is further along than it was at listing, and the stock costs far less. We think the fall has made Fervo less expensive, but it hasn't made it cheap, because the price",
-   "title": "Why Fervo Energy Stock At $17 Isn't A Bargain"
+   "link": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/",
+   "source": "Motley Fool",
+   "summary": "Tech stocks have pulled back in recent months, giving long-term investors a chance to buy them at more attractive prices.",
+   "title": "3 Tech Giants to Buy in January and Hold for 20 Years"
+  },
+  {
+   "date": "2026-12-31",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/31/mercadolibre-vs-shopify-which-stock-is-a-better-buy-for-2027/",
+   "source": "Motley Fool",
+   "summary": "MercadoLibre posted about $38.5 billion in revenue over the 12 months ended Sept. 30, 2026, while Shopify reported about $14.2 billion over the same span.",
+   "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "d0a315bc7c7e",
+  "digest": "5b897dad3144",
   "items": [
    {
-    "date": "2026-12-31",
-    "link": "https://www.thestreet.com/investing/bank-of-america-sees-412-billion-cybersecurity-market-as-sentinelone-rallies",
-    "plain": "",
-    "source": "TheStreet",
-    "summary": "The cybersecurity company has raised its financial outlook.",
+    "date": "2027-01-01",
+    "link": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8",
+    "plain": "Elon Musk noted that SpaceX needs powerful systems to match new technology, which is viewed as a win for Alphabet.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysElon Musk said SpaceX\u2019s Grok 4. 8 beats Google\u2019s first Gemini 4 Neon on several benchmarks, but SpaceX probably needs its 3.",
     "tag": "good",
-    "title": "Bank of America sees $412 billion cybersecurity market as SentinelOne rallies",
-    "why": ""
+    "title": "Musk on Google\u2019s Gemini: \u201cWe Probably Need the 3.6T to Match Neon 2.\u201d That\u2019s a Win for Alphabet",
+    "why": "It highlights Alphabet's competitive position in artificial intelligence."
    },
    {
-    "date": "2026-12-31",
-    "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
-    "plain": "Large technology companies are spending billions on artificial intelligence hardware, but face expensive quality control challenges.",
-    "source": "TheStreet",
-    "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
-    "tag": "mixed",
-    "title": "Why AI hardware wins or loses before customers ever use it",
-    "why": "Spending huge sums brings high costs while quality challenges create risks."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/",
+    "date": "2027-01-01",
+    "link": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/",
     "plain": "",
     "source": "Motley Fool",
-    "summary": "It rode a wave of investor popularity in its sector.",
+    "summary": "Space Exploration Technologies is getting the chips it needs at a critical time in its AI data center infrastructure expansion.",
     "tag": "neutral",
-    "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
+    "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
     "why": ""
    },
    {
     "date": "2026-12-31",
-    "link": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue",
+    "link": "https://finance.yahoo.com/video/hacker-stole-gemini-ai-code-120000931.html",
+    "plain": "A hacker used an employee login to copy code from two Gemini artificial intelligence models from Google on Christmas Eve and Christmas Day.",
+    "source": "Yahoo Finance Video",
+    "summary": "Google says a hacker used an employee credential to copy code from two Gemini 4 AI models on Dec. 24 and 25, and Alphabet disclosed the breach in an SEC filing. Host Ejaaz Ahamadeen breaks down what was taken, the open question of model weights and why the hack has split AI safety and open source camps.",
+    "tag": "bad",
+    "title": "A hacker stole Gemini AI code from Google. What comes next?",
+    "why": "Code theft compromises security and intellectual property."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.tikr.com/blog/bill-ackman-warns-of-a-massive-global-cyber-security-problem-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-mgrj722c",
     "plain": "",
-    "source": "TheStreet",
-    "summary": "The cybersecurity company Rapid7\u2019s collaboration with Nvidia comes as it attempts to revive revenue growth.",
-    "tag": "neutral",
-    "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
+    "source": "TIKR",
+    "summary": "Key TakeawaysPalo Alto Networks (PANW) closed at $514. 17 on December 31 after Bill Ackman warned that AI is intensifying cybersecurity threats.",
+    "tag": "bad",
+    "title": "Bill Ackman Warns of \u201ca Massive Global Cyber Security Problem.\u201d That\u2019s Great News for Palo Alto",
     "why": ""
    },
    {
     "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-avoided-being-compromised-week-013511614.html",
+    "link": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/",
     "plain": "",
-    "source": "Benzinga",
-    "summary": "Anthropic PBC (NASDAQ:ANT) avoided being compromised by this week\u2019s attacks and is making security its top priority in the new year, even if it slows model development, CEO Dario Amodei said Wednesday. Anthropic Dodges Hackers In a post on X, Amodei said the company has moved some of its best capabilities staff to security over the last few months and plans to step that up further in January. \u201cAnthropic is making security its top priority in the new year,\u201d Amodei added. The company \u201cavoided bein",
+    "source": "Motley Fool",
+    "summary": "Tech stocks have pulled back in recent months, giving long-term investors a chance to buy them at more attractive prices.",
     "tag": "neutral",
-    "title": "Anthropic 'Avoided Being Compromised' This Week, Says CEO Dario Amodei: 'Making Security Its Top Priority in the New Year'",
+    "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
     "why": ""
    },
    {
     "date": "2026-12-31",
-    "link": "https://www.trefis.com/stock/frvo/articles/639911/why-fervo-energy-stock-at-17-isn-t-a-bargain/2026-12-30",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/31/mercadolibre-vs-shopify-which-stock-is-a-better-buy-for-2027/",
     "plain": "",
-    "source": "Trefis",
-    "summary": "When a stock falls by half, most owners start to wonder whether it has turned into a bargain. Fervo Energy closed at about $17 on Monday. That's more than 50% below where it first closed in May, even though the company said the same day that two more of its Utah power units were running ahead of their contract date. So the business is further along than it was at listing, and the stock costs far less. We think the fall has made Fervo less expensive, but it hasn't made it cheap, because the price",
+    "source": "Motley Fool",
+    "summary": "MercadoLibre posted about $38.5 billion in revenue over the 12 months ended Sept. 30, 2026, while Shopify reported about $14.2 billion over the same span.",
     "tag": "neutral",
-    "title": "Why Fervo Energy Stock At $17 Isn't A Bargain",
+    "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
     "why": ""
    }
   ],
-  "overview": "Recent news focuses on broader technology trends, artificial intelligence hardware challenges, and cybersecurity updates across the tech industry."
+  "overview": "Recent news covers comments on Google artificial intelligence performance, a security breach involving Gemini code, and general tech industry updates."
  },
- "news_fetched": "2026-12-31",
+ "news_fetched": "2027-01-01",
  "profile": {
   "beta": 1.197,
   "city": "Mountain View",
   "country": "United States",
   "employees": 204757.0,
-  "forward_pe": 18.236317,
+  "forward_pe": 18.184593,
   "high_52w": 408.61,
   "industry": "Internet Content & Information",
   "long_name": "Alphabet Inc.",
   "low_52w": 259.0,
-  "market_cap": 3467522342912.0,
-  "pe": 14.728459,
+  "market_cap": 3457687486464.0,
+  "pe": 14.686685,
   "profit_margin": 0.50031,
   "quote_type": "EQUITY",
   "revenue": 471097999360.0,
