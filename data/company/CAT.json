@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-reasonable-178-five-140916394.html",
+   "source": "Simply Wall St.",
+   "summary": "Caterpillar has delivered a powerful run for long term holders over the past five years, which now puts a spotlight on whether the current share price lines up with the cash the business can generate. With fresh headlines ranging from AI powered machinery partnerships to new legal actions, the question today is how much of Caterpillar's cash flow story is already built into the valuation. The stock has gained 177.8% over 5 years, so a lot of future cash generation may already be reflected in...",
+   "title": "Is Caterpillar (CAT) Reasonable After A 178% Five Year Run?"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.trefis.com/stock/cat/articles/640288/caterpillar-s-drop-made-the-stock-fair-not-cheap/2026-12-31",
+   "source": "Trefis",
+   "summary": "If you have wanted to own Caterpillar, a stock about 45% below its June 30 high looks like the chance you were waiting for. Yet sales grew about 20% over the past year, so what fell is the price investors pay for each dollar of profit, and that price is back near where it was a year ago. The question is whether buying at that price is early.",
+   "title": "Caterpillar's Drop Made The Stock Fair, Not Cheap"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.tikr.com/blog/the-compute-gap-is-still-hugely-under-appreciated-says-microsofts-ai-ceo-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-3mpfp6ww",
+   "source": "TIKR",
+   "summary": "Key TakeawaysNvidia (NVDA) closed at $134. 85 on December 31.",
+   "title": "The Compute Gap Is \u201cStill Hugely Under-Appreciated,\u201d Says Microsoft\u2019s AI CEO. That\u2019s Great News for Nvidia"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://www.tikr.com/blog/epoch-ai-ranks-spacexs-colossus-2-no-1-45-ahead-of-openais-stargate-musk-says-the-count-is-too-low?ref=yahoofinance&tlnk=yf-261231-f6hjx432",
    "source": "TIKR",
@@ -120,97 +141,76 @@
    "source": "TIKR",
    "summary": "Key TakeawaysCaterpillar\u2019s order backlog hit a record $78. 1 billion at the end of September, while its forward P/E fell to 19x from 42x at the end of June.",
    "title": "Caterpillar Buyers Are \u201cGetting Data Centers for Free Now.\u201d Its $78 Billion Backlog Makes the Case"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.trefis.com/stock/cat/articles/640719/get-paid-to-wait-for-caterpillar-at-a-discount/2026-12-31",
-   "source": "Trefis",
-   "summary": "When a stock has lost more than 40% of its value since early July, as Caterpillar has, it's natural to wonder whether something broke in the business. Caterpillar's latest results don't point that way, because its customers kept ordering more than it could deliver. That makes it a stock you can be paid to wait for, by agreeing now to buy it at a much lower price.",
-   "title": "Get Paid To Wait For Caterpillar At A Discount"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://247wallst.com/investing/2026/12/31/blame-goldman-and-caterpillar-for-the-dow-losing-50000/",
-   "source": "24/7 Wall St.",
-   "summary": "The Dow missed a round-number milestone by a sliver, and neither company that sank it had any news. The culprit is a quirk in how the index counts, and it might change how you read your own losses.",
-   "title": "Blame Goldman and Caterpillar for the Dow Losing 50,000"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.tikr.com/blog/sterling-infrastructure-is-down-11-in-2026-while-caterpillar-4-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-v6rhx3p6",
-   "source": "TIKR",
-   "summary": "Key TakeawaysSterling Infrastructure is down 11% in 2026 and Caterpillar 4%. Both are well below their June highs.",
-   "title": "Sterling Infrastructure Is Down 11% in 2026 While Caterpillar 4%: Which Is the Better Buy?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "f2dd2315012c",
+  "digest": "d071122a8028",
   "items": [
+   {
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-reasonable-178-five-140916394.html",
+    "plain": "Caterpillar had a strong five year run, leading to questions about whether its share price matches the cash the business generates.",
+    "source": "Simply Wall St.",
+    "summary": "Caterpillar has delivered a powerful run for long term holders over the past five years, which now puts a spotlight on whether the current share price lines up with the cash the business can generate. With fresh headlines ranging from AI powered machinery partnerships to new legal actions, the question today is how much of Caterpillar's cash flow story is already built into the valuation. The stock has gained 177.8% over 5 years, so a lot of future cash generation may already be reflected in...",
+    "tag": "neutral",
+    "title": "Is Caterpillar (CAT) Reasonable After A 178% Five Year Run?",
+    "why": "It discusses stock valuation rather than direct business operations."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.trefis.com/stock/cat/articles/640288/caterpillar-s-drop-made-the-stock-fair-not-cheap/2026-12-31",
+    "plain": "Caterpillar sales grew about twenty percent over the past year while the price investors pay for profit fell.",
+    "source": "Trefis",
+    "summary": "If you have wanted to own Caterpillar, a stock about 45% below its June 30 high looks like the chance you were waiting for. Yet sales grew about 20% over the past year, so what fell is the price investors pay for each dollar of profit, and that price is back near where it was a year ago. The question is whether buying at that price is early.",
+    "tag": "good",
+    "title": "Caterpillar's Drop Made The Stock Fair, Not Cheap",
+    "why": "Sales grew significantly over the past year."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.tikr.com/blog/the-compute-gap-is-still-hugely-under-appreciated-says-microsofts-ai-ceo-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-3mpfp6ww",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysNvidia (NVDA) closed at $134. 85 on December 31.",
+    "tag": "neutral",
+    "title": "The Compute Gap Is \u201cStill Hugely Under-Appreciated,\u201d Says Microsoft\u2019s AI CEO. That\u2019s Great News for Nvidia",
+    "why": ""
+   },
    {
     "date": "2026-12-31",
     "link": "https://www.tikr.com/blog/epoch-ai-ranks-spacexs-colossus-2-no-1-45-ahead-of-openais-stargate-musk-says-the-count-is-too-low?ref=yahoofinance&tlnk=yf-261231-f6hjx432",
-    "plain": "A report ranked a SpaceX site ahead of OpenAI, with no mention of Caterpillar.",
+    "plain": "",
     "source": "TIKR",
     "summary": "Key TakeawaysEpoch AI estimates SpaceX\u2019s Colossus 2 site at about 1. 475 million H100 equivalents, first in its data and about 45% ahead of OpenAI\u2019s Stargate site in Abilene, Texas.",
     "tag": "neutral",
     "title": "Epoch AI Ranks SpaceX\u2019s Colossus 2 No. 1, 45% Ahead of OpenAI\u2019s Stargate. Musk Says the Count Is Too Low",
-    "why": "This news is about other companies and does not mention Caterpillar."
+    "why": ""
    },
    {
     "date": "2026-12-31",
     "link": "https://www.fool.com/investing/2026/12/31/caterpillar-stock-is-down-about-45-from-its-high-heres-the-price-where-id-start-buying/",
-    "plain": "Caterpillar stock dropped about 45% from its highest price.",
+    "plain": "Caterpillar stock dropped about forty five percent from its previous high point.",
     "source": "Motley Fool",
     "summary": "Caterpillar\u2019s slump has the previously hot stock flirting with what could be appealing entry prices.",
     "tag": "neutral",
     "title": "Caterpillar Stock Is Down About 45% From Its High. Here's the Price Where I'd Start Buying.",
-    "why": "Stock price changes do not directly impact day to day business operations."
+    "why": "Stock price changes do not directly impact business operations."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.tikr.com/blog/caterpillar-buyers-are-getting-data-centers-for-free-now-its-78-billion-backlog-makes-the-case?ref=yahoofinance&tlnk=yf-261231-p7rffvg8",
-    "plain": "Caterpillar reached a record $78.1 billion in orders waiting to be filled.",
+    "plain": "Caterpillar reached a record seventy eight billion dollars in orders waiting to be fulfilled.",
     "source": "TIKR",
     "summary": "Key TakeawaysCaterpillar\u2019s order backlog hit a record $78. 1 billion at the end of September, while its forward P/E fell to 19x from 42x at the end of June.",
     "tag": "good",
     "title": "Caterpillar Buyers Are \u201cGetting Data Centers for Free Now.\u201d Its $78 Billion Backlog Makes the Case",
-    "why": "More customer orders mean higher future sales and business growth."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.trefis.com/stock/cat/articles/640719/get-paid-to-wait-for-caterpillar-at-a-discount/2026-12-31",
-    "plain": "Customers kept ordering more products than Caterpillar could deliver, and the business remains strong.",
-    "source": "Trefis",
-    "summary": "When a stock has lost more than 40% of its value since early July, as Caterpillar has, it's natural to wonder whether something broke in the business. Caterpillar's latest results don't point that way, because its customers kept ordering more than it could deliver. That makes it a stock you can be paid to wait for, by agreeing now to buy it at a much lower price.",
-    "tag": "good",
-    "title": "Get Paid To Wait For Caterpillar At A Discount",
-    "why": "High customer demand shows strong ongoing business health."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://247wallst.com/investing/2026/12/31/blame-goldman-and-caterpillar-for-the-dow-losing-50000/",
-    "plain": "The Dow index missed a milestone partly due to Caterpillar, with no news from the company.",
-    "source": "24/7 Wall St.",
-    "summary": "The Dow missed a round-number milestone by a sliver, and neither company that sank it had any news. The culprit is a quirk in how the index counts, and it might change how you read your own losses.",
-    "tag": "neutral",
-    "title": "Blame Goldman and Caterpillar for the Dow Losing 50,000",
-    "why": "Index math caused the drop rather than any business event."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.tikr.com/blog/sterling-infrastructure-is-down-11-in-2026-while-caterpillar-4-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-v6rhx3p6",
-    "plain": "Caterpillar stock is down 4% in 2026 and sits below its June high.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysSterling Infrastructure is down 11% in 2026 and Caterpillar 4%. Both are well below their June highs.",
-    "tag": "neutral",
-    "title": "Sterling Infrastructure Is Down 11% in 2026 While Caterpillar 4%: Which Is the Better Buy?",
-    "why": "Stock price movement does not change company operations."
+    "why": "A record order backlog shows strong future business demand."
    }
   ],
-  "overview": "Recent news focuses on a record order backlog for Caterpillar and a large drop in its stock price from previous highs."
+  "overview": "Caterpillar has experienced a drop in its stock price from previous highs, while its order backlog reached a record level and sales grew over the past year."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 1.654,
   "city": "Irving",

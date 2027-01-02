@@ -109,116 +109,116 @@
  },
  "news": [
   {
+   "date": "2027-01-02",
+   "link": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/",
+   "source": "Motley Fool",
+   "summary": "One of these companies has a particularly good reason to consider a split, but recent history gives investors little reason to get excited about one.",
+   "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First."
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.fool.com/investing/2027/01/01/is-costco-a-buy-below-1100/",
+   "source": "Motley Fool",
+   "summary": "The warehouse club retailer is still a reliable investment.",
+   "title": "Is Costco a Buy Below $1,100?"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.thestreet.com/retail/this-costco-and-sams-club-offer-can-wipe-out-your-savings",
+   "source": "TheStreet",
+   "summary": "Walmart\u2019s Sam\u2019s Club is doing it too, and it looks like a favor to shoppers.",
+   "title": "Costco adds a new offer that's actually bad for members"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://247wallst.com/investing/2027/01/01/amex-stock-is-22-off-its-record-at-15-times-forward-earnings-buy-the-dip/",
+   "source": "24/7 Wall St.",
+   "summary": "American Express just endured its roughest year since 2015, yet fees keep climbing and profits keep growing. Sellers have three solid arguments for fleeing the stock, but each may have a surprisingly good rebuttal.",
+   "title": "AmEx Stock Is 22% Off Its Record at 15 Times Forward Earnings. Buy the Dip?"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://247wallst.com/investing/2027/01/01/the-worst-consumer-mood-on-record-came-with-a-61-year-for-target/",
+   "source": "24/7 Wall St.",
+   "summary": "Consumers called 2026 the gloomiest year on record, yet one big-box retailer kept pulling shoppers through the doors. Behind the rally sits an earnings boost that may vanish, and Wall Street is fighting over what happens next.",
+   "title": "The Worst Consumer Mood on Record Came With a 61% Year for Target"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://unchainedcrypto.com/what-was-the-best-bet-of-2026-one-founder-says-it-was-shorting-altcoins/",
    "source": "Unchained",
    "summary": "Zero Knowledge Group founder Austin Campbell picks shorting altcoins as the best bet of 2026. Lumida CEO Ram Ahluwalia picks a midterms wager, and Head of Franklin Crypto Chris Perkins defends tokens with fundamentals. From Unchained, the no-hype resource for all things crypto.",
    "title": "What Was the Best Bet of 2026? One Founder Says It Was Shorting Altcoins"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.tikr.com/blog/ken-fisher-and-8-other-big-funds-bought-target-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261231-9qhmjgqp",
-   "source": "TIKR",
-   "summary": "Key TakeawaysNine big funds, including Ken Fisher\u2019s Fisher Investments, bought Target in the quarter ended Sept. 30, while six sold, according to their 13Fs.",
-   "title": "Ken Fisher and 8 Other Big Funds Bought Target Last Quarter, While 6 Sold. Who\u2019s Right?"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://wwd.com/sourcing-journal/industry-news/costco-15m-class-action-labor-settlement-lawsuit-1239516587/",
-   "source": "Sourcing Journal",
-   "summary": "The class action lawsuit said that the company neglected to pay workers in the state of Washington all the wages they were owed.",
-   "title": "Costco to Pay $15M in Class Action Labor Settlement"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.trefis.com/stock/tgt/articles/640670/why-has-target-stock-gone-up-so-much/2026-12-31",
-   "source": "Trefis",
-   "summary": "Target stock returned about 68%, dividends included, in the year to Wednesday's close, while the S&P 500 returned about 8% over the same dates. The climb ran across the whole year as Target went from shrinking sales to growing ones, and on November 18 it raised its full-year sales outlook. If you own the stock, the question now is how much of that turnaround is solid, and which part of the case the rally has not touched.",
-   "title": "Why Has Target Stock Gone Up So Much?"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.trefis.com/stock/cost/articles/637830/costco-got-a-489-million-refund-who-keeps-it/2026-12-31",
-   "source": "Trefis",
-   "summary": "Costco got $489 million back from the US government. If you shop there, some of it should reach you as lower prices. If you own the stock, some of it is sitting in your company\u2019s profit.",
-   "title": "Costco Got A $489 Million Refund. Who Keeps It?"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/technology/ai/articles/best-buy-strengthens-digital-commerce-112000932.html",
-   "source": "Zacks",
-   "summary": "BBY expands AI-powered shopping and direct checkout capabilities as online sales climb 10.8% and Marketplace continues to gain momentum.",
-   "title": "Best Buy Strengthens Digital Commerce With AI Shopping Initiatives"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "f99643be5ea4",
+  "digest": "43d7d9d89b2a",
   "items": [
+   {
+    "date": "2027-01-02",
+    "link": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/",
+    "plain": "An article discusses whether Costco and other companies might split their shares.",
+    "source": "Motley Fool",
+    "summary": "One of these companies has a particularly good reason to consider a split, but recent history gives investors little reason to get excited about one.",
+    "tag": "neutral",
+    "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+    "why": "Splitting shares changes the share count, not the core business."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.fool.com/investing/2027/01/01/is-costco-a-buy-below-1100/",
+    "plain": "An article asks if Costco is a good purchase below a certain price point.",
+    "source": "Motley Fool",
+    "summary": "The warehouse club retailer is still a reliable investment.",
+    "tag": "neutral",
+    "title": "Is Costco a Buy Below $1,100?",
+    "why": "Discusses stock prices rather than the underlying business operations."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.thestreet.com/retail/this-costco-and-sams-club-offer-can-wipe-out-your-savings",
+    "plain": "Costco added a new offer that may be bad for members.",
+    "source": "TheStreet",
+    "summary": "Walmart\u2019s Sam\u2019s Club is doing it too, and it looks like a favor to shoppers.",
+    "tag": "bad",
+    "title": "Costco adds a new offer that's actually bad for members",
+    "why": "Displeased members might shop less."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://247wallst.com/investing/2027/01/01/amex-stock-is-22-off-its-record-at-15-times-forward-earnings-buy-the-dip/",
+    "plain": "American Express faced a rough year while growing profits.",
+    "source": "24/7 Wall St.",
+    "summary": "American Express just endured its roughest year since 2015, yet fees keep climbing and profits keep growing. Sellers have three solid arguments for fleeing the stock, but each may have a surprisingly good rebuttal.",
+    "tag": "neutral",
+    "title": "AmEx Stock Is 22% Off Its Record at 15 Times Forward Earnings. Buy the Dip?",
+    "why": "This is about American Express, not Costco."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://247wallst.com/investing/2027/01/01/the-worst-consumer-mood-on-record-came-with-a-61-year-for-target/",
+    "plain": "Consumers had a gloomy mood in 2026 while a retailer pulled in shoppers.",
+    "source": "24/7 Wall St.",
+    "summary": "Consumers called 2026 the gloomiest year on record, yet one big-box retailer kept pulling shoppers through the doors. Behind the rally sits an earnings boost that may vanish, and Wall Street is fighting over what happens next.",
+    "tag": "neutral",
+    "title": "The Worst Consumer Mood on Record Came With a 61% Year for Target",
+    "why": "This is about Target, not Costco."
+   },
    {
     "date": "2026-12-31",
     "link": "https://unchainedcrypto.com/what-was-the-best-bet-of-2026-one-founder-says-it-was-shorting-altcoins/",
-    "plain": "",
+    "plain": "Founders discuss the best bets of 2026 involving crypto and altcoins.",
     "source": "Unchained",
     "summary": "Zero Knowledge Group founder Austin Campbell picks shorting altcoins as the best bet of 2026. Lumida CEO Ram Ahluwalia picks a midterms wager, and Head of Franklin Crypto Chris Perkins defends tokens with fundamentals. From Unchained, the no-hype resource for all things crypto.",
     "tag": "neutral",
     "title": "What Was the Best Bet of 2026? One Founder Says It Was Shorting Altcoins",
-    "why": ""
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.tikr.com/blog/ken-fisher-and-8-other-big-funds-bought-target-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261231-9qhmjgqp",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysNine big funds, including Ken Fisher\u2019s Fisher Investments, bought Target in the quarter ended Sept. 30, while six sold, according to their 13Fs.",
-    "tag": "neutral",
-    "title": "Ken Fisher and 8 Other Big Funds Bought Target Last Quarter, While 6 Sold. Who\u2019s Right?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://wwd.com/sourcing-journal/industry-news/costco-15m-class-action-labor-settlement-lawsuit-1239516587/",
-    "plain": "Costco agreed to pay fifteen million dollars to settle a lawsuit claiming it failed to pay workers in Washington all owed wages.",
-    "source": "Sourcing Journal",
-    "summary": "The class action lawsuit said that the company neglected to pay workers in the state of Washington all the wages they were owed.",
-    "tag": "bad",
-    "title": "Costco to Pay $15M in Class Action Labor Settlement",
-    "why": "It costs the company a lot of money in legal settlements."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.trefis.com/stock/tgt/articles/640670/why-has-target-stock-gone-up-so-much/2026-12-31",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "Target stock returned about 68%, dividends included, in the year to Wednesday's close, while the S&P 500 returned about 8% over the same dates. The climb ran across the whole year as Target went from shrinking sales to growing ones, and on November 18 it raised its full-year sales outlook. If you own the stock, the question now is how much of that turnaround is solid, and which part of the case the rally has not touched.",
-    "tag": "neutral",
-    "title": "Why Has Target Stock Gone Up So Much?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.trefis.com/stock/cost/articles/637830/costco-got-a-489-million-refund-who-keeps-it/2026-12-31",
-    "plain": "The United States government gave Costco a refund of four hundred eighty-nine million dollars.",
-    "source": "Trefis",
-    "summary": "Costco got $489 million back from the US government. If you shop there, some of it should reach you as lower prices. If you own the stock, some of it is sitting in your company\u2019s profit.",
-    "tag": "good",
-    "title": "Costco Got A $489 Million Refund. Who Keeps It?",
-    "why": "It brings a huge amount of cash back into the business."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/technology/ai/articles/best-buy-strengthens-digital-commerce-112000932.html",
-    "plain": "",
-    "source": "Zacks",
-    "summary": "BBY expands AI-powered shopping and direct checkout capabilities as online sales climb 10.8% and Marketplace continues to gain momentum.",
-    "tag": "neutral",
-    "title": "Best Buy Strengthens Digital Commerce With AI Shopping Initiatives",
-    "why": ""
+    "why": "This is about cryptocurrency, not Costco."
    }
   ],
-  "overview": "Costco received a large government refund and faces a multi-million dollar labor lawsuit settlement in Washington state."
+  "overview": "Recent news discusses Costco and other companies regarding potential stock splits, stock prices, and new member offers."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.823,
   "city": "Issaquah",

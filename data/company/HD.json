@@ -102,6 +102,34 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "link": "https://247wallst.com/investing/2027/01/01/home-depot-and-lowes-stocks-havent-had-back-to-back-down-years-like-this-since-2008/",
+   "source": "24/7 Wall St.",
+   "summary": "Two straight losing years have hit both home improvement giants, and a mortgage rate whiplash helped freeze the housing market. One stock carries a pricier premium, and the other hides some profit padding. Which one deserves a closer look before earnings?",
+   "title": "Home Depot and Lowe\u2019s Stocks Haven\u2019t Had Back-to-Back Down Years Like This Since 2008"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.trefis.com/stock/hd/articles/640905/home-depot-stock-in-a-crash-100-000-fell-to-29-548/2026-12-31",
+   "source": "Trefis",
+   "summary": "Home Depot is the kind of stock people hold for years and stop worrying about. It has raised its dividend nine times since 2017 and never cut it. But in a crash it has fallen about as hard as the market, and its worst slide went deeper and lasted longer. For money you will soon live on, that matters more than how good the company is.",
+   "title": "Home Depot Stock Once Lost 70%: Could You Wait?"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.tikr.com/blog/starbucks-or-home-depot-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-270101-9m62vm2g",
+   "source": "TIKR",
+   "summary": "Key TakeawaysStarbucks recently raised its quarterly dividend to $0. 63 a share, its 16th straight annual increase.",
+   "title": "Starbucks or Home Depot: The One Dividend Stock I\u2019d Hold for the Next 10 Years"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-everyone-watching-home-depot-031440050.html",
+   "source": "Simply Wall St.",
+   "summary": "Home Depot (HD) just entered the Dogs of the Dow list for 2027, after a stretch of share price weakness and a relatively high dividend yield pulled the retailer into the income focused strategy. Home Depot\u2019s addition to the Dogs of the Dow comes after a sharp pullback, with the share price down about 10% over the past month and 7.5% year to date, even though the 90 day share price return is a positive 13.1% and the 1 year total shareholder return is only slightly lower at 4.4% in the...",
+   "title": "Why Everyone Is Watching Home Depot (HD) Right Now"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026",
    "source": "Kiplinger",
@@ -114,116 +142,88 @@
    "source": "Zacks",
    "summary": "SGI hits a 52-week low as weak bedding demand, Dreams disruptions and margin pressures cloud its outlook. Is the stock worth buying now or waiting?",
    "title": "Somnigroup Stock Hits 52-Week Low: Is It Time to Buy or Wait?"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/31/home-depot-vs-target-which-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Home Depot's net margin was about 8.4% versus Target's 4.5%, while Target's revenue grew 4% over its latest 12 months.",
-   "title": "Home Depot vs. Target: Which Stock Is a Better Buy for 2027?"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.fool.com/investing/2026/12/31/the-smartest-dividend-stocks-to-buy-with-usd2-000-right-now/",
-   "source": "Motley Fool",
-   "summary": "These stocks are reliable and pay well.",
-   "title": "The Smartest Dividend Stocks to Buy With $2,000 Right Now"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.thestreet.com/retail/new-years-day-2027-whats-open-whats-closed",
-   "source": "TheStreet",
-   "summary": "New Year\u2019s Day is a major holiday in the U.S., and millions of people across the country will be celebrating the night before. Here\u2019s what\u2019s open and closed for the day.",
-   "title": "New Year\u2019s Day 2027: What\u2019s open & what\u2019s closed?"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-falls-more-214504887.html",
-   "source": "Zacks",
-   "summary": "Home Depot (HD) closed the most recent trading day at $324.49, moving 1.78% from the previous trading session.",
-   "title": "Home Depot (HD) Falls More Steeply Than Broader Market: What Investors Need to Know"
   }
  ],
  "news_ai": {
-  "by": "gemini",
-  "digest": "9144a0c8527d",
+  "by": "rules",
+  "digest": "86a284ac2a5a",
   "items": [
+   {
+    "date": "2027-01-01",
+    "link": "https://247wallst.com/investing/2027/01/01/home-depot-and-lowes-stocks-havent-had-back-to-back-down-years-like-this-since-2008/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Two straight losing years have hit both home improvement giants, and a mortgage rate whiplash helped freeze the housing market. One stock carries a pricier premium, and the other hides some profit padding. Which one deserves a closer look before earnings?",
+    "tag": "neutral",
+    "title": "Home Depot and Lowe\u2019s Stocks Haven\u2019t Had Back-to-Back Down Years Like This Since 2008",
+    "why": ""
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.trefis.com/stock/hd/articles/640905/home-depot-stock-in-a-crash-100-000-fell-to-29-548/2026-12-31",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Home Depot is the kind of stock people hold for years and stop worrying about. It has raised its dividend nine times since 2017 and never cut it. But in a crash it has fallen about as hard as the market, and its worst slide went deeper and lasted longer. For money you will soon live on, that matters more than how good the company is.",
+    "tag": "mixed",
+    "title": "Home Depot Stock Once Lost 70%: Could You Wait?",
+    "why": ""
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.tikr.com/blog/starbucks-or-home-depot-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-270101-9m62vm2g",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysStarbucks recently raised its quarterly dividend to $0. 63 a share, its 16th straight annual increase.",
+    "tag": "good",
+    "title": "Starbucks or Home Depot: The One Dividend Stock I\u2019d Hold for the Next 10 Years",
+    "why": ""
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-everyone-watching-home-depot-031440050.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "Home Depot (HD) just entered the Dogs of the Dow list for 2027, after a stretch of share price weakness and a relatively high dividend yield pulled the retailer into the income focused strategy. Home Depot\u2019s addition to the Dogs of the Dow comes after a sharp pullback, with the share price down about 10% over the past month and 7.5% year to date, even though the 90 day share price return is a positive 13.1% and the 1 year total shareholder return is only slightly lower at 4.4% in the...",
+    "tag": "neutral",
+    "title": "Why Everyone Is Watching Home Depot (HD) Right Now",
+    "why": ""
+   },
    {
     "date": "2026-12-31",
     "link": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026",
-    "plain": "An article discusses a stock-picking strategy called the Dogs of the Dow.",
+    "plain": "",
     "source": "Kiplinger",
     "summary": "It's time for followers of the Dogs of the Dow stock-picking strategy to rebalance their portfolios.",
     "tag": "neutral",
     "title": "What Are the Dogs of the Dow for 2027?",
-    "why": "This is just a general strategy article, not about business operations."
+    "why": ""
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/somnigroup-stock-hits-52-week-140800927.html",
-    "plain": "An article talks about another company named Somnigroup hitting a low stock price.",
+    "plain": "",
     "source": "Zacks",
     "summary": "SGI hits a 52-week low as weak bedding demand, Dreams disruptions and margin pressures cloud its outlook. Is the stock worth buying now or waiting?",
-    "tag": "neutral",
+    "tag": "bad",
     "title": "Somnigroup Stock Hits 52-Week Low: Is It Time to Buy or Wait?",
-    "why": "This news is about a different company, not Home Depot."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/31/home-depot-vs-target-which-stock-is-a-better-buy-for-2027/",
-    "plain": "An article compares Home Depot and Target, showing Home Depot had a higher net profit margin.",
-    "source": "Motley Fool",
-    "summary": "Home Depot's net margin was about 8.4% versus Target's 4.5%, while Target's revenue grew 4% over its latest 12 months.",
-    "tag": "good",
-    "title": "Home Depot vs. Target: Which Stock Is a Better Buy for 2027?",
-    "why": "Higher profit margins show strong business efficiency."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.fool.com/investing/2026/12/31/the-smartest-dividend-stocks-to-buy-with-usd2-000-right-now/",
-    "plain": "An article mentions reliable stocks that pay a share of profits to owners.",
-    "source": "Motley Fool",
-    "summary": "These stocks are reliable and pay well.",
-    "tag": "neutral",
-    "title": "The Smartest Dividend Stocks to Buy With $2,000 Right Now",
-    "why": "The article gives general advice without naming Home Depot directly."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.thestreet.com/retail/new-years-day-2027-whats-open-whats-closed",
-    "plain": "An article lists what stores and services are open or closed on New Year's Day.",
-    "source": "TheStreet",
-    "summary": "New Year\u2019s Day is a major holiday in the U.S., and millions of people across the country will be celebrating the night before. Here\u2019s what\u2019s open and closed for the day.",
-    "tag": "neutral",
-    "title": "New Year\u2019s Day 2027: What\u2019s open & what\u2019s closed?",
-    "why": "This is a general holiday schedule with no specific business impact."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-falls-more-214504887.html",
-    "plain": "Home Depot stock closed a trading day at $324.49 after dropping more than the broader market.",
-    "source": "Zacks",
-    "summary": "Home Depot (HD) closed the most recent trading day at $324.49, moving 1.78% from the previous trading session.",
-    "tag": "neutral",
-    "title": "Home Depot (HD) Falls More Steeply Than Broader Market: What Investors Need to Know",
-    "why": "Stock price movements do not directly change day to day business operations."
+    "why": ""
    }
   ],
-  "overview": "Recent news mentions Home Depot in general stock market articles and compares its financial numbers with other companies."
+  "overview": null
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.907,
   "city": "Atlanta",
   "country": "United States",
   "employees": 470000.0,
-  "forward_pe": 20.393524,
+  "forward_pe": 20.434147,
   "high_52w": 397.63,
   "industry": "Home Improvement Retail",
   "long_name": "The Home Depot, Inc.",
   "low_52w": 277.15,
   "market_cap": 319173001216.0,
-  "pe": 22.446314,
+  "pe": 22.541225,
   "profit_margin": 0.08375,
   "quote_type": "EQUITY",
   "revenue": 171222007808.0,

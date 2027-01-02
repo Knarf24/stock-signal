@@ -21,116 +21,116 @@
  },
  "news": [
   {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html",
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
    "source": "Yahoo Finance",
-   "summary": "Tesla on Thursday showed its third-generation Optimus humanoid robot in action for the first time, nine months after the company had planned to unveil it.",
-   "title": "Tesla debuts Optimus V3 in action"
+   "summary": "It's a new year and a new day for your portfolio.",
+   "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year"
   },
   {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/video/watch-telsas-optimus-gen-3-robots-face-off-in-a-soccer-match-175813517.html",
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/video/8-bold-ai-predictions-2027-120000017.html",
    "source": "Yahoo Finance Video",
-   "summary": "Tesla (TSLA) released a new video showing Optimus Gen 3 humanoid robots matched up against each other in a soccer match that the company said was fully autonomous.",
-   "title": "Watch Telsa\u2019s Optimus Gen 3 robots face off in a soccer match"
+   "summary": "2026 was the most insane year in AI, and 2027 could make it look like a blip. Host Ejaaz Ahamadeen lays out eight predictions, from AI that builds AI and SpaceX and Tesla as a top lab to a cancer breakthrough, a bank cyberattack, a nationalized AI lab and Anthropic as the most valuable company.",
+   "title": "8 bold AI predictions for 2027"
   },
   {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/video/oil-prices-climb-copper-prices-surge-and-more-rate-hikes-could-be-in-the-feds-future-144103788.html",
-   "source": "Yahoo Finance Video",
-   "summary": "\"The 8:30\" hosts, Julie Hyman and Jake Conley, welcome Interactive Brokers Chief Strategist Steve Sosnick to discuss rising oil prices (BZ=F, CL=F) amid reports that President Trump is weighing a new round of military strikes on Iran and what escalating geopolitical tensions could mean for markets. Plus, the US is set to impose a 15% tariff on refined copper (HG=F) starting on January 1.",
-   "title": "Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future"
+   "date": "2027-01-01",
+   "link": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/",
+   "source": "Motley Fool",
+   "summary": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon.",
+   "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027"
   },
   {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/video/gary-marcus-calls-teslas-robot-soccer-great-demo-but-is-skeptical-about-agi-222209755.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Gary Marcus, founder of Robust.AI and Geometric Intelligence, joins Yahoo Finance's Deirdre Bosa to discuss how AI is not yet smarter than the smartest human, despite talk that AGI could arrive in 2027.",
-   "title": "Gary Marcus calls Tesla's robot soccer 'great demo' but is skeptical about AGI"
+   "date": "2027-01-01",
+   "link": "https://beincrypto.com/why-tesla-stock-fell-despite-big-sales/?utm_source=yahoo&utm_medium=syndication",
+   "source": "BeInCrypto",
+   "summary": "Tesla stock fell 13% in 2026 while car sales grew. See why, what history shows, and the number that sets a record.",
+   "title": "Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?"
   },
   {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/technology/ai/articles/tesla-gen-3-optimus-robot-214608550.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- Tesla gave its newest humanoid robot a chance to show off its footwork Thursday. A better clue to how Optimus might earn its keep came when it reached for something and missed.",
-   "title": "Tesla\u2019s new Gen 3 Optimus robot can play soccer. Can it work a full shift?"
+   "date": "2027-01-01",
+   "link": "https://www.thestreet.com/investing/tesla-2027-ai-spending-test",
+   "source": "TheStreet",
+   "summary": "Dan Ives sees a golden year. The quarterly reports will be the judge.",
+   "title": "Tesla faces a looming test that could redefine its future"
   },
   {
-   "date": "2026-12-31",
-   "link": "https://www.tikr.com/blog/teslas-robotaxi-fleet-passes-20-million-autonomous-miles-so-when-do-the-miles-show-up-in-revenue?ref=yahoofinance&tlnk=yf-261231-jhx96934",
+   "date": "2027-01-01",
+   "link": "https://www.tikr.com/blog/robots-will-have-10-times-the-memory-of-todays-self-driving-cars-says-microns-ceo-thats-microns-next-wave?ref=yahoofinance&tlnk=yf-270101-gv3q94j7",
    "source": "TIKR",
-   "summary": "Key TakeawaysTesla (TSLA) says its Robotaxi fleet has exceeded 20 million estimated autonomous miles, but the company still doesn\u2019t disclose Robotaxi revenue separately. Alphabet (GOOGL) reports Waymo within its Other Bets segment, which recorded a $2.",
-   "title": "Tesla\u2019s Robotaxi Fleet Passes 20 Million Autonomous Miles. So When Do the Miles Show Up in Revenue?"
+   "summary": "Key TakeawaysMicron CEO Sanjay Mehrotra says robots will carry 10 times the memory of today\u2019s driver-assist cars. He expects that wave of memory demand by the end of the decade.",
+   "title": "Robots Will Have \u201c10 Times the Memory\u201d of Today\u2019s Self-Driving Cars, Says Micron\u2019s CEO. That\u2019s Micron\u2019s Next Wave"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9d89e26f261a",
+  "digest": "adf99d4fd333",
   "items": [
    {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html",
-    "plain": "Tesla showed its third-generation humanoid robot in action, nine months later than originally planned.",
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
+    "plain": "An article offered general investment lessons for the new year, mentioning Tesla alongside other companies.",
     "source": "Yahoo Finance",
-    "summary": "Tesla on Thursday showed its third-generation Optimus humanoid robot in action for the first time, nine months after the company had planned to unveil it.",
-    "tag": "mixed",
-    "title": "Tesla debuts Optimus V3 in action",
-    "why": "Delayed release is negative, but the working robot is positive."
+    "summary": "It's a new year and a new day for your portfolio.",
+    "tag": "neutral",
+    "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+    "why": "It is only general advice without specific company business news."
    },
    {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/video/watch-telsas-optimus-gen-3-robots-face-off-in-a-soccer-match-175813517.html",
-    "plain": "Tesla released a video showing its newest humanoid robots playing a fully autonomous soccer match against each other.",
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/video/8-bold-ai-predictions-2027-120000017.html",
+    "plain": "A prediction lists Tesla as potentially becoming a top artificial intelligence lab in the coming year.",
     "source": "Yahoo Finance Video",
-    "summary": "Tesla (TSLA) released a new video showing Optimus Gen 3 humanoid robots matched up against each other in a soccer match that the company said was fully autonomous.",
+    "summary": "2026 was the most insane year in AI, and 2027 could make it look like a blip. Host Ejaaz Ahamadeen lays out eight predictions, from AI that builds AI and SpaceX and Tesla as a top lab to a cancer breakthrough, a bank cyberattack, a nationalized AI lab and Anthropic as the most valuable company.",
     "tag": "good",
-    "title": "Watch Telsa\u2019s Optimus Gen 3 robots face off in a soccer match",
-    "why": "It shows progress in autonomous robot technology."
+    "title": "8 bold AI predictions for 2027",
+    "why": "Recognition as a top artificial intelligence lab supports tech growth."
    },
    {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/video/oil-prices-climb-copper-prices-surge-and-more-rate-hikes-could-be-in-the-feds-future-144103788.html",
-    "plain": "Oil and copper prices are rising, and the US is adding a new fifteen percent tax on refined copper.",
-    "source": "Yahoo Finance Video",
-    "summary": "\"The 8:30\" hosts, Julie Hyman and Jake Conley, welcome Interactive Brokers Chief Strategist Steve Sosnick to discuss rising oil prices (BZ=F, CL=F) amid reports that President Trump is weighing a new round of military strikes on Iran and what escalating geopolitical tensions could mean for markets. Plus, the US is set to impose a 15% tariff on refined copper (HG=F) starting on January 1.",
+    "date": "2027-01-01",
+    "link": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/",
+    "plain": "A financial article discussed the performance of major stock market companies, focusing mostly on Nvidia.",
+    "source": "Motley Fool",
+    "summary": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon.",
     "tag": "neutral",
-    "title": "Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",
-    "why": "Broader economic trends that affect many companies."
+    "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+    "why": "The headline and text focus on Nvidia rather than Tesla's business."
    },
    {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/video/gary-marcus-calls-teslas-robot-soccer-great-demo-but-is-skeptical-about-agi-222209755.html",
-    "plain": "An expert called Tesla's robot soccer a great demonstration, but doubted that artificial intelligence is ready to match human smarts.",
-    "source": "Yahoo Finance Video",
-    "summary": "Gary Marcus, founder of Robust.AI and Geometric Intelligence, joins Yahoo Finance's Deirdre Bosa to discuss how AI is not yet smarter than the smartest human, despite talk that AGI could arrive in 2027.",
-    "tag": "neutral",
-    "title": "Gary Marcus calls Tesla's robot soccer 'great demo' but is skeptical about AGI",
-    "why": "It is outside commentary on technology limits."
+    "date": "2027-01-01",
+    "link": "https://beincrypto.com/why-tesla-stock-fell-despite-big-sales/?utm_source=yahoo&utm_medium=syndication",
+    "plain": "Tesla grew its car sales over the year even though its stock value fell by thirteen percent.",
+    "source": "BeInCrypto",
+    "summary": "Tesla stock fell 13% in 2026 while car sales grew. See why, what history shows, and the number that sets a record.",
+    "tag": "good",
+    "title": "Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?",
+    "why": "Growing car sales show strong demand for the company's vehicles."
    },
    {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/technology/ai/articles/tesla-gen-3-optimus-robot-214608550.html",
-    "plain": "Tesla showed off its new robot's footwork, though a missed grab raised questions about its ability to work a full shift.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- Tesla gave its newest humanoid robot a chance to show off its footwork Thursday. A better clue to how Optimus might earn its keep came when it reached for something and missed.",
+    "date": "2027-01-01",
+    "link": "https://www.thestreet.com/investing/tesla-2027-ai-spending-test",
+    "plain": "An analyst expects a strong year for Tesla, but upcoming quarterly financial reports will decide its success.",
+    "source": "TheStreet",
+    "summary": "Dan Ives sees a golden year. The quarterly reports will be the judge.",
     "tag": "mixed",
-    "title": "Tesla\u2019s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
-    "why": "Fun demos do not prove workplace readiness."
+    "title": "Tesla faces a looming test that could redefine its future",
+    "why": "Positive expectations depend on future financial results to prove true."
    },
    {
-    "date": "2026-12-31",
-    "link": "https://www.tikr.com/blog/teslas-robotaxi-fleet-passes-20-million-autonomous-miles-so-when-do-the-miles-show-up-in-revenue?ref=yahoofinance&tlnk=yf-261231-jhx96934",
-    "plain": "Tesla announced its robotaxis drove over twenty million self-driven miles, but the company still does not report separate earnings for them.",
+    "date": "2027-01-01",
+    "link": "https://www.tikr.com/blog/robots-will-have-10-times-the-memory-of-todays-self-driving-cars-says-microns-ceo-thats-microns-next-wave?ref=yahoofinance&tlnk=yf-270101-gv3q94j7",
+    "plain": "A technology executive stated that future robots will need much more memory than current self-driving cars.",
     "source": "TIKR",
-    "summary": "Key TakeawaysTesla (TSLA) says its Robotaxi fleet has exceeded 20 million estimated autonomous miles, but the company still doesn\u2019t disclose Robotaxi revenue separately. Alphabet (GOOGL) reports Waymo within its Other Bets segment, which recorded a $2.",
+    "summary": "Key TakeawaysMicron CEO Sanjay Mehrotra says robots will carry 10 times the memory of today\u2019s driver-assist cars. He expects that wave of memory demand by the end of the decade.",
     "tag": "neutral",
-    "title": "Tesla\u2019s Robotaxi Fleet Passes 20 Million Autonomous Miles. So When Do the Miles Show Up in Revenue?",
-    "why": "High mileage with missing money details."
+    "title": "Robots Will Have \u201c10 Times the Memory\u201d of Today\u2019s Self-Driving Cars, Says Micron\u2019s CEO. That\u2019s Micron\u2019s Next Wave",
+    "why": "This is a general industry trend about computer memory rather than Tesla directly."
    }
   ],
-  "overview": "Tesla showed off its new third-generation Optimus robots playing soccer, while its robotaxi fleet reached a milestone of twenty million self-driven miles."
+  "overview": "Recent news discusses Tesla's position in artificial intelligence labs, sales growth despite stock struggles, and upcoming business reports."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 1.713,
   "city": "Austin",

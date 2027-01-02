@@ -49,6 +49,20 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "link": "https://www.fool.com/investing/2027/01/01/my-top-5-stocks-to-buy-for-2027-include-only-1-tech-stock/",
+   "source": "Motley Fool",
+   "summary": "Two of my favorite stocks for the new year saw their share prices fall last year even as their earnings grew.",
+   "title": "My Top 5 Stocks to Buy for 2027 Include Only 1 Tech Stock"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/disney-dis-stock-could-trade-042012860.html",
+   "source": "Simply Wall St.",
+   "summary": "Walt Disney has enjoyed a strong multi\u2011year share price run, and the question now is whether the cash the business can generate is enough to back up where the stock trades today. Recent headlines around blockbuster releases, capital returns and new partnerships only sharpen that focus on what Disney\u2019s cash flows can realistically support. Over the past 3 years the stock has returned about 52.3%, which puts real pressure on Disney\u2019s future cash generation to keep justifying that kind of...",
+   "title": "Disney (DIS) Stock Could Trade Near Fair Value After News"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-falls-more-214505046.html",
    "source": "Zacks",
@@ -75,90 +89,76 @@
    "source": "International Business Times",
    "summary": "Walt Disney, General Motors and Crocs are among the companies identified by Wolfe Research as having substantial capacity to repurchase their own shares.",
    "title": "Wolfe Research Names Its Top Stock Buyback Candidates for 2027. These Are the Top Picks."
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/economy/articles/kevin-mccallister-grocery-trip-home-023005026.html",
-   "source": "Benzinga",
-   "summary": "Quick Read Kevin McCallister\u2019s $19.83 grocery bill in the 1990 film Home Alone would cost significantly more today after adjusting for inflation, illustrating how much everyday food prices have changed. The comparison revisits the iconic shopping scene to show the...",
-   "title": "Kevin McCallister\u2019s Grocery Trip in \u2018Home Alone\u2019 Adjusted for Inflation: $19.83 Becomes\u2026"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.trefis.com/stock/nflx/articles/640151/netflix-stock-fell-a-third-its-business-did-not/2026-12-30",
-   "source": "Trefis",
-   "summary": "You might think of Netflix as a streaming business whose fast-growth years are behind it. The shares lost about a third of their value over the past year, the worst result among the five companies in Netflix's peer group. Yet Netflix keeps more of its sales as operating profit than any of the others except Apple, and its shares are the second cheapest of the five on earnings. We think the price treats a slowdown as a decline that Netflix's results don't show.",
-   "title": "Netflix Stock Fell A Third, Its Business Did Not"
   }
  ],
  "news_ai": {
-  "by": "rules",
-  "digest": "befb6897f06f",
+  "by": "gemini",
+  "digest": "f097ad067199",
   "items": [
+   {
+    "date": "2027-01-01",
+    "link": "https://www.fool.com/investing/2027/01/01/my-top-5-stocks-to-buy-for-2027-include-only-1-tech-stock/",
+    "plain": "An article listed two favorite stocks whose share prices fell last year even though their earnings grew.",
+    "source": "Motley Fool",
+    "summary": "Two of my favorite stocks for the new year saw their share prices fall last year even as their earnings grew.",
+    "tag": "neutral",
+    "title": "My Top 5 Stocks to Buy for 2027 Include Only 1 Tech Stock",
+    "why": "It mentions general stock market trends rather than Disney specific business events."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/disney-dis-stock-could-trade-042012860.html",
+    "plain": "Blockbuster movie releases, capital returns, and new partnerships have brought focus to how much cash Disney generates.",
+    "source": "Simply Wall St.",
+    "summary": "Walt Disney has enjoyed a strong multi\u2011year share price run, and the question now is whether the cash the business can generate is enough to back up where the stock trades today. Recent headlines around blockbuster releases, capital returns and new partnerships only sharpen that focus on what Disney\u2019s cash flows can realistically support. Over the past 3 years the stock has returned about 52.3%, which puts real pressure on Disney\u2019s future cash generation to keep justifying that kind of...",
+    "tag": "good",
+    "title": "Disney (DIS) Stock Could Trade Near Fair Value After News",
+    "why": "Successful movies and partnerships bring in more money for the company."
+   },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-falls-more-214505046.html",
-    "plain": "",
+    "plain": "Disney stock fell by a little over one percent in a single trading day.",
     "source": "Zacks",
     "summary": "The latest trading day saw Walt Disney (DIS) settling at $133.12, representing a -1.29% change from its previous close.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "Walt Disney (DIS) Falls More Steeply Than Broader Market: What Investors Need to Know",
-    "why": ""
+    "why": "Daily stock price changes happen normally and do not change business operations."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.trefis.com/stock/dis/articles/640616/walt-disney-has-modest-upside-left-after-its-run/2026-12-31",
-    "plain": "",
+    "plain": "Disney shares provided strong returns over the past six months as part of an ongoing business turnaround.",
     "source": "Trefis",
     "summary": "Walt Disney stock has had the kind of run that makes owners feel the turnaround is paying off. Counting dividends, its shares returned about 42% over the past six months, while the S&P 500 lost a little. Yet the profit behind the stock is still the twelve months to early October, and buyers now pay about 23.5 times that profit, against about 18 times on October 2. Since then, the rise has come from a higher price for the same earnings, so what you can still make from here depends on how fast Dis",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Walt Disney Has Modest Upside Left After Its Run",
-    "why": ""
+    "why": "A successful turnaround means the business is improving its overall performance."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.trefis.com/stock/cmcsa/articles/640407/is-comcast-stock-still-worth-holding/2026-12-30",
-    "plain": "",
+    "plain": "An article discussed whether Comcast is a good stock to hold compared to the wider market.",
     "source": "Trefis",
     "summary": "Comcast feels like a stock you can hold and forget. Many owners got it through work or bought it years ago. But over the past five years it has shrunk their money while the wider market grew it. We think Comcast can be a decent company and still be the wrong place for most of the money you will soon live on.",
     "tag": "neutral",
     "title": "Is Comcast Stock Still Worth Holding?",
-    "why": ""
+    "why": "This news is about a different company, Comcast, not Disney."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.ibtimes.com/disney-gm-crocs-mayor-capacidad-recompra-acciones-2027-3811351",
-    "plain": "",
+    "plain": "Researchers named Disney as a company with the capacity to buy back its own shares.",
     "source": "International Business Times",
     "summary": "Walt Disney, General Motors and Crocs are among the companies identified by Wolfe Research as having substantial capacity to repurchase their own shares.",
     "tag": "good",
     "title": "Wolfe Research Names Its Top Stock Buyback Candidates for 2027. These Are the Top Picks.",
-    "why": ""
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/economy/articles/kevin-mccallister-grocery-trip-home-023005026.html",
-    "plain": "",
-    "source": "Benzinga",
-    "summary": "Quick Read Kevin McCallister\u2019s $19.83 grocery bill in the 1990 film Home Alone would cost significantly more today after adjusting for inflation, illustrating how much everyday food prices have changed. The comparison revisits the iconic shopping scene to show the...",
-    "tag": "neutral",
-    "title": "Kevin McCallister\u2019s Grocery Trip in \u2018Home Alone\u2019 Adjusted for Inflation: $19.83 Becomes\u2026",
-    "why": ""
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.trefis.com/stock/nflx/articles/640151/netflix-stock-fell-a-third-its-business-did-not/2026-12-30",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "You might think of Netflix as a streaming business whose fast-growth years are behind it. The shares lost about a third of their value over the past year, the worst result among the five companies in Netflix's peer group. Yet Netflix keeps more of its sales as operating profit than any of the others except Apple, and its shares are the second cheapest of the five on earnings. We think the price treats a slowdown as a decline that Netflix's results don't show.",
-    "tag": "good",
-    "title": "Netflix Stock Fell A Third, Its Business Did Not",
-    "why": ""
+    "why": "Having capacity to repurchase shares shows the company has strong financial standing."
    }
   ],
-  "overview": null
+  "overview": "Recent news focuses on Disney's strong stock performance, steady cash flow, and its ability to buy back its own shares."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 1.353,
   "city": "Burbank",

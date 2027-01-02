@@ -95,6 +95,20 @@
  "news": [
   {
    "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/news/byd-ends-2026-brazils-fourth-163827655.html",
+   "source": "Reuters",
+   "summary": "SAO PAULO, Jan 1 (Reuters) - Chinese electric carmaker BYD on Friday said that it ended 2026 as \u200cBrazil's fourth-largest automaker by sales, nearly doubling its market \u200cshare to 8. The company, which operates a car plant in Cama\u00e7ari in the northeastern \u200bstate of Bahia, recorded 243,972 vehicle registrations in Brazil last year, more than double the previous year, when it held a 4.",
+   "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-gm-stock-looks-060730781.html",
+   "source": "Simply Wall St.",
+   "summary": "General Motors has put up a powerful three year run, and with the stock recently closing at US$90.31 the open question is whether that price still lines up with the cash the business can generate. Recent headlines around partnerships, defense work and capital returns only sharpen the focus on what GM's current cash flows really justify. Over the past 3 years, GM has delivered a return of 162.1%, which raises the stakes on whether that share price climb is fully supported by the cash the...",
+   "title": "General Motors (GM) Stock Looks Reasonable Following Its 162% Three Year Run"
+  },
+  {
+   "date": "2027-01-01",
    "link": "https://www.freep.com/story/money/cars/2026/12/31/trump-canada-auto-tariff-hike-draws-industry-democrat-criticism/93443121007/",
    "source": "Detroit Free Press",
    "summary": "On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong.",
@@ -120,90 +134,76 @@
    "source": "MT Newswires",
    "summary": "All three major US stock indexes were down in late-morning trading on the last day of the year, whil",
    "title": "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://247wallst.com/investing/2026/12/31/china-knows-how-to-sell-evs-the-us-doesnt/",
-   "source": "24/7 Wall St.",
-   "summary": "Washington just walled off the world's most affordable electric cars for 15 years, while Beijing is sweetening the deal for its own drivers. Who gets hurt when American buyers face sticker shock and Detroit scrambles to catch up?",
-   "title": "China Knows How To Sell EVs. The US Doesn\u2019t"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://beincrypto.com/3-us-auto-stocks-to-watch/?utm_source=yahoo&utm_medium=syndication",
-   "source": "BeInCrypto",
-   "summary": "3 US auto stocks to watch after Trump's 15-year Chinese car ban. Each gains a shielded home market but keeps China risk.",
-   "title": "3 US Auto Stocks to Watch After Trump's 15-Year Chinese Car Ban"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9e540cc9c2f5",
+  "digest": "04f16c11b507",
   "items": [
    {
     "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/news/byd-ends-2026-brazils-fourth-163827655.html",
+    "plain": "Chinese electric carmaker BYD doubled its market share in Brazil and became the fourth largest automaker there.",
+    "source": "Reuters",
+    "summary": "SAO PAULO, Jan 1 (Reuters) - Chinese electric carmaker BYD on Friday said that it ended 2026 as \u200cBrazil's fourth-largest automaker by sales, nearly doubling its market \u200cshare to 8. The company, which operates a car plant in Cama\u00e7ari in the northeastern \u200bstate of Bahia, recorded 243,972 vehicle registrations in Brazil last year, more than double the previous year, when it held a 4.",
+    "tag": "bad",
+    "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
+    "why": "Strong foreign competition in key global markets takes sales away from General Motors."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-gm-stock-looks-060730781.html",
+    "plain": "General Motors shares reached ninety dollars after a strong three year run backed by partnerships and cash generation.",
+    "source": "Simply Wall St.",
+    "summary": "General Motors has put up a powerful three year run, and with the stock recently closing at US$90.31 the open question is whether that price still lines up with the cash the business can generate. Recent headlines around partnerships, defense work and capital returns only sharpen the focus on what GM's current cash flows really justify. Over the past 3 years, GM has delivered a return of 162.1%, which raises the stakes on whether that share price climb is fully supported by the cash the...",
+    "tag": "neutral",
+    "title": "General Motors (GM) Stock Looks Reasonable Following Its 162% Three Year Run",
+    "why": "Stock market performance reflects past results without directly changing everyday car sales."
+   },
+   {
+    "date": "2027-01-01",
     "link": "https://www.freep.com/story/money/cars/2026/12/31/trump-canada-auto-tariff-hike-draws-industry-democrat-criticism/93443121007/",
-    "plain": "President Trump plans to raise taxes on cars and car parts coming from Canada.",
+    "plain": "President Trump plans to raise taxes on cars and car parts coming from Canada, drawing strong criticism.",
     "source": "Detroit Free Press",
     "summary": "On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong.",
     "tag": "bad",
     "title": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike",
-    "why": "Higher taxes on imported parts increase manufacturing costs for the company."
+    "why": "Higher taxes on imported parts can increase production costs for automakers like General Motors."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html",
-    "plain": "Consumer stocks went down late Thursday afternoon.",
+    "plain": "Consumer stocks dropped in late afternoon trading on the stock market.",
     "source": "MT Newswires",
     "summary": "Consumer stocks declined late Thursday afternoon with the State Street Consumer Staples Select Secto",
     "tag": "neutral",
     "title": "Sector Update: Consumer Stocks Lower in Late Afternoon Trading",
-    "why": "This is a general market trend, not a specific event for the company."
+    "why": "General market trading shifts do not directly impact factory production or car sales."
    },
    {
     "date": "2026-12-31",
     "link": "https://stocktwits.com/news-articles/markets/equity/ford-cut-its-recalls-in-2026-and-still-had-more-than-any-other-automaker/cN3bg8QRagj",
-    "plain": "General Motors had twenty nine official product recalls in the year 2026.",
+    "plain": "Government safety data shows General Motors filed twenty nine vehicle recalls in 2026, fewer than its rivals.",
     "source": "Stocktwits",
     "summary": "Data from NHTSA show Ford filed 101 recalls in 2026, compared to 53 by Stellantis and 29 by General Motors.",
-    "tag": "bad",
+    "tag": "good",
     "title": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker",
-    "why": "Recalls cost money to fix and can hurt the company reputation."
+    "why": "Fewer safety recalls mean lower repair costs and better vehicle reliability for customers."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/economy/policy/articles/top-midday-stories-trump-signs-162340324.html",
-    "plain": "The president signed a ban on Chinese vehicles and put a tax on copper imports.",
+    "plain": "The president signed a ban on certain vehicles from China and put a new tax on copper imports.",
     "source": "MT Newswires",
     "summary": "All three major US stock indexes were down in late-morning trading on the last day of the year, whil",
-    "tag": "neutral",
-    "title": "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers",
-    "why": "Stock market levels and unrelated company hacks were mentioned."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://247wallst.com/investing/2026/12/31/china-knows-how-to-sell-evs-the-us-doesnt/",
-    "plain": "Affordable electric cars from other countries are blocked for fifteen years while Detroit tries to catch up.",
-    "source": "24/7 Wall St.",
-    "summary": "Washington just walled off the world's most affordable electric cars for 15 years, while Beijing is sweetening the deal for its own drivers. Who gets hurt when American buyers face sticker shock and Detroit scrambles to catch up?",
     "tag": "mixed",
-    "title": "China Knows How To Sell EVs. The US Doesn\u2019t",
-    "why": "Blocking foreign cars reduces competition, but catching up to electric vehicle technology is hard."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://beincrypto.com/3-us-auto-stocks-to-watch/?utm_source=yahoo&utm_medium=syndication",
-    "plain": "US auto stocks are being watched after a fifteen year ban on Chinese cars.",
-    "source": "BeInCrypto",
-    "summary": "3 US auto stocks to watch after Trump's 15-year Chinese car ban. Each gains a shielded home market but keeps China risk.",
-    "tag": "good",
-    "title": "3 US Auto Stocks to Watch After Trump's 15-Year Chinese Car Ban",
-    "why": "The ban protects the home market from foreign car competition."
+    "title": "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers",
+    "why": "Import bans block foreign rivals, but higher metal taxes can raise raw material costs."
    }
   ],
-  "overview": "Recent news covers proposed tariffs on Canadian car parts, vehicle recalls, and bans on Chinese electric cars."
+  "overview": "General Motors faces rising competition abroad, potential tariff changes, and industry recalls while navigating shifting market conditions."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 1.415,
   "city": "Detroit",

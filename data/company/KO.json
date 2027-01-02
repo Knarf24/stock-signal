@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "link": "https://www.fool.com/investing/2027/01/01/if-i-were-entering-2027-in-my-60s-id-anchor-it-with-these-3-rock-solid-dividend-stocks/",
+   "source": "Motley Fool",
+   "summary": "Coca-Cola, PMI, and Chevron are easy stocks to hold through your golden years.",
+   "title": "If I Were Entering 2027 in My 60s, I\u2019d Anchor It With These 3 Rock-Solid Dividend Stocks."
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.trefis.com/stock/pep/articles/640918/leaving-pepsico-1-million-in-its-stock-is-now-814-000/2026-12-31",
+   "source": "Trefis",
+   "summary": "If you are about to leave PepsiCo after many years, you probably see its stock as the safe part of your money. The company has raised its dividend 10 times since 2017 without a cut. Yet the stock is almost a fifth below its February price, its highest close of the past year. Once you retire, a good company can still be the wrong place for money you will need soon.",
+   "title": "Leaving PepsiCo? Its Stock Fell Nearly 19% Since February"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://247wallst.com/investing/2027/01/01/sugar-water-beat-ai-again-as-coca-cola-is-now-worth-more-than-oracle/",
+   "source": "24/7 Wall St.",
+   "summary": "Oracle has the bigger revenue, the bigger profit, and a $638 billion backlog, yet the market is quietly siding with a soda maker. One number on the balance sheet explains why investors are choosing boring over booming.",
+   "title": "Sugar Water Beat AI Again as Coca-Cola Is Now Worth More Than Oracle"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://247wallst.com/investing/2027/01/01/i-talked-when-i-should-have-walked-warren-buffett-wrote-after-holding-coca-cola-through-its-last-run-like-this-the-stock-just-had-its-best-year-since-1996-and-greg-abels-berkshire-holds-the-s/",
+   "source": "24/7 Wall St.",
+   "summary": "Coca-Cola rose 33% in 2026, its best year since 1996. Warren Buffett held every share through the last run and later called it a mistake. Here is what happened to 1,000 shares, and what Greg Abel's Berkshire holds now.",
+   "title": "\u2018I Talked When I Should Have Walked,\u2019 Warren Buffett Wrote After Holding Coca-Cola Through Its Last Run Like This. The Stock Just Had Its Best Year Since 1996, and Greg Abel\u2019s Berkshire Holds the Same 400 Million Shares"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026",
    "source": "Kiplinger",
@@ -113,104 +141,76 @@
    "source": "TIKR",
    "summary": "Key TakeawaysClorox declared an unchanged $1. 25 quarterly dividend on Dec.",
    "title": "Better Dividend Stock: Clorox vs. Coca-Cola"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://247wallst.com/investing/2026/12/31/berkshire-is-beating-the-sp-500-by-23-points-since-september/",
-   "source": "24/7 Wall St.",
-   "summary": "Berkshire's late-year surge sits just shy of a record close, and one trading session could rewrite the record book. Behind the rally, a weak insurance quarter and a quiet buyback question could decide whether Abel's price is a bargain or a stretch.",
-   "title": "Berkshire Is Beating the S&P 500 by 23 Points Since September"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://247wallst.com/investing/2026/12/31/the-u-s-dollar-is-heading-for-its-biggest-annual-gain-in-over-a-decade-thats-a-big-problem-for-corporate-profits/",
-   "source": "24/7 Wall St.",
-   "summary": "A company can sell the same products at the same prices and still watch millions in profit vanish. The dollar's surge is quietly rewriting earnings math for corporate America, and Wall Street's rosy 2027 forecasts may not account for it.",
-   "title": "The U.S. Dollar Is Heading for Its Biggest Annual Gain in Over a Decade. That\u2019s a Big Problem for Corporate Profits."
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://247wallst.com/investing/2026/12/31/stagflation-fears-are-creeping-back-in-2027-5-unstoppable-dividend-kings-built-for-it/",
-   "source": "24/7 Wall St.",
-   "summary": "Inflation is already climbing while growth still holds up, and income investors have a narrow window to get ready. We screened for long-tenured dividend payers that can raise prices without losing customers, and one steelmaker carries a catch.",
-   "title": "Stagflation Fears Are Creeping Back in 2027: 5 Unstoppable Dividend Kings Built for It"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.fool.com/investing/2026/12/31/prices-are-pinching-shoppers-3-consumer-staples-stocks-to-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Dollar General, Kroger, and Coca-Cola are thriving despite high inflation.",
-   "title": "Prices Are Pinching Shoppers. Here Are 3 Consumer Staples Stocks to Buy for 2027."
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "a64f74f0b430",
+  "digest": "1ce0f19e2910",
   "items": [
+   {
+    "date": "2027-01-01",
+    "link": "https://www.fool.com/investing/2027/01/01/if-i-were-entering-2027-in-my-60s-id-anchor-it-with-these-3-rock-solid-dividend-stocks/",
+    "plain": "An article lists Coca-Cola as a solid choice for people in their sixties looking for steady payouts.",
+    "source": "Motley Fool",
+    "summary": "Coca-Cola, PMI, and Chevron are easy stocks to hold through your golden years.",
+    "tag": "neutral",
+    "title": "If I Were Entering 2027 in My 60s, I\u2019d Anchor It With These 3 Rock-Solid Dividend Stocks.",
+    "why": "It mentions steady payouts but gives no direct business news."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.trefis.com/stock/pep/articles/640918/leaving-pepsico-1-million-in-its-stock-is-now-814-000/2026-12-31",
+    "plain": "A report discusses PepsiCo's stock drop and rising payouts, comparing it to retirement planning.",
+    "source": "Trefis",
+    "summary": "If you are about to leave PepsiCo after many years, you probably see its stock as the safe part of your money. The company has raised its dividend 10 times since 2017 without a cut. Yet the stock is almost a fifth below its February price, its highest close of the past year. Once you retire, a good company can still be the wrong place for money you will need soon.",
+    "tag": "neutral",
+    "title": "Leaving PepsiCo? Its Stock Fell Nearly 19% Since February",
+    "why": "This article focuses on PepsiCo, not Coca-Cola's business operations."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://247wallst.com/investing/2027/01/01/sugar-water-beat-ai-again-as-coca-cola-is-now-worth-more-than-oracle/",
+    "plain": "Coca-Cola is now worth more in market value than Oracle, as investors choose soda over technology.",
+    "source": "24/7 Wall St.",
+    "summary": "Oracle has the bigger revenue, the bigger profit, and a $638 billion backlog, yet the market is quietly siding with a soda maker. One number on the balance sheet explains why investors are choosing boring over booming.",
+    "tag": "good",
+    "title": "Sugar Water Beat AI Again as Coca-Cola Is Now Worth More Than Oracle",
+    "why": "Higher market value shows strong overall investor confidence."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://247wallst.com/investing/2027/01/01/i-talked-when-i-should-have-walked-warren-buffett-wrote-after-holding-coca-cola-through-its-last-run-like-this-the-stock-just-had-its-best-year-since-1996-and-greg-abels-berkshire-holds-the-s/",
+    "plain": "Coca-Cola rose thirty-three percent in 2026, marking its best year since 1996, with Berkshire Hathaway holding four hundred million shares.",
+    "source": "24/7 Wall St.",
+    "summary": "Coca-Cola rose 33% in 2026, its best year since 1996. Warren Buffett held every share through the last run and later called it a mistake. Here is what happened to 1,000 shares, and what Greg Abel's Berkshire holds now.",
+    "tag": "good",
+    "title": "\u2018I Talked When I Should Have Walked,\u2019 Warren Buffett Wrote After Holding Coca-Cola Through Its Last Run Like This. The Stock Just Had Its Best Year Since 1996, and Greg Abel\u2019s Berkshire Holds the Same 400 Million Shares",
+    "why": "A strong stock price rise reflects high market demand."
+   },
    {
     "date": "2026-12-31",
     "link": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026",
-    "plain": "Stock market followers are changing which shares they hold for the new year.",
+    "plain": "An article mentions rebalancing portfolios for a specific stock-picking strategy called Dogs of the Dow.",
     "source": "Kiplinger",
     "summary": "It's time for followers of the Dogs of the Dow stock-picking strategy to rebalance their portfolios.",
     "tag": "neutral",
     "title": "What Are the Dogs of the Dow for 2027?",
-    "why": "This is a regular portfolio update, not a business change."
+    "why": "It only mentions a stock strategy without business details."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.tikr.com/blog/better-dividend-stock-clorox-vs-coca-cola?ref=yahoofinancedividend&tlnk=yf-261231-2wvx8694",
-    "plain": "Clorox announced it will keep its cash payout to shareholders at one dollar and twenty-five cents.",
+    "plain": "A financial website compares the dividend payouts of Clorox and Coca-Cola.",
     "source": "TIKR",
     "summary": "Key TakeawaysClorox declared an unchanged $1. 25 quarterly dividend on Dec.",
     "tag": "neutral",
     "title": "Better Dividend Stock: Clorox vs. Coca-Cola",
-    "why": "This news is about a different company, Clorox."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://247wallst.com/investing/2026/12/31/berkshire-is-beating-the-sp-500-by-23-points-since-september/",
-    "plain": "Warren Buffett's company Berkshire Hathaway is performing very well in the stock market.",
-    "source": "24/7 Wall St.",
-    "summary": "Berkshire's late-year surge sits just shy of a record close, and one trading session could rewrite the record book. Behind the rally, a weak insurance quarter and a quiet buyback question could decide whether Abel's price is a bargain or a stretch.",
-    "tag": "neutral",
-    "title": "Berkshire Is Beating the S&P 500 by 23 Points Since September",
-    "why": "This describes a major investor, not Coca-Cola's daily operations."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://247wallst.com/investing/2026/12/31/the-u-s-dollar-is-heading-for-its-biggest-annual-gain-in-over-a-decade-thats-a-big-problem-for-corporate-profits/",
-    "plain": "The United States dollar is gaining strength, which can reduce profits for companies that sell around the world.",
-    "source": "24/7 Wall St.",
-    "summary": "A company can sell the same products at the same prices and still watch millions in profit vanish. The dollar's surge is quietly rewriting earnings math for corporate America, and Wall Street's rosy 2027 forecasts may not account for it.",
-    "tag": "bad",
-    "title": "The U.S. Dollar Is Heading for Its Biggest Annual Gain in Over a Decade. That\u2019s a Big Problem for Corporate Profits.",
-    "why": "Stronger currency makes foreign sales worth less in dollars."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://247wallst.com/investing/2026/12/31/stagflation-fears-are-creeping-back-in-2027-5-unstoppable-dividend-kings-built-for-it/",
-    "plain": "Fears of rising prices and slow economic growth are leading people to look for reliable companies.",
-    "source": "24/7 Wall St.",
-    "summary": "Inflation is already climbing while growth still holds up, and income investors have a narrow window to get ready. We screened for long-tenured dividend payers that can raise prices without losing customers, and one steelmaker carries a catch.",
-    "tag": "good",
-    "title": "Stagflation Fears Are Creeping Back in 2027: 5 Unstoppable Dividend Kings Built for It",
-    "why": "Stable businesses can raise prices without losing customers."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.fool.com/investing/2026/12/31/prices-are-pinching-shoppers-3-consumer-staples-stocks-to-buy-for-2027/",
-    "plain": "Coca-Cola is doing well and growing even though shoppers are feeling pinched by high prices.",
-    "source": "Motley Fool",
-    "summary": "Dollar General, Kroger, and Coca-Cola are thriving despite high inflation.",
-    "tag": "good",
-    "title": "Prices Are Pinching Shoppers. Here Are 3 Consumer Staples Stocks to Buy for 2027.",
-    "why": "Strong customer demand helps the company keep selling products."
+    "why": "It compares payouts rather than direct business performance."
    }
   ],
-  "overview": "Recent news places Coca-Cola among steady companies that shoppers still buy from even when prices are high. However, broader financial trends like a stronger dollar and rising inflation create challenges for corporate profits."
+  "overview": "Recent news highlights Coca-Cola as a steady choice for payouts, notes a strong stock price year, and compares its market value to tech companies."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.262,
   "city": "Atlanta",

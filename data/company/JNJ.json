@@ -102,6 +102,13 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "link": "https://www.trefis.com/stock/mrk/articles/640914/too-much-merck-stock-half-of-2-million-fell-434-000/2026-12-31",
+   "source": "Trefis",
+   "summary": "Most people who hold a lot of Merck never planned to. You bought some years ago, or got shares at work, and they grew. Counting dividends, the stock gained about 33% over the past year, so it feels like it has earned its place. But if you will soon live on this money, a good stock can still be too big a share of it. The way to tell is to count its last bad fall in years of spending.",
+   "title": "Too Much Merck Can Cost 5 Years Of Spending"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://www.fool.com/investing/2026/12/31/my-top-3-dividend-stocks-to-buy-for-2027-and-hold-forever/",
    "source": "Motley Fool",
@@ -135,38 +142,41 @@
    "source": "Trefis",
    "summary": "Abbott makes Similac baby formula. Families are suing, saying its formula for premature babies caused a deadly bowel disease. The maker of Enfamil just agreed to pay up to $425 million to settle claims like these. If you own Abbott stock, it may have to settle too. Our high estimate is $2.4 billion, or $1.36 a share.",
    "title": "How Much Could Baby-Formula Lawsuits Cost Abbott?"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.thestreet.com/investing/stocks/jnj-johnson-johnson-moves-ahead-with-5-5-billion-talc-settlement-after-securing-broad-plaintiff-support",
-   "source": "TheStreet",
-   "summary": "The healthcare giant says nearly all plaintiffs have backed the deal, with an initial $3 billion payment expected in early 2027.",
-   "title": "J&J's costly baby powder battle reaches a major turning point"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "b4b46082c00f",
+  "digest": "33e4137c9b78",
   "items": [
+   {
+    "date": "2027-01-01",
+    "link": "https://www.trefis.com/stock/mrk/articles/640914/too-much-merck-stock-half-of-2-million-fell-434-000/2026-12-31",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Most people who hold a lot of Merck never planned to. You bought some years ago, or got shares at work, and they grew. Counting dividends, the stock gained about 33% over the past year, so it feels like it has earned its place. But if you will soon live on this money, a good stock can still be too big a share of it. The way to tell is to count its last bad fall in years of spending.",
+    "tag": "neutral",
+    "title": "Too Much Merck Can Cost 5 Years Of Spending",
+    "why": ""
+   },
    {
     "date": "2026-12-31",
     "link": "https://www.fool.com/investing/2026/12/31/my-top-3-dividend-stocks-to-buy-for-2027-and-hold-forever/",
-    "plain": "An investment writer named the company as a top choice for regular cash payments to shareholders.",
+    "plain": "",
     "source": "Motley Fool",
     "summary": "These Dividend Kings are built to reward patient investors for decades.",
     "tag": "neutral",
     "title": "My Top 3 Dividend Stocks to Buy for 2027 and Hold Forever",
-    "why": "It mentions steady cash payouts without changing business operations."
+    "why": ""
    },
    {
     "date": "2026-12-31",
     "link": "https://www.tikr.com/blog/jim-cramer-jj-has-a-aaa-balance-sheet-maybe-the-only-one-that-makes-a-5-5-billion-talc-bill-affordable?ref=yahoofinance&tlnk=yf-261231-j276j3f2",
-    "plain": "The company has enough money to pay at least 5.5 billion dollars to settle thousands of cancer lawsuits tied to its talc powder.",
+    "plain": "Johnson and Johnson will pay at least 5.5 billion dollars to settle about 70,000 cancer claims over talc products.",
     "source": "TIKR",
     "summary": "Key TakeawaysJohnson & Johnson will pay at least $5. 5 billion to settle about 70,000 ovarian cancer claims over its talc products, starting with $3 billion in early 2027.",
     "tag": "bad",
     "title": "Jim Cramer: J&J Has a \u201cAAA Balance Sheet, Maybe the Only One.\u201d That Makes a $5.5 Billion Talc Bill Affordable",
-    "why": "Paying billions of dollars reduces available company money."
+    "why": "It costs the company a huge amount of money to settle lawsuits."
    },
    {
     "date": "2026-12-31",
@@ -197,21 +207,11 @@
     "tag": "neutral",
     "title": "How Much Could Baby-Formula Lawsuits Cost Abbott?",
     "why": ""
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.thestreet.com/investing/stocks/jnj-johnson-johnson-moves-ahead-with-5-5-billion-talc-settlement-after-securing-broad-plaintiff-support",
-    "plain": "The company reached a turning point in its baby powder legal battle as most people suing backed a three billion dollar payment deal.",
-    "source": "TheStreet",
-    "summary": "The healthcare giant says nearly all plaintiffs have backed the deal, with an initial $3 billion payment expected in early 2027.",
-    "tag": "mixed",
-    "title": "J&J's costly baby powder battle reaches a major turning point",
-    "why": "It resolves a major legal cloud but costs billions."
    }
   ],
-  "overview": "Johnson and Johnson is facing a massive legal cost to settle lawsuits over its talc powder products, but financial experts note the company has enough money to handle it."
+  "overview": "Johnson and Johnson is facing a massive multi-billion dollar legal settlement to resolve lawsuits regarding its talc products."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.204,
   "city": "New Brunswick",

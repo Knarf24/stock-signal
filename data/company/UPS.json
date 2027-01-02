@@ -102,6 +102,20 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-ups-ups-poised-beat-161002886.html",
+   "source": "Zacks",
+   "summary": "UPS (UPS) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
+   "title": "Why UPS (UPS) is Poised to Beat Earnings Estimates Again"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-united-parcel-130004660.html",
+   "source": "Zacks",
+   "summary": "UPS (UPS) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+   "title": "Investors Heavily Search United Parcel Service, Inc. (UPS): Here is What You Need to Know"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://247wallst.com/investing/2026/12/31/ups-yields-nearly-6-and-its-dividend-eats-up-90-of-projected-adjusted-earnings/",
    "source": "24/7 Wall St.",
@@ -128,90 +142,76 @@
    "source": "Trefis",
    "summary": "When oil prices jump, it's natural to think United Parcel Service stock should suffer, because the company's costs climb with fuel. 2026 put that idea to a hard test. Oil, as tracked by the United States Oil Fund, rose nearly 90% in 2026. Over the same months UPS stock gained about 15%, well ahead of the S&P 500's rise of about 7%, though most of that gain came after oil peaked in October. UPS bills much of its fuel back to customers through a surcharge, so the oil headline isn't where the risk",
    "title": "UPS Stock's Bigger Risk Is Its Margin, Not Oil"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.tikr.com/blog/ups-or-kraft-heinz-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261231-gh4hgjq2",
-   "source": "TIKR",
-   "summary": "Key TakeawaysUPS yields 5. 7% and Kraft Heinz 6.",
-   "title": "UPS or Kraft Heinz: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-united-065600924.html",
-   "source": "Zacks",
-   "summary": "United Parcel Service, FedEx and GXO Logistics have been highlighted in this Industry Outlook article.",
-   "title": "Zacks Industry Outlook Highlights United Parcel Service, FedEx and GXO Logistics"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "df4d158cf33f",
+  "digest": "12f9f90fa694",
   "items": [
+   {
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-ups-ups-poised-beat-161002886.html",
+    "plain": "Analysts think UPS will report profits that are higher than expected.",
+    "source": "Zacks",
+    "summary": "UPS (UPS) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
+    "tag": "good",
+    "title": "Why UPS (UPS) is Poised to Beat Earnings Estimates Again",
+    "why": "Higher profit reports usually mean the business is doing well."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-united-parcel-130004660.html",
+    "plain": "Many people are searching online to learn more about UPS.",
+    "source": "Zacks",
+    "summary": "UPS (UPS) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+    "tag": "neutral",
+    "title": "Investors Heavily Search United Parcel Service, Inc. (UPS): Here is What You Need to Know",
+    "why": "Online searches show public interest without changing business operations."
+   },
    {
     "date": "2026-12-31",
     "link": "https://247wallst.com/investing/2026/12/31/ups-yields-nearly-6-and-its-dividend-eats-up-90-of-projected-adjusted-earnings/",
-    "plain": "UPS pays a high reward to shareholders, but it uses most of its profit and debt is rising.",
+    "plain": "UPS pays out a large share of its earnings as cash to investors, while its debt grows.",
     "source": "24/7 Wall St.",
     "summary": "UPS management insists the payout is safe, yet debt keeps climbing and the dividend hasn't budged in two years. Before you count on that check, see what the cash flow numbers and a 2027 cost change reveal.",
-    "tag": "bad",
+    "tag": "mixed",
     "title": "UPS Yields Nearly 6% and Its Dividend Eats Up 90% of Projected Adjusted Earnings",
-    "why": "High debt and large payouts threaten future cash stability."
+    "why": "Paying large rewards is good, but rising debt can hurt the business."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/does-united-parcel-ups-prove-200826669.html",
-    "plain": "UPS took legal action to recover over 160,000 parcels stranded after a partner company collapsed.",
+    "plain": "UPS took legal action to recover over 160,000 packages left stranded after a partner delivery company collapsed.",
     "source": "Simply Wall St.",
     "summary": "United Parcel Service (NYSE:UPS) has taken legal action to recover more than 160,000 parcels stranded after UniUni collapsed. The parcels were stuck within UniUni's Canadian delivery network, affecting e-commerce orders that UPS handed off for final mile delivery. UPS is seeking court approval to gain access to UniUni facilities and redirect undelivered shipments back into its own system. The push to reclaim parcels stranded by UniUni's failure is only one part of the UPS story investors are...",
     "tag": "bad",
     "title": "What Does United Parcel Service (UPS) Need To Prove After 160,000 Parcels Were Stranded?",
-    "why": "Delivery delays and stranded packages disrupt normal business operations."
+    "why": "Stranded customer packages and legal troubles disrupt normal delivery service."
    },
    {
     "date": "2026-12-31",
     "link": "https://247wallst.com/investing/2026/12/31/who-will-use-the-100000-robots-made-next-year/",
-    "plain": "Reports discuss how future humanoid robots and artificial intelligence could change jobs at companies like UPS.",
+    "plain": "Reports suggest future humanoid robots could take over jobs at delivery and manufacturing companies like UPS.",
     "source": "24/7 Wall St.",
     "summary": "Microsoft's AI chief says a wave of humanoid machines is coming, and the jobs at UPS, GM, and Amazon sit directly in its path. The unemployment math shows how fast the economy could crack, and Elon Musk's forecast makes it look tame.",
     "tag": "neutral",
     "title": "Who Will Use The 100,000 Robots Made Next Year?",
-    "why": "It discusses future technology trends without direct near-term impacts."
+    "why": "Future robot technology could change jobs, but no immediate business impact happened."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.trefis.com/stock/ups/articles/640689/ups-stock-s-bigger-risk-is-its-margin-not-oil/2026-12-31",
-    "plain": "Despite high oil prices raising fuel costs, UPS managed to grow its business performance over the year.",
+    "plain": "Even though oil prices rose sharply, UPS continued to grow while managing its delivery costs.",
     "source": "Trefis",
     "summary": "When oil prices jump, it's natural to think United Parcel Service stock should suffer, because the company's costs climb with fuel. 2026 put that idea to a hard test. Oil, as tracked by the United States Oil Fund, rose nearly 90% in 2026. Over the same months UPS stock gained about 15%, well ahead of the S&P 500's rise of about 7%, though most of that gain came after oil peaked in October. UPS bills much of its fuel back to customers through a surcharge, so the oil headline isn't where the risk",
     "tag": "good",
     "title": "UPS Stock's Bigger Risk Is Its Margin, Not Oil",
-    "why": "The company handled rising fuel costs well."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.tikr.com/blog/ups-or-kraft-heinz-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261231-gh4hgjq2",
-    "plain": "An article compares dividend payouts of UPS and another company over a ten-year outlook.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysUPS yields 5. 7% and Kraft Heinz 6.",
-    "tag": "neutral",
-    "title": "UPS or Kraft Heinz: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
-    "why": "It compares shareholder payouts without new company actions."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-united-065600924.html",
-    "plain": "UPS was highlighted in a general industry outlook report alongside other logistics companies.",
-    "source": "Zacks",
-    "summary": "United Parcel Service, FedEx and GXO Logistics have been highlighted in this Industry Outlook article.",
-    "tag": "neutral",
-    "title": "Zacks Industry Outlook Highlights United Parcel Service, FedEx and GXO Logistics",
-    "why": "It is a general industry mention with no direct business impact."
+    "why": "Managing costs well during high oil prices protects the company's profit margins."
    }
   ],
-  "overview": "Recent news covers UPS facing high dividend payouts, legal actions to recover stranded parcels from a partner collapse, and broader discussions on operating costs and industry outlooks."
+  "overview": "Recent news covers UPS facing questions about its dividend payout, taking legal action to recover stranded packages, and discussing potential future robot use."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.917,
   "city": "Atlanta",

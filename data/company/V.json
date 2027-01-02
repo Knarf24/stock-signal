@@ -103,6 +103,13 @@
  "news": [
   {
    "date": "2027-01-01",
+   "link": "https://www.fool.com/investing/2027/01/01/visa-stock-has-soared-27-this-year-is-there-more-room-to-run-in-2027/",
+   "source": "Motley Fool",
+   "summary": "The next leg up depends on profit growth rather than a pricier valuation.",
+   "title": "Visa Stock Has Soared 27% This Year. Is There More Room to Run in 2027?"
+  },
+  {
+   "date": "2027-01-01",
    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-renews-exclusive-card-020908876.html",
    "source": "Simply Wall St.",
    "summary": "Visa (NYSE: V) renewed its exclusive multi-year co-branded card partnership with PriceSmart across nine Latin America and Caribbean markets. The agreement keeps Visa as the sole network on PriceSmart co-branded cards for members in the covered countries. Both companies plan to use the renewal to push digital payments, data-led marketing and stronger loyalty benefits for PriceSmart members. The renewed exclusive Visa and PriceSmart co-branded card deal across nine countries is worth weighing...",
@@ -135,83 +142,76 @@
    "source": "Stocktwits",
    "summary": "The U.S. enters 2027 with sturdy GDP growth and a strong labor market, but renewed inflation, looming Federal Reserve hikes, trade deficits, and a depressed housing market threaten momentum.",
    "title": "How The US Economy Looks Heading Into 2027: AI Boom Aids Markets, While Rate Jitters And War Risks Persist"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/markets/currencies/articles/may-qualify-claim-part-visa-145523737.html",
-   "source": "Fortune",
-   "summary": "Visa and Mastercard have agreed to settle claims over fees at independent ATMs, like those in gas stations and bars. No receipts are needed to file by Feb. 10.",
-   "title": "\u2018You may qualify\u2019: Who can claim part of Visa and Mastercard\u2019s $167.5 million ATM fee settlement"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "8c9aaa493db8",
+  "digest": "1819e2fb57b3",
   "items": [
    {
     "date": "2027-01-01",
+    "link": "https://www.fool.com/investing/2027/01/01/visa-stock-has-soared-27-this-year-is-there-more-room-to-run-in-2027/",
+    "plain": "Visa stock went up 27 percent this year, and future growth will rely on increasing company profits.",
+    "source": "Motley Fool",
+    "summary": "The next leg up depends on profit growth rather than a pricier valuation.",
+    "tag": "neutral",
+    "title": "Visa Stock Has Soared 27% This Year. Is There More Room to Run in 2027?",
+    "why": "Stock price movements do not directly change everyday business operations."
+   },
+   {
+    "date": "2027-01-01",
     "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-renews-exclusive-card-020908876.html",
-    "plain": "Visa renewed its deal with PriceSmart to be the only card network used in nine countries.",
+    "plain": "Visa renewed a deal to remain the exclusive card network for PriceSmart stores across nine countries.",
     "source": "Simply Wall St.",
     "summary": "Visa (NYSE: V) renewed its exclusive multi-year co-branded card partnership with PriceSmart across nine Latin America and Caribbean markets. The agreement keeps Visa as the sole network on PriceSmart co-branded cards for members in the covered countries. Both companies plan to use the renewal to push digital payments, data-led marketing and stronger loyalty benefits for PriceSmart members. The renewed exclusive Visa and PriceSmart co-branded card deal across nine countries is worth weighing...",
     "tag": "good",
     "title": "Visa (V) Renews Exclusive Card Partnership Across Nine Countries",
-    "why": "It secures steady business and more card use."
+    "why": "Secures steady transaction volume and keeps competitors out of these stores."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-declines-more-market-214505101.html",
-    "plain": "Visa stock went down by less than two percent on the latest trading day.",
+    "plain": "Visa stock price dropped by nearly two percent on the latest trading day.",
     "source": "Zacks",
     "summary": "The latest trading day saw Visa (V) settling at $434.92, representing a -1.85% change from its previous close.",
     "tag": "neutral",
     "title": "Visa (V) Declines More Than Market: Some Information for Investors",
-    "why": "Stock price changes do not change daily business operations."
+    "why": "Daily stock price changes do not affect the core business."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-wins-even-don-200700968.html",
-    "plain": "Visa can still earn fees by checking bank transfers for fraud even when people do not use a Visa card.",
+    "plain": "Visa can still earn fees by screening bank transfers for fraud even when customers do not use Visa cards.",
     "source": "TipRanks",
     "summary": "I believe Visa (V) can win even when you don\u2019t pay with Visa. How attractive that proposition is to me as an investor, however, depends on whether the company had any revenue to lose in the first place. When a consumer opts for a bank transfer over a Visa card, the payments giant could still earn a fee for screening the transfer for fraud through tools like Visa A2A Protect, strengthened by its December 2024 acquisition of artificial intelligence (AI) fraud-prevention firm Featurespace and its D",
     "tag": "good",
     "title": "Visa (V) Wins Even When You Don\u2019t Pay with Visa",
-    "why": "It brings in money from non-card transactions."
+    "why": "Creates an extra stream of income outside of traditional card payments."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-unveils-stablecoin-platform-170126381.html",
-    "plain": "Visa launched a new digital platform for international payments using stablecoins.",
+    "plain": "Visa launched a stablecoin platform to handle cross-border payments.",
     "source": "Insider Monkey",
     "summary": "GreensKeeper Asset Management\u2019s Q3 2026 scorecard reports that the Value Fund declined 0.9% in Q3, bringing the year-to-date return to 1.0%. A copy of the letter can be downloaded here. Despite stable headline equity indices, the broader market shows significant strain as bond yields rise due to persistent inflation and increased debt issuance. The letter [\u2026]",
     "tag": "good",
     "title": "Visa (V) Unveils Stablecoin Platform to Co-Opt Emerging Cross-Border Payment Rails",
-    "why": "It helps Visa capture new types of digital payments."
+    "why": "Expands Visa into new digital payment methods."
    },
    {
     "date": "2026-12-31",
     "link": "https://stocktwits.com/news-articles/markets/equity/how-the-us-economy-looks-heading-into-2027-ai-boom-aids-markets-while-rate-jitters-and-war-risks-persist/cN3bfZURagg",
-    "plain": "The U.S. economy enters the new year with strong growth, but faces inflation and high interest rates.",
+    "plain": "The U.S. economy enters 2027 with steady job and economic growth, though inflation and high interest rates remain concerns.",
     "source": "Stocktwits",
     "summary": "The U.S. enters 2027 with sturdy GDP growth and a strong labor market, but renewed inflation, looming Federal Reserve hikes, trade deficits, and a depressed housing market threaten momentum.",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "How The US Economy Looks Heading Into 2027: AI Boom Aids Markets, While Rate Jitters And War Risks Persist",
-    "why": "General economic conditions affect all companies."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/markets/currencies/articles/may-qualify-claim-part-visa-145523737.html",
-    "plain": "Visa and Mastercard agreed to pay a settlement over ATM fees.",
-    "source": "Fortune",
-    "summary": "Visa and Mastercard have agreed to settle claims over fees at independent ATMs, like those in gas stations and bars. No receipts are needed to file by Feb. 10.",
-    "tag": "bad",
-    "title": "\u2018You may qualify\u2019: Who can claim part of Visa and Mastercard\u2019s $167.5 million ATM fee settlement",
-    "why": "Paying settlements costs the company money."
+    "why": "Economic growth helps spending, but inflation and rates can create headwinds."
    }
   ],
-  "overview": "Visa renewed a major card partnership, launched tools to make money on bank transfers, and introduced a new digital currency platform."
+  "overview": "Visa recently renewed a major partnership in Latin America and introduced new fraud screening and stablecoin tools to capture different types of payments."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.768,
   "city": "San Francisco",

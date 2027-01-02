@@ -102,6 +102,13 @@
  "news": [
   {
    "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nio-nyse-nio-stock-gets-070511874.html",
+   "source": "Simply Wall St.",
+   "summary": "NIO is back in focus as analysts trim model fair value from US$4.80 to US$4.65 per share, feeding into a fresh round of price target resets. Recent research shows a split view, with some firms lowering targets but keeping Buy ratings, and others turning more cautious as they weigh volume growth against margin pressure and capital needs. In the sections ahead, you will see how this evolving narrative fits together and what to watch as new research comes out. Stay updated as the Fair Value for...",
+   "title": "NIO (NYSE:NIO) Stock Gets Fair Value Trim As Analysts Reassess Margins And Growth"
+  },
+  {
+   "date": "2027-01-01",
    "link": "https://247wallst.com/investing/2026/12/31/goldman-sachs-stock-plunged-about-62-in-2-months-warren-buffetts-5-billion-deal-kept-paying-berkshire-500-million-a-year/",
    "source": "24/7 Wall St.",
    "summary": "Buffett bought into Goldman just before its stock collapsed, yet he still walked away with billions. The secret was buried in the fine print, and it let him collect a check every second while the share price sank.",
@@ -134,83 +141,76 @@
    "source": "24/7 Wall St.",
    "summary": "The Dow missed a round-number milestone by a sliver, and neither company that sank it had any news. The culprit is a quirk in how the index counts, and it might change how you read your own losses.",
    "title": "Blame Goldman and Caterpillar for the Dow Losing 50,000"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.fool.com/investing/2026/12/31/detroit-s-dinosaurs-are-learning-new-tricks-about-time/",
-   "source": "Motley Fool",
-   "summary": "Don't look now, but analysts expect auto industry profits to rise faster than vehicle sales growth.",
-   "title": "Detroit's Dinosaurs Are Learning New Tricks -- About Time!"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "0020eb1f2629",
+  "digest": "9668f076644a",
   "items": [
    {
     "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nio-nyse-nio-stock-gets-070511874.html",
+    "plain": "",
+    "source": "Simply Wall St.",
+    "summary": "NIO is back in focus as analysts trim model fair value from US$4.80 to US$4.65 per share, feeding into a fresh round of price target resets. Recent research shows a split view, with some firms lowering targets but keeping Buy ratings, and others turning more cautious as they weigh volume growth against margin pressure and capital needs. In the sections ahead, you will see how this evolving narrative fits together and what to watch as new research comes out. Stay updated as the Fair Value for...",
+    "tag": "good",
+    "title": "NIO (NYSE:NIO) Stock Gets Fair Value Trim As Analysts Reassess Margins And Growth",
+    "why": ""
+   },
+   {
+    "date": "2027-01-01",
     "link": "https://247wallst.com/investing/2026/12/31/goldman-sachs-stock-plunged-about-62-in-2-months-warren-buffetts-5-billion-deal-kept-paying-berkshire-500-million-a-year/",
-    "plain": "Warren Buffett made a multi-billion dollar deal with Goldman Sachs years ago that paid him steady yearly money even when the stock dropped.",
+    "plain": "Warren Buffett made a multibillion dollar deal with Goldman Sachs long ago that paid him massive yearly checks even when stock prices fell.",
     "source": "24/7 Wall St.",
     "summary": "Buffett bought into Goldman just before its stock collapsed, yet he still walked away with billions. The secret was buried in the fine print, and it let him collect a check every second while the share price sank.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett\u2019s $5 Billion Deal Kept Paying Berkshire $500 Million a Year",
-    "why": "It discusses historical financing deals from the past."
+    "why": "It shows the firm historically secured strong funding and high returns for backers."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026",
-    "plain": "Investors using a stock-picking strategy called the Dogs of the Dow are rebalancing their investments for the new year.",
+    "plain": "",
     "source": "Kiplinger",
     "summary": "It's time for followers of the Dogs of the Dow stock-picking strategy to rebalance their portfolios.",
     "tag": "neutral",
     "title": "What Are the Dogs of the Dow for 2027?",
-    "why": "It is a general strategy guide for stock buyers."
+    "why": ""
    },
    {
     "date": "2026-12-31",
     "link": "https://stocktwits.com/news-articles/markets/equity/hood-stock-headed-for-its-first-annual-decline-in-4-years/cN3bJdGRaga",
-    "plain": "A Goldman Sachs analyst lowered a fourth-quarter earnings outlook for Robinhood by four percent due to low cryptocurrency trading volume.",
+    "plain": "Goldman Sachs lowered its earnings outlook for Robinhood by four percent because crypto trading volumes were lower than expected.",
     "source": "Stocktwits",
     "summary": "Goldman Sachs analyst James Yaro maintained a \u2018Buy\u2019 rating and $97 price target on Robinhood, a 34% upside from Wednesday\u2019s closing price.",
     "tag": "neutral",
     "title": "HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On Lower-Than-Expected Crypto Volumes",
-    "why": "It analyzes another company's business outlook."
+    "why": "This reflects another company's trading activity rather than Goldman's own core operations."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/usbs-expansion-capital-markets-drive-135600684.html",
-    "plain": "U.S. Bancorp is expanding its capital markets business to try and grow its fee income in the upcoming year.",
+    "plain": "",
     "source": "Zacks",
     "summary": "U.S. Bancorp is expanding its capital markets franchise through the BTIG acquisition and broader product offerings. Can these efforts drive fee income in 2027?",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Can USB's Expansion in Capital Markets Drive Fee Income Growth in 2027?",
-    "why": "It focuses entirely on the business plans of another bank."
+    "why": ""
    },
    {
     "date": "2026-12-31",
     "link": "https://247wallst.com/investing/2026/12/31/blame-goldman-and-caterpillar-for-the-dow-losing-50000/",
-    "plain": "Goldman Sachs and Caterpillar were blamed for the Dow Jones stock index missing a major milestone due to how the index is calculated.",
+    "plain": "The Dow stock index missed a big milestone partly due to a quirk in how Goldman Sachs and another company are counted.",
     "source": "24/7 Wall St.",
     "summary": "The Dow missed a round-number milestone by a sliver, and neither company that sank it had any news. The culprit is a quirk in how the index counts, and it might change how you read your own losses.",
     "tag": "neutral",
     "title": "Blame Goldman and Caterpillar for the Dow Losing 50,000",
-    "why": "It explains a math quirk in stock index tracking."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.fool.com/investing/2026/12/31/detroit-s-dinosaurs-are-learning-new-tricks-about-time/",
-    "plain": "Analysts expect automobile industry profits to rise faster than the growth of actual vehicle sales.",
-    "source": "Motley Fool",
-    "summary": "Don't look now, but analysts expect auto industry profits to rise faster than vehicle sales growth.",
-    "tag": "neutral",
-    "title": "Detroit's Dinosaurs Are Learning New Tricks -- About Time!",
-    "why": "It is about the general auto industry, not Goldman Sachs."
+    "why": "It is just a mathematical index quirk rather than a business event."
    }
   ],
-  "overview": "Recent news covers past investments by Warren Buffett in Goldman Sachs, predictions on stock strategies, analysis of other companies, and index tracking quirks."
+  "overview": "Recent news discusses Goldman Sachs in relation to a past investment deal by Warren Buffett, an earnings outlook cut for another company, and its role in a stock index milestone."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 1.285,
   "city": "New York",

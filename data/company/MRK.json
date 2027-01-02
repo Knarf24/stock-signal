@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "link": "https://www.trefis.com/stock/abbv/articles/640760/how-much-should-one-number-worry-abbvie-stock-holders/2026-12-31",
+   "source": "Trefis",
+   "summary": "If you own AbbVie, a large part of your investment rests on one medicine. Skyrizi, AbbVie's treatment for psoriasis and inflammatory bowel disease, brought in nearly $5.8 billion of AbbVie's $17.4 billion in sales in the September quarter, more than any other drug the company sells. AbbVie has watched a best-seller fade before, so the question for holders is whether that reliance is growing.",
+   "title": "How Much Skyrizi Concentration Risk Is Priced Into ABBV Stock?"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.trefis.com/stock/mrk/articles/640914/too-much-merck-stock-half-of-2-million-fell-434-000/2026-12-31",
+   "source": "Trefis",
+   "summary": "Most people who hold a lot of Merck never planned to. You bought some years ago, or got shares at work, and they grew. Counting dividends, the stock gained about 33% over the past year, so it feels like it has earned its place. But if you will soon live on this money, a good stock can still be too big a share of it. The way to tell is to count its last bad fall in years of spending.",
+   "title": "Too Much Merck Can Cost 5 Years Of Spending"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.tikr.com/blog/moderna-soared-765-in-2026-its-ceo-thinks-it-will-work-in-more-cancers-than-melanoma-too-late-to-buy?ref=yahoofinance&tlnk=yf-270101-64p65r82",
+   "source": "TIKR",
+   "summary": "Key TakeawaysModerna stock soared 765% in 2026, mostly because the personalized melanoma vaccine it shares with Merck won a Phase 3 trial. A raised revenue outlook, a bladder cancer trial win, FDA priority review and a $1.",
+   "title": "Moderna Soared 765% in 2026. Its CEO Thinks It Will \u201cWork in More Cancers Than Melanoma.\u201d Too Late to Buy?"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://247wallst.com/investing/2027/01/01/eli-lilly-dropped-by-5-over-a-month-this-analyst-says-33-gains-are-coming-despite-broader-patient-and-payer-access/",
+   "source": "24/7 Wall St.",
+   "summary": "Eli Lilly is selling far more doses, yet every dose earns noticeably less. With the stock stalled near a hefty earnings multiple, one question decides whether volume can keep outrunning price erosion, and Wall Street is split on the answer.",
+   "title": "Eli Lilly Dropped by 5% Over a Month: This Analyst Says 33% Gains Are Coming Despite Broader Patient and Payer Access"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026",
    "source": "Kiplinger",
@@ -113,40 +141,52 @@
    "source": "24/7 Wall St.",
    "summary": "One drugmaker's payout ratio tops 300%, another's earnings are underwater, and a third trades above analyst targets. Yet all three keep raising dividends while they pay billions for their next growth wave. What does their cash flow reveal?",
    "title": "These 3 Drugmakers Keep Raising Their Dividends and One Has Done It for 15 Straight Years"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.trefis.com/stock/lly/articles/640793/is-now-the-right-time-for-eli-lilly-stock/2026-12-31",
-   "source": "Trefis",
-   "summary": "Eli Lilly stock has gained about 16% in three months while the S&P 500 slipped, and on Wednesday it closed about 7% below its highest close of the past year. Today's price asks you to believe that Lilly can keep selling more of its diabetes and weight-loss medicines faster than their prices fall. So if you want to own Lilly, have you already missed the better price.",
-   "title": "Is Now The Right Time For Eli Lilly Stock?"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.tikr.com/blog/ken-fisher-and-7-other-big-funds-bought-gilead-sciences-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261231-vh8849mm",
-   "source": "TIKR",
-   "summary": "Key TakeawaysEight big funds bought Gilead Sciences in the third quarter, led by a $4. 5 billion fund and Ken Fisher\u2019s Fisher Investments, while five sold out.",
-   "title": "Ken Fisher and 7 Other Big Funds Bought Gilead Sciences Last Quarter, While 5 Sold. Who\u2019s Right?"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/healthcare/articles/mercks-drugs-offer-growth-cushion-122200627.html",
-   "source": "Zacks",
-   "summary": "MRK is building its next wave of growth as newer drugs, acquisitions and pipeline progress take center stage ahead of Keytruda's LOE.",
-   "title": "Can Merck's New Drugs Offer a Growth Cushion Ahead of Keytruda LOE?"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.tikr.com/blog/pfizer-is-up-5-in-2026-and-abbvie-27-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-grq6p9mp",
-   "source": "TIKR",
-   "summary": "Key TakeawaysPfizer stock is up 5% in 2026 and AbbVie is up 27%, which leaves AbbVie by far the pricier stock on forward earnings. Analysts expect AbbVie\u2019s revenue to grow to $79.",
-   "title": "Pfizer Is Up 5% in 2026 and AbbVie 27%: Which Is the Better Buy?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9113e940bac5",
+  "digest": "f1c43ec3e2a7",
   "items": [
+   {
+    "date": "2027-01-01",
+    "link": "https://www.trefis.com/stock/abbv/articles/640760/how-much-should-one-number-worry-abbvie-stock-holders/2026-12-31",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "If you own AbbVie, a large part of your investment rests on one medicine. Skyrizi, AbbVie's treatment for psoriasis and inflammatory bowel disease, brought in nearly $5.8 billion of AbbVie's $17.4 billion in sales in the September quarter, more than any other drug the company sells. AbbVie has watched a best-seller fade before, so the question for holders is whether that reliance is growing.",
+    "tag": "neutral",
+    "title": "How Much Skyrizi Concentration Risk Is Priced Into ABBV Stock?",
+    "why": ""
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.trefis.com/stock/mrk/articles/640914/too-much-merck-stock-half-of-2-million-fell-434-000/2026-12-31",
+    "plain": "",
+    "source": "Trefis",
+    "summary": "Most people who hold a lot of Merck never planned to. You bought some years ago, or got shares at work, and they grew. Counting dividends, the stock gained about 33% over the past year, so it feels like it has earned its place. But if you will soon live on this money, a good stock can still be too big a share of it. The way to tell is to count its last bad fall in years of spending.",
+    "tag": "neutral",
+    "title": "Too Much Merck Can Cost 5 Years Of Spending",
+    "why": ""
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.tikr.com/blog/moderna-soared-765-in-2026-its-ceo-thinks-it-will-work-in-more-cancers-than-melanoma-too-late-to-buy?ref=yahoofinance&tlnk=yf-270101-64p65r82",
+    "plain": "The skin cancer vaccine made by Moderna and Merck won a major late-stage trial.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysModerna stock soared 765% in 2026, mostly because the personalized melanoma vaccine it shares with Merck won a Phase 3 trial. A raised revenue outlook, a bladder cancer trial win, FDA priority review and a $1.",
+    "tag": "good",
+    "title": "Moderna Soared 765% in 2026. Its CEO Thinks It Will \u201cWork in More Cancers Than Melanoma.\u201d Too Late to Buy?",
+    "why": "Successful trials lead to new products and higher sales for the business."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://247wallst.com/investing/2027/01/01/eli-lilly-dropped-by-5-over-a-month-this-analyst-says-33-gains-are-coming-despite-broader-patient-and-payer-access/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Eli Lilly is selling far more doses, yet every dose earns noticeably less. With the stock stalled near a hefty earnings multiple, one question decides whether volume can keep outrunning price erosion, and Wall Street is split on the answer.",
+    "tag": "good",
+    "title": "Eli Lilly Dropped by 5% Over a Month: This Analyst Says 33% Gains Are Coming Despite Broader Patient and Payer Access",
+    "why": ""
+   },
    {
     "date": "2026-12-31",
     "link": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026",
@@ -166,51 +206,11 @@
     "tag": "neutral",
     "title": "These 3 Drugmakers Keep Raising Their Dividends and One Has Done It for 15 Straight Years",
     "why": ""
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.trefis.com/stock/lly/articles/640793/is-now-the-right-time-for-eli-lilly-stock/2026-12-31",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "Eli Lilly stock has gained about 16% in three months while the S&P 500 slipped, and on Wednesday it closed about 7% below its highest close of the past year. Today's price asks you to believe that Lilly can keep selling more of its diabetes and weight-loss medicines faster than their prices fall. So if you want to own Lilly, have you already missed the better price.",
-    "tag": "neutral",
-    "title": "Is Now The Right Time For Eli Lilly Stock?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.tikr.com/blog/ken-fisher-and-7-other-big-funds-bought-gilead-sciences-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261231-vh8849mm",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysEight big funds bought Gilead Sciences in the third quarter, led by a $4. 5 billion fund and Ken Fisher\u2019s Fisher Investments, while five sold out.",
-    "tag": "neutral",
-    "title": "Ken Fisher and 7 Other Big Funds Bought Gilead Sciences Last Quarter, While 5 Sold. Who\u2019s Right?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/healthcare/articles/mercks-drugs-offer-growth-cushion-122200627.html",
-    "plain": "Merck is building new growth using newer medicines, company purchases, and drug development as its major drug Keytruda prepares to lose patent protection.",
-    "source": "Zacks",
-    "summary": "MRK is building its next wave of growth as newer drugs, acquisitions and pipeline progress take center stage ahead of Keytruda's LOE.",
-    "tag": "good",
-    "title": "Can Merck's New Drugs Offer a Growth Cushion Ahead of Keytruda LOE?",
-    "why": "New drugs and purchases help replace money lost from older expiring patents."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.tikr.com/blog/pfizer-is-up-5-in-2026-and-abbvie-27-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-grq6p9mp",
-    "plain": "",
-    "source": "TIKR",
-    "summary": "Key TakeawaysPfizer stock is up 5% in 2026 and AbbVie is up 27%, which leaves AbbVie by far the pricier stock on forward earnings. Analysts expect AbbVie\u2019s revenue to grow to $79.",
-    "tag": "neutral",
-    "title": "Pfizer Is Up 5% in 2026 and AbbVie 27%: Which Is the Better Buy?",
-    "why": ""
    }
   ],
-  "overview": "Merck is working on new medicines and company purchases to keep growing as its top cancer drug prepares to lose patent protection."
+  "overview": "Recent news about Merck focuses on its partnership with Moderna for a successful cancer vaccine and discusses how Merck stock fits into personal investment portfolios."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.14,
   "city": "Rahway",

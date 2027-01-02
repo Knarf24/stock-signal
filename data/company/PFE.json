@@ -101,6 +101,27 @@
  },
  "news": [
   {
+   "date": "2027-01-02",
+   "link": "https://www.fool.com/investing/2027/01/01/want-to-make-usd10-000-in-passive-income-in-2027-here-s-how-much-to-invest-in-these-4-ultra-high-yield-stocks/",
+   "source": "Motley Fool",
+   "summary": "If you are looking to supplement Social Security with big dividends, these four stocks have yields of up to 7.4%.",
+   "title": "Want to Make $10,000 in Passive Income in 2027? Here's How Much to Invest in These 4 Ultra-High-Yield Stocks."
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.trefis.com/stock/pfe/articles/640924/is-pfizer-stock-still-worth-holding/2026-12-31",
+   "source": "Trefis",
+   "summary": "If you have owned Pfizer stock for years, you probably see a big, steady drugmaker. It pays a generous dividend, the cash a company hands its shareholders every quarter. That loyalty has been costly. Counting dividends, $100,000 put into Pfizer five years ago is worth about $60,000 today. We think Pfizer can be a decent company and still be the wrong home for money you will need soon.",
+   "title": "Is Pfizer Stock Still Worth Holding?"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.tikr.com/blog/a-70-year-old-with-750000-in-broadstone-net-lease-pfizer-and-international-paper-collects-3926-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-270101-wj44g7x7",
+   "source": "TIKR",
+   "summary": "Key TakeawaysA hypothetical $750,000 portfolio split evenly across Broadstone Net Lease, Pfizer and International Paper pays about $49,100 a year in dividends at today\u2019s prices, or about $4,090 a month. Broadstone\u2019s dividend is well covered, taking 78% of AFFO in fiscal 2025, and it got a small raise in October.",
+   "title": "A 70-Year-Old With $750,000 in Broadstone Net Lease, Pfizer and International Paper Collects $4,093 a Month in Dividends. How Safe Is Each Check?"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://www.trefis.com/stock/lly/articles/640793/is-now-the-right-time-for-eli-lilly-stock/2026-12-31",
    "source": "Trefis",
@@ -120,97 +141,76 @@
    "source": "TIKR",
    "summary": "Key TakeawaysPfizer stock is up 5% in 2026 and AbbVie is up 27%, which leaves AbbVie by far the pricier stock on forward earnings. Analysts expect AbbVie\u2019s revenue to grow to $79.",
    "title": "Pfizer Is Up 5% in 2026 and AbbVie 27%: Which Is the Better Buy?"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/healthcare/articles/3-dividend-pharma-stocks-2027-155400656.html",
-   "source": "Zacks",
-   "summary": "AbbVie, J&J and Pfizer pair dividend income with pipeline potential, while patent cliffs test payout durability.",
-   "title": "3 Dividend Pharma Stocks for 2027 With Income and Pipeline Potential"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://247wallst.com/personal-finance/2026/12/30/how-to-build-4000-a-month-in-dividend-income-without-selling-a-single-share-2/",
-   "source": "24/7 Wall St.",
-   "summary": "A $4,000 monthly paycheck from six well-known dividend payers sounds simple until one of them stalls. Find out which holding threatens the whole plan, and the two-path strategy that keeps you from ever having to sell.",
-   "title": "How to Build $4,000 a Month in Dividend Income Without Selling a Single Share"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://247wallst.com/investing/2026/12/30/how-a-roth-ira-could-save-retirees-4110-a-year-in-taxes-on-pfizer-and-att-dividends/",
-   "source": "24/7 Wall St.",
-   "summary": "Pfizer and AT&T look like simple income stocks, but the IRS quietly takes a cut of every payout in a taxable account. Which bracket loses the most, and which two other holdings make the bill far worse?",
-   "title": "How a Roth IRA Could Save Retirees $4,110 a Year in Taxes on Pfizer and AT&T Dividends"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "2861e40b9f40",
+  "digest": "158266a06b83",
   "items": [
+   {
+    "date": "2027-01-02",
+    "link": "https://www.fool.com/investing/2027/01/01/want-to-make-usd10-000-in-passive-income-in-2027-here-s-how-much-to-invest-in-these-4-ultra-high-yield-stocks/",
+    "plain": "Writers suggest Pfizer as a high dividend stock to help people supplement Social Security income.",
+    "source": "Motley Fool",
+    "summary": "If you are looking to supplement Social Security with big dividends, these four stocks have yields of up to 7.4%.",
+    "tag": "neutral",
+    "title": "Want to Make $10,000 in Passive Income in 2027? Here's How Much to Invest in These 4 Ultra-High-Yield Stocks.",
+    "why": "It shares general opinion without changing the company's business operations."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.trefis.com/stock/pfe/articles/640924/is-pfizer-stock-still-worth-holding/2026-12-31",
+    "plain": "An article notes that money put into Pfizer five years ago has decreased in value overall.",
+    "source": "Trefis",
+    "summary": "If you have owned Pfizer stock for years, you probably see a big, steady drugmaker. It pays a generous dividend, the cash a company hands its shareholders every quarter. That loyalty has been costly. Counting dividends, $100,000 put into Pfizer five years ago is worth about $60,000 today. We think Pfizer can be a decent company and still be the wrong home for money you will need soon.",
+    "tag": "neutral",
+    "title": "Is Pfizer Stock Still Worth Holding?",
+    "why": "Past stock performance does not change how the business runs."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.tikr.com/blog/a-70-year-old-with-750000-in-broadstone-net-lease-pfizer-and-international-paper-collects-3926-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-270101-wj44g7x7",
+    "plain": "A hypothetical portfolio including Pfizer pays out regular cash dividends to shareholders.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysA hypothetical $750,000 portfolio split evenly across Broadstone Net Lease, Pfizer and International Paper pays about $49,100 a year in dividends at today\u2019s prices, or about $4,090 a month. Broadstone\u2019s dividend is well covered, taking 78% of AFFO in fiscal 2025, and it got a small raise in October.",
+    "tag": "neutral",
+    "title": "A 70-Year-Old With $750,000 in Broadstone Net Lease, Pfizer and International Paper Collects $4,093 a Month in Dividends. How Safe Is Each Check?",
+    "why": "Dividends are standard shareholder payments and do not alter business operations."
+   },
    {
     "date": "2026-12-31",
     "link": "https://www.trefis.com/stock/lly/articles/640793/is-now-the-right-time-for-eli-lilly-stock/2026-12-31",
-    "plain": "Eli Lilly stock gained sixteen percent in three months while the wider market slipped.",
+    "plain": "Eli Lilly stock gained value while investors watch its sales of diabetes and weight loss medicines.",
     "source": "Trefis",
     "summary": "Eli Lilly stock has gained about 16% in three months while the S&P 500 slipped, and on Wednesday it closed about 7% below its highest close of the past year. Today's price asks you to believe that Lilly can keep selling more of its diabetes and weight-loss medicines faster than their prices fall. So if you want to own Lilly, have you already missed the better price.",
     "tag": "neutral",
     "title": "Is Now The Right Time For Eli Lilly Stock?",
-    "why": "This news is about a competitor, not Pfizer."
+    "why": "This news is about a different company, Eli Lilly."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.fool.com/investing/2026/12/31/is-pfizers-dividend-safe-in-2027/",
-    "plain": "Pfizer will take some hard financial blows in the year 2027.",
+    "plain": "An article questions whether Pfizer's dividend is safe because the company faces hard financial blows in 2027.",
     "source": "Motley Fool",
     "summary": "The company's going to take some hard financial blows that year.",
     "tag": "bad",
     "title": "Is Pfizer's Dividend Safe in 2027?",
-    "why": "Financial blows harm the company's money situation."
+    "why": "Facing hard financial blows can hurt the company's business."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.tikr.com/blog/pfizer-is-up-5-in-2026-and-abbvie-27-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-grq6p9mp",
-    "plain": "Pfizer stock is up five percent in the year 2026 while AbbVie is up twenty-seven percent.",
+    "plain": "Pfizer's stock rose five percent in 2026, while another drugmaker, AbbVie, rose more.",
     "source": "TIKR",
     "summary": "Key TakeawaysPfizer stock is up 5% in 2026 and AbbVie is up 27%, which leaves AbbVie by far the pricier stock on forward earnings. Analysts expect AbbVie\u2019s revenue to grow to $79.",
     "tag": "neutral",
     "title": "Pfizer Is Up 5% in 2026 and AbbVie 27%: Which Is the Better Buy?",
-    "why": "Stock price movements do not change underlying business operations."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/healthcare/articles/3-dividend-pharma-stocks-2027-155400656.html",
-    "plain": "AbbVie, Johnson and Johnson, and Pfizer offer dividend income and pipeline potential while patent cliffs test payouts.",
-    "source": "Zacks",
-    "summary": "AbbVie, J&J and Pfizer pair dividend income with pipeline potential, while patent cliffs test payout durability.",
-    "tag": "mixed",
-    "title": "3 Dividend Pharma Stocks for 2027 With Income and Pipeline Potential",
-    "why": "New product pipelines help, but patent losses threaten income."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://247wallst.com/personal-finance/2026/12/30/how-to-build-4000-a-month-in-dividend-income-without-selling-a-single-share-2/",
-    "plain": "A monthly dividend income plan can stall if one holding threatens the whole strategy.",
-    "source": "24/7 Wall St.",
-    "summary": "A $4,000 monthly paycheck from six well-known dividend payers sounds simple until one of them stalls. Find out which holding threatens the whole plan, and the two-path strategy that keeps you from ever having to sell.",
-    "tag": "neutral",
-    "title": "How to Build $4,000 a Month in Dividend Income Without Selling a Single Share",
-    "why": "This is general advice about building income plans."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://247wallst.com/investing/2026/12/30/how-a-roth-ira-could-save-retirees-4110-a-year-in-taxes-on-pfizer-and-att-dividends/",
-    "plain": "The IRS takes a tax cut from every Pfizer and AT&T dividend payout in taxable accounts.",
-    "source": "24/7 Wall St.",
-    "summary": "Pfizer and AT&T look like simple income stocks, but the IRS quietly takes a cut of every payout in a taxable account. Which bracket loses the most, and which two other holdings make the bill far worse?",
-    "tag": "neutral",
-    "title": "How a Roth IRA Could Save Retirees $4,110 a Year in Taxes on Pfizer and AT&T Dividends",
-    "why": "Taxes affect shareholder accounts rather than business operations."
+    "why": "Stock price changes do not directly impact everyday company business."
    }
   ],
-  "overview": "Recent news discusses Pfizer's upcoming financial challenges, its dividend safety, and how taxes affect its payouts compared to other drug companies."
+  "overview": "Recent news discusses Pfizer as a large drugmaker that pays dividends, which are regular cash payments to shareholders, while noting upcoming financial challenges and stock performance compared to other companies."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.312,
   "city": "New York",

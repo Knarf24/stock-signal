@@ -104,6 +104,20 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "link": "https://www.fool.com/investing/2027/01/01/invesco-qqq-s-unluckiest-buyers-waited-almost-15-years-to-break-even-here-s-what-usd100-a-month-starting-the-same-day-is-worth-now/",
+   "source": "Motley Fool",
+   "summary": "A steady climb would have left an investor buying shares every month with far less money.",
+   "title": "Invesco QQQ's Unluckiest Buyers Waited Almost 15 Years to Break Even. Here's What $100 a Month Starting the Same Day Is Worth Now."
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://247wallst.com/investing/2027/01/01/the-better-anthropic-stock-does-the-longer-it-may-wait-for-the-sp-500/",
+   "source": "24/7 Wall St.",
+   "summary": "Anthropic's stock keeps climbing, yet the same rally may be building a roadblock to the S&P 500. An accounting quirk tied to Amazon's convertible notes turns every gain into a loss on paper, and index buyers are waiting.",
+   "title": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html",
    "source": "TipRanks",
@@ -130,90 +144,76 @@
    "source": "Trefis",
    "summary": "Many retirees hold the Nasdaq-100 fund (QQQ), which owns the largest companies on the Nasdaq stock market, in a traditional IRA. Every dollar taken out of that kind of account is taxed as income. A common view is that a dip is the time to move it into a Roth IRA, where withdrawals later come out tax-free. But the tax climbs steeply with the amount moved. So the room left in your tax bracket matters more than the price in deciding how much to move by December 31.",
    "title": "Converting $1 Million Of QQQ? Spread It, Save $89,000"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-   "source": "24/7 Wall St.",
-   "summary": "Oil producers keep winning while the market's biggest AI name keeps sliding, and Iran headlines are pulling yields in two directions. As 2026 winds down, one stock shows how a calm index can hide a deep split underneath.",
-   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/geopolitical-strains-lower-pre-markets-140800960.html",
-   "source": "Zacks",
-   "summary": "Bond yields and spot oil prices are up on news headlines from the White House this morning.",
-   "title": "Geopolitical Strains Lower Pre-Markets on New Year's Eve"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "dc720a5027d9",
+  "digest": "74d27764d8bc",
   "items": [
+   {
+    "date": "2027-01-01",
+    "link": "https://www.fool.com/investing/2027/01/01/invesco-qqq-s-unluckiest-buyers-waited-almost-15-years-to-break-even-here-s-what-usd100-a-month-starting-the-same-day-is-worth-now/",
+    "plain": "Buyers who started investing at a bad time waited nearly 15 years to get their money back, while steady monthly buyers ended up with much more.",
+    "source": "Motley Fool",
+    "summary": "A steady climb would have left an investor buying shares every month with far less money.",
+    "tag": "neutral",
+    "title": "Invesco QQQ's Unluckiest Buyers Waited Almost 15 Years to Break Even. Here's What $100 a Month Starting the Same Day Is Worth Now.",
+    "why": "It is a historical look at past market cycles."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://247wallst.com/investing/2027/01/01/the-better-anthropic-stock-does-the-longer-it-may-wait-for-the-sp-500/",
+    "plain": "As Anthropic's stock climbs, an accounting quirk from Amazon's notes creates paper losses that delay its entry into a major index.",
+    "source": "24/7 Wall St.",
+    "summary": "Anthropic's stock keeps climbing, yet the same rally may be building a roadblock to the S&P 500. An accounting quirk tied to Amazon's convertible notes turns every gain into a loss on paper, and index buyers are waiting.",
+    "tag": "neutral",
+    "title": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500",
+    "why": "It concerns accounting rules rather than the fund's direct operations."
+   },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html",
-    "plain": "The president signed a law to keep Chinese cars out of the United States for fifteen years.",
+    "plain": "The president signed a ban to keep Chinese cars out of the United States for fifteen years, but affected stocks showed little stress.",
     "source": "TipRanks",
     "summary": "President Donald Trump signed the Connected Vehicle Security Act of 2026 (H.R. 8730) into law on Wednesday, Dec. 30, to keep Chinese cars out of the U.S. market for at least 15 years, a White House official told Reuters. Even so, Chinese electric vehicle stocks showed little stress on Thursday, Dec. 31. BYD (BYDDF) closed up 1.10% at HK$59.90 in Hong Kong\u2019s half-day session, while NIO (NIO) closed up 0.1% in Hong Kong and ticked 0.79% higher to $2.55 in early U.S. pre-market trading, TipRanks da",
     "tag": "neutral",
     "title": "Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress",
-    "why": "This news affects car makers, not the Nasdaq fund directly."
+    "why": "It discusses international car manufacturing rules, not the fund."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-drop-us-170159430.html",
-    "plain": "Funds that track broad stock markets fell in value after midday trading.",
+    "plain": "Exchange traded funds, which are baskets of investments traded like stocks, dropped after midday as United States equities fell.",
     "source": "MT Newswires",
     "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "Exchange-Traded Funds Drop as US Equities Fall After Midday",
-    "why": "Lower fund values mean less money for the overall market."
+    "why": "It describes a brief market price movement."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/news/p-500-spx-hit-8-163742007.html",
-    "plain": "An analyst predicts major stock indexes could rise in the coming year, led by growth companies.",
+    "plain": "An analyst note suggests growth stocks and Nvidia could help push the S&P 500 index higher in the year 2027.",
     "source": "TipRanks",
     "summary": "U.S. equities could gain momentum in 2027, led by a shift toward growth stocks, according to an Evercore note. The analyst sees potential upside of 18% for the S&P 500 (SPX), taking the index to 8,800. \u201cThe outlook for US equities in 2027 is set to accelerate, with potential upside of +18% to 8,800 on the S&P,\u201d the note said. Nvidia (NVDA) also features prominently in the outlook, despite falling 26.7% year to date. Evercore calls the chipmaker a \u201cpivotal stock\u201d for 2027, pointing to \u201cstrong bul",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Can the S&P 500 (SPX) Hit 8,800 in 2027? Here\u2019s Why Evercore Sees Growth Stocks and NVDA Leading",
-    "why": "Growth predictions can encourage more people to buy shares."
+    "why": "It is a market forecast for a different index."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.trefis.com/stock/qqq/articles/640825/converting-1-million-of-qqq-five-years-can-save-89-000/2026-12-31",
-    "plain": "Spreading out large fund transfers over time can help retirees save money on taxes.",
+    "plain": "Retirees holding the fund in a traditional retirement account can save money on taxes by spreading out conversions into tax free accounts.",
     "source": "Trefis",
     "summary": "Many retirees hold the Nasdaq-100 fund (QQQ), which owns the largest companies on the Nasdaq stock market, in a traditional IRA. Every dollar taken out of that kind of account is taxed as income. A common view is that a dip is the time to move it into a Roth IRA, where withdrawals later come out tax-free. But the tax climbs steeply with the amount moved. So the room left in your tax bracket matters more than the price in deciding how much to move by December 31.",
     "tag": "neutral",
     "title": "Converting $1 Million Of QQQ? Spread It, Save $89,000",
-    "why": "Tax management helps individual holders rather than the fund itself."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-    "plain": "Oil company stocks are rising while top artificial intelligence stocks are sliding down.",
-    "source": "24/7 Wall St.",
-    "summary": "Oil producers keep winning while the market's biggest AI name keeps sliding, and Iran headlines are pulling yields in two directions. As 2026 winds down, one stock shows how a calm index can hide a deep split underneath.",
-    "tag": "mixed",
-    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-    "why": "Different sectors moving in opposite directions balances out overall index growth."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/geopolitical-strains-lower-pre-markets-140800960.html",
-    "plain": "Global tensions and political news caused pre-market stock values to drop.",
-    "source": "Zacks",
-    "summary": "Bond yields and spot oil prices are up on news headlines from the White House this morning.",
-    "tag": "bad",
-    "title": "Geopolitical Strains Lower Pre-Markets on New Year's Eve",
-    "why": "Geopolitical stress often causes a drop in market values."
+    "why": "It is personal tax advice for account holders."
    }
   ],
-  "overview": "Recent news covers new trade rules on cars, market drops, growth predictions, and tax tips for retirees holding funds."
+  "overview": "Recent news highlights long term investment history, tax strategies for fund holders, and broader stock market forecasts."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "expense_ratio": 0.18,
   "fund_assets": 462439645184.0,

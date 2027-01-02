@@ -103,6 +103,13 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "link": "https://247wallst.com/investing/2027/01/01/the-worst-consumer-mood-on-record-came-with-a-61-year-for-target/",
+   "source": "24/7 Wall St.",
+   "summary": "Consumers called 2026 the gloomiest year on record, yet one big-box retailer kept pulling shoppers through the doors. Behind the rally sits an earnings boost that may vanish, and Wall Street is fighting over what happens next.",
+   "title": "The Worst Consumer Mood on Record Came With a 61% Year for Target"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html",
    "source": "Yahoo Finance Video",
@@ -136,83 +143,76 @@
    "source": "24/7 Wall St.",
    "summary": "Target soared while Lowe's slumped, and the scoreboard makes the choice look obvious. But for income investors counting on decades of rising dividends, the numbers beneath the rally tell a very different story.",
    "title": "Lowe\u2019s vs Target: The Year-End Scoreboard Gets It Wrong. Here\u2019s the Real Winner."
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/31/home-depot-vs-target-which-stock-is-a-better-buy-for-2027/",
-   "source": "Motley Fool",
-   "summary": "Home Depot's net margin was about 8.4% versus Target's 4.5%, while Target's revenue grew 4% over its latest 12 months.",
-   "title": "Home Depot vs. Target: Which Stock Is a Better Buy for 2027?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "a4caf88d94e0",
+  "digest": "600c330ea8a7",
   "items": [
+   {
+    "date": "2027-01-01",
+    "link": "https://247wallst.com/investing/2027/01/01/the-worst-consumer-mood-on-record-came-with-a-61-year-for-target/",
+    "plain": "Shoppers called 2026 the gloomiest year ever, but Target still got people through its doors and saw a temporary boost in earnings.",
+    "source": "24/7 Wall St.",
+    "summary": "Consumers called 2026 the gloomiest year on record, yet one big-box retailer kept pulling shoppers through the doors. Behind the rally sits an earnings boost that may vanish, and Wall Street is fighting over what happens next.",
+    "tag": "mixed",
+    "title": "The Worst Consumer Mood on Record Came With a 61% Year for Target",
+    "why": "Higher earnings helped sales, but experts worry the profit boost might disappear."
+   },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html",
-    "plain": "",
+    "plain": "Restaurant chains faced a wave of franchise closures and bankruptcies throughout the year.",
     "source": "Yahoo Finance Video",
     "summary": "Yahoo Finance Executive Editor Brian Sozzi looks back on the floundering restaurant industry after a year full of franchise closures and bankruptcies for various fast food brands.\n\nSlatestone Wealth Partner and Chief Market Strategist, Kace Capital Advisors Founder and CEO Kenny Polcari, joins Sozzi for a 1-on-1 to discuss the past year in the markets, a look ahead to 2027, and what investing resolutions you can make for the future.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
-    "why": ""
+    "why": "This news is about restaurants and markets, not Target."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/video/amazon-is-outperforming-its-hyperscaler-rivals-3-things-to-watch-in-2027-145848266.html",
-    "plain": "",
+    "plain": "Amazon grew its sales and stock momentum due to cloud computing and artificial intelligence chips.",
     "source": "Yahoo Finance Video",
     "summary": "Amazon (AMZN) shares are up 19% year-to-date, outperforming its hyperscaler peers as accelerating AWS sales and growing ambitions for its custom Trainium AI chips help fuel momentum.\n\nYahoo Finance Executive Editor Brian Sozzi highlights three things he's watching to determine whether Amazon can build on its momentum and deliver another winning year for investors in 2027.",
     "tag": "neutral",
     "title": "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027",
-    "why": ""
+    "why": "This article is about Amazon, not Target."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.tikr.com/blog/ken-fisher-and-8-other-big-funds-bought-target-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261231-9qhmjgqp",
-    "plain": "Nine large investment funds bought shares of Target recently, while six funds sold their shares.",
+    "plain": "Nine large investment funds bought Target shares last quarter, while six funds sold their shares.",
     "source": "TIKR",
     "summary": "Key TakeawaysNine big funds, including Ken Fisher\u2019s Fisher Investments, bought Target in the quarter ended Sept. 30, while six sold, according to their 13Fs.",
     "tag": "neutral",
     "title": "Ken Fisher and 8 Other Big Funds Bought Target Last Quarter, While 6 Sold. Who\u2019s Right?",
-    "why": "Different investors have opposite views on the company's future."
+    "why": "Buying and selling shares reflects investor choices, not direct business operations."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/does-earnings-beat-change-bull-140933073.html",
-    "plain": "Target reported higher sales and record profit margins, leading management to raise their business forecasts.",
+    "plain": "Target reported higher revenue, better profits, and a record net profit margin, thanks to new merchandising, artificial intelligence, and store brands.",
     "source": "Simply Wall St.",
     "summary": "Target reported stronger recent quarters with higher revenue, improved profitability and record net margin of 4.5%, supported by merchandising changes, AI tools and private brand work. Management lifted sales and earnings guidance while keeping a consistent dividend track record, which highlights a focus on long-term business health over short-term narrative framing. We will look at how Target's investment narrative is affected by the record 4.5% net margin and upgraded sales and earnings...",
     "tag": "good",
     "title": "Does Earnings Beat Change The Bull Case For Target (TGT)?",
-    "why": "Higher revenue and better profit mean the business is growing stronger."
+    "why": "Higher revenue and record profit margins show the core business is healthy."
    },
    {
     "date": "2026-12-31",
     "link": "https://247wallst.com/investing/2026/12/31/lowes-vs-target-the-year-end-scoreboard-gets-it-wrong-heres-the-real-winner/",
-    "plain": "",
+    "plain": "Target shares soared over Lowe's shares during the year, though underlying numbers present challenges for people relying on dividend payments.",
     "source": "24/7 Wall St.",
     "summary": "Target soared while Lowe's slumped, and the scoreboard makes the choice look obvious. But for income investors counting on decades of rising dividends, the numbers beneath the rally tell a very different story.",
-    "tag": "neutral",
+    "tag": "mixed",
     "title": "Lowe\u2019s vs Target: The Year-End Scoreboard Gets It Wrong. Here\u2019s the Real Winner.",
-    "why": ""
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/31/home-depot-vs-target-which-stock-is-a-better-buy-for-2027/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "Home Depot's net margin was about 8.4% versus Target's 4.5%, while Target's revenue grew 4% over its latest 12 months.",
-    "tag": "neutral",
-    "title": "Home Depot vs. Target: Which Stock Is a Better Buy for 2027?",
-    "why": ""
+    "why": "Strong stock performance contrasts with underlying financial details that concern some people."
    }
   ],
-  "overview": "Target is making more profit through better sales and store updates, while some big investors buy and others sell its shares."
+  "overview": "Recent news shows Target drawing shoppers in despite gloomy consumer moods, with higher profits and sales that some experts question can last."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.883,
   "city": "Minneapolis",

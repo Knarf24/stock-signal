@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "link": "https://247wallst.com/investing/2027/01/01/unitedhealth-stocks-first-up-year-since-2022-ends-in-a-florida-breakup/",
+   "source": "24/7 Wall St.",
+   "summary": "A Southwest Florida hospital network just walked away from UnitedHealthcare, yet investors barely blinked. The real threat to the stock may be a larger Florida standoff, and a much bigger force shaping its fate sits in Washington.",
+   "title": "UnitedHealth Stock\u2019s First Up Year Since 2022 Ends in a Florida Breakup"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-unh-beat-estimates-again-161002980.html",
+   "source": "Zacks",
+   "summary": "UnitedHealth (UNH) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
+   "title": "Will UnitedHealth (UNH) Beat Estimates Again in Its Next Earnings Report?"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-incorporated-unh-trending-130003004.html",
+   "source": "Zacks",
+   "summary": "UnitedHealth (UNH) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
+   "title": "UnitedHealth Group Incorporated (UNH) Is a Trending Stock: Facts to Know Before Betting on It"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://247wallst.com/investing/2027/01/01/these-3-health-insurance-giants-keep-raising-their-dividends-and-one-has-increased-its-payout-by-56-since-2021/",
+   "source": "24/7 Wall St.",
+   "summary": "Managed care stocks rarely top a yield screen, yet UnitedHealth, Elevance and Cigna keep handing income investors bigger checks. Which one has the most cash cushion, and which faces a margin squeeze that could slow the next raise?",
+   "title": "These 3 Health Insurance Giants Keep Raising Their Dividends and One Has Increased Its Payout by 56% Since 2021"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026",
    "source": "Kiplinger",
@@ -113,104 +141,76 @@
    "source": "Simply Wall St.",
    "summary": "Why UnitedHealth Group stock is back in focus UnitedHealth Group (UNH) has moved into the spotlight after making an unsolicited offer to buy Surgery Partners, offering US$28 per share in cash with potential extra payments on top. The proposal challenges Surgery Partners existing US$25 per share agreement with HealthSpan Partners and has been flagged by a special committee as reasonably likely to lead to a superior deal for its shareholders. UnitedHealth Group shares trade at US$349.50 after a...",
    "title": "UnitedHealth Group (UNH) Is Back In Focus, What Is Catching Attention?"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://247wallst.com/investing/2026/12/30/they-would-run-away-from-this-deal-in-a-second-mark-cuban-just-wrote-of-unitedhealths-latest-takeover-bid-heres-the-math-for-a-71-year-old-retiree-on-one-of-its-medicare-plans-who-needs-both/",
-   "source": "24/7 Wall St.",
-   "summary": "Mark Cuban says UnitedHealth would 'run away' from its bid for Surgery Partners if it had to publish its contracts. Here is what a 71-year-old on one of its Medicare Advantage plans pays for cataract surgery at a surgery center and at a hospital.",
-   "title": "\u2018They Would Run Away From This Deal in a Second,\u2019 Mark Cuban Just Wrote of UnitedHealth\u2019s Latest Takeover Bid. Here\u2019s the Math for a 71-Year-Old Retiree on One of Its Medicare Plans Who Needs Both Cataracts Removed"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-dips-more-215005135.html",
-   "source": "Zacks",
-   "summary": "In the most recent trading session, UnitedHealth Group (UNH) closed at $349.5, indicating a -1.23% shift from the previous trading day.",
-   "title": "UnitedHealth Group (UNH) Dips More Than Broader Market: What You Should Know"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-sold-5-stocks-warren-190521671.html",
-   "source": "Insider Monkey",
-   "summary": "Five of the 10 largest holdings sold in Greg Abel\u2019s first quarter as CEO went on to beat the company he took over from Warren Buffett. From April 1 through December 24, 2026, the company\u2019s Class B shares, the less expensive of its two types of stock, returned 22.73%. That would have turned $5,000 into [\u2026]",
-   "title": "Berkshire Sold These 5 Stocks After Warren Buffett Stepped Down as CEO. Each Beat Its 22.73% Return"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.trefis.com/stock/unh/articles/640199/why-unitedhealth-s-calmer-year-could-still-set-new-lows/2026-12-30",
-   "source": "Trefis",
-   "summary": "If you own UnitedHealth Group, the past year gave you every reason to expect big swings. The shares fell about 20% in a single day in January, and they dropped again in November, by about 10% in a day. The options market is now pricing a little less movement for the year ahead than the stock delivered over the past one, but the range it prices still reaches below the stock's lowest close of the past year. Calmer, in this case, does not mean a gentler downside.",
-   "title": "Why UnitedHealth's Calmer Year Could Still Set New Lows"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "c24e4800f1ee",
+  "digest": "30aacb45f772",
   "items": [
+   {
+    "date": "2027-01-01",
+    "link": "https://247wallst.com/investing/2027/01/01/unitedhealth-stocks-first-up-year-since-2022-ends-in-a-florida-breakup/",
+    "plain": "A Florida hospital network stopped working with UnitedHealth, while larger contract disputes and Washington decisions continue to impact the company.",
+    "source": "24/7 Wall St.",
+    "summary": "A Southwest Florida hospital network just walked away from UnitedHealthcare, yet investors barely blinked. The real threat to the stock may be a larger Florida standoff, and a much bigger force shaping its fate sits in Washington.",
+    "tag": "bad",
+    "title": "UnitedHealth Stock\u2019s First Up Year Since 2022 Ends in a Florida Breakup",
+    "why": "Losing hospital networks hurts patient access and disrupts business."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-unh-beat-estimates-again-161002980.html",
+    "plain": "Financial analysts look at past results and predict UnitedHealth might earn more money than expected in its upcoming quarterly report.",
+    "source": "Zacks",
+    "summary": "UnitedHealth (UNH) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
+    "tag": "neutral",
+    "title": "Will UnitedHealth (UNH) Beat Estimates Again in Its Next Earnings Report?",
+    "why": "Estimates do not directly change everyday operations."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-incorporated-unh-trending-130003004.html",
+    "plain": "The company is attracting a lot of online attention from people looking at stock data and business facts.",
+    "source": "Zacks",
+    "summary": "UnitedHealth (UNH) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
+    "tag": "neutral",
+    "title": "UnitedHealth Group Incorporated (UNH) Is a Trending Stock: Facts to Know Before Betting on It",
+    "why": "Online attention does not change business operations."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://247wallst.com/investing/2027/01/01/these-3-health-insurance-giants-keep-raising-their-dividends-and-one-has-increased-its-payout-by-56-since-2021/",
+    "plain": "UnitedHealth continues to increase the regular cash payouts it gives to its investors over time.",
+    "source": "24/7 Wall St.",
+    "summary": "Managed care stocks rarely top a yield screen, yet UnitedHealth, Elevance and Cigna keep handing income investors bigger checks. Which one has the most cash cushion, and which faces a margin squeeze that could slow the next raise?",
+    "tag": "good",
+    "title": "These 3 Health Insurance Giants Keep Raising Their Dividends and One Has Increased Its Payout by 56% Since 2021",
+    "why": "Shows the company has enough cash to share with owners."
+   },
    {
     "date": "2026-12-31",
     "link": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026",
-    "plain": "Stock market strategy articles mention rebalancing portfolios for the upcoming year.",
+    "plain": "The company was mentioned in a strategy article about stock market portfolios and rebalancing investments.",
     "source": "Kiplinger",
     "summary": "It's time for followers of the Dogs of the Dow stock-picking strategy to rebalance their portfolios.",
     "tag": "neutral",
     "title": "What Are the Dogs of the Dow for 2027?",
-    "why": "This is a general stock strategy with no direct business impact."
+    "why": "This is just a mention in a broader portfolio strategy."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-back-focus-070724389.html",
-    "plain": "UnitedHealth made an offer to buy Surgery Partners for twenty eight dollars per share in cash.",
+    "plain": "UnitedHealth made an unsolicited cash offer to buy Surgery Partners, challenging an existing agreement with another company.",
     "source": "Simply Wall St.",
     "summary": "Why UnitedHealth Group stock is back in focus UnitedHealth Group (UNH) has moved into the spotlight after making an unsolicited offer to buy Surgery Partners, offering US$28 per share in cash with potential extra payments on top. The proposal challenges Surgery Partners existing US$25 per share agreement with HealthSpan Partners and has been flagged by a special committee as reasonably likely to lead to a superior deal for its shareholders. UnitedHealth Group shares trade at US$349.50 after a...",
     "tag": "good",
     "title": "UnitedHealth Group (UNH) Is Back In Focus, What Is Catching Attention?",
-    "why": "Buying another company can help grow the business."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://247wallst.com/investing/2026/12/30/they-would-run-away-from-this-deal-in-a-second-mark-cuban-just-wrote-of-unitedhealths-latest-takeover-bid-heres-the-math-for-a-71-year-old-retiree-on-one-of-its-medicare-plans-who-needs-both/",
-    "plain": "Mark Cuban criticized UnitedHealth's takeover bid and discussed costs for a retiree needing cataract surgery.",
-    "source": "24/7 Wall St.",
-    "summary": "Mark Cuban says UnitedHealth would 'run away' from its bid for Surgery Partners if it had to publish its contracts. Here is what a 71-year-old on one of its Medicare Advantage plans pays for cataract surgery at a surgery center and at a hospital.",
-    "tag": "bad",
-    "title": "\u2018They Would Run Away From This Deal in a Second,\u2019 Mark Cuban Just Wrote of UnitedHealth\u2019s Latest Takeover Bid. Here\u2019s the Math for a 71-Year-Old Retiree on One of Its Medicare Plans Who Needs Both Cataracts Removed",
-    "why": "Public criticism of pricing and takeover bids hurts company reputation."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-dips-more-215005135.html",
-    "plain": "UnitedHealth stock closed lower at three hundred forty nine dollars and fifty cents, dropping slightly more than the broader market.",
-    "source": "Zacks",
-    "summary": "In the most recent trading session, UnitedHealth Group (UNH) closed at $349.5, indicating a -1.23% shift from the previous trading day.",
-    "tag": "neutral",
-    "title": "UnitedHealth Group (UNH) Dips More Than Broader Market: What You Should Know",
-    "why": "Daily stock price changes do not directly impact daily business operations."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-sold-5-stocks-warren-190521671.html",
-    "plain": "Berkshire sold five stocks after a leadership change, but the text does not mention UnitedHealth.",
-    "source": "Insider Monkey",
-    "summary": "Five of the 10 largest holdings sold in Greg Abel\u2019s first quarter as CEO went on to beat the company he took over from Warren Buffett. From April 1 through December 24, 2026, the company\u2019s Class B shares, the less expensive of its two types of stock, returned 22.73%. That would have turned $5,000 into [\u2026]",
-    "tag": "neutral",
-    "title": "Berkshire Sold These 5 Stocks After Warren Buffett Stepped Down as CEO. Each Beat Its 22.73% Return",
-    "why": "UnitedHealth is not mentioned in this news story."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.trefis.com/stock/unh/articles/640199/why-unitedhealth-s-calmer-year-could-still-set-new-lows/2026-12-30",
-    "plain": "UnitedHealth experienced big stock price drops in past months, with markets expecting continued volatility ahead.",
-    "source": "Trefis",
-    "summary": "If you own UnitedHealth Group, the past year gave you every reason to expect big swings. The shares fell about 20% in a single day in January, and they dropped again in November, by about 10% in a day. The options market is now pricing a little less movement for the year ahead than the stock delivered over the past one, but the range it prices still reaches below the stock's lowest close of the past year. Calmer, in this case, does not mean a gentler downside.",
-    "tag": "neutral",
-    "title": "Why UnitedHealth's Calmer Year Could Still Set New Lows",
-    "why": "Market price expectations do not change how the company runs its business."
+    "why": "Expands the company into providing more surgical services."
    }
   ],
-  "overview": "UnitedHealth is in the news for offering to buy Surgery Partners, drawing criticism from Mark Cuban over surgery costs, and experiencing stock price shifts."
+  "overview": "Recent news covers UnitedHealth ending a hospital partnership in Florida, steady dividend payouts, and a takeover offer to buy Surgery Partners."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.557,
   "city": "Eden Prairie",

@@ -102,18 +102,25 @@
  },
  "news": [
   {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/markets/article/walmart-has-a-secret-advantage-in-the-ai-race-and-its-sitting-in-your-shopping-cart-125613469.html",
-   "source": "Yahoo Finance",
-   "summary": "Walmart is already well down the path of being a major player in AI.",
-   "title": "Walmart has a secret advantage in the AI race, and it's sitting in your shopping cart"
+   "date": "2027-01-01",
+   "link": "https://www.thestreet.com/retail/this-costco-and-sams-club-offer-can-wipe-out-your-savings",
+   "source": "TheStreet",
+   "summary": "Walmart\u2019s Sam\u2019s Club is doing it too, and it looks like a favor to shoppers.",
+   "title": "Costco adds a new offer that's actually bad for members"
   },
   {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/video/ai-knows-buy-fmr-walmart-120000799.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Where will retail be in five years? Kathryn McLay, former president and CEO of Walmart International and former CEO of Sam's Club, sits down with Yahoo Finance Executive Editor Brian Sozzi to share her prediction, and it starts with AI knowing what you need before you do. McLay breaks down the three everyday shopping headaches she believes AI is about to take off your plate, from the routine grocery run to the big, complicated purchases you'd rather not plan yourself, and explains how AI agents could soon handle the buying for you.",
-   "title": "AI knows what to buy for you before you do: Fmr Walmart Intl CEO"
+   "date": "2027-01-01",
+   "link": "https://247wallst.com/investing/2027/01/01/the-worst-consumer-mood-on-record-came-with-a-61-year-for-target/",
+   "source": "24/7 Wall St.",
+   "summary": "Consumers called 2026 the gloomiest year on record, yet one big-box retailer kept pulling shoppers through the doors. Behind the rally sits an earnings boost that may vanish, and Wall Street is fighting over what happens next.",
+   "title": "The Worst Consumer Mood on Record Came With a 61% Year for Target"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.tikr.com/blog/micron-trades-at-3-7x-forward-earnings-walmart-at-40x-its-unexplainable-says-ross-gerber-time-to-buy-micron?ref=yahoofinance&tlnk=yf-270101-whjvf764",
+   "source": "TIKR",
+   "summary": "Key TakeawaysMicron Technology (MU) traded at 3. 7x forward earnings on December 29, compared with 40.",
+   "title": "Micron Trades at 3.7x Forward Earnings, Walmart at 40x. \u201cIt\u2019s Unexplainable,\u201d Says Ross Gerber. Time to Buy Micron?"
   },
   {
    "date": "2026-12-31",
@@ -135,83 +142,76 @@
    "source": "Simply Wall St.",
    "summary": "Walmart (NasdaqGS:WMT) outlined new AI tools that predict household shopping needs and automate repeat purchases, according to a recent company briefing. The retailer is using its internal customer purchase history data to suggest baskets of items before shoppers open the app or visit stores. Walmart said the AI system can auto-replenish routine essentials for consenting users, reducing the need for manual weekly orders. There is more to Walmart than its new AI that predicts and automates...",
    "title": "What Is Walmart (WMT) Doing With AI To Predict Your Next Shopping Trip?"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/video/amazon-is-outperforming-its-hyperscaler-rivals-3-things-to-watch-in-2027-145848266.html",
-   "source": "Yahoo Finance Video",
-   "summary": "Amazon (AMZN) shares are up 19% year-to-date, outperforming its hyperscaler peers as accelerating AWS sales and growing ambitions for its custom Trainium AI chips help fuel momentum.\n\nYahoo Finance Executive Editor Brian Sozzi highlights three things he's watching to determine whether Amazon can build on its momentum and deliver another winning year for investors in 2027.",
-   "title": "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "58fc50fbd239",
+  "digest": "5ffb4d00ece8",
   "items": [
    {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/markets/article/walmart-has-a-secret-advantage-in-the-ai-race-and-its-sitting-in-your-shopping-cart-125613469.html",
-    "plain": "Walmart is making strong progress in using artificial intelligence to improve its business.",
-    "source": "Yahoo Finance",
-    "summary": "Walmart is already well down the path of being a major player in AI.",
+    "date": "2027-01-01",
+    "link": "https://www.thestreet.com/retail/this-costco-and-sams-club-offer-can-wipe-out-your-savings",
+    "plain": "Walmart's Sam's Club is offering a new deal that appears helpful to shoppers.",
+    "source": "TheStreet",
+    "summary": "Walmart\u2019s Sam\u2019s Club is doing it too, and it looks like a favor to shoppers.",
     "tag": "good",
-    "title": "Walmart has a secret advantage in the AI race, and it's sitting in your shopping cart",
-    "why": "Advanced technology can make shopping easier and boost sales."
+    "title": "Costco adds a new offer that's actually bad for members",
+    "why": "Attracts more shoppers to the store."
    },
    {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/video/ai-knows-buy-fmr-walmart-120000799.html",
-    "plain": "A former Walmart executive predicts artificial intelligence will soon solve everyday shopping headaches.",
-    "source": "Yahoo Finance Video",
-    "summary": "Where will retail be in five years? Kathryn McLay, former president and CEO of Walmart International and former CEO of Sam's Club, sits down with Yahoo Finance Executive Editor Brian Sozzi to share her prediction, and it starts with AI knowing what you need before you do. McLay breaks down the three everyday shopping headaches she believes AI is about to take off your plate, from the routine grocery run to the big, complicated purchases you'd rather not plan yourself, and explains how AI agents could soon handle the buying for you.",
+    "date": "2027-01-01",
+    "link": "https://247wallst.com/investing/2027/01/01/the-worst-consumer-mood-on-record-came-with-a-61-year-for-target/",
+    "plain": "Even during a gloomy year for consumers, big-box retailers kept bringing shoppers through the doors.",
+    "source": "24/7 Wall St.",
+    "summary": "Consumers called 2026 the gloomiest year on record, yet one big-box retailer kept pulling shoppers through the doors. Behind the rally sits an earnings boost that may vanish, and Wall Street is fighting over what happens next.",
     "tag": "good",
-    "title": "AI knows what to buy for you before you do: Fmr Walmart Intl CEO",
-    "why": "Better shopping tools help keep customers coming back."
+    "title": "The Worst Consumer Mood on Record Came With a 61% Year for Target",
+    "why": "Shows high customer traffic and strong sales."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.tikr.com/blog/micron-trades-at-3-7x-forward-earnings-walmart-at-40x-its-unexplainable-says-ross-gerber-time-to-buy-micron?ref=yahoofinance&tlnk=yf-270101-whjvf764",
+    "plain": "Walmart shares are trading at forty times forward earnings, which measures expected future profit.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysMicron Technology (MU) traded at 3. 7x forward earnings on December 29, compared with 40.",
+    "tag": "neutral",
+    "title": "Micron Trades at 3.7x Forward Earnings, Walmart at 40x. \u201cIt\u2019s Unexplainable,\u201d Says Ross Gerber. Time to Buy Micron?",
+    "why": "This is just a market valuation comparison."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.fool.com/investing/2026/12/31/my-top-3-dividend-stocks-to-buy-for-2027-and-hold-forever/",
-    "plain": "An article names top dividend stocks to buy and hold forever.",
+    "plain": "Articles suggest holding certain stocks that regularly pay cash rewards to investors.",
     "source": "Motley Fool",
     "summary": "These Dividend Kings are built to reward patient investors for decades.",
     "tag": "neutral",
     "title": "My Top 3 Dividend Stocks to Buy for 2027 and Hold Forever",
-    "why": "This is general advice for investors, not company business news."
+    "why": "This offers general investment opinion."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.trefis.com/stock/spy/articles/638630/20-of-home-alone-era-groceries-costs-48-now/2026-12-31",
-    "plain": "Groceries that cost twenty dollars in nineteen ninety now cost forty eight dollars due to inflation.",
+    "plain": "Groceries that cost twenty dollars in nineteen ninety now cost forty eight dollars today.",
     "source": "Trefis",
     "summary": "In \"Home Alone,\" eight-year-old Kevin buys his own groceries for just under twenty dollars. The film opened in November 1990. Groceries that cost you $20 then cost about $48 today. But the average worker's hourly pay rose even more.",
     "tag": "neutral",
     "title": "$20 Of 'Home Alone' Era Groceries Costs $48 Now",
-    "why": "This reflects general inflation across the economy rather than Walmart's business."
+    "why": "Describes general inflation over time."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-doing-ai-predict-180702789.html",
-    "plain": "Walmart introduced new artificial intelligence tools that predict what households need and automatically reorder routine items.",
+    "plain": "Walmart outlined new artificial intelligence tools that predict shopping needs and automate repeat purchases.",
     "source": "Simply Wall St.",
     "summary": "Walmart (NasdaqGS:WMT) outlined new AI tools that predict household shopping needs and automate repeat purchases, according to a recent company briefing. The retailer is using its internal customer purchase history data to suggest baskets of items before shoppers open the app or visit stores. Walmart said the AI system can auto-replenish routine essentials for consenting users, reducing the need for manual weekly orders. There is more to Walmart than its new AI that predicts and automates...",
     "tag": "good",
     "title": "What Is Walmart (WMT) Doing With AI To Predict Your Next Shopping Trip?",
-    "why": "Automated purchases make buying easier and build customer loyalty."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/video/amazon-is-outperforming-its-hyperscaler-rivals-3-things-to-watch-in-2027-145848266.html",
-    "plain": "Amazon shares are rising as its cloud and artificial intelligence sales accelerate.",
-    "source": "Yahoo Finance Video",
-    "summary": "Amazon (AMZN) shares are up 19% year-to-date, outperforming its hyperscaler peers as accelerating AWS sales and growing ambitions for its custom Trainium AI chips help fuel momentum.\n\nYahoo Finance Executive Editor Brian Sozzi highlights three things he's watching to determine whether Amazon can build on its momentum and deliver another winning year for investors in 2027.",
-    "tag": "neutral",
-    "title": "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027",
-    "why": "This news is about a competitor, not Walmart."
+    "why": "Makes shopping easier and encourages repeat buying."
    }
   ],
-  "overview": "Recent news highlights Walmart using artificial intelligence to predict customer needs and automate shopping, while broader discussions focus on inflation and retail trends."
+  "overview": "Walmart is using new artificial intelligence tools to predict shopping needs and is seeing strong customer traffic despite gloomy consumer moods."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.508,
   "city": "Bentonville",

@@ -103,116 +103,116 @@
  },
  "news": [
   {
+   "date": "2027-01-02",
+   "link": "https://www.tikr.com/blog/corning-will-triple-production-at-harrodsburg-and-grow-its-workforce-50-says-its-ceo?ref=yahoofinance&tlnk=yf-270101-98m939jh",
+   "source": "TIKR",
+   "summary": "Key TakeawaysCorning (GLW) closed at $102. 44 on December 31.",
+   "title": "Corning Will \u201cTriple Production\u201d at Harrodsburg and Grow Its Workforce 50%, Says Its CEO"
+  },
+  {
    "date": "2027-01-01",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-carrying-record-14-001111132.html",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-210645981.html",
    "source": "Simply Wall St.",
-   "summary": "Apple (NasdaqGS:AAPL) is facing surging memory procurement costs alongside a sizeable inventory build-up across recent hardware cycles. The heavier memory stocking effort is centered on key suppliers including Micron Technology and Samsung Electronics, concentrating order exposure. Supply chain data signals a rising volume of DRAM and NAND components held by Apple relative to recent shipment trends. Apple's higher memory costs and stockpiling choices matter, but they sit alongside several...",
-   "title": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory"
+   "summary": "Apple Inc. has delivered a strong share price run over the past few years, and with the stock closing at US$337.33 most recently, the question for you is whether that price still lines up with the cash the business is expected to generate. Apple has returned 100.9% over the past 5 years, which puts a lot of long term optimism about its future cash flows into focus. Recent headlines around AI spending, memory costs and geopolitics all feed directly into expectations for Apple\u2019s margins and...",
+   "title": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning"
   },
   {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html",
-   "source": "Yahoo Finance",
-   "summary": "Memory stocks like Micron led the AI trade for nearly all of the year until cybersecurity names caught up with one session to go.",
-   "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade."
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html",
-   "source": "Yahoo Finance",
-   "summary": "On its last earnings call, Apple talked about artificial intelligence more than it has in years. In 2027, the tech giant will have to prove it can do more than talk.",
-   "title": "What Apple needs to do \u2014 and not just say \u2014 about AI\u00a0in 2027"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/31/mercadolibre-vs-shopify-which-stock-is-a-better-buy-for-2027/",
+   "date": "2027-01-01",
+   "link": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/",
    "source": "Motley Fool",
-   "summary": "MercadoLibre posted about $38.5 billion in revenue over the 12 months ended Sept. 30, 2026, while Shopify reported about $14.2 billion over the same span.",
-   "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?"
+   "summary": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon.",
+   "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027"
   },
   {
-   "date": "2026-12-31",
-   "link": "https://www.thestreet.com/investing/apple-airpods-pro3-may-cause-unexpected-iphone-storage-problem",
-   "source": "TheStreet",
-   "summary": "Some iPhone owners report losing more than 100GB of storage space after connecting their wireless earbuds.",
-   "title": "Apple\u2019s $249 AirPods may be causing an unexpected iPhone problem"
+   "date": "2027-01-01",
+   "link": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing",
+   "source": "Kiplinger",
+   "summary": "In this excerpt from his new book, \"Investing Through the Storm,\" Martin Pelletier discusses market concentration and emerging valuation risk.",
+   "title": "How Much Risk is AI Market Concentration Posing?"
   },
   {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html",
-   "source": "Investing.com",
-   "summary": "Investing.com -- An investor who put $1,000 into each of the Magnificent Seven stocks at the start of 2026 would have gone into the year\u2019s final trading day with a $31 loss.",
-   "title": "How the Mag 7 became the Lag 7 in 2026"
+   "date": "2027-01-01",
+   "link": "https://247wallst.com/investing/2027/01/01/everyone-is-chasing-flashy-ai-while-apple-collects-a-toll-on-two-billion-devices-im-still-buying/",
+   "source": "24/7 Wall St.",
+   "summary": "While investors pour money into AI rockets, one retirement-minded buyer keeps funneling cash into a stock with a 37 times earnings price tag and rising memory costs. The reason has less to do with chips than with who owns the door.",
+   "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices\u2014I\u2019m Still Buying"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.barchart.com/story/news/9506594/apple-stock-is-treading-water-but-this-aapl-play-has-made-serious-money",
+   "source": "Barchart",
+   "summary": "In two prior Barchart articles, I discussed shorting out-of-the-money Apple puts, and specifically, vertical AAPL put credit spreads. It's worked out well\u2014over 5% each time for 2 months. It's worth repeating.",
+   "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "cd85dc4db4f3",
+  "digest": "b6fb64c03e38",
   "items": [
    {
+    "date": "2027-01-02",
+    "link": "https://www.tikr.com/blog/corning-will-triple-production-at-harrodsburg-and-grow-its-workforce-50-says-its-ceo?ref=yahoofinance&tlnk=yf-270101-98m939jh",
+    "plain": "Corning announced plans to triple production at its Harrodsburg location and grow its workforce by half.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysCorning (GLW) closed at $102. 44 on December 31.",
+    "tag": "good",
+    "title": "Corning Will \u201cTriple Production\u201d at Harrodsburg and Grow Its Workforce 50%, Says Its CEO",
+    "why": "Higher manufacturing capacity helps suppliers build materials for devices."
+   },
+   {
     "date": "2027-01-01",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-carrying-record-14-001111132.html",
-    "plain": "Apple is holding a record amount of parts, like memory chips, bought from suppliers.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-210645981.html",
+    "plain": "Reports noted that Apple's share price could be overvalued after a warning about memory costs.",
     "source": "Simply Wall St.",
-    "summary": "Apple (NasdaqGS:AAPL) is facing surging memory procurement costs alongside a sizeable inventory build-up across recent hardware cycles. The heavier memory stocking effort is centered on key suppliers including Micron Technology and Samsung Electronics, concentrating order exposure. Supply chain data signals a rising volume of DRAM and NAND components held by Apple relative to recent shipment trends. Apple's higher memory costs and stockpiling choices matter, but they sit alongside several...",
+    "summary": "Apple Inc. has delivered a strong share price run over the past few years, and with the stock closing at US$337.33 most recently, the question for you is whether that price still lines up with the cash the business is expected to generate. Apple has returned 100.9% over the past 5 years, which puts a lot of long term optimism about its future cash flows into focus. Recent headlines around AI spending, memory costs and geopolitics all feed directly into expectations for Apple\u2019s margins and...",
     "tag": "neutral",
-    "title": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory",
-    "why": "Holding more parts means higher costs, but prepares them to build products."
+    "title": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
+    "why": "Stock valuation discussions do not directly change everyday business operations."
    },
    {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html",
-    "plain": "Memory chip companies and cybersecurity companies became top trades linked to artificial intelligence.",
-    "source": "Yahoo Finance",
-    "summary": "Memory stocks like Micron led the AI trade for nearly all of the year until cybersecurity names caught up with one session to go.",
-    "tag": "neutral",
-    "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
-    "why": "This is general market news about other technology sectors, not Apple directly."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html",
-    "plain": "Analysts say Apple must show real results for its artificial intelligence efforts in the coming year.",
-    "source": "Yahoo Finance",
-    "summary": "On its last earnings call, Apple talked about artificial intelligence more than it has in years. In 2027, the tech giant will have to prove it can do more than talk.",
-    "tag": "mixed",
-    "title": "What Apple needs to do \u2014 and not just say \u2014 about AI\u00a0in 2027",
-    "why": "Proving its technology works can help sales, while failing to do so may hurt."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/31/mercadolibre-vs-shopify-which-stock-is-a-better-buy-for-2027/",
-    "plain": "Two online shopping companies reported their total money taken in over a twelve month period.",
+    "date": "2027-01-01",
+    "link": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/",
+    "plain": "An article noted that Nvidia struggled in late 2026 but might make a comeback.",
     "source": "Motley Fool",
-    "summary": "MercadoLibre posted about $38.5 billion in revenue over the 12 months ended Sept. 30, 2026, while Shopify reported about $14.2 billion over the same span.",
+    "summary": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon.",
     "tag": "neutral",
-    "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
-    "why": "This story compares other businesses and does not mention Apple."
+    "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+    "why": "This news is about another company, not Apple's business."
    },
    {
-    "date": "2026-12-31",
-    "link": "https://www.thestreet.com/investing/apple-airpods-pro3-may-cause-unexpected-iphone-storage-problem",
-    "plain": "Some users report losing large amounts of phone storage space after connecting wireless earbuds.",
-    "source": "TheStreet",
-    "summary": "Some iPhone owners report losing more than 100GB of storage space after connecting their wireless earbuds.",
-    "tag": "bad",
-    "title": "Apple\u2019s $249 AirPods may be causing an unexpected iPhone problem",
-    "why": "Technical issues with accessories can frustrate customers and hurt product trust."
+    "date": "2027-01-01",
+    "link": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing",
+    "plain": "A book excerpt discussed market concentration and risks related to artificial intelligence valuations.",
+    "source": "Kiplinger",
+    "summary": "In this excerpt from his new book, \"Investing Through the Storm,\" Martin Pelletier discusses market concentration and emerging valuation risk.",
+    "tag": "neutral",
+    "title": "How Much Risk is AI Market Concentration Posing?",
+    "why": "It discusses general market risk rather than Apple specifically."
    },
    {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html",
-    "plain": "A group of seven major tech companies, including Apple, saw very small overall gains for the year.",
-    "source": "Investing.com",
-    "summary": "Investing.com -- An investor who put $1,000 into each of the Magnificent Seven stocks at the start of 2026 would have gone into the year\u2019s final trading day with a $31 loss.",
+    "date": "2027-01-01",
+    "link": "https://247wallst.com/investing/2027/01/01/everyone-is-chasing-flashy-ai-while-apple-collects-a-toll-on-two-billion-devices-im-still-buying/",
+    "plain": "An author highlighted that Apple collects money from two billion active devices despite rising memory costs.",
+    "source": "24/7 Wall St.",
+    "summary": "While investors pour money into AI rockets, one retirement-minded buyer keeps funneling cash into a stock with a 37 times earnings price tag and rising memory costs. The reason has less to do with chips than with who owns the door.",
+    "tag": "good",
+    "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices\u2014I\u2019m Still Buying",
+    "why": "A massive active user base brings in steady revenue."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.barchart.com/story/news/9506594/apple-stock-is-treading-water-but-this-aapl-play-has-made-serious-money",
+    "plain": "A commentator shared a specific strategy involving stock options that generated financial gains.",
+    "source": "Barchart",
+    "summary": "In two prior Barchart articles, I discussed shorting out-of-the-money Apple puts, and specifically, vertical AAPL put credit spreads. It's worked out well\u2014over 5% each time for 2 months. It's worth repeating.",
     "tag": "neutral",
-    "title": "How the Mag 7 became the Lag 7 in 2026",
-    "why": "This describes overall stock market performance rather than Apple's core business operations."
+    "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
+    "why": "Trading strategies describe stock market moves rather than company business operations."
    }
   ],
-  "overview": "Apple is holding a high level of parts for its devices while facing questions about its progress in artificial intelligence."
+  "overview": "Recent news discusses Apple's device usage, rising memory costs, and partner production updates, alongside broader market commentary on artificial intelligence."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 1.071,
   "city": "Cupertino",

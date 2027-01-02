@@ -102,6 +102,27 @@
  "news": [
   {
    "date": "2027-01-01",
+   "link": "https://www.tikr.com/blog/tariffs-strike-again-trump-raises-canadian-auto-tariffs-to-35-so-where-does-that-leave-ford?ref=yahoofinance&tlnk=yf-270101-2h65r9g2",
+   "source": "TIKR",
+   "summary": "Key TakeawaysFord Motor (F) closed at $12. 39 on December 31, when President Donald Trump announced an increase in tariffs on Canadian passenger vehicles from 25% to 35%.",
+   "title": "Tariffs Strike Again: Trump Raises Canadian Auto Tariffs to 35%. So Where Does That Leave Ford?"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.thestreet.com/automotive/ford-lower-priced-tremor-raptor-pickup-truck-options-americans-priced-out",
+   "source": "TheStreet",
+   "summary": "The automaker is protecting its entry-level pickups as the average price of a full-size truck approaches $68,000.",
+   "title": "Ford sends clear message to Americans priced out of trucks"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.tikr.com/blog/forget-ford-stellantis-has-more-to-lose-from-trumps-35-canadian-auto-tariff?ref=yahoofinance&tlnk=yf-270101-5wfw77w9",
+   "source": "TIKR",
+   "summary": "Key TakeawaysStellantis (STLA) closed at $3. 00 on December 31, when President Donald Trump announced a tariff increase on Canadian passenger vehicles and core auto parts from 25% to 35%.",
+   "title": "Forget Ford: Stellantis Has More to Lose From Trump\u2019s 35% Canadian Auto Tariff"
+  },
+  {
+   "date": "2027-01-01",
    "link": "https://www.freep.com/story/money/cars/2026/12/31/trump-canada-auto-tariff-hike-draws-industry-democrat-criticism/93443121007/",
    "source": "Detroit Free Press",
    "summary": "On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong.",
@@ -120,97 +141,76 @@
    "source": "24/7 Wall St.",
    "summary": "A retiree cashes out of a booming collector car market and wants to park his next prize inside a tax-deferred account. One obscure line in the federal tax code turns that clever move into a bill he never saw coming.",
    "title": "He Sells His 20-Year-Old Supercar at 66 After Prices Jump 28% in a Year. Buying the Next One Inside His 401(k) Looks Like the Perfect Tax Shelter, and It\u2019s the Opposite"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://stocktwits.com/news-articles/markets/equity/ford-cut-its-recalls-in-2026-and-still-had-more-than-any-other-automaker/cN3bg8QRagj",
-   "source": "Stocktwits",
-   "summary": "Data from NHTSA show Ford filed 101 recalls in 2026, compared to 53 by Stellantis and 29 by General Motors.",
-   "title": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.fool.com/investing/2026/12/31/fords-biggest-headache-could-become-a-little-less-painful/",
-   "source": "Motley Fool",
-   "summary": "It wouldn't be unusual if Ford once again led the U.S. auto industry in recalls, but here's an interesting angle about that.",
-   "title": "Ford's Biggest Headache Could Become a Little Less Painful"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/economy/policy/articles/top-midday-stories-trump-signs-162340324.html",
-   "source": "MT Newswires",
-   "summary": "All three major US stock indexes were down in late-morning trading on the last day of the year, whil",
-   "title": "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9a403927c4f2",
+  "digest": "5209235385b3",
   "items": [
    {
     "date": "2027-01-01",
+    "link": "https://www.tikr.com/blog/tariffs-strike-again-trump-raises-canadian-auto-tariffs-to-35-so-where-does-that-leave-ford?ref=yahoofinance&tlnk=yf-270101-2h65r9g2",
+    "plain": "President Trump raised taxes on passenger vehicles coming from Canada from 25 percent to 35 percent.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysFord Motor (F) closed at $12. 39 on December 31, when President Donald Trump announced an increase in tariffs on Canadian passenger vehicles from 25% to 35%.",
+    "tag": "bad",
+    "title": "Tariffs Strike Again: Trump Raises Canadian Auto Tariffs to 35%. So Where Does That Leave Ford?",
+    "why": "Higher taxes on imported vehicles increase costs for the automaker."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.thestreet.com/automotive/ford-lower-priced-tremor-raptor-pickup-truck-options-americans-priced-out",
+    "plain": "Ford is working to protect its lower-priced pickup trucks as full-size truck prices near $68,000.",
+    "source": "TheStreet",
+    "summary": "The automaker is protecting its entry-level pickups as the average price of a full-size truck approaches $68,000.",
+    "tag": "good",
+    "title": "Ford sends clear message to Americans priced out of trucks",
+    "why": "Protecting cheaper trucks helps keep budget-conscious buyers purchasing Fords."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.tikr.com/blog/forget-ford-stellantis-has-more-to-lose-from-trumps-35-canadian-auto-tariff?ref=yahoofinance&tlnk=yf-270101-5wfw77w9",
+    "plain": "Another car company, Stellantis, might lose more than Ford from the new 35 percent Canadian tax.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysStellantis (STLA) closed at $3. 00 on December 31, when President Donald Trump announced a tariff increase on Canadian passenger vehicles and core auto parts from 25% to 35%.",
+    "tag": "neutral",
+    "title": "Forget Ford: Stellantis Has More to Lose From Trump\u2019s 35% Canadian Auto Tariff",
+    "why": "It compares different car companies without directly changing Ford's business."
+   },
+   {
+    "date": "2027-01-01",
     "link": "https://www.freep.com/story/money/cars/2026/12/31/trump-canada-auto-tariff-hike-draws-industry-democrat-criticism/93443121007/",
-    "plain": "The president plans to raise taxes on cars and car parts coming from Canada.",
+    "plain": "Industry groups and Democrats criticized the plan to raise taxes on cars and car parts from Canada.",
     "source": "Detroit Free Press",
     "summary": "On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong.",
-    "tag": "bad",
+    "tag": "neutral",
     "title": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike",
-    "why": "Higher taxes on imported parts increase manufacturing costs for cars."
+    "why": "Public criticism shows disagreement but does not change business operations yet."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html",
-    "plain": "",
+    "plain": "Consumer stocks went down during late afternoon trading on Thursday.",
     "source": "MT Newswires",
     "summary": "Consumer stocks declined late Thursday afternoon with the State Street Consumer Staples Select Secto",
     "tag": "neutral",
     "title": "Sector Update: Consumer Stocks Lower in Late Afternoon Trading",
-    "why": ""
+    "why": "General market movement does not directly reflect Ford's specific business results."
    },
    {
     "date": "2026-12-31",
     "link": "https://247wallst.com/personal-finance/2026/12/31/he-sells-his-20-year-old-supercar-for-616000-at-66-after-prices-jump-28-in-a-year-buying-the-next-one-inside-his-401k-looks-like-the-perfect-tax-shelter-and-its-the-opposite/",
-    "plain": "",
+    "plain": "A retiree sold a collector car and learned about tax rules for buying the next one.",
     "source": "24/7 Wall St.",
     "summary": "A retiree cashes out of a booming collector car market and wants to park his next prize inside a tax-deferred account. One obscure line in the federal tax code turns that clever move into a bill he never saw coming.",
-    "tag": "good",
-    "title": "He Sells His 20-Year-Old Supercar at 66 After Prices Jump 28% in a Year. Buying the Next One Inside His 401(k) Looks Like the Perfect Tax Shelter, and It\u2019s the Opposite",
-    "why": ""
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://stocktwits.com/news-articles/markets/equity/ford-cut-its-recalls-in-2026-and-still-had-more-than-any-other-automaker/cN3bg8QRagj",
-    "plain": "Ford had 101 official product safety recalls in 2026, which was more than any other car company.",
-    "source": "Stocktwits",
-    "summary": "Data from NHTSA show Ford filed 101 recalls in 2026, compared to 53 by Stellantis and 29 by General Motors.",
-    "tag": "bad",
-    "title": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker",
-    "why": "Fixing recalled vehicles costs the company extra money and hurts its reputation."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.fool.com/investing/2026/12/31/fords-biggest-headache-could-become-a-little-less-painful/",
-    "plain": "",
-    "source": "Motley Fool",
-    "summary": "It wouldn't be unusual if Ford once again led the U.S. auto industry in recalls, but here's an interesting angle about that.",
     "tag": "neutral",
-    "title": "Ford's Biggest Headache Could Become a Little Less Painful",
-    "why": ""
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/economy/policy/articles/top-midday-stories-trump-signs-162340324.html",
-    "plain": "",
-    "source": "MT Newswires",
-    "summary": "All three major US stock indexes were down in late-morning trading on the last day of the year, whil",
-    "tag": "bad",
-    "title": "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers",
-    "why": ""
+    "title": "He Sells His 20-Year-Old Supercar at 66 After Prices Jump 28% in a Year. Buying the Next One Inside His 401(k) Looks Like the Perfect Tax Shelter, and It\u2019s the Opposite",
+    "why": "This is a personal finance story about a collector car, not Ford's business."
    }
   ],
-  "overview": "Ford faces potential tariff increases on Canadian car parts and continues to deal with a high number of vehicle recalls compared to competitors."
+  "overview": "Recent news focuses on new taxes on cars made in Canada and efforts by Ford to keep its trucks affordable."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 1.883,
   "city": "Dearborn",

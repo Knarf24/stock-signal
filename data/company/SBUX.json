@@ -101,6 +101,34 @@
  },
  "news": [
   {
+   "date": "2027-01-02",
+   "link": "https://www.thestreet.com/restaurants/starbucks-menu-changes-beyond-coffee-2027",
+   "source": "TheStreet",
+   "summary": "The coffee giant is looking to expand a $6 billion business with new menu items aimed at afternoon customers.",
+   "title": "Starbucks makes a surprising move beyond coffee in 2027"
+  },
+  {
+   "date": "2027-01-02",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-buyers-were-betting-011109598.html",
+   "source": "Simply Wall St.",
+   "summary": "Starbucks investors spent much of 2026 watching very concrete moves, from a reported $2b cost reduction plan built around in house AI tools to a multi billion dollar rethink of its Japan presence. Holding Starbucks from the start of the year would have returned 28.9%, including dividends. If you were deciding on 1 January whether to buy, what did you need to believe about these shifting store counts, restructuring charges and margin repairs? The easy part of this move is behind Starbucks...",
+   "title": "What Starbucks (SBUX) Buyers Were Betting On"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.tikr.com/blog/starbucks-or-home-depot-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-270101-9m62vm2g",
+   "source": "TIKR",
+   "summary": "Key TakeawaysStarbucks recently raised its quarterly dividend to $0. 63 a share, its 16th straight annual increase.",
+   "title": "Starbucks or Home Depot: The One Dividend Stock I\u2019d Hold for the Next 10 Years"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://247wallst.com/personal-finance/2027/01/01/howard-schultz-is-leaving-seattle-before-its-9-9-income-tax-starts-in-2028-the-state-tax-that-hits-estates-over-3-million-is-already-here/",
+   "source": "24/7 Wall St.",
+   "summary": "Howard Schultz traded Seattle for Miami as a million-dollar income tax loomed. But a quieter Washington tax already reaches ordinary retirees with a paid-off house and a couple of IRAs, and most never see it coming.",
+   "title": "Howard Schultz Is Leaving Seattle Before Its 9.9% Income Tax Starts in 2028. The State Tax That Hits Estates Over $3 Million Is Already Here"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-registers-bigger-fall-214504811.html",
    "source": "Zacks",
@@ -113,104 +141,76 @@
    "source": "24/7 Wall St.",
    "summary": "One coffee giant pays more than it earns, another is still recovering from a food-safety scare, and a third survived a pandemic dividend cut. Which restaurant payer has the cash to keep raising while its growth plan plays out?",
    "title": "Starbucks and 2 Other Restaurant Stocks That Pay Investors While They Wait for Growth"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.trefis.com/stock/sbux/articles/640408/starbucks-owners-need-time-100-000-once-fell-to-18-000/2026-12-30",
-   "source": "Trefis",
-   "summary": "If you own Starbucks and plan to retire in the next few years, the stock is up about 29% over the past year, counting dividends. Many owners now ask whether it is too late to buy more. For money you will soon live on, the bigger question is what a fall would cost if it came just when you need to sell.",
-   "title": "Starbucks Owners Need Time: $100,000 Once Fell To $18,000"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.thestreet.com/retail/starbucks-makes-a-new-years-decision-coffee-drinkers-should-know",
-   "source": "TheStreet",
-   "summary": "Starting the new year means making resolutions, recovering from holiday celebrations, or simply getting back into a familiar routine, like grabbing Starbucks.",
-   "title": "Starbucks makes a New Year's decision coffee drinkers will want to know"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.thestreet.com/restaurants/popular-tea-brand-closing-all-its-cafes",
-   "source": "TheStreet",
-   "summary": "There\u2019s a reason why Starbucks exited the same space.",
-   "title": "Another cafe chain shuts down all locations for one big reason"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-2-5x-loyalty-visit-140700648.html",
-   "source": "Zacks",
-   "summary": "MCD's loyalty members visit 2.5 times more often within a year of joining, but sustaining momentum hinges on attractive digital offers.",
-   "title": "Can McDonald's 2.5X Loyalty Visit Growth Sustain Customer Spending?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "cc927d855407",
+  "digest": "3ea23edbf97f",
   "items": [
+   {
+    "date": "2027-01-02",
+    "link": "https://www.thestreet.com/restaurants/starbucks-menu-changes-beyond-coffee-2027",
+    "plain": "Starbucks plans to grow a six billion dollar business by adding new menu items for afternoon customers.",
+    "source": "TheStreet",
+    "summary": "The coffee giant is looking to expand a $6 billion business with new menu items aimed at afternoon customers.",
+    "tag": "good",
+    "title": "Starbucks makes a surprising move beyond coffee in 2027",
+    "why": "New menu items can bring in more afternoon customers and money."
+   },
+   {
+    "date": "2027-01-02",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-buyers-were-betting-011109598.html",
+    "plain": "Starbucks worked on a two billion dollar cost cut using computer tools and rethought its Japan stores.",
+    "source": "Simply Wall St.",
+    "summary": "Starbucks investors spent much of 2026 watching very concrete moves, from a reported $2b cost reduction plan built around in house AI tools to a multi billion dollar rethink of its Japan presence. Holding Starbucks from the start of the year would have returned 28.9%, including dividends. If you were deciding on 1 January whether to buy, what did you need to believe about these shifting store counts, restructuring charges and margin repairs? The easy part of this move is behind Starbucks...",
+    "tag": "good",
+    "title": "What Starbucks (SBUX) Buyers Were Betting On",
+    "why": "Lowering costs helps the company save money."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.tikr.com/blog/starbucks-or-home-depot-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-270101-9m62vm2g",
+    "plain": "Starbucks raised its regular cash payment to shareholders to sixty three cents a share.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysStarbucks recently raised its quarterly dividend to $0. 63 a share, its 16th straight annual increase.",
+    "tag": "good",
+    "title": "Starbucks or Home Depot: The One Dividend Stock I\u2019d Hold for the Next 10 Years",
+    "why": "More money is returned to people who own shares."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://247wallst.com/personal-finance/2027/01/01/howard-schultz-is-leaving-seattle-before-its-9-9-income-tax-starts-in-2028-the-state-tax-that-hits-estates-over-3-million-is-already-here/",
+    "plain": "Former leader Howard Schultz moved from Seattle to Miami to avoid a local income tax.",
+    "source": "24/7 Wall St.",
+    "summary": "Howard Schultz traded Seattle for Miami as a million-dollar income tax loomed. But a quieter Washington tax already reaches ordinary retirees with a paid-off house and a couple of IRAs, and most never see it coming.",
+    "tag": "neutral",
+    "title": "Howard Schultz Is Leaving Seattle Before Its 9.9% Income Tax Starts in 2028. The State Tax That Hits Estates Over $3 Million Is Already Here",
+    "why": "This is a personal move that does not change daily operations."
+   },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-registers-bigger-fall-214504811.html",
-    "plain": "The share price dropped by one and a half percent to reach one hundred five dollars and seventy-one cents.",
+    "plain": "The stock price of Starbucks dropped slightly to one hundred five dollars and seventy one cents.",
     "source": "Zacks",
     "summary": "Starbucks (SBUX) reached $105.71 at the closing of the latest trading day, reflecting a -1.55% change compared to its last close.",
     "tag": "neutral",
     "title": "Starbucks (SBUX) Registers a Bigger Fall Than the Market: Important Facts to Note",
-    "why": "Stock price changes do not directly affect daily store business."
+    "why": "Stock price changes happen daily in the market."
    },
    {
     "date": "2026-12-31",
     "link": "https://247wallst.com/investing/2026/12/31/starbucks-and-2-other-restaurant-stocks-that-pay-investors-while-they-wait-for-growth/",
-    "plain": "The company pays out more money to investors than it currently earns in profit.",
+    "plain": "Reports noted that the coffee giant currently pays out more cash than it earns.",
     "source": "24/7 Wall St.",
     "summary": "One coffee giant pays more than it earns, another is still recovering from a food-safety scare, and a third survived a pandemic dividend cut. Which restaurant payer has the cash to keep raising while its growth plan plays out?",
     "tag": "bad",
     "title": "Starbucks and 2 Other Restaurant Stocks That Pay Investors While They Wait for Growth",
-    "why": "Paying out more than it earns can drain cash reserves."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.trefis.com/stock/sbux/articles/640408/starbucks-owners-need-time-100-000-once-fell-to-18-000/2026-12-30",
-    "plain": "The value of investments in the company has gone up by twenty-nine percent over the past year.",
-    "source": "Trefis",
-    "summary": "If you own Starbucks and plan to retire in the next few years, the stock is up about 29% over the past year, counting dividends. Many owners now ask whether it is too late to buy more. For money you will soon live on, the bigger question is what a fall would cost if it came just when you need to sell.",
-    "tag": "neutral",
-    "title": "Starbucks Owners Need Time: $100,000 Once Fell To $18,000",
-    "why": "Past stock performance does not change daily store operations."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.thestreet.com/retail/starbucks-makes-a-new-years-decision-coffee-drinkers-should-know",
-    "plain": "People are returning to their regular routines of buying coffee after the holidays.",
-    "source": "TheStreet",
-    "summary": "Starting the new year means making resolutions, recovering from holiday celebrations, or simply getting back into a familiar routine, like grabbing Starbucks.",
-    "tag": "good",
-    "title": "Starbucks makes a New Year's decision coffee drinkers will want to know",
-    "why": "Regular customer visits bring in steady store revenue."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.thestreet.com/restaurants/popular-tea-brand-closing-all-its-cafes",
-    "plain": "Another unspecified cafe chain closed all its locations, similar to a previous exit by Starbucks.",
-    "source": "TheStreet",
-    "summary": "There\u2019s a reason why Starbucks exited the same space.",
-    "tag": "neutral",
-    "title": "Another cafe chain shuts down all locations for one big reason",
-    "why": "It reports past business decisions without affecting current operations."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-2-5x-loyalty-visit-140700648.html",
-    "plain": "A competing restaurant chain saw loyalty members visit much more often within a year.",
-    "source": "Zacks",
-    "summary": "MCD's loyalty members visit 2.5 times more often within a year of joining, but sustaining momentum hinges on attractive digital offers.",
-    "tag": "neutral",
-    "title": "Can McDonald's 2.5X Loyalty Visit Growth Sustain Customer Spending?",
-    "why": "This news is about a competitor, not Starbucks directly."
+    "why": "Paying out more than it earns can strain company finances."
    }
   ],
-  "overview": "Recent news covers stock price drops, dividend payments, historical value changes, and routine coffee trends."
+  "overview": "Recent news covers Starbucks expanding its menu, cutting costs using computer tools, raising its cash payments to shareholders, and changes involving its former leader."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.981,
   "city": "Seattle",

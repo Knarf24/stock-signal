@@ -101,116 +101,116 @@
  },
  "news": [
   {
-   "date": "2027-01-01",
-   "link": "https://www.fool.com/investing/2026/12/31/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quarters-ever/",
+   "date": "2027-01-02",
+   "link": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026",
+   "source": "TheStreet",
+   "summary": "She walked away from Wall Street\u2019s biggest winner.",
+   "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026"
+  },
+  {
+   "date": "2027-01-02",
+   "link": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/",
    "source": "Motley Fool",
-   "summary": "A look at how chip stocks fared after similarly awful quarters makes a good case for keeping a position in the fund small.",
-   "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?"
+   "summary": "One of these companies has a particularly good reason to consider a split, but recent history gives investors little reason to get excited about one.",
+   "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First."
+  },
+  {
+   "date": "2027-01-02",
+   "link": "https://www.fool.com/retirement/2027/01/01/inflation-is-running-hot-3-ways-retirees-can-protect-their-income-in-2027/",
+   "source": "Motley Fool",
+   "summary": "Give your retirement portfolio some breathing room.",
+   "title": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027."
+  },
+  {
+   "date": "2027-01-02",
+   "link": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html",
+   "source": "Simply Wall St.",
+   "summary": "California voters just drew a line under a high-stakes tax fight, and that matters for some of the most closely watched technology stocks on your screen. With wealth taxes off the table for now and new limits on how future levies can be designed, the risk calculus for big California-linked platforms has shifted. This article unpacks that story and walks through three large-cap tech stocks that look especially exposed to this policy reset. The three stocks covered next are just a starting...",
+   "title": "NVIDIA Stock And California Tech Shares After The Tax Fight \u0c2e\u0c41\u0c17"
   },
   {
    "date": "2027-01-01",
-   "link": "https://www.fool.com/investing/2026/12/31/quanta-services-637-billion-backlog-explained/",
-   "source": "Motley Fool",
-   "summary": "This AI power play still has a bright future.",
-   "title": "Quanta Services' $63.7 Billion Backlog, Explained"
+   "link": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
+   "source": "Yahoo Finance",
+   "summary": "It's a new year and a new day for your portfolio.",
+   "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year"
   },
   {
    "date": "2027-01-01",
-   "link": "https://www.fool.com/investing/2026/12/31/why-jetblue-stock-dived-by-almost-14-today/",
-   "source": "Motley Fool",
-   "summary": "The price of its No. 1 input jumped that day.",
-   "title": "Why JetBlue Stock Dived by Almost 14% Today"
-  },
-  {
-   "date": "2027-01-01",
-   "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html",
-   "source": "Benzinga",
-   "summary": "Quick Read Michael Burry warned that Nvidia and the broader AI industry could face years of losses as massive infrastructure spending, complex financing arrangements and questions about future demand expose weaknesses in the AI boom. Burry argues that AI companies...",
-   "title": "Michael Burry Thinks AI\u2019s Biggest Boom Is Already Over \u2014 Nvidia Is at the Center of His Warning"
-  },
-  {
-   "date": "2027-01-01",
-   "link": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/",
-   "source": "Motley Fool",
-   "summary": "Wall Street's fear gauge spiked, retreated, and jumped again. These weeks showed that trying to sell and buy back in can cause trouble.",
-   "title": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility"
-  },
-  {
-   "date": "2027-01-01",
-   "link": "https://www.fool.com/investing/2026/12/31/why-savara-stock-flatlined-on-thursday/",
-   "source": "Motley Fool",
-   "summary": "A regulatory decision on the biotech's leading drug candidate has been delayed.",
-   "title": "Why Savara Stock Flatlined on Thursday"
+   "link": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/",
+   "source": "24/7 Wall St.",
+   "summary": "Lisa Su bet the company on a turnaround when few believed in it, and patient shareholders got paid far beyond what the market delivered. Now a steep valuation and a quiet portfolio risk raise a harder question about what to do next.",
+   "title": "AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9081ce25aaf7",
+  "digest": "6528535aaa0d",
   "items": [
    {
-    "date": "2027-01-01",
-    "link": "https://www.fool.com/investing/2026/12/31/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quarters-ever/",
-    "plain": "A report looked at whether to sell a group of chip company stocks after a very bad quarter.",
-    "source": "Motley Fool",
-    "summary": "A look at how chip stocks fared after similarly awful quarters makes a good case for keeping a position in the fund small.",
+    "date": "2027-01-02",
+    "link": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026",
+    "plain": "An investor named Cathie Wood sold her shares of Nvidia to invest in other technology companies.",
+    "source": "TheStreet",
+    "summary": "She walked away from Wall Street\u2019s biggest winner.",
     "tag": "neutral",
-    "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
-    "why": "It discusses general market funds rather than Nvidia's specific operations."
+    "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+    "why": "Selling shares changes ownership, not the company's daily operations."
    },
    {
-    "date": "2027-01-01",
-    "link": "https://www.fool.com/investing/2026/12/31/quanta-services-637-billion-backlog-explained/",
-    "plain": "Quanta Services has a large amount of future work lined up, keeping its power and artificial intelligence outlook bright.",
+    "date": "2027-01-02",
+    "link": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/",
+    "plain": "",
     "source": "Motley Fool",
-    "summary": "This AI power play still has a bright future.",
+    "summary": "One of these companies has a particularly good reason to consider a split, but recent history gives investors little reason to get excited about one.",
+    "tag": "neutral",
+    "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+    "why": ""
+   },
+   {
+    "date": "2027-01-02",
+    "link": "https://www.fool.com/retirement/2027/01/01/inflation-is-running-hot-3-ways-retirees-can-protect-their-income-in-2027/",
+    "plain": "",
+    "source": "Motley Fool",
+    "summary": "Give your retirement portfolio some breathing room.",
+    "tag": "neutral",
+    "title": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027.",
+    "why": ""
+   },
+   {
+    "date": "2027-01-02",
+    "link": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html",
+    "plain": "California voters rejected a new wealth tax, removing extra financial pressure from companies based in the state.",
+    "source": "Simply Wall St.",
+    "summary": "California voters just drew a line under a high-stakes tax fight, and that matters for some of the most closely watched technology stocks on your screen. With wealth taxes off the table for now and new limits on how future levies can be designed, the risk calculus for big California-linked platforms has shifted. This article unpacks that story and walks through three large-cap tech stocks that look especially exposed to this policy reset. The three stocks covered next are just a starting...",
     "tag": "good",
-    "title": "Quanta Services' $63.7 Billion Backlog, Explained",
-    "why": "Strong power infrastructure supports high demand for artificial intelligence data centers."
+    "title": "NVIDIA Stock And California Tech Shares After The Tax Fight \u0c2e\u0c41\u0c17",
+    "why": "Lower tax risks help protect company profits."
    },
    {
     "date": "2027-01-01",
-    "link": "https://www.fool.com/investing/2026/12/31/why-jetblue-stock-dived-by-almost-14-today/",
-    "plain": "JetBlue stock dropped by nearly fourteen percent because its main business cost went up.",
-    "source": "Motley Fool",
-    "summary": "The price of its No. 1 input jumped that day.",
+    "link": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
+    "plain": "",
+    "source": "Yahoo Finance",
+    "summary": "It's a new year and a new day for your portfolio.",
     "tag": "neutral",
-    "title": "Why JetBlue Stock Dived by Almost 14% Today",
-    "why": "This news is about an airline company and does not involve Nvidia."
+    "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+    "why": ""
    },
    {
     "date": "2027-01-01",
-    "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html",
-    "plain": "An investor warned that Nvidia and the artificial intelligence industry might face years of losses due to high spending and uncertain demand.",
-    "source": "Benzinga",
-    "summary": "Quick Read Michael Burry warned that Nvidia and the broader AI industry could face years of losses as massive infrastructure spending, complex financing arrangements and questions about future demand expose weaknesses in the AI boom. Burry argues that AI companies...",
-    "tag": "bad",
-    "title": "Michael Burry Thinks AI\u2019s Biggest Boom Is Already Over \u2014 Nvidia Is at the Center of His Warning",
-    "why": "Warnings of dropping demand and heavy spending threaten future sales growth."
-   },
-   {
-    "date": "2027-01-01",
-    "link": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/",
-    "plain": "Recent stock market swings showed that trying to time buying and selling can cause trouble.",
-    "source": "Motley Fool",
-    "summary": "Wall Street's fear gauge spiked, retreated, and jumped again. These weeks showed that trying to sell and buy back in can cause trouble.",
+    "link": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/",
+    "plain": "",
+    "source": "24/7 Wall St.",
+    "summary": "Lisa Su bet the company on a turnaround when few believed in it, and patient shareholders got paid far beyond what the market delivered. Now a steep valuation and a quiet portfolio risk raise a harder question about what to do next.",
     "tag": "neutral",
-    "title": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
-    "why": "It offers general advice about stock market ups and downs."
-   },
-   {
-    "date": "2027-01-01",
-    "link": "https://www.fool.com/investing/2026/12/31/why-savara-stock-flatlined-on-thursday/",
-    "plain": "A decision by regulators about a medical drug from Savara was delayed.",
-    "source": "Motley Fool",
-    "summary": "A regulatory decision on the biotech's leading drug candidate has been delayed.",
-    "tag": "neutral",
-    "title": "Why Savara Stock Flatlined on Thursday",
-    "why": "This is about a biotech company and has no connection to Nvidia."
+    "title": "AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became",
+    "why": ""
    }
   ],
-  "overview": "Recent news discusses general chip industry trends, market volatility, and a warning that massive artificial intelligence spending might face future challenges."
+  "overview": "Recent news covers stock sales, tax rules in California, and general lessons for investors."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 2.318,
   "city": "Santa Clara",

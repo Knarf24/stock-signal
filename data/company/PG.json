@@ -117,6 +117,13 @@
   },
   {
    "date": "2026-12-31",
+   "link": "https://www.marketbeat.com/articles/3-dividend-kings-built-to-compound-wealth-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "source": "MarketBeat",
+   "summary": "Stanley Black & Decker, Sysco, and Procter & Gamble enter 2027 with dividend-growth streaks of 50-plus years and company-specific catalysts that could support both income and capital gains.",
+   "title": "3 Dividend Kings Built to Compound Wealth in 2027"
+  },
+  {
+   "date": "2026-12-31",
    "link": "https://finance.yahoo.com/markets/stocks/articles/p-g-pg-beat-estimates-161002105.html",
    "source": "Zacks",
    "summary": "P&G (PG) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
@@ -135,83 +142,76 @@
    "source": "Trefis",
    "summary": "When prices start climbing faster, many investors reach for an oil stock such as Chevron, on the idea that what hurts the rest of your money helps an oil company. US consumer prices rose about 3.7% in the 12 months to November, faster than in 2025, so it's a fair time to test that idea. Over the past 30 years, Chevron has usually done a little better than the market when inflation picked up. What the record barely shows is the thing people buy it for: making up for a year when the rest of the ma",
    "title": "Chevron's Inflation Edge Is Smaller Than It Looks"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/kimberly-clark-sustain-operating-margin-122400420.html",
-   "source": "Zacks",
-   "summary": "Kimberly-Clark's productivity gains strengthen margins, but can cost efficiencies offset pricing pressures and sustain profitability in 2027?",
-   "title": "Can Kimberly-Clark Sustain Its Operating Margin Momentum in 2027?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "cd853a7a9dd7",
+  "digest": "d5800b571d57",
   "items": [
    {
     "date": "2026-12-31",
     "link": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026",
-    "plain": "Stock market followers are told to rebalance their portfolios using the Dogs of the Dow strategy.",
+    "plain": "Stock pickers are adjusting their lists of high-yielding shares for the year 2027.",
     "source": "Kiplinger",
     "summary": "It's time for followers of the Dogs of the Dow stock-picking strategy to rebalance their portfolios.",
     "tag": "neutral",
     "title": "What Are the Dogs of the Dow for 2027?",
-    "why": "This is a general stock strategy update without direct business impact."
+    "why": "This is a general stock strategy update."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.tikr.com/blog/a-o-smith-or-procter-gamble-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261231-6mwvrvf7",
-    "plain": "An article discusses picking a dividend stock to hold for the next twenty years.",
+    "plain": "Financial analysts are comparing the company against other businesses for long-term profit sharing.",
     "source": "TIKR",
     "summary": "Key TakeawaysA. O. Smith yields 2.",
     "tag": "neutral",
     "title": "A. O. Smith or Procter & Gamble: I Can Only Pick One Dividend Stock for the Next 20 Years. Here\u2019s Mine",
-    "why": "Opinion piece discussing long term holding choices."
+    "why": "It is just an opinion piece comparing potential returns."
+   },
+   {
+    "date": "2026-12-31",
+    "link": "https://www.marketbeat.com/articles/3-dividend-kings-built-to-compound-wealth-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance",
+    "plain": "The company enters 2027 with a streak of increasing profit sharing lasting over fifty years.",
+    "source": "MarketBeat",
+    "summary": "Stanley Black & Decker, Sysco, and Procter & Gamble enter 2027 with dividend-growth streaks of 50-plus years and company-specific catalysts that could support both income and capital gains.",
+    "tag": "good",
+    "title": "3 Dividend Kings Built to Compound Wealth in 2027",
+    "why": "Shows steady financial health and long-term reliability."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/p-g-pg-beat-estimates-161002105.html",
-    "plain": "Analysts suggest the company has a history of beating profit estimates in its financial reports.",
+    "plain": "Analysts look at past financial reports to guess if upcoming profit announcements will exceed expectations.",
     "source": "Zacks",
     "summary": "P&G (PG) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Will P&G (PG) Beat Estimates Again in Its Next Earnings Report?",
-    "why": "Strong profit history shows healthy business operations."
+    "why": "It is only a prediction of a financial report."
    },
    {
     "date": "2026-12-31",
     "link": "https://247wallst.com/investing/2026/12/31/stagflation-fears-are-creeping-back-in-2027-5-unstoppable-dividend-kings-built-for-it/",
-    "plain": "The company is highlighted as a steady dividend payer able to raise prices during inflation.",
+    "plain": "Experts note the company can raise prices during inflation without losing customers.",
     "source": "24/7 Wall St.",
     "summary": "Inflation is already climbing while growth still holds up, and income investors have a narrow window to get ready. We screened for long-tenured dividend payers that can raise prices without losing customers, and one steelmaker carries a catch.",
     "tag": "good",
     "title": "Stagflation Fears Are Creeping Back in 2027: 5 Unstoppable Dividend Kings Built for It",
-    "why": "Raising prices without losing customers protects profit margins."
+    "why": "Helps protect profit margins when overall prices rise."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.trefis.com/stock/cvx/articles/640703/chevron-s-inflation-edge-is-smaller-than-it-looks/2026-12-31",
-    "plain": "An article discusses how oil stocks perform during rising consumer prices.",
+    "plain": "Financial reports show overall consumer prices are rising faster than they did last year.",
     "source": "Trefis",
     "summary": "When prices start climbing faster, many investors reach for an oil stock such as Chevron, on the idea that what hurts the rest of your money helps an oil company. US consumer prices rose about 3.7% in the 12 months to November, faster than in 2025, so it's a fair time to test that idea. Over the past 30 years, Chevron has usually done a little better than the market when inflation picked up. What the record barely shows is the thing people buy it for: making up for a year when the rest of the ma",
     "tag": "neutral",
     "title": "Chevron's Inflation Edge Is Smaller Than It Looks",
-    "why": "The article focuses on energy companies rather than Procter and Gamble."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/kimberly-clark-sustain-operating-margin-122400420.html",
-    "plain": "A competitor works to maintain its profit margins and productivity gains against pricing pressures.",
-    "source": "Zacks",
-    "summary": "Kimberly-Clark's productivity gains strengthen margins, but can cost efficiencies offset pricing pressures and sustain profitability in 2027?",
-    "tag": "neutral",
-    "title": "Can Kimberly-Clark Sustain Its Operating Margin Momentum in 2027?",
-    "why": "This discusses a competitor's business operations, not Procter and Gamble."
+    "why": "Describes general economic trends rather than company actions."
    }
   ],
-  "overview": "Recent news discusses stock market strategies, dividend reliability during inflation, and upcoming earnings reports for Procter and Gamble."
+  "overview": "Procter & Gamble is recognized for its long history of sharing profits with shareholders and its ability to raise prices without losing buyers."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.334,
   "city": "Cincinnati",

@@ -21,6 +21,20 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/gtn-nflx-better-value-stock-154002669.html",
+   "source": "Zacks",
+   "summary": "GTN vs. NFLX: Which Stock Is the Better Value Option?",
+   "title": "GTN or NFLX: Which Is the Better Value Stock Right Now?"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://247wallst.com/investing/2027/01/01/jim-cramer-warns-that-passive-investing-can-punish-great-companies-for-problems-they-dont-have/",
+   "source": "24/7 Wall St.",
+   "summary": "Meta and Netflix run completely different businesses, yet they fell almost in unison to close the year. Jim Cramer says an invisible force is dragging strong stocks together, and it changes how you should read your next portfolio drop.",
+   "title": "Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don\u2019t Have"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://www.trefis.com/stock/nflx/articles/640756/own-netflix-stock-watch-its-slowing-sales-growth/2026-12-31",
    "source": "Trefis",
@@ -47,26 +61,32 @@
    "source": "GuruFocus.com",
    "summary": "Netflix Scores Historic NFL Win With Massive 36 Million Christmas Audience",
    "title": "Netflix Smashes 37-Year NFL Record, but Michael Burry Sees Trouble"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/media-advertising/articles/michael-burry-warns-netflix-despite-111809727.html",
-   "source": "GuruFocus.com",
-   "summary": "The investor believes rising content costs could put pressure on Netflix's profit margins.",
-   "title": "Michael Burry Warns Netflix Despite Record 36 Million NFL Viewers"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-could-chase-risky-001018106.html",
-   "source": "Simply Wall St.",
-   "summary": "Michael Burry has warned that Netflix (NasdaqGS:NFLX) could pursue a large acquisition as subscriber growth stalls. Burry flagged NBCUniversal as a potential Netflix target, highlighting the size and complexity such a transaction could involve. He argued that a major deal could pressure Netflix profit margins and offset recent gains in financial efficiency. Burry also suggested that share buybacks might be a less risky way for Netflix to return cash to shareholders than a big...",
-   "title": "Netflix (NFLX) Could Chase A Risky Acquisition As Growth Slows"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "2bb66870bb79",
+  "digest": "7b1b07d47dc6",
   "items": [
+   {
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/gtn-nflx-better-value-stock-154002669.html",
+    "plain": "Financial sites are comparing Netflix with another company to see which is a better purchase.",
+    "source": "Zacks",
+    "summary": "GTN vs. NFLX: Which Stock Is the Better Value Option?",
+    "tag": "neutral",
+    "title": "GTN or NFLX: Which Is the Better Value Stock Right Now?",
+    "why": "It is just an opinion piece comparing two companies."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://247wallst.com/investing/2027/01/01/jim-cramer-warns-that-passive-investing-can-punish-great-companies-for-problems-they-dont-have/",
+    "plain": "A commentator warns that big market funds can pull down strong companies even when they are doing well.",
+    "source": "24/7 Wall St.",
+    "summary": "Meta and Netflix run completely different businesses, yet they fell almost in unison to close the year. Jim Cramer says an invisible force is dragging strong stocks together, and it changes how you should read your next portfolio drop.",
+    "tag": "neutral",
+    "title": "Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don\u2019t Have",
+    "why": "Stock market fund movements do not change the core business."
+   },
    {
     "date": "2026-12-31",
     "link": "https://www.trefis.com/stock/nflx/articles/640756/own-netflix-stock-watch-its-slowing-sales-growth/2026-12-31",
@@ -75,62 +95,42 @@
     "summary": "Netflix's profits look like the reassuring part of owning the stock. Over the twelve months to September, the company kept about 31% of its sales as operating profit, more than at any other quarter end in ten years. The number that should worry a holder is sales growth, which slowed in each of the last three reported quarters, to about 12% in the quarter that ended in September. For a growth stock, that matters more than the margin.",
     "tag": "mixed",
     "title": "Own Netflix Stock? Watch Its Slowing Sales Growth",
-    "why": "High profit is good, but slower sales growth is concerning for future expansion."
+    "why": "High profit is good, but slowing sales growth is a concern."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.trefis.com/stock/nflx/articles/640788/netflix-stock-at-half-off-was-never-the-bottom/2026-12-31",
-    "plain": "History shows that when the stock price falls by half, it often drops even lower before recovering.",
+    "plain": "Historical data shows that when the company stock price dropped by half, it often kept falling before recovering.",
     "source": "Trefis",
     "summary": "When a famous stock loses half its value, buying it can look easy, because great companies come back. Netflix's own record mostly backs that up: it has fallen by half five times since 2002 and climbed back to its old high every time. What the record does not back is buying the moment the price first looks like half off. In all five falls the stock kept dropping after that point, and in three of them it lost more than half of what was left. Netflix now sits about 53% below its June 2025 record hi",
     "tag": "neutral",
     "title": "Netflix Stock At Half Off Was Never The Bottom",
-    "why": "This describes past stock price movements rather than core business operations."
+    "why": "This is about stock price history rather than business operations."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.barchart.com/story/news/9493638/michael-burry-is-worried-about-growth-at-netflix-but-its-fundamentals-remain-solid",
-    "plain": "An investor named Michael Burry worries that Netflix might buy another company foolishly just to grow.",
+    "plain": "An investor worries that Netflix might make a foolish company purchase just to grow faster.",
     "source": "Barchart",
     "summary": "Burry fears Netflix may pursue a \"dumb\" acquisition in an attempt to return to growth.",
     "tag": "bad",
     "title": "Michael Burry Is Worried About Growth at Netflix, But Its Fundamentals Remain Solid",
-    "why": "A poorly planned company purchase could waste money and harm the business."
+    "why": "A bad purchase can waste money and hurt the company."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-smashes-37-nfl-record-132827035.html",
-    "plain": "Netflix set a massive record by drawing 36 million viewers for a Christmas football broadcast.",
+    "plain": "Netflix brought in a massive audience of 36 million people for a Christmas football broadcast, breaking a record.",
     "source": "GuruFocus.com",
     "summary": "Netflix Scores Historic NFL Win With Massive 36 Million Christmas Audience",
     "tag": "good",
     "title": "Netflix Smashes 37-Year NFL Record, but Michael Burry Sees Trouble",
-    "why": "Attracting huge audiences helps bring in more attention and potential customers."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/media-advertising/articles/michael-burry-warns-netflix-despite-111809727.html",
-    "plain": "Even with record football viewership, rising costs for shows and sports could hurt profit margins.",
-    "source": "GuruFocus.com",
-    "summary": "The investor believes rising content costs could put pressure on Netflix's profit margins.",
-    "tag": "bad",
-    "title": "Michael Burry Warns Netflix Despite Record 36 Million NFL Viewers",
-    "why": "Higher expenses leave the company with less money kept as profit."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-could-chase-risky-001018106.html",
-    "plain": "As subscriber growth slows, Netflix might buy another large company, which could harm its profits.",
-    "source": "Simply Wall St.",
-    "summary": "Michael Burry has warned that Netflix (NasdaqGS:NFLX) could pursue a large acquisition as subscriber growth stalls. Burry flagged NBCUniversal as a potential Netflix target, highlighting the size and complexity such a transaction could involve. He argued that a major deal could pressure Netflix profit margins and offset recent gains in financial efficiency. Burry also suggested that share buybacks might be a less risky way for Netflix to return cash to shareholders than a big...",
-    "tag": "bad",
-    "title": "Netflix (NFLX) Could Chase A Risky Acquisition As Growth Slows",
-    "why": "A large and complex purchase could increase costs and offset financial gains."
+    "why": "Attracting a huge audience helps the business grow."
    }
   ],
-  "overview": "Netflix is making strong profits and attracting huge crowds for live sports events like football. However, experts worry that slowing sales growth might push the company to make risky purchases."
+  "overview": "Netflix set a massive viewing record with a Christmas football broadcast, but experts worry about its slowing sales growth and the risk of a bad purchase."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 1.59,
   "city": "Los Gatos",

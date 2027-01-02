@@ -101,6 +101,13 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "link": "https://www.tikr.com/blog/a-72-year-old-with-350000-in-dominion-hr-block-and-american-homes-4-rent-collects-1139-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-270101-wgqj89fv",
+   "source": "TIKR",
+   "summary": "Key TakeawaysA $350,000 portfolio split evenly across Dominion Energy, H&R Block and American Homes 4 Rent pays about $14,000 a year in dividends at today\u2019s prices, a 4. 0% yield.",
+   "title": "A 72-Year-Old With $350,000 in Dominion, H&R Block and American Homes 4 Rent Collects $1,169 a Month in Dividends. How Safe Is Each Check?"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-suffers-larger-214503796.html",
    "source": "Zacks",
@@ -134,83 +141,76 @@
    "source": "TIKR",
    "summary": "Key TakeawaysA new study of 521 energy companies finds the permitting law Trump is touting cuts upstream oil producers\u2019 value by 7. 1%, while renewable power generators gain 4.",
    "title": "Trump\u2019s Permitting Law Cuts Upstream Oil Producers\u2019 Value 7.1%, Economists Find. So Where Does That Leave Exxon?"
-  },
-  {
-   "date": "2026-12-29",
-   "link": "https://www.trefis.com/stock/gev/articles/639695/ge-vernova-stock-s-high-cash-yield-depends-on-orders/2026-12-29",
-   "source": "Trefis",
-   "summary": "GE Vernova's free cash flow over the twelve months to September equaled 7.9% of its market value at Monday's close, against 4.2% for the median S&P 500 company. A yield that high usually means a business on sale or one the market expects to shrink. GE Vernova is growing, but its cash has run far ahead of its profit as customers pay to lock in equipment, so the yield is only as solid as the orders behind it.",
-   "title": "GE Vernova Stock's High Cash Yield Depends On Orders"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "9eb4ebc03312",
+  "digest": "df283541e3e1",
   "items": [
+   {
+    "date": "2027-01-01",
+    "link": "https://www.tikr.com/blog/a-72-year-old-with-350000-in-dominion-hr-block-and-american-homes-4-rent-collects-1139-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-270101-wgqj89fv",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysA $350,000 portfolio split evenly across Dominion Energy, H&R Block and American Homes 4 Rent pays about $14,000 a year in dividends at today\u2019s prices, a 4. 0% yield.",
+    "tag": "neutral",
+    "title": "A 72-Year-Old With $350,000 in Dominion, H&R Block and American Homes 4 Rent Collects $1,169 a Month in Dividends. How Safe Is Each Check?",
+    "why": ""
+   },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-suffers-larger-214503796.html",
-    "plain": "NextEra Energy saw its share price drop by 1.07 percent, falling more than the general market.",
+    "plain": "NextEra Energy's stock price dropped by 1.07 percent during the trading session, falling more than the general market.",
     "source": "Zacks",
     "summary": "NextEra Energy (NEE) concluded the recent trading session at $82.23, signifying a -1.07% move from its prior day's close.",
     "tag": "neutral",
     "title": "NextEra Energy (NEE) Suffers a Larger Drop Than the General Market: Key Insights",
-    "why": "Stock price changes do not change daily business operations."
+    "why": "Stock price changes do not directly impact everyday business operations."
    },
    {
     "date": "2026-12-30",
     "link": "https://finance.yahoo.com/markets/stocks/articles/billionaires-quietly-loaded-5-stocks-204205872.html",
-    "plain": "Wealthy investors bought certain stocks before a market-wide sell-off caused by tech drops and a rate hike.",
+    "plain": "",
     "source": "Insider Monkey",
     "summary": "On the surface, the third quarter of 2026 painted a perfect picture of the market. The stocks saw near-record highs, and the spending on AI was still growing. Then the buzz started to go down. Memory and chip stocks witnessed a sell-off that soon spread into technology and beyond. The Federal Reserve\u2019s rate hike further [\u2026]",
     "tag": "neutral",
     "title": "Billionaires Quietly Loaded Up on These 5 Stocks Before the Sell-Off",
-    "why": "Market trends and investor habits do not directly impact operations."
+    "why": ""
    },
    {
     "date": "2026-12-30",
     "link": "https://247wallst.com/investing/2026/12/30/3-utility-dividend-stocks-to-buy-in-january-including-one-yielding-nearly-4/",
-    "plain": "Data centers are turning utility companies into income investments, though one pick faces a past dividend cut and a pending merger.",
+    "plain": "",
     "source": "24/7 Wall St.",
     "summary": "Data centers are turning sleepy utilities into income plays, but one pick carries a dividend cut in its past and a pending merger that leaves regulators holding the cards. Which of three power providers deserves a retiree's money?",
-    "tag": "good",
+    "tag": "neutral",
     "title": "3 Utility Dividend Stocks to Buy in January Including One Yielding Nearly 4%",
-    "why": "Data centers create new demand for power."
+    "why": ""
    },
    {
     "date": "2026-12-29",
     "link": "https://www.trefis.com/stock/d/articles/639089/dominion-energy-stock-is-now-a-growth-bet/2026-12-29",
-    "plain": "Dominion Energy grew its revenue by about 22 percent over twelve months, turning it into a growth bet.",
+    "plain": "",
     "source": "Trefis",
     "summary": "Dominion Energy is the kind of stock you own for a steady payout from a power company, not for fast growth. Yet its revenue grew about 22% over the twelve months to September 2026. We think that new pace, which Dominion has kept up for only one year, is where nearly all of the stock's upside from here would come from.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Dominion Energy Stock Is Now A Growth Bet",
-    "why": "This news is about another company, Dominion Energy."
+    "why": ""
    },
    {
     "date": "2026-12-29",
     "link": "https://www.tikr.com/blog/trumps-permitting-law-cuts-upstream-oil-producers-value-7-1-economists-find-so-where-does-that-leave-exxon?ref=yahoofinance&tlnk=yf-261229-886fqrf5",
-    "plain": "A new permitting law cuts the value of oil producers by 7.1 percent while renewable power generators gain.",
+    "plain": "A new law introduced by Trump cuts the value of oil producers while helping renewable power generators gain value.",
     "source": "TIKR",
     "summary": "Key TakeawaysA new study of 521 energy companies finds the permitting law Trump is touting cuts upstream oil producers\u2019 value by 7. 1%, while renewable power generators gain 4.",
     "tag": "good",
     "title": "Trump\u2019s Permitting Law Cuts Upstream Oil Producers\u2019 Value 7.1%, Economists Find. So Where Does That Leave Exxon?",
-    "why": "Renewable power generators gain value under the new law."
-   },
-   {
-    "date": "2026-12-29",
-    "link": "https://www.trefis.com/stock/gev/articles/639695/ge-vernova-stock-s-high-cash-yield-depends-on-orders/2026-12-29",
-    "plain": "GE Vernova has high free cash flow as customers pay in advance to lock in equipment orders.",
-    "source": "Trefis",
-    "summary": "GE Vernova's free cash flow over the twelve months to September equaled 7.9% of its market value at Monday's close, against 4.2% for the median S&P 500 company. A yield that high usually means a business on sale or one the market expects to shrink. GE Vernova is growing, but its cash has run far ahead of its profit as customers pay to lock in equipment, so the yield is only as solid as the orders behind it.",
-    "tag": "neutral",
-    "title": "GE Vernova Stock's High Cash Yield Depends On Orders",
-    "why": "This news is about a different company, GE Vernova."
+    "why": "NextEra operates renewable power generators, which gain value from this law."
    }
   ],
-  "overview": "Recent news covers stock price drops for NextEra Energy alongside broader market movements, changing trends in the energy and utility sectors, and impacts of new laws and data center demands."
+  "overview": "Recent news mentions NextEra Energy's share price dropping slightly. Another report shows a new law helps renewable power generators gain value."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.588,
   "city": "Juno Beach",

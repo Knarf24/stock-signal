@@ -101,6 +101,13 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stellar-fundamentals-drive-mastercard-27-162509022.html",
+   "source": "FX Empire",
+   "summary": "Shares of Mastercard, Inc. (MA) gain 3,918% since institutions first bought big in 2007.",
+   "title": "Stellar Fundamentals Drive Mastercard\u2019s 27% Rise Over Last Six Months"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-suffers-larger-drop-215004365.html",
    "source": "Zacks",
@@ -134,83 +141,76 @@
    "source": "Trefis",
    "summary": "Every time you pay by card, the store pays a small fee. Your bank takes most of it, and Visa takes a thin slice. Yet Visa turns far more of its sales into profit than a bank like JPMorgan does. If you own either stock, that gap is yours.",
    "title": "Visa Or JPMorgan Stock: Which Should You Buy?"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://247wallst.com/investing/2026/12/31/these-2-payment-giants-yield-less-than-1-but-have-more-than-doubled-their-quarterly-dividends-in-5-years/",
-   "source": "24/7 Wall St.",
-   "summary": "Visa and Mastercard both just delivered double-digit dividend raises, yet their yields barely register. For retirees building income that compounds, one network holds a hidden edge in growth, valuation, and payout room. Which one deserves your research first?",
-   "title": "These 2 Payment Giants Yield Less Than 1% but Have More Than Doubled Their Quarterly Dividends in 5 Years"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "eeeaccf93cca",
+  "digest": "ca6323e1c651",
   "items": [
+   {
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/stellar-fundamentals-drive-mastercard-27-162509022.html",
+    "plain": "Mastercard shares have grown significantly over the past six months and since big investors bought in back in 2007.",
+    "source": "FX Empire",
+    "summary": "Shares of Mastercard, Inc. (MA) gain 3,918% since institutions first bought big in 2007.",
+    "tag": "good",
+    "title": "Stellar Fundamentals Drive Mastercard\u2019s 27% Rise Over Last Six Months",
+    "why": "Long term growth shows strong financial health."
+   },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-suffers-larger-drop-215004365.html",
-    "plain": "Mastercard stock fell by nearly two percent in a single day, dropping to $663.60.",
+    "plain": "Mastercard shares dropped slightly in value by about two percent on the latest trading day.",
     "source": "Zacks",
     "summary": "In the closing of the recent trading day, MasterCard (MA) stood at $663.6, denoting a -1.91% move from the preceding trading day.",
     "tag": "neutral",
     "title": "MasterCard (MA) Suffers a Larger Drop Than the General Market: Key Insights",
-    "why": "Daily stock price changes do not affect day-to-day business operations."
+    "why": "Short term price moves happen during regular daily trading."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-wins-even-don-200700968.html",
-    "plain": "",
+    "plain": "A report about competitor Visa discusses how payment giants earn money when people use bank transfers.",
     "source": "TipRanks",
     "summary": "I believe Visa (V) can win even when you don\u2019t pay with Visa. How attractive that proposition is to me as an investor, however, depends on whether the company had any revenue to lose in the first place. When a consumer opts for a bank transfer over a Visa card, the payments giant could still earn a fee for screening the transfer for fraud through tools like Visa A2A Protect, strengthened by its December 2024 acquisition of artificial intelligence (AI) fraud-prevention firm Featurespace and its D",
-    "tag": "good",
+    "tag": "neutral",
     "title": "Visa (V) Wins Even When You Don\u2019t Pay with Visa",
-    "why": ""
+    "why": "This is about a competitor rather than Mastercard directly."
    },
    {
     "date": "2026-12-31",
     "link": "https://stocktwits.com/news-articles/markets/equity/how-the-us-economy-looks-heading-into-2027-ai-boom-aids-markets-while-rate-jitters-and-war-risks-persist/cN3bfZURagg",
-    "plain": "",
+    "plain": "The U.S. economy enters 2027 with job growth, but faces risks from inflation and possible interest rate hikes.",
     "source": "Stocktwits",
     "summary": "The U.S. enters 2027 with sturdy GDP growth and a strong labor market, but renewed inflation, looming Federal Reserve hikes, trade deficits, and a depressed housing market threaten momentum.",
     "tag": "neutral",
     "title": "How The US Economy Looks Heading Into 2027: AI Boom Aids Markets, While Rate Jitters And War Risks Persist",
-    "why": ""
+    "why": "General economic conditions affect all financial businesses."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/currencies/articles/may-qualify-claim-part-visa-145523737.html",
-    "plain": "Mastercard and Visa agreed to pay $167.5 million to settle claims about ATM fees.",
+    "plain": "Mastercard and Visa agreed to pay part of a 167 million dollar settlement over fees at independent ATMs.",
     "source": "Fortune",
     "summary": "Visa and Mastercard have agreed to settle claims over fees at independent ATMs, like those in gas stations and bars. No receipts are needed to file by Feb. 10.",
     "tag": "bad",
     "title": "\u2018You may qualify\u2019: Who can claim part of Visa and Mastercard\u2019s $167.5 million ATM fee settlement",
-    "why": "Paying millions to settle a legal case costs the company money."
+    "why": "Paying money for a legal settlement reduces cash."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.trefis.com/stock/v/articles/631684/visa-or-jpmorgan-stock-visa-turns-51-cents-of-each-1-in-sales-into-profit-jpmorgan-31/2026-12-31",
-    "plain": "",
+    "plain": "An article compares Visa and JPMorgan, explaining how card networks make money from small fees when people shop.",
     "source": "Trefis",
     "summary": "Every time you pay by card, the store pays a small fee. Your bank takes most of it, and Visa takes a thin slice. Yet Visa turns far more of its sales into profit than a bank like JPMorgan does. If you own either stock, that gap is yours.",
     "tag": "neutral",
     "title": "Visa Or JPMorgan Stock: Which Should You Buy?",
-    "why": ""
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://247wallst.com/investing/2026/12/31/these-2-payment-giants-yield-less-than-1-but-have-more-than-doubled-their-quarterly-dividends-in-5-years/",
-    "plain": "Mastercard increased the money it pays out to its shareholders by double digits.",
-    "source": "24/7 Wall St.",
-    "summary": "Visa and Mastercard both just delivered double-digit dividend raises, yet their yields barely register. For retirees building income that compounds, one network holds a hidden edge in growth, valuation, and payout room. Which one deserves your research first?",
-    "tag": "neutral",
-    "title": "These 2 Payment Giants Yield Less Than 1% but Have More Than Doubled Their Quarterly Dividends in 5 Years",
-    "why": "Sharing profits with owners is a normal part of running a corporation."
+    "why": "It explains general business models without specific company news."
    }
   ],
-  "overview": "Recent news about Mastercard covers a stock price drop, legal settlements regarding ATM fees, and comparisons with competitors like Visa regarding fees and payouts to shareholders."
+  "overview": "Mastercard saw long term growth and faced a drop in its daily stock price alongside a settlement over ATM fees. The broader economy faces inflation and rate risks heading into 2027."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.752,
   "city": "Purchase",

@@ -79,6 +79,20 @@
  "news": [
   {
    "date": "2027-01-01",
+   "link": "https://www.tikr.com/blog/oil-ends-2026-with-little-stock-buffer-as-brent-jumps-7-thats-good-news-for-exxon?ref=yahoofinance&tlnk=yf-270101-r76g2cwv",
+   "source": "TIKR",
+   "summary": "Key TakeawaysBrent crude jumped 7% to about $90 a barrel on 2026\u2019s last trading day after a report that President Trump is weighing new strikes on Iran. Global oil inventories are thin, so any new disruption around Iran can move prices fast, and that\u2019s good news for Exxon\u2019s 2027 earnings.",
+   "title": "Oil Ends 2026 With \u201cLittle Stock Buffer\u201d as Brent Jumps 7%. That\u2019s Good News for Exxon"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-rises-100731088.html",
+   "source": "Simply Wall St.",
+   "summary": "Delta Air Lines (DAL) is back in focus after indications of progress toward peace in Ukraine helped lift airline shares, as investors weighed the prospect of sustained lower fuel costs against an upcoming earnings report. For context, Delta Air Lines shares have eased in recent sessions, with a 7 day share price return of 3.0% and a 30 day move down 1.8%, yet the stock still carries an 18.3% year to date share price gain and a 3 year total shareholder return above 100%, suggesting longer term...",
+   "title": "Delta Air Lines (DAL) Rises On Ukraine Peace Hopes But Is The Valuation Already Priced In"
+  },
+  {
+   "date": "2027-01-01",
    "link": "https://247wallst.com/investing/2026/12/31/warren-buffett-dumped-airline-stocks-in-2020-but-berkshire-now-owns-5-4-billion-of-delta/",
    "source": "24/7 Wall St.",
    "summary": "Six years after Buffett sold every airline share Berkshire owned, the firm is buying one carrier again, and a CNBC analyst says it isn't really an airline bet at all. Fuel costs could still test the thesis.",
@@ -104,90 +118,76 @@
    "source": "Trefis",
    "summary": "If you own American Airlines stock, the obvious thing to watch is the price of oil, since a jump in oil raises what every airline pays for fuel. American's own record makes that look less frightening than it sounds: after past oil spikes, its shares slipped for about a week and were up more often than not three months later. We think the real test for owners is whether American's operating profit, which already falls short of its interest bill, climbs back above it. Oil matters mainly for how fa",
    "title": "AAL Stock Hinges On A $1.7 Billion Interest Bill"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-advances-215003822.html",
-   "source": "Zacks",
-   "summary": "Delta Air Lines (DAL) closed at $84.47 in the latest trading session, marking a +1.6% move from the prior day.",
-   "title": "Delta Air Lines (DAL) Advances While Market Declines: Some Information for Investors"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.fool.com/investing/2026/12/30/warren-buffett-s-successor-greg-abel-has-been-betting-big-on-these-3-stocks/",
-   "source": "Motley Fool",
-   "summary": "A new position, a stock that Warren Buffett initiated, and a valuation call, make up a list of three stocks Greg Abel has bet big on.",
-   "title": "Warren Buffett's Successor, Greg Abel, Has Been Betting Big on These 3 Stocks"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "f096de5cb08a",
+  "digest": "c29a09053b5c",
   "items": [
    {
     "date": "2027-01-01",
+    "link": "https://www.tikr.com/blog/oil-ends-2026-with-little-stock-buffer-as-brent-jumps-7-thats-good-news-for-exxon?ref=yahoofinance&tlnk=yf-270101-r76g2cwv",
+    "plain": "",
+    "source": "TIKR",
+    "summary": "Key TakeawaysBrent crude jumped 7% to about $90 a barrel on 2026\u2019s last trading day after a report that President Trump is weighing new strikes on Iran. Global oil inventories are thin, so any new disruption around Iran can move prices fast, and that\u2019s good news for Exxon\u2019s 2027 earnings.",
+    "tag": "good",
+    "title": "Oil Ends 2026 With \u201cLittle Stock Buffer\u201d as Brent Jumps 7%. That\u2019s Good News for Exxon",
+    "why": ""
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-rises-100731088.html",
+    "plain": "Delta shares rose after signs of progress toward peace in Ukraine, while investors looked at lower fuel costs and upcoming earnings.",
+    "source": "Simply Wall St.",
+    "summary": "Delta Air Lines (DAL) is back in focus after indications of progress toward peace in Ukraine helped lift airline shares, as investors weighed the prospect of sustained lower fuel costs against an upcoming earnings report. For context, Delta Air Lines shares have eased in recent sessions, with a 7 day share price return of 3.0% and a 30 day move down 1.8%, yet the stock still carries an 18.3% year to date share price gain and a 3 year total shareholder return above 100%, suggesting longer term...",
+    "tag": "good",
+    "title": "Delta Air Lines (DAL) Rises On Ukraine Peace Hopes But Is The Valuation Already Priced In",
+    "why": "Peace progress and lower fuel costs help the airline business."
+   },
+   {
+    "date": "2027-01-01",
     "link": "https://247wallst.com/investing/2026/12/31/warren-buffett-dumped-airline-stocks-in-2020-but-berkshire-now-owns-5-4-billion-of-delta/",
-    "plain": "Warren Buffett's company sold all its airline stocks in 2020, but now owns billions of dollars in Delta shares.",
+    "plain": "Warren Buffett's firm bought billions in Delta stock years after selling airline shares, though fuel costs remain a factor.",
     "source": "24/7 Wall St.",
     "summary": "Six years after Buffett sold every airline share Berkshire owned, the firm is buying one carrier again, and a CNBC analyst says it isn't really an airline bet at all. Fuel costs could still test the thesis.",
     "tag": "good",
     "title": "Warren Buffett Dumped Airline Stocks in 2020 but Berkshire Now Owns $5.4 Billion of Delta",
-    "why": "Large investments from major firms show strong confidence in the business."
+    "why": "A major investor buying shares shows strong confidence in the company."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today",
-    "plain": "The stock market dropped at the end of 2026, marking a bad month for the S&P 500.",
+    "plain": "",
     "source": "Kiplinger",
     "summary": "Stocks closed out 2026 on a down note, with the S&P 500 notching its worst monthly losing streak since 2011. Still, the main indexes finished the year higher.",
     "tag": "neutral",
     "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
-    "why": "General market drops affect all companies, not just Delta."
+    "why": ""
    },
    {
     "date": "2026-12-31",
     "link": "https://247wallst.com/investing/2026/12/31/cheaper-oil-is-a-gift-to-airlines-heres-how-much-united-airlines-stands-to-gain/",
-    "plain": "Crude oil prices fell, but United Airlines is still planning for expensive fuel costs in the future.",
+    "plain": "",
     "source": "24/7 Wall St.",
     "summary": "Crude has slid from its spring peak, yet United's stock has barely budged. Management is still planning for expensive fuel in 2027, and that gap could matter far more to shareholders than the market seems to realize.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Cheaper Oil Is a Gift to Airlines. Here\u2019s How Much United Airlines Stands to Gain.",
-    "why": "Fuel costs affect airlines, though this article focuses on United."
+    "why": ""
    },
    {
     "date": "2026-12-31",
     "link": "https://www.trefis.com/stock/aal/articles/640751/aal-stock-hinges-on-a-1-7-billion-interest-bill/2026-12-31",
-    "plain": "American Airlines faces a large interest bill and must watch fuel prices and operating profits.",
+    "plain": "",
     "source": "Trefis",
     "summary": "If you own American Airlines stock, the obvious thing to watch is the price of oil, since a jump in oil raises what every airline pays for fuel. American's own record makes that look less frightening than it sounds: after past oil spikes, its shares slipped for about a week and were up more often than not three months later. We think the real test for owners is whether American's operating profit, which already falls short of its interest bill, climbs back above it. Oil matters mainly for how fa",
     "tag": "neutral",
     "title": "AAL Stock Hinges On A $1.7 Billion Interest Bill",
-    "why": "This news is about a different airline, American Airlines."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-advances-215003822.html",
-    "plain": "Delta's stock price went up slightly on the last trading day of the year while the overall market dropped.",
-    "source": "Zacks",
-    "summary": "Delta Air Lines (DAL) closed at $84.47 in the latest trading session, marking a +1.6% move from the prior day.",
-    "tag": "good",
-    "title": "Delta Air Lines (DAL) Advances While Market Declines: Some Information for Investors",
-    "why": "Stock price going up shows positive market trading session results."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.fool.com/investing/2026/12/30/warren-buffett-s-successor-greg-abel-has-been-betting-big-on-these-3-stocks/",
-    "plain": "Warren Buffett's successor, Greg Abel, has made major investments in three stocks.",
-    "source": "Motley Fool",
-    "summary": "A new position, a stock that Warren Buffett initiated, and a valuation call, make up a list of three stocks Greg Abel has bet big on.",
-    "tag": "neutral",
-    "title": "Warren Buffett's Successor, Greg Abel, Has Been Betting Big on These 3 Stocks",
-    "why": "General investment news without specific details about Delta."
+    "why": ""
    }
   ],
-  "overview": "Recent news covers Delta seeing a small stock price increase while broader markets fell, along with reports that Warren Buffett's firm bought Delta shares."
+  "overview": "Delta Air Lines is making news as investors watch potential peace talks in Ukraine, lower fuel costs, and a large new investment by Warren Buffett's company."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 1.393,
   "city": "Atlanta",

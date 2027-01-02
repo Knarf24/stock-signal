@@ -20,6 +20,20 @@
  },
  "news": [
   {
+   "date": "2027-01-02",
+   "link": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html",
+   "source": "Simply Wall St.",
+   "summary": "California voters just drew a line under a high-stakes tax fight, and that matters for some of the most closely watched technology stocks on your screen. With wealth taxes off the table for now and new limits on how future levies can be designed, the risk calculus for big California-linked platforms has shifted. This article unpacks that story and walks through three large-cap tech stocks that look especially exposed to this policy reset. The three stocks covered next are just a starting...",
+   "title": "NVIDIA Stock And California Tech Shares After The Tax Fight \u0c2e\u0c41\u0c17"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.trefis.com/stock/crm/articles/640684/salesforce-s-sales-sped-up-while-its-stock-sank/2026-12-31",
+   "source": "Trefis",
+   "summary": "Salesforce stock lost about 35% in the three months from October 1 to December 30, while the S&P 500 slipped about 4%. Over the same stretch, the company reported faster sales growth and, on December 2, raised the midpoint of its revenue outlook for the year by $75 million. We think the business you own looks much as it did in October, and what changed is the price on it and the weight of the debt behind it.",
+   "title": "Salesforce's Sales Sped Up While Its Stock Sank"
+  },
+  {
    "date": "2026-12-31",
    "link": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html",
    "source": "Yahoo Finance Video",
@@ -46,90 +60,76 @@
    "source": "Zacks",
    "summary": "Sanmina, Taiwan, Adobe and Applied Materials are included in this Analyst Blog.",
    "title": "The Zacks Analyst Blog Highlights Sanmina, Taiwan, Adobe and Applied Materials"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html",
-   "source": "Yahoo Finance",
-   "summary": "AI is sorting software stocks into winners and losers, and the old guard is on the wrong side.",
-   "title": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day"
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://www.trefis.com/stock/msft/articles/640204/how-far-could-microsoft-stock-fall-next-year/2026-12-30",
-   "source": "Trefis",
-   "summary": "On its October 28 earnings call, Microsoft said some outside AI computing capacity it had counted on was delayed to the second half of its fiscal year, while customer demand was still running ahead of its supply. Because new capacity sets how fast its cloud business can grow, the coming year is harder to call for the stock. So how far could Microsoft stock move on you over that year, and is that more than you signed up for.",
-   "title": "How Far Could Microsoft Stock Fall Next Year?"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "39cbbd8149fe",
+  "digest": "a0105bbca8c4",
   "items": [
+   {
+    "date": "2027-01-02",
+    "link": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html",
+    "plain": "California voters ended a tax fight, meaning wealth taxes are off the table and future tax limits are set, which affects large tech stocks.",
+    "source": "Simply Wall St.",
+    "summary": "California voters just drew a line under a high-stakes tax fight, and that matters for some of the most closely watched technology stocks on your screen. With wealth taxes off the table for now and new limits on how future levies can be designed, the risk calculus for big California-linked platforms has shifted. This article unpacks that story and walks through three large-cap tech stocks that look especially exposed to this policy reset. The three stocks covered next are just a starting...",
+    "tag": "good",
+    "title": "NVIDIA Stock And California Tech Shares After The Tax Fight \u0c2e\u0c41\u0c17",
+    "why": "Removes the threat of new wealth taxes in California."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.trefis.com/stock/crm/articles/640684/salesforce-s-sales-sped-up-while-its-stock-sank/2026-12-31",
+    "plain": "Salesforce stock dropped while its sales grew faster and its revenue outlook for the year was raised by $75 million.",
+    "source": "Trefis",
+    "summary": "Salesforce stock lost about 35% in the three months from October 1 to December 30, while the S&P 500 slipped about 4%. Over the same stretch, the company reported faster sales growth and, on December 2, raised the midpoint of its revenue outlook for the year by $75 million. We think the business you own looks much as it did in October, and what changed is the price on it and the weight of the debt behind it.",
+    "tag": "neutral",
+    "title": "Salesforce's Sales Sped Up While Its Stock Sank",
+    "why": "This news is about Salesforce, not Adobe."
+   },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html",
-    "plain": "",
+    "plain": "Anthropic shares fell after claims that its desktop app sent private chat titles to a third-party tracker.",
     "source": "Yahoo Finance Video",
     "summary": "Anthropic (ANT) shares are sinking on the last trading day of 2026 as claims that Claude's desktop app sent private chat titles to a third-party tracker spill from X onto Wall Street. It's awkward timing for the \"safety-first\" lab, just hours after CEO Dario Amodei pledged to make security a top priority in 2027. Deirdre Bosa argues that public-company life means privacy blunders now hit the tape, but Anthropic (ANT) still ends the year as the company everyone else is chasing.",
     "tag": "neutral",
     "title": "Anthropic's privacy problem just hit Wall Street",
-    "why": ""
+    "why": "This news is about a competitor, Anthropic."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.fool.com/coverage/better-buy/2026/12/31/accenture-vs-adobe-which-tech-stock-is-a-better-buy-for-2027/",
-    "plain": "A financial report noted that Adobe grew its revenue by about twelve percent in the twelve months ending November 27.",
+    "plain": "An article compared Accenture and Adobe, noting that Adobe's revenue grew about 12% in the 12 months ending November 27.",
     "source": "Motley Fool",
     "summary": "Accenture serves about 75% of the Fortune Global 100, while Adobe's revenue grew about 12% in the 12 months ended Nov. 27.",
-    "tag": "neutral",
+    "tag": "good",
     "title": "Accenture vs. Adobe: Which Tech Stock Is a Better Buy for 2027?",
-    "why": "It is a standard financial update about past revenue growth."
+    "why": "Shows steady revenue growth for Adobe's business."
    },
    {
     "date": "2026-12-31",
     "link": "https://www.trefis.com/stock/msft/articles/640543/retiring-from-microsoft-don-t-roll-your-shares-over-yet/2026-12-31",
-    "plain": "",
+    "plain": "An article gave retirement advice to someone holding Microsoft stock in a 401(k) account.",
     "source": "Trefis",
     "summary": "Say you are 60 and just retired from Microsoft. Your 401(k), the retirement account your employer runs, holds $800,000 of Microsoft stock.",
     "tag": "neutral",
     "title": "Retiring From Microsoft? Don't Roll Your Shares Over Yet",
-    "why": ""
+    "why": "This news is about Microsoft, not Adobe."
    },
    {
     "date": "2026-12-31",
     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-sanmina-064500557.html",
-    "plain": "An analyst blog mentioned Adobe alongside other companies in a recent report.",
+    "plain": "Adobe was mentioned alongside other companies in an analyst blog post.",
     "source": "Zacks",
     "summary": "Sanmina, Taiwan, Adobe and Applied Materials are included in this Analyst Blog.",
     "tag": "neutral",
     "title": "The Zacks Analyst Blog Highlights Sanmina, Taiwan, Adobe and Applied Materials",
-    "why": "Mentioning a company in a general blog does not change its business operations."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html",
-    "plain": "A news report stated that artificial intelligence is separating software companies into winners and losers.",
-    "source": "Yahoo Finance",
-    "summary": "AI is sorting software stocks into winners and losers, and the old guard is on the wrong side.",
-    "tag": "mixed",
-    "title": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day",
-    "why": "Changes in software demand from artificial intelligence create both risks and opportunities."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://www.trefis.com/stock/msft/articles/640204/how-far-could-microsoft-stock-fall-next-year/2026-12-30",
-    "plain": "",
-    "source": "Trefis",
-    "summary": "On its October 28 earnings call, Microsoft said some outside AI computing capacity it had counted on was delayed to the second half of its fiscal year, while customer demand was still running ahead of its supply. Because new capacity sets how fast its cloud business can grow, the coming year is harder to call for the stock. So how far could Microsoft stock move on you over that year, and is that more than you signed up for.",
-    "tag": "bad",
-    "title": "How Far Could Microsoft Stock Fall Next Year?",
-    "why": ""
+    "why": "Just a mention in a blog post without details."
    }
   ],
-  "overview": "Recent news mentions Adobe in financial comparisons with other companies and highlights how artificial intelligence is changing the software market."
+  "overview": "Recent news mentions Adobe's revenue growth, its inclusion in analyst reports, and broader tech industry updates involving taxes and competitors."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 1.394,
   "city": "San Jose",

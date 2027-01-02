@@ -101,116 +101,116 @@
  },
  "news": [
   {
-   "date": "2026-12-31",
-   "link": "https://www.thestreet.com/retail/att-moves-to-shut-down-copper-landline-phone-service-in-20-states",
+   "date": "2027-01-01",
+   "link": "https://247wallst.com/investing/2027/01/01/you-cant-compete-against-a-terrestrial-network-with-satellite-verizons-ceo-on-spacex/",
+   "source": "24/7 Wall St.",
+   "summary": "Verizon's CEO says SpaceX can't take his customers from orbit and puts a giant price tag on any ground network Elon Musk would need. The two sides disagree on both the bill and the clock, and that gap decides how long Verizon stays safe.",
+   "title": "\u201cYou Can\u2019t Compete Against a Terrestrial Network With Satellite\u201d: Verizon\u2019s CEO on SpaceX"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.thestreet.com/retail/att-verizon-t-mobile-customers-face-rising-federal-universal-service-charge",
    "source": "TheStreet",
-   "summary": "Thousands of AT&T customers will be affected by a major network transition that puts an essential service on the clock.",
-   "title": "AT&T moves to shut down a phone service customers still value"
+   "summary": "Your plan may be the same, but your bill can still go up, and you can\u2019t opt out.",
+   "title": "AT&T, Verizon, and T-Mobile customers hit with 2027 price hike"
   },
   {
-   "date": "2026-12-31",
-   "link": "https://www.tikr.com/blog/ast-spacemobile-is-down-12-in-a-week-what-will-it-take-to-get-asts-stock-back-to-28?ref=yahoofinance&tlnk=yf-261231-vcmhjw9p",
-   "source": "TIKR",
-   "summary": "Key TakeawaysAST SpaceMobile is down 12% in the past week. It now trades below where it stood before a venture of AT&T, Verizon and T-Mobile picked it as its first satellite partner on Dec.",
-   "title": "AST SpaceMobile Is Down 12% in a Week. What Will It Take to Get ASTS Stock Back to $28?"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.tikr.com/blog/starlink-is-sucking-up-all-the-oxygen-but-carriers-need-a-hedge-per-steve-grasso-time-to-buy-ast-spacemobile?ref=yahoofinance&tlnk=yf-261231-99fmg7h6",
-   "source": "TIKR",
-   "summary": "Key TakeawaysAST SpaceMobile (ASTS) closed at $25. 19 on December 30, down 65.",
-   "title": "Starlink Is \u201cSucking Up All the Oxygen,\u201d but Carriers Need a Hedge, per Steve Grasso. Time to Buy AST SpaceMobile?"
-  },
-  {
-   "date": "2026-12-31",
-   "link": "https://www.fool.com/investing/2026/12/30/is-spacex-the-best-space-stock-for-2027-not-so-fast/",
-   "source": "Motley Fool",
-   "summary": "Space stocks are ending 2026 with two big headlines, and neither one tells the whole story heading into 2027.",
-   "title": "Is SpaceX the Best Space Stock for 2027? Not So Fast."
-  },
-  {
-   "date": "2026-12-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/t-t-registers-bigger-fall-214502007.html",
+   "date": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/t-t-beat-estimates-again-161002927.html",
    "source": "Zacks",
-   "summary": "In the most recent trading session, AT&T (T) closed at $24.17, indicating a -1% shift from the previous trading day.",
-   "title": "AT&T (T) Registers a Bigger Fall Than the Market: Important Facts to Note"
+   "summary": "AT&T (T) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
+   "title": "Will AT&T (T) Beat Estimates Again in Its Next Earnings Report?"
   },
   {
-   "date": "2026-12-30",
-   "link": "https://www.tikr.com/blog/better-dividend-stock-att-vs-chevron?ref=yahoofinancedividend&tlnk=yf-261230-7pwqmfv2",
+   "date": "2027-01-01",
+   "link": "https://www.trefis.com/stock/tmus/articles/640705/can-t-mobile-stock-hit-220-2/2026-12-31",
+   "source": "Trefis",
+   "summary": "A 30% rise would take T-Mobile US stock from Wednesday's close of about $168 to about $220. That is a long climb for shares that lost about 15% over the past year, counting dividends, while the S&P 500 gained about 7%. For that, T-Mobile has to get more money out of the households it already serves, enough to lift a company whose overall sales growth has been slowing. So is T-Mobile actually getting more from its customers.",
+   "title": "Can T-Mobile Stock Hit $220?"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.trefis.com/stock/tmus/articles/640919/how-far-could-t-mobile-stock-fall/2026-12-31",
+   "source": "Trefis",
+   "summary": "T-Mobile US stock fell about 45% from its March 2025 high to its low in late October 2026, counting dividends. Its latest closing price is still about 24% below its best of the past year, set in February 2026. Nobody knows how far it could fall from here, but it once lost about 86%. For anyone who will soon live on this money, the question is whether their plans could take a fall like that.",
+   "title": "How Far Could T-Mobile Stock Fall?"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://www.tikr.com/blog/better-dividend-stock-att-vs-general-mills?ref=yahoofinancedividend&tlnk=yf-261231-m8vg4v94",
    "source": "TIKR",
-   "summary": "Key TakeawaysAT&T yields 4. 6% and Chevron 3.",
-   "title": "Better Dividend Stock: AT&T vs. Chevron"
+   "summary": "Key TakeawaysGeneral Mills yields 8% after its stock fell about 37% over the year to its Dec. 17 report, against a 4.",
+   "title": "Better Dividend Stock: AT&T vs. General Mills"
   }
  ],
  "news_ai": {
   "by": "gemini",
-  "digest": "810ec0e4faf8",
+  "digest": "eca28706cbc6",
   "items": [
    {
-    "date": "2026-12-31",
-    "link": "https://www.thestreet.com/retail/att-moves-to-shut-down-copper-landline-phone-service-in-20-states",
-    "plain": "AT&T is planning to shut down a phone service that thousands of customers still use, as the company updates its network.",
+    "date": "2027-01-01",
+    "link": "https://247wallst.com/investing/2027/01/01/you-cant-compete-against-a-terrestrial-network-with-satellite-verizons-ceo-on-spacex/",
+    "plain": "Verizon's leader says satellite networks cannot easily beat ground networks due to high costs.",
+    "source": "24/7 Wall St.",
+    "summary": "Verizon's CEO says SpaceX can't take his customers from orbit and puts a giant price tag on any ground network Elon Musk would need. The two sides disagree on both the bill and the clock, and that gap decides how long Verizon stays safe.",
+    "tag": "neutral",
+    "title": "\u201cYou Can\u2019t Compete Against a Terrestrial Network With Satellite\u201d: Verizon\u2019s CEO on SpaceX",
+    "why": "It discusses rival Verizon and SpaceX rather than AT&T directly."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.thestreet.com/retail/att-verizon-t-mobile-customers-face-rising-federal-universal-service-charge",
+    "plain": "AT&T and its competitors are raising prices on customers, and users cannot opt out.",
     "source": "TheStreet",
-    "summary": "Thousands of AT&T customers will be affected by a major network transition that puts an essential service on the clock.",
-    "tag": "bad",
-    "title": "AT&T moves to shut down a phone service customers still value",
-    "why": "Angers loyal customers losing a valued service."
+    "summary": "Your plan may be the same, but your bill can still go up, and you can\u2019t opt out.",
+    "tag": "mixed",
+    "title": "AT&T, Verizon, and T-Mobile customers hit with 2027 price hike",
+    "why": "Higher prices bring in more cash but might upset paying customers."
    },
    {
-    "date": "2026-12-31",
-    "link": "https://www.tikr.com/blog/ast-spacemobile-is-down-12-in-a-week-what-will-it-take-to-get-asts-stock-back-to-28?ref=yahoofinance&tlnk=yf-261231-vcmhjw9p",
-    "plain": "A satellite partner that works with AT&T saw its stock price drop in value over the past week.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysAST SpaceMobile is down 12% in the past week. It now trades below where it stood before a venture of AT&T, Verizon and T-Mobile picked it as its first satellite partner on Dec.",
-    "tag": "neutral",
-    "title": "AST SpaceMobile Is Down 12% in a Week. What Will It Take to Get ASTS Stock Back to $28?",
-    "why": "Partner stock drops do not change basic operations."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.tikr.com/blog/starlink-is-sucking-up-all-the-oxygen-but-carriers-need-a-hedge-per-steve-grasso-time-to-buy-ast-spacemobile?ref=yahoofinance&tlnk=yf-261231-99fmg7h6",
-    "plain": "Analysts discuss how satellite companies compete with Starlink while phone carriers look for backup options.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysAST SpaceMobile (ASTS) closed at $25. 19 on December 30, down 65.",
-    "tag": "neutral",
-    "title": "Starlink Is \u201cSucking Up All the Oxygen,\u201d but Carriers Need a Hedge, per Steve Grasso. Time to Buy AST SpaceMobile?",
-    "why": "Discusses general market competition and choices."
-   },
-   {
-    "date": "2026-12-31",
-    "link": "https://www.fool.com/investing/2026/12/30/is-spacex-the-best-space-stock-for-2027-not-so-fast/",
-    "plain": "Space stocks are ending the year with major news headlines that do not give the full picture for next year.",
-    "source": "Motley Fool",
-    "summary": "Space stocks are ending 2026 with two big headlines, and neither one tells the whole story heading into 2027.",
-    "tag": "neutral",
-    "title": "Is SpaceX the Best Space Stock for 2027? Not So Fast.",
-    "why": "General news about space stocks without company details."
-   },
-   {
-    "date": "2026-12-30",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/t-t-registers-bigger-fall-214502007.html",
-    "plain": "AT&T shares dropped slightly in value during the most recent trading day on the stock market.",
+    "date": "2027-01-01",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/t-t-beat-estimates-again-161002927.html",
+    "plain": "AT&T often beats earnings profit estimates and shows signs that it may do so again.",
     "source": "Zacks",
-    "summary": "In the most recent trading session, AT&T (T) closed at $24.17, indicating a -1% shift from the previous trading day.",
-    "tag": "neutral",
-    "title": "AT&T (T) Registers a Bigger Fall Than the Market: Important Facts to Note",
-    "why": "Daily stock price changes do not affect business operations."
+    "summary": "AT&T (T) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
+    "tag": "good",
+    "title": "Will AT&T (T) Beat Estimates Again in Its Next Earnings Report?",
+    "why": "Strong profit results show the company may be performing better than expected."
    },
    {
-    "date": "2026-12-30",
-    "link": "https://www.tikr.com/blog/better-dividend-stock-att-vs-chevron?ref=yahoofinancedividend&tlnk=yf-261230-7pwqmfv2",
-    "plain": "A financial report compares AT&T and Chevron to see which company pays out better cash rewards to shareholders.",
-    "source": "TIKR",
-    "summary": "Key TakeawaysAT&T yields 4. 6% and Chevron 3.",
+    "date": "2027-01-01",
+    "link": "https://www.trefis.com/stock/tmus/articles/640705/can-t-mobile-stock-hit-220-2/2026-12-31",
+    "plain": "A report looks at rival T-Mobile and asks if its sales can support higher share values.",
+    "source": "Trefis",
+    "summary": "A 30% rise would take T-Mobile US stock from Wednesday's close of about $168 to about $220. That is a long climb for shares that lost about 15% over the past year, counting dividends, while the S&P 500 gained about 7%. For that, T-Mobile has to get more money out of the households it already serves, enough to lift a company whose overall sales growth has been slowing. So is T-Mobile actually getting more from its customers.",
     "tag": "neutral",
-    "title": "Better Dividend Stock: AT&T vs. Chevron",
-    "why": "Compares investor payouts rather than business operations."
+    "title": "Can T-Mobile Stock Hit $220?",
+    "why": "It looks at competitor T-Mobile rather than AT&T's own business operations."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.trefis.com/stock/tmus/articles/640919/how-far-could-t-mobile-stock-fall/2026-12-31",
+    "plain": "A report reviews past price drops for rival T-Mobile and asks if it could fall again.",
+    "source": "Trefis",
+    "summary": "T-Mobile US stock fell about 45% from its March 2025 high to its low in late October 2026, counting dividends. Its latest closing price is still about 24% below its best of the past year, set in February 2026. Nobody knows how far it could fall from here, but it once lost about 86%. For anyone who will soon live on this money, the question is whether their plans could take a fall like that.",
+    "tag": "neutral",
+    "title": "How Far Could T-Mobile Stock Fall?",
+    "why": "This story is about competitor T-Mobile and does not mention AT&T."
+   },
+   {
+    "date": "2027-01-01",
+    "link": "https://www.tikr.com/blog/better-dividend-stock-att-vs-general-mills?ref=yahoofinancedividend&tlnk=yf-261231-m8vg4v94",
+    "plain": "A report compares regular dividend cash payouts between AT&T and food company General Mills.",
+    "source": "TIKR",
+    "summary": "Key TakeawaysGeneral Mills yields 8% after its stock fell about 37% over the year to its Dec. 17 report, against a 4.",
+    "tag": "neutral",
+    "title": "Better Dividend Stock: AT&T vs. General Mills",
+    "why": "It only compares regular cash payouts to shareholders across different companies."
    }
   ],
-  "overview": "AT&T is updating its networks and working with satellite partners, while analysts discuss its stock price and dividend payouts compared to other companies."
+  "overview": "Recent reports show AT&T is raising bill prices and could beat profit expectations in its next report. Other stories focus on competing phone companies and cash payouts to shareholders."
  },
- "news_fetched": "2027-01-01",
+ "news_fetched": "2027-01-02",
  "profile": {
   "beta": 0.461,
   "city": "Dallas",
